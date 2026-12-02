@@ -26,12 +26,10 @@ let mermaidCurrentTheme: "light" | "dark" | null = null;
 const darkSubscribers = new Set<(dark: boolean) => void>();
 let darkListenerInstalled = false;
 
+// The <html> class is the theme: the init script sets it from a stored choice or, failing that, the phone.
 function detectDark() {
   if (typeof document === "undefined") return false;
-  return (
-    document.documentElement.classList.contains("dark") ||
-    window.matchMedia?.("(prefers-color-scheme: dark)").matches
-  );
+  return document.documentElement.classList.contains("dark");
 }
 
 function ensureDarkListener() {
@@ -43,7 +41,6 @@ function ensureDarkListener() {
   };
   const obs = new MutationObserver(broadcast);
   obs.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
-  window.matchMedia?.("(prefers-color-scheme: dark)").addEventListener?.("change", broadcast);
 }
 
 function getMermaid(): Promise<MermaidApi> {
