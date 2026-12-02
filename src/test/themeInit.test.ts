@@ -56,4 +56,15 @@ describe("theme-init in index.html", () => {
     expect(boot(true, "light").bars()).toEqual(["#FFFAF0", "#FFFAF0"]);
     expect(boot(false, "dark").bars()).toEqual(["#0D0F21", "#0D0F21"]);
   });
+
+  it("re-applies when another tab picks or clears a theme", () => {
+    const t = boot(false, null);
+    localStorage.setItem("theme", "dark");
+    window.dispatchEvent(new StorageEvent("storage", { key: "theme" }));
+    expect(t.isDark()).toBe(true);
+    expect(t.bars()).toEqual(["#0D0F21", "#0D0F21"]);
+    localStorage.clear();
+    window.dispatchEvent(new StorageEvent("storage", { key: null }));
+    expect(t.isDark()).toBe(false);
+  });
 });

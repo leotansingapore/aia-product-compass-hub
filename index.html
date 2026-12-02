@@ -55,6 +55,8 @@
         }
         apply();
         if (mq && mq.addEventListener) mq.addEventListener("change", apply);
+        // A pick in another tab (or ThemeToggle in this one) lands here too; null key = storage cleared.
+        window.addEventListener("storage", function (e) { if (e.key === "theme" || e.key === null) apply(); });
       })();
     </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />

@@ -9,6 +9,8 @@ export function ThemeToggle({ showLabel = false }: { showLabel?: boolean }) {
     const newIsDark = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", newIsDark);
     localStorage.setItem("theme", newIsDark ? "dark" : "light");
+    // Let the theme script in index.html re-apply, so the status bar colour follows the pick too.
+    window.dispatchEvent(new StorageEvent("storage", { key: "theme" }));
   };
 
   return (
