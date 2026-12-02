@@ -99,7 +99,7 @@ const PAPERS: PaperSyllabus[] = [
   },
   {
     code: 'RES5',
-    name: 'Rules, Ethics and Skills for Financial Advisory Services',
+    name: 'Rules, Ethics and Skills for Financial Advisory Services (formerly M5)',
     forWhom:
       'Those advising on securities, collective investment schemes, exchange-traded or OTC derivatives, leveraged FX, or life insurance policies. Required per MAS Notice FAA-N26.',
     objective:

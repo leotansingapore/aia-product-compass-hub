@@ -177,7 +177,7 @@ export function useUnifiedSearch() {
     { id: 'm9', title: 'M9 - Life Insurance', description: 'Life insurance fundamentals, risk concepts, premium calculation, ILPs' },
     { id: 'm9a', title: 'M9A - Life Insurance (Comprehensive)', description: 'Comprehensive life insurance module with advanced topics' },
     { id: 'hi', title: 'HI - Health Insurance', description: 'Health insurance products, MediShield Life, Integrated Shield Plans' },
-    { id: 'res5', title: 'RES5 - Regulatory Framework', description: 'Financial advisory regulatory framework and compliance' },
+    { id: 'res5', title: 'RES5 - Rules, Ethics and Skills', description: 'Rules, ethics and skills for financial advisory services (formerly M5)' },
   ], []);
 
 

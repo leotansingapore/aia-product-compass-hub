@@ -117,7 +117,7 @@ export const getCMFASModuleName = (moduleId: string): string => {
     'm9': 'M9 - Life Insurance',
     'm9a': 'M9A - Life Insurance (Comprehensive)',
     'hi': 'HI - Health Insurance',
-    'res5': 'RES5 - Regulatory Framework'
+    'res5': 'RES5 - Rules, Ethics and Skills'
   };
   return moduleNames[moduleId.toLowerCase()] || 'CMFAS Module';
 };
