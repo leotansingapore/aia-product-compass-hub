@@ -31,10 +31,10 @@ const ASSIGNMENTS_PRODUCT_ID = "first-60-days-assignments";
 
 // Exam order the student studies in: M9 -> M9A -> RES5 -> HI.
 const CMFAS_EXAMS = [
-  { moduleId: "m9", label: "M9 — Life Insurance" },
-  { moduleId: "m9a", label: "M9A — Life Insurance (Advanced)" },
-  { moduleId: "res5", label: "RES5 — Rules & Regulations" },
-  { moduleId: "hi", label: "HI — Health Insurance" },
+  { moduleId: "m9", label: "M9: Life Insurance" },
+  { moduleId: "m9a", label: "M9A: Life Insurance (Advanced)" },
+  { moduleId: "res5", label: "RES5: Rules & Regulations" },
+  { moduleId: "hi", label: "HI: Health Insurance" },
 ] as const;
 
 type Row = {
@@ -316,32 +316,9 @@ export default function StudentProgressChecklist() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cmfasPassed]);
 
-  const totalDone = f60.done + asg.done + pm.done + cmfas.done;
-  const totalItems = f60.total + asg.total + pm.total + cmfas.total;
-  const overallPct = totalItems > 0 ? Math.round((totalDone / totalItems) * 100) : 0;
-
+  // The page's top card (PreRnfTopCard) carries the overall plan, so the checklist starts at its sections.
   return (
     <div className="space-y-3">
-      <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-primary/5 to-transparent p-4 sm:p-5">
-        <div className="flex items-center justify-between gap-4">
-          <div className="min-w-0">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
-              Your Pre-RNF Roadmap
-            </p>
-            <h2 className="mt-1 font-serif text-lg font-bold leading-tight sm:text-2xl">
-              Everything you need to clear, in one checklist.
-            </h2>
-          </div>
-          <div className="shrink-0 rounded-full border bg-background/80 px-4 py-2 text-center backdrop-blur">
-            <div className="text-2xl font-sans font-bold tabular-nums">{overallPct}%</div>
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
-              Complete
-            </div>
-          </div>
-        </div>
-        <Progress value={overallPct} className="mt-3 h-2" />
-      </div>
-
       <Section
         icon={CalendarDays}
         title="First 60 Days + quizzes"
@@ -350,7 +327,8 @@ export default function StudentProgressChecklist() {
         total={f60.total}
         rows={f60.rows}
         headerTo="/learning-track/first-60-days"
-        defaultOpen={f60.done < f60.total}
+        // The 10 week rows stay folded (F129); the top card already names the next step.
+        defaultOpen={false}
       />
       <Section
         icon={ClipboardList}

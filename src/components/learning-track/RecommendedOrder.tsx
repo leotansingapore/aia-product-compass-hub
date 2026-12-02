@@ -10,7 +10,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { Progress } from "@/components/ui/progress";
+import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { getAllWeeks as getF60Weeks } from "@/features/first-60-days/content";
@@ -26,15 +26,15 @@ const ASSIGNMENTS_PRODUCT_ID = "first-60-days-assignments";
 
 // Study order for the four licensing papers (same as the checklist).
 const CMFAS_EXAMS = [
-  { moduleId: "m9", label: "M9 — Life Insurance" },
-  { moduleId: "m9a", label: "M9A — Life Insurance (Advanced)" },
-  { moduleId: "res5", label: "RES5 — Rules & Regulations" },
-  { moduleId: "hi", label: "HI — Health Insurance" },
+  { moduleId: "m9", label: "M9: Life Insurance" },
+  { moduleId: "m9a", label: "M9A: Life Insurance (Advanced)" },
+  { moduleId: "res5", label: "RES5: Rules & Regulations" },
+  { moduleId: "hi", label: "HI: Health Insurance" },
 ] as const;
 
 type StepKind = "training" | "assignment" | "cmfas" | "mastery";
 
-type Step = {
+export type Step = {
   key: string;
   kind: StepKind;
   title: string;
@@ -262,7 +262,58 @@ function StepRow({ step, index, isCurrent, isLast }: {
   );
 }
 
-export default function RecommendedOrder() {
+/**
+ * The one card on top of Pre-RNF (F129): the four papers and the single next step,
+ * so a papers-taker sees the exam plan before any list.
+ */
+export function PreRnfTopCard({ steps }: { steps: Step[] }) {
+  const exams = steps.filter((s) => s.kind === "cmfas");
+  const currentIdx = steps.findIndex((s) => !s.done);
+  const next = currentIdx === -1 ? undefined : steps[currentIdx];
+  return (
+    <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-primary/5 to-transparent p-4 sm:p-5">
+      <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">Your exams</p>
+      <ul className="mt-2 flex flex-wrap gap-2">
+        {exams.map((e) => (
+          <li key={e.key}>
+            <Link
+              to={e.to}
+              className={cn(
+                "inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-semibold",
+                e.done ? "border-green-500/40 bg-green-500/10 text-green-700 dark:text-green-400" : "bg-background/80",
+              )}
+            >
+              {e.done && <CheckCircle2 className="h-3.5 w-3.5" aria-hidden />}
+              {e.done && <span className="sr-only">Passed, </span>}
+              {e.title.split(":")[0]}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {steps.length > 0 && (
+        <div className="mt-4 flex flex-col gap-3 border-t border-primary/15 pt-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="min-w-0">
+            <p className="text-xs text-muted-foreground tabular-nums">
+              {next ? `Next, step ${currentIdx + 1} of ${steps.length}` : `All ${steps.length} steps done`}
+            </p>
+            <p className="mt-0.5 font-medium leading-snug">{next ? next.title : "You have finished the whole path."}</p>
+          </div>
+          {next && (
+            <Button asChild className="shrink-0 gap-2">
+              <Link to={next.to}>
+                Continue
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** Every step of the recommended path, in order; empty until the assignments load. */
+export function useRecommendedSteps(): Step[] {
   const { user } = useSimplifiedAuth();
   const userId = user?.id;
 
@@ -275,7 +326,7 @@ export default function RecommendedOrder() {
   const pmWeeks = useMemo(() => getPMWeeks(), []);
   const cmfasPassed = useMemo(() => readCmfasPassed(userId), [userId]);
 
-  const steps = useMemo(() => {
+  return useMemo(() => {
     if (!assignments) return [];
     return buildSteps({
       weeks,
@@ -287,44 +338,17 @@ export default function RecommendedOrder() {
       cmfasPassed,
     });
   }, [weeks, assignments, pmWeeks, f60Progress, pmProgress, submitted, cmfasPassed]);
+}
 
-  const doneCount = steps.filter((s) => s.done).length;
-  const pct = steps.length > 0 ? Math.round((doneCount / steps.length) * 100) : 0;
+/** The path as a list. Its progress and next step live in PreRnfTopCard above the tabs. */
+export default function RecommendedOrder({ steps }: { steps: Step[] }) {
   const currentIdx = steps.findIndex((s) => !s.done);
 
   return (
     <div className="space-y-3">
-      <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-primary/5 to-transparent p-4 sm:p-5">
-        <div className="flex items-center justify-between gap-4">
-          <div className="min-w-0">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
-              Recommended order
-            </p>
-            <h2 className="mt-1 font-serif text-lg font-bold leading-tight sm:text-2xl">
-              The optimal path, not one stream at a time.
-            </h2>
-            <p className="mt-1 text-xs text-muted-foreground sm:text-sm">
-              Week training, assignments and CMFAS papers are woven together so you keep a healthy
-              mix going. Product Mastery comes last, once your field foundation and licence are set.
-            </p>
-          </div>
-          <div className="shrink-0 rounded-full border bg-background/80 px-4 py-2 text-center backdrop-blur">
-            <div className="text-2xl font-sans font-bold tabular-nums">{pct}%</div>
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
-              On track
-            </div>
-          </div>
-        </div>
-        <Progress value={pct} className="mt-3 h-2" />
-        {steps.length > 0 && (
-          <p className="mt-2 text-xs text-muted-foreground">
-            {currentIdx === -1
-              ? `All ${steps.length} steps done — you've finished the whole path.`
-              : `Step ${currentIdx + 1} of ${steps.length} is next.`}
-          </p>
-        )}
-      </div>
-
+      <p className="text-xs text-muted-foreground sm:text-sm">
+        Week training, assignments and CMFAS papers woven together, with Product Mastery last.
+      </p>
       {steps.length === 0 ? (
         <div className="rounded-xl border border-dashed bg-muted/20 p-8 text-center text-sm text-muted-foreground">
           Building your recommended path…
