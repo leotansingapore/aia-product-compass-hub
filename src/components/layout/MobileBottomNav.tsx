@@ -15,6 +15,7 @@ import {
   Trophy,
   TrendingUp,
   Pencil,
+  NotebookPen,
   Archive,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -113,6 +114,13 @@ const ADMIN_LINKS: QuickLink[] = [
     icon: ShieldCheck,
     color: "text-red-500",
     bg: "bg-red-50 dark:bg-red-950/30",
+  },
+  {
+    name: "Edit learning content",
+    href: "/learning-track/admin/first-60-days?tab=urls",
+    icon: NotebookPen,
+    color: "text-sky-500",
+    bg: "bg-sky-50 dark:bg-sky-950/30",
   },
   {
     name: "Track Admin",

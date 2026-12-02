@@ -16,6 +16,7 @@ import {
   MessageCircle,
   MoreHorizontal,
   Pencil,
+  NotebookPen,
   Trash2,
   AlertTriangle,
   Loader2,
@@ -175,6 +176,7 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
     { title: "Roleplay Training", url: "/roleplay", icon: MessageCircle, dataAttr: undefined, sectionId: "roleplay" },
     ...(isAdminUser ? [
       { title: "Team Progress", url: "/team-progress", icon: Users, dataAttr: undefined, sectionId: "admin-panel" },
+      { title: "Edit learning content", url: "/learning-track/admin/first-60-days?tab=urls", icon: NotebookPen, dataAttr: undefined, sectionId: "admin-panel" },
       { title: "Admin Panel", url: "/admin", icon: Shield, dataAttr: undefined, sectionId: "admin-panel" },
     ] : []),
   ], [isAdminUser]);

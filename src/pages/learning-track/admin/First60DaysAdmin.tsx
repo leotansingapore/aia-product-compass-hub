@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { Loader2, Save } from "lucide-react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
@@ -26,6 +27,18 @@ export default function First60DaysAdmin() {
   const metaQuery = useAllFirst60DaysDayMeta();
   const qc = useQueryClient();
   const isMobile = useIsMobile();
+  // Each tab has its own link (?tab=urls), so the admin nav can open Day URLs directly.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const tab = searchParams.get("tab") ?? "progress";
+  const setTab = (value: string) =>
+    setSearchParams(
+      (prev) => {
+        const next = new URLSearchParams(prev);
+        next.set("tab", value);
+        return next;
+      },
+      { replace: true },
+    );
 
   const byDay = useMemo(() => {
     const m: Record<number, DayMeta> = {};
@@ -95,7 +108,7 @@ export default function First60DaysAdmin() {
 
   return (
     <div className="space-y-3" data-testid="first-60-days-admin">
-      <Tabs defaultValue="progress">
+      <Tabs value={tab} onValueChange={setTab}>
         <TabsList>
           <TabsTrigger value="progress">Learner progress</TabsTrigger>
           <TabsTrigger value="urls">Day URLs</TabsTrigger>
