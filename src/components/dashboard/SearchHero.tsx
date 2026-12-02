@@ -106,7 +106,7 @@ export function SearchHero({ onSearch, variant = "default" }: SearchHeroProps) {
             onKeyDown={handleKeyDown}
             onFocus={() => setShowSuggestions(query.length >= 2)}
             placeholder="Search products, modules, scripts..."
-            className={variant === "compact" ? "pl-10 h-10 text-base bg-white/90 text-foreground" : "pl-10 h-12 text-base bg-white text-foreground"}
+            className={variant === "compact" ? "pl-10 h-10 text-base bg-card text-foreground" : "pl-10 h-12 text-base bg-card text-foreground"}
             autoComplete="off"
           />
 
@@ -162,7 +162,7 @@ export function SearchHero({ onSearch, variant = "default" }: SearchHeroProps) {
           type="submit"
           variant="outline"
           size={variant === "compact" ? "default" : "lg"}
-          className={variant === "compact" ? "h-10 bg-white text-primary hover:bg-white hover:text-primary hover:shadow-md border-white" : "h-12 bg-white text-primary hover:bg-white hover:text-primary hover:shadow-md border-white"}
+          className={variant === "compact" ? "h-10 bg-card text-primary hover:bg-card hover:text-primary hover:shadow-md" : "h-12 bg-card text-primary hover:bg-card hover:text-primary hover:shadow-md"}
         >
           Search
         </Button>
