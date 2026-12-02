@@ -1,10 +1,12 @@
 import { describe, expect, it } from "vitest";
 import {
   atRiskReason,
+  collectReflections,
   currentTrack,
   isStaffOrTestAccount,
   lastActiveLabel,
   quizAverage,
+  reflectionTexts,
   summarizeWeek,
 } from "./adminInsights";
 
@@ -80,5 +82,27 @@ describe("summarizeWeek", () => {
       ["Cal", 8],
       ["Ben", 20],
     ]);
+  });
+});
+
+describe("reflectionTexts", () => {
+  it("keeps written answers and drops blanks and odd shapes", () => {
+    expect(reflectionTexts({ q1: "I learned a lot", q2: "  ", q3: 4 })).toEqual(["I learned a lot"]);
+    expect(reflectionTexts(null)).toEqual([]);
+    expect(reflectionTexts(["a"])).toEqual([]);
+  });
+});
+
+describe("collectReflections", () => {
+  it("merges tracks newest first and skips drafts and blank answers", () => {
+    const out = collectReflections({
+      "First 14 Days": [{ day_number: 2, reflection_answers: { q: "Early" }, at: "2026-11-01T00:00:00Z" }],
+      "First 60 Days": [
+        { day_number: 5, reflection_answers: { q: "Later" }, at: "2026-11-20T00:00:00Z" },
+        { day_number: 6, reflection_answers: { q: "Draft" }, at: null },
+        { day_number: 7, reflection_answers: { q: " " }, at: "2026-11-21T00:00:00Z" },
+      ],
+    });
+    expect(out.map((r) => `${r.track} ${r.day} ${r.texts[0]}`)).toEqual(["First 60 Days 5 Later", "First 14 Days 2 Early"]);
   });
 });

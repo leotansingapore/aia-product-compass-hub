@@ -10,6 +10,8 @@ import {
   Brain,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { supabase } from "@/integrations/supabase/client";
+import { collectReflections, lastActiveLabel, quizAverage } from "@/lib/adminInsights";
 import { Progress } from "@/components/ui/progress";
 import {
   useLearnerCompletedItems,
@@ -302,6 +304,99 @@ function VideoModules({
  * checklists, per-module Core Products video completion and the question-bank
  * aggregate. Built on get_learner_completed_items (admin-or-self RPC).
  */
+/** Product quiz results and written reflections, so the learner view covers days, quizzes, reflections and last active. */
+function useQuizzesAndReflections(userId: string) {
+  return useQuery({
+    queryKey: ["learner-quizzes-reflections", userId],
+    staleTime: 60_000,
+    queryFn: async () => {
+      // shortcut: one learner's rows stay well under the 1,000-row response cap; page with fetchAllRows if that changes.
+      const reflections = (table: string, at: string) =>
+        (supabase.from(table as never) as any)
+          .select(`day_number, reflection_answers, at:${at}`)
+          .eq("user_id", userId)
+          .not("reflection_answers", "is", null);
+      const [quizzes, f14, f60, n60] = await Promise.all([
+        supabase
+          .from("quiz_attempts")
+          .select("score, total_questions, completed_at")
+          .eq("user_id", userId)
+          .order("completed_at", { ascending: false }),
+        reflections("first_14_days_progress", "reflection_saved_at"),
+        reflections("first_60_days_progress", "reflection_submitted_at"),
+        reflections("next_60_days_progress", "reflection_submitted_at"),
+      ]);
+      for (const r of [quizzes, f14, f60, n60]) if (r.error) throw r.error;
+      return {
+        quizzes: quizzes.data ?? [],
+        reflections: collectReflections({
+          "First 14 Days": f14.data ?? [],
+          "First 60 Days": f60.data ?? [],
+          "Next 60 Days": n60.data ?? [],
+        }),
+      };
+    },
+  });
+}
+
+function QuizzesAndReflections({ userId }: { userId: string }) {
+  const { data, isLoading, isFetching, error, refetch } = useQuizzesAndReflections(userId);
+  if (error) {
+    return (
+      <PageLoadError
+        inline
+        title="Couldn't load quizzes and reflections. Check your connection and try again."
+        retrying={isFetching}
+        onRetry={() => void refetch()}
+      />
+    );
+  }
+  if (isLoading || !data) {
+    return (
+      <div className="flex items-center gap-2 text-xs text-muted-foreground">
+        <Loader2 className="h-3.5 w-3.5 animate-spin" /> Loading quizzes and reflections…
+      </div>
+    );
+  }
+  const avg = quizAverage(data.quizzes);
+  return (
+    <>
+      <div>
+        <div className="text-xs font-semibold text-foreground">Product quizzes</div>
+        <p className="mt-1 text-xs text-muted-foreground">
+          {data.quizzes.length === 0
+            ? "No product quizzes taken yet."
+            : `${data.quizzes.length} ${data.quizzes.length === 1 ? "attempt" : "attempts"}, average ${avg ?? 0}%, last taken ${lastActiveLabel(data.quizzes[0].completed_at)}.`}
+        </p>
+      </div>
+      <div>
+        <div className="text-xs font-semibold text-foreground">Reflections ({data.reflections.length})</div>
+        {data.reflections.length === 0 ? (
+          <p className="mt-1 text-xs text-muted-foreground">No reflections written yet.</p>
+        ) : (
+          <ul className="mt-1.5 max-h-72 space-y-2 overflow-y-auto pr-1">
+            {data.reflections.map((r) => (
+              <li key={`${r.track}-${r.day}`} className="rounded border bg-background/60 px-2 py-1.5 text-xs">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-2 text-muted-foreground">
+                  <span className="font-medium text-foreground">
+                    {r.track}, Day {r.day}
+                  </span>
+                  <span>{lastActiveLabel(r.at)}</span>
+                </div>
+                {r.texts.map((t, i) => (
+                  <p key={i} className="mt-1 whitespace-pre-line break-words">
+                    {t}
+                  </p>
+                ))}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </>
+  );
+}
+
 export function TeamMemberDetail({
   userId,
   qbCorrect,
@@ -394,6 +489,8 @@ export function TeamMemberDetail({
             <VideoModules catalog={catalog} completed={videosCompleted} />
           </div>
         </div>
+
+        <QuizzesAndReflections userId={userId} />
 
         <div className="flex items-center gap-2 rounded border bg-background/60 px-2 py-1.5 text-xs text-muted-foreground">
           <Brain className="h-3.5 w-3.5 shrink-0" />

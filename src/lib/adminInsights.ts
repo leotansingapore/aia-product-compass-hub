@@ -81,3 +81,24 @@ export function summarizeWeek(
     quiet: withDays.filter((l) => Number.isFinite(l.days) && l.days > 7).sort((a, b) => a.days - b.days),
   };
 }
+
+/** The written answers in a saved reflection, skipping blanks; reflections are stored as { questionId: answer }. */
+export function reflectionTexts(raw: unknown): string[] {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return [];
+  return Object.values(raw as Record<string, unknown>).filter(
+    (v): v is string => typeof v === "string" && v.trim().length > 0,
+  );
+}
+
+export type LearnerReflection = { track: string; day: number; at: string; texts: string[] };
+type ReflectionRow = { day_number: number; reflection_answers: unknown; at: string | null };
+
+/** A learner's saved reflections across the day tracks, newest first; unsaved drafts and blank ones are left out. */
+export function collectReflections(byTrack: Record<string, ReflectionRow[]>): LearnerReflection[] {
+  return Object.entries(byTrack)
+    .flatMap(([track, rows]) =>
+      rows.map((r) => ({ track, day: r.day_number, at: r.at, texts: reflectionTexts(r.reflection_answers) })),
+    )
+    .filter((r): r is LearnerReflection => !!r.at && r.texts.length > 0)
+    .sort((a, b) => b.at.localeCompare(a.at));
+}
