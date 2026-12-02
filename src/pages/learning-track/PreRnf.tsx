@@ -4,6 +4,7 @@ import First60DaysAssignments from "@/pages/learning-track/First60DaysAssignment
 import StudentProgressChecklist from "@/components/learning-track/StudentProgressChecklist";
 import RecommendedOrder, { PreRnfTopCard, useRecommendedSteps } from "@/components/learning-track/RecommendedOrder";
 import { GlobalSearchTrigger } from "@/components/GlobalSearch";
+import { ContinueDrillingCard } from "@/components/dashboard/ContinueDrillingCard";
 
 export default function PreRnfTrack() {
   return <PreRnfLearnerView />;
@@ -23,6 +24,8 @@ function PreRnfLearnerView() {
       {!isDetailView && (
         <div className="max-w-4xl mx-auto px-3 sm:px-0 space-y-4">
           <PreRnfTopCard steps={steps} />
+          {/* Learners land here, not on Home, so the drilling shortcut lives here too. */}
+          <ContinueDrillingCard />
           <GlobalSearchTrigger variant="bar" />
           <Tabs defaultValue="recommended" className="space-y-4">
             <TabsList className="grid w-full grid-cols-2 sm:w-auto sm:inline-grid">
