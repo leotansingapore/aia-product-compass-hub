@@ -19,7 +19,7 @@ export function PracticeView() {
       </header>
 
       <Link
-        to="/cmfas-exams"
+        to="/cmfas-exams/study-tips"
         className={cn(
           'flex items-center justify-between gap-3 rounded-2xl border p-5 transition-colors',
           cmfasRoom.surface,

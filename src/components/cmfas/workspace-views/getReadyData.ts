@@ -16,3 +16,13 @@ export const GET_READY_VERIFICATION =
 export type ReadyStepId = (typeof GET_READY_STEPS)[number]['id'];
 
 export const READY_STEP_IDS: readonly ReadyStepId[] = GET_READY_STEPS.map((s) => s.id);
+
+/** The one progress line on the Get ready flow: "Step 3 of 5, slide 2 of 6" ("Step 1 of 5" for a one-slide step). */
+export function getReadyProgressLabel(slide: {
+  sectionId: ReadyStepId;
+  indexWithinSection: number;
+  totalInSection: number;
+}): string {
+  const step = `Step ${READY_STEP_IDS.indexOf(slide.sectionId) + 1} of ${READY_STEP_IDS.length}`;
+  return slide.totalInSection > 1 ? `${step}, slide ${slide.indexWithinSection} of ${slide.totalInSection}` : step;
+}

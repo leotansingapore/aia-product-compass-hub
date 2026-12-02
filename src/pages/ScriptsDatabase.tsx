@@ -46,7 +46,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
-import { BookOpen, CheckCircle2, ChevronDown, ChevronRight, Phone, MessageSquare, HelpCircle, Copy, Check, UserPlus, CalendarCheck, Lightbulb, Megaphone, Users, Plus, Pencil, Trash2, Loader2, Filter, X, Download, Image as ImageIcon, Search, Heart, Share2, Link2, History, RotateCcw, GripVertical, GitMerge } from "lucide-react";
+import { BookOpen, ChevronDown, ChevronRight, Phone, MessageSquare, HelpCircle, Copy, Check, UserPlus, CalendarCheck, Lightbulb, Megaphone, Users, Plus, Pencil, Trash2, Loader2, Filter, X, Download, Image as ImageIcon, Search, Heart, Share2, Link2, History, RotateCcw, GripVertical, GitMerge } from "lucide-react";
 import { useMergeScripts } from "@/hooks/useMergeScripts";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Button } from "@/components/ui/button";
@@ -4294,6 +4294,20 @@ export default function ScriptsDatabase() {
           </Button>
         </div>
 
+        {/* The full course banner sits below the list, many screens down; this line keeps the course one tap from the search box. */}
+        {!loading && !scriptsError && courseLessons.length > 0 && courseReadCount < courseLessons.length && !courseBannerDismissed && (
+          <p className="-mt-3 sm:-mt-5 mb-2 flex flex-wrap items-center gap-x-2 text-xs text-muted-foreground">
+            <BookOpen className="h-3.5 w-3.5 shrink-0" aria-hidden />
+            <span>Scripts course, {courseReadCount} of {courseLessons.length} read</span>
+            <button
+              onClick={() => navigate("/scripts/course")}
+              className="inline-flex min-h-[44px] items-center font-medium text-primary underline underline-offset-2"
+            >
+              {courseReadCount > 0 ? "Continue reading" : "Start"}
+            </button>
+          </p>
+        )}
+
         {/* Filters */}
         <div className="mb-4 sm:mb-6 space-y-2 sm:space-y-3">
           {/* Clear all button */}
@@ -4640,68 +4654,6 @@ export default function ScriptsDatabase() {
           </Card>
         )}
 
-        {/* Dismissed state: a one-line link, NOT nothing. This banner holds the
-            only links to /scripts/course in the app, so hiding it outright made
-            the course unreachable except by typing the URL. */}
-        {!loading && !scriptsError && courseLessons.length > 0 && courseBannerDismissed && (
-          <button
-            onClick={() => navigate("/scripts/course")}
-            className="mb-3 inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
-          >
-            <BookOpen className="h-3.5 w-3.5" />
-            <span className="underline underline-offset-2">Scripts Fundamentals course</span>
-            <span className="text-muted-foreground/70">
-              ({courseReadCount}/{courseLessons.length} read)
-            </span>
-          </button>
-        )}
-
-        {/* Scripts Fundamentals mini-course — recommended before using the scripts */}
-        {!loading && !scriptsError && courseLessons.length > 0 && !courseBannerDismissed && (
-          courseReadCount >= courseLessons.length ? (
-            <div className="flex items-center gap-2 rounded-lg border border-green-300/50 bg-green-50/50 dark:border-green-900 dark:bg-green-950/20 px-3 py-2 mb-3 text-xs text-muted-foreground">
-              <CheckCircle2 className="h-4 w-4 text-green-600 shrink-0" />
-              <span className="flex-1 min-w-0">Scripts Fundamentals course completed — nice work.</span>
-              <button onClick={() => navigate("/scripts/course")} className="underline hover:text-foreground shrink-0">
-                Revisit
-              </button>
-              <button
-                onClick={dismissCourseBanner}
-                aria-label="Hide the Scripts Fundamentals banner"
-                className="shrink-0 text-muted-foreground/70 hover:text-foreground"
-              >
-                <X className="h-3.5 w-3.5" />
-              </button>
-            </div>
-          ) : (
-            <div className="rounded-xl border border-primary/25 bg-gradient-to-r from-primary/10 to-primary/5 p-4 mb-3 flex flex-col sm:flex-row sm:items-center gap-3 relative">
-              <button
-                onClick={dismissCourseBanner}
-                aria-label="Hide the Scripts Fundamentals banner"
-                className="absolute top-2 right-2 text-muted-foreground/70 hover:text-foreground p-1"
-              >
-                <X className="h-3.5 w-3.5" />
-              </button>
-              <div className="flex items-start gap-3 flex-1 min-w-0">
-                <BookOpen className="h-5 w-5 text-primary shrink-0 mt-0.5" />
-                <div className="min-w-0 pr-5">
-                  <p className="text-sm font-semibold">
-                    {courseReadCount > 0
-                      ? `Continue the Scripts Fundamentals course — ${courseReadCount}/${courseLessons.length} lessons read`
-                      : "New to the scripts? Start with the Scripts Fundamentals course"}
-                  </p>
-                  <p className="text-xs text-muted-foreground mt-0.5">
-                    {courseLessons.length} short lessons on calling, texting, and warm outreach — recommended reading before you use the scripts below.
-                  </p>
-                </div>
-              </div>
-              <Button size="sm" className="shrink-0 w-full sm:w-auto" onClick={() => navigate("/scripts/course")}>
-                {courseReadCount > 0 ? "Continue reading" : "Start reading"} <ChevronRight className="h-3.5 w-3.5 ml-1" />
-              </Button>
-            </div>
-          )
-        )}
-
         {/* One-tap shortcuts, shown only on the unfiltered view.
             These used to sit inside a bordered card with a heading and a
             sentence explaining that the filters above exist. On a phone that
@@ -4954,6 +4906,46 @@ export default function ScriptsDatabase() {
               </div>
             )}
           </div>
+        )}
+
+        {/* Scripts Fundamentals course, below the list so search and the scripts come first.
+            The full banner is only for people who have not started it; everyone else gets a
+            one-line link. Keep that link: it is this page's only way into /scripts/course. */}
+        {!loading && !scriptsError && courseLessons.length > 0 && (
+          courseReadCount === 0 && !courseBannerDismissed ? (
+            <div className="rounded-xl border border-primary/25 bg-gradient-to-r from-primary/10 to-primary/5 p-4 mt-4 flex flex-col sm:flex-row sm:items-center gap-3 relative" data-testid="scripts-course-banner">
+              <button
+                onClick={dismissCourseBanner}
+                aria-label="Hide the Scripts Fundamentals banner"
+                className="absolute top-2 right-2 text-muted-foreground/70 hover:text-foreground p-1"
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
+              <div className="flex items-start gap-3 flex-1 min-w-0">
+                <BookOpen className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                <div className="min-w-0 pr-5">
+                  <p className="text-sm font-semibold">New to the scripts? Start with the Scripts Fundamentals course</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">
+                    {courseLessons.length} short lessons on calling, texting and warm outreach. Read them before you use the scripts.
+                  </p>
+                </div>
+              </div>
+              <Button size="sm" className="shrink-0 w-full sm:w-auto" onClick={() => navigate("/scripts/course")}>
+                Start reading <ChevronRight className="h-3.5 w-3.5 ml-1" />
+              </Button>
+            </div>
+          ) : (
+            <button
+              onClick={() => navigate("/scripts/course")}
+              className="mt-4 inline-flex min-h-[44px] items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
+            >
+              <BookOpen className="h-3.5 w-3.5" />
+              <span className="underline underline-offset-2">Scripts Fundamentals course</span>
+              <span className="text-muted-foreground/70">
+                ({courseReadCount}/{courseLessons.length} read)
+              </span>
+            </button>
+          )
         )}
 
         {/* Knowledge Base Management (admin only) */}

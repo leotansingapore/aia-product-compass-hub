@@ -15,6 +15,8 @@ vi.mock("@/hooks/useProducts", () => ({
   invalidateCategoriesCache: vi.fn(),
 }));
 vi.mock("@/hooks/usePermissions", () => ({ usePermissions: () => ({ isAdmin: () => false }) }));
+const tierState = { tier: "papers_taker" };
+vi.mock("@/hooks/useUserTier", () => ({ useUserTier: () => ({ tier: tierState.tier }) }));
 vi.mock("@/components/admin/AdminViewSwitcher", () => ({ useViewMode: () => ({ isViewingAsUser: false }) }));
 vi.mock("@/integrations/supabase/client", () => ({ supabase: {} }));
 vi.mock("@/components/layout/PageLayout", () => ({ PageLayout: ({ children }: { children: ReactNode }) => <div>{children}</div> }));
@@ -32,9 +34,9 @@ vi.stubGlobal("ResizeObserver", class { observe() {} disconnect() {} });
 
 import CMFASExams from "./CMFASExams";
 
-const renderPractice = () =>
+const renderPractice = (path = "/cmfas-exams/practice") =>
   render(
-    <MemoryRouter initialEntries={["/cmfas-exams/practice"]}>
+    <MemoryRouter initialEntries={[path]}>
       <Routes>
         <Route path="/cmfas-exams/:workspaceMode" element={<CMFASExams />} />
       </Routes>
@@ -61,5 +63,45 @@ describe("CMFAS locked tabs on reload or deep link", () => {
     checklist.done = new Set(["welcome", "create-student-account", "access-question-bank", "register-m9-exam", "first-practice"]);
     renderPractice();
     expect(screen.getByText("practice view")).toBeInTheDocument();
+  });
+
+  it("opens the question bank after step 3 while lecture videos stay locked", () => {
+    checklist.hasHydrated = true;
+    checklist.done = new Set(["welcome", "create-student-account", "access-question-bank"]);
+    renderPractice();
+    expect(screen.getByText("practice view")).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Question bank, locked" })).toBeNull();
+    // The drill tip only shows once the question bank is open.
+    expect(screen.getByText("Drill questions, not videos.")).toBeInTheDocument();
+  });
+
+  it("keeps lecture videos locked until all 5 steps are done", () => {
+    checklist.hasHydrated = true;
+    checklist.done = new Set(["welcome", "create-student-account", "access-question-bank"]);
+    renderPractice("/cmfas-exams/lecture-videos");
+    expect(screen.getByText(/You have done 3 of 5 steps/)).toBeInTheDocument();
+  });
+
+  it("hides the drill tip while the question bank is still locked", () => {
+    checklist.hasHydrated = true;
+    checklist.done = new Set(["welcome"]);
+    renderPractice();
+    expect(screen.queryByText("Drill questions, not videos.")).toBeNull();
+  });
+});
+
+describe("CMFAS exams for a licensed consultant", () => {
+  it("links Post-RNF users to their product question banks at the top", () => {
+    checklist.hasHydrated = true;
+    checklist.done = new Set();
+    tierState.tier = "post_rnf";
+    renderPractice("/cmfas-exams/today");
+    expect(screen.getByRole("link", { name: /Product question banks/ })).toHaveAttribute("href", "/library/question-banks");
+  });
+
+  it("does not show that link to someone still taking the papers", () => {
+    tierState.tier = "papers_taker";
+    renderPractice("/cmfas-exams/today");
+    expect(screen.queryByRole("link", { name: /Product question banks/ })).toBeNull();
   });
 });

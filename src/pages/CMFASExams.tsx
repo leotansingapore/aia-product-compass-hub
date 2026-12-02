@@ -45,6 +45,7 @@ import { CreateModuleForm } from "@/components/admin/CreateModuleForm";
 import { useChecklistProgress } from "@/hooks/useChecklistProgress";
 import { useCategories, invalidateCategoriesCache } from "@/hooks/useProducts";
 import { usePermissions } from "@/hooks/usePermissions";
+import { useUserTier } from "@/hooks/useUserTier";
 import { useViewMode } from "@/components/admin/AdminViewSwitcher";
 import { supabase } from "@/integrations/supabase/client";
 import { cn } from "@/lib/utils";
@@ -64,6 +65,7 @@ function isWorkspaceMode(value: string | null | undefined): value is WorkspaceMo
 export default function CMFASExams() {
   const navigate = useNavigate();
   const { isAdmin } = usePermissions();
+  const { tier } = useUserTier();
   const { isViewingAsUser } = useViewMode();
   const isAdminUser = isAdmin() && !isViewingAsUser;
 
@@ -87,6 +89,8 @@ export default function CMFASExams() {
     return { done, total: READY_STEP_IDS.length };
   }, [isItemCompleted]);
   const readyComplete = readyProgress.done >= readyProgress.total;
+  // Step 3 sets up CMFAS Prep, so the question bank opens there; lecture videos wait for all 5.
+  const questionBankOpen = readyComplete || isItemCompleted("access-question-bank");
 
   /** Bare `/cmfas-exams` lands on Setup (study desk) until onboarding is
    *  complete, then flips to Study tips — the daily-use surface. Mirrors the
@@ -160,8 +164,8 @@ export default function CMFASExams() {
 
   // Nav spec + locked-click handler ------------------------------------------
   const navGroups = useMemo(
-    () => buildNavSpec({ readyProgress, readyComplete }),
-    [readyProgress, readyComplete],
+    () => buildNavSpec({ readyProgress, readyComplete, questionBankOpen }),
+    [readyProgress, readyComplete, questionBankOpen],
   );
   // Legacy aliases (`/cmfas-exams/papers` -> `/cmfas-exams/lecture-videos`) and
   // unknown path segments. Aliases redirect to the canonical URL; unknown
@@ -221,8 +225,11 @@ export default function CMFASExams() {
   }
 
   const renderActiveView = () => {
-    // Question bank and videos stay locked until Get ready is done: say so in place.
-    if (!readyComplete && (activeMode === "practice" || activeMode === "lecture-videos")) {
+    // A locked tab says so in place, with a button back to Get ready.
+    if (
+      (activeMode === "practice" && !questionBankOpen) ||
+      (activeMode === "lecture-videos" && !readyComplete)
+    ) {
       // Before progress loads every step reads as not done: a finished learner would see "0 of 5".
       if (!checklistHydrated) return <SkeletonLoader type="card" />;
       return (
@@ -309,24 +316,43 @@ export default function CMFASExams() {
           >
             <div className="mx-auto w-full max-w-[min(100%,80rem)] px-4 sm:px-6 md:px-10">
               <div className="flex flex-col items-start gap-2 pt-3 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-                <p className={cn("max-w-[75ch] text-xs leading-relaxed sm:text-sm", cmfasRoom.textMuted)}>
-                  <span className={cn("font-semibold", cmfasRoom.text)}>Drill questions, not videos.</span>{" "}
-                  The fastest way to pass is to spam practice questions and read the explanation after each one — skip the lecture videos and reading the textbook cover to cover.
-                </p>
-                <a
-                  href="https://app.cmfas-exams-prep.com/login"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={cn(
-                    "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-md border px-3 text-xs font-semibold transition-colors",
-                    cmfasRoom.brassBorder,
-                    cmfasRoom.brassText,
-                    "bg-card hover:bg-primary/10",
+                {/* Telling a learner to drill questions while the question bank is still locked reads as a contradiction. */}
+                {questionBankOpen && (
+                  <p className={cn("max-w-[75ch] text-xs leading-relaxed sm:text-sm", cmfasRoom.textMuted)}>
+                    <span className={cn("font-semibold", cmfasRoom.text)}>Drill questions, not videos.</span>{" "}
+                    The fastest way to pass is to spam practice questions and read the explanation after each one. Skip the lecture videos and reading the textbook cover to cover.
+                  </p>
+                )}
+                <div className="flex shrink-0 flex-wrap gap-2">
+                  {/* Licensed consultants come here to drill the products they sell, not to start the exam path. */}
+                  {tier === "post_rnf" && (
+                    <Link
+                      to="/library/question-banks"
+                      className={cn(
+                        "inline-flex h-9 shrink-0 items-center rounded-md border px-3 text-xs font-semibold transition-colors",
+                        cmfasRoom.brassBorder,
+                        cmfasRoom.brassText,
+                        "bg-card hover:bg-primary/10",
+                      )}
+                    >
+                      Product question banks
+                    </Link>
                   )}
-                >
-                  Practise on CMFAS Prep
-                  <ExternalLink className="h-3.5 w-3.5" aria-hidden />
-                </a>
+                  <a
+                    href="https://app.cmfas-exams-prep.com/login"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={cn(
+                      "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-md border px-3 text-xs font-semibold transition-colors",
+                      cmfasRoom.brassBorder,
+                      cmfasRoom.brassText,
+                      "bg-card hover:bg-primary/10",
+                    )}
+                  >
+                    Practise on CMFAS Prep
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                  </a>
+                </div>
               </div>
               <div className="-ml-3 mt-2 flex items-center gap-3">
                 <CMFASWorkspaceTabs

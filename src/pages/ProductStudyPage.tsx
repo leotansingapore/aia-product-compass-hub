@@ -2,7 +2,7 @@ import { useState, useMemo, useEffect } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import { InfoTip } from '@/components/InfoTip';
 import { Label } from '@/components/ui/label';
 import { Progress } from '@/components/ui/progress';
@@ -10,17 +10,19 @@ import { PageLayout } from '@/components/layout/PageLayout';
 import { ProtectedPage } from '@/components/ProtectedPage';
 import { useQuestionBank } from '@/hooks/useQuestionBank';
 import { StudyQuiz, loadWeakQuestions } from '@/components/study/StudyQuiz';
-import { ArrowLeft, BookOpen, Brain, Target, Shield, MessageCircle, Shuffle, AlertTriangle, Loader2, Cloud, Trophy, Sparkles, Pencil } from 'lucide-react';
+import { ArrowLeft, BookOpen, Brain, Target, Shield, MessageCircle, Shuffle, AlertTriangle, Loader2, Cloud, Trophy, Sparkles, Pencil, ChevronDown } from 'lucide-react';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import { useAdmin } from '@/hooks/useAdmin';
 import { StudyResourcesSidebar } from '@/components/study/StudyResourcesSidebar';
+import { WeakTopics, weakTopicStats } from '@/components/study/WeakTopics';
 import type { QuizQuestion, QuestionCategory } from '@/types/questionBank';
 import { CATEGORY_LABELS } from '@/types/questionBank';
 import { useQuestionProgress, QUESTION_MASTERY_STREAK } from '@/hooks/useQuestionProgress';
 import type { StudyMode } from '@/components/study/StudyModePicker';
-type QuizSize = 25 | 50 | 100;
+type QuizSize = 10 | 25 | 50 | 100;
 
 function uniqueQuizPresets(poolLength: number): Array<{ preset: QuizSize; actual: number }> {
-  const presets: QuizSize[] = [25, 50, 100];
+  const presets: QuizSize[] = [10, 25, 50, 100];
   const seen = new Set<number>();
   const out: Array<{ preset: QuizSize; actual: number }> = [];
   for (const preset of presets) {
@@ -32,6 +34,12 @@ function uniqueQuizPresets(poolLength: number): Array<{ preset: QuizSize; actual
   return out;
 }
 type CategoryFilter = 'all' | QuestionCategory;
+
+const MODE_HINTS: Record<StudyMode, string> = {
+  fresh: 'Questions you have not seen yet',
+  review: 'Questions you have not mastered yet',
+  all: 'A mix from the whole bank',
+};
 
 function shuffleArray<T>(arr: T[]): T[] {
   const shuffled = [...arr];
@@ -102,6 +110,8 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
   const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>('all');
   const [activeQuestions, setActiveQuestions] = useState<QuizQuestion[] | null>(null);
   const [selectedMode, setSelectedMode] = useState<StudyMode | null>(null);
+  // The running round's category, kept apart from the pickers so a round or drill never changes the next default.
+  const [roundCategory, setRoundCategory] = useState<CategoryFilter>('all');
 
   const { data: studyBank = [], isLoading, error: bankError } = useQuestionBank({ productSlug, bankType: 'study' });
   const { progressByQuestion, recordAnswer } = useQuestionProgress(productSlug);
@@ -124,6 +134,8 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
     return { masteredInBank, progressPercent };
   }, [studyBank, progressByQuestion]);
 
+  const topicStats = useMemo(() => weakTopicStats(studyBank, progressByQuestion), [studyBank, progressByQuestion]);
+
   // Restore session from localStorage on mount (only once, when questions load)
   useEffect(() => {
     if (activeQuestions) return; // Already have active questions, don't restore
@@ -145,9 +157,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
 
     if (restored.length === saved.questionTexts.length) {
       // All saved questions still exist, restore them
-      setQuizSize(saved.quizSize);
-      setCategoryFilter(saved.categoryFilter);
-      setSelectedMode(saved.selectedMode);
+      setRoundCategory(saved.categoryFilter);
       setActiveQuestions(restored);
     }
   }, [productSlug, studyBank]);
@@ -161,24 +171,27 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
     return { freshPool: fresh, reviewPool: review, allPool: studyBank };
   }, [studyBank, progressByQuestion]);
 
+  // One-tap default: unseen questions first, then ones not yet mastered, then the whole bank.
+  const mode: StudyMode =
+    selectedMode ?? (freshPool.length > 0 ? 'fresh' : reviewPool.length > 0 ? 'review' : 'all');
+
   // Category counts based on selected mode pool (not full study bank)
   const categoryCounts = useMemo(() => {
     const modePool =
-      selectedMode === 'fresh' ? freshPool :
-      selectedMode === 'review' ? reviewPool :
+      mode === 'fresh' ? freshPool :
+      mode === 'review' ? reviewPool :
       allPool;
     const counts: Record<string, number> = {};
     for (const q of modePool) {
       counts[q.category] = (counts[q.category] || 0) + 1;
     }
     return counts;
-  }, [studyBank, selectedMode, freshPool, reviewPool, allPool]);
+  }, [mode, freshPool, reviewPool, allPool]);
 
   const sessionPreview = useMemo(() => {
-    if (!selectedMode) return null;
     const modePool =
-      selectedMode === 'fresh' ? freshPool :
-      selectedMode === 'review' ? reviewPool :
+      mode === 'fresh' ? freshPool :
+      mode === 'review' ? reviewPool :
       allPool;
     const filtered =
       categoryFilter === 'all' ? modePool : modePool.filter((q) => q.category === categoryFilter);
@@ -187,14 +200,12 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
       filtered,
       quizPresets: uniqueQuizPresets(filtered.length),
     };
-  }, [selectedMode, categoryFilter, freshPool, reviewPool, allPool]);
+  }, [mode, categoryFilter, freshPool, reviewPool, allPool]);
 
-  useEffect(() => {
-    if (!sessionPreview || sessionPreview.filtered.length === 0) return;
-    if (sessionPreview.quizPresets.length === 1) {
-      setQuizSize(sessionPreview.quizPresets[0].preset);
-    }
-  }, [sessionPreview]);
+  // A size the current mix cannot fill falls back to the 10-question default (always the first preset).
+  const roundSize: QuizSize =
+    quizSize && sessionPreview.quizPresets.some((p) => p.preset === quizSize) ? quizSize : 10;
+  const roundCount = Math.min(roundSize, sessionPreview.filtered.length);
 
   // Honour ?mode= query param from the QuestionBanks landing page deep-links.
   useEffect(() => {
@@ -231,9 +242,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
     const shuffled = [...shuffleArray(weak), ...shuffleArray(strong)];
     const selected = shuffled.slice(0, Math.min(size, shuffled.length));
     if (selected.length === 0) return; // Safety: no questions selected
-    setQuizSize(size);
-    setCategoryFilter(category);
-    setSelectedMode(mode);
+    setRoundCategory(category);
     setActiveQuestions(selected);
     // Save setup for session restore on refresh
     saveSetup(productSlug, {
@@ -246,9 +255,6 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
 
   const handleRestart = () => {
     setActiveQuestions(null);
-    setQuizSize(null);
-    // Keep selectedMode (and honour ?mode= via the effect) so "Back to Study Menu"
-    // does not leave the question-count dropdown stuck disabled.
     clearSetup(productSlug);
   };
 
@@ -283,7 +289,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
               <div className="flex-1 min-w-0">
                 <div className="mb-4 flex flex-wrap items-center gap-2">
                   <Badge variant="outline">{activeQuestions.length} Questions</Badge>
-                  <Badge variant="secondary">{categoryLabels[categoryFilter]}</Badge>
+                  <Badge variant="secondary">{categoryLabels[roundCategory]}</Badge>
                   <Badge variant="secondary" className="flex items-center gap-1">
                     <Shuffle className="h-3 w-3" /> Randomized
                   </Badge>
@@ -337,11 +343,116 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
               </div>
 
               <div className="mb-6">
-                <h1 className="text-2xl sm:text-3xl font-bold tracking-tight mb-2">{productTitle} — Study Bank</h1>
+                <h1 className="text-2xl sm:text-3xl font-bold tracking-tight mb-2">{productTitle} study bank</h1>
                 <p className="text-muted-foreground text-sm sm:text-base max-w-2xl leading-relaxed">
                   {studyBank.length} questions with instant feedback. Not scored.
                 </p>
               </div>
+
+              <Card className="shadow-sm border-border/80 mb-4">
+                <CardContent className="p-4 sm:p-5 space-y-3">
+                  <Button
+                    className="min-h-[44px] w-full sm:w-auto px-6"
+                    onClick={() => startQuiz(roundSize, categoryFilter, mode)}
+                    disabled={sessionPreview.filtered.length === 0}
+                  >
+                    Start {roundCount} question{roundCount === 1 ? '' : 's'}
+                  </Button>
+                  <p className="text-xs text-muted-foreground">
+                    {MODE_HINTS[mode]}
+                    {categoryFilter !== 'all' && `, ${categoryLabels[categoryFilter].toLowerCase()} only`}.
+                  </p>
+                  {sessionPreview.filtered.length === 0 && (
+                    <div className="rounded-md border border-amber-200/80 bg-amber-50/80 dark:border-amber-900 dark:bg-amber-950/30 px-3 py-2 flex gap-2 items-start text-xs text-amber-950 dark:text-amber-100">
+                      <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5" />
+                      <span>
+                        No questions for this mix. Open Options and pick <strong className="font-medium">All categories</strong> or another mode.
+                      </span>
+                    </div>
+                  )}
+                  <Collapsible>
+                    <CollapsibleTrigger asChild>
+                      <Button variant="ghost" size="sm" className="group -ml-2 min-h-[44px] text-muted-foreground">
+                        Options
+                        <ChevronDown className="ml-1 h-4 w-4 transition-transform group-data-[state=open]:rotate-180" aria-hidden />
+                      </Button>
+                    </CollapsibleTrigger>
+                    <CollapsibleContent className="pt-2">
+                      <div className="grid gap-3 sm:grid-cols-3">
+                        <div className="flex-1 min-w-0 space-y-1">
+                          <Label htmlFor="study-mode" className="text-xs text-muted-foreground">
+                            Mode
+                          </Label>
+                          <select
+                            id="study-mode"
+                            value={mode}
+                            onChange={(e) => setSelectedMode(e.target.value as StudyMode)}
+                            className="w-full rounded-md border border-input bg-background pl-3 pr-8 py-2 text-sm min-h-[44px] focus:outline-none focus:ring-2 focus:ring-ring"
+                          >
+                            <option value="fresh" disabled={freshPool.length === 0}>
+                              Unseen ({freshPool.length})
+                            </option>
+                            <option value="review" disabled={reviewPool.length === 0}>
+                              Not mastered yet ({reviewPool.length})
+                            </option>
+                            <option value="all">Whole bank ({allPool.length})</option>
+                          </select>
+                        </div>
+                        <div className="flex-1 min-w-0 space-y-1">
+                          <Label htmlFor="study-category" className="text-xs text-muted-foreground">
+                            Category
+                          </Label>
+                          <select
+                            id="study-category"
+                            value={categoryFilter}
+                            onChange={(e) => setCategoryFilter(e.target.value as CategoryFilter)}
+                            className="w-full rounded-md border border-input bg-background pl-3 pr-8 py-2 text-sm min-h-[44px] focus:outline-none focus:ring-2 focus:ring-ring"
+                          >
+                            {(['all', ...(Object.keys(CATEGORY_LABELS) as QuestionCategory[])] as CategoryFilter[]).map((cat) => {
+                              const count =
+                                cat === 'all'
+                                  ? sessionPreview.modePool.length
+                                  : (categoryCounts[cat] || 0);
+                              return (
+                                <option key={cat} value={cat}>
+                                  {categoryLabels[cat]} ({count})
+                                </option>
+                              );
+                            })}
+                          </select>
+                        </div>
+                        <div className="flex-1 min-w-0 space-y-1">
+                          <Label htmlFor="study-session-size" className="text-xs text-muted-foreground">
+                            This round
+                          </Label>
+                          <select
+                            id="study-session-size"
+                            value={roundSize}
+                            onChange={(e) => setQuizSize(Number(e.target.value) as QuizSize)}
+                            disabled={sessionPreview.filtered.length === 0}
+                            className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px] focus:outline-none focus:ring-2 focus:ring-ring disabled:opacity-60 disabled:cursor-not-allowed"
+                          >
+                            {sessionPreview.quizPresets.map(({ preset, actual }) => (
+                              <option key={preset} value={preset}>
+                                {actual === sessionPreview.filtered.length && actual > 0
+                                  ? `All ${actual} question${actual === 1 ? '' : 's'}`
+                                  : `${actual} questions`}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+                      </div>
+                    </CollapsibleContent>
+                  </Collapsible>
+                </CardContent>
+              </Card>
+
+              <WeakTopics
+                stats={topicStats}
+                onDrill={(category) =>
+                  startQuiz(10, category, reviewPool.some((q) => q.category === category) ? 'review' : 'all')
+                }
+              />
 
               {weakCount > 0 && (
                 <div className="rounded-lg border border-amber-200/80 bg-amber-50/90 dark:border-amber-900 dark:bg-amber-950/30 p-3 sm:p-4 mb-5 flex gap-3">
@@ -384,141 +495,10 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
                 <Progress value={studyBankMastery.progressPercent} className="h-2" />
               </div>
 
-              {freshPool && freshPool.length === 0 && !selectedMode && (
-                <div className="rounded-xl border border-emerald-200/80 bg-emerald-50/80 dark:border-emerald-900 dark:bg-emerald-950/25 p-4 mb-5 flex gap-3">
-                  <Sparkles className="h-5 w-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-                  <div className="text-sm text-emerald-950 dark:text-emerald-100">
-                    <p className="font-medium">You’ve seen every question at least once</p>
-                    <p className="text-xs opacity-90 mt-1 leading-relaxed">
-                      Use <strong className="font-medium">Review</strong> to focus on questions you haven’t mastered yet, or <strong className="font-medium">Redo all</strong> for a full mix.
-                    </p>
-                  </div>
-                </div>
-              )}
-
-              <Card className="shadow-sm border-border/80">
-                <CardHeader className="pb-3 px-4 pt-4 sm:px-5 sm:pt-5">
-                  <CardTitle className="text-base font-semibold">Start studying</CardTitle>
-                </CardHeader>
-                <CardContent className="px-4 pb-4 sm:px-5 sm:pb-5 space-y-3">
-                  <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:gap-3">
-                    <div className="flex-1 min-w-0 space-y-1">
-                      <Label htmlFor="study-mode" className="text-xs text-muted-foreground">
-                        Mode
-                      </Label>
-                      <select
-                        id="study-mode"
-                        value={selectedMode ?? ''}
-                        onChange={(e) => {
-                          const v = e.target.value;
-                          setSelectedMode(v === '' ? null : (v as StudyMode));
-                          if (v === '') setQuizSize(null);
-                        }}
-                        className="w-full rounded-md border border-input bg-background pl-3 pr-8 py-2 text-sm min-h-[44px] focus:outline-none focus:ring-2 focus:ring-ring"
-                      >
-                        <option value="">Select a learning mode</option>
-                        <option value="fresh" disabled={freshPool.length === 0}>
-                          Fresh — unseen ({freshPool.length})
-                        </option>
-                        <option value="review" disabled={reviewPool.length === 0}>
-                          Review — needs work ({reviewPool.length})
-                        </option>
-                        <option value="all">Redo all — full bank ({allPool.length})</option>
-                      </select>
-                    </div>
-                    <div className="flex-1 min-w-0 space-y-1">
-                      <Label htmlFor="study-category" className="text-xs text-muted-foreground">
-                        Category
-                      </Label>
-                      <select
-                        id="study-category"
-                        value={categoryFilter}
-                        onChange={(e) => setCategoryFilter(e.target.value as CategoryFilter)}
-                        className="w-full rounded-md border border-input bg-background pl-3 pr-8 py-2 text-sm min-h-[44px] focus:outline-none focus:ring-2 focus:ring-ring"
-                      >
-                        {(['all', ...(Object.keys(CATEGORY_LABELS) as QuestionCategory[])] as CategoryFilter[]).map((cat) => {
-                          const count =
-                            cat === 'all'
-                              ? sessionPreview
-                                ? sessionPreview.modePool.length
-                                : allPool.length
-                              : (categoryCounts[cat] || 0);
-                          return (
-                            <option key={cat} value={cat}>
-                              {categoryLabels[cat]} ({count})
-                            </option>
-                          );
-                        })}
-                      </select>
-                    </div>
-                    <div className="flex-1 min-w-0 space-y-1">
-                      <Label htmlFor="study-session-size" className="text-xs text-muted-foreground">
-                        This round
-                      </Label>
-                      <select
-                        id="study-session-size"
-                        value={quizSize ?? ''}
-                        onChange={(e) =>
-                          setQuizSize(e.target.value ? (Number(e.target.value) as QuizSize) : null)
-                        }
-                        disabled={
-                          !selectedMode ||
-                          !sessionPreview ||
-                          sessionPreview.filtered.length === 0
-                        }
-                        className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px] focus:outline-none focus:ring-2 focus:ring-ring disabled:opacity-60 disabled:cursor-not-allowed"
-                      >
-                        {!selectedMode || !sessionPreview || sessionPreview.filtered.length === 0 ? (
-                          <option value="">
-                            {!selectedMode ? 'No. of questions' : 'No questions for this mix'}
-                          </option>
-                        ) : (
-                          <>
-                            <option value="">No. of questions</option>
-                            {sessionPreview.quizPresets.map(({ preset, actual }) => (
-                              <option key={preset} value={preset}>
-                                {actual === sessionPreview.filtered.length
-                                  ? `All ${actual} question${actual === 1 ? '' : 's'}`
-                                  : `${actual} questions`}
-                              </option>
-                            ))}
-                          </>
-                        )}
-                      </select>
-                    </div>
-                    <Button
-                      className="min-h-[44px] w-full lg:w-auto lg:shrink-0 px-6"
-                      onClick={() => {
-                        if (selectedMode && quizSize) {
-                          startQuiz(quizSize, categoryFilter, selectedMode);
-                        }
-                      }}
-                      disabled={
-                        !selectedMode ||
-                        !quizSize ||
-                        !sessionPreview ||
-                        sessionPreview.filtered.length === 0
-                      }
-                    >
-                      Start
-                    </Button>
-                  </div>
-
-                  {selectedMode && sessionPreview && sessionPreview.filtered.length === 0 && (
-                    <div className="rounded-md border border-amber-200/80 bg-amber-50/80 dark:border-amber-900 dark:bg-amber-950/30 px-3 py-2 flex gap-2 items-start text-xs text-amber-950 dark:text-amber-100">
-                      <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5" />
-                      <span>
-                        No questions for this mode and category. Try <strong className="font-medium">All categories</strong> or another mode.
-                      </span>
-                    </div>
-                  )}
-                </CardContent>
-              </Card>
-
               <div className="mt-6 rounded-xl border border-primary/25 bg-gradient-to-br from-primary/5 to-transparent p-4 sm:p-5">
                 <p className="text-sm font-semibold">Ready for the real thing?</p>
                 <p className="text-xs text-muted-foreground mt-1.5 mb-4 max-w-lg leading-relaxed">
-                  When you’re comfortable with practice, the exam records your score on your profile—same product, more formal.
+                  When practice feels easy, take the exam. It records your score on your profile.
                 </p>
                 <Button variant="default" size="sm" className="gap-2" onClick={() => navigate(`/product/${productSlug}/exam`)}>
                   Go to exam

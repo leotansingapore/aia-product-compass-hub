@@ -22,7 +22,7 @@ export type SlideContentBlock =
   | { kind: 'list'; items: readonly string[] }
   | { kind: 'table'; headers: readonly string[]; rows: readonly (readonly string[])[] }
   /** Strong visual break between sub-parts of a slide. Used as the Continue-button scroll anchor. */
-  | { kind: 'partDivider'; partIndex: number; partTotal: number; title: string; eyebrow?: string }
+  | { kind: 'partDivider'; title: string }
   /** Inline screenshot / illustration. Renders as a responsive `<img>` inside a `<figure>`. */
   | { kind: 'image'; src: string; alt: string; caption?: string }
   /** Inline Loom video embed. `videoId` is the bit after `loom.com/share/` or `loom.com/embed/`. */
@@ -181,10 +181,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       // ───── Part 1 / 4 — Get access to the exam question bank ─────
       {
         kind: 'partDivider',
-        partIndex: 1,
-        partTotal: 4,
         title: 'Get access to the exam question bank',
-        eyebrow: 'Part 1 of 4',
       },
       {
         kind: 'intro',
@@ -213,10 +210,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       // ───── Part 2 / 4 — Exam study tips & resources ────────────────
       {
         kind: 'partDivider',
-        partIndex: 2,
-        partTotal: 4,
         title: 'Exam study tips & resources to save you time',
-        eyebrow: 'Part 2 of 4',
       },
       {
         kind: 'intro',
@@ -234,10 +228,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       // ───── Part 3 / 4 — Chatbot access ─────────────────────────────
       {
         kind: 'partDivider',
-        partIndex: 3,
-        partTotal: 4,
         title: 'Chatbot access — your 24/7 CMFAS tutor',
-        eyebrow: 'Part 3 of 4',
       },
       { kind: 'loom', videoId: '353d3c4931ad48669287fccdee69ab44', title: 'CMFAS chatbot walkthrough' },
       {
@@ -248,10 +239,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       // ───── Part 4 / 4 — Learn faster with flashcards ───────────────
       {
         kind: 'partDivider',
-        partIndex: 4,
-        partTotal: 4,
         title: 'Learn faster with flashcards',
-        eyebrow: 'Part 4 of 4',
       },
       { kind: 'loom', videoId: '737f7da7b8204d928e4373bae84f4a61', title: 'Flashcards walkthrough' },
       { kind: 'heading', text: 'Decks' },
