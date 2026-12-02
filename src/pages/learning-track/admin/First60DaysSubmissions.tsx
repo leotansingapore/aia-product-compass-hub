@@ -152,7 +152,7 @@ export default function First60DaysSubmissions() {
   return (
     <div className="space-y-3" data-testid="first-60-days-submissions">
       <Card>
-        <CardContent className="space-y-2 p-3 sm:p-3 md:p-3 sm:flex sm:flex-wrap sm:items-center sm:gap-3 sm:space-y-0">
+        <CardContent className="space-y-2 p-3 sm:flex sm:flex-wrap sm:items-center sm:gap-3 sm:space-y-0">
           <Input
             placeholder="Search by name or email…"
             value={userFilter}
@@ -192,7 +192,7 @@ export default function First60DaysSubmissions() {
 
       {rows.length === 0 ? (
         <Card>
-          <CardContent className="p-10 sm:p-10 md:p-10 text-center text-sm text-muted-foreground">
+          <CardContent className="p-10 text-center text-sm text-muted-foreground">
             No reflection submissions match your filters yet.
           </CardContent>
         </Card>

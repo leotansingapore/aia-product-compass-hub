@@ -148,7 +148,7 @@ function StatCard({
 }) {
   return (
     <Card>
-      <CardContent className="flex items-center gap-3 p-3.5 sm:p-3.5 md:p-3.5">
+      <CardContent className="flex items-center gap-3 p-3.5">
         <div
           className={cn(
             "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
@@ -424,7 +424,7 @@ export default function TeamProgress() {
 
           {visible.length === 0 ? (
             <Card>
-              <CardContent className="p-10 sm:p-10 md:p-10 text-center text-sm text-muted-foreground">
+              <CardContent className="p-10 text-center text-sm text-muted-foreground">
                 No consultants match this view.
               </CardContent>
             </Card>

@@ -130,7 +130,7 @@ function UserQuizMobileCard({ stat }: { stat: UserQuizStat }) {
     <Collapsible open={open} onOpenChange={hasTaken ? setOpen : undefined}>
       <CollapsibleTrigger asChild>
         <Card className={`${hasTaken ? 'cursor-pointer' : ''} active:scale-[0.99] transition-transform ${!hasTaken ? 'opacity-60' : ''}`}>
-          <CardContent className="p-4 sm:p-4 md:p-4">
+          <CardContent className="p-4">
             <div className="flex items-start justify-between gap-2">
               <div className="flex-1 min-w-0">
                 <div className="font-medium text-sm truncate">{name}</div>
@@ -450,7 +450,7 @@ export function QuizScoresPanel() {
       {/* Content area */}
       {filtered.length === 0 ? (
         <Card>
-          <CardContent className="p-12 sm:p-12 md:p-12 text-center text-muted-foreground">
+          <CardContent className="p-12 text-center text-muted-foreground">
             <Brain className="h-10 w-10 mx-auto mb-3 opacity-30" />
             <p className="font-medium">No users match your filter</p>
             <p className="text-sm mt-1">

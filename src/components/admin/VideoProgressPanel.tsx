@@ -69,7 +69,7 @@ function UserProgressMobileCard({ stat }: { stat: UserVideoStat }) {
     <Collapsible open={open} onOpenChange={setOpen}>
       <CollapsibleTrigger asChild>
         <Card className="cursor-pointer active:scale-[0.99] transition-transform">
-          <CardContent className="p-4 sm:p-4 md:p-4">
+          <CardContent className="p-4">
             <div className="flex items-start justify-between gap-2">
               <div className="flex-1 min-w-0">
                 <div className="font-medium text-sm truncate">{name}</div>
@@ -269,7 +269,7 @@ export function VideoProgressPanel() {
       {/* Summary Cards */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <Card>
-          <CardContent className="p-3 sm:p-4 md:p-4 flex items-center gap-3">
+          <CardContent className="p-3 sm:p-4 flex items-center gap-3">
             <div className="p-2 rounded-lg bg-primary/10 shrink-0">
               <Users className="h-4 w-4 sm:h-5 sm:w-5 text-primary" />
             </div>
@@ -280,7 +280,7 @@ export function VideoProgressPanel() {
           </CardContent>
         </Card>
         <Card>
-          <CardContent className="p-3 sm:p-4 md:p-4 flex items-center gap-3">
+          <CardContent className="p-3 sm:p-4 flex items-center gap-3">
             <div className="p-2 rounded-lg bg-accent/50 shrink-0">
               <CheckCircle2 className="h-4 w-4 sm:h-5 sm:w-5 text-accent-foreground" />
             </div>
@@ -291,7 +291,7 @@ export function VideoProgressPanel() {
           </CardContent>
         </Card>
         <Card>
-          <CardContent className="p-3 sm:p-4 md:p-4 flex items-center gap-3">
+          <CardContent className="p-3 sm:p-4 flex items-center gap-3">
             <div className="p-2 rounded-lg bg-secondary shrink-0">
               <Clock className="h-4 w-4 sm:h-5 sm:w-5 text-secondary-foreground" />
             </div>
@@ -302,7 +302,7 @@ export function VideoProgressPanel() {
           </CardContent>
         </Card>
         <Card>
-          <CardContent className="p-3 sm:p-4 md:p-4 flex items-center gap-3">
+          <CardContent className="p-3 sm:p-4 flex items-center gap-3">
             <div className="p-2 rounded-lg bg-muted shrink-0">
               <TrendingUp className="h-4 w-4 sm:h-5 sm:w-5 text-muted-foreground" />
             </div>
@@ -333,7 +333,7 @@ export function VideoProgressPanel() {
       {/* Content area */}
       {filtered.length === 0 ? (
         <Card>
-          <CardContent className="p-12 sm:p-12 md:p-12 text-center text-muted-foreground">
+          <CardContent className="p-12 text-center text-muted-foreground">
             <Play className="h-10 w-10 mx-auto mb-3 opacity-30" />
             <p className="font-medium">No video activity yet</p>
             <p className="text-sm mt-1">Users will appear here once they start watching videos</p>

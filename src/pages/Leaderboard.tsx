@@ -220,7 +220,7 @@ function LeaderboardTable({
   if (filtered.length === 0) {
     return (
       <Card>
-        <CardContent className="flex flex-col items-center gap-2 p-10 sm:p-10 md:p-10 text-center text-sm text-muted-foreground">
+        <CardContent className="flex flex-col items-center gap-2 p-10 text-center text-sm text-muted-foreground">
           <Trophy className="h-6 w-6" />
           <div>No one on this leaderboard yet. Complete a day, quiz, or assignment to get on the board.</div>
         </CardContent>
@@ -555,7 +555,7 @@ export default function Leaderboard() {
     })()
   ) : (
     <Card>
-      <CardContent className="p-10 sm:p-10 md:p-10 text-center text-sm text-muted-foreground">
+      <CardContent className="p-10 text-center text-sm text-muted-foreground">
         The leaderboard opens once your tier is assigned.
       </CardContent>
     </Card>

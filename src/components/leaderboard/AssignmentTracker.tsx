@@ -249,7 +249,7 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
 
       {filteredUsers.length === 0 ? (
         <Card>
-          <CardContent className="p-10 sm:p-10 md:p-10 text-center text-sm text-muted-foreground">
+          <CardContent className="p-10 text-center text-sm text-muted-foreground">
             {totalLearners === 0
               ? "No assignment submissions yet."
               : "No learner matches that search."}

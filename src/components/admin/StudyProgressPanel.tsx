@@ -262,7 +262,7 @@ function UserMobileCard({ stat }: { stat: UserStudyStat }) {
     <Collapsible open={open} onOpenChange={setOpen}>
       <CollapsibleTrigger asChild>
         <Card className={cn('cursor-pointer active:scale-[0.99] transition-transform', !stat.has_studied && 'opacity-60')}>
-          <CardContent className="p-3 sm:p-3 md:p-3">
+          <CardContent className="p-3">
             <div className="flex items-start gap-2 mb-2">
               <StatusDot status={status} />
               <div className="flex-1 min-w-0">
@@ -607,7 +607,7 @@ export function StudyProgressPanel() {
       {/* User list */}
       {filtered.length === 0 ? (
         <Card>
-          <CardContent className="p-12 sm:p-12 md:p-12 text-center text-muted-foreground">
+          <CardContent className="p-12 text-center text-muted-foreground">
             <BookOpen className="h-10 w-10 mx-auto mb-3 opacity-30" />
             <p className="font-medium">No users match your filter</p>
             <p className="text-sm mt-1">
