@@ -105,7 +105,7 @@ export function SearchHero({ onSearch, variant = "default" }: SearchHeroProps) {
             onChange={(e) => handleInputChange(e.target.value)}
             onKeyDown={handleKeyDown}
             onFocus={() => setShowSuggestions(query.length >= 2)}
-            placeholder="Search products, modules, scripts..."
+            placeholder="Search products and scripts"
             className={variant === "compact" ? "pl-10 h-10 text-base bg-card text-foreground" : "pl-10 h-12 text-base bg-card text-foreground"}
             autoComplete="off"
           />
