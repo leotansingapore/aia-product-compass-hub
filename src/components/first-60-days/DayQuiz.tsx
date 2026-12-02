@@ -1,3 +1,4 @@
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { CheckCircle2, XCircle, RotateCcw, ArrowRight, Sparkles, Trophy, Target, NotebookPen } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -121,6 +122,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
     recordedRef.current = true;
     recordQuiz(dayNumber, correctCount, correctCount === total);
   }, [finished, correctCount, total, dayNumber, recordQuiz]);
+  useHideAssistantWhile(total > 0 && !finished);
 
   if (total === 0) {
     // Day has no quiz. Two sub-cases:

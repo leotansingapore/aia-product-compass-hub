@@ -1,3 +1,4 @@
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 import { useState } from "react";
 import { Brain, ChevronLeft, ChevronRight, RotateCcw, CheckCircle2 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -42,6 +43,7 @@ export function InlineQuiz({ title, description, quizConfig, onComplete }: Inlin
     () => Array(totalQuestions).fill(false)
   );
   const [submitted, setSubmitted] = useState(false);
+  useHideAssistantWhile(!submitted);
 
   const currentQuestion = questions[currentIndex];
   const allAnswered = answeredQuestions.every(Boolean);

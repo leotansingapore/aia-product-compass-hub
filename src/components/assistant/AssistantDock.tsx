@@ -25,6 +25,7 @@ import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useMyName } from "@/hooks/useMyName";
 import { parseDoors, stripDoors } from "@/lib/feedbackDoors";
 import { DoorCards } from "@/components/feedback/DoorCards";
+import { isAssistantHiddenRoute, useAssistantHiddenByTask } from "./assistantVisibility";
 
 type ModeId = "ask" | "lessons" | "objections" | "product" | "roleplay";
 
@@ -297,8 +298,11 @@ export function AssistantDock() {
     return allProducts?.find((p) => p.id === selectedProductId)?.title ?? "";
   }, [allProducts, selectedProductId]);
 
-  // Signed-out visitors get the marketing page, not an assistant.
-  if (!user) return null;
+  const hiddenByTask = useAssistantHiddenByTask();
+
+  // Signed-out visitors get the marketing page, not an assistant. Returning null
+  // keeps this mounted, so a hidden dock keeps its draft and any answer streaming.
+  if (!user || hiddenByTask || isAssistantHiddenRoute(location.pathname)) return null;
   const userName = myName || null;
 
   const onCmfas = location.pathname.startsWith("/cmfas");
