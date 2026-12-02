@@ -141,7 +141,7 @@ export function SimulationQuiz({
   const [timeAnnouncement, setTimeAnnouncement] = useState('');
   const announcedThresholds = useRef<Set<number>>(new Set());
   const cardRef = useRef<HTMLDivElement>(null);
-  useScrollStepIntoView(cardRef, phase === 'results' ? 'results' : currentIdx);
+  useScrollStepIntoView(cardRef, phase === 'results' ? 'results' : currentIdx, !restored);
 
   const finish = useCallback(() => {
     setPhase((p) => (p === 'running' ? 'results' : p));

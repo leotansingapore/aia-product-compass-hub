@@ -27,6 +27,18 @@ describe("useScrollStepIntoView", () => {
     expect(scrollTo).toHaveBeenCalledWith(0, 200 - 64);
   });
 
+  it("keeps the position the browser restored on Back: no scroll on mount", () => {
+    (window as { scrollY: number }).scrollY = 600;
+    renderHook(() => useScrollStepIntoView(cardAt(-400), 0));
+    expect(scrollTo).not.toHaveBeenCalled();
+  });
+
+  it("scrolls on mount for a fresh start the learner just tapped", () => {
+    (window as { scrollY: number }).scrollY = 600;
+    renderHook(() => useScrollStepIntoView(cardAt(-400), 0, true));
+    expect(scrollTo).toHaveBeenCalledWith(0, 200 - 64);
+  });
+
   it("leaves the page alone when the card top is already on screen", () => {
     (window as { scrollY: number }).scrollY = 0;
     const ref = cardAt(300);
