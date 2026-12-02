@@ -57,12 +57,12 @@ export interface CMFASWorkspaceTabsProps {
   groups: CMFASWorkspaceNavItems;
   activeMode: WorkspaceMode;
   onModeChange: (mode: WorkspaceMode) => void;
-  onLockedClick?: (mode: WorkspaceMode) => void;
 }
 
 /** Underline tabs that sit on the workspace header's bottom border. Scrolls
- *  sideways on narrow screens and keeps the active tab in view. */
-export function CMFASWorkspaceTabs({ groups, activeMode, onModeChange, onLockedClick }: CMFASWorkspaceTabsProps) {
+ *  sideways on narrow screens and keeps the active tab in view. A locked tab
+ *  still opens: its section explains the lock. */
+export function CMFASWorkspaceTabs({ groups, activeMode, onModeChange }: CMFASWorkspaceTabsProps) {
   const navRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -89,17 +89,16 @@ export function CMFASWorkspaceTabs({ groups, activeMode, onModeChange, onLockedC
           <button
             key={item.id}
             type="button"
-            onClick={() => (item.locked ? onLockedClick?.(item.id) : onModeChange(item.id))}
+            onClick={() => onModeChange(item.id)}
             aria-current={isActive ? 'page' : undefined}
-            aria-disabled={item.locked || undefined}
-            title={item.locked ? 'Finish Get ready to unlock' : undefined}
+            aria-label={item.locked ? `${item.label}, locked` : undefined}
             className={cn(
               'flex h-11 shrink-0 items-center gap-2 whitespace-nowrap border-b-2 px-3 text-sm transition-colors',
               'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset',
               isActive
                 ? 'border-primary font-semibold text-primary'
                 : item.locked
-                  ? cn('cursor-not-allowed border-transparent', cmfasRoom.dimmedText)
+                  ? cn('border-transparent hover:border-border', cmfasRoom.dimmedText)
                   : cn('border-transparent font-medium hover:border-border hover:text-foreground', cmfasRoom.textMuted),
             )}
           >

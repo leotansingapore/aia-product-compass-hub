@@ -36,6 +36,7 @@ import { StudyDeskView } from "@/components/cmfas/workspace-views/StudyDeskView"
 import { READY_STEP_IDS } from "@/components/cmfas/workspace-views/getReadyData";
 import { PapersView } from "@/components/cmfas/workspace-views/PapersView";
 import { PracticeView } from "@/components/cmfas/workspace-views/PracticeView";
+import { LockedSectionView } from "@/components/cmfas/workspace-views/LockedSectionView";
 import { StudyTipsView } from "@/components/cmfas/workspace-views/StudyTipsView";
 import { SyllabusView } from "@/components/cmfas/workspace-views/SyllabusView";
 import { cmfasRoom } from "@/components/cmfas/cmfasTheme";
@@ -162,21 +163,6 @@ export default function CMFASExams() {
     () => buildNavSpec({ readyProgress, readyComplete }),
     [readyProgress, readyComplete],
   );
-  const handleLockedClick = useCallback(() => {
-    toast.info(
-      `Finish Get Ready first — ${readyProgress.done} of ${readyProgress.total} done.`,
-      { duration: 3000 },
-    );
-  }, [readyProgress.done, readyProgress.total]);
-
-  // If the URL tries to land on a locked mode (Practice — both questions and
-  // videos are gated until Get Ready is complete), bounce to Setup.
-  useEffect(() => {
-    if (!readyComplete && (activeMode === "lecture-videos" || activeMode === "practice")) {
-      setMode("today");
-    }
-  }, [readyComplete, activeMode, setMode]);
-
   // Legacy aliases (`/cmfas-exams/papers` -> `/cmfas-exams/lecture-videos`) and
   // unknown path segments. Aliases redirect to the canonical URL; unknown
   // segments silently rewrite to the study desk.
@@ -235,6 +221,16 @@ export default function CMFASExams() {
   }
 
   const renderActiveView = () => {
+    // Question bank and videos stay locked until Get ready is done: say so in place.
+    if (!readyComplete && (activeMode === "practice" || activeMode === "lecture-videos")) {
+      return (
+        <LockedSectionView
+          section={activeMode}
+          isStepDone={isItemCompleted}
+          onContinue={() => setMode("today")}
+        />
+      );
+    }
     switch (activeMode) {
       case "study-tips":
         return <StudyTipsView />;
@@ -335,7 +331,6 @@ export default function CMFASExams() {
                   groups={navGroups}
                   activeMode={activeMode}
                   onModeChange={setMode}
-                  onLockedClick={handleLockedClick}
                 />
                 {isAdminUser && categoryId && (
                   <DropdownMenu>
