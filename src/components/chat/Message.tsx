@@ -175,7 +175,7 @@ export const Message = memo(({ message, isMobile = false, onCopy }: MessageProps
 
               {/* Actions - Show on hover for desktop */}
               {role === 'assistant' && (
-                <div className="mt-3 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity">
+                <div className="mt-3 opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 group-focus-within:opacity-100 transition-opacity">
                   <Button
                     variant="ghost"
                     size="sm"

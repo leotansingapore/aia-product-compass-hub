@@ -261,7 +261,7 @@ function ResizableImageComponent({ node, updateAttributes, deleteNode, selected 
         {/* Resize handles */}
         <div
           className={cn(
-            'absolute top-0 left-0 w-2 h-full cursor-w-resize opacity-0 group-hover:opacity-100 transition-opacity',
+            'absolute top-0 left-0 w-2 h-full cursor-w-resize opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 transition-opacity',
             'flex items-center justify-center'
           )}
           onPointerDown={e => onResizeStart(e, 'left')}
@@ -270,7 +270,7 @@ function ResizableImageComponent({ node, updateAttributes, deleteNode, selected 
         </div>
         <div
           className={cn(
-            'absolute top-0 right-0 w-2 h-full cursor-e-resize opacity-0 group-hover:opacity-100 transition-opacity',
+            'absolute top-0 right-0 w-2 h-full cursor-e-resize opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 transition-opacity',
             'flex items-center justify-center'
           )}
           onPointerDown={e => onResizeStart(e, 'right')}
@@ -281,7 +281,7 @@ function ResizableImageComponent({ node, updateAttributes, deleteNode, selected 
         {/* Drag handle */}
         <div
           className={cn(
-            'absolute top-1 left-1 flex items-center justify-center w-6 h-6 rounded bg-black/50 backdrop-blur-sm cursor-grab active:cursor-grabbing opacity-0 group-hover:opacity-100 transition-opacity z-20'
+            'absolute top-1 left-1 flex items-center justify-center w-6 h-6 rounded bg-black/50 backdrop-blur-sm cursor-grab active:cursor-grabbing opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 transition-opacity z-20'
           )}
           title="Drag to reorder"
         >

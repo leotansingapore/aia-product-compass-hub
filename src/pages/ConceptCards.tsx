@@ -297,7 +297,7 @@ function FlashCard({
 
       {/* Admin actions (hover) */}
       {isAdmin && !quizMode && (
-        <div className="absolute top-2 right-2 z-20 flex gap-1 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity">
+        <div className="absolute top-2 right-2 z-20 flex gap-1 opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 group-focus-within:opacity-100 transition-opacity">
           <button
             type="button"
             onClick={e => { e.stopPropagation(); onEdit(card); }}

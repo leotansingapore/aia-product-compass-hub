@@ -59,7 +59,7 @@ export function ModuleResourcesSection({
               <Button
                 variant="ghost"
                 size="icon"
-                className="h-6 w-6 opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0"
+                className="h-6 w-6 opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 transition-opacity flex-shrink-0"
                 onClick={() => onDeleteLink(index)}
               >
                 <Trash2 className="h-3.5 w-3.5 text-destructive" />
@@ -86,7 +86,7 @@ export function ModuleResourcesSection({
               <Button
                 variant="ghost"
                 size="icon"
-                className="h-6 w-6 opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0"
+                className="h-6 w-6 opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 transition-opacity flex-shrink-0"
                 onClick={() => onDeleteAttachment(att.id)}
               >
                 <Trash2 className="h-3.5 w-3.5 text-destructive" />

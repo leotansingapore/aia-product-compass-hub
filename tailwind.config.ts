@@ -2,6 +2,8 @@ import type { Config } from "tailwindcss";
 
 export default {
 	darkMode: ["class"],
+	// hover: styles apply only on devices that really hover, so a tapped button does not stay highlighted on phones
+	future: { hoverOnlyWhenSupported: true },
 	content: [
 		"./pages/**/*.{ts,tsx}",
 		"./components/**/*.{ts,tsx}",
