@@ -121,8 +121,6 @@ export default function First60Days() {
         </span>
       </div>
 
-      <LeaderboardRankCard />
-
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {weekStats.map(({ week, weekDone, totalDays, allDone, inProgress, anyUnlocked, isLocked, entryDay }) => {
           const href = `/learning-track/first-60-days/day/${entryDay.dayNumber}`;
@@ -269,6 +267,9 @@ export default function First60Days() {
           );
         })}
       </div>
+
+      {/* Below the weeks so the lesson comes first (F121). */}
+      <LeaderboardRankCard />
     </div>
   );
 }
