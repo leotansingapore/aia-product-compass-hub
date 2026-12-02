@@ -29,6 +29,8 @@ describe("useMyName", () => {
   it("takes the name and initial from the profile, not the email", async () => {
     profile.row = { display_name: "Darren Ng", first_name: null, last_name: null };
     const { result } = renderHook(() => useMyName(), { wrapper });
+    // Blank while loading: no email local part flashes first.
+    expect(result.current).toEqual({ name: "", initial: "" });
     await waitFor(() => expect(result.current.name).toBe("Darren Ng"));
     expect(result.current.initial).toBe("D");
   });

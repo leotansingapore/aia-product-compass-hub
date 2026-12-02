@@ -73,7 +73,7 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
   const [paused, setPaused] = useState(false);
   const [progress, setProgress] = useState(0);
 
-  const userName = useMyName().name || "there";
+  const userName = useMyName().name;
 
   const slides: Slide[] = useMemo(
     () => [
@@ -82,10 +82,15 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
         eyebrow: "FINternship Learning Platform",
         title: (
           <>
-            Welcome,{" "}
-            <span className="bg-gradient-to-r from-fuchsia-400 via-pink-400 to-amber-300 bg-clip-text text-transparent">
-              {userName}
-            </span>
+            Welcome
+            {userName && (
+              <>
+                ,{" "}
+                <span className="bg-gradient-to-r from-fuchsia-400 via-pink-400 to-amber-300 bg-clip-text text-transparent">
+                  {userName}
+                </span>
+              </>
+            )}
           </>
         ),
         subtitle:

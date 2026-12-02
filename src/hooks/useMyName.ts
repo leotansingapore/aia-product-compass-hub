@@ -25,7 +25,7 @@ export function useMyProfile() {
 export function useMyName() {
   const { user } = useSimplifiedAuth();
   // Only the name columns: this runs on every signed-in page load.
-  const { data: profile } = useQuery({
+  const { data: profile, isPending } = useQuery({
     queryKey: [...myProfileKey(user?.id), "name"],
     enabled: !!user,
     staleTime: 5 * 60 * 1000,
@@ -39,6 +39,8 @@ export function useMyName() {
       return data ?? null;
     },
   });
-  const name = user ? getDisplayName({ email: user.email ?? "", profile }) : "";
+  // Blank until the profile answers, so the email never flashes before the real name.
+  if (!user || isPending) return { name: "", initial: "" };
+  const name = getDisplayName({ email: user.email ?? "", profile });
   return { name, initial: (name.charAt(0) || "U").toUpperCase() };
 }
