@@ -110,6 +110,8 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
   const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>('all');
   const [activeQuestions, setActiveQuestions] = useState<QuizQuestion[] | null>(null);
   const [selectedMode, setSelectedMode] = useState<StudyMode | null>(null);
+  // The running round's category, kept apart from the pickers so a round or drill never changes the next default.
+  const [roundCategory, setRoundCategory] = useState<CategoryFilter>('all');
 
   const { data: studyBank = [], isLoading, error: bankError } = useQuestionBank({ productSlug, bankType: 'study' });
   const { progressByQuestion, recordAnswer } = useQuestionProgress(productSlug);
@@ -155,9 +157,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
 
     if (restored.length === saved.questionTexts.length) {
       // All saved questions still exist, restore them
-      setQuizSize(saved.quizSize);
-      setCategoryFilter(saved.categoryFilter);
-      setSelectedMode(saved.selectedMode);
+      setRoundCategory(saved.categoryFilter);
       setActiveQuestions(restored);
     }
   }, [productSlug, studyBank]);
@@ -242,9 +242,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
     const shuffled = [...shuffleArray(weak), ...shuffleArray(strong)];
     const selected = shuffled.slice(0, Math.min(size, shuffled.length));
     if (selected.length === 0) return; // Safety: no questions selected
-    setQuizSize(size);
-    setCategoryFilter(category);
-    setSelectedMode(mode);
+    setRoundCategory(category);
     setActiveQuestions(selected);
     // Save setup for session restore on refresh
     saveSetup(productSlug, {
@@ -257,9 +255,6 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
 
   const handleRestart = () => {
     setActiveQuestions(null);
-    setQuizSize(null);
-    // Keep selectedMode (and honour ?mode= via the effect) so "Back to Study Menu"
-    // does not leave the question-count dropdown stuck disabled.
     clearSetup(productSlug);
   };
 
@@ -294,7 +289,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
               <div className="flex-1 min-w-0">
                 <div className="mb-4 flex flex-wrap items-center gap-2">
                   <Badge variant="outline">{activeQuestions.length} Questions</Badge>
-                  <Badge variant="secondary">{categoryLabels[categoryFilter]}</Badge>
+                  <Badge variant="secondary">{categoryLabels[roundCategory]}</Badge>
                   <Badge variant="secondary" className="flex items-center gap-1">
                     <Shuffle className="h-3 w-3" /> Randomized
                   </Badge>
