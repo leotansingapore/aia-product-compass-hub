@@ -558,7 +558,7 @@ export function CuratedObjectionsLibrary({
                   type="search"
                   value={query}
                   onChange={(e) => onQueryChange(e.target.value)}
-                  placeholder='What did they say? e.g. "not interested", "no money", "let me think"'
+                  placeholder='What did they say? e.g. "no money"'
                   aria-label="Search objections by what the prospect said"
                   className="pl-10 pr-10 h-11"
                 />

@@ -193,12 +193,12 @@ export function SyllabusView() {
                       cmfasRoom.brassBorder,
                     )}
                   >
-                    <span className={cn('font-serif text-lg font-bold', cmfasRoom.brassText)}>
+                    <span className={cn('font-serif font-bold', paper.code.length > 3 ? 'text-sm' : 'text-lg', cmfasRoom.brassText)}>
                       {paper.code}
                     </span>
                   </div>
                   <div className="min-w-0 flex-1">
-                    <h3 className={cn('truncate text-base font-semibold', cmfasRoom.text)}>{paper.name}</h3>
+                    <h3 className={cn('text-base font-semibold', cmfasRoom.text)}>{paper.name}</h3>
                     <div className={cn('mt-0.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px]', cmfasRoom.textFaint)}>
                       <span className="inline-flex items-center gap-1">
                         <BookOpen className="h-3 w-3" />
