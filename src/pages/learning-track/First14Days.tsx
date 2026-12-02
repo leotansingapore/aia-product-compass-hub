@@ -107,10 +107,10 @@ export default function First14Days() {
                     className={cn(
                       "px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white",
                       allDone
-                        ? "bg-gradient-to-r from-green-500 to-emerald-600"
+                        ? "bg-gradient-to-r from-green-700 to-emerald-700"
                         : inProgress
-                          ? "bg-gradient-to-r from-blue-500 to-blue-600"
-                          : "bg-gradient-to-r from-amber-500 to-amber-600",
+                          ? "bg-gradient-to-r from-blue-600 to-blue-700"
+                          : "bg-gradient-to-r from-amber-700 to-amber-800",
                     )}
                   >
                     {allDone ? "Completed" : inProgress ? "In Progress" : `Week ${week.weekNumber}`}

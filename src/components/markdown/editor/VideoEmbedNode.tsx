@@ -113,7 +113,7 @@ function VideoEmbedComponent({ node, deleteNode, selected }: any) {
           </button>
           <button
             onClick={deleteNode}
-            className="p-1.5 rounded-md bg-destructive/80 text-white hover:bg-destructive backdrop-blur-sm transition-colors"
+            className="p-1.5 rounded-md bg-destructive/80 text-destructive-foreground hover:bg-destructive backdrop-blur-sm transition-colors"
             title="Remove video"
           >
             <Trash2 className="h-3.5 w-3.5" />

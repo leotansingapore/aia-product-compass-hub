@@ -604,7 +604,7 @@ export default function AssignDrawingsPage() {
                                     // off the card.
                                     handleAssign({ name: "", url: u, createdAt: "" });
                                   }}
-                                  className="inline-flex items-center gap-1 rounded-md bg-destructive/90 hover:bg-destructive text-white text-[10px] font-medium px-1.5 py-0.5 shadow-sm disabled:opacity-50"
+                                  className="inline-flex items-center gap-1 rounded-md bg-destructive/90 hover:bg-destructive text-destructive-foreground text-[10px] font-medium px-1.5 py-0.5 shadow-sm disabled:opacity-50"
                                   title="Unbind this drawing from the card"
                                 >
                                   {isBusy ? (

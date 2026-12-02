@@ -115,7 +115,7 @@ export function SearchResults({
               variant="outline"
               size="sm"
               onClick={onClearSearch}
-              className="flex items-center gap-1 bg-primary text-white hover:bg-primary/90"
+              className="flex items-center gap-1 bg-primary text-primary-foreground hover:bg-primary/90"
             >
               <X className="h-4 w-4" />
               <span className="hidden sm:inline">Clear</span>

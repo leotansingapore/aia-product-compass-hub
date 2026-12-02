@@ -178,7 +178,7 @@ export function CaseReferencePhotos({ caseId }: { caseId: string }) {
                     next.add(p.url);
                     persist(next);
                   }}
-                  className="absolute top-1 right-1 z-20 inline-flex items-center gap-1 rounded-md bg-destructive/90 hover:bg-destructive text-white text-[10px] font-medium px-1.5 py-0.5 shadow-sm opacity-0 group-hover/refimg:opacity-100 transition-opacity"
+                  className="absolute top-1 right-1 z-20 inline-flex items-center gap-1 rounded-md bg-destructive/90 hover:bg-destructive text-destructive-foreground text-[10px] font-medium px-1.5 py-0.5 shadow-sm opacity-0 group-hover/refimg:opacity-100 transition-opacity"
                   title="Hide this photo from this case (you can unhide via Reset)"
                 >
                   <X className="h-3 w-3" />

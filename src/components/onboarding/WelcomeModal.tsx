@@ -161,7 +161,7 @@ export function WelcomeModal() {
                   <div className="flex items-center gap-2 mb-2">
                     <h3 className="text-lg font-semibold">{option.title}</h3>
                     {option.recommended && (
-                      <Badge className="bg-gradient-to-r from-primary to-primary/80 text-white">
+                      <Badge className="bg-gradient-to-r from-primary to-primary/80 text-primary-foreground">
                         Recommended
                       </Badge>
                     )}

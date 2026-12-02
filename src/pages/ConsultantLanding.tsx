@@ -121,18 +121,18 @@ const ConsultantLanding = () => {
         className="min-h-screen bg-gradient-subtle"
       >
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-primary text-white">
+      <section className="relative overflow-hidden bg-gradient-primary text-primary-foreground">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative container mx-auto px-1 sm:px-4 py-8 sm:py-16 md:py-20">
           <div className="max-w-4xl mx-auto text-center">
-            <Badge className="mb-6 bg-white/20 text-white border-white/30">
+            <Badge className="mb-6 bg-primary-foreground/15 text-primary-foreground border-primary-foreground/30">
               For Financial Consultants
             </Badge>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6 leading-tight">
               Accelerate Your Success with
               <span className="block text-accent-glow">FINternship Learning Platform</span>
             </h1>
-            <p className="text-lg sm:text-xl mb-6 sm:mb-8 text-white max-w-2xl mx-auto">
+            <p className="text-lg sm:text-xl mb-6 sm:mb-8 text-primary-foreground max-w-2xl mx-auto">
               Join hundreds of successful consultants who use our comprehensive platform to master financial products, 
               serve clients better, and accelerate their career growth.
             </p>
@@ -311,10 +311,10 @@ const ConsultantLanding = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 sm:py-16 md:py-20 bg-gradient-primary text-white">
+      <section className="py-12 sm:py-16 md:py-20 bg-gradient-primary text-primary-foreground">
         <div className="container mx-auto px-3 sm:px-4 text-center">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">Ready to Accelerate Your Success?</h2>
-          <p className="text-lg sm:text-xl mb-6 sm:mb-8 text-white max-w-2xl mx-auto">
+          <p className="text-lg sm:text-xl mb-6 sm:mb-8 text-primary-foreground max-w-2xl mx-auto">
             Join our platform today and start leveraging the tools that top consultants use to excel
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center max-w-md sm:max-w-none mx-auto">

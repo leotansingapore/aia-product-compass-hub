@@ -98,11 +98,8 @@
 
     /* Highlight swatches from the blog's cards and chips */
     --butter: 45 100% 77%;
-    --sky: 202 80% 92%;
-    --mint: 155 63% 92%;
-    --rose: 336 100% 95%;
 
-    --success: 142 72% 32%;
+    --success: 142 72% 30%;
     --success-foreground: 0 0% 100%;
 
     --warning: 38 92% 44%;
@@ -112,7 +109,7 @@
     --destructive-foreground: 0 0% 100%;
 
     --border: 232 22% 89%;
-    --input: 232 18% 80%;
+    --input: 232 18% 60%;
     --ring: 211 75% 33%;
 
     --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
@@ -165,10 +162,7 @@
     --accent: 232 32% 22%;
     --accent-foreground: 40 60% 96%;
 
-    --butter: 40 70% 45%;
-    --sky: 205 45% 22%;
-    --mint: 155 35% 20%;
-    --rose: 336 35% 24%;
+    --butter: 40 35% 18%;
 
     --success: 142 60% 50%;
     --success-foreground: 232 61% 12%;
@@ -176,8 +170,8 @@
     --warning: 40 95% 60%;
     --warning-foreground: 232 61% 12%;
 
-    --destructive: 0 70% 58%;
-    --destructive-foreground: 0 0% 100%;
+    --destructive: 0 84% 67%;
+    --destructive-foreground: 232 61% 12%;
 
     --border: 232 28% 22%;
     --input: 232 26% 28%;

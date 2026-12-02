@@ -53,9 +53,6 @@ export default {
     			foreground: 'hsl(var(--foreground))',
     			// The Money Bees blog's highlight swatches
     			butter: 'hsl(var(--butter))',
-    			sky: 'hsl(var(--sky))',
-    			mint: 'hsl(var(--mint))',
-    			rose: 'hsl(var(--rose))',
     			primary: {
     				DEFAULT: 'hsl(var(--primary))',
     				foreground: 'hsl(var(--primary-foreground))',
