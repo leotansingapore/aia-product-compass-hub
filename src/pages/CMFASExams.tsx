@@ -81,7 +81,7 @@ export default function CMFASExams() {
   const categoryId = cmfasCategory?.id;
 
   // Ready-checklist progress --------------------------------------------------
-  const { isItemCompleted } = useChecklistProgress();
+  const { isItemCompleted, hasHydrated: checklistHydrated } = useChecklistProgress();
   const readyProgress = useMemo(() => {
     const done = READY_STEP_IDS.filter((id) => isItemCompleted(id)).length;
     return { done, total: READY_STEP_IDS.length };
@@ -223,6 +223,8 @@ export default function CMFASExams() {
   const renderActiveView = () => {
     // Question bank and videos stay locked until Get ready is done: say so in place.
     if (!readyComplete && (activeMode === "practice" || activeMode === "lecture-videos")) {
+      // Before progress loads every step reads as not done: a finished learner would see "0 of 5".
+      if (!checklistHydrated) return <SkeletonLoader type="card" />;
       return (
         <LockedSectionView
           section={activeMode}
