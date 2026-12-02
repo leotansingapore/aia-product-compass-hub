@@ -68,7 +68,7 @@ export function LeaderboardVisibilityToggle({
       disabled={saving}
       aria-label={value ? "Hide from leaderboard" : "Show on leaderboard"}
       title={value ? "Hide from leaderboard" : "Show on leaderboard"}
-      className="h-7 w-7 p-0"
+      className="h-7 gap-1 px-2 text-micro"
     >
       {saving ? (
         <Loader2 className="h-3.5 w-3.5 animate-spin" />
@@ -79,6 +79,8 @@ export function LeaderboardVisibilityToggle({
           }
         />
       )}
+      {/* Icon alone read as "view learner"; the words say what a tap does. */}
+      {value ? "Hide from board" : "Show on board"}
     </Button>
   );
 }
