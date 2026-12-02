@@ -289,7 +289,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
                   className={cn(
                     "group flex cursor-pointer items-start gap-3 rounded-xl border p-3 sm:p-4 text-sm transition-all",
                     !locked && isChosen && "border-primary/60 bg-primary/5 shadow-sm",
-                    !locked && !isChosen && "border-border/70 hover:border-primary/40 hover:bg-muted/40",
+                    !locked && !isChosen && "border-border/70 [@media(hover:hover)]:hover:border-primary/40 [@media(hover:hover)]:hover:bg-muted/40",
                     showCorrect && "border-emerald-500/60 bg-emerald-500/10",
                     showWrongPick && "border-destructive/60 bg-destructive/10",
                     locked && !showCorrect && !showWrongPick && "border-border/50 opacity-60",
@@ -310,7 +310,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
                     className={cn(
                       "mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border font-serif text-xs font-bold transition-colors",
                       !locked && isChosen && "border-primary bg-primary text-primary-foreground",
-                      !locked && !isChosen && "border-border bg-background text-muted-foreground group-hover:border-primary/40",
+                      !locked && !isChosen && "border-border bg-background text-muted-foreground [@media(hover:hover)]:group-hover:border-primary/40",
                       showCorrect && "border-emerald-500 bg-emerald-500 text-white",
                       showWrongPick && "border-destructive bg-destructive text-destructive-foreground",
                       locked && !showCorrect && !showWrongPick && "border-border/60 bg-muted/60 text-muted-foreground",
