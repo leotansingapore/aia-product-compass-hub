@@ -2,7 +2,7 @@ import { useState, useMemo } from 'react';
 import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { InfoTip } from '@/components/InfoTip';
-import { atRiskReason, daysSince } from '@/lib/adminInsights';
+import { atRiskReason, isInactive } from '@/lib/adminInsights';
 import { StaffAccountsSwitch, useStaffFilter } from '@/components/admin/StaffAccountsSwitch';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
@@ -50,8 +50,8 @@ type UserStatus = 'active' | 'at-risk' | 'not-started';
 
 function getUserStatus(stat: UserStudyStat): UserStatus {
   if (!stat.has_studied) return 'not-started';
-  // Same whole-day count as atRiskReason, so the reason shown always matches the flag.
-  if (daysSince(stat.last_studied) > AT_RISK_INACTIVITY_DAYS || stat.mastery_pct < 50) return 'at-risk';
+  // Same rule as atRiskReason, so the reason shown always matches the flag.
+  if (isInactive(stat.last_studied, AT_RISK_INACTIVITY_DAYS) || stat.mastery_pct < 50) return 'at-risk';
   return 'active';
 }
 

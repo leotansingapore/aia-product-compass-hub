@@ -3,6 +3,7 @@ import {
   atRiskReason,
   collectReflections,
   currentTrack,
+  isInactive,
   isStaffOrTestAccount,
   lastActiveLabel,
   quizAverage,
@@ -36,7 +37,10 @@ describe("isStaffOrTestAccount", () => {
 describe("atRiskReason", () => {
   it("names the inactivity when the learner has gone quiet", () => {
     expect(atRiskReason(daysAgo(19), 80, 14, NOW)).toBe("No study for 19 days");
-    expect(atRiskReason(null, 0, 14, NOW)).toBe("No study yet");
+  });
+  it("falls back to mastery when a learner who studied has no last study date", () => {
+    expect(atRiskReason(null, 30, 14, NOW)).toBe("30% mastered");
+    expect(isInactive(null, 14, NOW)).toBe(false);
   });
   it("names the mastery when the learner is active but below half", () => {
     expect(atRiskReason(daysAgo(1), 22.4, 14, NOW)).toBe("22% mastered");

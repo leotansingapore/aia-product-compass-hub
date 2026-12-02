@@ -20,16 +20,20 @@ export function daysSince(iso: string | null | undefined, now = Date.now()): num
   return Number.isNaN(t) ? Number.POSITIVE_INFINITY : Math.floor((now - t) / DAY_MS);
 }
 
-/** Why a learner is At Risk: inactivity wins over low mastery, since it is the one an admin can chase today. */
+/** True when a learner who has studied has gone longer than `inactiveDays` without study; a missing date is not counted as inactivity. */
+export function isInactive(lastStudied: string | null, inactiveDays: number, now = Date.now()): boolean {
+  const idle = daysSince(lastStudied, now);
+  return Number.isFinite(idle) && idle > inactiveDays;
+}
+
+/** Why a learner who has studied is At Risk: inactivity wins over low mastery, since it is the one an admin can chase today. */
 export function atRiskReason(
   lastStudied: string | null,
   masteryPct: number,
   inactiveDays: number,
   now = Date.now(),
 ): string {
-  const idle = daysSince(lastStudied, now);
-  if (!Number.isFinite(idle)) return "No study yet";
-  if (idle > inactiveDays) return `No study for ${idle} days`;
+  if (isInactive(lastStudied, inactiveDays, now)) return `No study for ${daysSince(lastStudied, now)} days`;
   return `${Math.round(masteryPct)}% mastered`;
 }
 
