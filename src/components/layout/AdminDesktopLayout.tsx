@@ -37,7 +37,7 @@ function AdminDesktopLayoutImpl({
             </button>
           </header>
 
-          <main className="min-h-0 flex-1 page-transition">{children}</main>
+          <main className="min-h-0 flex-1 pb-24 page-transition">{children}</main>
         </SidebarInset>
       </div>
     </SidebarProvider>
