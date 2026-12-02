@@ -341,16 +341,6 @@ export default function First14DaysDay() {
       )}
       {!editing && <LessonEndSentinel key={dayNumber} onSeen={() => markRead(dayNumber)} />}
 
-      {showDone && (
-        <DayDoneSummary
-          dayNumber={dayNumber}
-          // get_learner_leaderboard gives 5 points for each First 14 day completed.
-          points={5}
-          nextDay={next?.dayNumber ?? null}
-          onOpenNext={() => next && navigate(`/learning-track/first-14-days/day/${next.dayNumber}`)}
-        />
-      )}
-
       {/* Day 14 ends the course: the next step is a call with Leo. */}
       {dayNumber === TOTAL_DAYS && (
         <Card className="border-primary/30 shadow-card">
@@ -393,7 +383,18 @@ export default function First14DaysDay() {
         ) : (
           <span />
         )}
-        {!completed ? (
+        {showDone ? (
+          // Takes the Mark complete button's place, so the learner sees it where they tapped.
+          <div className="w-full sm:w-auto sm:flex-1">
+            <DayDoneSummary
+              dayNumber={dayNumber}
+              // get_learner_leaderboard gives 5 points for each First 14 day completed.
+              points={5}
+              nextDay={next?.dayNumber ?? null}
+              onOpenNext={() => next && navigate(`/learning-track/first-14-days/day/${next.dayNumber}`)}
+            />
+          </div>
+        ) : !completed ? (
           <Button
             onClick={completeDay}
             disabled={saving}
@@ -404,7 +405,7 @@ export default function First14DaysDay() {
             <CheckCircle2 className="h-4 w-4" />
             {saving ? "Saving..." : `Mark Day ${dayNumber} complete`}
           </Button>
-        ) : next && !showDone ? (
+        ) : next ? (
           <Button
             onClick={() => navigate(`/learning-track/first-14-days/day/${next.dayNumber}`)}
             className="group gap-2 bg-gradient-primary text-primary-foreground shadow-elegant hover:opacity-95"
