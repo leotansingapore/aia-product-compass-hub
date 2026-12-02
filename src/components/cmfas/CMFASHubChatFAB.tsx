@@ -24,7 +24,7 @@ export function CMFASHubChatFAB({ className, moduleId }: CMFASHubChatFABProps) {
   const fab = (
     <div
       className={cn(
-        "pointer-events-none fixed z-[9985] flex flex-col items-end gap-2",
+        "pointer-events-none fixed z-40 flex flex-col items-end gap-2",
         // Mobile: above bottom nav; desktop: comfortable inset (AssistantDock stacks above this on /cmfas)
         "bottom-24 right-4 sm:bottom-8 sm:right-8",
         className

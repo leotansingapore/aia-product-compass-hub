@@ -153,7 +153,8 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
       <div className="min-h-screen w-full overflow-x-clip">
         <MobileHeader onAvatarClick={() => setProfileOpen(true)} />
 
-        <main className="flex-1 pb-20 page-transition">
+        {/* pb-40 clears the bottom nav plus the floating AI launcher above it, so the last row of every page can scroll out from under both. */}
+        <main className="flex-1 pb-40 page-transition">
           {children}
         </main>
         
