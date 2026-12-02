@@ -38,6 +38,8 @@ import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import type { Track } from "@/types/learning-track";
 import { useFirst60DaysProgress } from "@/hooks/first-60-days/useFirst60DaysProgress";
 import { TOTAL_DAYS as FIRST_60_DAYS_TOTAL } from "@/features/first-60-days/content";
+import { useFirst14DaysProgress } from "@/hooks/first-14-days/useFirst14DaysProgress";
+import { TOTAL_DAYS as FIRST_14_DAYS_TOTAL } from "@/features/first-14-days/summaries";
 import { loadAllAssignments } from "@/features/first-60-days/assignments";
 
 interface Profile {
@@ -90,17 +92,24 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
   // curriculum (60 days) rather than the legacy `learning_track_phases`
   // entries (which only hold 8 placeholder rows). We count First 60 Days
   // completion directly via `useFirst60DaysProgress` so the bar reflects
-  // real progress.
+  // real progress. Explorer likewise counts First 14 Days (what opens
+  // Papers-taker), not the 68 legacy `explorer` track rows.
   const tierTrack = TIER_TRACK[tier];
   const tierPhasesQuery = useLearningTrackPhases(tierTrack ?? "explorer", {
-    enabled: open && !!tierTrack && tier !== "papers_taker",
+    enabled: open && !!tierTrack && tier === "post_rnf",
     includeContent: false,
   });
   const { isCompleted } = useLearningTrackProgress(user?.id);
   const {
     completedCount: first60Completed,
   } = useFirst60DaysProgress();
+  const { completedCount: first14Completed } = useFirst14DaysProgress();
   const tierStats = useMemo(() => {
+    if (tier === "explorer") {
+      const done = first14Completed();
+      const total = FIRST_14_DAYS_TOTAL;
+      return { total, done, pct: Math.round((done / total) * 100) };
+    }
     if (tier === "papers_taker") {
       const done = first60Completed();
       const total = FIRST_60_DAYS_TOTAL;
@@ -113,7 +122,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
     const done = lessons.filter((i) => isCompleted(i.id)).length;
     const pct = total > 0 ? Math.round((done / total) * 100) : 0;
     return { total, done, pct };
-  }, [tier, first60Completed, tierPhasesQuery.data, isCompleted]);
+  }, [tier, first14Completed, first60Completed, tierPhasesQuery.data, isCompleted]);
   const nextTier = NEXT_TIER[tier];
   const tierMeta = TIER_META[tier];
 
@@ -357,7 +366,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
                     <div className="flex items-center justify-between text-[11px] text-muted-foreground">
                       <span>
                         {tierStats.done} / {tierStats.total}{" "}
-                        {tier === "papers_taker" ? "days" : "lessons"}
+                        {tier === "post_rnf" ? "lessons" : "days"}
                       </span>
                       <span className="tabular-nums">{tierStats.pct}%</span>
                     </div>
@@ -385,7 +394,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
                       />
                     ) : (
                       <p className="text-[11px] text-muted-foreground">
-                        Finish all lessons to unlock{" "}
+                        Finish all {tierStats.total} days to unlock{" "}
                         <span className="font-medium text-foreground">{nextTier.label}</span>.
                       </p>
                     )}
