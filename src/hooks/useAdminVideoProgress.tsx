@@ -1,5 +1,7 @@
 import { useState, useEffect } from 'react';
 import { supabase } from '@/integrations/supabase/client';
+import { fetchAllRows } from '@/lib/fetchAllRows';
+import type { Tables } from '@/integrations/supabase/types';
 
 export interface UserVideoStat {
   user_id: string;
@@ -43,13 +45,15 @@ export function useAdminVideoProgress() {
     setLoading(true);
     setError(null);
     try {
-      // Fetch all video progress rows
-      const { data: progressData, error: progressError } = await supabase
-        .from('video_progress')
-        .select('*')
-        .order('updated_at', { ascending: false });
-
-      if (progressError) throw progressError;
+      // Paged: the server returns at most 1000 rows per request
+      const progressData = await fetchAllRows<Tables<'video_progress'>>((from, to) =>
+        supabase
+          .from('video_progress')
+          .select('*')
+          .order('updated_at', { ascending: false })
+          .order('id')
+          .range(from, to),
+      );
 
       // Fetch all profiles for display names
       const { data: profilesData, error: profilesError } = await supabase

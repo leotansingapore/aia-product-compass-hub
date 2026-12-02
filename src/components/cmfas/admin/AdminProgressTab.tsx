@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
 import { supabase } from '@/integrations/supabase/client';
+import { fetchAllRows } from '@/lib/fetchAllRows';
 import { GET_READY_SLIDES } from '@/components/cmfas/workspace-views/getReadySlideContent';
 import { GET_READY_STEPS } from '@/components/cmfas/workspace-views/getReadyData';
 import { moduleIdToProductId } from '@/data/cmfasModuleData';
@@ -102,11 +103,16 @@ export function AdminProgressTab() {
               .from('user_checklist_progress')
               .select('user_id, item_id')
               .in('item_id', cmfasSectionIds),
-            supabase
-              .from('video_progress')
-              .select('user_id, product_id, completed')
-              .in('product_id', paperProductIds)
-              .eq('completed', true),
+            // Paged: the server returns at most 1000 rows per request
+            fetchAllRows((from, to) =>
+              supabase
+                .from('video_progress')
+                .select('user_id, product_id, completed')
+                .in('product_id', paperProductIds)
+                .eq('completed', true)
+                .order('id')
+                .range(from, to),
+            ).then((data) => ({ data, error: null })),
             supabase.from('products').select('id, training_videos').in('id', paperProductIds),
             supabase.from('user_admin_roles').select('user_id'),
           ]);

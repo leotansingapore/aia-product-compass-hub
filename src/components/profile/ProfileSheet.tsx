@@ -199,7 +199,8 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
       supabase.from('quiz_attempts').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
       supabase.from('roleplay_sessions').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
       supabase.from('quiz_attempts').select('score, total_questions').eq('user_id', user.id),
-      supabase.from('roleplay_feedback').select('overall_score, session_id').order('overall_score', { ascending: false }).limit(1),
+      // Filter by owner: admins can read everyone's feedback, and this card shows only your own best.
+      supabase.from('roleplay_feedback').select('overall_score, session_id, roleplay_sessions!inner(user_id)').eq('roleplay_sessions.user_id', user.id).order('overall_score', { ascending: false }).limit(1),
       supabase.from('learning_track_items').select('id', { count: 'exact', head: true }),
       supabase.from('learning_track_progress').select('id', { count: 'exact', head: true })
         .eq('user_id', user.id)

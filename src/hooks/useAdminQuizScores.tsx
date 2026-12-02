@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { fetchAllRows } from '@/lib/fetchAllRows';
+import type { Tables } from '@/integrations/supabase/types';
 import { PRODUCT_SLUGS, PRODUCT_LABELS } from '@/types/questionBank';
 
 export interface UserQuizStat {
@@ -53,12 +54,15 @@ export function useAdminQuizScores() {
     setLoading(true);
     setError(null);
     try {
-      const { data: attemptsData, error: attemptsError } = await supabase
-        .from('quiz_attempts')
-        .select('*')
-        .order('completed_at', { ascending: false });
-
-      if (attemptsError) throw attemptsError;
+      // Paged: the server returns at most 1000 rows per request
+      const attemptsData = await fetchAllRows<Tables<'quiz_attempts'>>((from, to) =>
+        supabase
+          .from('quiz_attempts')
+          .select('*')
+          .order('completed_at', { ascending: false })
+          .order('id')
+          .range(from, to),
+      );
 
       const { data: profilesData, error: profilesError } = await supabase
         .from('profiles')
