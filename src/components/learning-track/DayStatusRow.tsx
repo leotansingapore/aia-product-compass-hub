@@ -1,5 +1,4 @@
 import { CheckCircle2, ClipboardCheck, NotebookPen, type LucideIcon } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 
 // index.css makes every button 44px tall up to 768px, so the badge matches the chips over the same widths.
@@ -26,7 +25,6 @@ function StatusChip({ icon: Icon, label, done, onClick }: { icon: LucideIcon; la
 }
 
 type Props = {
-  completed: boolean;
   hasReflection: boolean;
   reflectionSubmitted: boolean;
   hasQuiz: boolean;
@@ -34,19 +32,11 @@ type Props = {
   onOpenTab: (tab: "reflection" | "quiz") => void;
 };
 
-/** The day's status badge plus a chip for each step the day has; a chip opens its tab. */
-export function DayStatusRow({ completed, hasReflection, reflectionSubmitted, hasQuiz, quizPassed, onOpenTab }: Props) {
+/** A chip for each step the day has; a chip opens its tab. The header carries no status pill (F120). */
+export function DayStatusRow({ hasReflection, reflectionSubmitted, hasQuiz, quizPassed, onOpenTab }: Props) {
+  if (!hasReflection && !hasQuiz) return null;
   return (
     <div className="flex flex-wrap items-center gap-2 pt-1">
-      {completed ? (
-        <Badge className={cn(ROW_ITEM, "border-emerald-500/40 bg-emerald-500/10 text-emerald-700 hover:bg-emerald-500/15 dark:text-emerald-300")}>
-          <CheckCircle2 className="mr-1 h-3 w-3" /> Day complete
-        </Badge>
-      ) : (
-        <Badge variant="outline" className={cn(ROW_ITEM, "bg-background/60")}>
-          In progress
-        </Badge>
-      )}
       {hasReflection && (
         <StatusChip icon={NotebookPen} label="Reflection" done={reflectionSubmitted} onClick={() => onOpenTab("reflection")} />
       )}

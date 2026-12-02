@@ -15,11 +15,13 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
-import { Badge } from "@/components/ui/badge";
+import { DayDoneSummary } from "@/components/learning-track/DayDoneSummary";
+import { LessonEndSentinel } from "@/components/learning-track/LessonEndSentinel";
+import { readMinutes } from "@/lib/readMinutes";
 import { cn } from "@/lib/utils";
 import { useScrollToHash } from "@/hooks/useScrollToHash";
 import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
-import { loadDay, loadWeekReadme, WEEK_META } from "@/features/first-14-days/content";
+import { loadDay, loadWeekReadme } from "@/features/first-14-days/content";
 import { convertImageEmbeds } from "@/features/first-60-days/parse";
 import { fileChangedSinceEdit, shownSource } from "@/features/first-14-days/edits";
 import { useDayEdits } from "@/hooks/first-14-days/useDayEdits";
@@ -99,9 +101,10 @@ export default function First14DaysDay() {
   const [day, setDay] = useState<Day | undefined>(undefined);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
+  // The day just marked complete on this visit, for the "Day N done" summary (F126).
+  const [justCompleted, setJustCompleted] = useState<number | null>(null);
   const {
     isDayComplete,
-    completedCount,
     isUnlocked,
     markRead,
     markDayComplete,
@@ -156,10 +159,6 @@ export default function First14DaysDay() {
   const unlocked = bypassGate || isUnlocked(dayNumber);
   useScrollToHash(Boolean(day) && unlocked);
 
-  useEffect(() => {
-    if (day && unlocked) markRead(dayNumber);
-  }, [day, dayNumber, unlocked, markRead]);
-
   // Warm the next day (lesson text and edit check) while this one is read, so
   // "Mark complete and continue" opens it from cache. First 60 does the same.
   useEffect(() => {
@@ -206,20 +205,17 @@ export default function First14DaysDay() {
     setSaving(true);
     try {
       await markDayComplete(dayNumber);
-      if (next) navigate(`/learning-track/first-14-days/day/${next.dayNumber}`);
+      setJustCompleted(dayNumber);
     } catch {
       // Already surfaced by the hook's onError toast.
     } finally {
       setSaving(false);
     }
   };
-  const weekMeta = WEEK_META[day.week];
   const lessonMarkdown = edits.length ? convertImageEmbeds(shownSource(edits, day.source)) : day.markdown;
   const appEdit = edits[0]?.markdown != null ? edits[0] : undefined;
 
-  // Course-wide, not per day: opening a day already counts as read, so a
-  // per-day ring sat at 50% before anyone had read a word.
-  const progressPct = Math.round((completedCount() / TOTAL_DAYS) * 100);
+  const showDone = justCompleted === dayNumber && completed;
 
   // Week wrap-up on Day 7 (end of Week 1) and Day 14 (end of Week 2).
   const isLastDayOfWeek = dayNumber === 7 || dayNumber === 14;
@@ -263,52 +259,13 @@ export default function First14DaysDay() {
           }}
         />
 
-        <div className="relative grid gap-5 p-5 sm:gap-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-center md:gap-10">
-          {/* Day numeral + progress ring */}
-          <div className="flex items-center gap-4 sm:gap-5">
-            {/* DAY sits above the numeral, never over it (same as First 60 Days). */}
-            <div className="relative sm:pt-4">
-              <span className="mb-1 inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/10 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary sm:absolute sm:left-0 sm:top-0 sm:mb-0 sm:px-2 sm:tracking-[0.2em]">
-                <Sparkles className="h-2.5 w-2.5" /> Day
-              </span>
-              <div className="font-sans text-[clamp(3.75rem,14vw,7rem)] font-bold leading-[0.9] tracking-tight tabular-nums text-primary">
-                {String(day.dayNumber).padStart(2, "0")}
-              </div>
-            </div>
-            <div className="flex flex-col items-center gap-1 sm:gap-1.5">
-              <div
-                className="relative grid h-12 w-12 place-items-center rounded-full sm:h-16 sm:w-16"
-                style={{
-                  background: `conic-gradient(hsl(var(--primary)) ${progressPct * 3.6}deg, hsl(var(--muted)) 0deg)`,
-                }}
-                aria-label={`${progressPct} percent of the course complete`}
-                role="img"
-              >
-                <div className="grid h-[40px] w-[40px] place-items-center rounded-full bg-card sm:h-[54px] sm:w-[54px]">
-                  <span className="font-sans text-sm font-semibold tabular-nums text-foreground sm:text-base">
-                    {progressPct}
-                    <span className="text-[9px] text-muted-foreground sm:text-[10px]">%</span>
-                  </span>
-                </div>
-              </div>
-              <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-muted-foreground sm:tracking-[0.18em]">
-                Course
-              </span>
-            </div>
-          </div>
-
-          {/* Metadata + title */}
+        {/* Title, day count and read time only (F120). */}
+        <div className="relative p-5 sm:p-8">
           <div className="space-y-2.5 sm:space-y-3">
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground sm:gap-x-3 sm:text-[11px] sm:tracking-[0.18em]">
-              <span className="text-primary">Week {day.week}</span>
+              <span className="text-primary">Day {day.dayNumber} of {TOTAL_DAYS}</span>
               <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>{weekMeta?.title ?? ""}</span>
-              <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>~{day.frontmatter.duration_minutes} min</span>
-              <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>
-                {day.dayNumber} / {TOTAL_DAYS}
-              </span>
+              <span>{readMinutes(lessonMarkdown)} min read</span>
             </div>
             <h1 className="font-serif text-[1.625rem] font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
               {day.title}
@@ -319,18 +276,6 @@ export default function First14DaysDay() {
                 {day.frontmatter.big_idea}
               </blockquote>
             )}
-
-            <div className="flex flex-wrap items-center gap-2 pt-1">
-              {completed ? (
-                <Badge className="border-emerald-500/40 bg-emerald-500/10 text-emerald-700 hover:bg-emerald-500/15 dark:text-emerald-300">
-                  <CheckCircle2 className="mr-1 h-3 w-3" /> Day complete
-                </Badge>
-              ) : (
-                <Badge variant="outline" className="bg-background/60">
-                  In progress
-                </Badge>
-              )}
-            </div>
 
             {isAdmin && !editing && (
               <div className="flex flex-wrap items-center gap-2 pt-1">
@@ -394,6 +339,17 @@ export default function First14DaysDay() {
           </CardContent>
         </Card>
       )}
+      {!editing && <LessonEndSentinel key={dayNumber} onSeen={() => markRead(dayNumber)} />}
+
+      {showDone && (
+        <DayDoneSummary
+          dayNumber={dayNumber}
+          // get_learner_leaderboard gives 5 points for each First 14 day completed.
+          points={5}
+          nextDay={next?.dayNumber ?? null}
+          onOpenNext={() => next && navigate(`/learning-track/first-14-days/day/${next.dayNumber}`)}
+        />
+      )}
 
       {/* Day 14 ends the course: the next step is a call with Leo. */}
       {dayNumber === TOTAL_DAYS && (
@@ -446,9 +402,9 @@ export default function First14DaysDay() {
             className={cn("group gap-2", next && "bg-gradient-primary text-primary-foreground shadow-elegant hover:opacity-95")}
           >
             <CheckCircle2 className="h-4 w-4" />
-            {saving ? "Saving..." : next ? "Mark complete and continue" : `Mark Day ${dayNumber} complete`}
+            {saving ? "Saving..." : `Mark Day ${dayNumber} complete`}
           </Button>
-        ) : next ? (
+        ) : next && !showDone ? (
           <Button
             onClick={() => navigate(`/learning-track/first-14-days/day/${next.dayNumber}`)}
             className="group gap-2 bg-gradient-primary text-primary-foreground shadow-elegant hover:opacity-95"

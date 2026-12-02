@@ -13,23 +13,22 @@ import {
   BookOpen,
   CheckCircle2,
   ClipboardCheck,
-  Sparkles,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
+import { LessonEndSentinel } from "@/components/learning-track/LessonEndSentinel";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Badge } from "@/components/ui/badge";
 import { useDayTabJump } from "@/hooks/useDayTabJump";
 import { cn } from "@/lib/utils";
 import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
 import { PageJumpIndex } from "@/components/navigation/PageJumpIndex";
 import { useScrollToHash } from "@/hooks/useScrollToHash";
-import { loadDay, prefetchDay, WEEK_META } from "@/features/product-mastery-track/content";
+import { loadDay, prefetchDay } from "@/features/product-mastery-track/content";
 import { DAY_SUMMARIES } from "@/features/product-mastery-track/summaries";
 import type { Day } from "@/features/product-mastery-track/types";
 import { useProductMasteryProgress } from "@/hooks/product-mastery-track/useProductMasteryProgress";
-import { dayProgressPct } from "@/components/learning-track/dayProgress";
+import { readMinutes } from "@/lib/readMinutes";
 import { useAdmin } from "@/hooks/useAdmin";
 
 const DayQuiz = lazy(() =>
@@ -152,10 +151,6 @@ export default function ProductMasteryDay() {
   const canAdvance = quizPassed || (noQuizDay && completed);
 
   useEffect(() => {
-    if (day) markRead(dayNumber);
-  }, [day, dayNumber, markRead]);
-
-  useEffect(() => {
     if (!day) return;
     const handle = window.setTimeout(() => prefetchDay(dayNumber + 1), 1200);
     return () => window.clearTimeout(handle);
@@ -184,7 +179,11 @@ export default function ProductMasteryDay() {
     return () => window.removeEventListener("scroll", onScroll);
   }, [day, activeTab, quizPassed]);
 
-  const goToQuiz = () => goToTab("quiz");
+  // Moving on to the quiz counts as having read the day, like reaching its end.
+  const goToQuiz = () => {
+    markRead(dayNumber);
+    goToTab("quiz");
+  };
 
   // Gate on BOTH the markdown chunk AND the progress query. If we render the
   // lock screen on a stale-empty progress map, the user sees a phantom "Day
@@ -219,9 +218,6 @@ export default function ProductMasteryDay() {
   const idx = DAY_SUMMARIES.findIndex((d) => d.dayNumber === dayNumber);
   const prev = idx > 0 ? DAY_SUMMARIES[idx - 1] : undefined;
   const next = idx >= 0 && idx < DAY_SUMMARIES.length - 1 ? DAY_SUMMARIES[idx + 1] : undefined;
-  const weekMeta = WEEK_META[day.week];
-
-  const progressPct = dayProgressPct({ completed, hasReflection: false, reflectionSubmitted: false, hasQuiz: !noQuizDay, quizPassed });
 
   return (
     <div className="mx-auto max-w-5xl space-y-5 px-3 sm:space-y-6 sm:px-0" data-testid="product-mastery-day">
@@ -247,63 +243,17 @@ export default function ProductMasteryDay() {
               "radial-gradient(ellipse at top right, hsl(var(--primary) / 0.18), transparent 55%), radial-gradient(ellipse at bottom left, hsl(var(--accent) / 0.18), transparent 55%)",
           }}
         />
-        <div className="relative grid gap-4 p-4 sm:gap-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-center md:gap-10">
-          <div className="flex items-center gap-4 sm:gap-5">
-            <div className="relative sm:pt-4">
-              <span className="mb-1.5 inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/10 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary sm:absolute sm:left-0 sm:top-0 sm:mb-0 sm:px-2.5 sm:tracking-[0.2em]">
-                <Sparkles className="h-2.5 w-2.5" /> Day
-              </span>
-              <div className="font-sans text-[clamp(2.75rem,11vw,7rem)] font-bold leading-[0.9] tracking-tight tabular-nums text-primary">
-                {String(day.dayNumber).padStart(2, "0")}
-              </div>
-            </div>
-            <div className="flex flex-col items-center gap-1 sm:gap-1.5">
-              <div
-                className="relative grid h-14 w-14 place-items-center rounded-full sm:h-16 sm:w-16"
-                style={{
-                  background: `conic-gradient(hsl(var(--primary)) ${progressPct * 3.6}deg, hsl(var(--muted)) 0deg)`,
-                }}
-                aria-label={`${progressPct} percent complete`}
-                role="img"
-              >
-                <div className="grid h-[48px] w-[48px] place-items-center rounded-full bg-card sm:h-[54px] sm:w-[54px]">
-                  <span className="font-sans text-sm font-semibold tabular-nums text-foreground sm:text-base">
-                    {progressPct}
-                    <span className="text-[9px] text-muted-foreground sm:text-[10px]">%</span>
-                  </span>
-                </div>
-              </div>
-              <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-muted-foreground sm:tracking-[0.18em]">
-                Done
-              </span>
-            </div>
-          </div>
-
+        {/* Title, day count and read time only (F120). */}
+        <div className="relative p-4 sm:p-8">
           <div className="space-y-2.5 sm:space-y-3">
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground sm:gap-x-3 sm:text-[11px] sm:tracking-[0.18em]">
-              <span className="text-primary">Week {day.week}</span>
+              <span className="text-primary">Day {day.dayNumber} of {DAY_SUMMARIES.length}</span>
               <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>{weekMeta?.title ?? "Product"}</span>
-              <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>~{day.frontmatter.duration_minutes} min</span>
-              <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>{day.dayNumber} / {DAY_SUMMARIES.length}</span>
+              <span>{readMinutes(day.markdown)} min read</span>
             </div>
             <h1 className="font-serif text-[1.4rem] font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
               {day.title}
             </h1>
-
-            <div className="flex flex-wrap items-center gap-2 pt-1">
-              {completed ? (
-                <Badge className="border-emerald-500/40 bg-emerald-500/10 text-emerald-700 hover:bg-emerald-500/15 dark:text-emerald-300">
-                  <CheckCircle2 className="mr-1 h-3 w-3" /> Day complete
-                </Badge>
-              ) : (
-                <Badge variant="outline" className="bg-background/60">
-                  In progress
-                </Badge>
-              )}
-            </div>
           </div>
         </div>
       </section>
@@ -355,6 +305,7 @@ export default function ProductMasteryDay() {
               )}
             </CardContent>
           </Card>
+          {dayRehypeReady && <LessonEndSentinel key={dayNumber} onSeen={() => markRead(dayNumber)} />}
         </TabsContent>
 
         <TabsContent value="quiz" className="mt-5">
