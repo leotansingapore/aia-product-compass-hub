@@ -59,7 +59,7 @@ export default function First14Days() {
       <LeaderboardRankCard />
 
       {/* Hero */}
-      <Card className="border-primary/20 bg-gradient-to-br from-primary/5 via-background to-background">
+      <Card className="border-butter bg-butter/40 dark:border-border dark:bg-card">
         <CardContent className="p-6 space-y-4">
           <div className="flex items-center gap-2">
             <Compass className="h-4 w-4 text-primary" />

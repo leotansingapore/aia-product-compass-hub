@@ -19,9 +19,10 @@ export default {
     	},
     	extend: {
     		fontFamily: {
-    			sans: ['Nunito', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
-    			// `font-serif` is the heading face; Leo wants headings in the body's Nunito (2026-10-18)
-    			serif: ['Nunito', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif']
+    			// The Money Bees blog type pair (Leo, 2026-12-02): Plus Jakarta Sans for text, Fredoka for headings
+    			sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+    			// `font-serif` is the heading face
+    			serif: ['Fredoka', '"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif']
     		},
     		fontSize: {
     			micro: ['0.875rem', { lineHeight: '1.5' }],
@@ -50,6 +51,11 @@ export default {
     			ring: 'hsl(var(--ring))',
     			background: 'hsl(var(--background))',
     			foreground: 'hsl(var(--foreground))',
+    			// The Money Bees blog's highlight swatches
+    			butter: 'hsl(var(--butter))',
+    			sky: 'hsl(var(--sky))',
+    			mint: 'hsl(var(--mint))',
+    			rose: 'hsl(var(--rose))',
     			primary: {
     				DEFAULT: 'hsl(var(--primary))',
     				foreground: 'hsl(var(--primary-foreground))',

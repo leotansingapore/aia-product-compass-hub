@@ -112,7 +112,7 @@ export function CheatSheetsList() {
                     <h2 className="text-lg font-semibold tracking-tight sm:text-xl">{meta.title}</h2>
                     <p className="text-xs text-muted-foreground sm:text-sm">{meta.tagline}</p>
                   </div>
-                  <Badge variant="secondary" className="font-mono text-xs">
+                  <Badge variant="secondary" className="text-xs tabular-nums">
                     {sheets.length} {sheets.length === 1 ? "card" : "cards"}
                   </Badge>
                 </div>

@@ -53,7 +53,7 @@ const SimplifiedAuth = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-white flex items-center justify-center">
+      <div className="min-h-screen bg-background flex items-center justify-center">
         <Helmet>
           <title>Sign In - FINternship Learning Platform</title>
           <meta name="description" content="Sign in to access your learning platform with comprehensive financial product training and resources." />
@@ -68,7 +68,7 @@ const SimplifiedAuth = () => {
   }
 
   return (
-    <div className="min-h-screen flex flex-col lg:flex-row bg-white">
+    <div className="min-h-screen flex flex-col lg:flex-row bg-background">
       <Helmet>
         <title>Sign In - FINternship Learning Platform</title>
         <meta name="description" content="Sign in to access your learning platform with comprehensive financial product training and resources." />
@@ -137,7 +137,7 @@ const SimplifiedAuth = () => {
       </div>
 
       {/* Right: form column */}
-      <div className="flex-1 lg:w-1/2 flex flex-col lg:min-h-screen bg-white">
+      <div className="flex-1 lg:w-1/2 flex flex-col lg:min-h-screen bg-background">
         <div className="flex-1 flex flex-col justify-center px-6 sm:px-10 xl:px-16 py-10 w-full max-w-md mx-auto lg:max-w-lg">
           <div className="mb-8 flex flex-col items-start gap-4">
             <img

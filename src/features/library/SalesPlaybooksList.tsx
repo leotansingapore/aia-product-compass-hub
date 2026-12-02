@@ -154,7 +154,7 @@ export function SalesPlaybooksList() {
                     s.badge && (
                       <Badge
                         variant="outline"
-                        className="text-[10px] font-mono shrink-0"
+                        className="text-[10px] font-semibold shrink-0"
                       >
                         {s.badge}
                       </Badge>

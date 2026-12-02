@@ -31,7 +31,7 @@ export function LearningTrackHeroCard() {
   };
 
   return (
-    <div className="rounded-2xl p-4 sm:p-6 md:p-8 shadow-lg bg-gradient-to-br from-primary/5 via-card to-accent/5 ring-1 ring-primary/10 min-w-0 overflow-hidden" data-testid="lt-hero-card">
+    <div className="rounded-2xl p-4 sm:p-6 md:p-8 shadow-card bg-butter/40 dark:bg-card ring-1 ring-butter dark:ring-border min-w-0 overflow-hidden" data-testid="lt-hero-card">
       <div className="mb-4 flex items-center justify-between gap-3 min-w-0">
         <h2 className="flex items-center gap-2 text-base sm:text-lg font-semibold font-serif min-w-0">
           <div className="p-2 rounded-xl bg-primary/10 shrink-0">
