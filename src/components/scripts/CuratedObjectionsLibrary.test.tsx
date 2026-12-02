@@ -10,7 +10,8 @@ const renderLibrary = (query: string) =>
     </MemoryRouter>,
   );
 
-describe("CuratedObjectionsLibrary search", () => {
+// The first render builds the whole library: ~0.5s alone, over 5s in a loaded full-suite run.
+describe("CuratedObjectionsLibrary search", { timeout: 20_000 }, () => {
   afterEach(() => vi.restoreAllMocks());
 
   it("counts only the objections the search matches on each chip, and dims empty chips in place", () => {
