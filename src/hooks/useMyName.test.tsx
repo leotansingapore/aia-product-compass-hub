@@ -27,7 +27,12 @@ beforeEach(() => {
 
 describe("useMyName", () => {
   it("takes the name and initial from the profile, not the email", async () => {
+    profile.row = { display_name: "darren ng", first_name: null, last_name: null };
+    const lower = renderHook(() => useMyName(), { wrapper });
+    await waitFor(() => expect(lower.result.current.name).toBe("darren ng"));
+
     profile.row = { display_name: "Darren Ng", first_name: null, last_name: null };
+    client = new QueryClient();
     const { result } = renderHook(() => useMyName(), { wrapper });
     // Blank while loading: no email local part flashes first.
     expect(result.current).toEqual({ name: "", initial: "" });
@@ -55,7 +60,7 @@ describe("useMyName", () => {
     profile.row = null;
     client = new QueryClient();
     const bare = renderHook(() => useMyName(), { wrapper });
-    await waitFor(() => expect(bare.result.current.name).toBe("qa-hub-new-2"));
+    await waitFor(() => expect(bare.result.current.name).toBe("Qa-hub-new-2"));
     expect(bare.result.current.initial).toBe("Q");
   });
 
@@ -68,7 +73,7 @@ describe("useMyName", () => {
     profile.row = { display_name: "", first_name: " ", last_name: null };
     client = new QueryClient();
     const empty = renderHook(() => useMyName(), { wrapper });
-    await waitFor(() => expect(empty.result.current.name).toBe("qa-hub-new-2"));
+    await waitFor(() => expect(empty.result.current.name).toBe("Qa-hub-new-2"));
     expect(empty.result.current.initial).toBe("Q");
   });
 });

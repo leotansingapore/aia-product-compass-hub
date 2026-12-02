@@ -41,6 +41,8 @@ export function useMyName() {
   });
   // Blank until the profile answers, so the email never flashes before the real name.
   if (!user || isPending) return { name: "", initial: "" };
-  const name = getDisplayName({ email: user.email ?? "", profile });
+  // A profile name is shown as typed; only the email fallback gets a capital first letter.
+  const local = user.email?.split("@")[0] ?? "";
+  const name = getDisplayName({ email: "", profile }) || local.charAt(0).toUpperCase() + local.slice(1);
   return { name, initial: (name.charAt(0) || "U").toUpperCase() };
 }
