@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import type { QuizQuestion } from "@/features/first-60-days/types";
 import { useFirst60DaysProgress, type DayProgress } from "@/hooks/first-60-days/useFirst60DaysProgress";
+import { useSessionStorage } from "@/hooks/useLocalStorage";
 
 /**
  * Inline-only markdown renderer for quiz questions, options, and explanations.
@@ -69,10 +70,16 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
   const previousAttempt = getDay(dayNumber);
 
   const total = questions.length;
-  const [currentIdx, setCurrentIdx] = useState(0);
+  // A half-done quiz picks up at the next unanswered question after the learner leaves the tab or page.
+  const [saved, setSaved] = useSessionStorage<{ idx: number; correct: number } | null>(
+    `day-quiz:${basePath}:${dayNumber}`,
+    null,
+  );
+  const resume = saved && saved.idx < total ? saved : null;
+  const [currentIdx, setCurrentIdx] = useState(resume?.idx ?? 0);
   const [selectedKeys, setSelectedKeys] = useState<string[]>([]);
   const [verdict, setVerdict] = useState<Verdict>("pending");
-  const [correctCount, setCorrectCount] = useState(0);
+  const [correctCount, setCorrectCount] = useState(resume?.correct ?? 0);
   const [finished, setFinished] = useState(false);
   const recordedRef = useRef(false);
 
@@ -153,6 +160,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
     setCorrectCount(0);
     setFinished(false);
     recordedRef.current = false;
+    setSaved(null);
   };
 
   const toggleKey = (key: string) => {
@@ -178,8 +186,10 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
   const onAdvance = () => {
     if (currentIdx + 1 >= total) {
       setFinished(true);
+      setSaved(null);
       return;
     }
+    setSaved({ idx: currentIdx + 1, correct: correctCount });
     setCurrentIdx((i) => i + 1);
     setSelectedKeys([]);
     setVerdict("pending");
