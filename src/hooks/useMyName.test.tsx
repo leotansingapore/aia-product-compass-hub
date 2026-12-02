@@ -56,4 +56,17 @@ describe("useMyName", () => {
     await waitFor(() => expect(bare.result.current.name).toBe("qa-hub-new-2"));
     expect(bare.result.current.initial).toBe("Q");
   });
+
+  it("skips a blank or spaces-only display name", async () => {
+    profile.row = { display_name: "   ", first_name: "Rachel", last_name: "Lim" };
+    const spaces = renderHook(() => useMyName(), { wrapper });
+    await waitFor(() => expect(spaces.result.current.name).toBe("Rachel Lim"));
+    expect(spaces.result.current.initial).toBe("R");
+
+    profile.row = { display_name: "", first_name: " ", last_name: null };
+    client = new QueryClient();
+    const empty = renderHook(() => useMyName(), { wrapper });
+    await waitFor(() => expect(empty.result.current.name).toBe("qa-hub-new-2"));
+    expect(empty.result.current.initial).toBe("Q");
+  });
 });

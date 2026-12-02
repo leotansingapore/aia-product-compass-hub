@@ -14,7 +14,7 @@ import { AVATAR_ALLOWED_MIME_TYPES, validateAvatarFile } from "@/lib/avatarUploa
 import { Upload, Save, X } from "lucide-react";
 
 const profileSchema = z.object({
-  display_name: z.string().min(1, "Display name is required"),
+  display_name: z.string().trim().min(1, "Display name is required"),
   first_name: z.string().optional(),
   last_name: z.string().optional(),
 });
