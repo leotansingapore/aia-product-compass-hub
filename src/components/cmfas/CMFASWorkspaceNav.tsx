@@ -33,19 +33,22 @@ export interface CMFASWorkspaceNavItems {
  * **Post-onboarding**: the daily-use tabs (Study tips, Question bank,
  * Lecture videos) move to the front and the setup tabs drop to the end.
  *
- * Question bank and Lecture videos stay locked until Get ready is complete.
+ * Question bank opens once Get ready step 3 (CMFAS Prep access) is done;
+ * Lecture videos stay locked until all of Get ready is complete.
  */
 export function buildNavSpec({
   readyProgress,
   readyComplete,
+  questionBankOpen,
 }: {
   readyProgress: { done: number; total: number };
   readyComplete: boolean;
+  questionBankOpen: boolean;
 }): CMFASWorkspaceNavItems {
   const today: NavItemSpec = { id: 'today', label: 'Get ready', icon: ListChecks, locked: false, progress: readyProgress };
   const syllabus: NavItemSpec = { id: 'syllabus', label: 'Syllabus & format', icon: BookOpen, locked: false };
   const studyTips: NavItemSpec = { id: 'study-tips', label: 'Study tips', icon: Lightbulb, locked: false };
-  const practice: NavItemSpec = { id: 'practice', label: 'Question bank', icon: Brain, locked: !readyComplete };
+  const practice: NavItemSpec = { id: 'practice', label: 'Question bank', icon: Brain, locked: !questionBankOpen };
   const videos: NavItemSpec = { id: 'lecture-videos', label: 'Lecture videos', icon: PlayCircle, locked: !readyComplete };
 
   if (!readyComplete) {

@@ -8,7 +8,7 @@ vi.stubGlobal("ResizeObserver", class { observe() {} disconnect() {} });
 describe("locked CMFAS sections", () => {
   it("opens a locked tab's section instead of only toasting", () => {
     const onModeChange = vi.fn();
-    const groups = buildNavSpec({ readyProgress: { done: 1, total: 5 }, readyComplete: false });
+    const groups = buildNavSpec({ readyProgress: { done: 1, total: 5 }, readyComplete: false, questionBankOpen: false });
     render(<CMFASWorkspaceTabs groups={groups} activeMode="syllabus" onModeChange={onModeChange} />);
     fireEvent.click(screen.getByRole("button", { name: "Question bank, locked" }));
     expect(onModeChange).toHaveBeenCalledWith("practice");

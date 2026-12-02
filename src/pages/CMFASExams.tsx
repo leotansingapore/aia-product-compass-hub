@@ -87,6 +87,8 @@ export default function CMFASExams() {
     return { done, total: READY_STEP_IDS.length };
   }, [isItemCompleted]);
   const readyComplete = readyProgress.done >= readyProgress.total;
+  // Step 3 sets up CMFAS Prep, so the question bank opens there; lecture videos wait for all 5.
+  const questionBankOpen = readyComplete || isItemCompleted("access-question-bank");
 
   /** Bare `/cmfas-exams` lands on Setup (study desk) until onboarding is
    *  complete, then flips to Study tips — the daily-use surface. Mirrors the
@@ -160,8 +162,8 @@ export default function CMFASExams() {
 
   // Nav spec + locked-click handler ------------------------------------------
   const navGroups = useMemo(
-    () => buildNavSpec({ readyProgress, readyComplete }),
-    [readyProgress, readyComplete],
+    () => buildNavSpec({ readyProgress, readyComplete, questionBankOpen }),
+    [readyProgress, readyComplete, questionBankOpen],
   );
   // Legacy aliases (`/cmfas-exams/papers` -> `/cmfas-exams/lecture-videos`) and
   // unknown path segments. Aliases redirect to the canonical URL; unknown
@@ -221,8 +223,11 @@ export default function CMFASExams() {
   }
 
   const renderActiveView = () => {
-    // Question bank and videos stay locked until Get ready is done: say so in place.
-    if (!readyComplete && (activeMode === "practice" || activeMode === "lecture-videos")) {
+    // A locked tab says so in place, with a button back to Get ready.
+    if (
+      (activeMode === "practice" && !questionBankOpen) ||
+      (activeMode === "lecture-videos" && !readyComplete)
+    ) {
       // Before progress loads every step reads as not done: a finished learner would see "0 of 5".
       if (!checklistHydrated) return <SkeletonLoader type="card" />;
       return (
@@ -309,10 +314,13 @@ export default function CMFASExams() {
           >
             <div className="mx-auto w-full max-w-[min(100%,80rem)] px-4 sm:px-6 md:px-10">
               <div className="flex flex-col items-start gap-2 pt-3 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-                <p className={cn("max-w-[75ch] text-xs leading-relaxed sm:text-sm", cmfasRoom.textMuted)}>
-                  <span className={cn("font-semibold", cmfasRoom.text)}>Drill questions, not videos.</span>{" "}
-                  The fastest way to pass is to spam practice questions and read the explanation after each one — skip the lecture videos and reading the textbook cover to cover.
-                </p>
+                {/* Telling a learner to drill questions while the question bank is still locked reads as a contradiction. */}
+                {questionBankOpen && (
+                  <p className={cn("max-w-[75ch] text-xs leading-relaxed sm:text-sm", cmfasRoom.textMuted)}>
+                    <span className={cn("font-semibold", cmfasRoom.text)}>Drill questions, not videos.</span>{" "}
+                    The fastest way to pass is to spam practice questions and read the explanation after each one. Skip the lecture videos and reading the textbook cover to cover.
+                  </p>
+                )}
                 <a
                   href="https://app.cmfas-exams-prep.com/login"
                   target="_blank"
