@@ -22,7 +22,7 @@ export function QuizQuestion({
 }: QuizQuestionProps) {
   return (
     <div>
-      <h3 className="text-base sm:text-lg font-semibold mb-3 leading-snug">
+      <h3 className="font-sans text-base sm:text-lg font-semibold mb-3 leading-snug">
         {question.question}
       </h3>
       
