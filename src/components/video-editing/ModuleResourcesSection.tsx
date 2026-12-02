@@ -59,8 +59,9 @@ export function ModuleResourcesSection({
               <Button
                 variant="ghost"
                 size="icon"
-                className="h-6 w-6 opacity-0 group-hover:opacity-100 touch:opacity-100 transition-opacity flex-shrink-0"
+                className="h-6 w-6 opacity-0 group-hover:opacity-100 touch:opacity-100 focus-visible:opacity-100 transition-opacity flex-shrink-0"
                 onClick={() => onDeleteLink(index)}
+                aria-label={`Remove link ${link.name}`}
               >
                 <Trash2 className="h-3.5 w-3.5 text-destructive" />
               </Button>
@@ -86,8 +87,9 @@ export function ModuleResourcesSection({
               <Button
                 variant="ghost"
                 size="icon"
-                className="h-6 w-6 opacity-0 group-hover:opacity-100 touch:opacity-100 transition-opacity flex-shrink-0"
+                className="h-6 w-6 opacity-0 group-hover:opacity-100 touch:opacity-100 focus-visible:opacity-100 transition-opacity flex-shrink-0"
                 onClick={() => onDeleteAttachment(att.id)}
+                aria-label={`Remove file ${att.name}`}
               >
                 <Trash2 className="h-3.5 w-3.5 text-destructive" />
               </Button>
