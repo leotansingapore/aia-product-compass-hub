@@ -61,9 +61,19 @@ export function LessonRichMarkdown({
         // Prevent invalid <div> (VideoEmbed) inside <p>: if any child is a
         // block-level element (div, or anything className-tagged with `my-4`
         // for spacing), promote the paragraph wrapper to a div.
-        p: ({ children }: { children?: ReactNode }) => {
+        p: ({
+          children,
+          node,
+        }: {
+          children?: ReactNode;
+          node?: { children?: Array<{ type: string; tagName?: string; properties?: { href?: unknown } }> };
+        }) => {
           const childArray = Array.isArray(children) ? children : [children];
-          const hasBlock = childArray.some(
+          // A video link renders through the `a` component, so its React type is a function, not "div": check the source node.
+          const hasVideoLink = !!node?.children?.some(
+            (c) => c.type === "element" && c.tagName === "a" && detectVideoEmbed(String(c.properties?.href ?? "")).isVideo,
+          );
+          const hasBlock = hasVideoLink || childArray.some(
             (c: unknown) =>
               typeof c === "object" &&
               c !== null &&
