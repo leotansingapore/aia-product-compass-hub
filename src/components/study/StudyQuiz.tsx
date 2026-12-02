@@ -440,7 +440,8 @@ export function StudyQuiz({
         <div className="space-y-2" role="radiogroup" aria-labelledby={questionLabelId}>
           {map.map((originalIdx, displayIdx) => {
             const option = q.options[originalIdx];
-            let variant: string = 'border-border bg-background hover:bg-accent/50';
+            // Hover only where a pointer hovers: a tap left the option under the finger tinted, so it looked picked.
+            let variant: string = 'border-border bg-background [@media(hover:hover)]:hover:bg-accent/50';
             if (hasAnswered) {
               if (displayIdx === correctDisplay) variant = 'border-green-500 bg-green-50 dark:bg-green-950/30';
               else if (displayIdx === selected) variant = 'border-red-500 bg-red-50 dark:bg-red-950/30';

@@ -548,7 +548,7 @@ export function SimulationQuiz({
                   'w-full text-left rounded-lg border p-3 text-sm transition-all flex items-start gap-2 cursor-pointer',
                   selected === displayIdx
                     ? 'border-primary bg-primary/5 ring-1 ring-primary'
-                    : 'border-border bg-background hover:bg-accent/50',
+                    : 'border-border bg-background [@media(hover:hover)]:hover:bg-accent/50',
                 )}
               >
                 <span aria-hidden className="h-5 w-5 shrink-0 rounded-full border text-center text-[11px] leading-5 font-medium">
