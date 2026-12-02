@@ -1,6 +1,14 @@
-import { describe, expect, it } from "vitest";
-import { act, renderHook } from "@testing-library/react";
+import { describe, expect, it, vi } from "vitest";
+import { createElement } from "react";
+import { MemoryRouter } from "react-router-dom";
+import { act, render, renderHook } from "@testing-library/react";
 import { isAssistantHiddenRoute, useAssistantHiddenByTask, useHideAssistantWhile } from "./assistantVisibility";
+import { ProtectedAdminPage } from "@/components/ProtectedAdminPage";
+
+vi.mock("@/hooks/usePermissions", () => ({
+  usePermissions: () => ({ isMasterAdmin: () => true, hasRole: () => true, loading: false }),
+}));
+vi.mock("@/hooks/useSimplifiedAuth", () => ({ useSimplifiedAuth: () => ({ user: { id: "u1" } }) }));
 
 describe("floating AI button visibility", () => {
   it("hides while any quiz is running and comes back when the last one ends", () => {
@@ -14,6 +22,16 @@ describe("floating AI button visibility", () => {
     act(() => quizA.rerender({ on: false }));
     expect(dock.result.current).toBe(true);
     act(() => quizB.unmount());
+    expect(dock.result.current).toBe(false);
+  });
+
+  it("hides on any page behind the admin guard, whatever its URL", () => {
+    const dock = renderHook(() => useAssistantHiddenByTask());
+    const page = render(
+      createElement(MemoryRouter, { initialEntries: ["/product/pro-achiever/manage-videos"] }, createElement(ProtectedAdminPage, null, "videos")),
+    );
+    expect(dock.result.current).toBe(true);
+    page.unmount();
     expect(dock.result.current).toBe(false);
   });
 
