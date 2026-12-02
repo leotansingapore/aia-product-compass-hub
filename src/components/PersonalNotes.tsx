@@ -252,7 +252,7 @@ export function PersonalNotes({ productId }: PersonalNotesProps) {
               </a>
               <button
                 onClick={() => removeAttachment(idx)}
-                className="ml-0.5 opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 transition-opacity text-muted-foreground hover:text-destructive"
+                className="ml-0.5 opacity-0 group-hover:opacity-100 touch:opacity-100 transition-opacity text-muted-foreground hover:text-destructive"
                 title="Remove"
               >
                 <X className="h-3 w-3" />

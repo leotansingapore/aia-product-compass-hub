@@ -209,7 +209,7 @@ export function ContentBlockEditor({ blocks, itemId }: Props) {
           <div key={b.id} className="rounded border bg-muted/30 p-3 group relative">
             <button
               onClick={() => deleteBlock.mutate(b.id)}
-              className="absolute top-2 right-2 flex h-6 w-6 items-center justify-center rounded text-destructive opacity-60 hover:opacity-100 sm:hidden sm:group-hover:flex [@media(pointer:coarse)]:flex"
+              className="absolute top-2 right-2 flex h-6 w-6 items-center justify-center rounded text-destructive opacity-60 hover:opacity-100 sm:hidden sm:group-hover:flex touch:flex"
               aria-label="Remove block"
             >
               <Trash2 className="h-3.5 w-3.5" />

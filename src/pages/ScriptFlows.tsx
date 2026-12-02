@@ -158,7 +158,7 @@ function FlowListView({ flows, onSelect, onCreateNew, onCreateFromTemplate, onDe
                           e.stopPropagation();
                           onDuplicate(flow);
                         }}
-                        className="sm:opacity-0 sm:group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 p-1 rounded transition-all text-muted-foreground hover:text-foreground hover:bg-muted"
+                        className="sm:opacity-0 sm:group-hover:opacity-100 touch:opacity-100 p-1 rounded transition-all text-muted-foreground hover:text-foreground hover:bg-muted"
                         title="Duplicate flow"
                       >
                         <Copy className="h-3.5 w-3.5" />
@@ -176,7 +176,7 @@ function FlowListView({ flows, onSelect, onCreateNew, onCreateFromTemplate, onDe
                               setTimeout(() => setConfirmDeleteId(prev => prev === flow.id ? null : prev), 3000);
                             }
                           }}
-                          className={`sm:opacity-0 sm:group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 p-1 rounded transition-all ${
+                          className={`sm:opacity-0 sm:group-hover:opacity-100 touch:opacity-100 p-1 rounded transition-all ${
                             confirmDeleteId === flow.id
                               ? 'opacity-100 bg-destructive text-destructive-foreground'
                               : 'text-destructive hover:bg-destructive/10'

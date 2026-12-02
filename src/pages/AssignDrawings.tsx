@@ -236,7 +236,7 @@ function PhotoTile({
         className={cn(
           "absolute top-1 right-1 z-20 inline-flex items-center gap-1 rounded-md bg-slate-700/85 hover:bg-slate-800 text-white text-[10px] font-medium px-1.5 py-0.5 shadow-sm disabled:opacity-50 transition-opacity",
           selectedCardHasIt
-            ? "opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100"
+            ? "opacity-0 group-hover:opacity-100 touch:opacity-100"
             : "opacity-80 hover:opacity-100"
         )}
       >

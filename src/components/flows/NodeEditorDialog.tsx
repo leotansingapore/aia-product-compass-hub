@@ -434,7 +434,7 @@ function ScriptPickerRow({
           onClick={onPreview}
           aria-label={`Preview ${script.stage}`}
           className={cn(
-            "hidden group-hover:flex [@media(pointer:coarse)]:flex group-focus-within:flex items-center gap-0.5 text-[10px] text-muted-foreground hover:text-foreground transition-colors rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+            "hidden group-hover:flex touch:flex group-focus-within:flex items-center gap-0.5 text-[10px] text-muted-foreground hover:text-foreground transition-colors rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
             previewing && "flex text-primary"
           )}
         >

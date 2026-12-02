@@ -186,7 +186,7 @@ export function TextLabelAnnotation({ annotation, onUpdate, onDelete, zoom, canE
                   ? 'opacity-100 bg-destructive border-destructive'
                   // Keyboard focus reveals it like hover does; touch has no hover, so
                   // coarse pointers get it permanently or deleting would be impossible
-                  : 'opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 focus-visible:opacity-100 [@media(pointer:coarse)]:opacity-100 bg-background/80'
+                  : 'opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 focus-visible:opacity-100 touch:opacity-100 bg-background/80'
               )}
               onClick={handleDeleteClick}
               onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') e.stopPropagation(); }}

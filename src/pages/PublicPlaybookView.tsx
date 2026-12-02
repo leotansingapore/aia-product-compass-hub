@@ -63,7 +63,7 @@ function SectionAnchorLink({ anchor }: { anchor: string }) {
           toast.error("Couldn't copy — your browser blocked clipboard access");
         });
       }}
-      className="opacity-0 group-hover/section:opacity-100 [@media(pointer:coarse)]:opacity-100 focus-visible:opacity-100 transition-opacity text-muted-foreground hover:text-foreground"
+      className="opacity-0 group-hover/section:opacity-100 touch:opacity-100 focus-visible:opacity-100 transition-opacity text-muted-foreground hover:text-foreground"
     >
       {copied ? <Check className="h-3.5 w-3.5 text-emerald-500" /> : <Link className="h-3.5 w-3.5" />}
     </button>

@@ -172,5 +172,9 @@ export default {
     		}
     	}
     },
-	plugins: [require("tailwindcss-animate")],
+	plugins: [
+		require("tailwindcss-animate"),
+		// touch: = the devices hover: skips. ":root &" outranks sm:hidden / sm:opacity-0, which Tailwind sorts after plugin variants.
+		({ addVariant }) => addVariant("touch", "@media not all and (hover: hover) and (pointer: fine) { :root & }"),
+	],
 } satisfies Config;

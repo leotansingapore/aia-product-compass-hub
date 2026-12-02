@@ -75,7 +75,7 @@ function VideoItem({ video }: VideoItemProps) {
             variant="ghost"
             size="icon"
             onClick={toggleFullscreen}
-            className="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 [@media(pointer:coarse)]:opacity-100 transition-opacity duration-200 bg-black/70 hover:bg-black/90 text-white border-0 h-9 w-9"
+            className="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 touch:opacity-100 transition-opacity duration-200 bg-black/70 hover:bg-black/90 text-white border-0 h-9 w-9"
             aria-label={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
           >
             {isFullscreen ? <Minimize className="h-5 w-5" /> : <Maximize className="h-5 w-5" />}
