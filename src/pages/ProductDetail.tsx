@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback, useMemo } from "react";
-import { useParams, useNavigate, useLocation } from "react-router-dom";
+import { useParams, useNavigate, useLocation, useSearchParams } from "react-router-dom";
+import { Eye, Pencil } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { ProductHeader } from "@/components/product-detail/ProductHeader";
@@ -110,7 +111,11 @@ export default function ProductDetail() {
   const navigate = useNavigate();
   const location = useLocation();
   const { isAdmin } = useAdmin();
-  const isAdminMode = isAdmin;
+  // Admins read the lesson like a learner first; Edit (?edit=1) switches to the editor (triage design call 3).
+  // In the URL, not state: opening the editor moves to the first lesson's route, which remounts this page.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const editing = searchParams.get("edit") === "1";
+  const isAdminMode = isAdmin && editing;
 
   const coreRedirect = productSlugOrId ? LEGACY_TO_CORE_SLUG[productSlugOrId] : undefined;
 
@@ -167,9 +172,9 @@ export default function ProductDetail() {
       if (index !== null && currentVideos[index]) {
         const video = currentVideos[index];
         const slug = getVideoSlug(video.title);
-        navigate(`/product/${productSlugOrId}/${slug}`, { replace: true });
+        navigate(`/product/${productSlugOrId}/${slug}${location.search}`, { replace: true });
       } else {
-        navigate(`/product/${productSlugOrId}`, { replace: true });
+        navigate(`/product/${productSlugOrId}${location.search}`, { replace: true });
       }
     }
     setEditingIndexFromUrl(index);
@@ -195,7 +200,7 @@ export default function ProductDetail() {
     } else if (editingIndexFromUrl === null) {
       const firstVideo = serverVideos[0];
       const slug = getVideoSlug(firstVideo.title);
-      navigate(`/product/${productSlugOrId}/${slug}`, { replace: true });
+      navigate(`/product/${productSlugOrId}/${slug}${location.search}`, { replace: true });
       setEditingIndexFromUrl(0);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -250,6 +255,19 @@ export default function ProductDetail() {
   const hasExamProduct = PRODUCTS_WITH_EXAMS.has(product.id);
   const showContinueLearning = hasStudyProduct || hasExamProduct;
   const continueOriginalSlug = getOriginalSlug(product.id);
+  // Leaving the editor keeps unsaved changes: they live in useVideoManagement, not the editor.
+  const toggleEditing = () =>
+    setSearchParams((p) => {
+      if (editing) p.delete("edit");
+      else p.set("edit", "1");
+      return p;
+    });
+  const editLabel = (
+    <>
+      {editing ? <Eye className="mr-1.5 h-4 w-4" /> : <Pencil className="mr-1.5 h-4 w-4" />}
+      {editing ? "Done editing" : "Edit"}
+    </>
+  );
 
   return (
     <ProtectedPage pageId="product-detail">
@@ -281,6 +299,11 @@ export default function ProductDetail() {
                   onDarkSurface
                 />
               )}
+              {isAdmin && (
+                <Button variant="heroOutline" size="sm" className="font-medium" onClick={toggleEditing}>
+                  {editLabel}
+                </Button>
+              )}
               <BookmarkButton productId={product.id} onDarkSurface />
             </>
           }
@@ -295,6 +318,14 @@ export default function ProductDetail() {
         />
 
         <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 py-4 sm:py-4 md:py-8 md:pb-10 animate-fade-in">
+          {/* The hero (and its Edit button) is hidden on phones. */}
+          {isAdmin && (
+            <div className="flex justify-end sm:hidden">
+              <Button variant="outline" size="sm" className="min-h-10 font-medium" onClick={toggleEditing}>
+                {editLabel}
+              </Button>
+            </div>
+          )}
 
           {/* Product Mastery Track callout — only on core products */}
           {getProductMasteryWeek(productSlugOrId) !== undefined && (
