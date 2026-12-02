@@ -2179,7 +2179,7 @@ function ChangelogTab({
       ) : null}
 
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2 lg:flex-col lg:items-start">
-        <a href={api.rssUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-[13px] font-medium text-muted-foreground hover:text-foreground">
+        <a href={api.rssUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-6 items-center gap-1.5 text-[13px] font-medium text-muted-foreground hover:text-foreground">
           <Icon path={ICONS.link} className="h-3.5 w-3.5" />
           RSS
         </a>

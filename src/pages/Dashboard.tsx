@@ -12,11 +12,10 @@ import { PageLayout } from "@/components/layout/PageLayout";
 import { LearningTrackHeroCard } from "@/components/learning-track/LearningTrackHeroCard";
 import { TierUpgradePrompt } from "@/components/tier/TierUpgradePrompt";
 import { useDashboardSearch } from "@/hooks/useDashboardSearch";
-import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 
 const Dashboard = memo(() => {
-  const { user } = useSimplifiedAuth();
-  const greeting = user?.email?.split("@")[0] || "there";
+  const greeting = useMyName().name || "there";
   const {
     query,
     filters,

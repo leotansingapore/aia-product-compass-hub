@@ -22,6 +22,7 @@ import { cn } from "@/lib/utils";
 import { streamAiChat, type AiChatMessage } from "@/lib/aiChatStream";
 import { useProducts, useProductBySlugOrId } from "@/hooks/useProducts";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 import { parseDoors, stripDoors } from "@/lib/feedbackDoors";
 import { DoorCards } from "@/components/feedback/DoorCards";
 
@@ -117,6 +118,7 @@ function productSlugFromPath(pathname: string): string {
 
 export function AssistantDock() {
   const { user } = useSimplifiedAuth();
+  const { name: myName } = useMyName();
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -297,8 +299,7 @@ export function AssistantDock() {
 
   // Signed-out visitors get the marketing page, not an assistant.
   if (!user) return null;
-  const userMeta = (user.user_metadata ?? {}) as { full_name?: string; name?: string };
-  const userName = userMeta.full_name ?? userMeta.name ?? user.email?.split("@")[0] ?? null;
+  const userName = myName || null;
 
   const onCmfas = location.pathname.startsWith("/cmfas");
 
@@ -312,7 +313,7 @@ export function AssistantDock() {
       aria-label={open ? "Close AI assistant" : "Open AI assistant"}
       aria-expanded={open}
       className={cn(
-        "fixed z-[9995] flex items-center justify-center rounded-full shadow-lg transition-all",
+        "fixed z-40 flex items-center justify-center rounded-full shadow-lg transition-all",
         "bg-primary text-primary-foreground hover:brightness-110 focus:outline-none",
         "focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2",
         "h-14 w-14 right-4 md:right-6",
@@ -332,7 +333,7 @@ export function AssistantDock() {
       role="dialog"
       aria-label="AI assistant"
       className={cn(
-        "fixed z-[9994] flex flex-col overflow-hidden rounded-xl border bg-background shadow-2xl",
+        "fixed z-40 flex flex-col overflow-hidden rounded-xl border bg-background shadow-2xl",
         "inset-x-3 bottom-40 top-16",
         // The panel sits directly above its launcher, so it follows the same
         // /cmfas offset rule — otherwise it would cover its own close button.

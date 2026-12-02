@@ -35,6 +35,7 @@ import {
   Pause,
 } from "lucide-react";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -72,10 +73,7 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
   const [paused, setPaused] = useState(false);
   const [progress, setProgress] = useState(0);
 
-  const userName = useMemo(() => {
-    const raw = user?.email?.split("@")[0] ?? "there";
-    return raw.charAt(0).toUpperCase() + raw.slice(1);
-  }, [user?.email]);
+  const userName = useMyName().name || "there";
 
   const slides: Slide[] = useMemo(
     () => [
@@ -470,6 +468,7 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
             size="sm"
             onClick={prev}
             disabled={index === 0}
+            aria-label="Back"
             className="min-h-[44px] justify-center text-white hover:bg-white/10 hover:text-white disabled:opacity-30 sm:w-auto"
           >
             <ArrowLeft className="h-4 w-4 sm:mr-2" />

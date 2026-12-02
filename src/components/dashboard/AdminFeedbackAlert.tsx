@@ -48,7 +48,7 @@ export function AdminFeedbackAlert() {
   if (!isAdmin || pendingCount === 0 || dismissed) return null;
 
   return (
-    <div className="relative rounded-lg border border-destructive/30 bg-destructive/5 p-4 flex items-center gap-3">
+    <div className="rounded-lg border border-destructive/30 bg-destructive/5 p-4 pr-2 flex items-center gap-2">
       <MessageSquareWarning className="h-5 w-5 text-destructive shrink-0" />
       <p className="flex-1 min-w-0 text-sm font-medium text-foreground">
         {pendingCount} pending feedback {pendingCount === 1 ? "submission" : "submissions"}
@@ -62,10 +62,12 @@ export function AdminFeedbackAlert() {
         Review
       </Button>
       <button
+        type="button"
         onClick={() => setDismissed(true)}
-        className="absolute top-2 right-2 text-muted-foreground hover:text-foreground"
+        aria-label="Dismiss"
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-muted-foreground hover:text-foreground"
       >
-        <X className="h-3.5 w-3.5" />
+        <X className="h-4 w-4" />
       </button>
     </div>
   );

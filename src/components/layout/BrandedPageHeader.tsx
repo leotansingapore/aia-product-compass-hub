@@ -133,10 +133,12 @@ export const BrandedPageHeader = memo(function BrandedPageHeader({
     if (e.key === 'Escape') { setSubtitleEditValue(subtitle || ''); setIsEditingSubtitle(false); }
   }, [handleSubtitleSave, subtitle]);
 
+  // min-h-6: every crumb is at least a 24px tap target (WCAG 2.5.8).
   const breadcrumbLinkClass =
-    layout === "course"
+    "inline-flex min-h-6 items-center " +
+    (layout === "course"
       ? "text-white/55 hover:text-white/95 transition-colors focus-visible:outline-none focus-visible:underline focus-visible:decoration-white/80"
-      : "text-white/70 hover:text-white transition-colors focus-visible:text-white focus-visible:underline";
+      : "text-white/70 hover:text-white transition-colors focus-visible:text-white focus-visible:underline");
   const breadcrumbCurrentClass =
     layout === "course" ? "text-white/90 font-medium" : "text-white font-medium";
   const breadcrumbSepClass = layout === "course" ? "text-white/35" : "text-white/50";

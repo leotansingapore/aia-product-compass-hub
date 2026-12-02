@@ -31,7 +31,7 @@ export function PomodoroDock() {
   return (
     <div
       className={cn(
-        'fixed left-auto right-4 z-[60]',
+        'fixed left-auto right-4 z-40',
         // Above MobileBottomNav on mobile (~56px + safe area), inset on desktop
         'bottom-[calc(3.5rem+env(safe-area-inset-bottom)+0.75rem)] md:bottom-4',
       )}

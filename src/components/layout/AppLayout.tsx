@@ -18,6 +18,7 @@ const ProfileSheet = lazyWithRetry(() => import("@/components/profile/ProfileShe
 import { GlobalSearchHost } from "@/components/GlobalSearch";
 import { useAdmin } from "@/hooks/useAdmin";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 import { useVersionCheck } from "@/hooks/useVersionCheck";
 import { useNavigate, useLocation } from "react-router-dom";
 
@@ -46,6 +47,7 @@ interface AppLayoutProps {
 const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
   const { isAdmin } = useAdminSafe();
   const { user, loading, signOut } = useSimplifiedAuthSafe();
+  const { initial } = useMyName();
   const navigate = useNavigate();
   const isMobile = useIsMobile();
   const [profileOpen, setProfileOpen] = useState(false);
@@ -153,7 +155,8 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
       <div className="min-h-screen w-full overflow-x-clip">
         <MobileHeader onAvatarClick={() => setProfileOpen(true)} />
 
-        <main className="flex-1 pb-20 page-transition">
+        {/* pb-40 clears the bottom nav plus the floating AI launcher above it, so the last row of every page can scroll out from under both. */}
+        <main className="flex-1 pb-40 page-transition">
           {children}
         </main>
         
@@ -180,7 +183,7 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
         <Suspense fallback={<div className="min-h-screen" aria-hidden />}>
           <AdminDesktopLayout
             sidebarDefaultOpen={sidebarDefaultOpen}
-            userInitials={user?.email?.charAt(0).toUpperCase() || "U"}
+            userInitials={initial}
             onProfileClick={() => setProfileOpen(true)}
           >
             {children}

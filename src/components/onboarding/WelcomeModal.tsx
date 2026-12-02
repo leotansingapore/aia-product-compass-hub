@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Badge } from '@/components/ui/badge';
 import { useOnboarding } from '@/hooks/useOnboarding';
 import { useAuth } from '@/hooks/useAuth';
+import { useMyName } from "@/hooks/useMyName";
 import { 
   BookOpen, 
   Sparkles, 
@@ -96,7 +97,7 @@ export function WelcomeModal() {
   const { user } = useAuth();
   const [currentSlide, setCurrentSlide] = useState(0);
 
-  const userName = user?.email ? user.email.split('@')[0] : 'there';
+  const userName = useMyName().name || 'there';
   const userRole = user?.user_metadata?.role || 'user';
 
   const slides = [
