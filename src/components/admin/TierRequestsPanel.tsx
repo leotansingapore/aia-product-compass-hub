@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { Badge } from '@/components/ui/badge';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
+import { getDisplayName } from '@/utils/userUtils';
 import {
   Dialog,
   DialogContent,
@@ -54,12 +55,7 @@ function formatRelative(iso: string | null): string {
 
 function displayName(req: TierUpgradeRequestWithProfile): string {
   const p = req.profile;
-  return (
-    p?.display_name ||
-    (p?.first_name && p?.last_name ? `${p.first_name} ${p.last_name}` : null) ||
-    p?.email?.split('@')[0] ||
-    req.user_id.slice(0, 8)
-  );
+  return getDisplayName({ email: p?.email ?? '', profile: p }) || req.user_id.slice(0, 8);
 }
 
 function RequestRow({ request }: { request: TierUpgradeRequestWithProfile }) {

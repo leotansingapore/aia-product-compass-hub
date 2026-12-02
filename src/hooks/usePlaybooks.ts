@@ -2,6 +2,7 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { supabase } from '@/integrations/supabase/client';
 import { useSimplifiedAuth } from '@/hooks/useSimplifiedAuth';
 import { toast } from 'sonner';
+import { getDisplayName } from '@/utils/userUtils';
 
 export interface Playbook {
   id: string;
@@ -52,7 +53,7 @@ export function usePlaybooks() {
           .in('user_id', creatorIds);
         if (profiles) {
           profiles.forEach(p => {
-            creatorMap[p.user_id] = p.display_name || `${p.first_name || ''} ${p.last_name || ''}`.trim() || 'Unknown';
+            creatorMap[p.user_id] = getDisplayName({ email: '', profile: p }) || 'Unknown';
           });
         }
       }

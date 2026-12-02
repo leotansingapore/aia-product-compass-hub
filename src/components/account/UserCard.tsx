@@ -9,6 +9,7 @@ import { useState } from "react";
 import { TierBadge } from "@/components/tier/TierBadge";
 import { TierControl } from "@/components/admin/TierControl";
 import { normalizeTier } from "@/lib/tiers";
+import { getDisplayName } from "@/utils/userUtils";
 
 interface User {
   id: string;
@@ -30,9 +31,7 @@ interface UserCardProps {
 }
 
 export function UserCard({ user, onRoleUpdate }: UserCardProps) {
-  const displayName = user.profile?.display_name || 
-    `${user.profile?.first_name || ''} ${user.profile?.last_name || ''}`.trim() || 
-    user.email.split('@')[0];
+  const displayName = getDisplayName(user);
   
   // Use admin_role and access_tier from props (single source of truth)
   const adminRole = user.admin_role || 'user';

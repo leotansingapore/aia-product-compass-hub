@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { useToast } from '@/hooks/use-toast';
 import { DEFAULT_TIER, normalizeTier } from '@/lib/tiers';
+import { getDisplayName } from '@/utils/userUtils';
 
 export interface UnifiedUser {
   id: string;
@@ -235,8 +236,8 @@ export function useUserManagement() {
       
       switch (filters.sortBy) {
         case 'name':
-          aValue = (a.profile?.display_name || `${a.profile?.first_name || ''} ${a.profile?.last_name || ''}`.trim() || a.email.split('@')[0]).toLowerCase();
-          bValue = (b.profile?.display_name || `${b.profile?.first_name || ''} ${b.profile?.last_name || ''}`.trim() || b.email.split('@')[0]).toLowerCase();
+          aValue = getDisplayName(a).toLowerCase();
+          bValue = getDisplayName(b).toLowerCase();
           break;
         case 'email':
           aValue = a.email.toLowerCase();
