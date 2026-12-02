@@ -37,6 +37,19 @@
     <!-- Mobile Optimization -->
     <meta name="theme-color" content="#FFFAF0" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0D0F21" media="(prefers-color-scheme: dark)" />
+    <!-- Before first paint: a theme the user picked wins, otherwise follow the phone, live. -->
+    <script id="theme-init">
+      (function () {
+        var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+        function apply() {
+          var t = null;
+          try { t = localStorage.getItem("theme"); } catch (e) {}
+          document.documentElement.classList.toggle("dark", t === "dark" || (t !== "light" && !!(mq && mq.matches)));
+        }
+        apply();
+        if (mq && mq.addEventListener) mq.addEventListener("change", apply);
+      })();
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="FINternship" />

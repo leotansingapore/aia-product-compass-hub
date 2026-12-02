@@ -1,0 +1,49 @@
+import { readFileSync } from "fs";
+import path from "path";
+import { afterEach, describe, expect, it } from "vitest";
+
+// Runs the real pre-paint script from index.html against a fake phone theme.
+const html = readFileSync(path.resolve(__dirname, "../../index.html"), "utf8");
+const script = html.match(/<script id="theme-init">([\s\S]*?)<\/script>/)![1];
+
+function boot(phoneDark: boolean, stored: string | null) {
+  const listeners: Array<() => void> = [];
+  const mq = { matches: phoneDark, addEventListener: (_: string, cb: () => void) => listeners.push(cb) };
+  window.matchMedia = (() => mq) as unknown as typeof window.matchMedia;
+  if (stored) localStorage.setItem("theme", stored);
+  new Function(script)();
+  return {
+    isDark: () => document.documentElement.classList.contains("dark"),
+    phoneTurns: (dark: boolean) => { mq.matches = dark; listeners.forEach((cb) => cb()); },
+  };
+}
+
+afterEach(() => {
+  localStorage.clear();
+  document.documentElement.classList.remove("dark");
+});
+
+describe("theme-init in index.html", () => {
+  it("follows a dark phone when nothing is stored", () => {
+    expect(boot(true, null).isDark()).toBe(true);
+  });
+
+  it("keeps following the phone live", () => {
+    const t = boot(false, null);
+    expect(t.isDark()).toBe(false);
+    t.phoneTurns(true);
+    expect(t.isDark()).toBe(true);
+    t.phoneTurns(false);
+    expect(t.isDark()).toBe(false);
+  });
+
+  it("a stored choice wins over the phone, even when the phone changes", () => {
+    const t = boot(true, "light");
+    expect(t.isDark()).toBe(false);
+    t.phoneTurns(false);
+    t.phoneTurns(true);
+    expect(t.isDark()).toBe(false);
+    localStorage.clear();
+    expect(boot(false, "dark").isDark()).toBe(true);
+  });
+});
