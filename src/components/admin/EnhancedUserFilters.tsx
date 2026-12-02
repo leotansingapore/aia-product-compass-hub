@@ -66,7 +66,7 @@ export function EnhancedUserFilters({
         <div className="relative flex-1">
           <Search className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
           <Input
-            placeholder="Search by name, email, or any field..."
+            placeholder="Search users"
             value={filters.search}
             onChange={(e) => updateFilter('search', e.target.value)}
             className="pl-10"
