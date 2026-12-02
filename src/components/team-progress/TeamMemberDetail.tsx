@@ -10,6 +10,8 @@ import {
   Brain,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { supabase } from "@/integrations/supabase/client";
+import { collectReflections, lastActiveLabel, questionFor, quizAverage } from "@/lib/adminInsights";
 import { Progress } from "@/components/ui/progress";
 import {
   useLearnerCompletedItems,
@@ -25,6 +27,14 @@ import { DAY_SUMMARIES as N60_DAYS } from "@/features/next-60-days/summaries";
 import { DAY_SUMMARIES as PM_DAYS } from "@/features/product-mastery-track/summaries";
 import { loadAllAssignments as loadFirst60Assignments } from "@/features/first-60-days/assignments";
 import { loadAllAssignments as loadNext60Assignments } from "@/features/next-60-days/assignments";
+import { loadDay as loadF60Day } from "@/features/first-60-days/content";
+import { loadDay as loadN60Day } from "@/features/next-60-days/content";
+
+// Reflection questions live in each day's lesson file. First 14 Days no longer has a worksheet, so its old answers show without one.
+const REFLECTION_PROMPTS: Record<string, (day: number) => Promise<{ reflection: { index: number; question: string }[] } | undefined>> = {
+  "First 60 Days": loadF60Day,
+  "Next 60 Days": loadN60Day,
+};
 
 type TrackDay = Pick<F14DaySummary, "dayNumber" | "week" | "title">;
 
@@ -296,6 +306,106 @@ function VideoModules({
   );
 }
 
+/** Product quiz results and written reflections, so the learner view covers days, quizzes, reflections and last active. */
+function useQuizzesAndReflections(userId: string) {
+  return useQuery({
+    queryKey: ["learner-quizzes-reflections", userId],
+    staleTime: 60_000,
+    queryFn: async () => {
+      // shortcut: one learner's rows stay well under the 1,000-row response cap; page with fetchAllRows if that changes.
+      const reflectionRows = (table: string, at: string) =>
+        (supabase.from(table as never) as any)
+          .select(`day_number, reflection_answers, at:${at}`)
+          .eq("user_id", userId)
+          .not("reflection_answers", "is", null);
+      const [quizzes, f14, f60, n60] = await Promise.all([
+        supabase
+          .from("quiz_attempts")
+          .select("score, total_questions, completed_at")
+          .eq("user_id", userId)
+          .order("completed_at", { ascending: false }),
+        reflectionRows("first_14_days_progress", "reflection_saved_at"),
+        reflectionRows("first_60_days_progress", "reflection_submitted_at"),
+        reflectionRows("next_60_days_progress", "reflection_submitted_at"),
+      ]);
+      for (const r of [quizzes, f14, f60, n60]) if (r.error) throw r.error;
+      const reflections = collectReflections({
+        "First 14 Days": f14.data ?? [],
+        "First 60 Days": f60.data ?? [],
+        "Next 60 Days": n60.data ?? [],
+      });
+      const prompts = Object.fromEntries(
+        await Promise.all(
+          reflections.map(async (r) => [`${r.track}-${r.day}`, (await REFLECTION_PROMPTS[r.track]?.(r.day))?.reflection] as const),
+        ),
+      );
+      return { quizzes: quizzes.data ?? [], reflections, prompts };
+    },
+  });
+}
+
+function QuizzesAndReflections({ userId }: { userId: string }) {
+  const { data, isLoading, isFetching, error, refetch } = useQuizzesAndReflections(userId);
+  if (error) {
+    return (
+      <PageLoadError
+        inline
+        title="Couldn't load quizzes and reflections. Check your connection and try again."
+        retrying={isFetching}
+        onRetry={() => void refetch()}
+      />
+    );
+  }
+  if (isLoading || !data) {
+    return (
+      <div className="flex items-center gap-2 text-xs text-muted-foreground">
+        <Loader2 className="h-3.5 w-3.5 animate-spin" /> Loading quizzes and reflections…
+      </div>
+    );
+  }
+  const avg = quizAverage(data.quizzes);
+  return (
+    <>
+      <div>
+        <div className="text-xs font-semibold text-foreground">Product quizzes</div>
+        <p className="mt-1 text-xs text-muted-foreground">
+          {data.quizzes.length === 0
+            ? "No product quizzes taken yet."
+            : `${data.quizzes.length} ${data.quizzes.length === 1 ? "attempt" : "attempts"}, ${avg === null ? "no scored attempts" : `average ${avg}%`}, last taken ${lastActiveLabel(data.quizzes[0].completed_at)}.`}
+        </p>
+      </div>
+      <div>
+        <div className="text-xs font-semibold text-foreground">Reflections ({data.reflections.length})</div>
+        {data.reflections.length === 0 ? (
+          <p className="mt-1 text-xs text-muted-foreground">No reflections written yet.</p>
+        ) : (
+          <ul className="mt-1.5 max-h-72 space-y-2 overflow-y-auto pr-1">
+            {data.reflections.map((r) => (
+              <li key={`${r.track}-${r.day}`} className="rounded border bg-background/60 px-2 py-1.5 text-xs">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-2 text-muted-foreground">
+                  <span className="font-medium text-foreground">
+                    {r.track}, Day {r.day}
+                  </span>
+                  <span>{lastActiveLabel(r.at)}</span>
+                </div>
+                {r.answers.map(([key, text]) => {
+                  const question = questionFor(data.prompts[`${r.track}-${r.day}`], key);
+                  return (
+                    <div key={key} className="mt-1.5">
+                      {question && <p className="font-medium text-muted-foreground">{question}</p>}
+                      <p className="whitespace-pre-line break-words">{text}</p>
+                    </div>
+                  );
+                })}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </>
+  );
+}
+
 /**
  * Everything one consultant has (and hasn't) done, for the manager drill-down:
  * day-by-day chips per learning track grouped by week, both assignment
@@ -394,6 +504,8 @@ export function TeamMemberDetail({
             <VideoModules catalog={catalog} completed={videosCompleted} />
           </div>
         </div>
+
+        <QuizzesAndReflections userId={userId} />
 
         <div className="flex items-center gap-2 rounded border bg-background/60 px-2 py-1.5 text-xs text-muted-foreground">
           <Brain className="h-3.5 w-3.5 shrink-0" />

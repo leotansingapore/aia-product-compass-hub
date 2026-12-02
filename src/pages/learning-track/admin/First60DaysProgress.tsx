@@ -18,6 +18,7 @@ import {
 } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
 import { useIsMobile } from "@/hooks/use-mobile";
+import { StaffAccountsSwitch, useStaffFilter } from "@/components/admin/StaffAccountsSwitch";
 import { DAYS_WITH_REFLECTION, TOTAL_DAYS } from "@/features/first-60-days/summaries";
 
 type ProgressRow = {
@@ -142,14 +143,14 @@ export default function First60DaysProgress() {
     return rollUp(query.data.rows, query.data.profiles);
   }, [query.data]);
 
+  const { showStaff, setShowStaff, isHidden, staffLoading } = useStaffFilter();
   const filtered = useMemo(() => {
     const q = filter.trim().toLowerCase();
-    const base = q
-      ? learners.filter(
-          (l) =>
-            l.name.toLowerCase().includes(q) || (l.email ?? "").toLowerCase().includes(q),
-        )
-      : learners.slice();
+    const base = learners.filter(
+      (l) =>
+        !isHidden(l.userId, l.email) &&
+        (!q || l.name.toLowerCase().includes(q) || (l.email ?? "").toLowerCase().includes(q)),
+    );
     base.sort((a, b) => {
       const dir = sortDir === "asc" ? 1 : -1;
       if (sortKey === "name") return a.name.localeCompare(b.name) * dir;
@@ -158,7 +159,7 @@ export default function First60DaysProgress() {
       return (new Date(a.lastActive).getTime() - new Date(b.lastActive).getTime()) * dir;
     });
     return base;
-  }, [learners, filter, sortKey, sortDir]);
+  }, [learners, filter, sortKey, sortDir, isHidden]);
 
   const toggleSort = (key: SortKey) => {
     if (sortKey === key) {
@@ -169,7 +170,7 @@ export default function First60DaysProgress() {
     }
   };
 
-  if (query.isLoading) {
+  if (query.isLoading || staffLoading) {
     return (
       <div className="flex items-center justify-center py-10">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
@@ -213,6 +214,7 @@ export default function First60DaysProgress() {
           onChange={(e) => setFilter(e.target.value)}
           className="w-full sm:max-w-sm"
         />
+        <StaffAccountsSwitch checked={showStaff} onCheckedChange={setShowStaff} />
         {isMobile && (
           <Select
             value={`${sortKey}:${sortDir}`}

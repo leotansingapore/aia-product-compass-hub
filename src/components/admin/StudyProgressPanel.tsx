@@ -2,6 +2,8 @@ import { useState, useMemo } from 'react';
 import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { InfoTip } from '@/components/InfoTip';
+import { atRiskReason, isInactive } from '@/lib/adminInsights';
+import { StaffAccountsSwitch, useStaffFilter } from '@/components/admin/StaffAccountsSwitch';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
@@ -48,10 +50,8 @@ type UserStatus = 'active' | 'at-risk' | 'not-started';
 
 function getUserStatus(stat: UserStudyStat): UserStatus {
   if (!stat.has_studied) return 'not-started';
-  const daysSince = stat.last_studied
-    ? (Date.now() - new Date(stat.last_studied).getTime()) / (1000 * 60 * 60 * 24)
-    : Infinity;
-  if (daysSince > AT_RISK_INACTIVITY_DAYS || stat.mastery_pct < 50) return 'at-risk';
+  // Same rule as atRiskReason, so the reason shown always matches the flag.
+  if (isInactive(stat.last_studied, AT_RISK_INACTIVITY_DAYS) || stat.mastery_pct < 50) return 'at-risk';
   return 'active';
 }
 
@@ -79,7 +79,7 @@ function StatusDot({ status }: { status: UserStatus }) {
   return <div className={cn('h-2 w-2 rounded-full shrink-0', colors[status])} />;
 }
 
-function StatusBadge({ status }: { status: UserStatus }) {
+function StatusBadge({ status, reason }: { status: UserStatus; reason?: string }) {
   if (status === 'active') {
     return (
       <Badge variant="outline" className="border-emerald-300 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-400 dark:border-emerald-800 gap-1 whitespace-nowrap">
@@ -90,10 +90,13 @@ function StatusBadge({ status }: { status: UserStatus }) {
   }
   if (status === 'at-risk') {
     return (
+      <div className="flex flex-col items-start gap-0.5">
       <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-400 dark:border-amber-800 gap-1 whitespace-nowrap">
         <AlertTriangle className="h-3 w-3" />
         At Risk
       </Badge>
+      {reason && <span className="text-[11px] text-muted-foreground whitespace-nowrap">{reason}</span>}
+      </div>
     );
   }
   return (
@@ -229,7 +232,7 @@ function UserRow({ stat }: { stat: UserStudyStat }) {
               {formatRelativeTime(stat.last_studied)}
             </TableCell>
             <TableCell>
-              <StatusBadge status={status} />
+              <StatusBadge status={status} reason={status === 'at-risk' ? atRiskReason(stat.last_studied, stat.mastery_pct, AT_RISK_INACTIVITY_DAYS) : undefined} />
             </TableCell>
           </TableRow>
         </CollapsibleTrigger>
@@ -271,7 +274,7 @@ function UserMobileCard({ stat }: { stat: UserStudyStat }) {
                   <div className="text-xs text-muted-foreground truncate">{stat.email}</div>
                 )}
               </div>
-              <StatusBadge status={status} />
+              <StatusBadge status={status} reason={status === 'at-risk' ? atRiskReason(stat.last_studied, stat.mastery_pct, AT_RISK_INACTIVITY_DAYS) : undefined} />
             </div>
 
             {stat.has_studied ? (
@@ -314,9 +317,12 @@ export function StudyProgressPanel() {
   const isMobile = useIsMobile();
 
   // Compute per-user status
+  const { showStaff, setShowStaff, isHidden, staffLoading } = useStaffFilter();
   const statsWithStatus = useMemo(() => {
-    return stats.map((stat) => ({ ...stat, status: getUserStatus(stat) }));
-  }, [stats]);
+    return stats
+      .filter((stat) => !isHidden(stat.user_id, stat.email))
+      .map((stat) => ({ ...stat, status: getUserStatus(stat) }));
+  }, [stats, isHidden]);
 
   // Summary metrics
   const summary = useMemo(() => {
@@ -393,7 +399,7 @@ export function StudyProgressPanel() {
     return result;
   }, [statsWithStatus, search, statusFilter, sortBy]);
 
-  if (loading) return <LoadingState message="Loading study progress..." />;
+  if (loading || staffLoading) return <LoadingState message="Loading study progress..." />;
 
   if (error) {
     return <PageLoadError inline title="Couldn't load study progress. Check your connection and try again." onRetry={() => void refetch()} />;
@@ -424,7 +430,7 @@ export function StudyProgressPanel() {
             </div>
             <div className="flex items-baseline gap-1.5">
               <span className="text-2xl font-bold tabular-nums">{summary.active}</span>
-              <span className="flex items-center gap-1 text-xs text-muted-foreground">of {summary.total} accounts<InfoTip label="Why this can differ from User Management">Every sign-in account. User Management merges accounts that share an email, so it can show fewer.</InfoTip></span>
+              <span className="flex items-center gap-1 text-xs text-muted-foreground">of {summary.total} accounts<InfoTip label="Why this can differ from User Management">Every sign-in account, leaving out staff and test accounts unless you show them. User Management merges accounts that share an email, so its count can differ.</InfoTip></span>
             </div>
             <Progress
               value={summary.total > 0 ? (summary.active / summary.total) * 100 : 0}
@@ -583,6 +589,7 @@ export function StudyProgressPanel() {
               className="pl-9"
             />
           </div>
+          <StaffAccountsSwitch checked={showStaff} onCheckedChange={setShowStaff} className="shrink-0" />
           <div className="flex gap-2">
             <select
               value={sortBy}

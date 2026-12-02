@@ -16,6 +16,7 @@ import {
   MessageCircle,
   MoreHorizontal,
   Pencil,
+  NotebookPen,
   Trash2,
   AlertTriangle,
   Loader2,
@@ -175,7 +176,8 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
     { title: "Roleplay Training", url: "/roleplay", icon: MessageCircle, dataAttr: undefined, sectionId: "roleplay" },
     ...(isAdminUser ? [
       { title: "Team Progress", url: "/team-progress", icon: Users, dataAttr: undefined, sectionId: "admin-panel" },
-      { title: "Admin Panel", url: "/admin", icon: Shield, dataAttr: undefined, sectionId: "admin-panel" },
+      { title: "Edit First 60 Days links", url: "/learning-track/admin/first-60-days?tab=urls", icon: NotebookPen, dataAttr: undefined, sectionId: "admin-panel" },
+      { title: "Admin Dashboard", url: "/admin", icon: Shield, dataAttr: undefined, sectionId: "admin-panel" },
     ] : []),
   ], [isAdminUser]);
 
@@ -202,7 +204,8 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
     if (path === "/library/playbooks") return salesPlaybookRoutes.some(r => currentPath.startsWith(r));
     // Keep "Library" from also highlighting on the Sales Playbooks sub-route.
     if (path === "/library") return currentPath.startsWith("/library") && !currentPath.startsWith("/library/playbooks");
-    return currentPath.startsWith(path);
+    // Match on the path alone, so an entry that opens a tab (?tab=) still lights up.
+    return currentPath.startsWith(path.split("?")[0]);
   }, [currentPath]);
 
   const getNavClassName = useMemo(() => (path: string) => {

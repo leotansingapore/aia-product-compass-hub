@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { StaffAccountsSwitch, useStaffFilter } from '@/components/admin/StaffAccountsSwitch';
 import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -238,7 +239,9 @@ function UserProgressRow({ stat }: { stat: UserVideoStat }) {
 }
 
 export function VideoProgressPanel() {
-  const { stats, loading, error, refetch } = useAdminVideoProgress();
+  const { stats: allStats, loading, error, refetch } = useAdminVideoProgress();
+  const { showStaff, setShowStaff, isHidden, staffLoading } = useStaffFilter();
+  const stats = allStats.filter((s) => !isHidden(s.user_id, s.email));
   const [search, setSearch] = useState('');
   const isMobile = useIsMobile();
 
@@ -259,7 +262,7 @@ export function VideoProgressPanel() {
       ? Math.round(stats.reduce((s, u) => s + u.completion_percentage, 0) / stats.length)
       : 0;
 
-  if (loading) return <LoadingState message="Loading video progress data..." />;
+  if (loading || staffLoading) return <LoadingState message="Loading video progress data..." />;
 
   if (error)
     return <PageLoadError inline title="Couldn't load video progress. Check your connection and try again." onRetry={() => void refetch()} />;
@@ -315,8 +318,8 @@ export function VideoProgressPanel() {
       </div>
 
       {/* Search + Refresh */}
-      <div className="flex items-center gap-2">
-        <div className="relative flex-1">
+      <div className="flex flex-wrap items-center gap-2">
+        <div className="relative flex-1 min-w-[12rem]">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
           <Input
             placeholder="Search users…"
@@ -328,6 +331,7 @@ export function VideoProgressPanel() {
         <Button variant="outline" size="icon" onClick={refetch} className="shrink-0">
           <RefreshCw className="h-4 w-4" />
         </Button>
+        <StaffAccountsSwitch checked={showStaff} onCheckedChange={setShowStaff} className="shrink-0" />
       </div>
 
       {/* Content area */}

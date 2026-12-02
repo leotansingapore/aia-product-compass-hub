@@ -24,8 +24,9 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
-import { Switch } from "@/components/ui/switch";
-import { Label } from "@/components/ui/label";
+import { StaffAccountsSwitch, useStaffFilter } from "@/components/admin/StaffAccountsSwitch";
+import { ThisWeekCard } from "@/components/admin/ThisWeekCard";
+import { activeThisWeek } from "@/lib/adminInsights";
 import {
   Select,
   SelectContent,
@@ -56,13 +57,13 @@ const SCOPED_TIERS: readonly TierLevel[] = ["explorer", "papers_taker", "post_rn
 const QUICK_LINKS: readonly { label: string; to: string; icon: typeof Trophy }[] = [
   { label: "Leaderboard", to: "/leaderboard", icon: Trophy },
   { label: "Assignment Tracker", to: "/leaderboard/tracker", icon: ClipboardList },
-  { label: "Assignment Submissions", to: "/learning-track/admin/assignments", icon: FileCheck2 },
+  { label: "Assignments", to: "/learning-track/admin/assignments", icon: FileCheck2 },
   { label: "First 14 Days", to: "/learning-track/admin/first-14-days", icon: CalendarCheck },
   { label: "First 60 Days", to: "/learning-track/admin/first-60-days", icon: CalendarCheck },
   { label: "Question Banks", to: "/learning-track/admin/question-banks", icon: Brain },
   { label: "Roleplay", to: "/learning-track/admin/roleplay", icon: MessageCircle },
-  { label: "CMFAS Exams", to: "/cmfas-exams/manage", icon: GraduationCap },
-  { label: "Admin Panel", to: "/admin", icon: Shield },
+  { label: "CMFAS Exam Preparation", to: "/cmfas-exams/manage", icon: GraduationCap },
+  { label: "Admin Dashboard", to: "/admin", icon: Shield },
 ];
 
 type SortKey = "lastActive" | "overall" | "points" | "name";
@@ -216,7 +217,8 @@ export default function TeamProgress() {
 
   const [search, setSearch] = useState("");
   const [tierFilter, setTierFilter] = useState<"all" | TierLevel>("all");
-  const [showAdmins, setShowAdmins] = useState(false);
+  // Staff and test accounts stay out of the roster unless ?staff=1 asks for them.
+  const { showStaff: showAdmins, setShowStaff: setShowAdmins, isHidden } = useStaffFilter();
   const [sortKey, setSortKey] = useState<SortKey>("lastActive");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
   // The open learner lives in the URL (?learner=<id>) so other admin screens can link to one person.
@@ -248,10 +250,10 @@ export default function TeamProgress() {
   const cohort = useMemo(() => {
     if (!teamQuery.data || !denominators) return [] as ComputedRow[];
     return teamQuery.data
-      .filter((r) => (showAdmins ? true : !r.isAdmin))
+      .filter((r) => !isHidden(r.userId, r.email, r.isAdmin))
       .filter((r) => (tierFilter === "all" ? true : r.tier === tierFilter))
       .map((r) => compute(r, denominators));
-  }, [teamQuery.data, denominators, showAdmins, tierFilter]);
+  }, [teamQuery.data, denominators, isHidden, tierFilter]);
 
   const visible = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -274,7 +276,7 @@ export default function TeamProgress() {
   }, [cohort, search, sortKey, sortDir]);
 
   const stats = useMemo(() => {
-    const activeWeek = cohort.filter((r) => daysSince(r.lastActive) <= 7).length;
+    const activeWeek = cohort.filter((r) => activeThisWeek(r.lastActive)).length;
     const stale = cohort.length - activeWeek;
     const avg =
       cohort.length > 0
@@ -303,15 +305,22 @@ export default function TeamProgress() {
   useEffect(() => {
     const id = linkedRef.current;
     if (loading || !id) return;
-    // Admins are hidden by default, so a linked admin needs them shown before the row exists.
-    if (!showAdmins && teamQuery.data?.some((r) => r.userId === id && r.isAdmin)) {
+    // Staff and test accounts are hidden by default, so a linked one needs them shown before the row exists.
+    if (teamQuery.data?.some((r) => r.userId === id && isHidden(r.userId, r.email, r.isAdmin))) {
       setShowAdmins(true);
       return;
     }
     document.getElementById(`learner-${id}`)?.scrollIntoView({ block: "start" });
     linkedRef.current = null;
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs once for the linked learner, not on every row toggle
-  }, [loading, showAdmins]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs for a linked learner only; a plain row toggle leaves linkedRef empty
+  }, [loading, showAdmins, expanded]);
+  // The This week card opens a learner here: clear filters that could hide their row, open it and scroll to it.
+  const openLearner = (id: string) => {
+    setSearch("");
+    setTierFilter("all");
+    linkedRef.current = id;
+    setExpanded(id);
+  };
   const retry = () => {
     if (teamQuery.error) void teamQuery.refetch();
     if (catalogQuery.error) void catalogQuery.refetch();
@@ -373,12 +382,14 @@ export default function TeamProgress() {
             <StatCard icon={Activity} label="Active in last 7 days" value={String(stats.activeWeek)} />
             <StatCard
               icon={AlertTriangle}
-              label="Inactive 7+ days"
+              label="Inactive or never started"
               value={String(stats.stale)}
               tone="warn"
             />
             <StatCard icon={Gauge} label="Average completion" value={`${stats.avg}%`} />
           </div>
+
+          <ThisWeekCard learners={cohort} onOpenLearner={openLearner} />
 
           <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
             <Input
@@ -425,12 +436,7 @@ export default function TeamProgress() {
                 </SelectContent>
               </Select>
             )}
-            <div className="flex items-center gap-2 sm:ml-auto">
-              <Switch id="show-admins" checked={showAdmins} onCheckedChange={setShowAdmins} />
-              <Label htmlFor="show-admins" className="text-xs text-muted-foreground">
-                Show admin accounts
-              </Label>
-            </div>
+            <StaffAccountsSwitch checked={showAdmins} onCheckedChange={setShowAdmins} className="sm:ml-auto" />
           </div>
 
           {visible.length === 0 ? (

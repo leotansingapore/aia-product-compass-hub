@@ -5,6 +5,7 @@ import { PlatformControls } from '@/components/admin/PlatformControls';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Button } from '@/components/ui/button';
 import { Pencil, ArrowRight } from 'lucide-react';
+import { NeedsYouStrip, CountBadge, useAdminNeedsYou } from '@/components/admin/NeedsYouStrip';
 
 // Each admin panel is heavy (data tables, charts, mutations). The dashboard
 // has 10 tabs but a single visit only ever uses 1–2 of them. Lazy-load each
@@ -33,15 +34,23 @@ import { isProductAnalyticsAdmin } from '@/lib/productAnalyticsAccess';
 import { ProductAnalyticsPanel } from '@/components/product-analytics/ProductAnalyticsPanel';
 
 export default function AdminDashboard() {
-  const [searchParams] = useSearchParams();
-  const initialTab = searchParams.get('tab') || 'users';
+  const [searchParams, setSearchParams] = useSearchParams();
+  // The tab lives in the URL, so a link to ?tab=feedback switches tabs even when the dashboard is already open.
+  const tab = searchParams.get('tab') || 'users';
+  const setTab = (value: string) =>
+    setSearchParams((prev) => {
+      const next = new URLSearchParams(prev);
+      next.set('tab', value);
+      return next;
+    }, { replace: true });
+  const needsYou = useAdminNeedsYou();
   const tabListRef = useRef<HTMLDivElement>(null);
   // The tab row scrolls sideways on a phone, so a link to a later tab (?tab=feedback) opened with it out of sight.
   useEffect(() => {
     const list = tabListRef.current;
     const active = list?.querySelector<HTMLElement>('[data-state="active"]');
     if (list && active) list.scrollLeft = active.offsetLeft - list.offsetLeft - (list.clientWidth - active.offsetWidth) / 2;
-  }, []);
+  }, [tab]);
   // Product is the developer's view of which screens get opened. Gated on the
   // developer's account, not admin_role: the academy's admins did not ask
   // for it, and the SQL behind it answers only the same account.
@@ -53,9 +62,7 @@ export default function AdminDashboard() {
       title="Admin Dashboard"
       description="Unified user management dashboard for registration to activation."
     >
-      <div className="mb-4">
-        <PlatformControls />
-      </div>
+      <NeedsYouStrip className="mb-4" />
 
       {/* Admin shortcut cards — for tools that don't fit the tabbed dashboard. */}
       <div className="mb-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -98,7 +105,7 @@ export default function AdminDashboard() {
           </div>
         </Link>
       </div>
-      <Tabs defaultValue={initialTab}>
+      <Tabs value={tab} onValueChange={setTab}>
         <div className="relative -mx-1 sm:mx-0 mb-4 sm:mb-6">
           <TabsList ref={tabListRef} className="w-full h-auto gap-0 !bg-transparent !p-0 border-b border-border rounded-none justify-start flex overflow-x-auto sm:flex-wrap scrollbar-none px-1 sm:px-0">
           <TabsTrigger
@@ -142,6 +149,7 @@ export default function AdminDashboard() {
           >
             <Inbox className="h-4 w-4 shrink-0" />
             <span>Tier Requests</span>
+            <CountBadge count={needsYou.tierRequests} />
           </TabsTrigger>
           <TabsTrigger
             value="feedback"
@@ -149,6 +157,7 @@ export default function AdminDashboard() {
           >
             <MessageSquare className="h-4 w-4 shrink-0" />
             <span>Feedback</span>
+            <CountBadge count={needsYou.feedback} />
           </TabsTrigger>
           <TabsTrigger
             value="categories"
@@ -234,6 +243,11 @@ export default function AdminDashboard() {
           </TabsContent>
         )}
       </Tabs>
+
+      {/* Rarely used and affects every user, so it sits below the daily work. */}
+      <div className="mt-8">
+        <PlatformControls />
+      </div>
     </AdminLayout>
   );
 }
