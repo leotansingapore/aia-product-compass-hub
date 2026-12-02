@@ -71,6 +71,8 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
   const [direction, setDirection] = useState<1 | -1>(1);
   const [paused, setPaused] = useState(false);
   const [progress, setProgress] = useState(0);
+  // Phones have no hover to pause on, so there the tour waits for Next instead of moving on mid-read.
+  const [canHover] = useState(() => window.matchMedia?.("(hover: hover)").matches ?? true);
 
   const userName = useMemo(() => {
     const raw = user?.email?.split("@")[0] ?? "there";
@@ -251,17 +253,22 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
 
   useEffect(() => {
     if (!open) return;
+    // Lock the root too: phone browsers still scroll the page behind when only body is locked.
+    const root = document.documentElement;
     const prevOverflow = document.body.style.overflow;
+    const prevRootOverflow = root.style.overflow;
     document.body.style.overflow = "hidden";
+    root.style.overflow = "hidden";
     return () => {
       document.body.style.overflow = prevOverflow;
+      root.style.overflow = prevRootOverflow;
     };
   }, [open]);
 
   useEffect(() => {
     if (!open) return;
     setProgress(0);
-    if (paused || isLast) return;
+    if (paused || isLast || !canHover) return;
     const startedAt = performance.now();
     let raf = 0;
     const tick = () => {
@@ -276,7 +283,7 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [open, index, paused, isLast, next]);
+  }, [open, index, paused, isLast, next, canHover]);
 
   if (!open) return null;
 
@@ -351,7 +358,7 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
               />
 
               {/* Parallax floating text + visual */}
-              <div className="relative z-10 flex h-full flex-col overflow-y-auto px-4 pb-32 sm:px-6 md:px-16 md:pb-0">
+              <div className="relative z-10 flex h-full flex-col overflow-y-auto overscroll-contain px-4 pb-32 sm:px-6 md:px-16 md:pb-0">
                 <div className="flex items-center gap-3 pt-4 sm:pt-5 md:pt-8">
                   <div
                     className={cn(
