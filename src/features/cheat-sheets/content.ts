@@ -91,7 +91,7 @@ function extractDescription(body: string): string {
   // Look for "> **The one idea:** ..." pattern first
   const oneIdea = body.match(/^>\s*\*\*The one idea:\*\*\s*(.+)/m);
   if (oneIdea) {
-    return oneIdea[1].replace(/<[^>]+>/g, "").trim().slice(0, 240);
+    return oneIdea[1].replace(/<[^>]+>/g, "").replace(/\*+/g, "").trim().slice(0, 240);
   }
   // Otherwise: first non-heading, non-quote, non-empty line after the H1
   const lines = body.split("\n");
@@ -107,10 +107,10 @@ function extractDescription(body: string): string {
     }
     if (trimmed.startsWith("#")) continue;
     if (trimmed.startsWith(">")) {
-      return trimmed.replace(/^>+\s*/, "").replace(/\*\*/g, "").slice(0, 240);
+      return trimmed.replace(/^>+\s*/, "").replace(/\*+/g, "").slice(0, 240);
     }
     if (trimmed.startsWith("|") || trimmed.startsWith("-") || trimmed.startsWith("*")) continue;
-    return trimmed.slice(0, 240);
+    return trimmed.replace(/\*+/g, "").slice(0, 240);
   }
   return "";
 }
