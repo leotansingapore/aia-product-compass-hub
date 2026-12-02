@@ -4,6 +4,7 @@ import { CheckCircle2, ChevronRight, Compass, Lock } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import { getAllWeeks, TOTAL_DAYS } from "@/features/first-14-days/content";
 import { useFirst14DaysProgress } from "@/hooks/first-14-days/useFirst14DaysProgress";
@@ -14,7 +15,7 @@ import { prefetchHandlers, prefetchRoute } from "@/utils/routePrefetch";
 
 export default function First14Days() {
   const weeks = getAllWeeks();
-  const { completedCount, isDayComplete, isUnlocked } = useFirst14DaysProgress();
+  const { completedCount, isDayComplete, isUnlocked, isLoading } = useFirst14DaysProgress();
   const { isActualAdmin } = useAdmin();
   const { tier } = useUserTier();
   // Explorers unlock each day by completing the one before. Papers-takers and
@@ -76,22 +77,36 @@ export default function First14Days() {
           </div>
           {/* Today: the one place to start the day (F100). */}
           <div className="flex flex-col gap-3 rounded-xl border border-border/60 bg-background/70 p-4 sm:flex-row sm:items-center sm:justify-between">
-            <div className="min-w-0">
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-primary">
-                {courseDone ? `All ${TOTAL_DAYS} days done` : `Today: Day ${firstIncomplete}`}
-              </p>
-              {!courseDone && todayTitle && <p className="mt-0.5 font-medium leading-snug">{todayTitle}</p>}
-              <p className="mt-1 text-xs text-muted-foreground tabular-nums">
-                {totalDone} of {TOTAL_DAYS} days done
-              </p>
-            </div>
-            {/* Finishing Day 14 opens Papers-taker (notify-f14-finished), so Pre-RNF is the next step. */}
-            <Button asChild size="lg" className="shrink-0 gap-2">
-              <Link to={courseDone ? "/learning-track/pre-rnf" : `/learning-track/first-14-days/day/${firstIncomplete}`}>
-                {courseDone ? "Start Pre-RNF" : `Start Day ${firstIncomplete}`}
-                <ChevronRight className="h-4 w-4" />
-              </Link>
-            </Button>
+            {isLoading ? (
+              // Progress is not known yet: a placeholder beats showing Day 1 to someone on Day 9.
+              <div className="flex flex-1 flex-col gap-3 sm:flex-row sm:items-center sm:justify-between" role="status" aria-busy="true" aria-label="Loading your progress">
+                <div className="space-y-2">
+                  <Skeleton className="h-3 w-24" />
+                  <Skeleton className="h-5 w-56 max-w-full" />
+                  <Skeleton className="h-3 w-28" />
+                </div>
+                <Skeleton className="h-11 w-36 shrink-0" />
+              </div>
+            ) : (
+              <>
+                <div className="min-w-0">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                    {courseDone ? `All ${TOTAL_DAYS} days done` : `Today: Day ${firstIncomplete}`}
+                  </p>
+                  {!courseDone && todayTitle && <p className="mt-0.5 font-medium leading-snug">{todayTitle}</p>}
+                  <p className="mt-1 text-xs text-muted-foreground tabular-nums">
+                    {totalDone} of {TOTAL_DAYS} days done
+                  </p>
+                </div>
+                {/* Finishing Day 14 opens Papers-taker (notify-f14-finished), so Pre-RNF is the next step. */}
+                <Button asChild size="lg" className="shrink-0 gap-2">
+                  <Link to={courseDone ? "/learning-track/pre-rnf" : `/learning-track/first-14-days/day/${firstIncomplete}`}>
+                    {courseDone ? "Start Pre-RNF" : `Start Day ${firstIncomplete}`}
+                    <ChevronRight className="h-4 w-4" />
+                  </Link>
+                </Button>
+              </>
+            )}
           </div>
         </CardContent>
       </Card>
