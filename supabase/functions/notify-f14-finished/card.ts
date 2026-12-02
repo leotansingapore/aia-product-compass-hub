@@ -16,6 +16,10 @@ export type Learner = {
   alertedAt: string | null;
 };
 
+export const LAST_DAY = 14;
+
+const isDemo = (email: string | null) => !!email?.toLowerCase().endsWith("@demo.com");
+
 /** Why this finish is not alerted, or null when it should be. */
 export function skipReason(l: Learner, now: number): string | null {
   if (l.alertedAt) return "already alerted";
@@ -23,8 +27,17 @@ export function skipReason(l: Learner, now: number): string | null {
   if (now - Date.parse(l.finishedAt) > FRESH_MS) return "not a fresh finish";
   if (COMMITTED_TIERS.includes(l.tier ?? "")) return "not an explorer";
   if (l.isAdmin) return "admin";
-  if (l.email?.toLowerCase().endsWith("@demo.com")) return "demo account";
+  if (isDemo(l.email)) return "demo account";
   return null;
+}
+
+/**
+ * Finishing every day opens Papers-taker by itself (Leo, 2026-12-02): no request,
+ * no admin. Only an Explorer moves. Demo logins stay Explorers because the
+ * browser tests lean on user@demo.com being one.
+ */
+export function opensPapersTaker(l: Learner, daysDone: number): boolean {
+  return daysDone === LAST_DAY && !COMMITTED_TIERS.includes(l.tier ?? "") && !l.isAdmin && !isDemo(l.email);
 }
 
 // Learner-typed text goes only into plain_text, never markdown, so a name like

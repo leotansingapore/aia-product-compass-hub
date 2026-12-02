@@ -1,6 +1,6 @@
 // deno test supabase/functions/notify-f14-finished/card.test.ts
 import { assert, assertEquals } from "https://deno.land/std@0.190.0/testing/asserts.ts";
-import { buildMessages, FRESH_MS, skipReason } from "./card.ts";
+import { buildMessages, FRESH_MS, opensPapersTaker, skipReason } from "./card.ts";
 
 const now = Date.parse("2026-10-06T02:00:00Z");
 const base = {
@@ -28,6 +28,18 @@ Deno.test("everything else is skipped", () => {
   assertEquals(skipReason({ ...base, tier: "level_2" }, now), "not an explorer");
   assertEquals(skipReason({ ...base, isAdmin: true }, now), "admin");
   assertEquals(skipReason({ ...base, email: "user@DEMO.com" }, now), "demo account");
+});
+
+Deno.test("all 14 days opens Papers-taker for an Explorer only", () => {
+  assert(opensPapersTaker(base, 14));
+  assert(opensPapersTaker({ ...base, tier: null }, 14));
+  // An old finish opens it too: freshness and the alert mark only gate the Lark card.
+  assert(opensPapersTaker({ ...base, finishedAt: "2026-01-01T00:00:00Z", alertedAt: "2026-01-01T00:00:01Z" }, 14));
+  assert(!opensPapersTaker(base, 13));
+  assert(!opensPapersTaker({ ...base, tier: "papers_taker" }, 14));
+  assert(!opensPapersTaker({ ...base, tier: "post_rnf" }, 14));
+  assert(!opensPapersTaker({ ...base, isAdmin: true }, 14));
+  assert(!opensPapersTaker({ ...base, email: "user@demo.com" }, 14));
 });
 
 Deno.test("learner text is never markdown and cannot ping the group", () => {

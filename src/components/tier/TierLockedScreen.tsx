@@ -108,8 +108,8 @@ export function TierLockedScreen({
         {nextTier && !nextTierIsEnough && requiredMeta && (
           <p className="max-w-md text-xs text-muted-foreground">
             Heads up: {TIER_META[nextTier].label} is the next step and still doesn&rsquo;t include{' '}
-            {sectionLabel}. You&rsquo;ll reach it at {requiredMeta.label}. Say so in your request and
-            an admin can move you straight there.
+            {sectionLabel}. You&rsquo;ll reach it at {requiredMeta.label}.
+            {currentTier !== 'explorer' && ' Say so in your request and an admin can move you straight there.'}
           </p>
         )}
 

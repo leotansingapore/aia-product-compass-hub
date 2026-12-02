@@ -5,6 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useAdmin } from "@/hooks/useAdmin";
 import { TOTAL_DAYS } from "@/features/first-14-days/summaries";
+import { userTierQueryKey } from "@/hooks/useUserTier";
 
 const LEGACY_KEY = "first-14-days-progress-v1";
 const MIGRATION_FLAG = "first-14-days-migration-done";
@@ -329,15 +330,17 @@ export function useFirst14DaysProgress() {
         dayNumber,
         patch: { quiz_passed_at: new Date().toISOString() },
       });
-      // Finishing the course pings the recruiting team's Lark group. The
-      // function decides who counts (Explorers only); it never blocks the learner.
+      // Finishing the course opens Papers-taker and pings the recruiting team's
+      // Lark group. The function decides who counts (Explorers only); it never
+      // blocks the learner. Refetching the tier unlocks the app without a reload.
       if (dayNumber === TOTAL_DAYS) {
         supabase.functions.invoke("notify-f14-finished").then(({ error }) => {
           if (error) console.warn("notify-f14-finished failed (non-blocking):", error);
+          qc.invalidateQueries({ queryKey: userTierQueryKey(userId) });
         });
       }
     },
-    [userId, daysMap, upsertMutation],
+    [userId, daysMap, upsertMutation, qc],
   );
 
   const reset = useCallback(async () => {

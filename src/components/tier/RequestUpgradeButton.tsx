@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   Dialog,
   DialogContent,
@@ -69,6 +70,33 @@ export function RequestUpgradeButton({
       },
     );
   };
+
+  // Papers-taker opens by itself when First 14 Days is finished
+  // (notify-f14-finished), so an Explorer is pointed at the course, never a request.
+  if (fromTier === 'explorer') {
+    const go = (
+      <Button asChild className={cn('gap-1.5', compact && 'h-8 text-xs', className)}>
+        <Link to="/learning-track/first-14-days" onClick={() => setOpen(false)}>
+          Finish First 14 Days to unlock
+          <ArrowRight className="h-4 w-4" />
+        </Link>
+      </Button>
+    );
+    if (!dialogOnly) return go;
+    return (
+      <Dialog open={open} onOpenChange={setOpen}>
+        <DialogContent className="sm:max-w-[440px]">
+          <DialogHeader>
+            <DialogTitle>{toMeta.label} unlocks after First 14 Days</DialogTitle>
+            <DialogDescription className="pt-2">
+              Mark all 14 days complete and {toMeta.label} opens straight away. No request needed.
+            </DialogDescription>
+          </DialogHeader>
+          <DialogFooter>{go}</DialogFooter>
+        </DialogContent>
+      </Dialog>
+    );
+  }
 
   if (hasPending) {
     return (
