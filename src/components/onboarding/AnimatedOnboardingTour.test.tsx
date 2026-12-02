@@ -25,7 +25,8 @@ describe("welcome tour pacing (F65, F118)", () => {
     withHover(false);
     renderTour();
     act(() => vi.advanceTimersByTime(20_000));
-    expect(screen.getByText(/^1 \/ \d+$/)).toBeTruthy();
+    // Four slides, none about stages an Explorer cannot open yet.
+    expect(screen.getByText("1 / 4")).toBeTruthy();
   });
 
   it("still moves on by itself with a mouse", () => {
