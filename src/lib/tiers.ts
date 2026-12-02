@@ -48,7 +48,7 @@ export const TIER_META: Record<TierLevel, TierMeta> = {
   post_rnf: {
     label: 'Post-RNF',
     shortLabel: 'Post-RNF',
-    description: 'Licensed consultant — full access',
+    description: 'Licensed consultant with full access',
     icon: Building2,
     badgeClass:
       'border-emerald-300 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-300 dark:border-emerald-800',
