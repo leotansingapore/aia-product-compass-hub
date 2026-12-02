@@ -290,7 +290,7 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
                     <td className="px-2 py-2 text-center">
                       <span
                         className={cn(
-                          "inline-flex min-w-[3rem] justify-center rounded-md px-2 py-0.5 text-xs font-semibold tabular-nums",
+                          "inline-flex min-w-[3rem] justify-center whitespace-nowrap rounded-md px-2 py-0.5 text-xs font-semibold tabular-nums",
                           pct === 1
                             ? "bg-green-500/15 text-green-700 dark:text-green-300"
                             : "bg-muted text-muted-foreground",

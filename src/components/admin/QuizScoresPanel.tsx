@@ -8,7 +8,6 @@ import { Progress } from '@/components/ui/progress';
 import { Button } from '@/components/ui/button';
 import {
   Table,
-  TableBody,
   TableCell,
   TableHead,
   TableHeader,
@@ -247,7 +246,8 @@ function UserQuizRow({ stat }: { stat: UserQuizStat }) {
   const hasTaken = stat.has_taken_quiz;
 
   return (
-    <Collapsible open={open} onOpenChange={hasTaken ? setOpen : undefined}>
+    <Collapsible asChild open={open} onOpenChange={hasTaken ? setOpen : undefined}>
+      <tbody>
       <CollapsibleTrigger asChild>
         <TableRow className={`${hasTaken ? 'cursor-pointer' : ''} hover:bg-muted/50 group ${!hasTaken ? 'opacity-60' : ''}`}>
           <TableCell className="font-medium">
@@ -303,6 +303,7 @@ function UserQuizRow({ stat }: { stat: UserQuizStat }) {
           </TableCell>
         </TableRow>
       </CollapsibleContent>
+      </tbody>
     </Collapsible>
   );
 }
@@ -478,7 +479,7 @@ export function QuizScoresPanel() {
           </CardHeader>
           <CardContent className="p-0">
             <Table>
-              <TableHeader>
+              <TableHeader className="whitespace-nowrap">
                 <TableRow>
                   <TableHead className="w-[240px]">User</TableHead>
                   <TableHead className="text-center">Best Score</TableHead>
@@ -487,11 +488,10 @@ export function QuizScoresPanel() {
                   <TableHead className="text-center">Last Attempt</TableHead>
                 </TableRow>
               </TableHeader>
-              <TableBody>
-                {filtered.map(stat => (
-                  <UserQuizRow key={stat.user_id} stat={stat} />
-                ))}
-              </TableBody>
+              {/* Each row renders its own <tbody> so the drill-down row can open under it. */}
+              {filtered.map(stat => (
+                <UserQuizRow key={stat.user_id} stat={stat} />
+              ))}
             </Table>
           </CardContent>
         </Card>

@@ -220,7 +220,7 @@ export default function First60DaysAdmin() {
       ) : (
       <div className="overflow-x-auto rounded-md border">
         <table className="w-full min-w-[900px] text-sm">
-          <thead className="bg-muted/50 text-left text-xs uppercase tracking-wide text-muted-foreground">
+          <thead className="bg-muted/50 text-left text-xs uppercase tracking-wide text-muted-foreground whitespace-nowrap">
             <tr>
               <th className="px-3 py-2">Day</th>
               <th className="px-3 py-2">Title</th>
@@ -228,7 +228,8 @@ export default function First60DaysAdmin() {
               <th className="px-3 py-2">Video URL</th>
               <th className="px-3 py-2">Duration (sec)</th>
               <th className="px-3 py-2">Published</th>
-              <th className="px-3 py-2 text-right">Save</th>
+              {/* Save stays pinned on the right so it is reachable without scrolling sideways. */}
+              <th className="sticky right-0 bg-muted px-3 py-2 text-right">Save</th>
             </tr>
           </thead>
           <tbody className="divide-y">
@@ -237,7 +238,7 @@ export default function First60DaysAdmin() {
               const busy = upsertMutation.isPending && upsertMutation.variables?.dayNumber === day.dayNumber;
               return (
                 <tr key={day.dayNumber} className={dirty ? "bg-primary/5" : ""}>
-                  <td className="px-3 py-2 align-top">
+                  <td className="px-3 py-2 align-top whitespace-nowrap">
                     <div className="flex flex-col gap-1">
                       <span className="font-semibold">Day {day.dayNumber}</span>
                       <Badge variant="outline" className="w-fit">
@@ -245,12 +246,13 @@ export default function First60DaysAdmin() {
                       </Badge>
                     </div>
                   </td>
-                  <td className="px-3 py-2 align-top">
+                  <td className="min-w-[180px] px-3 py-2 align-top">
                     <span className="text-foreground">{day.title}</span>
                   </td>
                   <td className="px-3 py-2 align-top">
                     <Input
                       type="url"
+                      className="min-w-[240px]"
                       placeholder="https://docs.google.com/presentation/d/.../embed"
                       value={(effectiveValue(day.dayNumber, "slides_url") as string | null) ?? ""}
                       onChange={(e) =>
@@ -261,6 +263,7 @@ export default function First60DaysAdmin() {
                   <td className="px-3 py-2 align-top">
                     <Input
                       type="url"
+                      className="min-w-[240px]"
                       placeholder="https://youtu.be/..."
                       value={(effectiveValue(day.dayNumber, "video_url") as string | null) ?? ""}
                       onChange={(e) =>
@@ -294,9 +297,10 @@ export default function First60DaysAdmin() {
                       onCheckedChange={(c) => setDraft(day.dayNumber, { published: c })}
                     />
                   </td>
-                  <td className="px-3 py-2 align-top text-right">
+                  <td className="sticky right-0 bg-background px-3 py-2 align-top text-right">
                     <Button
                       size="sm"
+                      aria-label={`Save day ${day.dayNumber}`}
                       variant={dirty ? "default" : "ghost"}
                       disabled={!dirty || busy}
                       onClick={() =>

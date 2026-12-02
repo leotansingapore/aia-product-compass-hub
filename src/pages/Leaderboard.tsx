@@ -55,7 +55,7 @@ function RankIcon({ rank }: { rank: number }) {
   if (rank === 2) return <Medal className="h-5 w-5" style={{ color: RANK_SILVER }} />;
   if (rank === 3) return <Award className="h-5 w-5" style={{ color: RANK_BRONZE }} />;
   return (
-    <span className="text-sm font-semibold text-muted-foreground tabular-nums">#{rank}</span>
+    <span className="whitespace-nowrap text-sm font-semibold text-muted-foreground tabular-nums">#{rank}</span>
   );
 }
 
@@ -246,7 +246,7 @@ function LeaderboardTable({
                 onClick={() => setExpanded(isOpen ? null : row.userId)}
                 className="flex w-full items-center gap-3 p-3 text-left hover:bg-muted/40"
               >
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center">
+                <div className="flex h-8 w-10 shrink-0 items-center justify-center">
                   <RankIcon rank={row.rank} />
                 </div>
                 <div className="min-w-0 flex-1">

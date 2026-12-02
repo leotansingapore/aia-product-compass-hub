@@ -8,7 +8,6 @@ import { Progress } from '@/components/ui/progress';
 import { Button } from '@/components/ui/button';
 import {
   Table,
-  TableBody,
   TableCell,
   TableHead,
   TableHeader,
@@ -83,7 +82,7 @@ function StatusDot({ status }: { status: UserStatus }) {
 function StatusBadge({ status }: { status: UserStatus }) {
   if (status === 'active') {
     return (
-      <Badge variant="outline" className="border-emerald-300 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-400 dark:border-emerald-800 gap-1">
+      <Badge variant="outline" className="border-emerald-300 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-400 dark:border-emerald-800 gap-1 whitespace-nowrap">
         <CheckCircle2 className="h-3 w-3" />
         Active
       </Badge>
@@ -91,14 +90,14 @@ function StatusBadge({ status }: { status: UserStatus }) {
   }
   if (status === 'at-risk') {
     return (
-      <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-400 dark:border-amber-800 gap-1">
+      <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-400 dark:border-amber-800 gap-1 whitespace-nowrap">
         <AlertTriangle className="h-3 w-3" />
         At Risk
       </Badge>
     );
   }
   return (
-    <Badge variant="outline" className="text-muted-foreground gap-1">
+    <Badge variant="outline" className="text-muted-foreground gap-1 whitespace-nowrap">
       <Clock className="h-3 w-3" />
       Not started
     </Badge>
@@ -185,7 +184,7 @@ function UserRow({ stat }: { stat: UserStudyStat }) {
 
   return (
     <Collapsible open={open} onOpenChange={setOpen} asChild>
-      <>
+      <tbody>
         <CollapsibleTrigger asChild>
           <TableRow className={cn('cursor-pointer hover:bg-muted/50 transition-colors', !stat.has_studied && 'opacity-60')}>
             <TableCell className="w-[40px] pl-3 pr-0">
@@ -249,7 +248,7 @@ function UserRow({ stat }: { stat: UserStudyStat }) {
             </TableCell>
           </TableRow>
         </CollapsibleContent>
-      </>
+      </tbody>
     </Collapsible>
   );
 }
@@ -625,7 +624,7 @@ export function StudyProgressPanel() {
         <Card>
           <CardContent className="p-0">
             <Table>
-              <TableHeader>
+              <TableHeader className="whitespace-nowrap">
                 <TableRow>
                   <TableHead className="w-[40px] pl-3 pr-0"></TableHead>
                   <TableHead>User</TableHead>
@@ -635,11 +634,10 @@ export function StudyProgressPanel() {
                   <TableHead>Status</TableHead>
                 </TableRow>
               </TableHeader>
-              <TableBody>
-                {filtered.map((stat) => (
-                  <UserRow key={stat.user_id} stat={stat} />
-                ))}
-              </TableBody>
+              {/* Each row renders its own <tbody> so the drill-down row can open under it. */}
+              {filtered.map((stat) => (
+                <UserRow key={stat.user_id} stat={stat} />
+              ))}
             </Table>
           </CardContent>
         </Card>

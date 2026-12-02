@@ -300,7 +300,7 @@ export default function First60DaysProgress() {
         </div>
       ) : (
       <div className="overflow-x-auto rounded-md border">
-        <table className="w-full min-w-[720px] text-sm">
+        <table className="w-full min-w-[720px] whitespace-nowrap text-sm">
           <thead className="bg-muted/50 text-left text-xs uppercase tracking-wide text-muted-foreground">
             <tr>
               <th className="px-3 py-2">
