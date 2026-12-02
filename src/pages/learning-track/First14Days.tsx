@@ -93,6 +93,7 @@ export default function First14Days() {
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {weekStats.map(({ week, weekDone, totalDays, allDone, inProgress, entryDay }) => {
           const href = `/learning-track/first-14-days/day/${entryDay.dayNumber}`;
+          const weekLocked = !effectiveUnlocked(entryDay.dayNumber);
 
           return (
             <Card
@@ -139,25 +140,19 @@ export default function First14Days() {
                         ) : (
                           <span className="h-3.5 w-3.5 rounded-full border border-muted-foreground/40 shrink-0" />
                         )}
-                        {unlocked ? (
-                          <Link
-                            to={`/learning-track/first-14-days/day/${d.dayNumber}`}
-                            {...prefetchHandlers(`/learning-track/first-14-days/day/${d.dayNumber}`)}
-                            className="hover:text-primary transition-colors line-clamp-1"
-                          >
-                            <span className="text-muted-foreground tabular-nums mr-2">
-                              Day {d.dayNumber}
-                            </span>
-                            <span className={cn(done && "text-muted-foreground line-through")}>
-                              {d.title}
-                            </span>
-                          </Link>
-                        ) : (
-                          <span className="line-clamp-1 text-muted-foreground/60">
-                            <span className="tabular-nums mr-2">Day {d.dayNumber}</span>
-                            <span>{d.title}</span>
+                        {/* A locked day opens its lock card, which says what opens it. */}
+                        <Link
+                          to={`/learning-track/first-14-days/day/${d.dayNumber}`}
+                          {...prefetchHandlers(`/learning-track/first-14-days/day/${d.dayNumber}`)}
+                          className={cn("hover:text-primary transition-colors line-clamp-1", !unlocked && "text-muted-foreground")}
+                        >
+                          <span className="text-muted-foreground tabular-nums mr-2">
+                            Day {d.dayNumber}
                           </span>
-                        )}
+                          <span className={cn(done && "text-muted-foreground line-through")}>
+                            {d.title}
+                          </span>
+                        </Link>
                       </li>
                     );
                   })}
@@ -166,11 +161,24 @@ export default function First14Days() {
                   <span className="text-xs text-muted-foreground tabular-nums">
                     {weekDone} of {totalDays} days
                   </span>
-                  <Button asChild variant="outline" size="sm" className="gap-1.5 text-xs">
-                    <Link to={href} {...prefetchHandlers(href)}>
-                      {allDone ? "Review" : inProgress ? "Continue" : "Start"}
-                      <ChevronRight className="h-3.5 w-3.5" />
-                    </Link>
+                  <Button
+                    asChild={!weekLocked}
+                    variant="outline"
+                    size="sm"
+                    className="gap-1.5 text-xs"
+                    disabled={weekLocked}
+                  >
+                    {weekLocked ? (
+                      <>
+                        Opens after Day {entryDay.dayNumber - 1}
+                        <Lock className="h-3.5 w-3.5" />
+                      </>
+                    ) : (
+                      <Link to={href} {...prefetchHandlers(href)}>
+                        {allDone ? "Review" : inProgress ? "Continue" : "Start"}
+                        <ChevronRight className="h-3.5 w-3.5" />
+                      </Link>
+                    )}
                   </Button>
                 </div>
               </CardContent>
