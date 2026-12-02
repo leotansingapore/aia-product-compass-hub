@@ -1,6 +1,8 @@
 import { useState, useEffect, useCallback, useMemo } from "react";
-import { useParams, useNavigate, useLocation } from "react-router-dom";
+import { useParams, useNavigate, useLocation, useSearchParams } from "react-router-dom";
+import { Eye, Pencil } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { ProductHeader } from "@/components/product-detail/ProductHeader";
 import { ProductUsefulLinks } from "@/components/product-detail/ProductUsefulLinks";
@@ -110,7 +112,20 @@ export default function ProductDetail() {
   const navigate = useNavigate();
   const location = useLocation();
   const { isAdmin } = useAdmin();
-  const isAdminMode = isAdmin;
+  // Admins read the lesson like a learner first; Edit (?edit=1) switches to the editor (triage design call 3).
+  // In the URL, not state: opening the editor moves to the first lesson's route, which remounts this page.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const editing = searchParams.get("edit") === "1";
+  const isAdminMode = isAdmin && editing;
+  // Reorders, new folders and unsaved edits live in the editor, so closing it loses them: ask first.
+  const [editorPending, setEditorPending] = useState(false);
+  const [confirmDiscard, setConfirmDiscard] = useState(false);
+  useEffect(() => {
+    if (!isAdminMode || !editorPending) return;
+    const warn = (e: BeforeUnloadEvent) => e.preventDefault();
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [isAdminMode, editorPending]);
 
   const coreRedirect = productSlugOrId ? LEGACY_TO_CORE_SLUG[productSlugOrId] : undefined;
 
@@ -167,9 +182,9 @@ export default function ProductDetail() {
       if (index !== null && currentVideos[index]) {
         const video = currentVideos[index];
         const slug = getVideoSlug(video.title);
-        navigate(`/product/${productSlugOrId}/${slug}`, { replace: true });
+        navigate(`/product/${productSlugOrId}/${slug}${location.search}`, { replace: true });
       } else {
-        navigate(`/product/${productSlugOrId}`, { replace: true });
+        navigate(`/product/${productSlugOrId}${location.search}`, { replace: true });
       }
     }
     setEditingIndexFromUrl(index);
@@ -195,7 +210,7 @@ export default function ProductDetail() {
     } else if (editingIndexFromUrl === null) {
       const firstVideo = serverVideos[0];
       const slug = getVideoSlug(firstVideo.title);
-      navigate(`/product/${productSlugOrId}/${slug}`, { replace: true });
+      navigate(`/product/${productSlugOrId}/${slug}${location.search}`, { replace: true });
       setEditingIndexFromUrl(0);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -250,6 +265,30 @@ export default function ProductDetail() {
   const hasExamProduct = PRODUCTS_WITH_EXAMS.has(product.id);
   const showContinueLearning = hasStudyProduct || hasExamProduct;
   const continueOriginalSlug = getOriginalSlug(product.id);
+  const setEditing = (on: boolean) =>
+    setSearchParams(
+      (p) => {
+        if (on) p.set("edit", "1");
+        else p.delete("edit");
+        return p;
+      },
+      { replace: true },
+    );
+  const toggleEditing = () => {
+    if (editing && editorPending) setConfirmDiscard(true);
+    else setEditing(!editing);
+  };
+  const discardAndClose = () => {
+    videoManagement.handleCancel();
+    setEditorPending(false);
+    setEditing(false);
+  };
+  const editLabel = (
+    <>
+      {editing ? <Eye className="mr-1.5 h-4 w-4" /> : <Pencil className="mr-1.5 h-4 w-4" />}
+      {editing ? "Done editing" : "Edit"}
+    </>
+  );
 
   return (
     <ProtectedPage pageId="product-detail">
@@ -281,6 +320,11 @@ export default function ProductDetail() {
                   onDarkSurface
                 />
               )}
+              {isAdmin && (
+                <Button variant="heroOutline" size="sm" className="font-medium" onClick={toggleEditing}>
+                  {editLabel}
+                </Button>
+              )}
               <BookmarkButton productId={product.id} onDarkSurface />
             </>
           }
@@ -288,6 +332,23 @@ export default function ProductDetail() {
           onDescriptionEdit={isAdminMode ? (newDesc) => handleUpdate('description', newDesc) : undefined}
         />
         
+        <AlertDialog open={confirmDiscard} onOpenChange={setConfirmDiscard}>
+          <AlertDialogContent>
+            <AlertDialogHeader>
+              <AlertDialogTitle>Close the editor without saving?</AlertDialogTitle>
+              <AlertDialogDescription>
+                Some changes are not saved yet, such as a new order or a new folder. Keep editing to save them, or discard them.
+              </AlertDialogDescription>
+            </AlertDialogHeader>
+            <AlertDialogFooter>
+              <AlertDialogCancel>Keep editing</AlertDialogCancel>
+              <AlertDialogAction className="bg-destructive text-destructive-foreground hover:bg-destructive/90" onClick={discardAndClose}>
+                Discard changes
+              </AlertDialogAction>
+            </AlertDialogFooter>
+          </AlertDialogContent>
+        </AlertDialog>
+
         {/* Floating AI Assistant Chat - outside containing div to ensure fixed positioning works */}
         <FloatingAIChat
           productId={product.id}
@@ -295,6 +356,14 @@ export default function ProductDetail() {
         />
 
         <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 py-4 sm:py-4 md:py-8 md:pb-10 animate-fade-in">
+          {/* The hero (and its Edit button) is hidden on phones. */}
+          {isAdmin && (
+            <div className="flex justify-end sm:hidden">
+              <Button variant="outline" size="sm" className="min-h-10 font-medium" onClick={toggleEditing}>
+                {editLabel}
+              </Button>
+            </div>
+          )}
 
           {/* Product Mastery Track callout — only on core products */}
           {getProductMasteryWeek(productSlugOrId) !== undefined && (
@@ -328,6 +397,7 @@ export default function ProductDetail() {
                     onCancel={() => videoManagement.handleCancel()}
                     onCreateCategory={videoManagement.addEmptyFolder}
                     showActionSteps={product ? CMFAS_PRODUCT_IDS.has(product.id) : false}
+                    onPendingChange={setEditorPending}
                   />
                 </ErrorBoundary>
               ) : (

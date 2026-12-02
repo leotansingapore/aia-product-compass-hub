@@ -1,17 +1,20 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ChevronRight, FileText, Search } from "lucide-react";
+import { ChevronRight, FileText, Lock, Search } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
 import {
   getAllSheets,
+  SECTION_FEATURE,
   SECTION_META,
   SECTION_ORDER,
   type CheatSheetEntry,
   type CheatSheetSection,
 } from "@/features/cheat-sheets/content";
+import { useFeatureAccess } from "@/hooks/useFeatureAccess";
+import { TIER_META } from "@/lib/tiers";
 
 function stripCheatSheetSuffix(title: string): string {
   return title
@@ -24,6 +27,7 @@ function stripCheatSheetSuffix(title: string): string {
 export function CheatSheetsList() {
   const [allSheets, setAllSheets] = useState<CheatSheetEntry[] | null>(null);
   const [query, setQuery] = useState("");
+  const { can, lowestTierFor } = useFeatureAccess();
 
   useEffect(() => {
     let cancelled = false;
@@ -105,6 +109,9 @@ export function CheatSheetsList() {
             const sheets = grouped[section];
             if (sheets.length === 0) return null;
             const meta = SECTION_META[section];
+            // A locked card still links through: the sheet's route shows the lock screen with the way to upgrade.
+            const feature = SECTION_FEATURE[section];
+            const opensAt = feature && !can(feature) ? lowestTierFor(feature) : null;
             return (
               <section key={section}>
                 <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2 border-b pb-2">
@@ -112,9 +119,16 @@ export function CheatSheetsList() {
                     <h2 className="text-lg font-semibold tracking-tight sm:text-xl">{meta.title}</h2>
                     <p className="text-xs text-muted-foreground sm:text-sm">{meta.tagline}</p>
                   </div>
-                  <Badge variant="secondary" className="text-xs tabular-nums">
-                    {sheets.length} {sheets.length === 1 ? "card" : "cards"}
-                  </Badge>
+                  {opensAt ? (
+                    <Badge variant="outline" className="gap-1 text-xs">
+                      <Lock className="h-3 w-3" aria-hidden />
+                      Opens at {TIER_META[opensAt].label}
+                    </Badge>
+                  ) : (
+                    <Badge variant="secondary" className="text-xs tabular-nums">
+                      {sheets.length} {sheets.length === 1 ? "card" : "cards"}
+                    </Badge>
+                  )}
                 </div>
 
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -122,12 +136,14 @@ export function CheatSheetsList() {
                     <Link
                       key={`${sheet.section}/${sheet.slug}`}
                       to={`/cheat-sheets/${sheet.section}/${sheet.slug}`}
+                      aria-label={opensAt ? `${stripCheatSheetSuffix(sheet.title)}, opens at ${TIER_META[opensAt].label}` : undefined}
                       className="group"
                     >
                       <Card
                         className={cn(
                           "h-full transition-all hover:border-primary/50 hover:shadow-md",
                           "border-border/60",
+                          opensAt && "opacity-70",
                         )}
                       >
                         <CardHeader className="pb-2">
@@ -135,7 +151,11 @@ export function CheatSheetsList() {
                             <CardTitle className="line-clamp-2 text-sm leading-tight sm:text-base">
                               {stripCheatSheetSuffix(sheet.title)}
                             </CardTitle>
-                            <ChevronRight className="mt-0.5 h-4 w-4 flex-shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
+                            {opensAt ? (
+                              <Lock className="mt-0.5 h-4 w-4 flex-shrink-0 text-muted-foreground" aria-hidden />
+                            ) : (
+                              <ChevronRight className="mt-0.5 h-4 w-4 flex-shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
+                            )}
                           </div>
                           {sheet.weeklyKpi && (
                             <CardDescription className="mt-1 text-xs font-medium text-primary/80">

@@ -6,6 +6,7 @@ import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useAdmin } from "@/hooks/useAdmin";
 import { TOTAL_DAYS } from "@/features/first-14-days/summaries";
 import { userTierQueryKey } from "@/hooks/useUserTier";
+import { onlyMarksRead } from "@/lib/progressPatch";
 
 const LEGACY_KEY = "first-14-days-progress-v1";
 const MIGRATION_FLAG = "first-14-days-migration-done";
@@ -250,11 +251,13 @@ export function useFirst14DaysProgress() {
       });
       return { prev };
     },
-    onError: (err, _input, ctx) => {
+    onError: (err, input, ctx) => {
       if (ctx?.prev) qc.setQueryData(["first-14-days-progress", userId], ctx.prev);
       // Silent rollback is what made the original bug invisible — the user
       // thought they'd finished, then the next day showed locked. Surface it.
       const message = err instanceof Error ? err.message : "Couldn't save your progress";
+      // A missed read mark is written again the next time the lesson end is reached; nothing the learner did was lost.
+      if (onlyMarksRead(input.patch)) return;
       toast.error("Progress didn't save", {
         description: `${message}. Check your connection and try again.`,
       });

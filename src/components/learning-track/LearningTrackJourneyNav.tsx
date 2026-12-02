@@ -11,6 +11,8 @@ import { RequestUpgradeButton } from "@/components/tier/RequestUpgradeButton";
 type JourneyStep = {
   key: "explorer" | "papers_taker" | "post_rnf";
   label: string;
+  /** Fits under the circle on a phone, where the full label is hidden. */
+  short: string;
   desc: string;
   icon: LucideIcon;
   path: string;
@@ -18,9 +20,9 @@ type JourneyStep = {
 };
 
 const JOURNEY_STEPS: ReadonlyArray<JourneyStep> = [
-  { key: "explorer", label: "Your First 14 Days", desc: "Decide the career", icon: Compass, path: "/learning-track/first-14-days", feature: FEATURES.EXPLORER_TRACK },
-  { key: "papers_taker", label: "Papers-taker", desc: "Pre-RNF Training", icon: BookOpen, path: "/learning-track/pre-rnf", feature: FEATURES.PRE_RNF_TRACK },
-  { key: "post_rnf", label: "Post-RNF", desc: "Licensed Consultant", icon: Briefcase, path: "/learning-track/post-rnf", feature: FEATURES.POST_RNF_TRACK },
+  { key: "explorer", label: "Your First 14 Days", short: "First 14 Days", desc: "Decide the career", icon: Compass, path: "/learning-track/first-14-days", feature: FEATURES.EXPLORER_TRACK },
+  { key: "papers_taker", label: "Papers-taker", short: "Pre-RNF", desc: "Pre-RNF Training", icon: BookOpen, path: "/learning-track/pre-rnf", feature: FEATURES.PRE_RNF_TRACK },
+  { key: "post_rnf", label: "Post-RNF", short: "Post-RNF", desc: "Licensed Consultant", icon: Briefcase, path: "/learning-track/post-rnf", feature: FEATURES.POST_RNF_TRACK },
 ] as const;
 
 const NEXT_TIER: Record<string, { to: TierLevel; label: string } | null> = {
@@ -120,7 +122,7 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
               const isLocked = !accessible;
 
               const stepClasses = cn(
-                "group flex items-center gap-2.5 rounded-xl px-2.5 py-2 transition-all sm:px-3",
+                "group flex flex-col items-center gap-1 rounded-xl px-2.5 py-2 transition-all sm:flex-row sm:gap-2.5 sm:px-3",
                 isActive && "bg-primary/10 ring-1 ring-primary/20",
                 !isActive && accessible && "hover:bg-muted/60",
                 isLocked && "cursor-not-allowed opacity-50",
@@ -142,6 +144,12 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
                       <step.icon className={cn("h-5 w-5 sm:h-4 sm:w-4", isActive ? "text-primary" : "text-muted-foreground")} />
                     )}
                   </div>
+                  <span className={cn(
+                    "text-[10px] font-medium leading-none sm:hidden",
+                    isActive ? "text-primary" : "text-muted-foreground",
+                  )}>
+                    {step.short}
+                  </span>
                   <div className="hidden sm:block min-w-0">
                     <p className={cn(
                       "text-xs font-semibold leading-tight truncate",
@@ -179,7 +187,7 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
                 <div key={step.key} className="flex items-center">
                   {idx > 0 && (
                     <div className={cn(
-                      "w-6 sm:w-16 h-0.5 transition-colors",
+                      "w-6 sm:w-16 h-0.5 transition-colors self-start mt-[30px] sm:mt-0 sm:self-center",
                       isDone ? "bg-green-500" : isLocked ? "bg-border border-dashed" : "bg-primary/30",
                     )} />
                   )}

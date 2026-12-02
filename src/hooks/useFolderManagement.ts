@@ -2,6 +2,16 @@ import { useState } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import type { TrainingVideo } from '@/hooks/useProducts';
 
+/** True when a folder made this session still holds no page: it lives only in editor state, so leaving the editor loses it. */
+export function hasUnsavedFolders(emptyFolders: string[], videos: TrainingVideo[]): boolean {
+  return emptyFolders.some(
+    (f) => !videos.some((v) => {
+      const c = String(v.category ?? '');
+      return c === f || c.startsWith(f + '/');
+    }),
+  );
+}
+
 interface UseFolderManagementProps {
   editVideos: TrainingVideo[];
   onUpdateVideo: (index: number, updatedVideo: TrainingVideo) => void;

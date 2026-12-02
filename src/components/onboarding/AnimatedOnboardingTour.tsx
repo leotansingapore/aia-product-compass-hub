@@ -3,16 +3,13 @@ import {
   useState,
   useCallback,
   useMemo,
-  useRef,
   type ReactNode,
-  type CSSProperties,
 } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
 import {
   Sparkles,
   Compass,
-  GraduationCap,
   BookOpen,
   Mic,
   Bot,
@@ -24,13 +21,6 @@ import {
   CheckCircle2,
   Flame,
   Star,
-  Play,
-  MessageSquare,
-  Heart,
-  Shield,
-  TrendingUp,
-  Stethoscope,
-  Gift,
   Award,
   Pause,
 } from "lucide-react";
@@ -111,71 +101,11 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
           </>
         ),
         subtitle:
-          "First 14 days, first 30 days, first 60 days — each unlocks day-by-day so you never feel lost.",
+          "Start with Your First 14 Days, one short read a day. Pre-RNF and Post-RNF training come next.",
         icon: Compass,
         bg: "from-[#022c22] via-[#064e3b] to-[#047857]",
         accent: "from-emerald-400 to-teal-400",
         visual: <JourneyVisual />,
-      },
-      {
-        id: "products",
-        eyebrow: "Product Knowledge",
-        title: (
-          <>
-            Every product, <span className="text-sky-300">organised and explained</span>
-          </>
-        ),
-        subtitle:
-          "Investment, Endowment, Whole Life, Term, and Medical — deep-dive pages, videos, and use cases.",
-        icon: BookOpen,
-        bg: "from-[#082f49] via-[#0c4a6e] to-[#0369a1]",
-        accent: "from-sky-400 to-cyan-400",
-        visual: <ProductsVisual />,
-      },
-      {
-        id: "cmfas",
-        eyebrow: "CMFAS Exam Prep",
-        title: (
-          <>
-            Pass <span className="text-amber-300">M9, M9A, HI, RES5</span> with confidence
-          </>
-        ),
-        subtitle:
-          "Bite-sized video modules, module-specific AI tutor, and a question bank that tracks every attempt.",
-        icon: GraduationCap,
-        bg: "from-[#422006] via-[#713f12] to-[#a16207]",
-        accent: "from-amber-400 to-yellow-400",
-        visual: <CmfasVisual />,
-      },
-      {
-        id: "roleplay",
-        eyebrow: "AI Roleplay",
-        title: (
-          <>
-            Practice sales pitches with a <span className="text-rose-300">real AI avatar</span>
-          </>
-        ),
-        subtitle:
-          "Four scenarios from beginner to advanced. Video, voice, and a full scorecard after every session.",
-        icon: Mic,
-        bg: "from-[#4c0519] via-[#881337] to-[#be123c]",
-        accent: "from-rose-400 to-pink-400",
-        visual: <RoleplayVisual />,
-      },
-      {
-        id: "assistant",
-        eyebrow: "AI Assistant",
-        title: (
-          <>
-            An <span className="text-indigo-300">expert co-pilot</span> on every product page
-          </>
-        ),
-        subtitle:
-          "Ask anything — features, objections, comparisons, scripts. Threaded, contextual, always on.",
-        icon: Bot,
-        bg: "from-[#1e1b4b] via-[#312e81] to-[#4338ca]",
-        accent: "from-indigo-400 to-blue-400",
-        visual: <AssistantVisual />,
       },
       {
         id: "progress",
@@ -638,8 +568,8 @@ function JourneyVisual() {
     <div className="space-y-5">
       {[
         { label: "First 14 Days", sub: "Explorer onboarding", tone: "bg-emerald-400" },
-        { label: "Next 60 Days", sub: "Post-RNF launch", tone: "bg-teal-400" },
-        { label: "First 60 Days", sub: "Pre-RNF mastery", tone: "bg-cyan-400" },
+        { label: "First 60 Days", sub: "Pre-RNF mastery", tone: "bg-teal-400" },
+        { label: "Next 60 Days", sub: "Post-RNF launch", tone: "bg-cyan-400" },
       ].map((track, trackIdx) => (
         <div
           key={track.label}
@@ -676,216 +606,6 @@ function JourneyVisual() {
           </div>
         </div>
       ))}
-    </div>
-  );
-}
-
-function ProductsVisual() {
-  const cats = [
-    { name: "Investment", icon: TrendingUp, color: "from-sky-400 to-cyan-400" },
-    { name: "Endowment", icon: Gift, color: "from-blue-400 to-indigo-400" },
-    { name: "Whole Life", icon: Heart, color: "from-rose-400 to-pink-400" },
-    { name: "Term", icon: Shield, color: "from-emerald-400 to-teal-400" },
-    { name: "Medical", icon: Stethoscope, color: "from-amber-400 to-orange-400" },
-    { name: "AI Assistant", icon: Bot, color: "from-violet-400 to-purple-400" },
-  ];
-  return (
-    <div className="grid grid-cols-2 gap-3 md:grid-cols-3">
-      {cats.map((c, i) => (
-        <div
-          key={c.name}
-          className="group relative overflow-hidden rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur animate-tour-rise hover:border-white/40"
-          style={{ animationDelay: `${0.1 + i * 0.08}s` }}
-        >
-          <div
-            className={cn(
-              "mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br",
-              c.color
-            )}
-          >
-            <c.icon className="h-5 w-5 text-white" />
-          </div>
-          <div className="text-sm font-semibold">{c.name}</div>
-          <div className="mt-1 text-xs text-white/60">Videos · Scripts · AI</div>
-          <div className="pointer-events-none absolute -right-8 -top-8 h-20 w-20 rounded-full bg-white/10 blur-2xl opacity-0 transition group-hover:opacity-100" />
-        </div>
-      ))}
-    </div>
-  );
-}
-
-function CmfasVisual() {
-  return (
-    <div className="space-y-4">
-      <div
-        className="overflow-hidden rounded-2xl border border-white/15 bg-black/30 backdrop-blur animate-tour-rise"
-        style={{ animationDelay: "0.1s" }}
-      >
-        <div className="relative aspect-video bg-gradient-to-br from-amber-500/30 to-orange-500/30">
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="relative">
-              <div className="absolute inset-0 rounded-full bg-white/30 animate-tour-pulse-ring" />
-              <div className="relative flex h-16 w-16 items-center justify-center rounded-full bg-white shadow-xl">
-                <Play className="ml-1 h-6 w-6 text-amber-600" />
-              </div>
-            </div>
-          </div>
-          <div className="absolute bottom-3 left-3 right-3 rounded-lg bg-black/50 px-3 py-2 text-xs backdrop-blur">
-            <div className="font-semibold">Module 9A · Investment Products</div>
-            <div className="mt-1 h-1 w-full overflow-hidden rounded-full bg-white/20">
-              <div
-                className="h-full rounded-full bg-amber-300 animate-tour-bar"
-                style={{ ["--fill" as any]: "62%" }}
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="grid grid-cols-2 gap-3">
-        {[
-          { label: "M9 Rules & Ethics", pct: "88%" },
-          { label: "M9A Investment", pct: "62%" },
-          { label: "Health Insurance", pct: "34%" },
-          { label: "RES5 Property", pct: "12%" },
-        ].map((m, i) => (
-          <div
-            key={m.label}
-            className="rounded-xl border border-white/10 bg-white/5 p-3 animate-tour-rise"
-            style={{ animationDelay: `${0.2 + i * 0.1}s` }}
-          >
-            <div className="text-xs font-medium">{m.label}</div>
-            <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
-              <div
-                className="h-full rounded-full bg-gradient-to-r from-amber-400 to-yellow-300 animate-tour-bar"
-                style={{ ["--fill" as any]: m.pct, animationDelay: `${0.4 + i * 0.1}s` }}
-              />
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function RoleplayVisual() {
-  const messages = [
-    { who: "client", text: "I'm worried about locking my money away for 20 years..." },
-    { who: "you", text: "That's a fair concern. Let me show you the flexibility built in." },
-    { who: "client", text: "What if I need it in an emergency?" },
-    { who: "you", text: "You can access the surrender value anytime after year 3." },
-  ];
-  return (
-    <div className="space-y-3">
-      <div
-        className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur animate-tour-rise"
-        style={{ animationDelay: "0.1s" }}
-      >
-        <div className="relative h-12 w-12 overflow-hidden rounded-full bg-gradient-to-br from-rose-400 to-pink-500">
-          <div className="absolute inset-0 flex items-center justify-center text-lg font-bold text-white">
-            AI
-          </div>
-          <div className="absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-white bg-emerald-400" />
-        </div>
-        <div className="flex-1">
-          <div className="text-sm font-semibold">Scenario · Intermediate</div>
-          <div className="text-xs text-white/60">First-time investor, age 32</div>
-        </div>
-        <div className="flex items-center gap-1 rounded-full bg-red-500/20 px-2 py-1 text-xs font-semibold text-rose-200">
-          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-rose-400" />
-          LIVE
-        </div>
-      </div>
-
-      <div className="space-y-2">
-        {messages.map((m, i) => (
-          <div
-            key={i}
-            className={cn(
-              "max-w-[85%] rounded-2xl px-4 py-2.5 text-sm animate-tour-type",
-              m.who === "client"
-                ? "bg-white/10 border border-white/15 backdrop-blur"
-                : "ml-auto bg-gradient-to-br from-rose-400 to-pink-500 text-white"
-            )}
-            style={{ animationDelay: `${0.3 + i * 0.25}s` }}
-          >
-            {m.text}
-          </div>
-        ))}
-      </div>
-
-      <div
-        className="grid grid-cols-3 gap-2 animate-tour-rise"
-        style={{ animationDelay: "1.5s" }}
-      >
-        {[
-          { k: "Rapport", v: "8.4" },
-          { k: "Clarity", v: "7.9" },
-          { k: "Close", v: "6.7" },
-        ].map((s) => (
-          <div
-            key={s.k}
-            className="rounded-xl border border-white/10 bg-white/5 p-3 text-center"
-          >
-            <div className="text-[10px] uppercase tracking-wider text-white/60">
-              {s.k}
-            </div>
-            <div className="mt-1 text-xl font-bold text-rose-200">{s.v}</div>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function AssistantVisual() {
-  const chats = [
-    { who: "me", text: "Compare ProAchiever vs Platinum Wealth Venture" },
-    {
-      who: "ai",
-      text: "ProAchiever is an ILP whose death benefit is at least 100% of premiums paid. Platinum Wealth Venture offers investment-linked upside but no floor. Here's a side-by-side...",
-    },
-  ];
-  return (
-    <div className="space-y-3">
-      <div
-        className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-3 backdrop-blur animate-tour-rise"
-        style={{ animationDelay: "0.1s" }}
-      >
-        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-400 to-blue-500">
-          <Bot className="h-5 w-5 text-white" />
-        </div>
-        <div>
-          <div className="text-sm font-semibold">Product AI Assistant</div>
-          <div className="text-xs text-white/60">Context: ProAchiever 2030</div>
-        </div>
-      </div>
-
-      {chats.map((c, i) => (
-        <div
-          key={i}
-          className={cn(
-            "rounded-2xl px-4 py-3 text-sm animate-tour-type",
-            c.who === "me"
-              ? "ml-auto max-w-[80%] bg-gradient-to-br from-indigo-400 to-blue-500 text-white"
-              : "max-w-[90%] border border-white/15 bg-white/10 backdrop-blur"
-          )}
-          style={{ animationDelay: `${0.3 + i * 0.35}s` }}
-        >
-          {c.text}
-        </div>
-      ))}
-
-      <div
-        className="flex items-center gap-2 rounded-2xl border border-white/15 bg-white/5 p-3 backdrop-blur animate-tour-rise"
-        style={{ animationDelay: "1.2s" }}
-      >
-        <MessageSquare className="h-4 w-4 text-white/60" />
-        <div className="flex-1 text-sm text-white/50">Ask anything about this product...</div>
-        <div className="rounded-lg bg-gradient-to-br from-indigo-400 to-blue-500 p-2">
-          <ArrowRight className="h-4 w-4 text-white" />
-        </div>
-      </div>
     </div>
   );
 }

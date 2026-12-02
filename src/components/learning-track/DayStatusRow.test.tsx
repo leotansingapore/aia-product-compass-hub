@@ -3,7 +3,7 @@ import { fireEvent, render, screen } from "@testing-library/react";
 import { DayStatusRow } from "./DayStatusRow";
 import { useDayTabJump } from "@/hooks/useDayTabJump";
 
-const row = { completed: false, hasReflection: true, reflectionSubmitted: false, hasQuiz: true, quizPassed: false };
+const row = { hasReflection: true, reflectionSubmitted: false, hasQuiz: true, quizPassed: false };
 
 describe("DayStatusRow", () => {
   it("shows no Quiz chip on a day without a quiz", () => {

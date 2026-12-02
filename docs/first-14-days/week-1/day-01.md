@@ -120,10 +120,10 @@ Each day is one short read. Week 1 looks at the business model itself. Week 2 lo
 
 ## Before Day 2
 
-1. Read the [welcome kit](https://docs.google.com/document/d/1UnYnOxt_Vqhb6fDadkCdalwVcv86F8LzfO3i0gUTsIg/edit?usp=sharing).
-2. Read the short [intro slide deck](https://docs.google.com/presentation/d/1G3Yleaki9gvt_JDjM0coBWQkSfK5UpLI/edit?usp=sharing).
-3. Connect with me on my [socials](https://linktr.ee/junnysing).
-4. Join our [Telegram group chat](https://t.me/+NINXEZpae0g4YTY9), and our weekly coaching calls and monthly hangouts.
+1. Required: read the [welcome kit](https://docs.google.com/document/d/1UnYnOxt_Vqhb6fDadkCdalwVcv86F8LzfO3i0gUTsIg/edit?usp=sharing).
+2. Required: read the short [intro slide deck](https://docs.google.com/presentation/d/1G3Yleaki9gvt_JDjM0coBWQkSfK5UpLI/edit?usp=sharing).
+3. Optional: connect with me on my [socials](https://linktr.ee/junnysing).
+4. Optional: join our [Telegram group chat](https://t.me/+NINXEZpae0g4YTY9), and our weekly coaching calls and monthly hangouts.
 
 ## Related
 

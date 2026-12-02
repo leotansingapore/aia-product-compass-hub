@@ -4,6 +4,7 @@ import { CheckCircle2, ChevronRight, Compass, Lock } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import { getAllWeeks, TOTAL_DAYS } from "@/features/first-14-days/content";
 import { useFirst14DaysProgress } from "@/hooks/first-14-days/useFirst14DaysProgress";
@@ -14,7 +15,7 @@ import { prefetchHandlers, prefetchRoute } from "@/utils/routePrefetch";
 
 export default function First14Days() {
   const weeks = getAllWeeks();
-  const { completedCount, isDayComplete, isUnlocked } = useFirst14DaysProgress();
+  const { completedCount, isDayComplete, isUnlocked, isLoading } = useFirst14DaysProgress();
   const { isActualAdmin } = useAdmin();
   const { tier } = useUserTier();
   // Explorers unlock each day by completing the one before. Papers-takers and
@@ -24,12 +25,13 @@ export default function First14Days() {
   const effectiveUnlocked = (dayNumber: number) => bypassGate || isUnlocked(dayNumber);
 
   const totalDone = completedCount();
-  const totalPct = (TOTAL_DAYS as number) === 0 ? 0 : Math.round((totalDone / TOTAL_DAYS) * 100);
+  const courseDone = totalDone === TOTAL_DAYS;
 
   const firstIncomplete = (() => {
     for (let d = 1; d <= TOTAL_DAYS; d++) if (!isDayComplete(d)) return d;
     return 1;
   })();
+  const todayTitle = weeks.flatMap((w) => w.days).find((d) => d.dayNumber === firstIncomplete)?.title;
 
   // Warm the day the main button opens, so it renders from cache.
   useEffect(() => {
@@ -56,8 +58,6 @@ export default function First14Days() {
 
   return (
     <div className="space-y-6 max-w-3xl mx-auto" data-testid="first-14-days-hub">
-      <LeaderboardRankCard />
-
       {/* Hero */}
       <Card className="border-butter bg-butter/40 dark:border-border dark:bg-card">
         <CardContent className="p-6 space-y-4">
@@ -75,16 +75,38 @@ export default function First14Days() {
               14 short reads, one a day.
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-3 pt-2">
-            <Button asChild size="lg" className="gap-2">
-              <Link to={`/learning-track/first-14-days/day/${firstIncomplete}`}>
-                {totalDone === 0 ? "Start Day 1" : totalDone === TOTAL_DAYS ? "Review" : `Continue Day ${firstIncomplete}`}
-                <ChevronRight className="h-4 w-4" />
-              </Link>
-            </Button>
-            <span className="text-xs text-muted-foreground tabular-nums">
-              {totalDone} of {TOTAL_DAYS} days · {totalPct}%
-            </span>
+          {/* Today: the one place to start the day (F100). */}
+          <div className="flex flex-col gap-3 rounded-xl border border-border/60 bg-background/70 p-4 sm:flex-row sm:items-center sm:justify-between">
+            {isLoading ? (
+              // Progress is not known yet: a placeholder beats showing Day 1 to someone on Day 9.
+              <div className="flex flex-1 flex-col gap-3 sm:flex-row sm:items-center sm:justify-between" role="status" aria-busy="true" aria-label="Loading your progress">
+                <div className="space-y-2">
+                  <Skeleton className="h-3 w-24" />
+                  <Skeleton className="h-5 w-56 max-w-full" />
+                  <Skeleton className="h-3 w-28" />
+                </div>
+                <Skeleton className="h-11 w-36 shrink-0" />
+              </div>
+            ) : (
+              <>
+                <div className="min-w-0">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                    {courseDone ? `All ${TOTAL_DAYS} days done` : `Today: Day ${firstIncomplete}`}
+                  </p>
+                  {!courseDone && todayTitle && <p className="mt-0.5 font-medium leading-snug">{todayTitle}</p>}
+                  <p className="mt-1 text-xs text-muted-foreground tabular-nums">
+                    {totalDone} of {TOTAL_DAYS} days done
+                  </p>
+                </div>
+                {/* Finishing Day 14 opens Papers-taker (notify-f14-finished), so Pre-RNF is the next step. */}
+                <Button asChild size="lg" className="shrink-0 gap-2">
+                  <Link to={courseDone ? "/learning-track/pre-rnf" : `/learning-track/first-14-days/day/${firstIncomplete}`}>
+                    {courseDone ? "Start Pre-RNF" : `Start Day ${firstIncomplete}`}
+                    <ChevronRight className="h-4 w-4" />
+                  </Link>
+                </Button>
+              </>
+            )}
           </div>
         </CardContent>
       </Card>
@@ -92,7 +114,6 @@ export default function First14Days() {
       {/* Week cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {weekStats.map(({ week, weekDone, totalDays, allDone, inProgress, entryDay }) => {
-          const href = `/learning-track/first-14-days/day/${entryDay.dayNumber}`;
           const weekLocked = !effectiveUnlocked(entryDay.dayNumber);
 
           return (
@@ -161,18 +182,11 @@ export default function First14Days() {
                   <span className="text-xs text-muted-foreground tabular-nums">
                     {weekDone} of {totalDays} days
                   </span>
-                  {weekLocked ? (
+                  {weekLocked && (
                     <span className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
                       Opens after Day {entryDay.dayNumber - 1}
                       <Lock className="h-3.5 w-3.5" aria-hidden />
                     </span>
-                  ) : (
-                    <Button asChild variant="outline" size="sm" className="gap-1.5 text-xs">
-                      <Link to={href} {...prefetchHandlers(href)}>
-                        {allDone ? "Review" : inProgress ? "Continue" : "Start"}
-                        <ChevronRight className="h-3.5 w-3.5" />
-                      </Link>
-                    </Button>
                   )}
                 </div>
               </CardContent>
@@ -180,6 +194,9 @@ export default function First14Days() {
           );
         })}
       </div>
+
+      {/* Below the weeks so the lesson comes first (F121). */}
+      <LeaderboardRankCard />
     </div>
   );
 }

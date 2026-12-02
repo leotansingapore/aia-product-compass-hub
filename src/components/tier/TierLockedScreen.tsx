@@ -20,6 +20,8 @@ interface TierLockedScreenProps {
   /** Where "go back to what I can open" points. */
   homeHref?: string;
   homeLabel?: string;
+  /** Replaces "<section> is locked" when the page is one item, e.g. a single cheat sheet. */
+  heading?: string;
 }
 
 /**
@@ -41,6 +43,7 @@ export function TierLockedScreen({
   requiredTier,
   homeHref = '/',
   homeLabel = 'Go to my learning track',
+  heading,
 }: TierLockedScreenProps) {
   const location = useLocation();
   const currentMeta = TIER_META[currentTier];
@@ -64,7 +67,7 @@ export function TierLockedScreen({
         <Lock className="h-6 w-6 text-muted-foreground" aria-hidden="true" />
       </div>
 
-      <h1 className="mt-5 text-xl font-semibold">{sectionLabel} is locked</h1>
+      <h1 className="mt-5 text-xl font-semibold">{heading ?? `${sectionLabel} is locked`}</h1>
 
       <p className="mt-2 max-w-md text-sm text-muted-foreground">
         {requiredMeta ? (

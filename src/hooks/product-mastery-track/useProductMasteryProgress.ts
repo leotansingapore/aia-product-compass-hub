@@ -5,6 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useAdmin } from "@/hooks/useAdmin";
 import type { DayProgress } from "@/hooks/first-60-days/useFirst60DaysProgress";
+import { onlyMarksRead } from "@/lib/progressPatch";
 
 // Supabase-backed progress for the Product Mastery Track. Mirrors the
 // useFirst60DaysProgress shape (DayProgress map keyed by dayNumber) but
@@ -204,11 +205,13 @@ export function useProductMasteryProgress() {
       });
       return { previous };
     },
-    onError: (err, _input, ctx) => {
+    onError: (err, input, ctx) => {
       if (ctx?.previous) qc.setQueryData([QUERY_KEY_PREFIX, userId], ctx.previous);
       // Silent rollback would make the user think they'd passed, then the next
       // day shows locked. Surface it.
       const message = err instanceof Error ? err.message : "Couldn't save your progress";
+      // A missed read mark is written again the next time the lesson end is reached; no quiz was lost.
+      if (onlyMarksRead(input.patch)) return;
       toast.error("Progress didn't save", {
         description: `${message}. Check your connection and try the quiz again — your last answer wasn't recorded.`,
       });

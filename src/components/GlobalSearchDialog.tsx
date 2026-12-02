@@ -58,7 +58,7 @@ import {
   type Assignment as N60Assignment,
 } from "@/features/next-60-days/assignments";
 import { listReferences, type ReferenceListItem } from "@/features/first-60-days/references";
-import { courseLabel, getAllSheets, type CheatSheetEntry } from "@/features/cheat-sheets/content";
+import { courseLabel, getAllSheets, SECTION_FEATURE, type CheatSheetEntry } from "@/features/cheat-sheets/content";
 import { cmfasModuleVideos, getCMFASModuleName } from "@/data/cmfasModuleData";
 import { CASES } from "@/data/caseVault";
 import { useScripts } from "@/hooks/useScripts";
@@ -414,13 +414,18 @@ export function GlobalSearchDialog({
           }))
         : [];
     const sheets = cheatSheets
-      ? cheatSheets.map((s) => ({
-          value: `cheat-${s.section}-${s.slug} ${s.title} ${s.description}`,
-          title: s.title,
-          meta: `Cheat sheet · ${courseLabel(s)}`,
-          href: `/cheat-sheets/${s.section}/${s.slug}`,
-          keywords: ["cheat sheet", "summary", ...s.tags],
-        }))
+      ? cheatSheets
+          .filter((s) => {
+            const gate = SECTION_FEATURE[s.section];
+            return !gate || allow([gate]);
+          })
+          .map((s) => ({
+            value: `cheat-${s.section}-${s.slug} ${s.title} ${s.description}`,
+            title: s.title,
+            meta: `Cheat sheet · ${courseLabel(s)}`,
+            href: `/cheat-sheets/${s.section}/${s.slug}`,
+            keywords: ["cheat sheet", "summary", ...s.tags],
+          }))
       : [];
     return [...refs, ...sheets];
   }, [allow, references, cheatSheets]);

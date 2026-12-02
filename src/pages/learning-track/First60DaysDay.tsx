@@ -19,16 +19,17 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
-import { dayProgressPct } from "@/components/learning-track/dayProgress";
+import { readMinutes } from "@/lib/readMinutes";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { DayStatusRow } from "@/components/learning-track/DayStatusRow";
+import { LessonEndSentinel } from "@/components/learning-track/LessonEndSentinel";
 import { useDayTabJump } from "@/hooks/useDayTabJump";
 import { cn } from "@/lib/utils";
 import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
 import { RecapVideo } from "@/components/first-60-days/RecapVideo";
 import { RECAP_CHAPTERS } from "@/features/first-60-days/recapVideos";
 import { detectVideoEmbed, recapProxyVideo } from "@/lib/video-embed-utils";
-import { loadDay, loadWeekReadme, prefetchDay, WEEK_META, WEEKS_WITH_RECAP } from "@/features/first-60-days/content";
+import { loadDay, loadWeekReadme, prefetchDay, TOTAL_DAYS, WEEKS_WITH_RECAP } from "@/features/first-60-days/content";
 import { nextStop } from "@/features/first-60-days/nextStop";
 import { DAY_SUMMARIES } from "@/features/first-60-days/summaries";
 import type { Day } from "@/features/first-60-days/types";
@@ -232,10 +233,6 @@ export default function First60DaysDay() {
   // heading once the markdown has rendered with its rehype-slug ids.
   useScrollToHash(Boolean(day) && dayRehypeReady && unlocked);
 
-  useEffect(() => {
-    if (day && unlocked) markRead(dayNumber);
-  }, [day, dayNumber, unlocked, markRead]);
-
   // Warm the next day's raw chunk while the learner is on the current day, so
   // tapping "Up next" resolves from cache instead of a cold network round-trip.
   useEffect(() => {
@@ -272,7 +269,11 @@ export default function First60DaysDay() {
     return () => window.removeEventListener("scroll", onScroll);
   }, [day, activeTab, quizPassed]);
 
-  const goToQuiz = () => goToTab("quiz");
+  // Moving on to the quiz counts as having read the day, like reaching its end.
+  const goToQuiz = () => {
+    markRead(dayNumber);
+    goToTab("quiz");
+  };
 
   // Gate on BOTH the markdown chunk AND the progress query. If we render the
   // lock screen on a stale-empty progress map, the user sees a phantom "Day
@@ -315,11 +316,9 @@ export default function First60DaysDay() {
       ? `/learning-track/first-60-days/recap/${stop.week}`
       : `/learning-track/first-60-days/day/${stop?.dayNumber}`;
   const nextUnlocked = stop ? isDayComplete(dayNumber) : false;
-  const weekMeta = WEEK_META[day.week];
 
   const hasReflection = day.reflection.length > 0;
   const hasQuiz = day.quiz.length > 0;
-  const progressPct = dayProgressPct({ completed, hasReflection, reflectionSubmitted, hasQuiz, quizPassed });
 
   return (
     <div className="mx-auto max-w-5xl space-y-5 px-3 sm:space-y-6 sm:px-0" data-testid="first-60-days-day">
@@ -361,56 +360,19 @@ export default function First60DaysDay() {
           }}
         />
 
-        <div className="relative grid gap-3 p-3.5 sm:gap-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-center md:gap-10">
-          {/* Left: day numeral + completion ring inline */}
-          <div className="flex items-center gap-3 sm:gap-5">
-            <div className="relative sm:pt-4">
-              <span className="mb-1 inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/10 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary sm:absolute sm:left-0 sm:top-0 sm:mb-0 sm:px-2.5 sm:tracking-[0.2em]">
-                <Sparkles className="h-2.5 w-2.5" /> Day
-              </span>
-              <div className="font-sans text-[clamp(2.25rem,9vw,7rem)] font-bold leading-[0.9] tracking-tight tabular-nums text-primary">
-                {String(day.dayNumber).padStart(2, "0")}
-              </div>
-            </div>
-            <div className="flex flex-col items-center gap-1 sm:gap-1.5">
-              <div
-                className="relative grid h-12 w-12 place-items-center rounded-full sm:h-16 sm:w-16"
-                style={{
-                  background: `conic-gradient(hsl(var(--primary)) ${progressPct * 3.6}deg, hsl(var(--muted)) 0deg)`,
-                }}
-                aria-label={`${progressPct} percent complete`}
-                role="img"
-              >
-                <div className="grid h-[40px] w-[40px] place-items-center rounded-full bg-card sm:h-[54px] sm:w-[54px]">
-                  <span className="font-sans text-xs font-semibold tabular-nums text-foreground sm:text-base">
-                    {progressPct}
-                    <span className="text-[8px] text-muted-foreground sm:text-[10px]">%</span>
-                  </span>
-                </div>
-              </div>
-              <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-muted-foreground sm:tracking-[0.18em]">
-                Done
-              </span>
-            </div>
-          </div>
-
-          {/* Right: metadata + title */}
+        {/* Title, day count and read time only (F120): the tabs below carry the day's steps. */}
+        <div className="relative p-3.5 sm:p-8">
           <div className="space-y-2.5 sm:space-y-3">
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground sm:gap-x-3 sm:text-[11px] sm:tracking-[0.18em]">
-              <span className="text-primary">Week {day.week}</span>
+              <span className="text-primary">Day {day.dayNumber} of {TOTAL_DAYS}</span>
               <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>{weekMeta?.title ?? "Foundations"}</span>
-              <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>~{day.frontmatter.duration_minutes} min</span>
-              <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>{day.dayNumber} / 60</span>
+              <span>{readMinutes(day.markdown)} min read</span>
             </div>
             <h1 className="font-serif text-[1.4rem] font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
               {day.title}
             </h1>
 
             <DayStatusRow
-              completed={completed}
               hasReflection={hasReflection}
               reflectionSubmitted={reflectionSubmitted}
               hasQuiz={hasQuiz}
@@ -566,6 +528,7 @@ export default function First60DaysDay() {
               )}
             </CardContent>
           </Card>
+          {dayRehypeReady && <LessonEndSentinel key={dayNumber} onSeen={() => markRead(dayNumber)} />}
         </TabsContent>
 
         <TabsContent value="video" className="mt-5">
