@@ -156,7 +156,7 @@ export function RequestUpgradeButton({
             className="resize-none"
           />
           <p className="text-[11px] text-muted-foreground">
-            Opens: {toMeta.description}.
+            {toTier === 'post_rnf' ? 'You get full access as a licensed consultant.' : `Opens: ${toMeta.description}.`}
           </p>
         </div>
 

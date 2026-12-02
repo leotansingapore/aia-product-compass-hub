@@ -43,7 +43,8 @@ describe("locks say what opens them (F16, F97)", () => {
       </MemoryRouter>,
     );
     fireEvent.click(screen.getByRole("button", { name: /^Post-RNF/ }));
-    expect(screen.getByText("Post-RNF comes after Papers-taker")).toBeTruthy();
+    // "Papers-taker" sits in its own span so it never breaks at the hyphen, so match the heading's full name.
+    expect(screen.getByRole("heading", { name: "Post-RNF comes after Papers-taker" })).toBeTruthy();
     expect(screen.queryByText(/Papers-taker unlocks after First 14 Days/)).toBeNull();
   });
 });

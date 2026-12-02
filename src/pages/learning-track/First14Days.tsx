@@ -161,25 +161,19 @@ export default function First14Days() {
                   <span className="text-xs text-muted-foreground tabular-nums">
                     {weekDone} of {totalDays} days
                   </span>
-                  <Button
-                    asChild={!weekLocked}
-                    variant="outline"
-                    size="sm"
-                    className="gap-1.5 text-xs"
-                    disabled={weekLocked}
-                  >
-                    {weekLocked ? (
-                      <>
-                        Opens after Day {entryDay.dayNumber - 1}
-                        <Lock className="h-3.5 w-3.5" />
-                      </>
-                    ) : (
+                  {weekLocked ? (
+                    <span className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+                      Opens after Day {entryDay.dayNumber - 1}
+                      <Lock className="h-3.5 w-3.5" aria-hidden />
+                    </span>
+                  ) : (
+                    <Button asChild variant="outline" size="sm" className="gap-1.5 text-xs">
                       <Link to={href} {...prefetchHandlers(href)}>
                         {allDone ? "Review" : inProgress ? "Continue" : "Start"}
                         <ChevronRight className="h-3.5 w-3.5" />
                       </Link>
-                    )}
-                  </Button>
+                    </Button>
+                  )}
                 </div>
               </CardContent>
             </Card>

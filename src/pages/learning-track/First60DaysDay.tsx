@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useParams, useNavigate, useSearchParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -10,7 +10,6 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
-  CheckCircle2,
   Film,
   ClipboardCheck,
   NotebookPen,
@@ -20,9 +19,10 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
-import { dayProgressPct } from "@/components/first-60-days/dayProgress";
+import { dayProgressPct } from "@/components/learning-track/dayProgress";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Badge } from "@/components/ui/badge";
+import { DayStatusRow } from "@/components/learning-track/DayStatusRow";
+import { useDayTabJump } from "@/hooks/useDayTabJump";
 import { cn } from "@/lib/utils";
 import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
 import { RecapVideo } from "@/components/first-60-days/RecapVideo";
@@ -108,37 +108,6 @@ function useRehypePlugins(enabled: boolean): { plugins: PluggableList; ready: bo
   return { plugins, ready };
 }
 
-type StatusChipProps = {
-  icon: typeof BookOpen;
-  label: string;
-  done: boolean;
-  dim?: boolean;
-  onClick?: () => void;
-};
-
-function StatusChip({ icon: Icon, label, done, dim = false, onClick }: StatusChipProps) {
-  // A chip with onClick opens its tab, so it is a real button (F70).
-  const Tag = onClick ? "button" : "span";
-  return (
-    <Tag
-      type={onClick ? "button" : undefined}
-      onClick={onClick}
-      className={cn(
-        "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors",
-        onClick && "hover:border-primary/50",
-        done
-          ? "border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
-          : dim
-          ? "border-border/60 bg-muted/40 text-muted-foreground"
-          : "border-border/80 bg-background/60 text-foreground/80",
-      )}
-    >
-      {done ? <CheckCircle2 className="h-3 w-3" /> : <Icon className="h-3 w-3" />}
-      {label}
-    </Tag>
-  );
-}
-
 const RAW_HTML_RE = /<(?:div|span|br|iframe|table|sup|sub|kbd|details|summary|section|figure|video)\b/i;
 
 function WeekWrapup({ weekNumber }: { weekNumber: number }) {
@@ -215,7 +184,7 @@ export default function First60DaysDay() {
       { replace: true },
     );
   const [showStickyQuiz, setShowStickyQuiz] = useState(false);
-  const tabsRef = useRef<HTMLDivElement>(null);
+  const { tabsRef, goToTab } = useDayTabJump(setActiveTab);
   const {
     isUnlocked,
     isDayComplete,
@@ -304,12 +273,6 @@ export default function First60DaysDay() {
   }, [day, activeTab, quizPassed]);
 
   const goToQuiz = () => goToTab("quiz");
-  const goToTab = (tab: string) => {
-    setActiveTab(tab);
-    // the day's video sits above the tabs, so the top of the page is no longer where the quiz opens
-    if (tabsRef.current) tabsRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
-    else window.scrollTo({ top: 0, behavior: "smooth" });
-  };
 
   // Gate on BOTH the markdown chunk AND the progress query. If we render the
   // lock screen on a stale-empty progress map, the user sees a phantom "Day
@@ -355,7 +318,8 @@ export default function First60DaysDay() {
   const weekMeta = WEEK_META[day.week];
 
   const hasReflection = day.reflection.length > 0;
-  const progressPct = dayProgressPct(hasReflection, reflectionSubmitted, quizPassed);
+  const hasQuiz = day.quiz.length > 0;
+  const progressPct = dayProgressPct({ completed, hasReflection, reflectionSubmitted, hasQuiz, quizPassed });
 
   return (
     <div className="mx-auto max-w-5xl space-y-5 px-3 sm:space-y-6 sm:px-0" data-testid="first-60-days-day">
@@ -445,33 +409,14 @@ export default function First60DaysDay() {
               {day.title}
             </h1>
 
-            <div className="flex flex-wrap items-center gap-2 pt-1">
-              {completed ? (
-                <Badge className="border-emerald-500/40 bg-emerald-500/10 text-emerald-700 hover:bg-emerald-500/15 dark:text-emerald-300">
-                  <CheckCircle2 className="mr-1 h-3 w-3" /> Day complete
-                </Badge>
-              ) : (
-                <Badge variant="outline" className="bg-background/60">
-                  In progress
-                </Badge>
-              )}
-              {hasReflection && (
-                <StatusChip
-                  icon={NotebookPen}
-                  label="Reflection"
-                  done={reflectionSubmitted}
-                  dim={!reflectionSubmitted}
-                  onClick={() => goToTab("reflection")}
-                />
-              )}
-              <StatusChip
-                icon={ClipboardCheck}
-                label="Quiz"
-                done={quizPassed}
-                dim={!quizPassed}
-                onClick={goToQuiz}
-              />
-            </div>
+            <DayStatusRow
+              completed={completed}
+              hasReflection={hasReflection}
+              reflectionSubmitted={reflectionSubmitted}
+              hasQuiz={hasQuiz}
+              quizPassed={quizPassed}
+              onOpenTab={goToTab}
+            />
 
             {isActualAdmin && (
               <div className="flex flex-wrap items-center gap-2 pt-2">

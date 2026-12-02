@@ -138,6 +138,8 @@ function ToolCard({ tool }: { tool: Tool }) {
   // says which stage opens it and how to get there.
   const unlocked = !tool.feature || can(tool.feature);
   const opensAt = tool.feature ? lowestTierFor(tool.feature) : null;
+  // A locked card says so to screen readers, matching its visible "Opens at" line.
+  const lockedLabel = opensAt ? `${tool.name}, opens at ${TIER_META[opensAt].label}` : `${tool.name}, locked`;
 
   const content = (
     <article
@@ -203,7 +205,7 @@ function ToolCard({ tool }: { tool: Tool }) {
         target="_blank"
         rel="noopener noreferrer"
         className="block h-full rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-        aria-label={`Open ${tool.name} in a new tab`}
+        aria-label={unlocked ? `Open ${tool.name} in a new tab` : lockedLabel}
       >
         {content}
       </a>
@@ -214,7 +216,7 @@ function ToolCard({ tool }: { tool: Tool }) {
     <Link
       to={tool.href}
       className="block h-full rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-      aria-label={`Open ${tool.name}`}
+      aria-label={unlocked ? `Open ${tool.name}` : lockedLabel}
     >
       {content}
     </Link>
