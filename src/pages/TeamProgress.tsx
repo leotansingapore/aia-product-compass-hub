@@ -296,6 +296,8 @@ export default function TeamProgress() {
   const loadError = teamQuery.error ?? catalogQuery.error ?? defsQuery.error;
   const loading =
     teamQuery.isLoading || catalogQuery.isLoading || defsQuery.isLoading || !denominators;
+  // A link to someone outside this list (deleted, or not a consultant) would otherwise do nothing.
+  const linkedMissing = !loading && !!expanded && !teamQuery.data?.some((r) => r.userId === expanded);
   // Arriving from a link to one learner: bring their row into view once the table renders.
   const linkedRef = useRef(expanded);
   useEffect(() => {
@@ -358,6 +360,14 @@ export default function TeamProgress() {
         </div>
       ) : (
         <>
+          {linkedMissing && (
+            <div role="status" className="flex flex-wrap items-center justify-between gap-2 rounded-md border bg-muted/40 px-3 py-2 text-sm">
+              <span>This person isn't in Team Progress.</span>
+              <Button variant="ghost" size="sm" onClick={() => setExpanded(null)}>
+                Dismiss
+              </Button>
+            </div>
+          )}
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
             <StatCard icon={Users} label="Consultants" value={String(stats.count)} />
             <StatCard icon={Activity} label="Active in last 7 days" value={String(stats.activeWeek)} />
