@@ -3,11 +3,15 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Brain } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
+import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { PRODUCT_LABELS, PRODUCT_SLUGS } from "@/types/questionBank";
 
 /** Home card for anyone who has answered study-bank questions: one tap back into the product they drilled last. */
 export function ContinueDrillingCard() {
   const { user } = useAuth();
+  const { can, isAdminBypass } = useFeatureAccess();
+  // Same gate as the study bank routes, so the card never links to a locked page.
+  const allowed = isAdminBypass || can("question-banks");
   const { data: slug } = useQuery({
     queryKey: ["last-drilled-product", user?.id],
     queryFn: async (): Promise<string | null> => {
@@ -22,11 +26,11 @@ export function ContinueDrillingCard() {
       if (error) throw error;
       return data?.product_slug ?? null;
     },
-    enabled: !!user?.id,
+    enabled: !!user?.id && allowed,
     staleTime: 30_000,
   });
 
-  if (!slug) return null;
+  if (!allowed || !slug) return null;
   return (
     <Link
       to={`/product/${slug}/study`}
