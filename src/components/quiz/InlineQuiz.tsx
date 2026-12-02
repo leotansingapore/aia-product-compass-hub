@@ -43,7 +43,7 @@ export function InlineQuiz({ title, description, quizConfig, onComplete }: Inlin
     () => Array(totalQuestions).fill(false)
   );
   const [submitted, setSubmitted] = useState(false);
-  useHideAssistantWhile(!submitted);
+  useHideAssistantWhile(hasQuestions && !submitted);
 
   const currentQuestion = questions[currentIndex];
   const allAnswered = answeredQuestions.every(Boolean);
