@@ -10,11 +10,13 @@ import { Card, CardContent } from "@/components/ui/card";
 import { markdownComponents } from "@/lib/markdown-config";
 import {
   getSheet,
+  SECTION_FEATURE,
   SECTION_META,
   SECTION_ORDER,
   type CheatSheetEntry,
   type CheatSheetSection,
 } from "@/features/cheat-sheets/content";
+import { RequireTier } from "@/components/RequireTier";
 
 function stripCheatSheetSuffix(title: string): string {
   return title
@@ -24,6 +26,18 @@ function stripCheatSheetSuffix(title: string): string {
 }
 
 export default function CheatSheetDetail() {
+  const { section } = useParams<{ section: string }>();
+  const feature = SECTION_FEATURE[section as CheatSheetSection];
+  return feature ? (
+    <RequireTier feature={feature} redirectTo="/library/cheat-sheets">
+      <CheatSheetPage />
+    </RequireTier>
+  ) : (
+    <CheatSheetPage />
+  );
+}
+
+function CheatSheetPage() {
   const { section, slug } = useParams<{ section: string; slug: string }>();
   const navigate = useNavigate();
   const [entry, setEntry] = useState<CheatSheetEntry | null>(null);

@@ -4,6 +4,8 @@
 // in features/product-mastery-track/content.ts but without progress tracking
 // since cheat sheets are pure reference material.
 
+import { FEATURES, type FeatureKey } from "@/lib/tiers";
+
 export type CheatSheetSection = "first-60-days" | "next-60-days" | "product-mastery" | "core-training";
 
 export interface CheatSheetEntry {
@@ -220,6 +222,12 @@ export const SECTION_META: Record<CheatSheetSection, { title: string; tagline: s
 };
 
 export const SECTION_ORDER: readonly CheatSheetSection[] = SECTIONS;
+
+/** A course's sheets open with the course itself: the same tier gate as its track routes in App.tsx. */
+export const SECTION_FEATURE: Partial<Record<CheatSheetSection, FeatureKey>> = {
+  "first-60-days": FEATURES.PRE_RNF_TRACK,
+  "next-60-days": FEATURES.POST_RNF_TRACK,
+};
 
 /** A sheet's course name. Frontmatter may say `next-60-days` or the source docs' `your-next-60-days` for one course; both get its one label. */
 export function courseLabel(s: Pick<CheatSheetEntry, "course" | "section">): string {
