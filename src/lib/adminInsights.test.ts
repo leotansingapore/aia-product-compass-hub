@@ -8,7 +8,8 @@ import {
   isStaffOrTestAccount,
   lastActiveLabel,
   quizAverage,
-  reflectionTexts,
+  questionFor,
+  reflectionAnswers,
   summarizeWeek,
 } from "./adminInsights";
 
@@ -116,11 +117,23 @@ describe("summarizeWeek", () => {
   });
 });
 
-describe("reflectionTexts", () => {
-  it("keeps written answers and drops blanks and odd shapes", () => {
-    expect(reflectionTexts({ q1: "I learned a lot", q2: "  ", q3: 4 })).toEqual(["I learned a lot"]);
-    expect(reflectionTexts(null)).toEqual([]);
-    expect(reflectionTexts(["a"])).toEqual([]);
+describe("reflectionAnswers", () => {
+  it("keeps written answers with their question key and drops blanks and odd shapes", () => {
+    expect(reflectionAnswers({ "1": "I learned a lot", "2": "  ", "3": 4 })).toEqual([["1", "I learned a lot"]]);
+    expect(reflectionAnswers(null)).toEqual([]);
+    expect(reflectionAnswers(["a"])).toEqual([]);
+  });
+});
+
+describe("questionFor", () => {
+  it("finds the day's question by the answer's key, and nothing when the day has none", () => {
+    const prompts = [
+      { index: 1, question: "What surprised you?" },
+      { index: 2, question: "What will you try tomorrow?" },
+    ];
+    expect(questionFor(prompts, "2")).toBe("What will you try tomorrow?");
+    expect(questionFor(prompts, "9")).toBeUndefined();
+    expect(questionFor(undefined, "1")).toBeUndefined();
   });
 });
 
@@ -134,6 +147,6 @@ describe("collectReflections", () => {
         { day_number: 7, reflection_answers: { q: " " }, at: "2026-11-21T00:00:00Z" },
       ],
     });
-    expect(out.map((r) => `${r.track} ${r.day} ${r.texts[0]}`)).toEqual(["First 60 Days 5 Later", "First 14 Days 2 Early"]);
+    expect(out.map((r) => `${r.track} ${r.day} ${r.answers[0][1]}`)).toEqual(["First 60 Days 5 Later", "First 14 Days 2 Early"]);
   });
 });

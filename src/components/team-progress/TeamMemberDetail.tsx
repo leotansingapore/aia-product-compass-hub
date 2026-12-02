@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
-import { collectReflections, lastActiveLabel, quizAverage } from "@/lib/adminInsights";
+import { collectReflections, lastActiveLabel, questionFor, quizAverage } from "@/lib/adminInsights";
 import { Progress } from "@/components/ui/progress";
 import {
   useLearnerCompletedItems,
@@ -27,6 +27,14 @@ import { DAY_SUMMARIES as N60_DAYS } from "@/features/next-60-days/summaries";
 import { DAY_SUMMARIES as PM_DAYS } from "@/features/product-mastery-track/summaries";
 import { loadAllAssignments as loadFirst60Assignments } from "@/features/first-60-days/assignments";
 import { loadAllAssignments as loadNext60Assignments } from "@/features/next-60-days/assignments";
+import { loadDay as loadF60Day } from "@/features/first-60-days/content";
+import { loadDay as loadN60Day } from "@/features/next-60-days/content";
+
+// Reflection questions live in each day's lesson file. First 14 Days no longer has a worksheet, so its old answers show without one.
+const REFLECTION_PROMPTS: Record<string, (day: number) => Promise<{ reflection: { index: number; question: string }[] } | undefined>> = {
+  "First 60 Days": loadF60Day,
+  "Next 60 Days": loadN60Day,
+};
 
 type TrackDay = Pick<F14DaySummary, "dayNumber" | "week" | "title">;
 
@@ -311,7 +319,7 @@ function useQuizzesAndReflections(userId: string) {
     staleTime: 60_000,
     queryFn: async () => {
       // shortcut: one learner's rows stay well under the 1,000-row response cap; page with fetchAllRows if that changes.
-      const reflections = (table: string, at: string) =>
+      const reflectionRows = (table: string, at: string) =>
         (supabase.from(table as never) as any)
           .select(`day_number, reflection_answers, at:${at}`)
           .eq("user_id", userId)
@@ -322,19 +330,22 @@ function useQuizzesAndReflections(userId: string) {
           .select("score, total_questions, completed_at")
           .eq("user_id", userId)
           .order("completed_at", { ascending: false }),
-        reflections("first_14_days_progress", "reflection_saved_at"),
-        reflections("first_60_days_progress", "reflection_submitted_at"),
-        reflections("next_60_days_progress", "reflection_submitted_at"),
+        reflectionRows("first_14_days_progress", "reflection_saved_at"),
+        reflectionRows("first_60_days_progress", "reflection_submitted_at"),
+        reflectionRows("next_60_days_progress", "reflection_submitted_at"),
       ]);
       for (const r of [quizzes, f14, f60, n60]) if (r.error) throw r.error;
-      return {
-        quizzes: quizzes.data ?? [],
-        reflections: collectReflections({
-          "First 14 Days": f14.data ?? [],
-          "First 60 Days": f60.data ?? [],
-          "Next 60 Days": n60.data ?? [],
-        }),
-      };
+      const reflections = collectReflections({
+        "First 14 Days": f14.data ?? [],
+        "First 60 Days": f60.data ?? [],
+        "Next 60 Days": n60.data ?? [],
+      });
+      const prompts = Object.fromEntries(
+        await Promise.all(
+          reflections.map(async (r) => [`${r.track}-${r.day}`, (await REFLECTION_PROMPTS[r.track]?.(r.day))?.reflection] as const),
+        ),
+      );
+      return { quizzes: quizzes.data ?? [], reflections, prompts };
     },
   });
 }
@@ -383,11 +394,15 @@ function QuizzesAndReflections({ userId }: { userId: string }) {
                   </span>
                   <span>{lastActiveLabel(r.at)}</span>
                 </div>
-                {r.texts.map((t, i) => (
-                  <p key={i} className="mt-1 whitespace-pre-line break-words">
-                    {t}
-                  </p>
-                ))}
+                {r.answers.map(([key, text]) => {
+                  const question = questionFor(data.prompts[`${r.track}-${r.day}`], key);
+                  return (
+                    <div key={key} className="mt-1.5">
+                      {question && <p className="font-medium text-muted-foreground">{question}</p>}
+                      <p className="whitespace-pre-line break-words">{text}</p>
+                    </div>
+                  );
+                })}
               </li>
             ))}
           </ul>

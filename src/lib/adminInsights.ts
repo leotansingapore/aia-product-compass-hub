@@ -107,23 +107,28 @@ export function summarizeWeek(
   };
 }
 
-/** The written answers in a saved reflection, skipping blanks; reflections are stored as { questionId: answer }. */
-export function reflectionTexts(raw: unknown): string[] {
+/** The written answers in a saved reflection as [question key, answer], skipping blanks; reflections are stored as { questionKey: answer }. */
+export function reflectionAnswers(raw: unknown): [string, string][] {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return [];
-  return Object.values(raw as Record<string, unknown>).filter(
-    (v): v is string => typeof v === "string" && v.trim().length > 0,
+  return Object.entries(raw as Record<string, unknown>).filter(
+    (e): e is [string, string] => typeof e[1] === "string" && e[1].trim().length > 0,
   );
 }
 
-export type LearnerReflection = { track: string; day: number; at: string; texts: string[] };
+/** The question a reflection answer belongs to; answers are keyed by the prompt's number, as the day page saves them. */
+export function questionFor(prompts: { index: number; question: string }[] | undefined, key: string): string | undefined {
+  return prompts?.find((p) => String(p.index) === key)?.question;
+}
+
+export type LearnerReflection = { track: string; day: number; at: string; answers: [string, string][] };
 type ReflectionRow = { day_number: number; reflection_answers: unknown; at: string | null };
 
 /** A learner's saved reflections across the day tracks, newest first; unsaved drafts and blank ones are left out. */
 export function collectReflections(byTrack: Record<string, ReflectionRow[]>): LearnerReflection[] {
   return Object.entries(byTrack)
     .flatMap(([track, rows]) =>
-      rows.map((r) => ({ track, day: r.day_number, at: r.at, texts: reflectionTexts(r.reflection_answers) })),
+      rows.map((r) => ({ track, day: r.day_number, at: r.at, answers: reflectionAnswers(r.reflection_answers) })),
     )
-    .filter((r): r is LearnerReflection => !!r.at && r.texts.length > 0)
+    .filter((r): r is LearnerReflection => !!r.at && r.answers.length > 0)
     .sort((a, b) => b.at.localeCompare(a.at));
 }
