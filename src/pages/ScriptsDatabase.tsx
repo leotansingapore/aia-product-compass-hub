@@ -4294,6 +4294,20 @@ export default function ScriptsDatabase() {
           </Button>
         </div>
 
+        {/* The full course banner sits below the list, many screens down; this line keeps the course one tap from the search box. */}
+        {!loading && !scriptsError && courseLessons.length > 0 && courseReadCount < courseLessons.length && !courseBannerDismissed && (
+          <p className="-mt-3 sm:-mt-5 mb-2 flex flex-wrap items-center gap-x-2 text-xs text-muted-foreground">
+            <BookOpen className="h-3.5 w-3.5 shrink-0" aria-hidden />
+            <span>Scripts course, {courseReadCount} of {courseLessons.length} read</span>
+            <button
+              onClick={() => navigate("/scripts/course")}
+              className="inline-flex min-h-[44px] items-center font-medium text-primary underline underline-offset-2"
+            >
+              {courseReadCount > 0 ? "Continue reading" : "Start"}
+            </button>
+          </p>
+        )}
+
         {/* Filters */}
         <div className="mb-4 sm:mb-6 space-y-2 sm:space-y-3">
           {/* Clear all button */}
