@@ -18,7 +18,7 @@ export default function VideoDetail() {
   }>();
   const navigate = useNavigate();
 
-  const { product, loading, error, refetch } = useProductBySlugOrId(productSlugOrId || '');
+  const { product, loading, fetching, error, refetch } = useProductBySlugOrId(productSlugOrId || '');
 
   // Handle backward compatibility - redirect old ID-based URLs to slug-based URLs
   useEffect(() => {
@@ -45,6 +45,7 @@ export default function VideoDetail() {
       >
         <PageLoadError
           title="Couldn't load this lesson"
+          retrying={fetching}
           onRetry={() => refetch()}
           secondaryAction={
             <Button variant="ghost" size="sm" onClick={() => navigate(`/product/${productSlugOrId}`)}>

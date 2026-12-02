@@ -178,7 +178,7 @@ function HeaderCell({ col, count, total }: { col: TrackerColumn; count: number; 
 }
 
 export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
-  const { data, isLoading, error, refetch } = useAssignmentTracker(enabled);
+  const { data, isLoading, isFetching, error, refetch } = useAssignmentTracker(enabled);
   const [filter, setFilter] = useState("");
   const [view, setView] = useState<CellView | null>(null);
 
@@ -209,6 +209,7 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
       <PageLoadError
         inline
         title="Couldn't load the assignment tracker. Check your connection and try again."
+        retrying={isFetching}
         onRetry={() => void refetch()}
       />
     );

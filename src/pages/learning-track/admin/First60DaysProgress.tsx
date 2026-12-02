@@ -179,7 +179,7 @@ export default function First60DaysProgress() {
 
   if (query.isError) {
     return (
-      <PageLoadError inline title="Couldn't load learner progress. Check your connection and try again." onRetry={() => void query.refetch()} />
+      <PageLoadError inline title="Couldn't load learner progress. Check your connection and try again." retrying={query.isFetching} onRetry={() => void query.refetch()} />
     );
   }
 

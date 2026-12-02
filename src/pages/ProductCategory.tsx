@@ -102,6 +102,7 @@ export default function ProductCategory() {
     products: filteredProducts,
     loading,
     error,
+    fetching,
     searchQuery,
     refetch,
     refetchCategories,
@@ -362,6 +363,7 @@ export default function ProductCategory() {
     return (
       <PageLoadError
         title="Couldn't load this category"
+        retrying={fetching}
         onRetry={() => {
           refetchCategories();
           refetch();

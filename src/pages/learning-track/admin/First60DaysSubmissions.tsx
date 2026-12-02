@@ -142,6 +142,7 @@ export default function First60DaysSubmissions() {
       <PageLoadError
         inline
         title="Couldn't load submissions. Check your connection and try again."
+        retrying={query.isFetching}
         onRetry={() => void query.refetch()}
       />
     );

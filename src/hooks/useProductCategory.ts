@@ -12,6 +12,7 @@ export function useProductCategory() {
   const {
     categories,
     loading: categoriesLoading,
+    fetching: categoriesFetching,
     error: categoriesError,
     refetch: refetchCategories,
   } = useCategories();
@@ -31,7 +32,7 @@ export function useProductCategory() {
     return match?.id;
   }, [categorySlugOrId, categories]);
   
-  const { products, loading: productsLoading, error: productsError, refetch } = useProducts(categoryId);
+  const { products, loading: productsLoading, fetching: productsFetching, error: productsError, refetch } = useProducts(categoryId);
   const { tier, isAdminBypass } = useFeatureAccess();
 
   // Search and filter state
@@ -111,6 +112,7 @@ export function useProductCategory() {
     products: filteredProducts,
     loading,
     error,
+    fetching: categoriesFetching || productsFetching,
     searchQuery,
     selectedTags,
     refetch,

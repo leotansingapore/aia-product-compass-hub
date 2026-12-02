@@ -349,6 +349,7 @@ export default function TeamProgress() {
         <PageLoadError
           inline
           title="Couldn't load team progress. Check your connection and try again."
+          retrying={teamQuery.isFetching || catalogQuery.isFetching || defsQuery.isFetching}
           onRetry={retry}
         />
       ) : loading ? (

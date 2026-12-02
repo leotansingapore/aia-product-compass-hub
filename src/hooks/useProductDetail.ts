@@ -12,7 +12,7 @@ export function useProductDetail() {
   const { productSlugOrId } = useParams<{ productSlugOrId: string }>();
   const productId = productSlugOrId; // For now, treat as product ID until we implement full product slug support
   const navigate = useNavigate();
-  const { product, loading, error, refetch, silentRefetch } = useProductBySlugOrId(productId || '');
+  const { product, loading, fetching, error, refetch, silentRefetch } = useProductBySlugOrId(productId || '');
   const { updateProduct } = useProductUpdate();
   const { addToRecent } = useRecentlyViewed();
   const { recordPageVisit } = useGamification();
@@ -80,6 +80,7 @@ export function useProductDetail() {
     /** Non-null when the fetch FAILED — distinct from a successful "no such product". */
     error,
     retry: refetch,
+    fetching,
     productId,
     assistantOpen,
     setAssistantOpen,

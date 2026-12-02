@@ -240,7 +240,7 @@ export default function AdminRoleplay() {
 
   if (query.isError) {
     return (
-      <PageLoadError inline title="Couldn't load roleplay sessions. Check your connection and try again." onRetry={() => void query.refetch()} />
+      <PageLoadError inline title="Couldn't load roleplay sessions. Check your connection and try again." retrying={query.isFetching} onRetry={() => void query.refetch()} />
     );
   }
 

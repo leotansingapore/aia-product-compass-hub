@@ -115,7 +115,7 @@ function prettyAssignment(slug: string): string {
 }
 
 function CompletedItemsPanel({ userId }: { userId: string }) {
-  const { data, isLoading, error, refetch } = useLearnerCompletedItems(userId, true);
+  const { data, isLoading, isFetching, error, refetch } = useLearnerCompletedItems(userId, true);
 
   return (
     <div className="mt-3 border-t pt-3">
@@ -131,6 +131,7 @@ function CompletedItemsPanel({ userId }: { userId: string }) {
           <PageLoadError
             inline
             title="Couldn't load completed items. Check your connection and try again."
+            retrying={isFetching}
             onRetry={() => void refetch()}
           />
         </div>
@@ -530,6 +531,7 @@ export default function Leaderboard() {
     <PageLoadError
       inline
       title="Couldn't load the leaderboard. Check your connection and try again."
+      retrying={query.isFetching}
       onRetry={() => void query.refetch()}
     />
   ) : scopedTier ? (

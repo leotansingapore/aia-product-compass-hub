@@ -82,7 +82,7 @@ export default function First60DaysAdmin() {
 
   // Without the saved day settings the Day URLs tab would show blank fields that look editable.
   if (metaQuery.error) {
-    return <PageLoadError inline title="Couldn't load the day settings. Check your connection and try again." onRetry={() => void metaQuery.refetch()} />;
+    return <PageLoadError inline title="Couldn't load the day settings. Check your connection and try again." retrying={metaQuery.isFetching} onRetry={() => void metaQuery.refetch()} />;
   }
 
   if (metaQuery.isLoading) {

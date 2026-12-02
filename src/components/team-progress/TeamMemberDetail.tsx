@@ -311,7 +311,7 @@ export function TeamMemberDetail({
   qbCorrect: number;
   catalog: CoreVideoCatalogRow[];
 }) {
-  const { data, isLoading, error, refetch } = useLearnerCompletedItems(userId, true);
+  const { data, isLoading, isFetching, error, refetch } = useLearnerCompletedItems(userId, true);
   const defsQuery = useAssignmentDefs();
 
   const bySource = useMemo(() => {
@@ -329,6 +329,7 @@ export function TeamMemberDetail({
       <PageLoadError
         inline
         title="Couldn't load this person's progress. Check your connection and try again."
+        retrying={isFetching || defsQuery.isFetching}
         onRetry={() => {
           if (error) void refetch();
           if (defsQuery.error) void defsQuery.refetch();

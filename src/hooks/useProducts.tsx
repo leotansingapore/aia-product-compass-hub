@@ -318,7 +318,7 @@ async function fetchProductBySlugOrIdFromServer(slugOrId: string): Promise<Produ
 
 export function useCategories() {
   const queryClient = useQueryClient();
-  const { data, isLoading, error } = useQuery({
+  const { data, isLoading, isFetching, error } = useQuery({
     queryKey: ['categories'],
     queryFn: fetchCategoriesFromServer,
     staleTime: 5 * 60 * 1000, // 5 minutes
@@ -331,6 +331,7 @@ export function useCategories() {
   return {
     categories: data || [],
     loading: isLoading,
+    fetching: isFetching,
     error: error ? (error instanceof Error ? error.message : 'Failed to fetch categories') : null,
     refetch,
   };
@@ -342,7 +343,7 @@ export function invalidateCategoriesCache() {
 }
 
 export function useProducts(categoryId?: string) {
-  const { data, isLoading, error, refetch: queryRefetch } = useQuery({
+  const { data, isLoading, isFetching, error, refetch: queryRefetch } = useQuery({
     // Distinct from `useAllProducts` (`['products', 'all']`) which fetches the
     // full row including `training_videos`. This listing query skips that
     // blob, so callers that need video content must use `useProductBySlugOrId`.
@@ -368,6 +369,7 @@ export function useProducts(categoryId?: string) {
   return {
     products: data || [],
     loading: isLoading,
+    fetching: isFetching,
     error: error ? (error instanceof Error ? error.message : 'Failed to fetch products') : null,
     refetch,
   };
@@ -457,7 +459,7 @@ export function useProductById(productId: string) {
 
 export function useProductBySlugOrId(slugOrId: string) {
   const queryClient = useQueryClient();
-  const { data, isLoading, error } = useQuery({
+  const { data, isLoading, isFetching, error } = useQuery({
     queryKey: ['product', 'slug', slugOrId],
     queryFn: () => fetchProductBySlugOrIdFromServer(slugOrId),
     enabled: !!slugOrId,
@@ -482,6 +484,7 @@ export function useProductBySlugOrId(slugOrId: string) {
   return {
     product: data ?? null,
     loading: isLoading,
+    fetching: isFetching,
     error: error ? (error instanceof Error ? error.message : 'Failed to fetch product') : null,
     refetch,
     silentRefetch,

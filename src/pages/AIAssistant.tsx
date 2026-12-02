@@ -14,7 +14,7 @@ export default function AIAssistant() {
   const navigate = useNavigate();
 
   // Fetch product data for context
-  const { data: product, isLoading, isError, refetch } = useQuery({
+  const { data: product, isLoading, isFetching, isError, refetch } = useQuery({
     queryKey: ['product', productId],
     queryFn: async () => {
       // maybeSingle(): "no such product" is a 404, not a thrown error, so the
@@ -48,6 +48,7 @@ export default function AIAssistant() {
       >
         <PageLoadError
           title="Couldn't load the AI Assistant"
+          retrying={isFetching}
           onRetry={() => refetch()}
           secondaryAction={
             <Button variant="ghost" size="sm" onClick={handleHome}>

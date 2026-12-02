@@ -19,7 +19,7 @@ function fmtDate(iso: string | null): string {
 }
 
 export default function AdminWorksheetRoster({ enabled }: { enabled: boolean }) {
-  const { data, isLoading, error, refetch } = useQuery({
+  const { data, isLoading, isFetching, error, refetch } = useQuery({
     queryKey: ["admin-worksheet-roster"],
     enabled,
     staleTime: 2 * 60_000,
@@ -57,6 +57,7 @@ export default function AdminWorksheetRoster({ enabled }: { enabled: boolean }) 
         <PageLoadError
           inline
           title="Couldn't load the worksheets. Check your connection and try again."
+          retrying={isFetching}
           onRetry={() => void refetch()}
         />
       ) : isLoading ? (
