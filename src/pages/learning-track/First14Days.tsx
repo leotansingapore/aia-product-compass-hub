@@ -85,9 +85,10 @@ export default function First14Days() {
                 {totalDone} of {TOTAL_DAYS} days done
               </p>
             </div>
+            {/* Finishing Day 14 opens Papers-taker (notify-f14-finished), so Pre-RNF is the next step. */}
             <Button asChild size="lg" className="shrink-0 gap-2">
-              <Link to={`/learning-track/first-14-days/day/${firstIncomplete}`}>
-                {courseDone ? "Review Day 1" : `Start Day ${firstIncomplete}`}
+              <Link to={courseDone ? "/learning-track/pre-rnf" : `/learning-track/first-14-days/day/${firstIncomplete}`}>
+                {courseDone ? "Start Pre-RNF" : `Start Day ${firstIncomplete}`}
                 <ChevronRight className="h-4 w-4" />
               </Link>
             </Button>
