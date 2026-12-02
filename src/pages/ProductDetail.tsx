@@ -98,6 +98,7 @@ export default function ProductDetail() {
     loading,
     error,
     retry,
+    fetching,
     productId,
     handleUpdate,
     handleBack,
@@ -217,6 +218,7 @@ export default function ProductDetail() {
       >
         <PageLoadError
           title="Couldn't load this module"
+          retrying={fetching}
           onRetry={() => retry()}
           secondaryAction={
             <Button variant="ghost" size="sm" onClick={handleBack}>

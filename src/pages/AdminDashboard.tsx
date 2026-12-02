@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { AdminLayout } from '@/components/layout/AdminLayout';
 import { PlatformControls } from '@/components/admin/PlatformControls';
@@ -35,6 +35,13 @@ import { ProductAnalyticsPanel } from '@/components/product-analytics/ProductAna
 export default function AdminDashboard() {
   const [searchParams] = useSearchParams();
   const initialTab = searchParams.get('tab') || 'users';
+  const tabListRef = useRef<HTMLDivElement>(null);
+  // The tab row scrolls sideways on a phone, so a link to a later tab (?tab=feedback) opened with it out of sight.
+  useEffect(() => {
+    const list = tabListRef.current;
+    const active = list?.querySelector<HTMLElement>('[data-state="active"]');
+    if (list && active) list.scrollLeft = active.offsetLeft - list.offsetLeft - (list.clientWidth - active.offsetWidth) / 2;
+  }, []);
   // Product is the developer's view of which screens get opened. Gated on the
   // developer's account, not admin_role: the academy's admins did not ask
   // for it, and the SQL behind it answers only the same account.
@@ -93,7 +100,7 @@ export default function AdminDashboard() {
       </div>
       <Tabs defaultValue={initialTab}>
         <div className="relative -mx-1 sm:mx-0 mb-4 sm:mb-6">
-          <TabsList className="w-max sm:w-auto h-auto gap-0 !bg-transparent !p-0 border-b border-border rounded-none justify-start flex overflow-x-auto sm:flex-wrap scrollbar-none px-1 sm:px-0">
+          <TabsList ref={tabListRef} className="w-full h-auto gap-0 !bg-transparent !p-0 border-b border-border rounded-none justify-start flex overflow-x-auto sm:flex-wrap scrollbar-none px-1 sm:px-0">
           <TabsTrigger
             value="users"
             className="flex items-center gap-1.5 flex-none rounded-none whitespace-nowrap border-b-2 border-transparent bg-transparent px-4 py-2.5 text-muted-foreground shadow-none data-[state=active]:border-primary data-[state=active]:bg-transparent data-[state=active]:text-primary data-[state=active]:shadow-none hover:text-foreground"

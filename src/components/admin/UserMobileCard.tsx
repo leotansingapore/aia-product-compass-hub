@@ -1,4 +1,5 @@
 import { memo, useState } from "react";
+import { Link } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -148,7 +149,18 @@ export const UserMobileCard = memo(function UserMobileCard({
           </Avatar>
           
           <div className="flex-1 min-w-0">
-            <div className="font-medium truncate">{getDisplayName(user)}</div>
+            {/* Pending requests have no account yet, so nothing to open. */}
+            {user.profile ? (
+              <Link
+                to={`/team-progress?learner=${user.id}`}
+                className="block truncate font-medium text-primary hover:underline"
+                title="Open this person's progress"
+              >
+                {getDisplayName(user)}
+              </Link>
+            ) : (
+              <div className="font-medium truncate">{getDisplayName(user)}</div>
+            )}
             <div className="text-sm text-muted-foreground truncate">{user.email}</div>
           </div>
           

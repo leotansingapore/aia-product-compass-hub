@@ -16,6 +16,7 @@ import {
 import { Link as RouterLink } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Badge } from "@/components/ui/badge";
 import {
   Table,
@@ -42,7 +43,7 @@ import {
   type CompletedItem,
   type CompletedItemSource,
 } from "@/hooks/useLearnerCompletedItems";
-import { TIER_META, type TierLevel } from "@/lib/tiers";
+import { FEATURES, TIER_FEATURE_MATRIX, TIER_LEVELS, TIER_META, type FeatureKey, type TierLevel } from "@/lib/tiers";
 import { HallOfFamePodium } from "@/components/leaderboard/HallOfFamePodium";
 
 const RANK_GOLD = "#C4A24D";
@@ -54,7 +55,7 @@ function RankIcon({ rank }: { rank: number }) {
   if (rank === 2) return <Medal className="h-5 w-5" style={{ color: RANK_SILVER }} />;
   if (rank === 3) return <Award className="h-5 w-5" style={{ color: RANK_BRONZE }} />;
   return (
-    <span className="text-sm font-semibold text-muted-foreground tabular-nums">#{rank}</span>
+    <span className="whitespace-nowrap text-sm font-semibold text-muted-foreground tabular-nums">#{rank}</span>
   );
 }
 
@@ -114,7 +115,7 @@ function prettyAssignment(slug: string): string {
 }
 
 function CompletedItemsPanel({ userId }: { userId: string }) {
-  const { data, isLoading, error } = useLearnerCompletedItems(userId, true);
+  const { data, isLoading, isFetching, error, refetch } = useLearnerCompletedItems(userId, true);
 
   return (
     <div className="mt-3 border-t pt-3">
@@ -126,9 +127,13 @@ function CompletedItemsPanel({ userId }: { userId: string }) {
           <Loader2 className="h-3.5 w-3.5 animate-spin" /> Loading completions…
         </div>
       ) : error ? (
-        <div className="mt-2 text-xs text-destructive">
-          Couldn't load completed items:{" "}
-          {(error as { message?: string } | null)?.message ?? "Unknown error"}
+        <div className="mt-2">
+          <PageLoadError
+            inline
+            title="Couldn't load completed items. Check your connection and try again."
+            retrying={isFetching}
+            onRetry={() => void refetch()}
+          />
         </div>
       ) : !data || data.length === 0 ? (
         <div className="mt-2 text-xs italic text-muted-foreground">
@@ -242,7 +247,7 @@ function LeaderboardTable({
                 onClick={() => setExpanded(isOpen ? null : row.userId)}
                 className="flex w-full items-center gap-3 p-3 text-left hover:bg-muted/40"
               >
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center">
+                <div className="flex h-8 w-10 shrink-0 items-center justify-center">
                   <RankIcon rank={row.rank} />
                 </div>
                 <div className="min-w-0 flex-1">
@@ -326,9 +331,10 @@ function YourRankBanner({ rows, tier }: { rows: LeaderboardRow[]; tier: TierLeve
 
   return (
     <Card className="border-primary/30 bg-gradient-to-r from-primary/5 to-transparent">
-      <CardContent className="flex items-center gap-3 p-3">
+      <CardContent className="flex items-center gap-3 p-3 sm:p-3 md:p-3">
         <div className="flex h-10 w-10 items-center justify-center">
-          <RankIcon rank={me.rank} />
+          {/* Below the podium RankIcon is just "#N", which the line beside it already says. */}
+          {me.rank <= 3 ? <RankIcon rank={me.rank} /> : <Trophy className="h-5 w-5 text-muted-foreground" />}
         </div>
         <div className="min-w-0 flex-1">
           <div className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
@@ -351,44 +357,104 @@ type PointRow = {
   activity: string;
   points: string;
   note?: string;
+  /** The page that earns it; decides which tier can score it today. */
+  feature: FeatureKey;
 };
 
-const POINT_ROWS: readonly PointRow[] = [
+// Mirrors get_learner_leaderboard (20260805074500): 5 pt per day stamped done on each
+// day track, 50 pt per assignment, 0.2 pt per question ever answered right, 2.5 pt per
+// Core Products video.
+export const POINT_ROWS: readonly PointRow[] = [
   {
     icon: CalendarCheck,
-    activity: "First 14 Days — daily page completed",
+    activity: "First 14 Days, day completed",
     points: "5 pt",
-    note: "pass the day's quiz on the 14-day track",
+    note: "tap Mark complete at the end of each day",
+    feature: FEATURES.EXPLORER_TRACK,
   },
   {
     icon: CalendarCheck,
-    activity: "First 60 Days — daily page completed",
+    activity: "First 60 Days, day completed",
     points: "5 pt",
-    note: "pass the day's quiz on the 60-day track",
+    note: "pass the day's quiz",
+    feature: FEATURES.PRE_RNF_TRACK,
+  },
+  {
+    icon: CalendarCheck,
+    activity: "Product Mastery, day completed",
+    points: "5 pt",
+    note: "pass the day's quiz",
+    feature: FEATURES.PRE_RNF_TRACK,
   },
   {
     icon: FileCheck2,
-    activity: "Pre-RNF assignment submitted",
+    activity: "Assignment submitted",
     points: "50 pt",
-    note: "per assignment uploaded for review",
+    note: "each First 60 or Next 60 Days assignment uploaded for review",
+    feature: FEATURES.PRE_RNF_TRACK,
   },
   {
     icon: Brain,
-    activity: "Question bank — question answered correctly",
+    activity: "Question bank, question answered correctly",
     points: "0.2 pt",
-    note: "any correct answer counts once per question",
+    note: "each question counts once",
+    feature: FEATURES.QUESTION_BANKS,
   },
   {
     icon: PlayCircle,
     activity: "Core Products training video completed",
     points: "2.5 pt",
-    note: "only videos under Core Products count — CMFAS and supplementary tracks don't",
+    note: "only videos under Core Products count",
+    feature: FEATURES.PRODUCTS,
+  },
+  {
+    icon: CalendarCheck,
+    activity: "Next 60 Days, day completed",
+    points: "5 pt",
+    note: "pass the day's quiz",
+    feature: FEATURES.POST_RNF_TRACK,
   },
 ];
 
-function PointsReferenceTable() {
+/** Rules this tier can score now, and the rest with the tier that opens each. Null tier (admins) sees all. */
+export function splitPointRows(tier: TierLevel | null) {
+  const open = (r: PointRow) => !tier || TIER_FEATURE_MATRIX[tier].includes(r.feature);
+  return {
+    now: POINT_ROWS.filter(open),
+    later: POINT_ROWS.filter((r) => !open(r)).map((r) => ({
+      ...r,
+      opensAt: TIER_LEVELS.find((t) => TIER_FEATURE_MATRIX[t].includes(r.feature)) ?? "post_rnf",
+    })),
+  };
+}
+
+function PointRowCells({ icon: Icon, activity, points, note }: PointRow) {
   return (
-    <Card>
+    <>
+      <TableCell className="py-2.5">
+        <div className="flex items-center gap-3">
+          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-amber-500/10 text-amber-600 dark:text-amber-400">
+            <Icon className="h-3.5 w-3.5" />
+          </span>
+          <div className="min-w-0">
+            <div className="text-sm font-medium leading-tight">{activity}</div>
+            {note && <div className="text-[11px] text-muted-foreground">{note}</div>}
+          </div>
+        </div>
+      </TableCell>
+      <TableCell className="py-2.5 text-right">
+        <span className="inline-flex min-w-[56px] justify-center rounded-md border border-amber-200/60 bg-amber-50 px-2 py-0.5 text-xs font-semibold tabular-nums text-amber-700 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-300">
+          {points}
+        </span>
+      </TableCell>
+    </>
+  );
+}
+
+function PointsReferenceTable({ tier }: { tier: TierLevel | null }) {
+  const { now, later } = splitPointRows(tier);
+  return (
+    <Card id="points" className="scroll-mt-20">
       <CardContent className="p-0">
         <div className="flex items-center justify-between gap-2 border-b px-4 py-3">
           <div>
@@ -398,7 +464,7 @@ function PointsReferenceTable() {
             </div>
           </div>
           <Badge variant="secondary" className="hidden sm:inline-flex text-[10px]">
-            {POINT_ROWS.length} ways to score
+            {now.length} {now.length === 1 ? "way" : "ways"} to score now
           </Badge>
         </div>
         <div className="overflow-x-auto -mx-1 sm:mx-0">
@@ -414,31 +480,28 @@ function PointsReferenceTable() {
               </TableRow>
             </TableHeader>
             <TableBody>
-              {POINT_ROWS.map(({ icon: Icon, activity, points, note }) => (
-                <TableRow key={activity}>
-                  <TableCell className="py-2.5">
-                    <div className="flex items-center gap-3">
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-amber-500/10 text-amber-600 dark:text-amber-400">
-                        <Icon className="h-3.5 w-3.5" />
-                      </span>
-                      <div className="min-w-0">
-                        <div className="text-sm font-medium leading-tight">{activity}</div>
-                        {note && (
-                          <div className="text-[11px] text-muted-foreground">{note}</div>
-                        )}
-                      </div>
-                    </div>
-                  </TableCell>
-                  <TableCell className="py-2.5 text-right">
-                    <span className="inline-flex min-w-[56px] justify-center rounded-md border border-amber-200/60 bg-amber-50 px-2 py-0.5 text-xs font-semibold tabular-nums text-amber-700 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-300">
-                      {points}
-                    </span>
-                  </TableCell>
+              {now.map((row) => (
+                <TableRow key={row.activity}>
+                  <PointRowCells {...row} />
                 </TableRow>
               ))}
             </TableBody>
           </Table>
         </div>
+        {later.length > 0 && (
+          <details className="border-t px-4 py-1.5 text-xs text-muted-foreground">
+            <summary className="cursor-pointer py-1.5 font-medium">
+              {later.length} more {later.length === 1 ? "way to score unlocks" : "ways to score unlock"} at a later tier
+            </summary>
+            <ul className="mt-2 space-y-1">
+              {later.map((r) => (
+                <li key={r.activity}>
+                  {r.activity}, {r.points} (opens at {TIER_META[r.opensAt].label})
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
       </CardContent>
     </Card>
   );
@@ -465,12 +528,12 @@ export default function Leaderboard() {
       <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
     </div>
   ) : query.error ? (
-    <Card className="border-destructive/30 bg-destructive/5">
-      <CardContent className="p-4 text-sm text-destructive">
-        Failed to load leaderboard:{" "}
-        {(query.error as { message?: string } | null)?.message ?? "Unknown error"}
-      </CardContent>
-    </Card>
+    <PageLoadError
+      inline
+      title="Couldn't load the leaderboard. Check your connection and try again."
+      retrying={query.isFetching}
+      onRetry={() => void query.refetch()}
+    />
   ) : scopedTier ? (
     (() => {
       const tierRows = rows
@@ -503,12 +566,18 @@ export default function Leaderboard() {
   return (
     <div className="mx-auto max-w-3xl space-y-5 p-4 sm:p-6">
       <div className="overflow-hidden rounded-xl border bg-gradient-to-br from-amber-50 via-background to-background p-5 dark:from-amber-950/20">
-        <div className="flex items-start gap-3">
+        <div className="flex flex-wrap items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-amber-500/15 ring-1 ring-amber-500/20">
             <Trophy className="h-5 w-5 text-amber-500" />
           </div>
-          <div className="min-w-0 flex-1">
-            <h1 className="text-2xl font-bold font-serif tracking-tight">Leaderboard</h1>
+          <div className="flex-auto">
+            <h1 className="whitespace-nowrap text-2xl font-bold font-serif tracking-tight">Leaderboard</h1>
+            {/* The rules sit under the whole list; this gets a learner there in one tap. */}
+            {activeTab === "rankings" && (
+              <a href="#points" className="inline-flex min-h-6 items-center text-xs text-primary hover:underline">
+                How points are earned
+              </a>
+            )}
           </div>
           {admin && (
             <Button asChild variant="outline" size="sm" className="shrink-0 gap-1.5">
@@ -535,7 +604,7 @@ export default function Leaderboard() {
           </TabsList>
           <TabsContent value="rankings" className="space-y-5">
             {rankings}
-            <PointsReferenceTable />
+            <PointsReferenceTable tier={admin ? null : scopedTier} />
           </TabsContent>
           <TabsContent value="tracker">
             <AssignmentTracker enabled={admin} />
@@ -544,7 +613,7 @@ export default function Leaderboard() {
       ) : (
         <>
           {rankings}
-          <PointsReferenceTable />
+          <PointsReferenceTable tier={admin ? null : scopedTier} />
         </>
       )}
     </div>

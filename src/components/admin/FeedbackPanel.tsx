@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { PageLoadError } from "@/components/PageLoadError";
 import { useAdminFeedback, FeedbackSubmission, FeedbackStatus } from '@/hooks/useFeedback';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -193,7 +194,7 @@ const STATUS_FILTERS: { value: string; label: string }[] = [
 ];
 
 export function FeedbackPanel() {
-  const { items, loading, fetchAll, updateStatus, deleteItem } = useAdminFeedback();
+  const { items, loading, loadFailed, fetchAll, updateStatus, deleteItem } = useAdminFeedback();
   const [filter, setFilter] = useState('pending');
 
   useEffect(() => { fetchAll(); }, []);
@@ -233,7 +234,9 @@ export function FeedbackPanel() {
       </div>
 
       {/* List */}
-      {loading && items.length === 0 ? (
+      {loadFailed && items.length === 0 ? (
+        <PageLoadError inline title="Couldn't load feedback. Check your connection and try again." onRetry={() => void fetchAll()} />
+      ) : loading && items.length === 0 ? (
         <div className="flex items-center justify-center py-12 text-muted-foreground text-sm">
           Loading…
         </div>

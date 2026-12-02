@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { PageLoadError } from "@/components/PageLoadError";
+import { InfoTip } from "@/components/InfoTip";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
@@ -6,7 +8,6 @@ import { Progress } from '@/components/ui/progress';
 import { Button } from '@/components/ui/button';
 import {
   Table,
-  TableBody,
   TableCell,
   TableHead,
   TableHeader,
@@ -245,7 +246,8 @@ function UserQuizRow({ stat }: { stat: UserQuizStat }) {
   const hasTaken = stat.has_taken_quiz;
 
   return (
-    <Collapsible open={open} onOpenChange={hasTaken ? setOpen : undefined}>
+    <Collapsible asChild open={open} onOpenChange={hasTaken ? setOpen : undefined}>
+      <tbody>
       <CollapsibleTrigger asChild>
         <TableRow className={`${hasTaken ? 'cursor-pointer' : ''} hover:bg-muted/50 group ${!hasTaken ? 'opacity-60' : ''}`}>
           <TableCell className="font-medium">
@@ -301,6 +303,7 @@ function UserQuizRow({ stat }: { stat: UserQuizStat }) {
           </TableCell>
         </TableRow>
       </CollapsibleContent>
+      </tbody>
     </Collapsible>
   );
 }
@@ -337,11 +340,7 @@ export function QuizScoresPanel() {
   if (loading) return <LoadingState message="Loading quiz score data..." />;
 
   if (error)
-    return (
-      <Card>
-        <CardContent className="p-8 text-center text-destructive">{error}</CardContent>
-      </Card>
-    );
+    return <PageLoadError inline title="Couldn't load quiz scores. Check your connection and try again." onRetry={() => void refetch()} />;
 
   const filterTabs: Array<{ key: QuizStatusFilter; label: string; count: number }> = [
     { key: 'all', label: 'All', count: totalUsers },
@@ -361,7 +360,7 @@ export function QuizScoresPanel() {
             </div>
             <div className="flex items-baseline gap-1.5">
               <span className="text-2xl font-bold tabular-nums">{quizTakers}</span>
-              <span className="text-xs text-muted-foreground">of {totalUsers}</span>
+              <span className="flex items-center gap-1 text-xs text-muted-foreground">of {totalUsers} accounts<InfoTip label="Why this can differ from User Management">Every sign-in account. User Management merges accounts that share an email, so it can show fewer.</InfoTip></span>
             </div>
             <Progress
               value={totalUsers > 0 ? (quizTakers / totalUsers) * 100 : 0}
@@ -476,11 +475,14 @@ export function QuizScoresPanel() {
             <CardTitle className="flex items-center gap-2 text-base">
               <Brain className="h-5 w-5" />
               Quiz Scores
+              <InfoTip label="Which quizzes count here">
+                Product quizzes only. The day quizzes on First 60 Days are counted on that report and in Team Progress.
+              </InfoTip>
             </CardTitle>
           </CardHeader>
           <CardContent className="p-0">
             <Table>
-              <TableHeader>
+              <TableHeader className="whitespace-nowrap">
                 <TableRow>
                   <TableHead className="w-[240px]">User</TableHead>
                   <TableHead className="text-center">Best Score</TableHead>
@@ -489,11 +491,10 @@ export function QuizScoresPanel() {
                   <TableHead className="text-center">Last Attempt</TableHead>
                 </TableRow>
               </TableHeader>
-              <TableBody>
-                {filtered.map(stat => (
-                  <UserQuizRow key={stat.user_id} stat={stat} />
-                ))}
-              </TableBody>
+              {/* Each row renders its own <tbody> so the drill-down row can open under it. */}
+              {filtered.map(stat => (
+                <UserQuizRow key={stat.user_id} stat={stat} />
+              ))}
             </Table>
           </CardContent>
         </Card>

@@ -5,6 +5,7 @@ import { useSignedAssignmentUrl } from "@/hooks/useSignedAssignmentUrl";
 import { Check, Clock, ExternalLink, FileText, Loader2, Search, Users2 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import AdminWorksheetRoster from "@/components/leaderboard/AdminWorksheetRoster";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -177,7 +178,7 @@ function HeaderCell({ col, count, total }: { col: TrackerColumn; count: number; 
 }
 
 export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
-  const { data, isLoading, error } = useAssignmentTracker(enabled);
+  const { data, isLoading, isFetching, error, refetch } = useAssignmentTracker(enabled);
   const [filter, setFilter] = useState("");
   const [view, setView] = useState<CellView | null>(null);
 
@@ -205,12 +206,12 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
 
   if (error) {
     return (
-      <Card className="border-destructive/30 bg-destructive/5">
-        <CardContent className="p-4 text-sm text-destructive">
-          Couldn't load the assignment tracker:{" "}
-          {(error as { message?: string } | null)?.message ?? "Unknown error"}
-        </CardContent>
-      </Card>
+      <PageLoadError
+        inline
+        title="Couldn't load the assignment tracker. Check your connection and try again."
+        retrying={isFetching}
+        onRetry={() => void refetch()}
+      />
     );
   }
 
@@ -243,7 +244,8 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
         Learners appear once they've submitted or started any assignment. A{" "}
         <span className="font-medium text-green-600 dark:text-green-400">green</span> tick = submitted,
         a <span className="font-medium text-amber-600 dark:text-amber-400">yellow</span> dot = started
-        but not submitted yet. Click either to read what they wrote.
+        but not submitted yet. Click either to read what they wrote. Each column is an assignment by
+        its number; the small figure under it is how many learners submitted it.
       </p>
 
       {filteredUsers.length === 0 ? (
@@ -290,7 +292,7 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
                     <td className="px-2 py-2 text-center">
                       <span
                         className={cn(
-                          "inline-flex min-w-[3rem] justify-center rounded-md px-2 py-0.5 text-xs font-semibold tabular-nums",
+                          "inline-flex min-w-[3rem] justify-center whitespace-nowrap rounded-md px-2 py-0.5 text-xs font-semibold tabular-nums",
                           pct === 1
                             ? "bg-green-500/15 text-green-700 dark:text-green-300"
                             : "bg-muted text-muted-foreground",

@@ -58,7 +58,10 @@ export function UserDirectoryContent({
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
           <Users className="h-5 w-5" />
-          All Users ({users.length})
+          {/* The status cards below count everyone, so a narrowed list says it is narrowed. */}
+          {users.length === statusCounts.all
+            ? `All users (${users.length})`
+            : `Showing ${users.length} of ${statusCounts.all} users`}
         </CardTitle>
       </CardHeader>
       

@@ -209,12 +209,10 @@ export function TierRequestsPanel() {
   if (error) {
     return (
       <Card>
-        <CardContent className="p-8 text-center">
+        <CardContent className="p-8 sm:p-8 md:p-8 text-center">
           <AlertCircle className="h-10 w-10 mx-auto mb-3 text-destructive opacity-40" />
           <p className="font-medium text-destructive">Could not load tier requests</p>
-          <p className="text-sm text-muted-foreground mt-1">
-            {error instanceof Error ? error.message : 'Unknown error'}
-          </p>
+          <p className="text-sm text-muted-foreground mt-1">Check your connection and try again.</p>
           <Button size="sm" variant="outline" className="mt-4 gap-1.5" onClick={() => refetch()}>
             <RefreshCw className="h-4 w-4" />
             Retry

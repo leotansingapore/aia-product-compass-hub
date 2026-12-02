@@ -24,6 +24,17 @@ export interface UserStudyStat {
 }
 
 /**
+ * Top 3 by questions mastered, then by percent. Filters on the count because mastery_pct
+ * is rounded (1 of 300 reads 0%), and a full tiny bank should not outrank 500 mastered.
+ */
+export function pickTopPerformers<T extends Pick<UserStudyStat, 'total_mastered' | 'mastery_pct'>>(stats: T[]): T[] {
+  return stats
+    .filter((s) => s.total_mastered > 0)
+    .sort((a, b) => b.total_mastered - a.total_mastered || b.mastery_pct - a.mastery_pct)
+    .slice(0, 3);
+}
+
+/**
  * Fetches per-user study bank progress across all products.
  * Includes users who have studied but never taken an exam.
  */
@@ -115,6 +126,12 @@ export function useAdminStudyProgress() {
           });
         }
 
+        const totalMastered = userRows.filter((r) => r.mastered).length;
+        // Mastery % is calculated across products the user has ENGAGED with,
+        // not the entire question bank (which would produce tiny, misleading %s).
+        // Summed before the stubs below are added, or every product counts.
+        const touchedTotalQuestions = breakdown.reduce((sum, b) => sum + b.study_total, 0);
+
         // Pad breakdown with stubs for products the user hasn't touched yet
         const touchedSlugs = new Set(breakdown.map((b) => b.product_slug));
         for (const slug of PRODUCT_SLUGS) {
@@ -129,10 +146,6 @@ export function useAdminStudyProgress() {
           }
         }
 
-        const totalMastered = userRows.filter((r) => r.mastered).length;
-        // Mastery % is calculated across products the user has ENGAGED with,
-        // not the entire question bank (which would produce tiny, misleading %s)
-        const touchedTotalQuestions = breakdown.reduce((sum, b) => sum + b.study_total, 0);
         const masteryPct = touchedTotalQuestions > 0
           ? Math.round((totalMastered / touchedTotalQuestions) * 100)
           : 0;

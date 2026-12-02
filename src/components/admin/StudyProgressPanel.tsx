@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react';
+import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { InfoTip } from '@/components/InfoTip';
 import { Input } from '@/components/ui/input';
@@ -7,7 +8,6 @@ import { Progress } from '@/components/ui/progress';
 import { Button } from '@/components/ui/button';
 import {
   Table,
-  TableBody,
   TableCell,
   TableHead,
   TableHeader,
@@ -34,7 +34,7 @@ import {
   Clock,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { useAdminStudyProgress, type UserStudyStat, type StudyProductBreakdown } from '@/hooks/useAdminStudyProgress';
+import { useAdminStudyProgress, pickTopPerformers, type UserStudyStat, type StudyProductBreakdown } from '@/hooks/useAdminStudyProgress';
 import { LoadingState } from '@/components/ui/LoadingState';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { PRODUCT_LABELS } from '@/types/questionBank';
@@ -82,7 +82,7 @@ function StatusDot({ status }: { status: UserStatus }) {
 function StatusBadge({ status }: { status: UserStatus }) {
   if (status === 'active') {
     return (
-      <Badge variant="outline" className="border-emerald-300 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-400 dark:border-emerald-800 gap-1">
+      <Badge variant="outline" className="border-emerald-300 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-400 dark:border-emerald-800 gap-1 whitespace-nowrap">
         <CheckCircle2 className="h-3 w-3" />
         Active
       </Badge>
@@ -90,14 +90,14 @@ function StatusBadge({ status }: { status: UserStatus }) {
   }
   if (status === 'at-risk') {
     return (
-      <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-400 dark:border-amber-800 gap-1">
+      <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-400 dark:border-amber-800 gap-1 whitespace-nowrap">
         <AlertTriangle className="h-3 w-3" />
         At Risk
       </Badge>
     );
   }
   return (
-    <Badge variant="outline" className="text-muted-foreground gap-1">
+    <Badge variant="outline" className="text-muted-foreground gap-1 whitespace-nowrap">
       <Clock className="h-3 w-3" />
       Not started
     </Badge>
@@ -184,7 +184,7 @@ function UserRow({ stat }: { stat: UserStudyStat }) {
 
   return (
     <Collapsible open={open} onOpenChange={setOpen} asChild>
-      <>
+      <tbody>
         <CollapsibleTrigger asChild>
           <TableRow className={cn('cursor-pointer hover:bg-muted/50 transition-colors', !stat.has_studied && 'opacity-60')}>
             <TableCell className="w-[40px] pl-3 pr-0">
@@ -248,7 +248,7 @@ function UserRow({ stat }: { stat: UserStudyStat }) {
             </TableCell>
           </TableRow>
         </CollapsibleContent>
-      </>
+      </tbody>
     </Collapsible>
   );
 }
@@ -361,12 +361,7 @@ export function StudyProgressPanel() {
   }, [statsWithStatus]);
 
   // Top performers leaderboard
-  const topPerformers = useMemo(() => {
-    return statsWithStatus
-      .filter((s) => s.has_studied)
-      .sort((a, b) => b.mastery_pct - a.mastery_pct)
-      .slice(0, 3);
-  }, [statsWithStatus]);
+  const topPerformers = useMemo(() => pickTopPerformers(statsWithStatus), [statsWithStatus]);
 
   // Filtered & sorted user list
   const filtered = useMemo(() => {
@@ -401,11 +396,7 @@ export function StudyProgressPanel() {
   if (loading) return <LoadingState message="Loading study progress..." />;
 
   if (error) {
-    return (
-      <Card>
-        <CardContent className="p-8 text-center text-destructive">{error}</CardContent>
-      </Card>
-    );
+    return <PageLoadError inline title="Couldn't load study progress. Check your connection and try again." onRetry={() => void refetch()} />;
   }
 
   const filterTabs: Array<{ key: StatusFilter; label: string; count: number; icon: React.ElementType }> = [
@@ -422,12 +413,18 @@ export function StudyProgressPanel() {
         <Card>
           <CardContent className="!p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-medium text-muted-foreground">Active Learners</span>
+              <span className="flex items-center gap-1 text-xs font-medium text-muted-foreground">
+                Active Learners
+                {/* "Active" here is question bank study, not signing in; say so, or a learner seen yesterday reads as wrongly At Risk. */}
+                <InfoTip label="What Active and At Risk mean">
+                  Counts question bank study only. Active: studied in the last {AT_RISK_INACTIVITY_DAYS} days with at least 50% of the questions in the banks they have started mastered. At Risk: no study for {AT_RISK_INACTIVITY_DAYS} days, or under 50% mastered.
+                </InfoTip>
+              </span>
               <Activity className="h-4 w-4 text-emerald-500" />
             </div>
             <div className="flex items-baseline gap-1.5">
               <span className="text-2xl font-bold tabular-nums">{summary.active}</span>
-              <span className="text-xs text-muted-foreground">of {summary.total}</span>
+              <span className="flex items-center gap-1 text-xs text-muted-foreground">of {summary.total} accounts<InfoTip label="Why this can differ from User Management">Every sign-in account. User Management merges accounts that share an email, so it can show fewer.</InfoTip></span>
             </div>
             <Progress
               value={summary.total > 0 ? (summary.active / summary.total) * 100 : 0}
@@ -523,7 +520,7 @@ export function StudyProgressPanel() {
             </CardHeader>
             <CardContent>
               {topPerformers.length === 0 ? (
-                <p className="text-xs text-muted-foreground italic">No learners yet</p>
+                <p className="text-xs text-muted-foreground italic">No one has mastered a question yet</p>
               ) : (
                 <div className="space-y-2">
                   {topPerformers.map((stat, idx) => {
@@ -534,6 +531,7 @@ export function StudyProgressPanel() {
                         <span className="shrink-0 w-5 text-center">{medals[idx]}</span>
                         <div className="flex-1 min-w-0">
                           <div className="font-medium truncate">{name}</div>
+                          <div className="text-[11px] text-muted-foreground">{stat.total_mastered} questions mastered</div>
                           <MasteryBar pct={stat.mastery_pct} className="mt-1" />
                         </div>
                         <span className="font-semibold tabular-nums shrink-0 w-10 text-right">
@@ -628,7 +626,7 @@ export function StudyProgressPanel() {
         <Card>
           <CardContent className="p-0">
             <Table>
-              <TableHeader>
+              <TableHeader className="whitespace-nowrap">
                 <TableRow>
                   <TableHead className="w-[40px] pl-3 pr-0"></TableHead>
                   <TableHead>User</TableHead>
@@ -638,11 +636,10 @@ export function StudyProgressPanel() {
                   <TableHead>Status</TableHead>
                 </TableRow>
               </TableHeader>
-              <TableBody>
-                {filtered.map((stat) => (
-                  <UserRow key={stat.user_id} stat={stat} />
-                ))}
-              </TableBody>
+              {/* Each row renders its own <tbody> so the drill-down row can open under it. */}
+              {filtered.map((stat) => (
+                <UserRow key={stat.user_id} stat={stat} />
+              ))}
             </Table>
           </CardContent>
         </Card>

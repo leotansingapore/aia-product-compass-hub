@@ -1,5 +1,5 @@
-import { useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import {
   Loader2,
   Users,
@@ -19,6 +19,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -218,7 +219,19 @@ export default function TeamProgress() {
   const [showAdmins, setShowAdmins] = useState(false);
   const [sortKey, setSortKey] = useState<SortKey>("lastActive");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
-  const [expanded, setExpanded] = useState<string | null>(null);
+  // The open learner lives in the URL (?learner=<id>) so other admin screens can link to one person.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const expanded = searchParams.get("learner");
+  const setExpanded = (id: string | null) =>
+    setSearchParams(
+      (prev) => {
+        const next = new URLSearchParams(prev);
+        if (id) next.set("learner", id);
+        else next.delete("learner");
+        return next;
+      },
+      { replace: true },
+    );
 
   const denominators: Denominators | null = useMemo(() => {
     if (!catalogQuery.data || !defsQuery.data) return null;
@@ -279,9 +292,31 @@ export default function TeamProgress() {
     }
   };
 
+  // Error wins over loading: a failed query leaves denominators null, which kept the spinner forever.
+  const loadError = teamQuery.error ?? catalogQuery.error ?? defsQuery.error;
   const loading =
     teamQuery.isLoading || catalogQuery.isLoading || defsQuery.isLoading || !denominators;
-  const loadError = teamQuery.error ?? catalogQuery.error;
+  // A link to someone outside this list (deleted, or not a consultant) would otherwise do nothing.
+  const linkedMissing = !loading && !!expanded && !teamQuery.data?.some((r) => r.userId === expanded);
+  // Arriving from a link to one learner: bring their row into view once the table renders.
+  const linkedRef = useRef(expanded);
+  useEffect(() => {
+    const id = linkedRef.current;
+    if (loading || !id) return;
+    // Admins are hidden by default, so a linked admin needs them shown before the row exists.
+    if (!showAdmins && teamQuery.data?.some((r) => r.userId === id && r.isAdmin)) {
+      setShowAdmins(true);
+      return;
+    }
+    document.getElementById(`learner-${id}`)?.scrollIntoView({ block: "start" });
+    linkedRef.current = null;
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs once for the linked learner, not on every row toggle
+  }, [loading, showAdmins]);
+  const retry = () => {
+    if (teamQuery.error) void teamQuery.refetch();
+    if (catalogQuery.error) void catalogQuery.refetch();
+    if (defsQuery.error) void defsQuery.refetch();
+  };
 
   return (
     <div className="mx-auto max-w-6xl space-y-4 p-4 sm:p-6">
@@ -312,18 +347,27 @@ export default function TeamProgress() {
         </div>
       </div>
 
-      {loading ? (
+      {loadError ? (
+        <PageLoadError
+          inline
+          title="Couldn't load team progress. Check your connection and try again."
+          retrying={teamQuery.isFetching || catalogQuery.isFetching || defsQuery.isFetching}
+          onRetry={retry}
+        />
+      ) : loading ? (
         <div className="flex items-center justify-center py-20">
           <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
         </div>
-      ) : loadError ? (
-        <Card className="border-destructive/30 bg-destructive/5">
-          <CardContent className="p-4 text-sm text-destructive">
-            Failed to load team progress: {(loadError as Error).message}
-          </CardContent>
-        </Card>
       ) : (
         <>
+          {linkedMissing && (
+            <div role="status" className="flex flex-wrap items-center justify-between gap-2 rounded-md border bg-muted/40 px-3 py-2 text-sm">
+              <span>This person isn't in Team Progress.</span>
+              <Button variant="ghost" size="sm" onClick={() => setExpanded(null)}>
+                Dismiss
+              </Button>
+            </div>
+          )}
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
             <StatCard icon={Users} label="Consultants" value={String(stats.count)} />
             <StatCard icon={Activity} label="Active in last 7 days" value={String(stats.activeWeek)} />
@@ -401,7 +445,7 @@ export default function TeamProgress() {
                 const isOpen = expanded === r.userId;
                 const stale = daysSince(r.lastActive) >= 7;
                 return (
-                  <div key={r.userId} className="rounded-lg border bg-card">
+                  <div key={r.userId} id={`learner-${r.userId}`} className="rounded-lg border bg-card">
                     <button
                       type="button"
                       className="w-full p-3 text-left"
@@ -513,7 +557,7 @@ export default function TeamProgress() {
                   // drill-down) needs a keyed wrapper, and lovable-tagger
                   // breaks on named <Fragment> while <> can't take a key.
                   return (
-                    <tbody key={r.userId} className="border-t first:border-t-0">
+                    <tbody key={r.userId} id={`learner-${r.userId}`} className="border-t first:border-t-0">
                         <tr
                           className="cursor-pointer hover:bg-muted/40"
                           onClick={() => setExpanded(isOpen ? null : r.userId)}

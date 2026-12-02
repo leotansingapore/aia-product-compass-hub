@@ -4,6 +4,7 @@ import { Loader2, ChevronDown, ChevronRight, ArrowUpDown, Video } from "lucide-r
 import { supabase } from "@/integrations/supabase/client";
 import { fetchAllRows } from "@/lib/fetchAllRows";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -239,11 +240,7 @@ export default function AdminRoleplay() {
 
   if (query.isError) {
     return (
-      <Card>
-        <CardContent className="p-6 text-sm text-destructive">
-          Failed to load roleplay data: {(query.error as Error).message}
-        </CardContent>
-      </Card>
+      <PageLoadError inline title="Couldn't load roleplay sessions. Check your connection and try again." retrying={query.isFetching} onRetry={() => void query.refetch()} />
     );
   }
 

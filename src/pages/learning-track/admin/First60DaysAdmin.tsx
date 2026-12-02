@@ -7,6 +7,7 @@ import { Switch } from "@/components/ui/switch";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { toast } from "@/hooks/use-toast";
 import { useIsMobile } from "@/hooks/use-mobile";
@@ -78,6 +79,11 @@ export default function First60DaysAdmin() {
     if (draft && draft[key as keyof DayMeta] !== undefined) return draft[key as keyof DayMeta] as DayMeta[K];
     return byDay[dayNumber]?.[key];
   };
+
+  // Without the saved day settings the Day URLs tab would show blank fields that look editable.
+  if (metaQuery.error) {
+    return <PageLoadError inline title="Couldn't load the day settings. Check your connection and try again." retrying={metaQuery.isFetching} onRetry={() => void metaQuery.refetch()} />;
+  }
 
   if (metaQuery.isLoading) {
     return (
@@ -214,7 +220,7 @@ export default function First60DaysAdmin() {
       ) : (
       <div className="overflow-x-auto rounded-md border">
         <table className="w-full min-w-[900px] text-sm">
-          <thead className="bg-muted/50 text-left text-xs uppercase tracking-wide text-muted-foreground">
+          <thead className="bg-muted/50 text-left text-xs uppercase tracking-wide text-muted-foreground whitespace-nowrap">
             <tr>
               <th className="px-3 py-2">Day</th>
               <th className="px-3 py-2">Title</th>
@@ -222,7 +228,9 @@ export default function First60DaysAdmin() {
               <th className="px-3 py-2">Video URL</th>
               <th className="px-3 py-2">Duration (sec)</th>
               <th className="px-3 py-2">Published</th>
-              <th className="px-3 py-2 text-right">Save</th>
+              {/* Save stays pinned on the right so it is reachable without scrolling sideways. */}
+              {/* Opaque so scrolled columns hide behind it; the inset shadow paints the same muted/50 as the rest of the header. */}
+              <th className="sticky right-0 border-l bg-background px-3 py-2 text-right shadow-[inset_0_0_0_9999px_hsl(var(--muted)/0.5)]">Save</th>
             </tr>
           </thead>
           <tbody className="divide-y">
@@ -231,7 +239,7 @@ export default function First60DaysAdmin() {
               const busy = upsertMutation.isPending && upsertMutation.variables?.dayNumber === day.dayNumber;
               return (
                 <tr key={day.dayNumber} className={dirty ? "bg-primary/5" : ""}>
-                  <td className="px-3 py-2 align-top">
+                  <td className="px-3 py-2 align-top whitespace-nowrap">
                     <div className="flex flex-col gap-1">
                       <span className="font-semibold">Day {day.dayNumber}</span>
                       <Badge variant="outline" className="w-fit">
@@ -239,12 +247,13 @@ export default function First60DaysAdmin() {
                       </Badge>
                     </div>
                   </td>
-                  <td className="px-3 py-2 align-top">
+                  <td className="min-w-[180px] px-3 py-2 align-top">
                     <span className="text-foreground">{day.title}</span>
                   </td>
                   <td className="px-3 py-2 align-top">
                     <Input
                       type="url"
+                      className="min-w-[240px]"
                       placeholder="https://docs.google.com/presentation/d/.../embed"
                       value={(effectiveValue(day.dayNumber, "slides_url") as string | null) ?? ""}
                       onChange={(e) =>
@@ -255,6 +264,7 @@ export default function First60DaysAdmin() {
                   <td className="px-3 py-2 align-top">
                     <Input
                       type="url"
+                      className="min-w-[240px]"
                       placeholder="https://youtu.be/..."
                       value={(effectiveValue(day.dayNumber, "video_url") as string | null) ?? ""}
                       onChange={(e) =>
@@ -288,9 +298,10 @@ export default function First60DaysAdmin() {
                       onCheckedChange={(c) => setDraft(day.dayNumber, { published: c })}
                     />
                   </td>
-                  <td className="px-3 py-2 align-top text-right">
+                  <td className={`sticky right-0 border-l bg-background px-3 py-2 align-top text-right ${dirty ? "shadow-[inset_0_0_0_9999px_hsl(var(--primary)/0.05)]" : ""}`}>
                     <Button
                       size="sm"
+                      aria-label={`Save day ${day.dayNumber}`}
                       variant={dirty ? "default" : "ghost"}
                       disabled={!dirty || busy}
                       onClick={() =>

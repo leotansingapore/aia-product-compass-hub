@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
@@ -6,7 +7,6 @@ import { Progress } from '@/components/ui/progress';
 import { Button } from '@/components/ui/button';
 import {
   Table,
-  TableBody,
   TableCell,
   TableHead,
   TableHeader,
@@ -153,7 +153,8 @@ function UserProgressRow({ stat }: { stat: UserVideoStat }) {
   const name = stat.display_name || stat.email || stat.user_id.slice(0, 8) + '…';
 
   return (
-    <Collapsible open={open} onOpenChange={setOpen}>
+    <Collapsible asChild open={open} onOpenChange={setOpen}>
+      <tbody>
       <CollapsibleTrigger asChild>
         <TableRow className="cursor-pointer hover:bg-muted/50 group">
           <TableCell className="font-medium">
@@ -231,6 +232,7 @@ function UserProgressRow({ stat }: { stat: UserVideoStat }) {
           </TableCell>
         </TableRow>
       </CollapsibleContent>
+      </tbody>
     </Collapsible>
   );
 }
@@ -260,11 +262,7 @@ export function VideoProgressPanel() {
   if (loading) return <LoadingState message="Loading video progress data..." />;
 
   if (error)
-    return (
-      <Card>
-        <CardContent className="p-8 text-center text-destructive">{error}</CardContent>
-      </Card>
-    );
+    return <PageLoadError inline title="Couldn't load video progress. Check your connection and try again." onRetry={() => void refetch()} />;
 
   return (
     <div className="space-y-4 sm:space-y-6">
@@ -362,7 +360,7 @@ export function VideoProgressPanel() {
           </CardHeader>
           <CardContent className="p-0">
             <Table>
-              <TableHeader>
+              <TableHeader className="whitespace-nowrap">
                 <TableRow>
                   <TableHead className="w-[240px]">User</TableHead>
                   <TableHead className="text-center">Completion</TableHead>
@@ -372,11 +370,10 @@ export function VideoProgressPanel() {
                   <TableHead className="text-center">Products</TableHead>
                 </TableRow>
               </TableHeader>
-              <TableBody>
-                {filtered.map(stat => (
-                  <UserProgressRow key={stat.user_id} stat={stat} />
-                ))}
-              </TableBody>
+              {/* Each row renders its own <tbody> so the drill-down row can open under it. */}
+              {filtered.map(stat => (
+                <UserProgressRow key={stat.user_id} stat={stat} />
+              ))}
             </Table>
           </CardContent>
         </Card>

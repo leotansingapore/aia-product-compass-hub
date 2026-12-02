@@ -1,9 +1,11 @@
 import { useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { Loader2, ArrowUpDown } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { fetchAllRows } from "@/lib/fetchAllRows";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
@@ -177,11 +179,7 @@ export default function First60DaysProgress() {
 
   if (query.isError) {
     return (
-      <Card>
-        <CardContent className="p-6 text-sm text-destructive">
-          Failed to load learner progress: {(query.error as Error).message}
-        </CardContent>
-      </Card>
+      <PageLoadError inline title="Couldn't load learner progress. Check your connection and try again." retrying={query.isFetching} onRetry={() => void query.refetch()} />
     );
   }
 
@@ -204,7 +202,7 @@ export default function First60DaysProgress() {
           <span className="font-medium text-foreground">Quizzes</span> counts 100%-passed quizzes
           across all {TOTAL_DAYS} days.{" "}
           <span className="font-medium text-foreground">Reflections</span> counts submitted (not
-          draft) reflections on the {TOTAL_REFLECTION_DAYS} days that require one.
+          draft) reflections on the {TOTAL_REFLECTION_DAYS === 1 ? "1 day that requires" : `${TOTAL_REFLECTION_DAYS} days that require`} one.
         </CardContent>
       </Card>
 
@@ -257,7 +255,7 @@ export default function First60DaysProgress() {
             return (
               <div key={l.userId} className="rounded-lg border bg-card p-3 space-y-2">
                 <div>
-                  <div className="text-sm font-medium truncate">{l.name}</div>
+                  <Link to={`/team-progress?learner=${l.userId}`} className="block truncate text-sm font-medium text-primary hover:underline">{l.name}</Link>
                   {l.email && (
                     <div className="text-xs text-muted-foreground truncate">{l.email}</div>
                   )}
@@ -303,7 +301,7 @@ export default function First60DaysProgress() {
         </div>
       ) : (
       <div className="overflow-x-auto rounded-md border">
-        <table className="w-full min-w-[720px] text-sm">
+        <table className="w-full min-w-[720px] whitespace-nowrap text-sm">
           <thead className="bg-muted/50 text-left text-xs uppercase tracking-wide text-muted-foreground">
             <tr>
               <th className="px-3 py-2">
@@ -358,7 +356,7 @@ export default function First60DaysProgress() {
                 <tr key={l.userId}>
                   <td className="px-3 py-2 align-top">
                     <div className="flex flex-col">
-                      <span className="font-medium text-foreground">{l.name}</span>
+                      <Link to={`/team-progress?learner=${l.userId}`} className="font-medium text-primary hover:underline">{l.name}</Link>
                       {l.email && (
                         <span className="text-xs text-muted-foreground">{l.email}</span>
                       )}
