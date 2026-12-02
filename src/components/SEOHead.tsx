@@ -52,10 +52,6 @@ export function SEOHead({ seo, structuredData = [], noIndex = false }: SEOHeadPr
       <meta name="apple-mobile-web-app-capable" content="yes" />
       <meta name="apple-mobile-web-app-status-bar-style" content="default" />
       
-      {/* Performance */}
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      
       {/* Structured Data */}
       {structuredData.map((data, index) => (
         <script
