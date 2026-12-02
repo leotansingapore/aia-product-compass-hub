@@ -130,7 +130,12 @@ export function CMFASWorkspaceTabs({ groups, activeMode, onModeChange }: CMFASWo
           type="button"
           aria-label="Scroll tabs right"
           onClick={() => navRef.current?.scrollBy({ left: 200, behavior: 'smooth' })}
-          className={cn('absolute right-0 top-0 flex h-11 w-11 items-center justify-center hover:text-foreground', cmfasRoom.textMuted)}
+          className={cn(
+            // Header colour behind the arrow so it never prints over the faded last label.
+            'absolute right-0 top-0 flex h-11 w-11 items-center justify-center bg-card/90 backdrop-blur-sm hover:text-foreground',
+            'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset',
+            cmfasRoom.textMuted,
+          )}
         >
           <ChevronRight className="h-4 w-4" aria-hidden />
         </button>

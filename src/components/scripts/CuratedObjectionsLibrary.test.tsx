@@ -13,10 +13,12 @@ const renderLibrary = (query: string) =>
 describe("CuratedObjectionsLibrary search", () => {
   afterEach(() => vi.restoreAllMocks());
 
-  it("counts only the objections the search matches on each chip, and hides empty chips", () => {
+  it("counts only the objections the search matches on each chip, and dims empty chips in place", () => {
     renderLibrary("company");
     expect(screen.getByRole("button", { name: "All (1)" })).toBeInTheDocument();
-    expect(screen.queryByRole("button", { name: /^Cost of delay \/ time/ })).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Cost of delay / time (0)" })).toBeDisabled();
+    // No objections at all in this family, so no chip.
+    expect(screen.queryByRole("button", { name: /^Recruitment-specific/ })).not.toBeInTheDocument();
   });
 
   it("brings the results back under the search box when a new search starts far down the list", () => {

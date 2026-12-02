@@ -18,10 +18,12 @@ export function useTabScrollHints(ref: RefObject<HTMLElement>, recheckKey?: unkn
     };
     update();
     el.addEventListener("scroll", update, { passive: true });
-    window.addEventListener("resize", update);
+    // Also fires on window resize and when fonts or layout change the row's width.
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
     return () => {
       el.removeEventListener("scroll", update);
-      window.removeEventListener("resize", update);
+      ro.disconnect();
     };
   }, [ref, recheckKey]);
 

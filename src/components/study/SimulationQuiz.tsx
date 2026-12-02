@@ -141,7 +141,7 @@ export function SimulationQuiz({
   const [timeAnnouncement, setTimeAnnouncement] = useState('');
   const announcedThresholds = useRef<Set<number>>(new Set());
   const cardRef = useRef<HTMLDivElement>(null);
-  useScrollStepIntoView(cardRef, phase === 'results' ? 'results' : currentIdx);
+  useScrollStepIntoView(cardRef, phase === 'results' ? 'results' : currentIdx, !restored);
 
   const finish = useCallback(() => {
     setPhase((p) => (p === 'running' ? 'results' : p));
@@ -489,7 +489,8 @@ export function SimulationQuiz({
   const lowTime = remainingSec <= 60;
 
   return (
-    <div className="space-y-4">
+    // Scroll target is the whole view so the timer and progress bar stay on screen.
+    <div ref={cardRef} className="space-y-4">
       <div className="flex items-center justify-between gap-3 flex-wrap">
         <div className="flex items-center gap-2">
           <Badge variant="outline">Simulation</Badge>
@@ -512,7 +513,7 @@ export function SimulationQuiz({
       </div>
       <Progress value={(answeredCount / questions.length) * 100} className="h-1.5" />
 
-      <Card ref={cardRef}>
+      <Card>
         <CardHeader className="pb-2">
           <div className="flex items-center justify-between">
             <CardTitle className="text-sm flex items-center gap-2">

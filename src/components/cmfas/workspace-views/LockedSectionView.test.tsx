@@ -3,6 +3,8 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import { CMFASWorkspaceTabs, buildNavSpec } from "../CMFASWorkspaceNav";
 import { LockedSectionView } from "./LockedSectionView";
 
+vi.stubGlobal("ResizeObserver", class { observe() {} disconnect() {} });
+
 describe("locked CMFAS sections", () => {
   it("opens a locked tab's section instead of only toasting", () => {
     const onModeChange = vi.fn();
@@ -18,7 +20,8 @@ describe("locked CMFAS sections", () => {
       <LockedSectionView section="practice" isStepDone={(id) => id === "welcome"} onContinue={onContinue} />,
     );
     expect(screen.getByText(/You have done 1 of 5 steps/)).toBeInTheDocument();
-    expect(screen.getByText(/CMFAS Prep question bank/)).toBeInTheDocument();
+    // The bank itself is open from the header link, so the panel must not say it is locked.
+    expect(screen.getByText(/You can practise now.*Practise on CMFAS Prep/)).toBeInTheDocument();
     expect(screen.getByText(/Next: Create your SCI College student account/)).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Continue step 2 of 5" }));
     expect(onContinue).toHaveBeenCalled();

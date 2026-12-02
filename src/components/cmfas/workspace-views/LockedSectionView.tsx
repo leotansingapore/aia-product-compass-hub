@@ -6,8 +6,9 @@ import { GET_READY_STEPS, type ReadyStepId } from './getReadyData';
 
 const LOCKED_SECTIONS = {
   practice: {
-    title: 'Question bank opens after Get ready',
-    inside: 'Inside: the CMFAS Prep question bank, with an explanation after every question, and the @cmfas_bot study bot.',
+    title: 'This tab opens after Get ready',
+    inside:
+      'You can practise now. The CMFAS Prep question bank opens from Practise on CMFAS Prep at the top of this page, and @cmfas_bot is on Study tips. No CMFAS Prep login yet? Step 3 of Get ready sets it up.',
   },
   'lecture-videos': {
     title: 'Lecture videos open after Get ready',

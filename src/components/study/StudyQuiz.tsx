@@ -193,7 +193,8 @@ export function StudyQuiz({
   const [sessionStartMastered] = useState(() => masteryMastered ?? 0);
   const questionLabelId = useId();
   const cardRef = useRef<HTMLDivElement>(null);
-  useScrollStepIntoView(cardRef, showSummary ? 'summary' : currentIdx);
+  const [resumed] = useState(() => !!(productSlug && loadSession(productSlug, bankType, questions)));
+  useScrollStepIntoView(cardRef, showSummary ? 'summary' : currentIdx, !resumed);
 
   const q = questions[currentIdx];
   const map = shuffleMaps[currentIdx];

@@ -41,7 +41,7 @@ export function QuizQuestion({
                   : 'border-muted bg-muted/50'
                 : selectedAnswer === index
                 ? 'border-primary bg-primary/10'
-                : 'border-border hover:border-primary/50 hover:bg-accent/50 active:bg-accent/70'
+                : 'border-border [@media(hover:hover)]:hover:border-primary/50 [@media(hover:hover)]:hover:bg-accent/50 active:bg-accent/70'
             }`}
           >
             <div className="flex items-start justify-between gap-2">

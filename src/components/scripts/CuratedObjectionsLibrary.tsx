@@ -40,6 +40,9 @@ const FAMILY_LABELS: Record<CuratedObjection["family"], string> = {
   "format-recruitment": "Recruitment-specific",
 };
 
+// A family with no objections at all gets no chip; one with no search match stays, dimmed.
+const FAMILIES_WITH_OBJECTIONS = new Set<string>(CURATED_OBJECTIONS.map((o) => o.family));
+
 const FRAMEWORK_BADGE_STYLES: Record<CuratedObjection["framework"], string> = {
   A: "bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300 border-blue-300/50",
   B: "bg-rose-100 text-rose-800 dark:bg-rose-900/30 dark:text-rose-300 border-rose-300/50",
@@ -585,13 +588,15 @@ export function CuratedObjectionsLibrary({
                 All ({familyCounts.all})
               </Button>
               {Object.entries(FAMILY_LABELS).map(([key, label]) => {
+                if (!FAMILIES_WITH_OBJECTIONS.has(key)) return null;
                 const count = familyCounts[key] || 0;
-                if (count === 0 && activeFamily !== key) return null;
                 return (
                   <Button
                     key={key}
                     variant={activeFamily === key ? "default" : "outline"}
                     size="sm"
+                    // Kept in place while typing so the row never shifts; the active chip stays tappable.
+                    disabled={count === 0 && activeFamily !== key}
                     onClick={() => setActiveFamily(key)}
                     className="h-8 text-xs"
                   >

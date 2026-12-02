@@ -75,7 +75,7 @@ export const ScriptsHubHeaderTabs = memo(function ScriptsHubHeaderTabs() {
           type="button"
           aria-label="Scroll tabs right"
           onClick={() => navRef.current?.scrollBy({ left: 200, behavior: "smooth" })}
-          className="absolute right-0 top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full text-white/80 hover:text-white"
+          className="absolute right-0 top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-gradient-hero text-white/80 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
         >
           <ChevronRight className="h-4 w-4" />
         </button>
