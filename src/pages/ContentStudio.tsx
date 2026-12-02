@@ -16,6 +16,8 @@ import {
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
 import { useToast } from "@/hooks/use-toast";
+import { useFeatureAccess } from "@/hooks/useFeatureAccess";
+import { FEATURES, TIER_META } from "@/lib/tiers";
 import { supabase } from "@/integrations/supabase/client";
 import {
   Sparkles,
@@ -113,6 +115,9 @@ const CTAS: { value: CtaType; label: string; sub: string }[] = [
 
 export default function ContentStudio() {
   const { toast } = useToast();
+  const { can, lowestTierFor } = useFeatureAccess();
+  // The Day 40-42 links land on a lock screen for tiers without First 60 Days: say so before the tap.
+  const lessonsOpenAt = can(FEATURES.PRE_RNF_TRACK) ? null : lowestTierFor(FEATURES.PRE_RNF_TRACK);
   const [pillar, setPillar] = useState<Pillar>("topic");
   const [pillarDetail, setPillarDetail] = useState("");
   const [ideaSource, setIdeaSource] = useState<string>("real-question");
@@ -213,7 +218,7 @@ export default function ContentStudio() {
           Draft a social post in 60 seconds
         </h1>
         <p className="max-w-2xl text-sm text-muted-foreground">
-          Built around the framework in{" "}
+          Built around the framework in First 60 Days{" "}
           <Link to="/learning-track/first-60-days/day/40" className="text-primary hover:underline">
             Day 40
           </Link>
@@ -225,6 +230,7 @@ export default function ContentStudio() {
           <Link to="/learning-track/first-60-days/day/42" className="text-primary hover:underline">
             Day 42
           </Link>
+          {lessonsOpenAt && ` (these lessons open at ${TIER_META[lessonsOpenAt].label})`}
           . Pick a pillar, an idea source, a format - the generator drafts a post that hits Authority + Social + a soft CTA.
         </p>
       </header>
