@@ -152,7 +152,8 @@ export function SyllabusView() {
 
       {/* CMFAS framing */}
       <section className={cn('rounded-2xl border p-5 sm:p-6', cmfasRoom.surface)}>
-        <div className="flex items-start gap-4">
+        {/* Icon above the text on phones: beside it, the prose ran in a narrow column. */}
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:gap-4">
           <div className={cn('flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2', cmfasRoom.brassBorder)}>
             <FileText className={cn('h-5 w-5', cmfasRoom.brassText)} />
           </div>
