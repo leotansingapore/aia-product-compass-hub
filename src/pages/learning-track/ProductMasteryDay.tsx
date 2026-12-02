@@ -342,7 +342,7 @@ export default function ProductMasteryDay() {
             label="a section"
           />
           <Card className="border-border/60 shadow-card">
-            <CardContent data-day-body className="prose prose-sm max-w-none px-4 py-5 dark:prose-invert sm:prose-base sm:px-8 sm:py-8">
+            <CardContent data-day-body className="lesson-measure prose prose-sm max-w-none px-4 py-5 dark:prose-invert sm:prose-base sm:px-8 sm:py-8">
               {dayRehypeReady ? (
                 <ReactMarkdown remarkPlugins={REMARK_PLUGINS} rehypePlugins={dayRehypePlugins} components={dayMarkdownComponents}>
                   {day.markdown}

@@ -81,7 +81,7 @@ function WeekWrapup({ weekNumber }: { weekNumber: number }) {
           <Sparkles className="h-3 w-3" />
           Week {weekNumber} wrap-up
         </div>
-        <article className="prose prose-sm max-w-none dark:prose-invert prose-headings:font-serif prose-a:text-primary prose-img:rounded-lg">
+        <article className="lesson-measure prose prose-sm max-w-none dark:prose-invert prose-headings:font-serif prose-a:text-primary prose-img:rounded-lg">
           <ReactMarkdown remarkPlugins={[remarkGfm]} components={dayMarkdownComponents}>
             {body}
           </ReactMarkdown>
@@ -387,7 +387,7 @@ export default function First14DaysDay() {
         </Suspense>
       ) : (
         <Card className="border-border/60 shadow-card">
-          <CardContent className="prose prose-sm max-w-none px-5 py-6 dark:prose-invert sm:prose-base sm:px-8 sm:py-8">
+          <CardContent className="lesson-measure prose prose-sm max-w-none px-5 py-6 dark:prose-invert sm:prose-base sm:px-8 sm:py-8">
             <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeSlug]} components={lessonMarkdownComponents}>
               {lessonMarkdown}
             </ReactMarkdown>

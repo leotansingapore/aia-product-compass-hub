@@ -208,9 +208,9 @@
     letter-spacing: -0.01em;
   }
 
-  /* Long reads keep a book-like line length, as on the blog; tables, images and diagrams keep the full width */
-  .prose > :is(p, ul, ol, h2, h3, h4, blockquote, hr) {
-    max-width: 68ch;
+  /* Lessons keep a book-like line length, as on the blog. rem, not ch, so headings, text, tables and images share one centred column */
+  .lesson-measure > * {
+    max-width: 40rem;
     margin-inline: auto;
   }
 
