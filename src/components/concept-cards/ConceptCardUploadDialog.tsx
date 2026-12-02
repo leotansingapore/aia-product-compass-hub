@@ -467,7 +467,8 @@ export function ConceptCardUploadDialog({ open, onClose, onCreated }: Props) {
                     {/* Remove button */}
                     <button
                       onClick={e => { e.stopPropagation(); removeEntry(entry.id); }}
-                      className="absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-destructive/80 text-destructive-foreground flex items-center justify-center opacity-0 group-hover:opacity-100 hover:opacity-100 transition-opacity"
+                      aria-label={`Remove card ${i + 1}`}
+                      className="absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-destructive/80 text-destructive-foreground flex items-center justify-center opacity-0 group-hover:opacity-100 touch:opacity-100 focus-visible:opacity-100 hover:opacity-100 transition-opacity"
                     >
                       <X className="h-2.5 w-2.5" />
                     </button>

@@ -1,3 +1,4 @@
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 import { useState, useCallback, useEffect, useMemo, useId, useRef } from 'react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -195,6 +196,7 @@ export function StudyQuiz({
   const cardRef = useRef<HTMLDivElement>(null);
   const [resumed] = useState(() => !!(productSlug && loadSession(productSlug, bankType, questions)));
   useScrollStepIntoView(cardRef, showSummary ? 'summary' : currentIdx, !resumed);
+  useHideAssistantWhile(!showSummary && !finished);
 
   const q = questions[currentIdx];
   const map = shuffleMaps[currentIdx];

@@ -3,6 +3,7 @@ import { usePermissions } from '@/hooks/usePermissions';
 import { Navigate, useLocation } from 'react-router-dom';
 import { useSimplifiedAuth } from '@/hooks/useSimplifiedAuth';
 import { Card, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { useHideAssistantWhile } from '@/components/assistant/assistantVisibility';
 
 interface ProtectedAdminPageProps {
   children: ReactNode;
@@ -19,6 +20,8 @@ export function ProtectedAdminPage({ children, redirectTo = '/' }: ProtectedAdmi
   const { isMasterAdmin, hasRole, loading } = usePermissions();
   const { user } = useSimplifiedAuth();
   const location = useLocation();
+  // Every guarded admin page fills the screen, whatever its URL (e.g. /product/:slug/manage-videos).
+  useHideAssistantWhile(true);
 
   const isAdmin = isMasterAdmin() || hasRole('admin');
 

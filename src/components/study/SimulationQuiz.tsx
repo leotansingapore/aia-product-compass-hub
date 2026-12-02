@@ -1,3 +1,4 @@
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 import { useState, useEffect, useMemo, useCallback, useRef, useId } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -137,6 +138,7 @@ export function SimulationQuiz({
     Math.max(0, Math.round((endsAt.current - Date.now()) / 1000)),
   );
   const [phase, setPhase] = useState<'running' | 'results'>('running');
+  useHideAssistantWhile(phase === 'running');
   const questionLabelId = useId();
   const [timeAnnouncement, setTimeAnnouncement] = useState('');
   const announcedThresholds = useRef<Set<number>>(new Set());

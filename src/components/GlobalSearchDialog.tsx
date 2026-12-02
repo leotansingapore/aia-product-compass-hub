@@ -11,6 +11,7 @@ import {
   Layers,
   Lightbulb,
   ListTree,
+  Lock,
   MessageSquare,
   Package,
   PlayCircle,
@@ -30,7 +31,7 @@ import {
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { supabase } from "@/integrations/supabase/client";
 import { scoreEntry } from "@/features/global-search/score";
-import { PAGE_ENTRIES, PRODUCT_STUDY_PAGES } from "@/features/global-search/pages";
+import { PRODUCT_STUDY_PAGES, searchablePages } from "@/features/global-search/pages";
 import { HEADING_INDEX, type HeadingTrack } from "@/features/global-search/headingIndex";
 import {
   getDaySummaries as getF60DaySummaries,
@@ -71,7 +72,7 @@ import { useFirst60DaysProgress } from "@/hooks/first-60-days/useFirst60DaysProg
 import { useProductMasteryProgress } from "@/hooks/product-mastery-track/useProductMasteryProgress";
 import { useNext60DaysProgress } from "@/hooks/next-60-days/useNext60DaysProgress";
 import { useFirst14DaysProgress } from "@/hooks/first-14-days/useFirst14DaysProgress";
-import { FEATURES, type FeatureKey } from "@/lib/tiers";
+import { FEATURES, TIER_META, type FeatureKey, type TierLevel } from "@/lib/tiers";
 
 type SearchEntry = {
   /** Unique cmdk value — also the primary string the scorer matches. */
@@ -81,6 +82,8 @@ type SearchEntry = {
   href: string;
   keywords: string[];
   onWarm?: () => void;
+  /** Listed but locked: the tier that opens it. */
+  opensAt?: TierLevel;
 };
 
 type GroupDef = {
@@ -179,7 +182,7 @@ export function GlobalSearchDialog({
   const [query, setQuery] = useState("");
   const debouncedQuery = useDebounced(query, 200);
 
-  const { can, isAdminBypass } = useFeatureAccess();
+  const { can, isAdminBypass, lowestTierFor } = useFeatureAccess();
   const { isAdmin } = useAdmin();
   const { isUnlocked: isF60Unlocked } = useFirst60DaysProgress();
   const { isUnlocked: isPmUnlocked } = useProductMasteryProgress();
@@ -261,13 +264,14 @@ export function GlobalSearchDialog({
   // ---- entry builders ----
 
   const pageEntries = useMemo<SearchEntry[]>(() => {
-    const pages = PAGE_ENTRIES.filter((p) => (p.adminOnly ? isAdmin : allow(p.features))).map(
+    const pages = searchablePages((p) => (p.adminOnly ? isAdmin : allow(p.features)), lowestTierFor).map(
       (p) => ({
         value: `page-${p.href} ${p.title} ${p.meta}`,
         title: p.title,
         meta: p.meta,
         href: p.href,
         keywords: p.keywords,
+        opensAt: p.opensAt,
       }),
     );
     const study = allow([FEATURES.QUESTION_BANKS])
@@ -289,7 +293,7 @@ export function GlobalSearchDialog({
         ])
       : [];
     return [...pages, ...study];
-  }, [allow, isAdmin]);
+  }, [allow, isAdmin, lowestTierFor]);
 
   const f60Entries = useMemo<SearchEntry[]>(() => {
     if (!allow([FEATURES.PRE_RNF_TRACK])) return [];
@@ -699,7 +703,7 @@ export function GlobalSearchDialog({
     if (open) setRecents(readRecents());
   }, [open]);
 
-  const quickNav = useMemo(() => pageEntries.slice(0, 9), [pageEntries]);
+  const quickNav = useMemo(() => pageEntries.filter((e) => !e.opensAt).slice(0, 9), [pageEntries]);
 
   const go = useCallback(
     (entry: SearchEntry) => {
@@ -796,6 +800,14 @@ export function GlobalSearchDialog({
                           <p className="line-clamp-2 text-sm font-medium">{entry.title}</p>
                           <p className="truncate text-xs text-muted-foreground">{entry.meta}</p>
                         </div>
+                        {entry.opensAt && (
+                          <span
+                            className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium ${TIER_META[entry.opensAt].badgeClass}`}
+                          >
+                            <Lock className="h-3 w-3" aria-hidden="true" />
+                            Opens at {TIER_META[entry.opensAt].label}
+                          </span>
+                        )}
                       </CommandItem>
                     ))}
                   </CommandGroup>

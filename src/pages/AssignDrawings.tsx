@@ -236,7 +236,7 @@ function PhotoTile({
         className={cn(
           "absolute top-1 right-1 z-20 inline-flex items-center gap-1 rounded-md bg-slate-700/85 hover:bg-slate-800 text-white text-[10px] font-medium px-1.5 py-0.5 shadow-sm disabled:opacity-50 transition-opacity",
           selectedCardHasIt
-            ? "opacity-0 group-hover:opacity-100"
+            ? "opacity-0 group-hover:opacity-100 touch:opacity-100"
             : "opacity-80 hover:opacity-100"
         )}
       >
@@ -257,7 +257,7 @@ function PhotoTile({
       {/* Caption strip on hover — reveals the AI summary so you don't need
           to hover-and-wait for the OS tooltip to fire. */}
       {desc && (
-        <div className="absolute inset-x-0 bottom-0 z-10 translate-y-full group-hover:translate-y-0 transition-transform bg-black/80 text-white text-[10px] leading-snug px-2 py-1.5 pointer-events-none">
+        <div className="absolute inset-x-0 bottom-0 z-10 translate-y-full group-hover:translate-y-0 touch:translate-y-0 transition-transform bg-black/80 text-white text-[10px] leading-snug px-2 py-1.5 pointer-events-none">
           <div className="line-clamp-3">{desc.one_line_summary}</div>
           {desc.topics.length > 0 && (
             <div className="mt-0.5 opacity-80 line-clamp-1">

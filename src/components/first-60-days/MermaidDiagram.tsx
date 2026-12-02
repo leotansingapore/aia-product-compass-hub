@@ -25,12 +25,10 @@ let mermaidCurrentTheme: "light" | "dark" | null = null;
 const darkSubscribers = new Set<(dark: boolean) => void>();
 let darkListenerInstalled = false;
 
+// The <html> class is the theme: the init script sets it from a stored choice or, failing that, the phone.
 function detectDark() {
   if (typeof document === "undefined") return false;
-  return (
-    document.documentElement.classList.contains("dark") ||
-    window.matchMedia?.("(prefers-color-scheme: dark)").matches
-  );
+  return document.documentElement.classList.contains("dark");
 }
 
 function ensureDarkListener() {
@@ -42,7 +40,6 @@ function ensureDarkListener() {
   };
   const obs = new MutationObserver(broadcast);
   obs.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
-  window.matchMedia?.("(prefers-color-scheme: dark)").addEventListener?.("change", broadcast);
 }
 
 function applyTheme(mermaid: MermaidApi, dark: boolean) {
@@ -424,7 +421,7 @@ export function MermaidDiagram({ code }: Props) {
             "pointer-events-none absolute right-3 top-3 z-20 inline-flex items-center gap-1.5 rounded-full",
             "border border-border/60 bg-background/90 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide",
             "text-muted-foreground shadow-sm backdrop-blur-sm",
-            "sm:opacity-0 sm:transition-opacity sm:group-hover:opacity-100 sm:group-focus-within:opacity-100",
+            "sm:opacity-0 sm:transition-opacity sm:group-hover:opacity-100 touch:opacity-100 sm:group-focus-within:opacity-100",
           )}
         >
           <Maximize2 className="h-3 w-3" aria-hidden />

@@ -1,4 +1,4 @@
-import { FEATURES, type FeatureKey } from "@/lib/tiers";
+import { FEATURES, type FeatureKey, type TierLevel } from "@/lib/tiers";
 
 /**
  * Every navigable destination in the hub, with the synonyms people actually
@@ -13,6 +13,8 @@ export interface PageEntry {
   keywords: string[];
   features?: readonly FeatureKey[];
   adminOnly?: boolean;
+  /** Still listed when the tier lacks it, with a lock naming the tier that opens it. */
+  showLocked?: boolean;
 }
 
 export const PAGE_ENTRIES: PageEntry[] = [
@@ -224,6 +226,7 @@ export const PAGE_ENTRIES: PageEntry[] = [
     meta: "M9, M9A, HI, RES5 exam prep",
     keywords: ["cmfas", "exam", "m9", "m9a", "hi", "res5", "paper", "license"],
     features: [FEATURES.CMFAS],
+    showLocked: true,
   },
   {
     title: "Bookmarks",
@@ -258,6 +261,21 @@ export const PAGE_ENTRIES: PageEntry[] = [
   { title: "Manage CMFAS", href: "/cmfas-exams/manage", meta: "CMFAS lesson editor", keywords: ["admin", "cmfas manage", "videos"], adminOnly: true },
   { title: "Assign Drawings", href: "/admin/assign-drawings", meta: "Drawing assignments", keywords: ["admin", "drawings"], adminOnly: true },
 ];
+
+/**
+ * The pages a user can open, plus `showLocked` pages they cannot, tagged with
+ * the lowest tier that opens them (left out when no tier would).
+ */
+export function searchablePages(
+  canOpen: (p: PageEntry) => boolean,
+  lowestTierFor: (f: FeatureKey) => TierLevel | null,
+): (PageEntry & { opensAt?: TierLevel })[] {
+  return PAGE_ENTRIES.flatMap((p) => {
+    if (canOpen(p)) return [p];
+    const opensAt = p.showLocked && p.features?.[0] ? lowestTierFor(p.features[0]) : null;
+    return opensAt ? [{ ...p, opensAt }] : [];
+  });
+}
 
 /** The 7 Product Mastery study/exam surfaces (question-banks gated). */
 export const PRODUCT_STUDY_PAGES: { slug: string; title: string }[] = [

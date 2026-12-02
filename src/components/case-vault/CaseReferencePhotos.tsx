@@ -164,7 +164,7 @@ export function CaseReferencePhotos({ caseId }: { caseId: string }) {
                   loading="lazy"
                   className="w-full h-full object-contain"
                 />
-                <div className="absolute inset-x-0 bottom-0 z-10 translate-y-full group-hover/refimg:translate-y-0 transition-transform bg-black/85 text-white text-[10px] leading-snug px-2 py-1.5 pointer-events-none">
+                <div className="absolute inset-x-0 bottom-0 z-10 translate-y-full group-hover/refimg:translate-y-0 touch:translate-y-0 transition-transform bg-black/85 text-white text-[10px] leading-snug px-2 py-1.5 pointer-events-none">
                   <div className="line-clamp-3">{p.summary}</div>
                 </div>
               </button>
@@ -178,7 +178,7 @@ export function CaseReferencePhotos({ caseId }: { caseId: string }) {
                     next.add(p.url);
                     persist(next);
                   }}
-                  className="absolute top-1 right-1 z-20 inline-flex items-center gap-1 rounded-md bg-destructive/90 hover:bg-destructive text-destructive-foreground text-[10px] font-medium px-1.5 py-0.5 shadow-sm opacity-0 group-hover/refimg:opacity-100 transition-opacity"
+                  className="absolute top-1 right-1 z-20 inline-flex items-center gap-1 rounded-md bg-destructive/90 hover:bg-destructive text-destructive-foreground text-[10px] font-medium px-1.5 py-0.5 shadow-sm opacity-0 group-hover/refimg:opacity-100 touch:opacity-100 transition-opacity"
                   title="Hide this photo from this case (you can unhide via Reset)"
                 >
                   <X className="h-3 w-3" />

@@ -1,40 +1,18 @@
 import { Moon, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { useEffect, useState } from "react";
+import { useHtmlDark } from "@/hooks/useHtmlDark";
 
 export function ThemeToggle({ showLabel = false }: { showLabel?: boolean }) {
-  const [isDark, setIsDark] = useState(false);
-
-  useEffect(() => {
-    // Check initial theme
-    const root = document.documentElement;
-    const currentTheme = root.classList.contains("dark");
-    setIsDark(currentTheme);
-    
-    // Also check localStorage
-    const stored = localStorage.getItem("theme");
-    if (stored === "dark") {
-      root.classList.add("dark");
-      setIsDark(true);
-    } else if (stored === "light") {
-      root.classList.remove("dark");
-      setIsDark(false);
-    }
-  }, []);
+  const isDark = useHtmlDark();
 
   const toggleTheme = () => {
-    const root = document.documentElement;
-    const newIsDark = !isDark;
-    
-    if (newIsDark) {
-      root.classList.add("dark");
-      localStorage.setItem("theme", "dark");
-    } else {
-      root.classList.remove("dark");
-      localStorage.setItem("theme", "light");
-    }
-    
-    setIsDark(newIsDark);
+    const newIsDark = !document.documentElement.classList.contains("dark");
+    document.documentElement.classList.toggle("dark", newIsDark);
+    // Picking the phone's own theme means "follow the phone" again, so nothing is stored.
+    if (newIsDark === !!window.matchMedia?.("(prefers-color-scheme: dark)").matches) localStorage.removeItem("theme");
+    else localStorage.setItem("theme", newIsDark ? "dark" : "light");
+    // Let the theme script in index.html re-apply, so the status bar colour follows the pick too.
+    window.dispatchEvent(new StorageEvent("storage", { key: "theme" }));
   };
 
   return (
@@ -48,12 +26,12 @@ export function ThemeToggle({ showLabel = false }: { showLabel?: boolean }) {
       {isDark ? (
         <>
           <Sun className="h-4 w-4" />
-          {showLabel && <span>Light Mode</span>}
+          {showLabel && <span>Light mode</span>}
         </>
       ) : (
         <>
           <Moon className="h-4 w-4" />
-          {showLabel && <span>Dark Mode</span>}
+          {showLabel && <span>Dark mode</span>}
         </>
       )}
     </Button>

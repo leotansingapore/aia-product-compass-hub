@@ -107,7 +107,7 @@ function SectionAnchorLink({ anchor, shareToken }: { anchor: string; shareToken?
           toast.error("Couldn't copy — your browser blocked clipboard access");
         }
       }}
-      className="opacity-0 group-hover/section:opacity-100 focus-visible:opacity-100 transition-opacity text-muted-foreground hover:text-foreground p-0.5"
+      className="opacity-0 group-hover/section:opacity-100 touch:opacity-100 focus-visible:opacity-100 transition-opacity text-muted-foreground hover:text-foreground p-0.5"
     >
       {copied ? <Check className="h-3.5 w-3.5 text-primary" /> : <Link className="h-3.5 w-3.5" />}
     </button>
@@ -504,7 +504,7 @@ function SectionHeader({
         {childCount > 0 && collapsed && (
           <span className="text-xs text-muted-foreground bg-background/70 border rounded-full px-2 py-0.5 font-mono shrink-0">{childCount}</span>
         )}
-        <div className="opacity-0 group-hover/section:opacity-100 group-focus-within/section:opacity-100 transition-opacity flex items-center gap-1 shrink-0 ml-1">
+        <div className="opacity-0 group-hover/section:opacity-100 touch:opacity-100 group-focus-within/section:opacity-100 transition-opacity flex items-center gap-1 shrink-0 ml-1">
           <SectionAnchorLink anchor={anchor} shareToken={shareToken} />
           {isOwner && (
             <>

@@ -37,29 +37,37 @@
     <!-- Mobile Optimization -->
     <meta name="theme-color" content="#FFFAF0" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0D0F21" media="(prefers-color-scheme: dark)" />
+    <!-- Before first paint: a theme the user picked wins, otherwise follow the phone, live. -->
+    <script id="theme-init">
+      (function () {
+        var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+        var bar = { light: "#FFFAF0", dark: "#0D0F21" };
+        function apply() {
+          var t = null;
+          try { t = localStorage.getItem("theme"); } catch (e) {}
+          document.documentElement.classList.toggle("dark", t === "dark" || (t !== "light" && !!(mq && mq.matches)));
+          // Status bar: a stored choice paints both metas; otherwise each keeps its own media's colour.
+          var metas = document.querySelectorAll('meta[name="theme-color"]');
+          for (var i = 0; i < metas.length; i++) {
+            var own = /dark/.test(metas[i].getAttribute("media") || "") ? "dark" : "light";
+            metas[i].setAttribute("content", bar[t === "dark" || t === "light" ? t : own]);
+          }
+        }
+        apply();
+        if (mq && mq.addEventListener) mq.addEventListener("change", apply);
+        // A pick in another tab (or ThemeToggle in this one) lands here too; null key = storage cleared.
+        window.addEventListener("storage", function (e) { if (e.key === "theme" || e.key === null) apply(); });
+      })();
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="FINternship" />
     
     <!-- Performance -->
     <link rel="preconnect" href="https://hgdbflprrficdoyxmdxe.supabase.co" crossorigin />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="dns-prefetch" href="https://images.unsplash.com" />
-    <!-- Fonts load async so they don't block first paint. display=swap lets
-         text render in a system fallback, then switch when the webfont lands. -->
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Anton&family=Fredoka:wght@500..700&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..600&display=swap"
-      onload="this.onload=null;this.rel='stylesheet'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Anton&family=Fredoka:wght@500..700&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..600&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
+    <!-- Self-hosted fonts (@font-face in src/index.css). Preload the text face so it lands with first paint. -->
+    <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
     
     <!-- Favicons -->
     <link rel="icon" type="image/png" href="/logo.png" />

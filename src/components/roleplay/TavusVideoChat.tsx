@@ -1,3 +1,4 @@
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 import { useState, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -42,6 +43,7 @@ interface TavusVideoChatProps {
 
 export function TavusVideoChat({ scenario }: TavusVideoChatProps) {
   const [isConnected, setIsConnected] = useState(false);
+  useHideAssistantWhile(isConnected);
   const [isLoading, setIsLoading] = useState(false);
   const [isRecording, setIsRecording] = useState(false);
   const [sessionDuration, setSessionDuration] = useState(0);

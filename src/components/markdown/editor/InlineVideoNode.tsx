@@ -99,7 +99,7 @@ function InlineVideoComponent({ node, updateAttributes, deleteNode, selected }: 
       >
         {/* Drag handle - this is the only draggable element */}
         <div
-          className={`absolute top-2 left-10 z-20 flex items-center justify-center w-6 h-6 rounded bg-black/50 backdrop-blur-sm cursor-grab active:cursor-grabbing opacity-0 group-hover:opacity-100 transition-opacity`}
+          className={`absolute top-2 left-10 z-20 flex items-center justify-center w-6 h-6 rounded bg-black/50 backdrop-blur-sm cursor-grab active:cursor-grabbing opacity-0 group-hover:opacity-100 touch:opacity-100 transition-opacity`}
           title="Drag to reorder"
         >
           <GripVertical className="h-3.5 w-3.5 pointer-events-none text-white" />
