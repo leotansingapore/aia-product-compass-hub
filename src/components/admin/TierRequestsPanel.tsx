@@ -3,7 +3,8 @@ import { useQuery } from '@tanstack/react-query';
 import { supabase } from '@/integrations/supabase/client';
 import { fetchAllRows } from '@/lib/fetchAllRows';
 import { useTeamProgress, type TeamProgressRow } from '@/hooks/useTeamProgress';
-import { currentTrack, lastActiveLabel, quizAverage } from '@/lib/adminInsights';
+import { currentTrack, lastActiveLabel, outOfDateTier, quizAverage } from '@/lib/adminInsights';
+import { TIER_META } from '@/lib/tiers';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -64,9 +65,13 @@ function displayName(req: TierUpgradeRequestWithProfile): string {
 }
 
 type Evidence = { progress?: TeamProgressRow; quizAvg: number | null };
+type EvidenceState =
+  | { kind: 'loading' }
+  | { kind: 'error'; retry: () => void; retrying: boolean }
+  | { kind: 'ready'; evidence: Evidence };
 
-/** What an admin weighs before approving: days done on the current track, quiz average and last active, per pending learner. */
-function useRequestEvidence(requests: TierUpgradeRequestWithProfile[]) {
+/** What an admin weighs before approving: the learner's current tier, days done on its track, quiz average and last active. */
+function useRequestEvidence(requests: TierUpgradeRequestWithProfile[]): (userId: string) => EvidenceState {
   const ids = [...new Set(requests.filter((r) => r.status === 'pending').map((r) => r.user_id))].sort();
   const team = useTeamProgress(ids.length > 0);
   const quizzes = useQuery({
@@ -83,35 +88,72 @@ function useRequestEvidence(requests: TierUpgradeRequestWithProfile[]) {
           .range(from, to),
       ),
   });
-  if (!team.data || !quizzes.data) return null;
-  return (userId: string): Evidence => ({
-    progress: team.data.find((r) => r.userId === userId),
-    quizAvg: quizAverage(quizzes.data.filter((q) => q.user_id === userId)),
+  if (team.error || quizzes.error) {
+    const retry = () => {
+      if (team.error) void team.refetch();
+      if (quizzes.error) void quizzes.refetch();
+    };
+    return () => ({ kind: 'error', retry, retrying: team.isFetching || quizzes.isFetching });
+  }
+  if (!team.data || !quizzes.data) return () => ({ kind: 'loading' });
+  return (userId) => ({
+    kind: 'ready',
+    evidence: {
+      progress: team.data.find((r) => r.userId === userId),
+      quizAvg: quizAverage(quizzes.data.filter((q) => q.user_id === userId)),
+    },
   });
 }
 
-function EvidenceLine({ request, evidence }: { request: TierUpgradeRequestWithProfile; evidence: Evidence }) {
-  const track = currentTrack(request.from_tier);
+function EvidenceLine({ request, state }: { request: TierUpgradeRequestWithProfile; state: EvidenceState }) {
+  if (state.kind === 'loading') {
+    return (
+      <p className="mt-2 flex items-center gap-1.5 text-xs text-muted-foreground">
+        <Loader2 className="h-3 w-3 animate-spin" /> Loading this learner's progress…
+      </p>
+    );
+  }
+  if (state.kind === 'error') {
+    return (
+      <p className="mt-2 flex flex-wrap items-center gap-2 text-xs text-destructive">
+        Couldn't load this learner's progress, so Approve is off until it loads.
+        <Button variant="outline" size="sm" className="h-7 gap-1" onClick={state.retry} disabled={state.retrying}>
+          <RefreshCw className={`h-3 w-3 ${state.retrying ? 'animate-spin' : ''}`} /> Retry
+        </Button>
+      </p>
+    );
+  }
+  const { evidence } = state;
+  const stale = outOfDateTier(request.from_tier, evidence.progress?.tier);
+  const track = currentTrack(evidence.progress?.tier ?? request.from_tier);
   const done = evidence.progress?.[track.field] ?? 0;
   return (
-    <dl className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs">
-      <div className="flex gap-1">
-        <dt className="text-muted-foreground">{track.label}:</dt>
-        <dd className="font-medium tabular-nums">{done} of {track.total} days</dd>
-      </div>
-      <div className="flex gap-1">
-        <dt className="text-muted-foreground">Quiz average:</dt>
-        <dd className="font-medium tabular-nums">{evidence.quizAvg === null ? 'no quizzes yet' : `${evidence.quizAvg}%`}</dd>
-      </div>
-      <div className="flex gap-1">
-        <dt className="text-muted-foreground">Last active:</dt>
-        <dd className="font-medium">{lastActiveLabel(evidence.progress?.lastActive)}</dd>
-      </div>
-    </dl>
+    <>
+      {stale && (
+        <p className="mt-2 flex items-start gap-1.5 text-xs font-medium text-destructive">
+          <AlertCircle className="h-3.5 w-3.5 shrink-0 mt-px" />
+          Already on {TIER_META[stale].label}, this request is out of date.
+        </p>
+      )}
+      <dl className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs">
+        <div className="flex gap-1">
+          <dt className="text-muted-foreground">{track.label}:</dt>
+          <dd className="font-medium tabular-nums">{done} of {track.total} days</dd>
+        </div>
+        <div className="flex gap-1">
+          <dt className="text-muted-foreground">Quiz average:</dt>
+          <dd className="font-medium tabular-nums">{evidence.quizAvg === null ? 'no quizzes yet' : `${evidence.quizAvg}%`}</dd>
+        </div>
+        <div className="flex gap-1">
+          <dt className="text-muted-foreground">Last active:</dt>
+          <dd className="font-medium">{lastActiveLabel(evidence.progress?.lastActive)}</dd>
+        </div>
+      </dl>
+    </>
   );
 }
 
-function RequestRow({ request, evidence }: { request: TierUpgradeRequestWithProfile; evidence?: Evidence }) {
+function RequestRow({ request, evidence }: { request: TierUpgradeRequestWithProfile; evidence: EvidenceState }) {
   const [dialogOpen, setDialogOpen] = useState<'approve' | 'reject' | null>(null);
   const [adminNote, setAdminNote] = useState('');
   const { approve, reject, isPending } = useAdminTierRequests(request.status);
@@ -119,6 +161,8 @@ function RequestRow({ request, evidence }: { request: TierUpgradeRequestWithProf
   const name = displayName(request);
   const initial = name.charAt(0).toUpperCase();
   const isPendingStatus = request.status === 'pending';
+  // Approve waits for the learner's progress, and stays off when the learner has already moved off the request's starting tier.
+  const canApprove = evidence.kind === 'ready' && !outOfDateTier(request.from_tier, evidence.evidence.progress?.tier);
 
   const handleDecide = (action: 'approve' | 'reject') => {
     const mutation = action === 'approve' ? approve : reject;
@@ -162,7 +206,7 @@ function RequestRow({ request, evidence }: { request: TierUpgradeRequestWithProf
                 <span className="line-clamp-3">&ldquo;{request.reason}&rdquo;</span>
               </p>
             )}
-            {isPendingStatus && evidence && <EvidenceLine request={request} evidence={evidence} />}
+            {isPendingStatus && <EvidenceLine request={request} state={evidence} />}
             {request.admin_note && !isPendingStatus && (
               <p className="text-xs text-muted-foreground mt-1.5">
                 <strong>Admin note:</strong> {request.admin_note}
@@ -187,7 +231,7 @@ function RequestRow({ request, evidence }: { request: TierUpgradeRequestWithProf
                   size="sm"
                   className="gap-1.5"
                   onClick={() => setDialogOpen('approve')}
-                  disabled={isPending}
+                  disabled={isPending || !canApprove}
                 >
                   <CheckCircle2 className="h-3.5 w-3.5" />
                   Approve
@@ -329,7 +373,7 @@ export function TierRequestsPanel() {
       ) : (
         <div className="space-y-2">
           {requests.map((req) => (
-            <RequestRow key={req.id} request={req} evidence={evidenceFor?.(req.user_id)} />
+            <RequestRow key={req.id} request={req} evidence={evidenceFor(req.user_id)} />
           ))}
         </div>
       )}

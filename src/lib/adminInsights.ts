@@ -45,6 +45,11 @@ export function currentTrack(tier: TierLevel): { label: string; field: "f14Done"
 }
 
 /** Mean percentage over quiz attempts, or null when there are none to average. */
+/** The tier a learner is already on when their pending request no longer starts from it, so approving would move them to the wrong tier. */
+export function outOfDateTier(fromTier: TierLevel, currentTier: TierLevel | undefined): TierLevel | null {
+  return currentTier && currentTier !== fromTier ? currentTier : null;
+}
+
 export function quizAverage(rows: { score: number | null; total_questions: number | null }[]): number | null {
   const pcts = rows
     .filter((r) => (r.total_questions ?? 0) > 0)

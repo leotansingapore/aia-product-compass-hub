@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  outOfDateTier,
   atRiskReason,
   collectReflections,
   currentTrack,
@@ -52,6 +53,16 @@ describe("currentTrack", () => {
     expect(currentTrack("explorer").field).toBe("f14Done");
     expect(currentTrack("papers_taker").field).toBe("f60Done");
     expect(currentTrack("post_rnf").field).toBe("n60Done");
+  });
+});
+
+describe("outOfDateTier", () => {
+  it("names the tier a learner already moved to past the request's starting tier", () => {
+    expect(outOfDateTier("explorer", "post_rnf")).toBe("post_rnf");
+  });
+  it("is null when the learner is still on the starting tier or is not in the roster", () => {
+    expect(outOfDateTier("explorer", "explorer")).toBeNull();
+    expect(outOfDateTier("explorer", undefined)).toBeNull();
   });
 });
 
