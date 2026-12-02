@@ -424,7 +424,7 @@ export function StudyProgressPanel() {
             </div>
             <div className="flex items-baseline gap-1.5">
               <span className="text-2xl font-bold tabular-nums">{summary.active}</span>
-              <span title="Every sign-in account. User Management merges accounts that share an email, so it can show fewer." className="text-xs text-muted-foreground">of {summary.total} accounts</span>
+              <span className="flex items-center gap-1 text-xs text-muted-foreground">of {summary.total} accounts<InfoTip label="Why this can differ from User Management">Every sign-in account. User Management merges accounts that share an email, so it can show fewer.</InfoTip></span>
             </div>
             <Progress
               value={summary.total > 0 ? (summary.active / summary.total) * 100 : 0}

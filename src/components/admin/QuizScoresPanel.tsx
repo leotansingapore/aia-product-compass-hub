@@ -360,7 +360,7 @@ export function QuizScoresPanel() {
             </div>
             <div className="flex items-baseline gap-1.5">
               <span className="text-2xl font-bold tabular-nums">{quizTakers}</span>
-              <span title="Every sign-in account. User Management merges accounts that share an email, so it can show fewer." className="text-xs text-muted-foreground">of {totalUsers} accounts</span>
+              <span className="flex items-center gap-1 text-xs text-muted-foreground">of {totalUsers} accounts<InfoTip label="Why this can differ from User Management">Every sign-in account. User Management merges accounts that share an email, so it can show fewer.</InfoTip></span>
             </div>
             <Progress
               value={totalUsers > 0 ? (quizTakers / totalUsers) * 100 : 0}
