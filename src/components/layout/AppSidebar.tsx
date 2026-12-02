@@ -385,19 +385,23 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
                   if (item.sectionId === "library") {
                     return (
                       <SidebarMenuItem key={item.title}>
-                        <SidebarMenuButton asChild tooltip={isCollapsed ? item.title : undefined}>
-                          <HoverCard openDelay={120} closeDelay={80}>
-                            <HoverCardTrigger asChild>{navLink}</HoverCardTrigger>
-                            <HoverCardContent
-                              side="right"
-                              align="start"
-                              sideOffset={8}
-                              className="w-64 p-2"
-                            >
-                              <LibraryTabsPreview />
-                            </HoverCardContent>
-                          </HoverCard>
-                        </SidebarMenuButton>
+                        {/* HoverCard renders no element, so it sits outside the button: inside, the
+                            button's padding landed on it and the link lost its left inset. */}
+                        <HoverCard openDelay={120} closeDelay={80}>
+                          <HoverCardTrigger asChild>
+                            <SidebarMenuButton asChild tooltip={isCollapsed ? item.title : undefined}>
+                              {navLink}
+                            </SidebarMenuButton>
+                          </HoverCardTrigger>
+                          <HoverCardContent
+                            side="right"
+                            align="start"
+                            sideOffset={8}
+                            className="w-64 p-2"
+                          >
+                            <LibraryTabsPreview />
+                          </HoverCardContent>
+                        </HoverCard>
                         {!isCollapsed && (
                           <Popover>
                             <PopoverTrigger asChild>
