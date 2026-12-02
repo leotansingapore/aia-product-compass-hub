@@ -20,8 +20,8 @@ describe("locked CMFAS sections", () => {
       <LockedSectionView section="practice" isStepDone={(id) => id === "welcome"} onContinue={onContinue} />,
     );
     expect(screen.getByText(/You have done 1 of 5 steps/)).toBeInTheDocument();
-    // The bank itself is open from the header link, so the panel must not say it is locked.
-    expect(screen.getByText(/You can practise now.*Practise on CMFAS Prep/)).toBeInTheDocument();
+    // The title says the tab is locked, so the body must point at what works until then.
+    expect(screen.getByText(/^Until then, practise on CMFAS Prep at the top of this page/)).toBeInTheDocument();
     expect(screen.getByText(/Next: Create your SCI College student account/)).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Continue step 2 of 5" }));
     expect(onContinue).toHaveBeenCalled();
