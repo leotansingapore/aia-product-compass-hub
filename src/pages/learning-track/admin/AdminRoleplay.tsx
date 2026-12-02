@@ -190,7 +190,7 @@ export default function AdminRoleplay() {
     return rollUp(query.data.sessions, query.data.feedback, query.data.profiles);
   }, [query.data]);
 
-  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
+  const { showStaff, setShowStaff, isHidden, staffLoading } = useStaffFilter();
   const filtered = useMemo(() => {
     const q = filter.trim().toLowerCase();
     const base = learners.filter(
@@ -231,7 +231,7 @@ export default function AdminRoleplay() {
     });
   };
 
-  if (query.isLoading) {
+  if (query.isLoading || staffLoading) {
     return (
       <div className="flex items-center justify-center py-10">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

@@ -37,7 +37,7 @@ function staleLabel(iso: string | null): string {
 
 export default function AdminQuestionBanks() {
   const { stats: allStats, loading, error, refetch } = useAdminStudyProgress();
-  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
+  const { showStaff, setShowStaff, isHidden, staffLoading } = useStaffFilter();
   const stats = useMemo(() => allStats.filter((l) => !isHidden(l.user_id, l.email)), [allStats, isHidden]);
   const isMobile = useIsMobile();
   const [filter, setFilter] = useState("");
@@ -89,7 +89,7 @@ export default function AdminQuestionBanks() {
     });
   };
 
-  if (loading) {
+  if (loading || staffLoading) {
     return (
       <div className="flex items-center justify-center py-10">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

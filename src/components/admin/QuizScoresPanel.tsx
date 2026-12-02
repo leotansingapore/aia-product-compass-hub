@@ -313,7 +313,7 @@ type QuizStatusFilter = 'all' | 'taken' | 'not-taken';
 
 export function QuizScoresPanel() {
   const { stats: allStats, loading, error, refetch } = useAdminQuizScores();
-  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
+  const { showStaff, setShowStaff, isHidden, staffLoading } = useStaffFilter();
   const stats = allStats.filter((s) => !isHidden(s.user_id, s.email));
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState<QuizStatusFilter>('all');
@@ -340,7 +340,7 @@ export function QuizScoresPanel() {
       ? Math.round(takenStats.reduce((s, u) => s + u.best_score_pct, 0) / takenStats.length)
       : 0;
 
-  if (loading) return <LoadingState message="Loading quiz score data..." />;
+  if (loading || staffLoading) return <LoadingState message="Loading quiz score data..." />;
 
   if (error)
     return <PageLoadError inline title="Couldn't load quiz scores. Check your connection and try again." onRetry={() => void refetch()} />;

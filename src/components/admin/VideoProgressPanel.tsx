@@ -240,7 +240,7 @@ function UserProgressRow({ stat }: { stat: UserVideoStat }) {
 
 export function VideoProgressPanel() {
   const { stats: allStats, loading, error, refetch } = useAdminVideoProgress();
-  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
+  const { showStaff, setShowStaff, isHidden, staffLoading } = useStaffFilter();
   const stats = allStats.filter((s) => !isHidden(s.user_id, s.email));
   const [search, setSearch] = useState('');
   const isMobile = useIsMobile();
@@ -262,7 +262,7 @@ export function VideoProgressPanel() {
       ? Math.round(stats.reduce((s, u) => s + u.completion_percentage, 0) / stats.length)
       : 0;
 
-  if (loading) return <LoadingState message="Loading video progress data..." />;
+  if (loading || staffLoading) return <LoadingState message="Loading video progress data..." />;
 
   if (error)
     return <PageLoadError inline title="Couldn't load video progress. Check your connection and try again." onRetry={() => void refetch()} />;

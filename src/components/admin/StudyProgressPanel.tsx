@@ -317,7 +317,7 @@ export function StudyProgressPanel() {
   const isMobile = useIsMobile();
 
   // Compute per-user status
-  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
+  const { showStaff, setShowStaff, isHidden, staffLoading } = useStaffFilter();
   const statsWithStatus = useMemo(() => {
     return stats
       .filter((stat) => !isHidden(stat.user_id, stat.email))
@@ -399,7 +399,7 @@ export function StudyProgressPanel() {
     return result;
   }, [statsWithStatus, search, statusFilter, sortBy]);
 
-  if (loading) return <LoadingState message="Loading study progress..." />;
+  if (loading || staffLoading) return <LoadingState message="Loading study progress..." />;
 
   if (error) {
     return <PageLoadError inline title="Couldn't load study progress. Check your connection and try again." onRetry={() => void refetch()} />;
