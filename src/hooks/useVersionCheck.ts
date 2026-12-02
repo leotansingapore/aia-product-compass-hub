@@ -52,7 +52,7 @@ export function useVersionCheck() {
           duration: Infinity,
           action: {
             label: "Refresh",
-            onClick: () => recoverFromStaleChunk(),
+            onClick: () => recoverFromStaleChunk(true),
           },
         });
       }

@@ -8,6 +8,7 @@
 const STALE_CHUNK_RELOAD_KEY = "stale-chunk-reload-attempts";
 const STALE_CHUNK_RELOAD_LIMIT = 2;
 const STALE_CHUNK_RELOAD_PARAM = "__app_refresh";
+const STALE_CHUNK_QUIET_MS = 30_000;
 
 // Match Vite's exact dynamic-import error strings. Earlier versions of this
 // list included bare substrings like "dynamically imported module" and
@@ -74,18 +75,26 @@ async function clearBrowserCaches() {
 
 export function isStaleChunkError(error: unknown): boolean {
   const message = getErrorMessage(error).toLowerCase();
+  // Ad blockers block the analytics chunk by name. That is not a stale deploy,
+  // and reloading for it looped forever. (Safari's message has no URL; the cap covers it.)
+  if (message.includes("posthog")) return false;
   return STALE_CHUNK_PATTERNS.some((pattern) => message.includes(pattern.toLowerCase()));
 }
 
-export function recoverFromStaleChunk(): boolean {
+// One failed chunk reaches several listeners (the global ones, the error
+// overlay, lazyWithRetry); they share one reload instead of each using up an attempt.
+let reloadPending = false;
+
+/** `force` is for a reload the user asked for, which ignores the cap. */
+export function recoverFromStaleChunk(force = false): boolean {
   if (typeof window === "undefined") return false;
+  if (reloadPending) return true;
 
   const attempts = Number(sessionStorage.getItem(STALE_CHUNK_RELOAD_KEY) ?? "0");
-  if (attempts >= STALE_CHUNK_RELOAD_LIMIT) {
-    sessionStorage.removeItem(STALE_CHUNK_RELOAD_KEY);
-    return false;
-  }
+  // Stay capped. Clearing the count here let the next listener start the loop again.
+  if (attempts >= STALE_CHUNK_RELOAD_LIMIT && !force) return false;
 
+  reloadPending = true;
   const nextAttempt = attempts + 1;
   sessionStorage.setItem(STALE_CHUNK_RELOAD_KEY, String(nextAttempt));
 
@@ -99,13 +108,24 @@ export function recoverFromStaleChunk(): boolean {
   return true;
 }
 
+/** Runs at boot. A manual load starts fresh; a recovery reload keeps its count. */
 export function resetStaleChunkRecovery(): void {
   if (typeof window === "undefined") return;
 
-  sessionStorage.removeItem(STALE_CHUNK_RELOAD_KEY);
-
   const url = new URL(window.location.href);
-  if (!url.searchParams.has(STALE_CHUNK_RELOAD_PARAM)) return;
+  if (!url.searchParams.has(STALE_CHUNK_RELOAD_PARAM)) {
+    sessionStorage.removeItem(STALE_CHUNK_RELOAD_KEY);
+    return;
+  }
+
+  // Clearing the count on every boot let a chunk that never loads (blocked by
+  // an extension or a proxy) reload the page forever. Once the reloaded page
+  // has run quietly for a while the recovery worked, so free the count for the
+  // next deploy; a capped count stays until the user reloads by hand.
+  window.setTimeout(() => {
+    const attempts = Number(sessionStorage.getItem(STALE_CHUNK_RELOAD_KEY) ?? "0");
+    if (attempts < STALE_CHUNK_RELOAD_LIMIT) sessionStorage.removeItem(STALE_CHUNK_RELOAD_KEY);
+  }, STALE_CHUNK_QUIET_MS);
 
   url.searchParams.delete(STALE_CHUNK_RELOAD_PARAM);
   window.history.replaceState({}, document.title, url.toString());
