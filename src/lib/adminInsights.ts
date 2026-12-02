@@ -70,6 +70,13 @@ export function lastActiveLabel(iso: string | null | undefined, now = Date.now()
   return `${d} days ago`;
 }
 
+/** One cutoff for "this week": active learners, days completed and quiet learners all count from exactly 7 days ago. */
+export const weekStart = (now = Date.now()) => now - 7 * DAY_MS;
+
+export function activeThisWeek(iso: string | null | undefined, now = Date.now()): boolean {
+  return (iso ? Date.parse(iso) : NaN) > weekStart(now);
+}
+
 export type WeekSummary = {
   active: number;
   total: number;
@@ -79,7 +86,7 @@ export type WeekSummary = {
 
 /**
  * The last 7 days for a learner roster that already leaves out staff and test accounts.
- * Active and quiet use Team Progress's rule (active = last activity within 7 whole days), so the two pages agree.
+ * Active and quiet share Team Progress's cutoff (`activeThisWeek`), so the two pages agree.
  * Quiet learners did study once and then stopped; most recently quiet first, since they are the easiest to win back.
  */
 export function summarizeWeek(
@@ -88,12 +95,15 @@ export function summarizeWeek(
   now = Date.now(),
 ): WeekSummary {
   const ids = new Set(learners.map((l) => l.userId));
-  const withDays = learners.map((l) => ({ userId: l.userId, name: l.name, days: daysSince(l.lastActive, now) }));
+  const active = learners.filter((l) => activeThisWeek(l.lastActive, now));
   return {
-    active: withDays.filter((l) => l.days <= 7).length,
+    active: active.length,
     total: learners.length,
     daysDone: passedThisWeek.filter((r) => ids.has(r.user_id)).length,
-    quiet: withDays.filter((l) => Number.isFinite(l.days) && l.days > 7).sort((a, b) => a.days - b.days),
+    quiet: learners
+      .filter((l) => !active.includes(l) && Number.isFinite(daysSince(l.lastActive, now)))
+      .map((l) => ({ userId: l.userId, name: l.name, days: daysSince(l.lastActive, now) }))
+      .sort((a, b) => a.days - b.days),
   };
 }
 

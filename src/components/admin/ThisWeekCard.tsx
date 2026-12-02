@@ -5,7 +5,7 @@ import { CalendarDays, ChevronRight, Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { fetchAllRows } from "@/lib/fetchAllRows";
 import { useTeamProgress } from "@/hooks/useTeamProgress";
-import { isStaffOrTestAccount, summarizeWeek } from "@/lib/adminInsights";
+import { isStaffOrTestAccount, summarizeWeek, weekStart } from "@/lib/adminInsights";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { PageLoadError } from "@/components/PageLoadError";
@@ -24,13 +24,13 @@ function useDaysPassedThisWeek() {
     queryKey: ["days-passed-this-week"],
     staleTime: 60_000,
     queryFn: async () => {
-      const since = new Date(Date.now() - 7 * 86_400_000).toISOString();
+      const since = new Date(weekStart()).toISOString();
       const perTable = await Promise.all(
         DAY_TABLES.map((table) =>
           fetchAllRows<{ user_id: string }>((from, to) =>
             (supabase.from(table as never) as any)
               .select("user_id")
-              .gte("quiz_passed_at", since)
+              .gt("quiz_passed_at", since)
               .order("user_id")
               .order("day_number")
               .range(from, to),

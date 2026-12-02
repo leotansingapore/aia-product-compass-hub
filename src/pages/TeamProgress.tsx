@@ -26,6 +26,7 @@ import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
 import { StaffAccountsSwitch, useStaffFilter } from "@/components/admin/StaffAccountsSwitch";
 import { ThisWeekCard } from "@/components/admin/ThisWeekCard";
+import { activeThisWeek } from "@/lib/adminInsights";
 import {
   Select,
   SelectContent,
@@ -275,7 +276,7 @@ export default function TeamProgress() {
   }, [cohort, search, sortKey, sortDir]);
 
   const stats = useMemo(() => {
-    const activeWeek = cohort.filter((r) => daysSince(r.lastActive) <= 7).length;
+    const activeWeek = cohort.filter((r) => activeThisWeek(r.lastActive)).length;
     const stale = cohort.length - activeWeek;
     const avg =
       cohort.length > 0

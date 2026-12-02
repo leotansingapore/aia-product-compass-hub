@@ -99,14 +99,17 @@ describe("summarizeWeek", () => {
         { userId: "c", name: "Cal", lastActive: ago(8) },
         { userId: "d", name: "Dee", lastActive: null },
         { userId: "e", name: "Eve", lastActive: ago(7.5) },
+        { userId: "f", name: "Fay", lastActive: ago(6.9) },
       ],
-      [{ user_id: "a" }, { user_id: "a" }, { user_id: "e" }, { user_id: "staff" }],
+      [{ user_id: "a" }, { user_id: "a" }, { user_id: "f" }, { user_id: "staff" }],
       now,
     );
+    // One 7-day cutoff: 6.9 days ago is active, 7.5 days ago is quiet (shown as 7 days).
     expect(week.active).toBe(2);
-    expect(week.total).toBe(5);
+    expect(week.total).toBe(6);
     expect(week.daysDone).toBe(3);
     expect(week.quiet.map((q) => [q.name, q.days])).toEqual([
+      ["Eve", 7],
       ["Cal", 8],
       ["Ben", 20],
     ]);
