@@ -377,7 +377,7 @@ function QuizzesAndReflections({ userId }: { userId: string }) {
         <p className="mt-1 text-xs text-muted-foreground">
           {data.quizzes.length === 0
             ? "No product quizzes taken yet."
-            : `${data.quizzes.length} ${data.quizzes.length === 1 ? "attempt" : "attempts"}, average ${avg ?? 0}%, last taken ${lastActiveLabel(data.quizzes[0].completed_at)}.`}
+            : `${data.quizzes.length} ${data.quizzes.length === 1 ? "attempt" : "attempts"}, ${avg === null ? "no scored attempts" : `average ${avg}%`}, last taken ${lastActiveLabel(data.quizzes[0].completed_at)}.`}
         </p>
       </div>
       <div>
