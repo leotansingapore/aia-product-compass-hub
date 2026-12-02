@@ -5,6 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useAdmin } from "@/hooks/useAdmin";
 import { DAYS_WITH_REFLECTION, DAYS_WITHOUT_QUIZ } from "@/features/first-60-days/summaries";
+import { onlyMarksRead } from "@/lib/progressPatch";
 
 const LEGACY_KEY = "first-60-days-progress-v1";
 const MIGRATION_FLAG = "first-60-days-migration-done";
@@ -286,11 +287,13 @@ export function useFirst60DaysProgress() {
       });
       return { prev };
     },
-    onError: (err, _input, ctx) => {
+    onError: (err, input, ctx) => {
       if (ctx?.prev) qc.setQueryData(["first-60-days-progress", userId], ctx.prev);
       // Silent rollback is what made the original bug invisible — the user
       // thought they'd passed, then the next day showed locked. Surface it.
       const message = err instanceof Error ? err.message : "Couldn't save your progress";
+      // A missed read mark is written again the next time the lesson end is reached; no quiz was lost.
+      if (onlyMarksRead(input.patch)) return;
       toast.error("Progress didn't save", {
         description: `${message}. Check your connection and try the quiz again — your last answer wasn't recorded.`,
       });
