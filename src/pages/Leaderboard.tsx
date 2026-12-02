@@ -489,9 +489,9 @@ function PointsReferenceTable({ tier }: { tier: TierLevel | null }) {
           </Table>
         </div>
         {later.length > 0 && (
-          <details className="border-t px-4 py-3 text-xs text-muted-foreground">
-            <summary className="cursor-pointer font-medium">
-              {later.length} more {later.length === 1 ? "way" : "ways"} to score open at a later tier
+          <details className="border-t px-4 py-1.5 text-xs text-muted-foreground">
+            <summary className="cursor-pointer py-1.5 font-medium">
+              {later.length} more {later.length === 1 ? "way to score unlocks" : "ways to score unlock"} at a later tier
             </summary>
             <ul className="mt-2 space-y-1">
               {later.map((r) => (
@@ -574,7 +574,7 @@ export default function Leaderboard() {
             <h1 className="whitespace-nowrap text-2xl font-bold font-serif tracking-tight">Leaderboard</h1>
             {/* The rules sit under the whole list; this gets a learner there in one tap. */}
             {activeTab === "rankings" && (
-              <a href="#points" className="text-xs text-primary hover:underline">
+              <a href="#points" className="inline-flex min-h-6 items-center text-xs text-primary hover:underline">
                 How points are earned
               </a>
             )}
