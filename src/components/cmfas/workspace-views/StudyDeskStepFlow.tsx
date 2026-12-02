@@ -755,19 +755,11 @@ export function StudyDeskStepFlow({
                             <div className="mt-8 h-px w-full bg-primary/30" aria-hidden />
                             <section
                               className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-5 scroll-mt-4 sm:p-6"
-                              aria-label={`${block.eyebrow ?? `Part ${block.partIndex} of ${block.partTotal}`} · ${block.title}`}
+                              aria-label={block.title}
                             >
-                              <p
-                                className={cn(
-                                  'text-[10px] font-bold uppercase tracking-[0.25em]',
-                                  'text-primary',
-                                )}
-                              >
-                                {block.eyebrow ?? `Part ${block.partIndex} of ${block.partTotal}`}
-                              </p>
                               <h2
                                 className={cn(
-                                  'mt-1 font-serif text-2xl font-bold leading-tight tracking-tight sm:text-3xl',
+                                  'font-serif text-2xl font-bold leading-tight tracking-tight sm:text-3xl',
                                   cmfasRoom.text,
                                 )}
                               >
