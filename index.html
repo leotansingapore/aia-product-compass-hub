@@ -41,10 +41,17 @@
     <script id="theme-init">
       (function () {
         var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+        var bar = { light: "#FFFAF0", dark: "#0D0F21" };
         function apply() {
           var t = null;
           try { t = localStorage.getItem("theme"); } catch (e) {}
           document.documentElement.classList.toggle("dark", t === "dark" || (t !== "light" && !!(mq && mq.matches)));
+          // Status bar: a stored choice paints both metas; otherwise each keeps its own media's colour.
+          var metas = document.querySelectorAll('meta[name="theme-color"]');
+          for (var i = 0; i < metas.length; i++) {
+            var own = /dark/.test(metas[i].getAttribute("media") || "") ? "dark" : "light";
+            metas[i].setAttribute("content", bar[t === "dark" || t === "light" ? t : own]);
+          }
         }
         apply();
         if (mq && mq.addEventListener) mq.addEventListener("change", apply);

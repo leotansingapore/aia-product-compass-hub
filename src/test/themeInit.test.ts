@@ -5,16 +5,20 @@ import { afterEach, describe, expect, it } from "vitest";
 // Runs the real pre-paint script from index.html against a fake phone theme.
 const html = readFileSync(path.resolve(__dirname, "../../index.html"), "utf8");
 const script = html.match(/<script id="theme-init">([\s\S]*?)<\/script>/)![1];
+// The real status bar metas, so the test sees the colours the page ships.
+const metas = html.match(/<meta name="theme-color"[^>]*>/g)!.join("");
 
 function boot(phoneDark: boolean, stored: string | null) {
   const listeners: Array<() => void> = [];
   const mq = { matches: phoneDark, addEventListener: (_: string, cb: () => void) => listeners.push(cb) };
   window.matchMedia = (() => mq) as unknown as typeof window.matchMedia;
   if (stored) localStorage.setItem("theme", stored);
+  document.head.innerHTML = metas;
   new Function(script)();
   return {
     isDark: () => document.documentElement.classList.contains("dark"),
     phoneTurns: (dark: boolean) => { mq.matches = dark; listeners.forEach((cb) => cb()); },
+    bars: () => [...document.querySelectorAll('meta[name="theme-color"]')].map((m) => m.getAttribute("content")),
   };
 }
 
@@ -45,5 +49,11 @@ describe("theme-init in index.html", () => {
     expect(t.isDark()).toBe(false);
     localStorage.clear();
     expect(boot(false, "dark").isDark()).toBe(true);
+  });
+
+  it("a stored choice paints the status bar for both phone themes", () => {
+    expect(boot(true, null).bars()).toEqual(["#FFFAF0", "#0D0F21"]);
+    expect(boot(true, "light").bars()).toEqual(["#FFFAF0", "#FFFAF0"]);
+    expect(boot(false, "dark").bars()).toEqual(["#0D0F21", "#0D0F21"]);
   });
 });
