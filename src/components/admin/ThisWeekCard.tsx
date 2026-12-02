@@ -4,7 +4,7 @@ import { useQuery } from "@tanstack/react-query";
 import { CalendarDays, ChevronRight, Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { fetchAllRows } from "@/lib/fetchAllRows";
-import { useTeamProgress } from "@/hooks/useTeamProgress";
+import { useTeamProgress, type TeamProgressRow } from "@/hooks/useTeamProgress";
 import { isStaffOrTestAccount, summarizeWeek, weekStart } from "@/lib/adminInsights";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -44,20 +44,25 @@ function useDaysPassedThisWeek() {
 
 /**
  * Last 7 days across the learner roster, leaving out staff and test accounts.
+ * A page with its own filters (Team Progress) passes its filtered `learners` so the card counts the same people.
  * Quiet learners open in Team Progress, or through `onOpenLearner` when already there.
  */
-export function ThisWeekCard({ onOpenLearner }: { onOpenLearner?: (userId: string) => void }) {
-  const team = useTeamProgress(true);
+export function ThisWeekCard({
+  learners,
+  onOpenLearner,
+}: {
+  learners?: Pick<TeamProgressRow, "userId" | "name" | "lastActive">[];
+  onOpenLearner?: (userId: string) => void;
+}) {
+  const team = useTeamProgress(!learners);
   const passed = useDaysPassedThisWeek();
   const [showAll, setShowAll] = useState(false);
 
   const week = useMemo(() => {
-    if (!team.data || !passed.data) return null;
-    return summarizeWeek(
-      team.data.filter((r) => !isStaffOrTestAccount(r.email, r.isAdmin)),
-      passed.data,
-    );
-  }, [team.data, passed.data]);
+    const roster = learners ?? team.data?.filter((r) => !isStaffOrTestAccount(r.email, r.isAdmin));
+    if (!roster || !passed.data) return null;
+    return summarizeWeek(roster, passed.data);
+  }, [learners, team.data, passed.data]);
 
   if (team.error || passed.error) {
     return (
@@ -83,7 +88,9 @@ export function ThisWeekCard({ onOpenLearner }: { onOpenLearner?: (userId: strin
         <CardTitle className="flex items-center gap-2 text-base">
           <CalendarDays className="h-4 w-4 text-primary" />
           This week
-          <span className="text-xs font-normal text-muted-foreground">Last 7 days, staff and test accounts left out</span>
+          <span className="text-xs font-normal text-muted-foreground">
+            {learners ? "Last 7 days, for the tier and accounts picked below" : "Last 7 days, staff and test accounts left out"}
+          </span>
         </CardTitle>
       </CardHeader>
       <CardContent className="space-y-3">

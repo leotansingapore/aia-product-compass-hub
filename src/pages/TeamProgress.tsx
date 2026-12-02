@@ -382,14 +382,14 @@ export default function TeamProgress() {
             <StatCard icon={Activity} label="Active in last 7 days" value={String(stats.activeWeek)} />
             <StatCard
               icon={AlertTriangle}
-              label="Inactive 7+ days"
+              label="Inactive or never started"
               value={String(stats.stale)}
               tone="warn"
             />
             <StatCard icon={Gauge} label="Average completion" value={`${stats.avg}%`} />
           </div>
 
-          <ThisWeekCard onOpenLearner={openLearner} />
+          <ThisWeekCard learners={cohort} onOpenLearner={openLearner} />
 
           <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
             <Input
