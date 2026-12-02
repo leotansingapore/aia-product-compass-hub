@@ -16,12 +16,13 @@ describe("AssistantDock", () => {
   it("comes back closed after a quiz hid it while the panel was open", () => {
     render(<MemoryRouter initialEntries={["/library"]}><AssistantDock /></MemoryRouter>);
     fireEvent.click(screen.getByRole("button", { name: "Open AI assistant" }));
-    expect(screen.getByRole("button", { name: "Close AI assistant" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Close AI assistant", expanded: true })).toBeTruthy();
 
     const quiz = renderHook(({ on }) => useHideAssistantWhile(on), { initialProps: { on: true } });
     expect(screen.queryByRole("button", { name: /AI assistant/ })).toBeNull();
 
     act(() => quiz.rerender({ on: false }));
     expect(screen.getByRole("button", { name: "Open AI assistant" })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "Close AI assistant" })).toBeNull();
   });
 });
