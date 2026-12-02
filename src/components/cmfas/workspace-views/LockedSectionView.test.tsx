@@ -3,6 +3,8 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import { CMFASWorkspaceTabs, buildNavSpec } from "../CMFASWorkspaceNav";
 import { LockedSectionView } from "./LockedSectionView";
 
+vi.stubGlobal("ResizeObserver", class { observe() {} disconnect() {} });
+
 describe("locked CMFAS sections", () => {
   it("opens a locked tab's section instead of only toasting", () => {
     const onModeChange = vi.fn();
