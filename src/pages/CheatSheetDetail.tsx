@@ -17,6 +17,8 @@ import {
   type CheatSheetSection,
 } from "@/features/cheat-sheets/content";
 import { RequireTier } from "@/components/RequireTier";
+import { useFeatureAccess } from "@/hooks/useFeatureAccess";
+import { TIER_META } from "@/lib/tiers";
 
 function stripCheatSheetSuffix(title: string): string {
   return title
@@ -28,8 +30,15 @@ function stripCheatSheetSuffix(title: string): string {
 export default function CheatSheetDetail() {
   const { section } = useParams<{ section: string }>();
   const feature = SECTION_FEATURE[section as CheatSheetSection];
+  const { lowestTierFor } = useFeatureAccess();
+  const opensAt = feature ? lowestTierFor(feature) : null;
   return feature ? (
-    <RequireTier feature={feature} redirectTo="/library/cheat-sheets">
+    <RequireTier
+      feature={feature}
+      redirectTo="/library/cheat-sheets"
+      homeLabel="Back to cheat sheets"
+      lockedHeading={opensAt ? `This cheat sheet opens at ${TIER_META[opensAt].label}` : undefined}
+    >
       <CheatSheetPage />
     </RequireTier>
   ) : (

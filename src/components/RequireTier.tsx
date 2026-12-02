@@ -9,6 +9,9 @@ interface RequireTierProps {
   children: React.ReactNode;
   /** Where the locked screen's "way out" link points. Defaults to `/`. */
   redirectTo?: string;
+  /** The locked screen's heading and way-out label, for gates around one item rather than a whole section. */
+  lockedHeading?: string;
+  homeLabel?: string;
 }
 
 /**
@@ -30,7 +33,7 @@ interface RequireTierProps {
  *
  * Waits for loading to settle before making a decision, like `RequireAuth`.
  */
-export function RequireTier({ feature, children, redirectTo = '/' }: RequireTierProps) {
+export function RequireTier({ feature, children, redirectTo = '/', lockedHeading, homeLabel }: RequireTierProps) {
   const { can, lowestTierFor, tier, isAdminBypass, permissionsLoading, accessFromCache, accessError, retryAccess } =
     useFeatureAccess();
 
@@ -76,6 +79,8 @@ export function RequireTier({ feature, children, redirectTo = '/' }: RequireTier
         currentTier={tier}
         requiredTier={lowestTierFor(feature)}
         homeHref={redirectTo}
+        homeLabel={homeLabel}
+        heading={lockedHeading}
       />
     );
   }
