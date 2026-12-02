@@ -74,10 +74,12 @@ export function RequestUpgradeButton({
   // Papers-taker opens by itself when First 14 Days is finished
   // (notify-f14-finished), so an Explorer is pointed at the course, never a request.
   if (fromTier === 'explorer') {
+    // Post-RNF is two stages away: say so instead of promising it after Day 14.
+    const twoAway = toTier === 'post_rnf';
     const go = (
       <Button asChild className={cn('gap-1.5', compact && 'h-8 text-xs', className)}>
         <Link to="/learning-track/first-14-days" onClick={() => setOpen(false)}>
-          Finish First 14 Days to unlock
+          {twoAway ? 'Go to First 14 Days' : 'Finish First 14 Days to unlock'}
           <ArrowRight className="h-4 w-4" />
         </Link>
       </Button>
@@ -87,9 +89,14 @@ export function RequestUpgradeButton({
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent className="sm:max-w-[440px]">
           <DialogHeader>
-            <DialogTitle>{toMeta.label} unlocks after First 14 Days</DialogTitle>
+            {/* Padding keeps a two-line title clear of the close button on phones. */}
+            <DialogTitle className="px-12 sm:pl-0">
+              {twoAway ? <>Post-RNF comes after <span className="whitespace-nowrap">Papers-taker</span></> : `${toMeta.label} unlocks after First 14 Days`}
+            </DialogTitle>
             <DialogDescription className="pt-2">
-              Mark all 14 days complete and {toMeta.label} opens straight away. No request needed.
+              {twoAway
+                ? 'First finish all 14 days to open Papers-taker. Post-RNF is for licensed consultants: once your papers are passed and your RNF is filed, you ask for it from Papers-taker.'
+                : `Mark all 14 days complete and ${toMeta.label} opens straight away. No request needed.`}
             </DialogDescription>
           </DialogHeader>
           <DialogFooter>{go}</DialogFooter>
@@ -131,25 +138,25 @@ export function RequestUpgradeButton({
             <Badge variant="outline" className={toMeta.badgeClass}>{toMeta.label}</Badge>
           </DialogTitle>
           <DialogDescription className="pt-2">
-            Tell us why you&rsquo;re ready to move to <strong>{toMeta.label}</strong>. An admin will review
-            your request and unlock the next section for you.
+            Ask for <strong>{toMeta.label}</strong> once your papers are passed and your RNF is filed. An
+            admin checks your request and opens the next stage for you.
           </DialogDescription>
         </DialogHeader>
 
         <div className="space-y-2 py-2">
           <Label htmlFor="upgrade-reason" className="text-sm">
-            Why now? <span className="text-muted-foreground font-normal">(optional)</span>
+            Anything the admin should know? <span className="text-muted-foreground font-normal">(optional)</span>
           </Label>
           <Textarea
             id="upgrade-reason"
-            placeholder="e.g. Finished the orientation videos, confident on the basics, ready to start CMFAS…"
+            placeholder="e.g. Passed all my papers and my RNF was filed this week"
             value={reason}
             onChange={(e) => setReason(e.target.value)}
             rows={4}
             className="resize-none"
           />
           <p className="text-[11px] text-muted-foreground">
-            Unlocks: {toMeta.description.toLowerCase()}.
+            Opens: {toMeta.description}.
           </p>
         </div>
 

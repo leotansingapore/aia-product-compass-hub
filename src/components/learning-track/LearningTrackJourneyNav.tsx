@@ -78,7 +78,8 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
   const location = useLocation();
   const { can } = useFeatureAccess();
   const { tier } = useUserTier();
-  const [upgradeDialogOpen, setUpgradeDialogOpen] = useState(false);
+  // The locked stage the learner tapped: the dialog explains how THAT stage opens.
+  const [upgradeTarget, setUpgradeTarget] = useState<TierLevel | null>(null);
 
   // The user's stage IS their tier (step keys mirror TierLevel). Deriving it
   // from "last step can() allows" overstated the stage whenever extra track
@@ -158,9 +159,9 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
               ) : nextTier ? (
                 <button
                   type="button"
-                  onClick={() => setUpgradeDialogOpen(true)}
+                  onClick={() => setUpgradeTarget(step.key)}
                   className={cn(stepClasses, "cursor-pointer !opacity-60 hover:!opacity-80")}
-                  title={`Upgrade to ${nextTier.label} to unlock`}
+                  title={`How ${step.label} opens`}
                   aria-label={ariaLabel}
                 >
                   {inner}
@@ -188,9 +189,9 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
       {nextTier && (
         <RequestUpgradeButton
           fromTier={tier}
-          toTier={nextTier.to}
-          open={upgradeDialogOpen}
-          onOpenChange={setUpgradeDialogOpen}
+          toTier={upgradeTarget ?? nextTier.to}
+          open={upgradeTarget !== null}
+          onOpenChange={(o) => !o && setUpgradeTarget(null)}
           dialogOnly
         />
       )}
