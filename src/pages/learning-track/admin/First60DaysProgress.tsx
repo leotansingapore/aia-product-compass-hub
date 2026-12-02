@@ -201,7 +201,7 @@ export default function First60DaysProgress() {
           <span className="font-medium text-foreground">Quizzes</span> counts 100%-passed quizzes
           across all {TOTAL_DAYS} days.{" "}
           <span className="font-medium text-foreground">Reflections</span> counts submitted (not
-          draft) reflections on the {TOTAL_REFLECTION_DAYS} days that require one.
+          draft) reflections on the {TOTAL_REFLECTION_DAYS === 1 ? "1 day that requires" : `${TOTAL_REFLECTION_DAYS} days that require`} one.
         </CardContent>
       </Card>
 

@@ -243,7 +243,8 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
         Learners appear once they've submitted or started any assignment. A{" "}
         <span className="font-medium text-green-600 dark:text-green-400">green</span> tick = submitted,
         a <span className="font-medium text-amber-600 dark:text-amber-400">yellow</span> dot = started
-        but not submitted yet. Click either to read what they wrote.
+        but not submitted yet. Click either to read what they wrote. Each column is an assignment by
+        its number; the small figure under it is how many learners submitted it.
       </p>
 
       {filteredUsers.length === 0 ? (

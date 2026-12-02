@@ -360,7 +360,7 @@ export function QuizScoresPanel() {
             </div>
             <div className="flex items-baseline gap-1.5">
               <span className="text-2xl font-bold tabular-nums">{quizTakers}</span>
-              <span className="text-xs text-muted-foreground">of {totalUsers}</span>
+              <span title="Every sign-in account. User Management merges accounts that share an email, so it can show fewer." className="text-xs text-muted-foreground">of {totalUsers} accounts</span>
             </div>
             <Progress
               value={totalUsers > 0 ? (quizTakers / totalUsers) * 100 : 0}
@@ -475,6 +475,9 @@ export function QuizScoresPanel() {
             <CardTitle className="flex items-center gap-2 text-base">
               <Brain className="h-5 w-5" />
               Quiz Scores
+              <InfoTip label="Which quizzes count here">
+                Product quizzes only. The day quizzes on First 60 Days are counted on that report and in Team Progress.
+              </InfoTip>
             </CardTitle>
           </CardHeader>
           <CardContent className="p-0">

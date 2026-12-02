@@ -418,12 +418,18 @@ export function StudyProgressPanel() {
         <Card>
           <CardContent className="!p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-medium text-muted-foreground">Active Learners</span>
+              <span className="flex items-center gap-1 text-xs font-medium text-muted-foreground">
+                Active Learners
+                {/* "Active" here is question bank study, not signing in; say so, or a learner seen yesterday reads as wrongly At Risk. */}
+                <InfoTip label="What Active and At Risk mean">
+                  Counts question bank study only. Active: studied in the last {AT_RISK_INACTIVITY_DAYS} days with at least 50% of the questions they started mastered. At Risk: no study for {AT_RISK_INACTIVITY_DAYS} days, or under 50% mastered.
+                </InfoTip>
+              </span>
               <Activity className="h-4 w-4 text-emerald-500" />
             </div>
             <div className="flex items-baseline gap-1.5">
               <span className="text-2xl font-bold tabular-nums">{summary.active}</span>
-              <span className="text-xs text-muted-foreground">of {summary.total}</span>
+              <span title="Every sign-in account. User Management merges accounts that share an email, so it can show fewer." className="text-xs text-muted-foreground">of {summary.total} accounts</span>
             </div>
             <Progress
               value={summary.total > 0 ? (summary.active / summary.total) * 100 : 0}
