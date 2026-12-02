@@ -3,6 +3,7 @@ import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { InfoTip } from '@/components/InfoTip';
 import { atRiskReason, daysSince } from '@/lib/adminInsights';
+import { StaffAccountsSwitch, useStaffFilter } from '@/components/admin/StaffAccountsSwitch';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
@@ -316,9 +317,12 @@ export function StudyProgressPanel() {
   const isMobile = useIsMobile();
 
   // Compute per-user status
+  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
   const statsWithStatus = useMemo(() => {
-    return stats.map((stat) => ({ ...stat, status: getUserStatus(stat) }));
-  }, [stats]);
+    return stats
+      .filter((stat) => !isHidden(stat.user_id, stat.email))
+      .map((stat) => ({ ...stat, status: getUserStatus(stat) }));
+  }, [stats, isHidden]);
 
   // Summary metrics
   const summary = useMemo(() => {
@@ -426,7 +430,7 @@ export function StudyProgressPanel() {
             </div>
             <div className="flex items-baseline gap-1.5">
               <span className="text-2xl font-bold tabular-nums">{summary.active}</span>
-              <span className="flex items-center gap-1 text-xs text-muted-foreground">of {summary.total} accounts<InfoTip label="Why this can differ from User Management">Every sign-in account. User Management merges accounts that share an email, so it can show fewer.</InfoTip></span>
+              <span className="flex items-center gap-1 text-xs text-muted-foreground">of {summary.total} accounts<InfoTip label="Why this can differ from User Management">Every sign-in account, leaving out staff and test accounts unless you show them. User Management merges accounts that share an email, so its count can differ.</InfoTip></span>
             </div>
             <Progress
               value={summary.total > 0 ? (summary.active / summary.total) * 100 : 0}
@@ -585,6 +589,7 @@ export function StudyProgressPanel() {
               className="pl-9"
             />
           </div>
+          <StaffAccountsSwitch checked={showStaff} onCheckedChange={setShowStaff} className="shrink-0" />
           <div className="flex gap-2">
             <select
               value={sortBy}

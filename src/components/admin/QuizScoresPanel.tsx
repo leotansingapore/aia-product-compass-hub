@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { StaffAccountsSwitch, useStaffFilter } from '@/components/admin/StaffAccountsSwitch';
 import { PageLoadError } from "@/components/PageLoadError";
 import { InfoTip } from "@/components/InfoTip";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -311,7 +312,9 @@ function UserQuizRow({ stat }: { stat: UserQuizStat }) {
 type QuizStatusFilter = 'all' | 'taken' | 'not-taken';
 
 export function QuizScoresPanel() {
-  const { stats, loading, error, refetch } = useAdminQuizScores();
+  const { stats: allStats, loading, error, refetch } = useAdminQuizScores();
+  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
+  const stats = allStats.filter((s) => !isHidden(s.user_id, s.email));
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState<QuizStatusFilter>('all');
   const isMobile = useIsMobile();
@@ -432,8 +435,8 @@ export function QuizScoresPanel() {
       </div>
 
       {/* Search + Refresh */}
-      <div className="flex items-center gap-2">
-        <div className="relative flex-1">
+      <div className="flex flex-wrap items-center gap-2">
+        <div className="relative flex-1 min-w-[12rem]">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
           <Input
             placeholder="Search users…"
@@ -445,6 +448,7 @@ export function QuizScoresPanel() {
         <Button variant="outline" size="icon" onClick={refetch} className="shrink-0">
           <RefreshCw className="h-4 w-4" />
         </Button>
+        <StaffAccountsSwitch checked={showStaff} onCheckedChange={setShowStaff} className="shrink-0" />
       </div>
 
       {/* Content area */}

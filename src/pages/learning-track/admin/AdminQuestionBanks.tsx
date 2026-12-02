@@ -14,6 +14,7 @@ import {
 } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
 import { useIsMobile } from "@/hooks/use-mobile";
+import { StaffAccountsSwitch, useStaffFilter } from "@/components/admin/StaffAccountsSwitch";
 import { useAdminStudyProgress } from "@/hooks/useAdminStudyProgress";
 import { PRODUCT_LABELS } from "@/types/questionBank";
 
@@ -35,7 +36,9 @@ function staleLabel(iso: string | null): string {
 }
 
 export default function AdminQuestionBanks() {
-  const { stats, loading, error, refetch } = useAdminStudyProgress();
+  const { stats: allStats, loading, error, refetch } = useAdminStudyProgress();
+  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
+  const stats = useMemo(() => allStats.filter((l) => !isHidden(l.user_id, l.email)), [allStats, isHidden]);
   const isMobile = useIsMobile();
   const [filter, setFilter] = useState("");
   const [sortKey, setSortKey] = useState<SortKey>("mastery");
@@ -118,6 +121,7 @@ export default function AdminQuestionBanks() {
           onChange={(e) => setFilter(e.target.value)}
           className="w-full sm:max-w-sm"
         />
+        <StaffAccountsSwitch checked={showStaff} onCheckedChange={setShowStaff} />
         {isMobile && (
           <Select
             value={`${sortKey}:${sortDir}`}

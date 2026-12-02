@@ -24,8 +24,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
-import { Switch } from "@/components/ui/switch";
-import { Label } from "@/components/ui/label";
+import { StaffAccountsSwitch, useStaffFilter } from "@/components/admin/StaffAccountsSwitch";
 import {
   Select,
   SelectContent,
@@ -216,7 +215,8 @@ export default function TeamProgress() {
 
   const [search, setSearch] = useState("");
   const [tierFilter, setTierFilter] = useState<"all" | TierLevel>("all");
-  const [showAdmins, setShowAdmins] = useState(false);
+  // Staff and test accounts stay out of the roster unless ?staff=1 asks for them.
+  const { showStaff: showAdmins, setShowStaff: setShowAdmins, isHidden } = useStaffFilter();
   const [sortKey, setSortKey] = useState<SortKey>("lastActive");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
   // The open learner lives in the URL (?learner=<id>) so other admin screens can link to one person.
@@ -248,10 +248,10 @@ export default function TeamProgress() {
   const cohort = useMemo(() => {
     if (!teamQuery.data || !denominators) return [] as ComputedRow[];
     return teamQuery.data
-      .filter((r) => (showAdmins ? true : !r.isAdmin))
+      .filter((r) => !isHidden(r.userId, r.email, r.isAdmin))
       .filter((r) => (tierFilter === "all" ? true : r.tier === tierFilter))
       .map((r) => compute(r, denominators));
-  }, [teamQuery.data, denominators, showAdmins, tierFilter]);
+  }, [teamQuery.data, denominators, isHidden, tierFilter]);
 
   const visible = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -303,8 +303,8 @@ export default function TeamProgress() {
   useEffect(() => {
     const id = linkedRef.current;
     if (loading || !id) return;
-    // Admins are hidden by default, so a linked admin needs them shown before the row exists.
-    if (!showAdmins && teamQuery.data?.some((r) => r.userId === id && r.isAdmin)) {
+    // Staff and test accounts are hidden by default, so a linked one needs them shown before the row exists.
+    if (teamQuery.data?.some((r) => r.userId === id && isHidden(r.userId, r.email, r.isAdmin))) {
       setShowAdmins(true);
       return;
     }
@@ -425,12 +425,7 @@ export default function TeamProgress() {
                 </SelectContent>
               </Select>
             )}
-            <div className="flex items-center gap-2 sm:ml-auto">
-              <Switch id="show-admins" checked={showAdmins} onCheckedChange={setShowAdmins} />
-              <Label htmlFor="show-admins" className="text-xs text-muted-foreground">
-                Show admin accounts
-              </Label>
-            </div>
+            <StaffAccountsSwitch checked={showAdmins} onCheckedChange={setShowAdmins} className="sm:ml-auto" />
           </div>
 
           {visible.length === 0 ? (

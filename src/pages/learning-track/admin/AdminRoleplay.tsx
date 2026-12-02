@@ -17,6 +17,7 @@ import {
 } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
 import { useIsMobile } from "@/hooks/use-mobile";
+import { StaffAccountsSwitch, useStaffFilter } from "@/components/admin/StaffAccountsSwitch";
 
 type SessionRow = {
   id: string;
@@ -189,14 +190,14 @@ export default function AdminRoleplay() {
     return rollUp(query.data.sessions, query.data.feedback, query.data.profiles);
   }, [query.data]);
 
+  const { showStaff, setShowStaff, isHidden } = useStaffFilter();
   const filtered = useMemo(() => {
     const q = filter.trim().toLowerCase();
-    const base = q
-      ? learners.filter(
-          (l) =>
-            l.name.toLowerCase().includes(q) || (l.email ?? "").toLowerCase().includes(q),
-        )
-      : learners.slice();
+    const base = learners.filter(
+      (l) =>
+        !isHidden(l.userId, l.email) &&
+        (!q || l.name.toLowerCase().includes(q) || (l.email ?? "").toLowerCase().includes(q)),
+    );
     base.sort((a, b) => {
       const dir = sortDir === "asc" ? 1 : -1;
       if (sortKey === "name") return a.name.localeCompare(b.name) * dir;
@@ -211,7 +212,7 @@ export default function AdminRoleplay() {
       return (at - bt) * dir;
     });
     return base;
-  }, [learners, filter, sortKey, sortDir]);
+  }, [learners, filter, sortKey, sortDir, isHidden]);
 
   const toggleSort = (key: SortKey) => {
     if (sortKey === key) setSortDir((d) => (d === "asc" ? "desc" : "asc"));
@@ -271,6 +272,7 @@ export default function AdminRoleplay() {
           onChange={(e) => setFilter(e.target.value)}
           className="w-full sm:max-w-sm"
         />
+        <StaffAccountsSwitch checked={showStaff} onCheckedChange={setShowStaff} />
         {isMobile && (
           <Select
             value={`${sortKey}:${sortDir}`}
