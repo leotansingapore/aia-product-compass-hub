@@ -299,10 +299,15 @@ export function AssistantDock() {
   }, [allProducts, selectedProductId]);
 
   const hiddenByTask = useAssistantHiddenByTask();
+  const hidden = !user || hiddenByTask || isAssistantHiddenRoute(location.pathname);
+  // Shut while hidden, so the panel does not reopen over a finished quiz; draft and threads stay.
+  useEffect(() => {
+    if (hidden) setOpen(false);
+  }, [hidden]);
 
   // Signed-out visitors get the marketing page, not an assistant. Returning null
   // keeps this mounted, so a hidden dock keeps its draft and any answer streaming.
-  if (!user || hiddenByTask || isAssistantHiddenRoute(location.pathname)) return null;
+  if (hidden) return null;
   const userName = myName || null;
 
   const onCmfas = location.pathname.startsWith("/cmfas");
