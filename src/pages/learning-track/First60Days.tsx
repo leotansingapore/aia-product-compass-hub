@@ -132,7 +132,6 @@ export default function First60Days() {
               key={week.weekNumber}
               className={cn(
                 "transition-all duration-200 hover:border-primary/30 hover:shadow-md",
-                isLocked && "opacity-50",
               )}
             >
               <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0 space-y-3">
@@ -200,27 +199,21 @@ export default function First60Days() {
                         ) : (
                           StatusIcon
                         )}
-                        {unlocked ? (
-                          <Link
-                            to={`/learning-track/first-60-days/day/${d.dayNumber}`}
-                            onMouseEnter={() => warmDay(d.dayNumber)}
-                            onFocus={() => warmDay(d.dayNumber)}
-                            onTouchStart={() => warmDay(d.dayNumber)}
-                            className="hover:text-primary transition-colors line-clamp-1"
-                          >
-                            <span className="text-muted-foreground tabular-nums mr-2">
-                              Day {d.dayNumber}
-                            </span>
-                            <span className={cn(done && "text-muted-foreground line-through")}>
-                              {d.title}
-                            </span>
-                          </Link>
-                        ) : (
-                          <span className="line-clamp-1 text-muted-foreground/60">
-                            <span className="tabular-nums mr-2">Day {d.dayNumber}</span>
-                            <span>{d.title}</span>
+                        {/* A locked day opens its lock card, which says what opens it. */}
+                        <Link
+                          to={`/learning-track/first-60-days/day/${d.dayNumber}`}
+                          onMouseEnter={() => warmDay(d.dayNumber)}
+                          onFocus={() => warmDay(d.dayNumber)}
+                          onTouchStart={() => warmDay(d.dayNumber)}
+                          className={cn("hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
+                        >
+                          <span className="text-muted-foreground tabular-nums mr-2">
+                            Day {d.dayNumber}
                           </span>
-                        )}
+                          <span className={cn(done && "text-muted-foreground line-through")}>
+                            {d.title}
+                          </span>
+                        </Link>
                       </li>
                     );
                   })}
@@ -260,10 +253,10 @@ export default function First60Days() {
                     disabled={isLocked}
                   >
                     {isLocked ? (
-                      <span>
-                        Locked
-                        <ChevronRight className="h-3.5 w-3.5" />
-                      </span>
+                      <>
+                        Opens after Day {week.days[0].dayNumber - 1}
+                        <Lock className="h-3.5 w-3.5" />
+                      </>
                     ) : (
                       <Link
                         to={href}

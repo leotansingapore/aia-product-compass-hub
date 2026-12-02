@@ -8,13 +8,13 @@ import {
   ArrowRight,
   CalendarDays,
   CheckCircle2,
-  Lock,
   Pencil,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { useScrollToHash } from "@/hooks/useScrollToHash";
@@ -194,22 +194,7 @@ export default function First14DaysDay() {
   }
 
   if (!unlocked) {
-    return (
-      <Card className="mx-auto max-w-xl">
-        <CardContent className="flex flex-col items-center gap-3 p-8 text-center">
-          <Lock className="h-8 w-8 text-muted-foreground" />
-          <h2 className="text-lg font-semibold">Day {dayNumber} is locked</h2>
-          <p className="text-sm text-muted-foreground">
-            Complete Day {dayNumber - 1} to unlock this day.
-          </p>
-          <Button asChild>
-            <Link to={`/learning-track/first-14-days/day/${dayNumber - 1}`}>
-              Go to Day {dayNumber - 1}
-            </Link>
-          </Button>
-        </CardContent>
-      </Card>
-    );
+    return <DayLockedCard dayNumber={dayNumber} basePath="/learning-track/first-14-days" rule="mark the day before it complete" isUnlocked={isUnlocked} />;
   }
 
   const idx = DAY_SUMMARIES.findIndex((d) => d.dayNumber === dayNumber);
@@ -281,13 +266,14 @@ export default function First14DaysDay() {
         <div className="relative grid gap-5 p-5 sm:gap-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-center md:gap-10">
           {/* Day numeral + progress ring */}
           <div className="flex items-center gap-4 sm:gap-5">
-            <div className="relative">
+            {/* DAY sits above the numeral, never over it (same as First 60 Days). */}
+            <div className="relative sm:pt-4">
+              <span className="mb-1 inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/10 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary sm:absolute sm:left-0 sm:top-0 sm:mb-0 sm:px-2 sm:tracking-[0.2em]">
+                <Sparkles className="h-2.5 w-2.5" /> Day
+              </span>
               <div className="font-sans text-[clamp(3.75rem,14vw,7rem)] font-bold leading-[0.9] tracking-tight tabular-nums text-primary">
                 {String(day.dayNumber).padStart(2, "0")}
               </div>
-              <span className="absolute -top-1.5 left-0 inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/10 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary sm:-top-2 sm:px-2 sm:tracking-[0.2em]">
-                <Sparkles className="h-2.5 w-2.5" /> Day
-              </span>
             </div>
             <div className="flex flex-col items-center gap-1 sm:gap-1.5">
               <div

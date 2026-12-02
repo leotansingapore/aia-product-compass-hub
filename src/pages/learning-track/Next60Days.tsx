@@ -43,7 +43,6 @@ export default function Next60Days() {
               key={week.weekNumber}
               className={cn(
                 "transition-all duration-200 hover:border-primary/30 hover:shadow-md",
-                isLocked && "opacity-50",
               )}
             >
               <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0 space-y-3">
@@ -90,25 +89,19 @@ export default function Next60Days() {
                         ) : (
                           <span className="h-3.5 w-3.5 rounded-full border border-muted-foreground/40 shrink-0" />
                         )}
-                        {unlocked ? (
-                          <Link
-                            to={`/learning-track/next-60-days/day/${d.dayNumber}`}
-                            {...prefetchHandlers(`/learning-track/next-60-days/day/${d.dayNumber}`)}
-                            className="hover:text-primary transition-colors line-clamp-1"
-                          >
-                            <span className="text-muted-foreground tabular-nums mr-2">
-                              Day {d.dayNumber}
-                            </span>
-                            <span className={cn(done && "text-muted-foreground line-through")}>
-                              {d.title}
-                            </span>
-                          </Link>
-                        ) : (
-                          <span className="line-clamp-1 text-muted-foreground/60">
-                            <span className="tabular-nums mr-2">Day {d.dayNumber}</span>
-                            <span>{d.title}</span>
+                        {/* A locked day opens its lock card, which says what opens it. */}
+                        <Link
+                          to={`/learning-track/next-60-days/day/${d.dayNumber}`}
+                          {...prefetchHandlers(`/learning-track/next-60-days/day/${d.dayNumber}`)}
+                          className={cn("hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
+                        >
+                          <span className="text-muted-foreground tabular-nums mr-2">
+                            Day {d.dayNumber}
                           </span>
-                        )}
+                          <span className={cn(done && "text-muted-foreground line-through")}>
+                            {d.title}
+                          </span>
+                        </Link>
                       </li>
                     );
                   })}
@@ -125,10 +118,10 @@ export default function Next60Days() {
                     disabled={isLocked}
                   >
                     {isLocked ? (
-                      <span>
-                        Locked
-                        <ChevronRight className="h-3.5 w-3.5" />
-                      </span>
+                      <>
+                        Opens after Day {week.days[0].dayNumber - 1}
+                        <Lock className="h-3.5 w-3.5" />
+                      </>
                     ) : (
                       <Link to={href} {...prefetchHandlers(href)}>
                         {allDone ? "Review" : inProgress ? "Continue" : "Start"}

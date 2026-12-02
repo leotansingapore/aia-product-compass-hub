@@ -13,11 +13,11 @@ import {
   BookOpen,
   CheckCircle2,
   ClipboardCheck,
-  Lock,
   Sparkles,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
@@ -213,22 +213,7 @@ export default function ProductMasteryDay() {
   }
 
   if (!unlocked) {
-    return (
-      <Card className="mx-auto max-w-xl">
-        <CardContent className="flex flex-col items-center gap-3 p-8 text-center">
-          <Lock className="h-8 w-8 text-muted-foreground" />
-          <h2 className="text-lg font-semibold">Day {dayNumber} is locked</h2>
-          <p className="text-sm text-muted-foreground">
-            Pass the quiz on Day {dayNumber - 1} to unlock this day.
-          </p>
-          <Button asChild>
-            <Link to={`${BASE_PATH}/day/${dayNumber - 1}`}>
-              Go to Day {dayNumber - 1}
-            </Link>
-          </Button>
-        </CardContent>
-      </Card>
-    );
+    return <DayLockedCard dayNumber={dayNumber} basePath={BASE_PATH} rule="pass the quiz on the day before it" isUnlocked={isUnlocked} />;
   }
 
   const idx = DAY_SUMMARIES.findIndex((d) => d.dayNumber === dayNumber);

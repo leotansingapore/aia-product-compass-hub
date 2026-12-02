@@ -6,6 +6,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import type { QuizQuestion } from "@/features/first-60-days/types";
 import { useFirst60DaysProgress, type DayProgress } from "@/hooks/first-60-days/useFirst60DaysProgress";
+import { useSessionStorage } from "@/hooks/useLocalStorage";
+import { useScrollStepIntoView } from "@/hooks/useScrollStepIntoView";
 
 /**
  * Inline-only markdown renderer for quiz questions, options, and explanations.
@@ -69,12 +71,20 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
   const previousAttempt = getDay(dayNumber);
 
   const total = questions.length;
-  const [currentIdx, setCurrentIdx] = useState(0);
+  // A half-done quiz picks up at the next unanswered question after the learner leaves the tab or page.
+  const [saved, setSaved] = useSessionStorage<{ idx: number; correct: number } | null>(
+    `day-quiz:${basePath}:${dayNumber}`,
+    null,
+  );
+  const resume = saved && saved.idx < total ? saved : null;
+  const [currentIdx, setCurrentIdx] = useState(resume?.idx ?? 0);
   const [selectedKeys, setSelectedKeys] = useState<string[]>([]);
   const [verdict, setVerdict] = useState<Verdict>("pending");
-  const [correctCount, setCorrectCount] = useState(0);
+  const [correctCount, setCorrectCount] = useState(resume?.correct ?? 0);
   const [finished, setFinished] = useState(false);
   const recordedRef = useRef(false);
+  const topRef = useRef<HTMLDivElement>(null);
+  useScrollStepIntoView(topRef, finished ? -1 : currentIdx);
 
   const q = questions[currentIdx];
   const correctOpts = useMemo(() => q?.options.filter((o) => o.correct) ?? [], [q]);
@@ -153,6 +163,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
     setCorrectCount(0);
     setFinished(false);
     recordedRef.current = false;
+    setSaved(null);
   };
 
   const toggleKey = (key: string) => {
@@ -178,8 +189,10 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
   const onAdvance = () => {
     if (currentIdx + 1 >= total) {
       setFinished(true);
+      setSaved(null);
       return;
     }
+    setSaved({ idx: currentIdx + 1, correct: correctCount });
     setCurrentIdx((i) => i + 1);
     setSelectedKeys([]);
     setVerdict("pending");
@@ -187,7 +200,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
 
   if (finished) {
     return (
-      <div className="space-y-4">
+      <div ref={topRef} className="space-y-4">
         <ResultCard
           dayNumber={dayNumber}
           correct={correctCount}
@@ -202,7 +215,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
   }
 
   return (
-    <div className="space-y-5">
+    <div ref={topRef} className="space-y-5">
       {alreadyPassed && (
         <div className="flex items-center gap-2 rounded-lg border border-emerald-500/30 bg-emerald-500/5 px-4 py-2.5 text-sm">
           <Trophy className="h-4 w-4 text-emerald-500" />

@@ -12,7 +12,6 @@ import {
   BookOpen,
   CheckCircle2,
   Film,
-  Lock,
   ClipboardCheck,
   NotebookPen,
   Sparkles,
@@ -20,6 +19,8 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
+import { dayProgressPct } from "@/components/first-60-days/dayProgress";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
@@ -112,13 +113,19 @@ type StatusChipProps = {
   label: string;
   done: boolean;
   dim?: boolean;
+  onClick?: () => void;
 };
 
-function StatusChip({ icon: Icon, label, done, dim = false }: StatusChipProps) {
+function StatusChip({ icon: Icon, label, done, dim = false, onClick }: StatusChipProps) {
+  // A chip with onClick opens its tab, so it is a real button (F70).
+  const Tag = onClick ? "button" : "span";
   return (
-    <span
+    <Tag
+      type={onClick ? "button" : undefined}
+      onClick={onClick}
       className={cn(
         "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors",
+        onClick && "hover:border-primary/50",
         done
           ? "border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
           : dim
@@ -128,7 +135,7 @@ function StatusChip({ icon: Icon, label, done, dim = false }: StatusChipProps) {
     >
       {done ? <CheckCircle2 className="h-3 w-3" /> : <Icon className="h-3 w-3" />}
       {label}
-    </span>
+    </Tag>
   );
 }
 
@@ -296,8 +303,9 @@ export default function First60DaysDay() {
     return () => window.removeEventListener("scroll", onScroll);
   }, [day, activeTab, quizPassed]);
 
-  const goToQuiz = () => {
-    setActiveTab("quiz");
+  const goToQuiz = () => goToTab("quiz");
+  const goToTab = (tab: string) => {
+    setActiveTab(tab);
     // the day's video sits above the tabs, so the top of the page is no longer where the quiz opens
     if (tabsRef.current) tabsRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
     else window.scrollTo({ top: 0, behavior: "smooth" });
@@ -330,22 +338,7 @@ export default function First60DaysDay() {
   }
 
   if (!unlocked) {
-    return (
-      <Card className="mx-auto max-w-xl">
-        <CardContent className="flex flex-col items-center gap-3 p-8 text-center">
-          <Lock className="h-8 w-8 text-muted-foreground" />
-          <h2 className="text-lg font-semibold">Day {dayNumber} is locked</h2>
-          <p className="text-sm text-muted-foreground">
-            Finish the quiz on Day {dayNumber - 1} to unlock this day.
-          </p>
-          <Button asChild>
-            <Link to={`/learning-track/first-60-days/day/${dayNumber - 1}`}>
-              Go to Day {dayNumber - 1}
-            </Link>
-          </Button>
-        </CardContent>
-      </Card>
-    );
+    return <DayLockedCard dayNumber={dayNumber} basePath="/learning-track/first-60-days" rule="finish the quiz on the day before it" isUnlocked={isUnlocked} />;
   }
 
   const idx = DAY_SUMMARIES.findIndex((d) => d.dayNumber === dayNumber);
@@ -362,11 +355,7 @@ export default function First60DaysDay() {
   const weekMeta = WEEK_META[day.week];
 
   const hasReflection = day.reflection.length > 0;
-  const steps = hasReflection
-    ? [unlocked, reflectionSubmitted, quizPassed]
-    : [unlocked, quizPassed];
-  const progressSteps = steps.filter(Boolean).length;
-  const progressPct = Math.round((progressSteps / steps.length) * 100);
+  const progressPct = dayProgressPct(hasReflection, reflectionSubmitted, quizPassed);
 
   return (
     <div className="mx-auto max-w-5xl space-y-5 px-3 sm:space-y-6 sm:px-0" data-testid="first-60-days-day">
@@ -466,13 +455,13 @@ export default function First60DaysDay() {
                   In progress
                 </Badge>
               )}
-              <StatusChip icon={BookOpen} label="Read" done={unlocked} />
               {hasReflection && (
                 <StatusChip
                   icon={NotebookPen}
                   label="Reflection"
                   done={reflectionSubmitted}
                   dim={!reflectionSubmitted}
+                  onClick={() => goToTab("reflection")}
                 />
               )}
               <StatusChip
@@ -480,6 +469,7 @@ export default function First60DaysDay() {
                 label="Quiz"
                 done={quizPassed}
                 dim={!quizPassed}
+                onClick={goToQuiz}
               />
             </div>
 

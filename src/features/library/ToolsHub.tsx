@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
-import { FEATURES, type FeatureKey } from "@/lib/tiers";
+import { FEATURES, TIER_META, type FeatureKey } from "@/lib/tiers";
 import { cn } from "@/lib/utils";
 
 type ToolBadge = "New" | "Required" | "Practice" | "Tier-gated" | "Static" | null;
@@ -133,20 +133,15 @@ const TOOL_GROUPS: ToolGroup[] = [
 function ToolCard({ tool }: { tool: Tool }) {
   const Icon = tool.icon;
   const isExternal = !!tool.external;
-  const { can } = useFeatureAccess();
-  // The header promises "tier-gated tools open only when your access tier
-  // unlocks them" — so a tool the tier can't open renders as a disabled card
-  // with a lock chip instead of a link into a redirect.
+  const { can, lowestTierFor } = useFeatureAccess();
+  // A locked tool still links through: its route shows the lock screen, which
+  // says which stage opens it and how to get there.
   const unlocked = !tool.feature || can(tool.feature);
+  const opensAt = tool.feature ? lowestTierFor(tool.feature) : null;
 
   const content = (
     <article
-      className={cn(
-        "group relative flex h-full flex-col gap-3 rounded-xl border bg-card p-5",
-        unlocked
-          ? "transition-all hover:border-primary/40 hover:shadow-md focus-within:border-primary/40 focus-within:shadow-md"
-          : "opacity-60"
-      )}
+      className="group relative flex h-full flex-col gap-3 rounded-xl border bg-card p-5 transition-all hover:border-primary/40 hover:shadow-md focus-within:border-primary/40 focus-within:shadow-md"
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary ring-1 ring-primary/20">
@@ -193,20 +188,13 @@ function ToolCard({ tool }: { tool: Tool }) {
           )}
         </div>
       ) : (
-        <div className="mt-1 text-sm font-medium text-muted-foreground">
-          Not included in your access
+        <div className="mt-1 flex items-center gap-1.5 text-sm font-medium text-muted-foreground">
+          <span>{opensAt ? `Opens at ${TIER_META[opensAt].label}` : "See how to open it"}</span>
+          <ArrowRight className="h-4 w-4" aria-hidden />
         </div>
       )}
     </article>
   );
-
-  if (!unlocked) {
-    return (
-      <div className="block h-full rounded-xl" aria-disabled="true">
-        {content}
-      </div>
-    );
-  }
 
   if (isExternal) {
     return (

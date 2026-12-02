@@ -256,7 +256,7 @@ function StepRow({ step, index, isCurrent, isLast }: {
         >
           {step.title}
         </p>
-        {step.sub && <p className="mt-0.5 truncate text-xs text-muted-foreground">{step.sub}</p>}
+        {step.sub && <p className="mt-0.5 text-xs text-muted-foreground">{step.sub}</p>}
       </Link>
     </li>
   );
