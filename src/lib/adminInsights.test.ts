@@ -20,6 +20,13 @@ describe("isStaffOrTestAccount", () => {
     expect(isStaffOrTestAccount("qa-hub-new-3@example.com", false)).toBe(true);
     expect(isStaffOrTestAccount("QA-HUB-x@gmail.com", false)).toBe(true);
     expect(isStaffOrTestAccount("prenrf-r3@example.com", false)).toBe(true);
+    expect(isStaffOrTestAccount("qa-tester-r4@example.com", false)).toBe(true);
+    expect(isStaffOrTestAccount("cs-qa-7@example.test", false)).toBe(true);
+    expect(isStaffOrTestAccount("qa-aiatd-2@Example.Test", false)).toBe(true);
+    expect(isStaffOrTestAccount("tt-nav-qa-1@mailinator.com", false)).toBe(true);
+    expect(isStaffOrTestAccount("dupe-qa-9@mailinator.com ", false)).toBe(true);
+    expect(isStaffOrTestAccount("jane@mailinator.com.sg", false)).toBe(false);
+    expect(isStaffOrTestAccount("jane@aia.com.sg", false)).toBe(false);
     expect(isStaffOrTestAccount("jane@demo.com.sg", false)).toBe(false);
     expect(isStaffOrTestAccount("jane@gmail.com", false)).toBe(false);
     expect(isStaffOrTestAccount(null, false)).toBe(false);

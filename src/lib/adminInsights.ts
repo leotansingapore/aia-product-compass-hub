@@ -5,8 +5,9 @@ import { TOTAL_DAYS as N60_TOTAL } from "@/features/next-60-days/summaries";
 
 const DAY_MS = 86_400_000;
 
-// Demo logins, QA round sign-ups (qa-hub-*) and earlier QA rounds on the reserved example.com domain.
-const TEST_EMAIL = /^qa-hub-|@(demo|example)\.com$/i;
+// Demo logins and QA sign-ups: every account on these domains is a test account (prod profiles checked 2026-12-02);
+// real learners sign up on gmail, hotmail, yahoo or AIA addresses.
+const TEST_EMAIL = /^qa-hub-|@(demo\.com|example\.com|example\.test|mailinator\.com)$/i;
 
 /** Staff (admin or master_admin) and test accounts are left out of learner lists unless an admin asks for them. */
 export function isStaffOrTestAccount(email: string | null | undefined, isStaff: boolean): boolean {
