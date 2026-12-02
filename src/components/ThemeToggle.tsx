@@ -1,19 +1,9 @@
 import { Moon, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { useEffect, useState } from "react";
+import { useHtmlDark } from "@/hooks/useHtmlDark";
 
 export function ThemeToggle({ showLabel = false }: { showLabel?: boolean }) {
-  // index.html sets the class before paint (stored choice, else the phone's theme, live); mirror it here.
-  const [isDark, setIsDark] = useState(() => document.documentElement.classList.contains("dark"));
-
-  useEffect(() => {
-    const root = document.documentElement;
-    const sync = () => setIsDark(root.classList.contains("dark"));
-    sync();
-    const obs = new MutationObserver(sync);
-    obs.observe(root, { attributes: true, attributeFilter: ["class"] });
-    return () => obs.disconnect();
-  }, []);
+  const isDark = useHtmlDark();
 
   const toggleTheme = () => {
     const newIsDark = !document.documentElement.classList.contains("dark");
