@@ -4,7 +4,10 @@ import { CATEGORY_LABELS, type QuestionCategory, type QuizQuestion } from '@/typ
 
 export type TopicStat = { category: QuestionCategory; answers: number; correct: number; percent: number };
 
-/** Accuracy per category from the learner's saved answers, weakest first. Empty until `minAnswers` answers in total. */
+/**
+ * Accuracy per category from the learner's saved answers, weakest first. Empty until `minAnswers` answers in total.
+ * Only weak topics are listed: at least 3 answers and under 80% right (the rounded figure the learner sees).
+ */
 export function weakTopicStats(
   bank: QuizQuestion[],
   progressByQuestion: Map<string, QuestionProgressRow>,
@@ -24,6 +27,7 @@ export function weakTopicStats(
   if (total < minAnswers) return [];
   return [...byCategory]
     .map(([category, s]) => ({ category, ...s, percent: Math.round((s.correct / s.answers) * 100) }))
+    .filter((t) => t.answers >= 3 && t.percent < 80)
     .sort((a, b) => a.percent - b.percent);
 }
 
