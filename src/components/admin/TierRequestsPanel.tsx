@@ -1,4 +1,9 @@
 import { useState } from 'react';
+import { useQuery } from '@tanstack/react-query';
+import { supabase } from '@/integrations/supabase/client';
+import { fetchAllRows } from '@/lib/fetchAllRows';
+import { useTeamProgress, type TeamProgressRow } from '@/hooks/useTeamProgress';
+import { currentTrack, lastActiveLabel, quizAverage } from '@/lib/adminInsights';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -58,7 +63,55 @@ function displayName(req: TierUpgradeRequestWithProfile): string {
   return getDisplayName({ email: p?.email ?? '', profile: p }) || req.user_id.slice(0, 8);
 }
 
-function RequestRow({ request }: { request: TierUpgradeRequestWithProfile }) {
+type Evidence = { progress?: TeamProgressRow; quizAvg: number | null };
+
+/** What an admin weighs before approving: days done on the current track, quiz average and last active, per pending learner. */
+function useRequestEvidence(requests: TierUpgradeRequestWithProfile[]) {
+  const ids = [...new Set(requests.filter((r) => r.status === 'pending').map((r) => r.user_id))].sort();
+  const team = useTeamProgress(ids.length > 0);
+  const quizzes = useQuery({
+    queryKey: ['tier-request-quizzes', ids],
+    enabled: ids.length > 0,
+    staleTime: 60_000,
+    queryFn: () =>
+      fetchAllRows<{ user_id: string; score: number | null; total_questions: number | null }>((from, to) =>
+        supabase
+          .from('quiz_attempts')
+          .select('user_id, score, total_questions')
+          .in('user_id', ids)
+          .order('id')
+          .range(from, to),
+      ),
+  });
+  if (!team.data || !quizzes.data) return null;
+  return (userId: string): Evidence => ({
+    progress: team.data.find((r) => r.userId === userId),
+    quizAvg: quizAverage(quizzes.data.filter((q) => q.user_id === userId)),
+  });
+}
+
+function EvidenceLine({ request, evidence }: { request: TierUpgradeRequestWithProfile; evidence: Evidence }) {
+  const track = currentTrack(request.from_tier);
+  const done = evidence.progress?.[track.field] ?? 0;
+  return (
+    <dl className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs">
+      <div className="flex gap-1">
+        <dt className="text-muted-foreground">{track.label}:</dt>
+        <dd className="font-medium tabular-nums">{done} of {track.total} days</dd>
+      </div>
+      <div className="flex gap-1">
+        <dt className="text-muted-foreground">Quiz average:</dt>
+        <dd className="font-medium tabular-nums">{evidence.quizAvg === null ? 'no quizzes yet' : `${evidence.quizAvg}%`}</dd>
+      </div>
+      <div className="flex gap-1">
+        <dt className="text-muted-foreground">Last active:</dt>
+        <dd className="font-medium">{lastActiveLabel(evidence.progress?.lastActive)}</dd>
+      </div>
+    </dl>
+  );
+}
+
+function RequestRow({ request, evidence }: { request: TierUpgradeRequestWithProfile; evidence?: Evidence }) {
   const [dialogOpen, setDialogOpen] = useState<'approve' | 'reject' | null>(null);
   const [adminNote, setAdminNote] = useState('');
   const { approve, reject, isPending } = useAdminTierRequests(request.status);
@@ -109,6 +162,7 @@ function RequestRow({ request }: { request: TierUpgradeRequestWithProfile }) {
                 <span className="line-clamp-3">&ldquo;{request.reason}&rdquo;</span>
               </p>
             )}
+            {isPendingStatus && evidence && <EvidenceLine request={request} evidence={evidence} />}
             {request.admin_note && !isPendingStatus && (
               <p className="text-xs text-muted-foreground mt-1.5">
                 <strong>Admin note:</strong> {request.admin_note}
@@ -201,6 +255,7 @@ function RequestRow({ request }: { request: TierUpgradeRequestWithProfile }) {
 export function TierRequestsPanel() {
   const [statusFilter, setStatusFilter] = useState<TierRequestStatus | 'all'>('pending');
   const { requests, isLoading, error, refetch, isPending } = useAdminTierRequests(statusFilter);
+  const evidenceFor = useRequestEvidence(requests);
 
   if (error) {
     return (
@@ -274,7 +329,7 @@ export function TierRequestsPanel() {
       ) : (
         <div className="space-y-2">
           {requests.map((req) => (
-            <RequestRow key={req.id} request={req} />
+            <RequestRow key={req.id} request={req} evidence={evidenceFor?.(req.user_id)} />
           ))}
         </div>
       )}
