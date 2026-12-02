@@ -33,8 +33,10 @@ export function useAdminNeedsYou(enabled = true) {
 export function CountBadge({ count }: { count: number }) {
   if (count <= 0) return null;
   return (
-    <span className="ml-1 rounded-full bg-amber-500 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-white tabular-nums">
+    // amber-700 keeps white 10px text above 4.5:1.
+    <span className="ml-1 rounded-full bg-amber-700 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-white tabular-nums">
       {count}
+      <span className="sr-only"> pending</span>
     </span>
   );
 }
