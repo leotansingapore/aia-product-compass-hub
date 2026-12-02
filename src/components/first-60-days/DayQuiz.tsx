@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 import type { QuizQuestion } from "@/features/first-60-days/types";
 import { useFirst60DaysProgress, type DayProgress } from "@/hooks/first-60-days/useFirst60DaysProgress";
 import { useSessionStorage } from "@/hooks/useLocalStorage";
+import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useScrollStepIntoView } from "@/hooks/useScrollStepIntoView";
 
 /**
@@ -64,6 +65,23 @@ type Props = {
 
 type Verdict = "pending" | "correct" | "incorrect";
 
+type SavedQuiz = { total: number; idx: number; correct: number };
+
+/** Session storage can hold anything, so only a place that fits this quiz is resumed. */
+function resumableQuiz(saved: unknown, total: number): SavedQuiz | null {
+  const s = saved as Partial<SavedQuiz> | null;
+  if (!s || typeof s.idx !== "number" || typeof s.correct !== "number") return null;
+  const fits =
+    s.total === total &&
+    Number.isInteger(s.idx) &&
+    Number.isInteger(s.correct) &&
+    s.idx >= 0 &&
+    s.idx < total &&
+    s.correct >= 0 &&
+    s.correct <= s.idx;
+  return fits ? { total, idx: s.idx, correct: s.correct } : null;
+}
+
 export function DayQuiz({ dayNumber, questions, progress: externalProgress, basePath = "/learning-track/first-60-days", hasReflection = false, isFinalDay = false }: Props) {
   const defaultProgress = useFirst60DaysProgress();
   const { recordQuiz, isQuizPassed, getDay } = externalProgress ?? defaultProgress;
@@ -71,12 +89,14 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
   const previousAttempt = getDay(dayNumber);
 
   const total = questions.length;
+  const { user } = useSimplifiedAuth();
   // A half-done quiz picks up at the next unanswered question after the learner leaves the tab or page.
-  const [saved, setSaved] = useSessionStorage<{ idx: number; correct: number } | null>(
-    `day-quiz:${basePath}:${dayNumber}`,
+  // Keyed per user, so someone else signing in on this tab starts from Question 1.
+  const [saved, setSaved] = useSessionStorage<SavedQuiz | null>(
+    `day-quiz:${user?.id ?? "signed-out"}:${basePath}:${dayNumber}`,
     null,
   );
-  const resume = saved && saved.idx < total ? saved : null;
+  const resume = resumableQuiz(saved, total);
   const [currentIdx, setCurrentIdx] = useState(resume?.idx ?? 0);
   const [selectedKeys, setSelectedKeys] = useState<string[]>([]);
   const [verdict, setVerdict] = useState<Verdict>("pending");
@@ -192,7 +212,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
       setSaved(null);
       return;
     }
-    setSaved({ idx: currentIdx + 1, correct: correctCount });
+    setSaved({ total, idx: currentIdx + 1, correct: correctCount });
     setCurrentIdx((i) => i + 1);
     setSelectedKeys([]);
     setVerdict("pending");
