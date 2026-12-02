@@ -16,6 +16,7 @@ import { GlobalSearchTrigger } from "@/components/GlobalSearch";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { useAdmin } from "@/hooks/useAdmin";
 import { FEATURES } from "@/lib/tiers";
@@ -83,6 +84,7 @@ export const TopNav = memo(function TopNav({
   onProfileClick?: () => void;
 }) {
   const { user } = useSimplifiedAuth();
+  const { initial } = useMyName();
   const { canAny, isAdminBypass } = useFeatureAccess();
   const { isAdmin: isAdminUser } = useAdmin();
   const location = useLocation();
@@ -158,7 +160,7 @@ export const TopNav = memo(function TopNav({
         >
           <Avatar className="h-8 w-8 pointer-events-none">
             <AvatarFallback className="bg-primary text-primary-foreground text-xs font-semibold">
-              {user?.email?.charAt(0).toUpperCase() || "U"}
+              {initial}
             </AvatarFallback>
           </Avatar>
         </button>

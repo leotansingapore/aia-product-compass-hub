@@ -1,5 +1,7 @@
 import { useState, useEffect, useMemo, lazy, Suspense } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { useMyProfile } from "@/hooks/useMyName";
+import { getDisplayName } from "@/utils/userUtils";
 import { useNavigate } from "react-router-dom";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
@@ -180,26 +182,10 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
   const [videosCompleted, setVideosCompleted] = useState(0);
   const [totalVideos, setTotalVideos] = useState(0);
 
-  // Cache profile across panel opens so the avatar/name appear instantly
-  // on every subsequent open instead of refetching from Supabase each time.
-  const { data: fetchedProfile } = useQuery<Profile | null>({
-    queryKey: ["profile-sheet-profile", user?.id],
-    enabled: !!user,
-    staleTime: 5 * 60 * 1000,
-    queryFn: async () => {
-      if (!user) return null;
-      const { data, error } = await supabase
-        .from('profiles')
-        .select('*')
-        .eq('user_id', user.id)
-        .single();
-      if (error && error.code !== 'PGRST116') return null;
-      return data ?? null;
-    },
-  });
-
-  const [profileOverride, setProfileOverride] = useState<Profile | null>(null);
-  const profile = profileOverride ?? fetchedProfile ?? null;
+  // Cached across panel opens and shared with the header avatar, so a name edit here shows there too.
+  const { data: fetchedProfile } = useMyProfile();
+  const queryClient = useQueryClient();
+  const profile: Profile | null = fetchedProfile ?? null;
 
   // Fetch stats only when panel opens (background, non-blocking)
   useEffect(() => {
@@ -263,7 +249,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
   };
 
   const handleProfileUpdate = (updatedProfile: Profile) => {
-    setProfileOverride(updatedProfile);
+    queryClient.setQueryData(["profile-sheet-profile", user?.id], updatedProfile);
     setEditing(false);
   };
 
@@ -277,16 +263,8 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
     navigate(path);
   };
 
-  const emailFallbackName = user?.email?.split('@')[0] || 'User';
-  const displayName = profile?.display_name ||
-    `${profile?.first_name || ''} ${profile?.last_name || ''}`.trim() ||
-    emailFallbackName;
-  const initials = (
-    profile?.display_name?.charAt(0) ||
-    profile?.first_name?.charAt(0) ||
-    user?.email?.charAt(0) ||
-    'U'
-  ).toUpperCase();
+  const displayName = getDisplayName({ email: user?.email ?? '', profile }) || 'User';
+  const initials = displayName.charAt(0).toUpperCase();
 
   const tierComplete = tierStats.total > 0 && tierStats.done === tierStats.total;
 

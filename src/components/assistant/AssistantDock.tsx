@@ -22,6 +22,7 @@ import { cn } from "@/lib/utils";
 import { streamAiChat, type AiChatMessage } from "@/lib/aiChatStream";
 import { useProducts, useProductBySlugOrId } from "@/hooks/useProducts";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 import { parseDoors, stripDoors } from "@/lib/feedbackDoors";
 import { DoorCards } from "@/components/feedback/DoorCards";
 
@@ -117,6 +118,7 @@ function productSlugFromPath(pathname: string): string {
 
 export function AssistantDock() {
   const { user } = useSimplifiedAuth();
+  const { name: myName } = useMyName();
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -297,8 +299,7 @@ export function AssistantDock() {
 
   // Signed-out visitors get the marketing page, not an assistant.
   if (!user) return null;
-  const userMeta = (user.user_metadata ?? {}) as { full_name?: string; name?: string };
-  const userName = userMeta.full_name ?? userMeta.name ?? user.email?.split("@")[0] ?? null;
+  const userName = myName || null;
 
   const onCmfas = location.pathname.startsWith("/cmfas");
 

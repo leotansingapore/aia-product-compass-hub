@@ -74,6 +74,7 @@ import {
 } from "@/components/ui/sidebar";
 import { usePermissions } from "@/hooks/usePermissions";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { featuresForNavSection } from "@/lib/nav-features";
 import { useLearningTrackOverallProgress } from "@/hooks/learning-track/useLearningTrackOverallProgress";
@@ -131,6 +132,7 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
   const { categories, refetch: refetchCategories } = useCategories();
   const { isMasterAdmin, isAdmin, hasRole } = usePermissions();
   const { user, signOut } = useSimplifiedAuth();
+  const { name, initial } = useMyName();
   const { isAdmin: isAdminUser } = useAdmin();
   const { isViewingAsUser } = useViewMode();
   const { canAny, isAdminBypass } = useFeatureAccess();
@@ -465,11 +467,11 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
                 >
                   <div className="h-8 w-8 rounded-full bg-primary flex items-center justify-center shrink-0 ring-2 ring-primary/20 group-hover:ring-primary/40 transition-all">
                     <span className="text-xs font-bold text-primary-foreground">
-                      {user?.email?.charAt(0).toUpperCase() || "U"}
+                      {initial}
                     </span>
                   </div>
                   <div className="min-w-0 flex-1">
-                    <p className="text-xs font-semibold truncate text-foreground">{user?.email || "Account"}</p>
+                    <p className="text-xs font-semibold truncate text-foreground">{name || "Account"}</p>
                     <p className="text-[10px] text-muted-foreground">
                       {isMasterAdmin() ? 'Master Admin' : isAdmin() ? 'Admin' : 'My Account'}
                     </p>
@@ -496,7 +498,7 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
                 aria-label="My Profile"
               >
                 <span className="text-xs font-bold text-primary-foreground">
-                  {user?.email?.charAt(0).toUpperCase() || "U"}
+                  {initial}
                 </span>
               </button>
               <ThemeToggle />

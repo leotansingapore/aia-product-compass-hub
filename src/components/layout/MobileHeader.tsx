@@ -5,6 +5,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { GlobalSearchTrigger } from "@/components/GlobalSearch";
 import { AvatarWithProgress } from "@/components/profile/AvatarWithProgress";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 
 interface MobileHeaderProps {
   title?: string;
@@ -28,6 +29,7 @@ export function MobileHeader({
     const auth = useSimplifiedAuth();
     user = auth.user;
   } catch {}
+  const { initial } = useMyName();
 
   const getPageTitle = () => {
     if (title) return title;
@@ -76,12 +78,6 @@ export function MobileHeader({
     }
   };
 
-  // Get user initials
-  const getInitials = () => {
-    if (!user?.email) return "U";
-    return user.email.charAt(0).toUpperCase();
-  };
-
   return (
     <header className="sticky top-0 z-40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b">
       <div className="flex h-14 items-center justify-between px-4">
@@ -110,7 +106,7 @@ export function MobileHeader({
               className="shrink-0 rounded-full ring-offset-background transition-all hover:ring-2 hover:ring-primary hover:ring-offset-2 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
               aria-label="My Profile"
             >
-              <AvatarWithProgress size={32} initials={getInitials()} />
+              <AvatarWithProgress size={32} initials={initial} />
             </button>
           )}
         </div>
