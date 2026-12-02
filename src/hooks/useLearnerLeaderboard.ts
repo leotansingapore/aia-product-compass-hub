@@ -101,9 +101,10 @@ export function useLearnerLeaderboard(
     enabled: isScoped,
     // Server-side RPC is cheap, but board only refreshes when activity lands.
     // Hold for 5 min so learning-track pages (which mount LeaderboardRankCard
-    // on every visit) don't re-query the RPC each navigation.
+    // on every visit) don't re-query the RPC each navigation. No
+    // refetchOnMount: false: a progress write invalidates this key, and the
+    // rank card must refetch when the learner comes back to the hub.
     staleTime: 5 * 60_000,
     gcTime: 15 * 60_000,
-    refetchOnMount: false,
   });
 }

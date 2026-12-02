@@ -261,6 +261,8 @@ export function useFirst14DaysProgress() {
     },
     onSettled: () => {
       qc.invalidateQueries({ queryKey: ["first-14-days-progress", userId] });
+      // Points and rank come from these rows: refresh the board after every write.
+      qc.invalidateQueries({ queryKey: ["learner-leaderboard"] });
       // Keep the localStorage snapshot in sync with the optimistic state so
       // the next cold load paints the right icons.
       if (userId) {
