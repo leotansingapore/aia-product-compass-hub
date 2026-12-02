@@ -177,7 +177,7 @@ export function MobileDrawer() {
                       )
                     }
                   >
-                    Admin Panel
+                    Admin Dashboard
                   </NavLink>
                 </div>
               </>

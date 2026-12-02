@@ -91,7 +91,7 @@ const APP_STRUCTURE_WITH_ICONS = {
     sections: APP_STRUCTURE["my-account"].sections
   },
   "admin-panel": {
-    name: "Admin Panel",
+    name: "Admin Dashboard",
     icon: Shield,
     path: "/admin",
     sections: APP_STRUCTURE["admin-panel"].sections

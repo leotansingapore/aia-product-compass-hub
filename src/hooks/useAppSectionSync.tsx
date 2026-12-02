@@ -55,7 +55,7 @@ export const APP_STRUCTURE = {
     ]
   },
   "admin-panel": {
-    name: "Admin Panel",
+    name: "Admin Dashboard",
     path: "/admin",
     sections: [
       { id: "user-management", name: "User Management", description: "Manage users and roles" },

@@ -107,7 +107,7 @@ const ADMIN_LINKS: QuickLink[] = [
   // "/" is the admin dashboard; for learners it only redirects to the Learning tab.
   { name: "Dashboard", href: "/", icon: Home, color: "text-primary", bg: "bg-primary/10" },
   {
-    name: "Admin Panel",
+    name: "Admin Dashboard",
     href: "/admin",
     icon: ShieldCheck,
     color: "text-red-500",
