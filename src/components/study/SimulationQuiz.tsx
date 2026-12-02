@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
 import { cn } from '@/lib/utils';
+import { useScrollStepIntoView } from '@/hooks/useScrollStepIntoView';
 import {
   Clock,
   Flag,
@@ -139,6 +140,8 @@ export function SimulationQuiz({
   const questionLabelId = useId();
   const [timeAnnouncement, setTimeAnnouncement] = useState('');
   const announcedThresholds = useRef<Set<number>>(new Set());
+  const cardRef = useRef<HTMLDivElement>(null);
+  useScrollStepIntoView(cardRef, phase === 'results' ? 'results' : currentIdx);
 
   const finish = useCallback(() => {
     setPhase((p) => (p === 'running' ? 'results' : p));
@@ -323,7 +326,7 @@ export function SimulationQuiz({
 
     return (
       <div className="space-y-5">
-        <Card className={cn('border-2', results.passed ? 'border-green-500/40' : 'border-amber-500/40')}>
+        <Card ref={cardRef} className={cn('border-2', results.passed ? 'border-green-500/40' : 'border-amber-500/40')}>
           <CardHeader className="text-center pb-2" role="status" aria-live="polite">
             <Trophy aria-hidden className={cn('h-10 w-10 mx-auto mb-2', results.passed ? 'text-green-500' : 'text-amber-500')} />
             <CardTitle className="text-3xl tabular-nums">{results.score}%</CardTitle>
@@ -509,7 +512,7 @@ export function SimulationQuiz({
       </div>
       <Progress value={(answeredCount / questions.length) * 100} className="h-1.5" />
 
-      <Card>
+      <Card ref={cardRef}>
         <CardHeader className="pb-2">
           <div className="flex items-center justify-between">
             <CardTitle className="text-sm flex items-center gap-2">
@@ -545,7 +548,7 @@ export function SimulationQuiz({
                   'w-full text-left rounded-lg border p-3 text-sm transition-all flex items-start gap-2 cursor-pointer',
                   selected === displayIdx
                     ? 'border-primary bg-primary/5 ring-1 ring-primary'
-                    : 'border-border bg-background hover:bg-accent/50',
+                    : 'border-border bg-background [@media(hover:hover)]:hover:bg-accent/50',
                 )}
               >
                 <span aria-hidden className="h-5 w-5 shrink-0 rounded-full border text-center text-[11px] leading-5 font-medium">

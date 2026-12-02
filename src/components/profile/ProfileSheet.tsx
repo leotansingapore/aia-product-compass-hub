@@ -330,7 +330,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-2 min-w-0">
                     <TierBadge tier={tier} />
-                    <span className="text-xs text-muted-foreground truncate">
+                    <span className="text-xs text-muted-foreground">
                       {tierMeta.description}
                     </span>
                   </div>

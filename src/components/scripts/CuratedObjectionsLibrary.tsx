@@ -396,53 +396,53 @@ export function CuratedObjectionsLibrary({
     });
   }, []);
 
-  const familyCounts = useMemo(() => {
-    const counts: Record<string, number> = { all: CURATED_OBJECTIONS.length };
-    CURATED_OBJECTIONS.forEach((o) => {
-      counts[o.family] = (counts[o.family] || 0) + 1;
-    });
-    return counts;
-  }, []);
-
-  const filtered = useMemo(() => {
-    const byFamily =
-      activeFamily === "all"
-        ? CURATED_OBJECTIONS
-        : CURATED_OBJECTIONS.filter((o) => o.family === activeFamily);
-
+  // Match on what the prospect actually SAID (title + trigger) first, then on
+  // the response wording. A consultant reaching for this mid-conversation
+  // types the objection they just heard — "not interested", "no money" —
+  // not a category name.
+  const queryMatches = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return byFamily;
-
-    // Match on what the prospect actually SAID (title + trigger) first, then on
-    // the response wording. A consultant reaching for this mid-conversation
-    // types the objection they just heard — "not interested", "no money" —
-    // not a category name.
-    return byFamily.filter((o) => {
-      const haystack = [
-        o.title,
-        o.trigger,
-        o.approach,
-        ...o.scripts.map((s) => `${s.label} ${s.content}`),
-      ]
-        .join(" ")
-        .toLowerCase();
-      return haystack.includes(q);
-    });
-  }, [activeFamily, query]);
-
-  // How many objections the query matches ignoring the family filter. A search
-  // that finds nothing *inside* the selected family but plenty outside it is
-  // the filter's fault, not the consultant's — say so instead of dead-ending.
-  const matchesAcrossAllFamilies = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q || activeFamily === "all") return filtered.length;
+    if (!q) return CURATED_OBJECTIONS;
     return CURATED_OBJECTIONS.filter((o) =>
       [o.title, o.trigger, o.approach, ...o.scripts.map((s) => `${s.label} ${s.content}`)]
         .join(" ")
         .toLowerCase()
         .includes(q),
-    ).length;
-  }, [query, activeFamily, filtered.length]);
+    );
+  }, [query]);
+
+  // Chip counts follow the search, so a chip says how many results it holds.
+  const familyCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: queryMatches.length };
+    queryMatches.forEach((o) => {
+      counts[o.family] = (counts[o.family] || 0) + 1;
+    });
+    return counts;
+  }, [queryMatches]);
+
+  const filtered = useMemo(
+    () => (activeFamily === "all" ? queryMatches : queryMatches.filter((o) => o.family === activeFamily)),
+    [activeFamily, queryMatches],
+  );
+
+  // How many objections the query matches ignoring the family filter. A search
+  // that finds nothing *inside* the selected family but plenty outside it is
+  // the filter's fault, not the consultant's — say so instead of dead-ending.
+  const matchesAcrossAllFamilies = queryMatches.length;
+
+  // A new search from far down the list left the page at the bottom, past the
+  // shorter results: bring the chips back up under the pinned search box.
+  const searchBarRef = useRef<HTMLDivElement>(null);
+  const chipsRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const bar = searchBarRef.current;
+    const chips = chipsRef.current;
+    // Empty query: Random drill clears it and scrolls to its own card.
+    if (!bar || !chips || !query.trim()) return;
+    const pinnedBottom = (parseFloat(getComputedStyle(bar).top) || 0) + bar.offsetHeight;
+    const chipsTop = chips.getBoundingClientRect().top;
+    if (chipsTop < pinnedBottom) window.scrollBy(0, chipsTop - pinnedBottom);
+  }, [query]);
 
   const masteredCount = mastered.size;
   const total = CURATED_OBJECTIONS.length;
@@ -549,7 +549,7 @@ export function CuratedObjectionsLibrary({
                 screens, so re-searching from the middle otherwise meant scrolling
                 back to the top. It unpins where the library ends, which is the
                 right boundary: below that is a different section. */}
-            <div className="sticky top-[57px] md:top-12 z-20 -mx-3 sm:-mx-6 px-3 sm:px-6 py-2 bg-card">
+            <div ref={searchBarRef} className="sticky top-[57px] md:top-12 z-20 -mx-3 sm:-mx-6 px-3 sm:px-6 py-2 bg-card">
               {/* Inner wrapper carries `relative` for the icon and clear button —
                   it can't share a class list with `sticky`. */}
               <div className="relative">
@@ -558,7 +558,7 @@ export function CuratedObjectionsLibrary({
                   type="search"
                   value={query}
                   onChange={(e) => onQueryChange(e.target.value)}
-                  placeholder='What did they say? e.g. "not interested", "no money", "let me think"'
+                  placeholder='What did they say? e.g. "no money"'
                   aria-label="Search objections by what the prospect said"
                   className="pl-10 pr-10 h-11"
                 />
@@ -575,7 +575,7 @@ export function CuratedObjectionsLibrary({
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-1.5 pb-1">
+            <div ref={chipsRef} className="flex flex-wrap gap-1.5 pb-1">
               <Button
                 variant={activeFamily === "all" ? "default" : "outline"}
                 size="sm"
@@ -586,7 +586,7 @@ export function CuratedObjectionsLibrary({
               </Button>
               {Object.entries(FAMILY_LABELS).map(([key, label]) => {
                 const count = familyCounts[key] || 0;
-                if (count === 0) return null;
+                if (count === 0 && activeFamily !== key) return null;
                 return (
                   <Button
                     key={key}
@@ -629,7 +629,7 @@ export function CuratedObjectionsLibrary({
                         ? // Don't tell them the search failed while the button
                           // directly above reports N word-for-word scripts.
                           `Nothing in this library — but there ${otherMatchCount === 1 ? "is 1 full script" : `are ${otherMatchCount} full scripts`} below.`
-                        : `Try the words the prospect used, or clear the search to see all ${familyCounts.all}.`}
+                        : `Try the words the prospect used, or clear the search to see all ${total}.`}
                   </p>
                   <Button
                     variant="outline"

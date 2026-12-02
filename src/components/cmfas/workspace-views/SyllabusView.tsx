@@ -146,13 +146,14 @@ export function SyllabusView() {
         </h1>
         <p className={cn('mt-2 max-w-xl text-sm', cmfasRoom.textMuted)}>
           Four CMFAS papers administered by Singapore College of Insurance under MAS oversight.
-          Closed-book, computer-screen examination. 70% pass (80% for RES5 Part II).
+          Closed-book, computer-screen examination. 70% pass (RES5: 75% for Part I, 80% for Part II).
         </p>
       </header>
 
       {/* CMFAS framing */}
       <section className={cn('rounded-2xl border p-5 sm:p-6', cmfasRoom.surface)}>
-        <div className="flex items-start gap-4">
+        {/* Icon above the text on phones: beside it, the prose ran in a narrow column. */}
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:gap-4">
           <div className={cn('flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2', cmfasRoom.brassBorder)}>
             <FileText className={cn('h-5 w-5', cmfasRoom.brassText)} />
           </div>
@@ -193,12 +194,12 @@ export function SyllabusView() {
                       cmfasRoom.brassBorder,
                     )}
                   >
-                    <span className={cn('font-serif text-lg font-bold', cmfasRoom.brassText)}>
+                    <span className={cn('font-serif font-bold', paper.code.length > 3 ? 'text-sm' : 'text-lg', cmfasRoom.brassText)}>
                       {paper.code}
                     </span>
                   </div>
                   <div className="min-w-0 flex-1">
-                    <h3 className={cn('truncate text-base font-semibold', cmfasRoom.text)}>{paper.name}</h3>
+                    <h3 className={cn('text-base font-semibold', cmfasRoom.text)}>{paper.name}</h3>
                     <div className={cn('mt-0.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px]', cmfasRoom.textFaint)}>
                       <span className="inline-flex items-center gap-1">
                         <BookOpen className="h-3 w-3" />

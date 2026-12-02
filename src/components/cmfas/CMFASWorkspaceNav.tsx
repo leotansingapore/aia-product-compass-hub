@@ -1,7 +1,8 @@
 import { useEffect, useRef } from 'react';
-import { BookOpen, Brain, CheckCircle2, Lightbulb, ListChecks, Lock, PlayCircle } from 'lucide-react';
+import { BookOpen, Brain, CheckCircle2, ChevronRight, Lightbulb, ListChecks, Lock, PlayCircle } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { useTabScrollHints } from '@/hooks/useTabScrollHints';
 import { cmfasRoom } from './cmfasTheme';
 
 /** URL-bound workspace modes. Each one is a tab and a path segment under
@@ -57,13 +58,14 @@ export interface CMFASWorkspaceTabsProps {
   groups: CMFASWorkspaceNavItems;
   activeMode: WorkspaceMode;
   onModeChange: (mode: WorkspaceMode) => void;
-  onLockedClick?: (mode: WorkspaceMode) => void;
 }
 
 /** Underline tabs that sit on the workspace header's bottom border. Scrolls
- *  sideways on narrow screens and keeps the active tab in view. */
-export function CMFASWorkspaceTabs({ groups, activeMode, onModeChange, onLockedClick }: CMFASWorkspaceTabsProps) {
+ *  sideways on narrow screens and keeps the active tab in view. A locked tab
+ *  still opens: its section explains the lock. */
+export function CMFASWorkspaceTabs({ groups, activeMode, onModeChange }: CMFASWorkspaceTabsProps) {
   const navRef = useRef<HTMLElement>(null);
+  const { canScrollRight, maskClass } = useTabScrollHints(navRef, groups);
 
   useEffect(() => {
     const nav = navRef.current;
@@ -76,52 +78,63 @@ export function CMFASWorkspaceTabs({ groups, activeMode, onModeChange, onLockedC
   }, [activeMode]);
 
   return (
-    <nav
-      ref={navRef}
-      aria-label="Exam prep sections"
-      className="relative -mb-px flex min-w-0 flex-1 gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-    >
-      {groups.items.map((item) => {
-        const Icon = item.locked ? Lock : item.icon;
-        const isActive = activeMode === item.id;
-        const complete = item.progress != null && item.progress.done >= item.progress.total;
-        return (
-          <button
-            key={item.id}
-            type="button"
-            onClick={() => (item.locked ? onLockedClick?.(item.id) : onModeChange(item.id))}
-            aria-current={isActive ? 'page' : undefined}
-            aria-disabled={item.locked || undefined}
-            title={item.locked ? 'Finish Get ready to unlock' : undefined}
-            className={cn(
-              'flex h-11 shrink-0 items-center gap-2 whitespace-nowrap border-b-2 px-3 text-sm transition-colors',
-              'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset',
-              isActive
-                ? 'border-primary font-semibold text-primary'
-                : item.locked
-                  ? cn('cursor-not-allowed border-transparent', cmfasRoom.dimmedText)
-                  : cn('border-transparent font-medium hover:border-border hover:text-foreground', cmfasRoom.textMuted),
-            )}
-          >
-            <Icon className="h-4 w-4 shrink-0" aria-hidden />
-            {item.label}
-            {item.progress &&
-              (complete ? (
-                <CheckCircle2 className={cn('h-4 w-4 shrink-0', cmfasRoom.positiveText)} aria-label="complete" />
-              ) : (
-                <span
-                  className={cn(
-                    'rounded-full px-1.5 py-0.5 text-[11px] font-semibold tabular-nums',
-                    cmfasRoom.brassBgSoft,
-                    cmfasRoom.brassText,
-                  )}
-                >
-                  {item.progress.done}/{item.progress.total}
-                </span>
-              ))}
-          </button>
-        );
-      })}
-    </nav>
+    <div className="relative -mb-px flex min-w-0 flex-1">
+      <nav
+        ref={navRef}
+        aria-label="Exam prep sections"
+        className={cn('flex min-w-0 flex-1 gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden', maskClass)}
+      >
+        {groups.items.map((item) => {
+          const Icon = item.locked ? Lock : item.icon;
+          const isActive = activeMode === item.id;
+          const complete = item.progress != null && item.progress.done >= item.progress.total;
+          return (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => onModeChange(item.id)}
+              aria-current={isActive ? 'page' : undefined}
+              aria-label={item.locked ? `${item.label}, locked` : undefined}
+              className={cn(
+                'flex h-11 shrink-0 items-center gap-2 whitespace-nowrap border-b-2 px-3 text-sm transition-colors',
+                'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset',
+                isActive
+                  ? 'border-primary font-semibold text-primary'
+                  : item.locked
+                    ? cn('border-transparent hover:border-border', cmfasRoom.dimmedText)
+                    : cn('border-transparent font-medium hover:border-border hover:text-foreground', cmfasRoom.textMuted),
+              )}
+            >
+              <Icon className="h-4 w-4 shrink-0" aria-hidden />
+              {item.label}
+              {item.progress &&
+                (complete ? (
+                  <CheckCircle2 className={cn('h-4 w-4 shrink-0', cmfasRoom.positiveText)} aria-label="complete" />
+                ) : (
+                  <span
+                    className={cn(
+                      'rounded-full px-1.5 py-0.5 text-[11px] font-semibold tabular-nums',
+                      cmfasRoom.brassBgSoft,
+                      cmfasRoom.brassText,
+                    )}
+                  >
+                    {item.progress.done}/{item.progress.total}
+                  </span>
+                ))}
+            </button>
+          );
+        })}
+      </nav>
+      {canScrollRight && (
+        <button
+          type="button"
+          aria-label="Scroll tabs right"
+          onClick={() => navRef.current?.scrollBy({ left: 200, behavior: 'smooth' })}
+          className={cn('absolute right-0 top-0 flex h-11 w-11 items-center justify-center hover:text-foreground', cmfasRoom.textMuted)}
+        >
+          <ChevronRight className="h-4 w-4" aria-hidden />
+        </button>
+      )}
+    </div>
   );
 }

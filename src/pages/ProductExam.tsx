@@ -9,7 +9,7 @@ import { PageLayout } from '@/components/layout/PageLayout';
 import { ProtectedPage } from '@/components/ProtectedPage';
 import { useQuestionBank } from '@/hooks/useQuestionBank';
 import { useQuestionProgress } from '@/hooks/useQuestionProgress';
-import { PRODUCT_LABELS, type QuizQuestion } from '@/types/questionBank';
+import { CATEGORY_LABELS, PRODUCT_LABELS, type QuestionCategory, type QuizQuestion } from '@/types/questionBank';
 import { useAuth } from '@/hooks/useAuth';
 import { toast } from 'sonner';
 import { supabase } from '@/integrations/supabase/client';
@@ -67,6 +67,11 @@ function ExamPracticeQuiz({
 import { ArrowLeft, Brain, Target, Shield, Loader2, Clock, Timer, GraduationCap, BookOpen } from 'lucide-react';
 
 const PASS_MARK = 70;
+const CATEGORY_ICONS: Record<string, typeof Brain> = {
+  'product-facts': Brain,
+  'sales-angles': Target,
+  'objection-handling': Shield,
+};
 
 export default function ProductExam() {
   const { productSlugOrId } = useParams();
@@ -138,9 +143,9 @@ export default function ProductExam() {
     );
   }
 
-  const factCount = questions.filter((q) => q.category === 'product-facts').length;
-  const salesCount = questions.filter((q) => q.category === 'sales-angles').length;
-  const objectionCount = questions.filter((q) => q.category === 'objection-handling').length;
+  // Every category in the bank, so the chips add up to the question count.
+  const categoryCounts: Record<string, number> = {};
+  for (const q of questions) categoryCounts[q.category] = (categoryCounts[q.category] ?? 0) + 1;
   const durationMin = Math.max(10, questions.length);
 
   // supabase-js resolves with `{ error }` rather than throwing, so the old
@@ -198,9 +203,15 @@ export default function ProductExam() {
               {backButton}
               <h1 className="text-2xl sm:text-3xl font-bold mb-4">{title} — Product Exam</h1>
               <div className="flex flex-wrap gap-2 mb-6">
-                <Badge variant="secondary" className="flex items-center gap-1"><Brain className="h-3 w-3" />{factCount} Product Facts</Badge>
-                <Badge variant="secondary" className="flex items-center gap-1"><Target className="h-3 w-3" />{salesCount} Sales Angles</Badge>
-                <Badge variant="secondary" className="flex items-center gap-1"><Shield className="h-3 w-3" />{objectionCount} Objection Handling</Badge>
+                {Object.entries(categoryCounts).map(([cat, count]) => {
+                  const Icon = CATEGORY_ICONS[cat];
+                  return (
+                    <Badge key={cat} variant="secondary" className="flex items-center gap-1">
+                      {Icon && <Icon className="h-3 w-3" />}
+                      {count} {CATEGORY_LABELS[cat as QuestionCategory] ?? cat.replace(/-/g, ' ')}
+                    </Badge>
+                  );
+                })}
               </div>
 
               <div className="grid sm:grid-cols-2 gap-4">

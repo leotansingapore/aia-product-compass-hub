@@ -477,7 +477,7 @@ function ObjectionScriptsSection({
       {query.trim() && (
         <div className="mb-4 flex items-center gap-2 rounded-lg border bg-muted/30 px-3 py-2">
           <Search className="h-3.5 w-3.5 text-muted-foreground shrink-0" />
-          <span className="text-xs text-muted-foreground flex-1 min-w-0 truncate">
+          <span className="text-xs text-muted-foreground flex-1 min-w-0 break-words">
             Filtered by “{query.trim()}” from the search at the top
           </span>
           <button
