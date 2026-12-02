@@ -375,7 +375,7 @@ export const POINT_ROWS: readonly PointRow[] = [
     icon: CalendarCheck,
     activity: "First 60 Days, day completed",
     points: "5 pt",
-    note: "pass the day's quiz, or submit its reflection",
+    note: "pass the day's quiz",
     feature: FEATURES.PRE_RNF_TRACK,
   },
   {
