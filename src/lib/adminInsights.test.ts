@@ -1,0 +1,52 @@
+import { describe, expect, it } from "vitest";
+import { atRiskReason, currentTrack, isStaffOrTestAccount, lastActiveLabel, quizAverage } from "./adminInsights";
+
+const NOW = Date.parse("2026-12-02T12:00:00Z");
+const daysAgo = (n: number) => new Date(NOW - n * 86_400_000).toISOString();
+
+describe("isStaffOrTestAccount", () => {
+  it("flags staff and demo or QA emails, not real learners", () => {
+    expect(isStaffOrTestAccount("someone@gmail.com", true)).toBe(true);
+    expect(isStaffOrTestAccount("user@demo.com", false)).toBe(true);
+    expect(isStaffOrTestAccount("qa-hub-new-3@example.com", false)).toBe(true);
+    expect(isStaffOrTestAccount("QA-HUB-x@gmail.com", false)).toBe(true);
+    expect(isStaffOrTestAccount("prenrf-r3@example.com", false)).toBe(true);
+    expect(isStaffOrTestAccount("jane@demo.com.sg", false)).toBe(false);
+    expect(isStaffOrTestAccount("jane@gmail.com", false)).toBe(false);
+    expect(isStaffOrTestAccount(null, false)).toBe(false);
+  });
+});
+
+describe("atRiskReason", () => {
+  it("names the inactivity when the learner has gone quiet", () => {
+    expect(atRiskReason(daysAgo(19), 80, 14, NOW)).toBe("No study for 19 days");
+    expect(atRiskReason(null, 0, 14, NOW)).toBe("No study yet");
+  });
+  it("names the mastery when the learner is active but below half", () => {
+    expect(atRiskReason(daysAgo(1), 22.4, 14, NOW)).toBe("22% mastered");
+  });
+});
+
+describe("currentTrack", () => {
+  it("maps each tier to the day track it unlocks", () => {
+    expect(currentTrack("explorer").field).toBe("f14Done");
+    expect(currentTrack("papers_taker").field).toBe("f60Done");
+    expect(currentTrack("post_rnf").field).toBe("n60Done");
+  });
+});
+
+describe("quizAverage", () => {
+  it("averages percentages and skips empty quizzes", () => {
+    expect(quizAverage([{ score: 8, total_questions: 10 }, { score: 3, total_questions: 5 }, { score: 0, total_questions: 0 }])).toBe(70);
+    expect(quizAverage([])).toBeNull();
+  });
+});
+
+describe("lastActiveLabel", () => {
+  it("reads in days", () => {
+    expect(lastActiveLabel(daysAgo(0), NOW)).toBe("today");
+    expect(lastActiveLabel(daysAgo(1), NOW)).toBe("yesterday");
+    expect(lastActiveLabel(daysAgo(9), NOW)).toBe("9 days ago");
+    expect(lastActiveLabel(null, NOW)).toBe("never");
+  });
+});

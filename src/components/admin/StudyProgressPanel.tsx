@@ -2,6 +2,7 @@ import { useState, useMemo } from 'react';
 import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { InfoTip } from '@/components/InfoTip';
+import { atRiskReason, daysSince } from '@/lib/adminInsights';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
@@ -48,10 +49,8 @@ type UserStatus = 'active' | 'at-risk' | 'not-started';
 
 function getUserStatus(stat: UserStudyStat): UserStatus {
   if (!stat.has_studied) return 'not-started';
-  const daysSince = stat.last_studied
-    ? (Date.now() - new Date(stat.last_studied).getTime()) / (1000 * 60 * 60 * 24)
-    : Infinity;
-  if (daysSince > AT_RISK_INACTIVITY_DAYS || stat.mastery_pct < 50) return 'at-risk';
+  // Same whole-day count as atRiskReason, so the reason shown always matches the flag.
+  if (daysSince(stat.last_studied) > AT_RISK_INACTIVITY_DAYS || stat.mastery_pct < 50) return 'at-risk';
   return 'active';
 }
 
@@ -79,7 +78,7 @@ function StatusDot({ status }: { status: UserStatus }) {
   return <div className={cn('h-2 w-2 rounded-full shrink-0', colors[status])} />;
 }
 
-function StatusBadge({ status }: { status: UserStatus }) {
+function StatusBadge({ status, reason }: { status: UserStatus; reason?: string }) {
   if (status === 'active') {
     return (
       <Badge variant="outline" className="border-emerald-300 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-400 dark:border-emerald-800 gap-1 whitespace-nowrap">
@@ -90,10 +89,13 @@ function StatusBadge({ status }: { status: UserStatus }) {
   }
   if (status === 'at-risk') {
     return (
+      <div className="flex flex-col items-start gap-0.5">
       <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-400 dark:border-amber-800 gap-1 whitespace-nowrap">
         <AlertTriangle className="h-3 w-3" />
         At Risk
       </Badge>
+      {reason && <span className="text-[11px] text-muted-foreground whitespace-nowrap">{reason}</span>}
+      </div>
     );
   }
   return (
@@ -229,7 +231,7 @@ function UserRow({ stat }: { stat: UserStudyStat }) {
               {formatRelativeTime(stat.last_studied)}
             </TableCell>
             <TableCell>
-              <StatusBadge status={status} />
+              <StatusBadge status={status} reason={status === 'at-risk' ? atRiskReason(stat.last_studied, stat.mastery_pct, AT_RISK_INACTIVITY_DAYS) : undefined} />
             </TableCell>
           </TableRow>
         </CollapsibleTrigger>
@@ -271,7 +273,7 @@ function UserMobileCard({ stat }: { stat: UserStudyStat }) {
                   <div className="text-xs text-muted-foreground truncate">{stat.email}</div>
                 )}
               </div>
-              <StatusBadge status={status} />
+              <StatusBadge status={status} reason={status === 'at-risk' ? atRiskReason(stat.last_studied, stat.mastery_pct, AT_RISK_INACTIVITY_DAYS) : undefined} />
             </div>
 
             {stat.has_studied ? (
