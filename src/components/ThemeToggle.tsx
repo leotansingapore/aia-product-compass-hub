@@ -8,7 +8,9 @@ export function ThemeToggle({ showLabel = false }: { showLabel?: boolean }) {
   const toggleTheme = () => {
     const newIsDark = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", newIsDark);
-    localStorage.setItem("theme", newIsDark ? "dark" : "light");
+    // Picking the phone's own theme means "follow the phone" again, so nothing is stored.
+    if (newIsDark === !!window.matchMedia?.("(prefers-color-scheme: dark)").matches) localStorage.removeItem("theme");
+    else localStorage.setItem("theme", newIsDark ? "dark" : "light");
     // Let the theme script in index.html re-apply, so the status bar colour follows the pick too.
     window.dispatchEvent(new StorageEvent("storage", { key: "theme" }));
   };
