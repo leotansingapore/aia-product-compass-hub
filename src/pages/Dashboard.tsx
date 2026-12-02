@@ -6,6 +6,7 @@ import { WhatsNewSection } from "@/components/dashboard/WhatsNewSection";
 import { ProductCategories } from "@/components/dashboard/ProductCategories";
 import { ContinueWhereYouLeftOff } from "@/components/dashboard/ContinueWhereYouLeftOff";
 import { AdminFeedbackAlert } from "@/components/dashboard/AdminFeedbackAlert";
+import { AdminHomeSection } from "@/components/admin/AdminHomeSection";
 import { SearchFilters } from "@/components/dashboard/SearchFilters";
 import { SearchResults } from "@/components/dashboard/SearchResults";
 import { PageLayout } from "@/components/layout/PageLayout";
@@ -57,6 +58,8 @@ const Dashboard = memo(() => {
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-serif tracking-tight mb-6 break-words">
             Welcome back{greeting && `, ${greeting}`}
           </h1>
+
+          {!hasQuery && <AdminHomeSection />}
 
           {!hasQuery && <LearningTrackHeroCard />}
 

@@ -25,6 +25,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
 import { StaffAccountsSwitch, useStaffFilter } from "@/components/admin/StaffAccountsSwitch";
+import { ThisWeekCard } from "@/components/admin/ThisWeekCard";
 import {
   Select,
   SelectContent,
@@ -310,8 +311,15 @@ export default function TeamProgress() {
     }
     document.getElementById(`learner-${id}`)?.scrollIntoView({ block: "start" });
     linkedRef.current = null;
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs once for the linked learner, not on every row toggle
-  }, [loading, showAdmins]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs for a linked learner only; a plain row toggle leaves linkedRef empty
+  }, [loading, showAdmins, expanded]);
+  // The This week card opens a learner here: clear filters that could hide their row, open it and scroll to it.
+  const openLearner = (id: string) => {
+    setSearch("");
+    setTierFilter("all");
+    linkedRef.current = id;
+    setExpanded(id);
+  };
   const retry = () => {
     if (teamQuery.error) void teamQuery.refetch();
     if (catalogQuery.error) void catalogQuery.refetch();
@@ -379,6 +387,8 @@ export default function TeamProgress() {
             />
             <StatCard icon={Gauge} label="Average completion" value={`${stats.avg}%`} />
           </div>
+
+          <ThisWeekCard onOpenLearner={openLearner} />
 
           <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
             <Input

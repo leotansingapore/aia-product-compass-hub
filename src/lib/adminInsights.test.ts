@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { atRiskReason, currentTrack, isStaffOrTestAccount, lastActiveLabel, quizAverage } from "./adminInsights";
+import {
+  atRiskReason,
+  currentTrack,
+  isStaffOrTestAccount,
+  lastActiveLabel,
+  quizAverage,
+  summarizeWeek,
+} from "./adminInsights";
 
 const NOW = Date.parse("2026-12-02T12:00:00Z");
 const daysAgo = (n: number) => new Date(NOW - n * 86_400_000).toISOString();
@@ -48,5 +55,30 @@ describe("lastActiveLabel", () => {
     expect(lastActiveLabel(daysAgo(1), NOW)).toBe("yesterday");
     expect(lastActiveLabel(daysAgo(9), NOW)).toBe("9 days ago");
     expect(lastActiveLabel(null, NOW)).toBe("never");
+  });
+});
+
+describe("summarizeWeek", () => {
+  it("counts active learners, days done by them, and lists quiet ones most recently quiet first", () => {
+    const now = Date.parse("2026-12-02T12:00:00Z");
+    const ago = (d: number) => new Date(now - d * 86_400_000).toISOString();
+    const week = summarizeWeek(
+      [
+        { userId: "a", name: "Ann", lastActive: ago(1) },
+        { userId: "b", name: "Ben", lastActive: ago(20) },
+        { userId: "c", name: "Cal", lastActive: ago(8) },
+        { userId: "d", name: "Dee", lastActive: null },
+        { userId: "e", name: "Eve", lastActive: ago(7.5) },
+      ],
+      [{ user_id: "a" }, { user_id: "a" }, { user_id: "e" }, { user_id: "staff" }],
+      now,
+    );
+    expect(week.active).toBe(2);
+    expect(week.total).toBe(5);
+    expect(week.daysDone).toBe(3);
+    expect(week.quiet.map((q) => [q.name, q.days])).toEqual([
+      ["Cal", 8],
+      ["Ben", 20],
+    ]);
   });
 });
