@@ -146,7 +146,7 @@ export function SyllabusView() {
         </h1>
         <p className={cn('mt-2 max-w-xl text-sm', cmfasRoom.textMuted)}>
           Four CMFAS papers administered by Singapore College of Insurance under MAS oversight.
-          Closed-book, computer-screen examination. 70% pass (80% for RES5 Part II).
+          Closed-book, computer-screen examination. 70% pass (RES5: 75% for Part I, 80% for Part II).
         </p>
       </header>
 
