@@ -40,6 +40,8 @@ describe("Get ready progress line", () => {
     expect(steps).toHaveLength(5);
     expect(steps[0]).toHaveTextContent(/Read the welcome briefing.*done/);
     expect(steps[2]).toHaveAttribute("aria-current", "step");
+    // The number shows once, in the label.
+    expect(steps[2].textContent).toMatch(/^3\. Unlock the question bank/);
     expect(steps[3]).toBeDisabled();
     expect(steps[4]).toBeDisabled();
 
