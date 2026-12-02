@@ -266,13 +266,14 @@ export default function First14DaysDay() {
         <div className="relative grid gap-5 p-5 sm:gap-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-center md:gap-10">
           {/* Day numeral + progress ring */}
           <div className="flex items-center gap-4 sm:gap-5">
-            <div className="relative">
+            {/* DAY sits above the numeral, never over it (same as First 60 Days). */}
+            <div className="relative sm:pt-4">
+              <span className="mb-1 inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/10 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary sm:absolute sm:left-0 sm:top-0 sm:mb-0 sm:px-2 sm:tracking-[0.2em]">
+                <Sparkles className="h-2.5 w-2.5" /> Day
+              </span>
               <div className="font-sans text-[clamp(3.75rem,14vw,7rem)] font-bold leading-[0.9] tracking-tight tabular-nums text-primary">
                 {String(day.dayNumber).padStart(2, "0")}
               </div>
-              <span className="absolute -top-1.5 left-0 inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/10 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary sm:-top-2 sm:px-2 sm:tracking-[0.2em]">
-                <Sparkles className="h-2.5 w-2.5" /> Day
-              </span>
             </div>
             <div className="flex flex-col items-center gap-1 sm:gap-1.5">
               <div
