@@ -7,7 +7,6 @@ import {
   ChevronRight,
   ExternalLink,
   Loader2,
-  Lock,
   Upload,
   X,
 } from 'lucide-react';
@@ -21,12 +20,11 @@ import { useSlideSubmissions } from '@/hooks/useSlideSubmissions';
 import { useScrollStepIntoView } from '@/hooks/useScrollStepIntoView';
 import { cmfasRoom } from '../cmfasTheme';
 import type { WorkspaceMode } from '../CMFASWorkspaceNav';
-import { GET_READY_STEPS } from './getReadyData';
+import { GET_READY_STEPS, getReadyProgressLabel } from './getReadyData';
 import {
   GET_READY_SLIDES,
   getSlideById,
   getSlideIndexBySlug,
-  getSlidesForSection,
   slideIdToSlug,
   type GetReadyLinkResource,
   type SlideEntry,
@@ -357,8 +355,8 @@ function StudyDeskSkeleton({
 }) {
   return (
     <div className={cn('flex w-full min-h-0 flex-col gap-3', 'lg:min-h-0 lg:flex-1')}>
-      {/* Top header row — real title + skeleton section tabs */}
-      <div className="flex w-full min-w-0 flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
+      {/* Top header row — real title + skeleton progress line */}
+      <div className="flex w-full min-w-0 flex-wrap items-end justify-between gap-x-4 gap-y-1">
         <div className="min-w-0 shrink">
           <p className={cn('text-[10px] font-semibold uppercase tracking-[0.2em]', cmfasRoom.brassText)}>
             {roomEyebrow}
@@ -367,14 +365,7 @@ function StudyDeskSkeleton({
             {roomTitle}
           </p>
         </div>
-        <div className="flex min-h-[36px] min-w-0 flex-1 flex-wrap items-center gap-2 sm:justify-end">
-          {GET_READY_STEPS.map((_, i) => (
-            <div key={i} className="flex items-center gap-2">
-              {i > 0 && <span className="text-primary/25" aria-hidden>·</span>}
-              <Skeleton className="h-9 w-9 rounded-full" />
-            </div>
-          ))}
-        </div>
+        <Skeleton className="h-4 w-40" />
       </div>
 
       {/* Slide card */}
@@ -489,7 +480,6 @@ export function StudyDeskStepFlow({
     () => GET_READY_STEPS.find((s) => s.id === slide.sectionId),
     [slide.sectionId],
   );
-  const sectionSlides = useMemo(() => getSlidesForSection(slide.sectionId), [slide.sectionId]);
   const linkResources = slide.linkResources ?? [];
   const submission = submissions.get(slide.slideId);
   const done = isSlideDone(slide.slideId);
@@ -617,117 +607,23 @@ export function StudyDeskStepFlow({
 
   return (
     <div className={cn('flex w-full min-h-0 flex-col gap-3', 'lg:min-h-0 lg:flex-1')}>
-      {/* Top nav — section tabs + sub-slide dots */}
-      <div className="flex w-full min-w-0 flex-col gap-3">
-        <div className="flex w-full min-w-0 flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
-          <div className="min-w-0 shrink">
-            <p className={cn('text-[10px] font-semibold uppercase tracking-[0.2em]', cmfasRoom.brassText)}>
-              {roomEyebrow}
-            </p>
-            <p className={cn('mt-0.5 font-serif text-base font-bold leading-tight sm:text-lg', cmfasRoom.text)}>
-              {roomTitle}
-            </p>
-          </div>
-          <ol
-            className="flex min-h-[32px] min-w-0 flex-1 flex-nowrap items-center justify-start sm:justify-end gap-1 sm:gap-2"
-            aria-label="Study-desk sections"
-          >
-            {GET_READY_STEPS.map((sectionStep, sectionIdx) => {
-              const complete = isItemCompleted(sectionStep.id);
-              const current = sectionStep.id === slide.sectionId;
-              const firstSlideOfSection = GET_READY_SLIDES.findIndex(
-                (s) => s.sectionId === sectionStep.id,
-              );
-              const firstIncompleteSlideOfSection = GET_READY_SLIDES.findIndex(
-                (s) => s.sectionId === sectionStep.id && !isSlideDone(s.slideId),
-              );
-              const targetIdx =
-                firstIncompleteSlideOfSection === -1
-                  ? firstSlideOfSection
-                  : firstIncompleteSlideOfSection;
-              const reachable = canAccessSlideIndex(targetIdx, slideIndex, isSlideDone);
-              return (
-                <li key={sectionStep.id} className="flex shrink-0 items-center gap-1 sm:gap-2">
-                  {sectionIdx > 0 && (
-                    <span className="hidden text-primary/25 sm:inline" aria-hidden>·</span>
-                  )}
-                  <button
-                    type="button"
-                    onClick={() => reachable && goToIndex(targetIdx)}
-                    className={cn(
-                      'flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-bold tabular-nums transition-colors sm:h-9 sm:w-9 sm:text-sm',
-                      current && 'ring-2 ring-primary ring-offset-2 ring-offset-background',
-                      complete && cmfasRoom.positiveText,
-                      !complete &&
-                        !current &&
-                        reachable &&
-                        cn('border border-primary/30', cmfasRoom.textMuted, 'hover:bg-primary/10'),
-                      !reachable && 'cursor-not-allowed border border-dashed border-muted-foreground/25 text-muted-foreground/50',
-                    )}
-                    title={!reachable ? 'Complete the earlier sections first' : sectionStep.title}
-                  >
-                    {!reachable ? (
-                      <Lock className="h-3 w-3 sm:h-3.5 sm:w-3.5" aria-hidden />
-                    ) : complete ? (
-                      <CheckCircle2 className="h-3.5 w-3.5 sm:h-5 sm:w-5" aria-hidden />
-                    ) : (
-                      <span>{sectionIdx + 1}</span>
-                    )}
-                    <span className="sr-only">
-                      {sectionIdx + 1}. {sectionStep.title} {complete ? 'completed' : ''}{' '}
-                      {current ? 'current' : ''}
-                    </span>
-                  </button>
-                </li>
-              );
-            })}
-          </ol>
+      {/* Room title + one progress line. The line replaces the step circles, slide dots and
+          step pill (three progress displays for one flow); Back and Next move between slides. */}
+      <div className="flex w-full min-w-0 flex-wrap items-end justify-between gap-x-4 gap-y-1">
+        <div className="min-w-0 shrink">
+          <p className={cn('text-[10px] font-semibold uppercase tracking-[0.2em]', cmfasRoom.brassText)}>
+            {roomEyebrow}
+          </p>
+          <p className={cn('mt-0.5 font-serif text-base font-bold leading-tight sm:text-lg', cmfasRoom.text)}>
+            {roomTitle}
+          </p>
         </div>
-
-        {/* Sub-slide dots — shown only when the current section has >1 slide */}
-        {sectionSlides.length > 1 && (
-          <div className="flex min-h-[24px] flex-col items-start gap-2 rounded-md border border-primary/15 bg-background/30 px-3 py-1.5 sm:flex-row sm:items-center sm:gap-3">
-            <span className={cn('text-[10px] font-bold uppercase tracking-[0.2em] shrink-0', cmfasRoom.brassText)}>
-              <span className="hidden sm:inline">{slide.section} · </span>Slide {slide.indexWithinSection} of {slide.totalInSection}
-            </span>
-            <ol className="flex flex-wrap items-center gap-1.5" aria-label="Sub-slide progress">
-              {sectionSlides.map((sub) => {
-                const subIdx = GET_READY_SLIDES.findIndex((s) => s.slideId === sub.slideId);
-                const subDone = isSlideDone(sub.slideId);
-                const subCurrent = sub.slideId === slide.slideId;
-                const subReachable = canAccessSlideIndex(subIdx, slideIndex, isSlideDone);
-                return (
-                  <li key={sub.slideId}>
-                    <button
-                      type="button"
-                      onClick={() => subReachable && goToIndex(subIdx)}
-                      aria-current={subCurrent ? 'step' : undefined}
-                      aria-label={`${sub.slideHeading} ${subDone ? '(done)' : subCurrent ? '(current)' : ''}`}
-                      className={cn(
-                        'flex h-5 items-center justify-center rounded-full transition-all',
-                        subCurrent ? 'w-6 px-0' : 'w-2.5',
-                        subDone && !subCurrent && 'bg-emerald-500',
-                        !subDone && !subCurrent && subReachable && 'bg-primary/35 hover:bg-primary/55',
-                        !subReachable && 'cursor-not-allowed bg-muted-foreground/15',
-                        subCurrent && 'bg-primary',
-                      )}
-                      title={sub.slideHeading}
-                      disabled={!subReachable}
-                    >
-                      {subDone && !subCurrent ? (
-                        <CheckCircle2 className="h-3.5 w-3.5 text-background" aria-hidden />
-                      ) : subCurrent ? (
-                        <span className="text-[10px] font-bold text-background">
-                          {sub.indexWithinSection}
-                        </span>
-                      ) : null}
-                    </button>
-                  </li>
-                );
-              })}
-            </ol>
-          </div>
-        )}
+        <p
+          className={cn('shrink-0 text-xs font-semibold tabular-nums sm:text-sm', cmfasRoom.brassText)}
+          data-testid="get-ready-progress"
+        >
+          {getReadyProgressLabel(slide)}
+        </p>
       </div>
 
       {/* Slide card */}
@@ -753,21 +649,9 @@ export function StudyDeskStepFlow({
             )}
           >
             <div className="shrink-0 border-b border-primary/15 px-5 py-4 sm:px-7 sm:py-5">
-              <div className="flex flex-wrap items-center gap-2">
-                <p className={cn('text-[10px] font-semibold uppercase tracking-[0.2em]', cmfasRoom.brassText)}>
-                  {slide.section}
-                </p>
-                {slide.eyebrow && (
-                  <span
-                    className={cn(
-                      'inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold tabular-nums',
-                      'border-primary/40 bg-primary/10 text-primary',
-                    )}
-                  >
-                    {slide.eyebrow}
-                  </span>
-                )}
-              </div>
+              <p className={cn('text-[10px] font-semibold uppercase tracking-[0.2em]', cmfasRoom.brassText)}>
+                {slide.section}
+              </p>
               <h2
                 className={cn(
                   'mt-2 font-serif text-xl font-bold leading-tight tracking-tight sm:text-2xl lg:text-3xl',
