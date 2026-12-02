@@ -28,7 +28,7 @@ vi.mock("@/integrations/supabase/client", () => {
   return { supabase: { from: builder } };
 });
 
-import { useAdminStudyProgress } from "@/hooks/useAdminStudyProgress";
+import { useAdminStudyProgress, pickTopPerformers } from "@/hooks/useAdminStudyProgress";
 
 describe("useAdminStudyProgress mastery", () => {
   it("counts only the products the learner has studied", async () => {
@@ -38,5 +38,18 @@ describe("useAdminStudyProgress mastery", () => {
     // 4 of the 10 questions in the one product studied, not 4 of all 100.
     expect(alice.total_questions).toBe(10);
     expect(alice.mastery_pct).toBe(40);
+  });
+});
+
+describe("pickTopPerformers", () => {
+  const s = (id: string, total_mastered: number, mastery_pct: number) => ({ id, total_mastered, mastery_pct });
+
+  it("keeps a learner with 1 of 300 mastered, whose rounded percent is 0", () => {
+    expect(pickTopPerformers([s("one", 1, 0), s("none", 0, 0)]).map((p) => p.id)).toEqual(["one"]);
+  });
+
+  it("ranks by questions mastered first, then by percent", () => {
+    const top = pickTopPerformers([s("tiny-full", 10, 100), s("big", 500, 83), s("mid-a", 50, 40), s("mid-b", 50, 90)]);
+    expect(top.map((p) => p.id)).toEqual(["big", "mid-b", "mid-a"]);
   });
 });

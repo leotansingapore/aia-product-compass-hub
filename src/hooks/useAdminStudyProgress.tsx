@@ -24,6 +24,17 @@ export interface UserStudyStat {
 }
 
 /**
+ * Top 3 by questions mastered, then by percent. Filters on the count because mastery_pct
+ * is rounded (1 of 300 reads 0%), and a full tiny bank should not outrank 500 mastered.
+ */
+export function pickTopPerformers<T extends Pick<UserStudyStat, 'total_mastered' | 'mastery_pct'>>(stats: T[]): T[] {
+  return stats
+    .filter((s) => s.total_mastered > 0)
+    .sort((a, b) => b.total_mastered - a.total_mastered || b.mastery_pct - a.mastery_pct)
+    .slice(0, 3);
+}
+
+/**
  * Fetches per-user study bank progress across all products.
  * Includes users who have studied but never taken an exam.
  */

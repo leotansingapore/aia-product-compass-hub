@@ -34,7 +34,7 @@ import {
   Clock,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { useAdminStudyProgress, type UserStudyStat, type StudyProductBreakdown } from '@/hooks/useAdminStudyProgress';
+import { useAdminStudyProgress, pickTopPerformers, type UserStudyStat, type StudyProductBreakdown } from '@/hooks/useAdminStudyProgress';
 import { LoadingState } from '@/components/ui/LoadingState';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { PRODUCT_LABELS } from '@/types/questionBank';
@@ -361,12 +361,7 @@ export function StudyProgressPanel() {
   }, [statsWithStatus]);
 
   // Top performers leaderboard
-  const topPerformers = useMemo(() => {
-    return statsWithStatus
-      .filter((s) => s.mastery_pct > 0)
-      .sort((a, b) => b.mastery_pct - a.mastery_pct)
-      .slice(0, 3);
-  }, [statsWithStatus]);
+  const topPerformers = useMemo(() => pickTopPerformers(statsWithStatus), [statsWithStatus]);
 
   // Filtered & sorted user list
   const filtered = useMemo(() => {
@@ -536,6 +531,7 @@ export function StudyProgressPanel() {
                         <span className="shrink-0 w-5 text-center">{medals[idx]}</span>
                         <div className="flex-1 min-w-0">
                           <div className="font-medium truncate">{name}</div>
+                          <div className="text-[11px] text-muted-foreground">{stat.total_mastered} questions mastered</div>
                           <MasteryBar pct={stat.mastery_pct} className="mt-1" />
                         </div>
                         <span className="font-semibold tabular-nums shrink-0 w-10 text-right">
