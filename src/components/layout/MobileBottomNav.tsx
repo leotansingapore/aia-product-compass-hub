@@ -82,13 +82,10 @@ interface QuickLink {
 }
 
 const QUICK_LINKS: QuickLink[] = [
-  // Dashboard first. Until this existed there was NO way back to "/" on a
-  // phone: the five primary tabs below all point at sections, the header has
-  // only Back / theme / profile, the page title isn't a link, and the
-  // breadcrumb that carries "Home" is hidden at mobile widths. Desktop has
-  // three routes home (sidebar logo, sidebar Home, top-nav Home), so this was
-  // a mobile-only dead end.
-  { name: "Dashboard", href: "/", icon: Home, color: "text-primary", bg: "bg-primary/10" },
+  // Library first: Cheat Sheets and Tools are open to every tier, and without
+  // this a learner who has no Library tab below could reach them only through
+  // Search. Hidden when the Library tab is already in the bottom bar.
+  { name: "Library", href: "/library", icon: BookOpen, color: "text-primary", bg: "bg-primary/10" },
   // Daily-use learning surfaces — direct deep-links so mobile FCs reach the
   // current curriculum in 1 tap instead of bouncing through /learning-track →
   // /pre-rnf/assignments → card click. Desktop has these in the sidebar.
@@ -107,6 +104,8 @@ const QUICK_LINKS: QuickLink[] = [
 ];
 
 const ADMIN_LINKS: QuickLink[] = [
+  // "/" is the admin dashboard; for learners it only redirects to the Learning tab.
+  { name: "Dashboard", href: "/", icon: Home, color: "text-primary", bg: "bg-primary/10" },
   {
     name: "Admin Panel",
     href: "/admin",
@@ -143,12 +142,13 @@ export function MobileBottomNav() {
 
   const visibleQuickLinks = useMemo(() => {
     const filtered = QUICK_LINKS.filter((item) => {
+      if (item.href === "/library" && visiblePrimary.some((p) => p.href === "/library")) return false;
       if (!item.features) return true;
       if (isAdminBypass) return true;
       return canAny(item.features as any);
     });
     return showAdmin ? [...filtered, ...ADMIN_LINKS] : filtered;
-  }, [canAny, isAdminBypass, showAdmin]);
+  }, [canAny, isAdminBypass, showAdmin, visiblePrimary]);
 
   return (
     <>
