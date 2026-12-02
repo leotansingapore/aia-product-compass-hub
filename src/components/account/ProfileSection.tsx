@@ -46,6 +46,19 @@ export function ProfileSection() {
     if (isError) toast({ title: "Error", description: "Failed to load profile data", variant: "destructive" });
   }, [isError]);
 
+  // A user with no profiles row gets one here, as before, so a name saved on this page has a row to update.
+  useEffect(() => {
+    if (!user || loading || isError || data) return;
+    supabase
+      .from('profiles')
+      .insert([{ user_id: user.id, email: user.email, display_name: user.email?.split('@')[0] || 'User' }])
+      .select()
+      .single()
+      .then(({ data: created, error }) => {
+        if (!error && created) queryClient.setQueriesData({ queryKey: myProfileKey(user.id) }, created);
+      });
+  }, [user, loading, isError, data]);
+
   const fetchStats = async () => {
     if (!user) return;
     setStatsError(false);
