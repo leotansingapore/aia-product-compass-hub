@@ -306,12 +306,6 @@ function VideoModules({
   );
 }
 
-/**
- * Everything one consultant has (and hasn't) done, for the manager drill-down:
- * day-by-day chips per learning track grouped by week, both assignment
- * checklists, per-module Core Products video completion and the question-bank
- * aggregate. Built on get_learner_completed_items (admin-or-self RPC).
- */
 /** Product quiz results and written reflections, so the learner view covers days, quizzes, reflections and last active. */
 function useQuizzesAndReflections(userId: string) {
   return useQuery({
@@ -412,6 +406,12 @@ function QuizzesAndReflections({ userId }: { userId: string }) {
   );
 }
 
+/**
+ * Everything one consultant has (and hasn't) done, for the manager drill-down:
+ * day-by-day chips per learning track grouped by week, both assignment
+ * checklists, per-module Core Products video completion and the question-bank
+ * aggregate. Built on get_learner_completed_items (admin-or-self RPC).
+ */
 export function TeamMemberDetail({
   userId,
   qbCorrect,
