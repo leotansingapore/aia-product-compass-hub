@@ -56,13 +56,13 @@ const SCOPED_TIERS: readonly TierLevel[] = ["explorer", "papers_taker", "post_rn
 const QUICK_LINKS: readonly { label: string; to: string; icon: typeof Trophy }[] = [
   { label: "Leaderboard", to: "/leaderboard", icon: Trophy },
   { label: "Assignment Tracker", to: "/leaderboard/tracker", icon: ClipboardList },
-  { label: "Assignment Submissions", to: "/learning-track/admin/assignments", icon: FileCheck2 },
+  { label: "Assignments", to: "/learning-track/admin/assignments", icon: FileCheck2 },
   { label: "First 14 Days", to: "/learning-track/admin/first-14-days", icon: CalendarCheck },
   { label: "First 60 Days", to: "/learning-track/admin/first-60-days", icon: CalendarCheck },
   { label: "Question Banks", to: "/learning-track/admin/question-banks", icon: Brain },
   { label: "Roleplay", to: "/learning-track/admin/roleplay", icon: MessageCircle },
-  { label: "CMFAS Exams", to: "/cmfas-exams/manage", icon: GraduationCap },
-  { label: "Admin Panel", to: "/admin", icon: Shield },
+  { label: "CMFAS Exam Preparation", to: "/cmfas-exams/manage", icon: GraduationCap },
+  { label: "Admin Dashboard", to: "/admin", icon: Shield },
 ];
 
 type SortKey = "lastActive" | "overall" | "points" | "name";
