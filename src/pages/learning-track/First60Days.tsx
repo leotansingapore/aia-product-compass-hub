@@ -205,7 +205,7 @@ export default function First60Days() {
                           onMouseEnter={() => warmDay(d.dayNumber)}
                           onFocus={() => warmDay(d.dayNumber)}
                           onTouchStart={() => warmDay(d.dayNumber)}
-                          className={cn("hover:text-primary transition-colors line-clamp-1", !unlocked && "text-muted-foreground")}
+                          className={cn("hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
                         >
                           <span className="text-muted-foreground tabular-nums mr-2">
                             Day {d.dayNumber}

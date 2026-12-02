@@ -149,7 +149,7 @@ function Section({
               {done}/{total}
             </span>
           </div>
-          {subtitle && <p className="truncate text-xs text-muted-foreground">{subtitle}</p>}
+          {subtitle && <p className="text-xs text-muted-foreground">{subtitle}</p>}
           <Progress value={pct} className="mt-2 h-1.5" />
         </div>
         <ChevronDown
@@ -165,7 +165,7 @@ function Section({
             const labelSpan = (
               <span
                 className={cn(
-                  "min-w-0 flex-1 truncate text-sm",
+                  "min-w-0 flex-1 text-sm",
                   row.done
                     ? "text-muted-foreground line-through decoration-muted-foreground/40"
                     : "text-foreground",

@@ -93,7 +93,7 @@ export default function Next60Days() {
                         <Link
                           to={`/learning-track/next-60-days/day/${d.dayNumber}`}
                           {...prefetchHandlers(`/learning-track/next-60-days/day/${d.dayNumber}`)}
-                          className={cn("hover:text-primary transition-colors line-clamp-1", !unlocked && "text-muted-foreground")}
+                          className={cn("hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
                         >
                           <span className="text-muted-foreground tabular-nums mr-2">
                             Day {d.dayNumber}
