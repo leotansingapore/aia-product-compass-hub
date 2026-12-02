@@ -58,7 +58,7 @@ export const CURATED_OBJECTIONS: CuratedObjection[] = [
     title: "I already have policies",
     family: "have-policies",
     framework: "C",
-    trigger: "Prospect has cover already - basic, parent-bought, or 'comprehensive'.",
+    trigger: "Prospect has cover already - basic, parent-bought, employer / company group cover, or 'comprehensive'.",
     approach:
       "Use ARQ to surface which sub-flavour you're dealing with, then Boomerang the specific sub-flavour. Never tell them their existing policy is bad - reframe from policy to plan.",
     scripts: [
