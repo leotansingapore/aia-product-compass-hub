@@ -229,7 +229,8 @@ export default function First60DaysAdmin() {
               <th className="px-3 py-2">Duration (sec)</th>
               <th className="px-3 py-2">Published</th>
               {/* Save stays pinned on the right so it is reachable without scrolling sideways. */}
-              <th className="sticky right-0 bg-muted px-3 py-2 text-right">Save</th>
+              {/* Opaque so scrolled columns hide behind it; the inset shadow paints the same muted/50 as the rest of the header. */}
+              <th className="sticky right-0 border-l bg-background px-3 py-2 text-right shadow-[inset_0_0_0_9999px_hsl(var(--muted)/0.5)]">Save</th>
             </tr>
           </thead>
           <tbody className="divide-y">
@@ -297,7 +298,7 @@ export default function First60DaysAdmin() {
                       onCheckedChange={(c) => setDraft(day.dayNumber, { published: c })}
                     />
                   </td>
-                  <td className="sticky right-0 bg-background px-3 py-2 align-top text-right">
+                  <td className={`sticky right-0 border-l bg-background px-3 py-2 align-top text-right ${dirty ? "shadow-[inset_0_0_0_9999px_hsl(var(--primary)/0.05)]" : ""}`}>
                     <Button
                       size="sm"
                       aria-label={`Save day ${day.dayNumber}`}
