@@ -202,21 +202,27 @@ export async function getIndexBody(): Promise<string | undefined> {
 
 export const SECTION_META: Record<CheatSheetSection, { title: string; tagline: string }> = {
   "first-60-days": {
-    title: "First 60 Days",
+    title: "First 60 days",
     tagline: "Pre-licence onboarding - mindset, math, productivity, fundamentals.",
   },
   "next-60-days": {
-    title: "Next 60 Days",
+    title: "Next 60 days",
     tagline: "Post-licence first business - cold outreach, pitching, closing.",
   },
   "product-mastery": {
-    title: "Product Mastery",
+    title: "Product mastery",
     tagline: "One product per week - specs, openers, objections, cross-sell.",
   },
   "core-training": {
-    title: "Core Training",
+    title: "Core training",
     tagline: "Foundational modules used across every advisor engagement.",
   },
 };
 
 export const SECTION_ORDER: readonly CheatSheetSection[] = SECTIONS;
+
+/** A sheet's course name. Frontmatter may say `next-60-days` or the source docs' `your-next-60-days` for one course; both get its one label. */
+export function courseLabel(s: Pick<CheatSheetEntry, "course" | "section">): string {
+  const slug = (s.course ?? s.section).replace(/^your-/, "") as CheatSheetSection;
+  return (SECTION_META[slug] ?? SECTION_META[s.section]).title;
+}

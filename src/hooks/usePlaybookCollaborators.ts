@@ -2,6 +2,7 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { supabase } from '@/integrations/supabase/client';
 import { useSimplifiedAuth } from '@/hooks/useSimplifiedAuth';
 import { toast } from 'sonner';
+import { getDisplayName } from '@/utils/userUtils';
 
 export interface PlaybookCollaborator {
   id: string;
@@ -123,7 +124,7 @@ export function usePlaybookCollaborators(playbookId: string | null | undefined) 
       if (!playbookId || !user) throw new Error('Not authenticated');
       const profile = await supabase.from('profiles').select('display_name, first_name, last_name, email').eq('user_id', user.id).single();
       const p = profile.data;
-      const name = p?.display_name || `${p?.first_name || ''} ${p?.last_name || ''}`.trim() || user.email?.split('@')[0] || 'Unknown';
+      const name = getDisplayName({ email: user.email ?? '', profile: p }) || 'Unknown';
 
       if (myRequest?.status === 'rejected') {
         const { data: resent, error } = await supabase

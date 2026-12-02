@@ -3,6 +3,8 @@ import { Card, CardContent, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { useAuth } from "@/hooks/useAuth";
+import { useQueryClient } from "@tanstack/react-query";
+import { myProfileKey, useMyName, useMyProfile } from "@/hooks/useMyName";
 import { supabase } from "@/integrations/supabase/client";
 import { ProfileForm } from "./ProfileForm";
 import { Edit3, BookOpen, CheckCircle2, Video } from "lucide-react";
@@ -25,8 +27,11 @@ interface Profile {
 export function ProfileSection() {
   const { user } = useAuth();
   const { toast } = useToast();
-  const [profile, setProfile] = useState<Profile | null>(null);
-  const [loading, setLoading] = useState(true);
+  const queryClient = useQueryClient();
+  // Same cache as the profile sheet and the header name, so a save here shows everywhere at once.
+  const { data, isPending: loading, isError } = useMyProfile();
+  const profile: Profile | null = data ?? null;
+  const { name: displayName, initial: initials } = useMyName();
   const [editing, setEditing] = useState(false);
   const [quizCount, setQuizCount] = useState(0);
   const [videoCount, setVideoCount] = useState(0);
@@ -34,42 +39,25 @@ export function ProfileSection() {
   const [statsError, setStatsError] = useState(false);
 
   useEffect(() => {
-    if (user) {
-      fetchProfile();
-      fetchStats();
-    }
+    if (user) fetchStats();
   }, [user]);
 
-  const fetchProfile = async () => {
-    if (!user) return;
-    try {
-      const { data, error } = await supabase
-        .from('profiles')
-        .select('*')
-        .eq('user_id', user.id)
-        .single();
+  useEffect(() => {
+    if (isError) toast({ title: "Error", description: "Failed to load profile data", variant: "destructive" });
+  }, [isError]);
 
-      if (error && error.code !== 'PGRST116') {
-        toast({ title: "Error", description: "Failed to load profile data", variant: "destructive" });
-        return;
-      }
-
-      if (data) {
-        setProfile(data);
-      } else {
-        const { data: newProfile, error: createError } = await supabase
-          .from('profiles')
-          .insert([{ user_id: user.id, email: user.email, display_name: user.email?.split('@')[0] || 'User' }])
-          .select()
-          .single();
-        if (!createError) setProfile(newProfile);
-      }
-    } catch (error) {
-      console.error('Error in fetchProfile:', error);
-    } finally {
-      setLoading(false);
-    }
-  };
+  // A user with no profiles row gets one here, as before, so a name saved on this page has a row to update.
+  useEffect(() => {
+    if (!user || loading || isError || data) return;
+    supabase
+      .from('profiles')
+      .insert([{ user_id: user.id, email: user.email, display_name: user.email?.split('@')[0] || 'User' }])
+      .select()
+      .single()
+      .then(({ data: created, error }) => {
+        if (!error && created) queryClient.setQueriesData({ queryKey: myProfileKey(user.id) }, created);
+      });
+  }, [user, loading, isError, data]);
 
   const fetchStats = async () => {
     if (!user) return;
@@ -98,7 +86,7 @@ export function ProfileSection() {
   };
 
   const handleProfileUpdate = (updatedProfile: Profile) => {
-    setProfile(updatedProfile);
+    queryClient.setQueriesData({ queryKey: myProfileKey(user?.id) }, updatedProfile);
     setEditing(false);
   };
 
@@ -111,12 +99,6 @@ export function ProfileSection() {
   if (editing) {
     return <ProfileForm profile={profile} onSave={handleProfileUpdate} onCancel={() => setEditing(false)} />;
   }
-
-  const displayName = profile?.display_name ||
-    `${profile?.first_name || ''} ${profile?.last_name || ''}`.trim() || 'User';
-  const initials = profile?.display_name?.charAt(0)?.toUpperCase() ||
-    profile?.first_name?.charAt(0)?.toUpperCase() ||
-    user?.email?.charAt(0)?.toUpperCase() || 'U';
 
   return (
     <div className="space-y-4 max-w-4xl mx-auto">

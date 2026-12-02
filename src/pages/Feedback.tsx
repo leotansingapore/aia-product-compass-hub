@@ -5,12 +5,13 @@
 
 import { Helmet } from "react-helmet-async";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
+import { useMyName } from "@/hooks/useMyName";
 import { FeedbackBoard } from "@/components/feedback/FeedbackBoard";
 import { FEEDBACK_API, FEEDBACK_BOARD_KEY } from "@/components/feedback/config";
 
 export default function Feedback() {
   const { user } = useSimplifiedAuth();
-  const meta = (user?.user_metadata ?? {}) as { full_name?: string; name?: string };
+  const { name } = useMyName();
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
       <Helmet>
@@ -23,7 +24,7 @@ export default function Feedback() {
         appName="FINternship Academy"
         identity={
           user
-            ? { id: user.id, name: meta.full_name ?? meta.name ?? user.email?.split("@")[0] ?? null, email: user.email ?? null }
+            ? { id: user.id, name: name || null, email: user.email ?? null }
             : undefined
         }
         chrome={false}

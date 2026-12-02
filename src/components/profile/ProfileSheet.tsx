@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo, lazy, Suspense } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { useMyProfile } from "@/hooks/useMyName";
+import { myProfileKey, useMyProfile } from "@/hooks/useMyName";
 import { getDisplayName } from "@/utils/userUtils";
 import { useNavigate } from "react-router-dom";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
@@ -249,7 +249,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
   };
 
   const handleProfileUpdate = (updatedProfile: Profile) => {
-    queryClient.setQueryData(["profile-sheet-profile", user?.id], updatedProfile);
+    queryClient.setQueriesData({ queryKey: myProfileKey(user?.id) }, updatedProfile);
     setEditing(false);
   };
 

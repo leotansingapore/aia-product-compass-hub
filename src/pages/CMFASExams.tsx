@@ -255,7 +255,7 @@ export default function CMFASExams() {
         keywords="CMFAS exam, capital markets, financial advisory, certification, exam preparation"
         structuredData={structuredData}
         className={cn(
-          "flex min-h-dvh flex-col",
+          "flex md:min-h-dvh flex-col",
           "lg:h-[calc(100dvh-3.5rem)] lg:max-h-[calc(100dvh-3.5rem)] lg:min-h-0 lg:overflow-hidden",
           cmfasRoom.canvas,
           cmfasRoom.text,

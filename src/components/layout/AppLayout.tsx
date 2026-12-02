@@ -6,6 +6,7 @@ import { MobileHeader } from "./MobileHeader";
 import { Button } from "@/components/ui/button";
 import { LogIn } from "lucide-react";
 import { lazyWithRetry } from "@/utils/lazyWithRetry";
+import { cn } from "@/lib/utils";
 // The entire admin desktop layout (SidebarProvider, AppSidebar, ResizeHandle,
 // shadcn sidebar primitives) is code-split into its own chunk — learners never
 // download any of it. lazyWithRetry recovers from stale chunk errors after a
@@ -208,7 +209,14 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
     <div className="min-h-screen flex flex-col">
       <TopNav onProfileClick={() => setProfileOpen(true)} />
 
-      <main className="min-h-0 flex-1 page-transition">
+      {/* pb-24 clears the AI launcher (bottom-6 + 56px) so the last row scrolls out from under it. The product AI chat
+          and /cmfas at lg fill the viewport and scroll inside their own panels, so the room would only be a blank band. */}
+      <main
+        className={cn(
+          "min-h-0 flex-1 page-transition",
+          location.pathname.endsWith("/ai-assistant") ? "" : location.pathname.startsWith("/cmfas") ? "pb-24 lg:pb-0" : "pb-24",
+        )}
+      >
         {children}
       </main>
 

@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 import type { UnifiedUser } from "@/hooks/useUserManagement";
 import { SendEmailDialog } from "./SendEmailDialog";
-import { getRoleBadgeVariant } from "@/utils/userUtils";
+import { getDisplayName, getRoleBadgeVariant } from "@/utils/userUtils";
 import { TierBadge } from "@/components/tier/TierBadge";
 import { TierControl } from "@/components/admin/TierControl";
 
@@ -37,9 +37,7 @@ export function UserDirectoryRow({ user, isSelected, onSelect, onUpdate }: UserD
   const [showEmailDialog, setShowEmailDialog] = useState(false);
   
 
-  const displayName = user.profile?.display_name || 
-    `${user.profile?.first_name || ''} ${user.profile?.last_name || ''}`.trim() || 
-    user.email.split('@')[0];
+  const displayName = getDisplayName(user);
 
   const getStatusBadge = (status: UnifiedUser['status']) => {
     const variants = {

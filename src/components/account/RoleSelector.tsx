@@ -5,6 +5,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
 import { Save, X, Users } from "lucide-react";
+import { getDisplayName } from "@/utils/userUtils";
 
 interface User {
   id: string;
@@ -77,9 +78,7 @@ export function RoleSelector({ user, onSave, onCancel }: RoleSelectorProps) {
     });
   };
 
-  const displayName = user.profile?.display_name || 
-    `${user.profile?.first_name || ''} ${user.profile?.last_name || ''}`.trim() || 
-    user.email.split('@')[0];
+  const displayName = getDisplayName(user);
 
   return (
     <Card>

@@ -15,7 +15,7 @@ import { useDashboardSearch } from "@/hooks/useDashboardSearch";
 import { useMyName } from "@/hooks/useMyName";
 
 const Dashboard = memo(() => {
-  const greeting = useMyName().name || "there";
+  const greeting = useMyName().name;
   const {
     query,
     filters,
@@ -55,7 +55,7 @@ const Dashboard = memo(() => {
 
         <div className="relative px-4 sm:px-6 md:px-8 py-6 sm:py-8 md:py-10 min-w-0">
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-serif tracking-tight mb-6 break-words">
-            Welcome back, {greeting}
+            Welcome back{greeting && `, ${greeting}`}
           </h1>
 
           {!hasQuery && <LearningTrackHeroCard />}

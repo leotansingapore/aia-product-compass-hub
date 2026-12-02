@@ -75,7 +75,7 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
   // Phones have no hover to pause on, so there the tour waits for Next instead of moving on mid-read.
   const [canHover] = useState(() => window.matchMedia?.("(hover: hover)").matches ?? true);
 
-  const userName = useMyName().name || "there";
+  const userName = useMyName().name;
 
   const slides: Slide[] = useMemo(
     () => [
@@ -84,10 +84,15 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
         eyebrow: "FINternship Learning Platform",
         title: (
           <>
-            Welcome,{" "}
-            <span className="bg-gradient-to-r from-fuchsia-400 via-pink-400 to-amber-300 bg-clip-text text-transparent">
-              {userName}
-            </span>
+            Welcome
+            {userName && (
+              <>
+                ,{" "}
+                <span className="bg-gradient-to-r from-fuchsia-400 via-pink-400 to-amber-300 bg-clip-text text-transparent">
+                  {userName}
+                </span>
+              </>
+            )}
           </>
         ),
         subtitle:

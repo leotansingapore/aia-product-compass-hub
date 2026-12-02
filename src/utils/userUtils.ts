@@ -1,4 +1,4 @@
-import { UnifiedUser } from '@/hooks/useUserManagement';
+import type { UnifiedUser } from '@/hooks/useUserManagement';
 
 type NamedUser = {
   email: string;
@@ -6,7 +6,7 @@ type NamedUser = {
 };
 
 export const getDisplayName = (user: NamedUser) => {
-  return user.profile?.display_name || 
+  return user.profile?.display_name?.trim() || 
     `${user.profile?.first_name || ''} ${user.profile?.last_name || ''}`.trim() || 
     user.email.split('@')[0];
 };

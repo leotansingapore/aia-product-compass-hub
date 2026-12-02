@@ -34,6 +34,7 @@ import { markdownComponents } from "@/lib/markdown-config";
 import { resolveItemContent, buildEditedCustomContent, sectionAnchor } from "@/lib/playbookItemContent";
 import { AddToPlaybookDialog } from "@/components/playbooks/AddToPlaybookDialog";
 import { toast } from "sonner";
+import { getDisplayName } from "@/utils/userUtils";
 import {
   DndContext,
   closestCenter,
@@ -898,7 +899,7 @@ export default function PlaybookDetail() {
                     {searchResults.length > 0 && (
                       <div className="border rounded-md overflow-hidden mb-2">
                         {searchResults.map(p => {
-                          const name = p.display_name || `${p.first_name || ""} ${p.last_name || ""}`.trim() || p.email;
+                          const name = getDisplayName({ email: p.email ?? "", profile: p });
                           return (
                             <div key={p.user_id} className="flex items-center justify-between px-3 py-1.5 hover:bg-muted/50 text-xs">
                               <div className="min-w-0"><p className="font-medium truncate">{name}</p><p className="text-muted-foreground truncate">{p.email}</p></div>

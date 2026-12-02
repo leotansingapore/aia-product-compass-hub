@@ -97,12 +97,12 @@ export function WelcomeModal() {
   const { user } = useAuth();
   const [currentSlide, setCurrentSlide] = useState(0);
 
-  const userName = useMyName().name || 'there';
+  const userName = useMyName().name;
   const userRole = user?.user_metadata?.role || 'user';
 
   const slides = [
     {
-      title: `Welcome to FINternship Learning Platform, ${userName}! 👋`,
+      title: `Welcome to FINternship Learning Platform${userName && `, ${userName}`}! 👋`,
       description: "Your comprehensive resource for product knowledge and sales excellence. Discover what makes this platform special.",
       content: (
         <div className="space-y-6">
