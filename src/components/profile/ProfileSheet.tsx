@@ -508,7 +508,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
                     onClick={() => goTo('/admin')}
                   >
                     <Settings className="h-4 w-4" />
-                    Admin Panel
+                    Admin Dashboard
                   </Button>
                 )}
               </div>

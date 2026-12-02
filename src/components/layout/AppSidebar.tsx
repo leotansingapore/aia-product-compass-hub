@@ -177,7 +177,7 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
     ...(isAdminUser ? [
       { title: "Team Progress", url: "/team-progress", icon: Users, dataAttr: undefined, sectionId: "admin-panel" },
       { title: "Edit First 60 Days links", url: "/learning-track/admin/first-60-days?tab=urls", icon: NotebookPen, dataAttr: undefined, sectionId: "admin-panel" },
-      { title: "Admin Panel", url: "/admin", icon: Shield, dataAttr: undefined, sectionId: "admin-panel" },
+      { title: "Admin Dashboard", url: "/admin", icon: Shield, dataAttr: undefined, sectionId: "admin-panel" },
     ] : []),
   ], [isAdminUser]);
 

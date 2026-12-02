@@ -93,7 +93,7 @@ export default function MyAccount() {
               onClick={() => navigate("/admin")}
             >
               <Settings className="h-4 w-4" />
-              Go to Admin Panel
+              Go to Admin Dashboard
             </Button>
           )}
 
