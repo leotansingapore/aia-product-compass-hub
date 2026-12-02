@@ -1,4 +1,4 @@
-import { useState, useCallback, useEffect, useMemo, useId } from 'react';
+import { useState, useCallback, useEffect, useMemo, useId, useRef } from 'react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -9,6 +9,7 @@ import type { StudyQuestion } from '@/data/proAchieverStudyBank';
 import { MasteryProgressBar } from '@/components/study/MasteryProgressBar';
 import { handleStorageError } from '@/lib/questionBankStore';
 import { correctDisplayIndex, gradeShuffledQuiz, EXCLUDED_QUESTION_NOTE } from '@/lib/quizGrading';
+import { useScrollStepIntoView } from '@/hooks/useScrollStepIntoView';
 
 // ── Spaced repetition helpers ───────────────────────────────────────────
 const WEAK_KEY = (productSlug: string) => `study_weak_${productSlug}`;
@@ -191,6 +192,8 @@ export function StudyQuiz({
   // Snapshot mastery at session start to calculate newly mastered this session
   const [sessionStartMastered] = useState(() => masteryMastered ?? 0);
   const questionLabelId = useId();
+  const cardRef = useRef<HTMLDivElement>(null);
+  useScrollStepIntoView(cardRef, showSummary ? 'summary' : currentIdx);
 
   const q = questions[currentIdx];
   const map = shuffleMaps[currentIdx];
@@ -303,7 +306,7 @@ export function StudyQuiz({
     const newlyMastered = masteryMastered ? masteryMastered - sessionStartMastered : 0;
 
     return (
-      <Card className="border-accent/20">
+      <Card ref={cardRef} className="border-accent/20">
         <CardHeader className="text-center pb-2" role="status" aria-live="polite">
           <div className="mx-auto mb-2">
             <Trophy aria-hidden className={cn("h-10 w-10", scorePercent >= 80 ? "text-yellow-500" : "text-muted-foreground")} />
@@ -395,7 +398,7 @@ export function StudyQuiz({
   const isReviewMode = showSummary === false && allAnswered;
 
   return (
-    <Card className="border-accent/20 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-950/20 dark:to-indigo-950/20">
+    <Card ref={cardRef} className="border-accent/20 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-950/20 dark:to-indigo-950/20">
       <CardHeader className="pb-2 px-4 sm:px-6">
         <div className="flex items-center justify-between mb-1">
           <CardTitle className="text-sm flex items-center gap-2">

@@ -18,6 +18,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { cn } from '@/lib/utils';
 import { useChecklistProgress } from '@/hooks/useChecklistProgress';
 import { useSlideSubmissions } from '@/hooks/useSlideSubmissions';
+import { useScrollStepIntoView } from '@/hooks/useScrollStepIntoView';
 import { cmfasRoom } from '../cmfasTheme';
 import type { WorkspaceMode } from '../CMFASWorkspaceNav';
 import { GET_READY_STEPS } from './getReadyData';
@@ -379,8 +380,8 @@ function StudyDeskSkeleton({
       {/* Slide card */}
       <div
         className={cn(
-          'flex min-h-[min(72vh,760px)] max-h-[calc(100vh-14rem)] flex-col overflow-hidden rounded-2xl border-2 shadow-md',
-          'lg:min-h-0 lg:max-h-none lg:flex-1',
+          'flex flex-col overflow-hidden rounded-2xl border-2 shadow-md',
+          'lg:min-h-0 lg:flex-1',
           cmfasRoom.brassBorderSoft,
           'bg-card',
         )}
@@ -398,7 +399,7 @@ function StudyDeskSkeleton({
               <Skeleton className="mt-3 h-7 w-3/4 sm:h-8" />
               <Skeleton className="mt-2 h-3 w-1/2" />
             </div>
-            <div className="min-h-0 flex-1 space-y-4 px-5 py-5 sm:px-8 sm:py-7">
+            <div className="space-y-4 px-5 py-5 sm:px-8 sm:py-7 lg:min-h-0 lg:flex-1">
               <Skeleton className="h-5 w-2/3" />
               <Skeleton className="h-4 w-full" />
               <Skeleton className="h-4 w-5/6" />
@@ -509,6 +510,15 @@ export function StudyDeskStepFlow({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [slide.slideId]);
   const [submitting, setSubmitting] = useState(false);
+
+  // A new slide is the same card with new content: start it at the top
+  // (the window on phones, the card's own scroll box on desktop).
+  const slideCardRef = useRef<HTMLDivElement>(null);
+  const slideBodyRef = useRef<HTMLDivElement>(null);
+  useScrollStepIntoView(slideCardRef, slide.slideId);
+  useEffect(() => {
+    if (slideBodyRef.current) slideBodyRef.current.scrollTop = 0;
+  }, [slide.slideId]);
 
   const vField = slide.verification[0];
   const formValid = isValid(vField, vState);
@@ -723,9 +733,12 @@ export function StudyDeskStepFlow({
       {/* Slide card */}
       <div
         id="study-desk-slides"
+        ref={slideCardRef}
         className={cn(
-          'flex min-h-[min(72vh,760px)] max-h-[calc(100vh-14rem)] flex-col overflow-hidden rounded-2xl border-2 shadow-2xl',
-          'lg:min-h-0 lg:max-h-none lg:flex-1',
+          // Phones: the page is the one scroll area. A capped card with its own
+          // scroll box squeezed the text beside the upload form and hid the button.
+          'flex flex-col overflow-hidden rounded-2xl border-2 shadow-2xl',
+          'lg:min-h-0 lg:flex-1',
           cmfasRoom.brassBorderSoft,
           'bg-card',
           'shadow-md',
@@ -768,7 +781,7 @@ export function StudyDeskStepFlow({
               )}
             </div>
 
-            <div className="min-h-0 flex-1 overflow-y-auto px-5 py-5 sm:px-8 sm:py-7">
+            <div ref={slideBodyRef} className="px-5 py-5 sm:px-8 sm:py-7 lg:min-h-0 lg:flex-1 lg:overflow-y-auto">
               <div className="space-y-5">
                 {slide.blocks && slide.blocks.length > 0
                   ? slide.blocks.map((block, idx) => {
