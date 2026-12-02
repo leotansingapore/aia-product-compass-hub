@@ -148,6 +148,8 @@
 
     --card: 222.2 84% 4.9%;
     --card-foreground: 210 40% 98%;
+    /* Without this the light gradient stayed on, and white text sat on a white card. */
+    --gradient-card: linear-gradient(180deg, hsl(var(--card)), hsl(var(--muted) / 0.35));
 
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
