@@ -1,5 +1,5 @@
-import { useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import {
   Loader2,
   Users,
@@ -219,7 +219,19 @@ export default function TeamProgress() {
   const [showAdmins, setShowAdmins] = useState(false);
   const [sortKey, setSortKey] = useState<SortKey>("lastActive");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
-  const [expanded, setExpanded] = useState<string | null>(null);
+  // The open learner lives in the URL (?learner=<id>) so other admin screens can link to one person.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const expanded = searchParams.get("learner");
+  const setExpanded = (id: string | null) =>
+    setSearchParams(
+      (prev) => {
+        const next = new URLSearchParams(prev);
+        if (id) next.set("learner", id);
+        else next.delete("learner");
+        return next;
+      },
+      { replace: true },
+    );
 
   const denominators: Denominators | null = useMemo(() => {
     if (!catalogQuery.data || !defsQuery.data) return null;
@@ -284,6 +296,20 @@ export default function TeamProgress() {
   const loadError = teamQuery.error ?? catalogQuery.error ?? defsQuery.error;
   const loading =
     teamQuery.isLoading || catalogQuery.isLoading || defsQuery.isLoading || !denominators;
+  // Arriving from a link to one learner: bring their row into view once the table renders.
+  const linkedRef = useRef(expanded);
+  useEffect(() => {
+    const id = linkedRef.current;
+    if (loading || !id) return;
+    // Admins are hidden by default, so a linked admin needs them shown before the row exists.
+    if (!showAdmins && teamQuery.data?.some((r) => r.userId === id && r.isAdmin)) {
+      setShowAdmins(true);
+      return;
+    }
+    document.getElementById(`learner-${id}`)?.scrollIntoView({ block: "start" });
+    linkedRef.current = null;
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs once for the linked learner, not on every row toggle
+  }, [loading, showAdmins]);
   const retry = () => {
     if (teamQuery.error) void teamQuery.refetch();
     if (catalogQuery.error) void catalogQuery.refetch();
@@ -408,7 +434,7 @@ export default function TeamProgress() {
                 const isOpen = expanded === r.userId;
                 const stale = daysSince(r.lastActive) >= 7;
                 return (
-                  <div key={r.userId} className="rounded-lg border bg-card">
+                  <div key={r.userId} id={`learner-${r.userId}`} className="rounded-lg border bg-card">
                     <button
                       type="button"
                       className="w-full p-3 text-left"
@@ -520,7 +546,7 @@ export default function TeamProgress() {
                   // drill-down) needs a keyed wrapper, and lovable-tagger
                   // breaks on named <Fragment> while <> can't take a key.
                   return (
-                    <tbody key={r.userId} className="border-t first:border-t-0">
+                    <tbody key={r.userId} id={`learner-${r.userId}`} className="border-t first:border-t-0">
                         <tr
                           className="cursor-pointer hover:bg-muted/40"
                           onClick={() => setExpanded(isOpen ? null : r.userId)}

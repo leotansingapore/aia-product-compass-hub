@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { Loader2, ArrowUpDown } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
@@ -254,7 +255,7 @@ export default function First60DaysProgress() {
             return (
               <div key={l.userId} className="rounded-lg border bg-card p-3 space-y-2">
                 <div>
-                  <div className="text-sm font-medium truncate">{l.name}</div>
+                  <Link to={`/team-progress?learner=${l.userId}`} className="block truncate text-sm font-medium text-primary hover:underline">{l.name}</Link>
                   {l.email && (
                     <div className="text-xs text-muted-foreground truncate">{l.email}</div>
                   )}
@@ -355,7 +356,7 @@ export default function First60DaysProgress() {
                 <tr key={l.userId}>
                   <td className="px-3 py-2 align-top">
                     <div className="flex flex-col">
-                      <span className="font-medium text-foreground">{l.name}</span>
+                      <Link to={`/team-progress?learner=${l.userId}`} className="font-medium text-primary hover:underline">{l.name}</Link>
                       {l.email && (
                         <span className="text-xs text-muted-foreground">{l.email}</span>
                       )}
