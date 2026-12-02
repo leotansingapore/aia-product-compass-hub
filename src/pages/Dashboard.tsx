@@ -5,7 +5,6 @@ import { QuickActions } from "@/components/dashboard/QuickActions";
 import { WhatsNewSection } from "@/components/dashboard/WhatsNewSection";
 import { ProductCategories } from "@/components/dashboard/ProductCategories";
 import { ContinueWhereYouLeftOff } from "@/components/dashboard/ContinueWhereYouLeftOff";
-import { AdminFeedbackAlert } from "@/components/dashboard/AdminFeedbackAlert";
 import { AdminHomeSection } from "@/components/admin/AdminHomeSection";
 import { SearchFilters } from "@/components/dashboard/SearchFilters";
 import { SearchResults } from "@/components/dashboard/SearchResults";
@@ -110,9 +109,6 @@ const Dashboard = memo(() => {
           </div>
         ) : (
           <>
-            {/* 0. Admin feedback alert */}
-            <AdminFeedbackAlert />
-
             {/* 0.5 Tier upgrade prompt (only renders for papers_taker non-admin users) */}
             <TierUpgradePrompt />
 

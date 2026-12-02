@@ -35,13 +35,13 @@ describe("NeedsYouStrip", () => {
     counts.feedback_submissions = 1;
     renderStrip();
     expect((await screen.findByText(/2 tier requests to review/)).closest("a")?.getAttribute("href")).toBe("/admin?tab=tier-requests");
-    expect(screen.getByText(/1 unread feedback/).closest("a")?.getAttribute("href")).toBe("/admin?tab=feedback");
+    expect(screen.getByText(/1 pending feedback/).closest("a")?.getAttribute("href")).toBe("/admin?tab=feedback");
   });
 
   it("shows only the count that is waiting", async () => {
     counts.feedback_submissions = 3;
     renderStrip();
-    await screen.findByText(/3 unread feedback/);
+    await screen.findByText(/3 pending feedback/);
     expect(screen.queryByText(/tier request/)).toBeNull();
   });
 

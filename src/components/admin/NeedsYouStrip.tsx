@@ -12,7 +12,7 @@ async function pendingCount(table: "tier_upgrade_requests" | "feedback_submissio
   return count ?? 0;
 }
 
-/** Pending tier requests and unread (pending) feedback, for the admin dashboard tabs and the Needs you strip. */
+/** Pending tier requests and pending feedback, for the admin dashboard tabs and the Needs you strip. */
 export function useAdminNeedsYou(enabled = true) {
   // Under the 'tier-requests' prefix, so approving or rejecting a request refreshes the count.
   const tier = useQuery({
@@ -63,7 +63,7 @@ export function NeedsYouStrip({ className }: { className?: string }) {
         {feedback > 0 && (
           <Link to="/admin?tab=feedback" className={ITEM}>
             <MessageSquare className="h-4 w-4 shrink-0 text-amber-600" />
-            {feedback} unread feedback
+            {feedback} pending feedback
             <ArrowRight className="h-3.5 w-3.5 shrink-0 text-muted-foreground group-hover:translate-x-0.5 transition-transform" />
           </Link>
         )}
