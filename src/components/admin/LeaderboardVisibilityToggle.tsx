@@ -66,8 +66,6 @@ export function LeaderboardVisibilityToggle({
       variant="ghost"
       onClick={handleToggle}
       disabled={saving}
-      aria-label={value ? "Hide from leaderboard" : "Show on leaderboard"}
-      title={value ? "Hide from leaderboard" : "Show on leaderboard"}
       className="h-7 gap-1 px-2 text-micro"
     >
       {saving ? (
