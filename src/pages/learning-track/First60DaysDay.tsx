@@ -20,7 +20,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
-import { dayProgressPct } from "@/components/first-60-days/dayProgress";
+import { dayProgressPct } from "@/components/learning-track/dayProgress";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
@@ -355,7 +355,8 @@ export default function First60DaysDay() {
   const weekMeta = WEEK_META[day.week];
 
   const hasReflection = day.reflection.length > 0;
-  const progressPct = dayProgressPct(hasReflection, reflectionSubmitted, quizPassed);
+  const hasQuiz = day.quiz.length > 0;
+  const progressPct = dayProgressPct({ completed, hasReflection, reflectionSubmitted, hasQuiz, quizPassed });
 
   return (
     <div className="mx-auto max-w-5xl space-y-5 px-3 sm:space-y-6 sm:px-0" data-testid="first-60-days-day">
@@ -464,13 +465,15 @@ export default function First60DaysDay() {
                   onClick={() => goToTab("reflection")}
                 />
               )}
-              <StatusChip
-                icon={ClipboardCheck}
-                label="Quiz"
-                done={quizPassed}
-                dim={!quizPassed}
-                onClick={goToQuiz}
-              />
+              {hasQuiz && (
+                <StatusChip
+                  icon={ClipboardCheck}
+                  label="Quiz"
+                  done={quizPassed}
+                  dim={!quizPassed}
+                  onClick={goToQuiz}
+                />
+              )}
             </div>
 
             {isActualAdmin && (

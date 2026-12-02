@@ -31,7 +31,7 @@ import type { Day } from "@/features/next-60-days/types";
 import { useNext60DaysProgress } from "@/hooks/next-60-days/useNext60DaysProgress";
 import { DayQuiz } from "@/components/first-60-days/DayQuiz";
 import { DayReflection } from "@/components/first-60-days/DayReflection";
-import { dayProgressPct } from "@/components/first-60-days/dayProgress";
+import { dayProgressPct } from "@/components/learning-track/dayProgress";
 
 const BASE = "/learning-track/next-60-days";
 
@@ -166,7 +166,8 @@ export default function Next60DaysDay() {
   const nextUnlocked = next ? isDayComplete(dayNumber) : false;
   const weekMeta = WEEK_META[day.week];
   const hasReflection = day.reflection.length > 0;
-  const progressPct = dayProgressPct(hasReflection, reflectionSubmitted, quizPassed);
+  const hasQuiz = day.quiz.length > 0;
+  const progressPct = dayProgressPct({ completed, hasReflection, reflectionSubmitted, hasQuiz, quizPassed });
 
   return (
     <div className="mx-auto max-w-5xl space-y-6" data-testid="next-60-days-day">
@@ -216,7 +217,7 @@ export default function Next60DaysDay() {
                 <Badge variant="outline" className="bg-background/60">In progress</Badge>
               )}
               {hasReflection && <StatusChip icon={NotebookPen} label="Reflection" done={reflectionSubmitted} dim={!reflectionSubmitted} onClick={() => goToTab("reflection")} />}
-              <StatusChip icon={ClipboardCheck} label="Quiz" done={quizPassed} dim={!quizPassed} onClick={goToQuiz} />
+              {hasQuiz && <StatusChip icon={ClipboardCheck} label="Quiz" done={quizPassed} dim={!quizPassed} onClick={goToQuiz} />}
             </div>
 
             {progress.isActualAdmin && (

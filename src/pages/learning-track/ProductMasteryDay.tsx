@@ -28,6 +28,7 @@ import { loadDay, prefetchDay, WEEK_META } from "@/features/product-mastery-trac
 import { DAY_SUMMARIES } from "@/features/product-mastery-track/summaries";
 import type { Day } from "@/features/product-mastery-track/types";
 import { useProductMasteryProgress } from "@/hooks/product-mastery-track/useProductMasteryProgress";
+import { dayProgressPct } from "@/components/learning-track/dayProgress";
 import { useAdmin } from "@/hooks/useAdmin";
 
 const DayQuiz = lazy(() =>
@@ -221,9 +222,7 @@ export default function ProductMasteryDay() {
   const next = idx >= 0 && idx < DAY_SUMMARIES.length - 1 ? DAY_SUMMARIES[idx + 1] : undefined;
   const weekMeta = WEEK_META[day.week];
 
-  const totalSteps = noQuizDay ? 1 : 2; // read (+ quiz, if the day has one)
-  const progressSteps = noQuizDay ? (completed ? 1 : 0) : [true, quizPassed].filter(Boolean).length;
-  const progressPct = Math.round((progressSteps / totalSteps) * 100);
+  const progressPct = dayProgressPct({ completed, hasReflection: false, reflectionSubmitted: false, hasQuiz: !noQuizDay, quizPassed });
 
   return (
     <div className="mx-auto max-w-5xl space-y-5 px-3 sm:space-y-6 sm:px-0" data-testid="product-mastery-day">
