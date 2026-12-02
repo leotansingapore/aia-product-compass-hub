@@ -1,8 +1,8 @@
-import { describe, it, expect, vi } from "vitest";
-import { renderHook, waitFor } from "@testing-library/react";
+import { describe, it, expect, vi, beforeEach } from "vitest";
+import { act, renderHook, waitFor } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import type { ReactNode } from "react";
-import { useMyName } from "./useMyName";
+import { myProfileKey, useMyName } from "./useMyName";
 
 const profile = vi.hoisted(() => ({ row: null as Record<string, string | null> | null }));
 
@@ -17,9 +17,13 @@ vi.mock("@/integrations/supabase/client", () => ({
   },
 }));
 
+let client = new QueryClient();
 const wrapper = ({ children }: { children: ReactNode }) => (
-  <QueryClientProvider client={new QueryClient()}>{children}</QueryClientProvider>
+  <QueryClientProvider client={client}>{children}</QueryClientProvider>
 );
+beforeEach(() => {
+  client = new QueryClient();
+});
 
 describe("useMyName", () => {
   it("takes the name and initial from the profile, not the email", async () => {
@@ -29,6 +33,17 @@ describe("useMyName", () => {
     expect(result.current.initial).toBe("D");
   });
 
+  it("shows a name saved from /account or the profile sheet at once, without a refetch", async () => {
+    profile.row = { display_name: "Darren Ng", first_name: null, last_name: null };
+    const { result } = renderHook(() => useMyName(), { wrapper });
+    await waitFor(() => expect(result.current.name).toBe("Darren Ng"));
+    // The exact call ProfileSection and ProfileSheet make after a save.
+    act(() => {
+      client.setQueriesData({ queryKey: myProfileKey("u1") }, { user_id: "u1", display_name: "Darren Tan", first_name: null, last_name: null });
+    });
+    await waitFor(() => expect(result.current.name).toBe("Darren Tan"));
+  });
+
   it("falls back to first and last name, then the email", async () => {
     profile.row = { display_name: null, first_name: "Rachel", last_name: "Lim" };
     const named = renderHook(() => useMyName(), { wrapper });
@@ -36,6 +51,7 @@ describe("useMyName", () => {
     expect(named.result.current.initial).toBe("R");
 
     profile.row = null;
+    client = new QueryClient();
     const bare = renderHook(() => useMyName(), { wrapper });
     await waitFor(() => expect(bare.result.current.name).toBe("qa-hub-new-2"));
     expect(bare.result.current.initial).toBe("Q");

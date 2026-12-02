@@ -15,7 +15,7 @@ export function useMyProfile() {
     staleTime: 5 * 60 * 1000,
     queryFn: async () => {
       const { data, error } = await supabase.from("profiles").select("*").eq("user_id", user!.id).single();
-      if (error && error.code !== "PGRST116") return null;
+      if (error && error.code !== "PGRST116") throw error;
       return data ?? null;
     },
   });
