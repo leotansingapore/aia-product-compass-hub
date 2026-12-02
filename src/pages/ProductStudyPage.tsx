@@ -14,6 +14,7 @@ import { ArrowLeft, BookOpen, Brain, Target, Shield, MessageCircle, Shuffle, Ale
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import { useAdmin } from '@/hooks/useAdmin';
 import { StudyResourcesSidebar } from '@/components/study/StudyResourcesSidebar';
+import { WeakTopics, weakTopicStats } from '@/components/study/WeakTopics';
 import type { QuizQuestion, QuestionCategory } from '@/types/questionBank';
 import { CATEGORY_LABELS } from '@/types/questionBank';
 import { useQuestionProgress, QUESTION_MASTERY_STREAK } from '@/hooks/useQuestionProgress';
@@ -130,6 +131,8 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
     const progressPercent = maxPoints > 0 ? Math.round((points / maxPoints) * 100) : 0;
     return { masteredInBank, progressPercent };
   }, [studyBank, progressByQuestion]);
+
+  const topicStats = useMemo(() => weakTopicStats(studyBank, progressByQuestion), [studyBank, progressByQuestion]);
 
   // Restore session from localStorage on mount (only once, when questions load)
   useEffect(() => {
@@ -448,6 +451,13 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
                   </Collapsible>
                 </CardContent>
               </Card>
+
+              <WeakTopics
+                stats={topicStats}
+                onDrill={(category) =>
+                  startQuiz(10, category, reviewPool.some((q) => q.category === category) ? 'review' : 'all')
+                }
+              />
 
               {weakCount > 0 && (
                 <div className="rounded-lg border border-amber-200/80 bg-amber-50/90 dark:border-amber-900 dark:bg-amber-950/30 p-3 sm:p-4 mb-5 flex gap-3">
