@@ -298,7 +298,7 @@ export default function AdminAssignments() {
   if (learners.length === 0) {
     return (
       <Card>
-        <CardContent className="p-6 text-sm text-muted-foreground">
+        <CardContent className="p-6 sm:p-6 md:p-6 text-sm text-muted-foreground">
           No assignment submissions or in-progress drafts yet.
         </CardContent>
       </Card>
@@ -308,7 +308,7 @@ export default function AdminAssignments() {
   return (
     <div className="space-y-3">
       <Card>
-        <CardContent className="p-4 text-sm text-muted-foreground">
+        <CardContent className="p-4 sm:p-4 md:p-4 text-sm text-muted-foreground">
           One row per learner. Click a row to see each assignment they've submitted — plus any they've
           started but not submitted yet (shown as <span className="font-medium text-amber-600 dark:text-amber-400">In progress</span>).
           Counts show submitted / {assignments.length}.

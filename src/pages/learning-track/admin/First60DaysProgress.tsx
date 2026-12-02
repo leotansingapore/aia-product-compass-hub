@@ -185,7 +185,7 @@ export default function First60DaysProgress() {
   if (learners.length === 0) {
     return (
       <Card>
-        <CardContent className="p-6 text-sm text-muted-foreground">
+        <CardContent className="p-6 sm:p-6 md:p-6 text-sm text-muted-foreground">
           No learner has started the First 60 Days journey yet.
         </CardContent>
       </Card>
@@ -195,7 +195,7 @@ export default function First60DaysProgress() {
   return (
     <div className="space-y-3">
       <Card>
-        <CardContent className="p-4 text-sm text-muted-foreground">
+        <CardContent className="p-4 sm:p-4 md:p-4 text-sm text-muted-foreground">
           One row per learner. <span className="font-medium text-foreground">Current day</span> =
           next day the learner can unlock (highest quiz passed + 1).{" "}
           <span className="font-medium text-foreground">Quizzes</span> counts 100%-passed quizzes

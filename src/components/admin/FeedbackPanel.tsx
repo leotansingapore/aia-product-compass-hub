@@ -81,7 +81,7 @@ function FeedbackRow({ item, onUpdate, onDelete }: {
         onClick={() => setExpanded(v => !v)}
         className="w-full text-left"
       >
-        <CardContent className="p-3 sm:p-4">
+        <CardContent className="p-3 sm:p-4 md:p-4">
           <div className="flex items-start gap-3">
             {/* Type icon */}
             <div className={cn('flex-shrink-0 p-1.5 rounded-md border', typeMeta.color)}>

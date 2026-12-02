@@ -173,7 +173,7 @@ export default function AdminFirst14Days() {
   if (learners.length === 0) {
     return (
       <Card>
-        <CardContent className="p-6 text-sm text-muted-foreground">
+        <CardContent className="p-6 sm:p-6 md:p-6 text-sm text-muted-foreground">
           No learner has started the First 14 Days journey yet.
         </CardContent>
       </Card>

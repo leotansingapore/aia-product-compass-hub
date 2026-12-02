@@ -103,7 +103,7 @@ export default function AdminQuestionBanks() {
   return (
     <div className="space-y-3">
       <Card>
-        <CardContent className="p-4 text-sm text-muted-foreground">
+        <CardContent className="p-4 sm:p-4 md:p-4 text-sm text-muted-foreground">
           <span className="font-medium text-foreground">Mastery %</span> = questions the
           learner has marked mastered, as a fraction of the banks they've actually
           touched (so it's not diluted by product banks they haven't started).{" "}

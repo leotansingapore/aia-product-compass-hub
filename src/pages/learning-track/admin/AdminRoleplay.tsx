@@ -247,7 +247,7 @@ export default function AdminRoleplay() {
   if (learners.length === 0) {
     return (
       <Card>
-        <CardContent className="p-6 text-sm text-muted-foreground">
+        <CardContent className="p-6 sm:p-6 md:p-6 text-sm text-muted-foreground">
           No roleplay sessions yet.
         </CardContent>
       </Card>
@@ -257,7 +257,7 @@ export default function AdminRoleplay() {
   return (
     <div className="space-y-3">
       <Card>
-        <CardContent className="p-4 text-sm text-muted-foreground">
+        <CardContent className="p-4 sm:p-4 md:p-4 text-sm text-muted-foreground">
           One row per learner. Click to expand their full session history.{" "}
           <span className="font-medium text-foreground">Avg score</span> is averaged over
           scored sessions only (feedback AI must have completed).

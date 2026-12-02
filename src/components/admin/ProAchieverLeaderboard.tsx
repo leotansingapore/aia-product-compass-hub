@@ -101,7 +101,7 @@ export function ProAchieverLeaderboard() {
           { label: 'Pass Rate (≥60%)', value: totalTakers ? `${Math.round((passCount / totalTakers) * 100)}%` : '—' },
         ].map(s => (
           <Card key={s.label}>
-            <CardContent className="p-3 text-center">
+            <CardContent className="p-3 sm:p-3 md:p-3 text-center">
               <div className="text-lg font-bold">{s.value}</div>
               <div className="text-[11px] text-muted-foreground">{s.label}</div>
             </CardContent>
@@ -112,7 +112,7 @@ export function ProAchieverLeaderboard() {
       {/* Leaderboard */}
       {leaderboard.length === 0 ? (
         <Card>
-          <CardContent className="p-12 text-center text-muted-foreground">
+          <CardContent className="p-12 sm:p-12 md:p-12 text-center text-muted-foreground">
             <Trophy className="h-10 w-10 mx-auto mb-3 opacity-20" />
             <p className="font-medium">No Pro Achiever exam attempts yet</p>
             <p className="text-sm mt-1">Scores will appear here once advisors complete the exam</p>

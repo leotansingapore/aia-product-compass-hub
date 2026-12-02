@@ -87,7 +87,7 @@ function RequestRow({ request }: { request: TierUpgradeRequestWithProfile }) {
   return (
     <>
       <Card className={isPendingStatus ? 'border-amber-200 dark:border-amber-900' : ''}>
-        <CardContent className="p-4 flex flex-col sm:flex-row sm:items-center gap-3">
+        <CardContent className="p-4 sm:p-4 md:p-4 flex flex-col sm:flex-row sm:items-center gap-3">
           <Avatar className="h-10 w-10 shrink-0">
             <AvatarFallback>{initial}</AvatarFallback>
           </Avatar>
@@ -261,7 +261,7 @@ export function TierRequestsPanel() {
         <LoadingState message="Loading tier requests…" />
       ) : requests.length === 0 ? (
         <Card>
-          <CardContent className="p-12 text-center">
+          <CardContent className="p-12 sm:p-12 md:p-12 text-center">
             {statusFilter === 'pending' ? (
               <>
                 <Clock className="h-10 w-10 mx-auto mb-3 text-muted-foreground opacity-30" />

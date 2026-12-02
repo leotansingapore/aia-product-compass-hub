@@ -106,7 +106,7 @@ export default function First60DaysAdmin() {
         </TabsContent>
         <TabsContent value="urls" className="space-y-3">
       <Card>
-        <CardContent className="p-4 text-sm text-muted-foreground">
+        <CardContent className="p-4 sm:p-4 md:p-4 text-sm text-muted-foreground">
           Paste Google Slides embed URLs (<code>.../embed?start=...</code>) and YouTube / Vimeo
           video URLs per day. Unpublished rows stay hidden from learners.
         </CardContent>

@@ -129,7 +129,7 @@ export const UserMobileCard = memo(function UserMobileCard({
 
   return (
     <Card className={`transition-colors ${isSelected ? 'border-primary bg-primary/5' : ''}`}>
-      <CardContent className="p-4 space-y-4">
+      <CardContent className="p-4 sm:p-4 md:p-4 space-y-4">
         {/* Header Row: Checkbox, Avatar, Name, Actions */}
         <div className="flex items-start gap-3">
           <input
