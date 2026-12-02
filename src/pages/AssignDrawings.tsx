@@ -257,7 +257,7 @@ function PhotoTile({
       {/* Caption strip on hover — reveals the AI summary so you don't need
           to hover-and-wait for the OS tooltip to fire. */}
       {desc && (
-        <div className="absolute inset-x-0 bottom-0 z-10 translate-y-full group-hover:translate-y-0 transition-transform bg-black/80 text-white text-[10px] leading-snug px-2 py-1.5 pointer-events-none">
+        <div className="absolute inset-x-0 bottom-0 z-10 translate-y-full group-hover:translate-y-0 touch:translate-y-0 transition-transform bg-black/80 text-white text-[10px] leading-snug px-2 py-1.5 pointer-events-none">
           <div className="line-clamp-3">{desc.one_line_summary}</div>
           {desc.topics.length > 0 && (
             <div className="mt-0.5 opacity-80 line-clamp-1">

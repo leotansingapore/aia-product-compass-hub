@@ -164,7 +164,7 @@ export function CaseReferencePhotos({ caseId }: { caseId: string }) {
                   loading="lazy"
                   className="w-full h-full object-contain"
                 />
-                <div className="absolute inset-x-0 bottom-0 z-10 translate-y-full group-hover/refimg:translate-y-0 transition-transform bg-black/85 text-white text-[10px] leading-snug px-2 py-1.5 pointer-events-none">
+                <div className="absolute inset-x-0 bottom-0 z-10 translate-y-full group-hover/refimg:translate-y-0 touch:translate-y-0 transition-transform bg-black/85 text-white text-[10px] leading-snug px-2 py-1.5 pointer-events-none">
                   <div className="line-clamp-3">{p.summary}</div>
                 </div>
               </button>
