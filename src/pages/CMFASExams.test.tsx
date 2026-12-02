@@ -15,6 +15,8 @@ vi.mock("@/hooks/useProducts", () => ({
   invalidateCategoriesCache: vi.fn(),
 }));
 vi.mock("@/hooks/usePermissions", () => ({ usePermissions: () => ({ isAdmin: () => false }) }));
+const tierState = { tier: "papers_taker" };
+vi.mock("@/hooks/useUserTier", () => ({ useUserTier: () => ({ tier: tierState.tier }) }));
 vi.mock("@/components/admin/AdminViewSwitcher", () => ({ useViewMode: () => ({ isViewingAsUser: false }) }));
 vi.mock("@/integrations/supabase/client", () => ({ supabase: {} }));
 vi.mock("@/components/layout/PageLayout", () => ({ PageLayout: ({ children }: { children: ReactNode }) => <div>{children}</div> }));
@@ -85,5 +87,21 @@ describe("CMFAS locked tabs on reload or deep link", () => {
     checklist.done = new Set(["welcome"]);
     renderPractice();
     expect(screen.queryByText("Drill questions, not videos.")).toBeNull();
+  });
+});
+
+describe("CMFAS exams for a licensed consultant", () => {
+  it("links Post-RNF users to their product question banks at the top", () => {
+    checklist.hasHydrated = true;
+    checklist.done = new Set();
+    tierState.tier = "post_rnf";
+    renderPractice("/cmfas-exams/today");
+    expect(screen.getByRole("link", { name: /Product question banks/ })).toHaveAttribute("href", "/library/question-banks");
+  });
+
+  it("does not show that link to someone still taking the papers", () => {
+    tierState.tier = "papers_taker";
+    renderPractice("/cmfas-exams/today");
+    expect(screen.queryByRole("link", { name: /Product question banks/ })).toBeNull();
   });
 });

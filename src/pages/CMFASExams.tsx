@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
-import { ExternalLink, EyeOff, MoreVertical, Plus, Settings } from "lucide-react";
+import { ArrowRight, ExternalLink, EyeOff, MoreVertical, Plus, Settings } from "lucide-react";
 import { toast } from "sonner";
 
 import { PageLayout, StructuredData } from "@/components/layout/PageLayout";
@@ -45,6 +45,7 @@ import { CreateModuleForm } from "@/components/admin/CreateModuleForm";
 import { useChecklistProgress } from "@/hooks/useChecklistProgress";
 import { useCategories, invalidateCategoriesCache } from "@/hooks/useProducts";
 import { usePermissions } from "@/hooks/usePermissions";
+import { useUserTier } from "@/hooks/useUserTier";
 import { useViewMode } from "@/components/admin/AdminViewSwitcher";
 import { supabase } from "@/integrations/supabase/client";
 import { cn } from "@/lib/utils";
@@ -64,6 +65,7 @@ function isWorkspaceMode(value: string | null | undefined): value is WorkspaceMo
 export default function CMFASExams() {
   const navigate = useNavigate();
   const { isAdmin } = usePermissions();
+  const { tier } = useUserTier();
   const { isViewingAsUser } = useViewMode();
   const isAdminUser = isAdmin() && !isViewingAsUser;
 
@@ -313,6 +315,23 @@ export default function CMFASExams() {
             )}
           >
             <div className="mx-auto w-full max-w-[min(100%,80rem)] px-4 sm:px-6 md:px-10">
+              {/* Licensed consultants come here to drill the products they sell, not to start the exam path. */}
+              {tier === "post_rnf" && (
+                <Link
+                  to="/library/question-banks"
+                  className={cn(
+                    "mt-3 flex min-h-[44px] items-center justify-between gap-3 rounded-md border px-3 py-2 text-sm transition-colors",
+                    cmfasRoom.brassBorder,
+                    "bg-card hover:bg-primary/10",
+                  )}
+                >
+                  <span className="min-w-0">
+                    <span className={cn("font-semibold", cmfasRoom.text)}>Product question banks</span>{" "}
+                    <span className={cmfasRoom.textMuted}>Drill the products you sell.</span>
+                  </span>
+                  <ArrowRight className={cn("h-4 w-4 shrink-0", cmfasRoom.brassText)} aria-hidden />
+                </Link>
+              )}
               <div className="flex flex-col items-start gap-2 pt-3 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
                 {/* Telling a learner to drill questions while the question bank is still locked reads as a contradiction. */}
                 {questionBankOpen && (
