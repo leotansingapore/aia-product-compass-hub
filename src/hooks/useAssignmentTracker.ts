@@ -33,17 +33,36 @@ export type AssignmentTracker = {
   perColumnDraftCount: Record<string, number>;
 };
 
-async function resolveNames(ids: string[]): Promise<Record<string, string>> {
+/**
+ * Admin name lookup, read from `profiles` like the other admin screens (admins can
+ * read every profile): display name, else first + last name, else email. A failed
+ * read throws so the screen shows its Retry state instead of bare ID codes.
+ */
+export async function resolveNames(ids: string[]): Promise<Record<string, string>> {
   const names: Record<string, string> = {};
   if (!ids.length) return names;
-  const { data } = await (supabase.rpc as any)("get_cohort_display_names", {
-    p_user_ids: ids,
-  });
-  if (Array.isArray(data)) {
-    for (const n of data) {
-      const nm = (n?.display_name ?? "").trim();
-      if (nm) names[n.user_id] = nm;
-    }
+  type P = {
+    user_id: string;
+    display_name: string | null;
+    first_name: string | null;
+    last_name: string | null;
+    email: string | null;
+  };
+  const wanted = new Set(ids);
+  const rows = await fetchAllRows<P>((from, to) =>
+    supabase
+      .from("profiles")
+      .select("user_id, display_name, first_name, last_name, email")
+      .order("user_id")
+      .range(from, to),
+  );
+  for (const p of rows) {
+    if (!wanted.has(p.user_id)) continue;
+    const nm =
+      p.display_name?.trim() ||
+      [p.first_name, p.last_name].filter(Boolean).join(" ").trim() ||
+      p.email?.trim();
+    if (nm) names[p.user_id] = nm;
   }
   return names;
 }

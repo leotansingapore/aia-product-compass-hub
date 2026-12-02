@@ -2,7 +2,8 @@ import { useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { ExternalLink, FileSpreadsheet, Loader2 } from "lucide-react";
-import { supabase } from "@/integrations/supabase/client";
+import { resolveNames } from "@/hooks/useAssignmentTracker";
+import { PageLoadError } from "@/components/PageLoadError";
 import {
   WORKSHEETS,
   WORKSHEET_SLUGS,
@@ -25,18 +26,7 @@ export default function AdminWorksheetRoster({ enabled }: { enabled: boolean }) 
     queryFn: async () => {
       const rows = await loadAllWorksheets();
       const ids = Array.from(new Set(rows.map((r) => r.userId)));
-      const names: Record<string, string> = {};
-      if (ids.length) {
-        const { data: nameRows } = await (supabase.rpc as any)("get_cohort_display_names", {
-          p_user_ids: ids,
-        });
-        if (Array.isArray(nameRows)) {
-          for (const n of nameRows) {
-            const nm = (n?.display_name ?? "").trim();
-            if (nm) names[n.user_id] = nm;
-          }
-        }
-      }
+      const names = await resolveNames(ids);
       return { rows, names };
     },
   });
