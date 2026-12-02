@@ -5,6 +5,7 @@ import { PlatformControls } from '@/components/admin/PlatformControls';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Button } from '@/components/ui/button';
 import { Pencil, ArrowRight } from 'lucide-react';
+import { NeedsYouStrip, CountBadge, useAdminNeedsYou } from '@/components/admin/NeedsYouStrip';
 
 // Each admin panel is heavy (data tables, charts, mutations). The dashboard
 // has 10 tabs but a single visit only ever uses 1–2 of them. Lazy-load each
@@ -42,6 +43,7 @@ export default function AdminDashboard() {
       next.set('tab', value);
       return next;
     }, { replace: true });
+  const needsYou = useAdminNeedsYou();
   const tabListRef = useRef<HTMLDivElement>(null);
   // The tab row scrolls sideways on a phone, so a link to a later tab (?tab=feedback) opened with it out of sight.
   useEffect(() => {
@@ -60,6 +62,8 @@ export default function AdminDashboard() {
       title="Admin Dashboard"
       description="Unified user management dashboard for registration to activation."
     >
+      <NeedsYouStrip className="mb-4" />
+
       {/* Admin shortcut cards — for tools that don't fit the tabbed dashboard. */}
       <div className="mb-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
         <Link
@@ -145,6 +149,7 @@ export default function AdminDashboard() {
           >
             <Inbox className="h-4 w-4 shrink-0" />
             <span>Tier Requests</span>
+            <CountBadge count={needsYou.tierRequests} />
           </TabsTrigger>
           <TabsTrigger
             value="feedback"
@@ -152,6 +157,7 @@ export default function AdminDashboard() {
           >
             <MessageSquare className="h-4 w-4 shrink-0" />
             <span>Feedback</span>
+            <CountBadge count={needsYou.feedback} />
           </TabsTrigger>
           <TabsTrigger
             value="categories"

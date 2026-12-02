@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useQueryClient } from '@tanstack/react-query';
 import { supabase } from '@/integrations/supabase/client';
 import { useSimplifiedAuth } from '@/hooks/useSimplifiedAuth';
 import { toast } from '@/hooks/use-toast';
@@ -76,7 +77,12 @@ export function useFeedback() {
   return { submitFeedback, submitting };
 }
 
+export const PENDING_FEEDBACK_COUNT_KEY = ['feedback-pending-count'] as const;
+
 export function useAdminFeedback() {
+  const queryClient = useQueryClient();
+  // The Needs you strip and the Feedback tab badge count pending items; refresh them after each change here.
+  const refreshPendingCount = () => queryClient.invalidateQueries({ queryKey: PENDING_FEEDBACK_COUNT_KEY });
   const [loading, setLoading] = useState(false);
   const [items, setItems] = useState<FeedbackSubmission[]>([]);
   const [loadFailed, setLoadFailed] = useState(false);
@@ -110,6 +116,7 @@ export function useAdminFeedback() {
     if (error) throw error;
     if (!updated?.length) throw new Error('Feedback status was not updated');
     setItems(prev => prev.map(i => i.id === id ? { ...i, status, ...(admin_notes !== undefined ? { admin_notes } : {}) } : i));
+    void refreshPendingCount();
   };
 
   const deleteItem = async (id: string) => {
@@ -117,6 +124,7 @@ export function useAdminFeedback() {
     if (error) throw error;
     if (!deleted?.length) throw new Error('Feedback was not deleted');
     setItems(prev => prev.filter(i => i.id !== id));
+    void refreshPendingCount();
   };
 
   return { items, loading, loadFailed, fetchAll, updateStatus, deleteItem };
