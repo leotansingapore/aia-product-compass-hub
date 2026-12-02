@@ -3,6 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { ArrowRight, Inbox, MessageSquare } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { PENDING_FEEDBACK_COUNT_KEY } from "@/hooks/useFeedback";
+import { PageLoadError } from "@/components/PageLoadError";
 
 async function pendingCount(table: "tier_upgrade_requests" | "feedback_submissions"): Promise<number> {
   const { count, error } = await (supabase.from(table as never) as any)
@@ -27,7 +28,16 @@ export function useAdminNeedsYou(enabled = true) {
     enabled,
     staleTime: 30_000,
   });
-  return { tierRequests: tier.data ?? 0, feedback: feedback.data ?? 0 };
+  return {
+    tierRequests: tier.data ?? 0,
+    feedback: feedback.data ?? 0,
+    failed: Boolean(tier.error || feedback.error),
+    retrying: tier.isFetching || feedback.isFetching,
+    retry: () => {
+      if (tier.error) void tier.refetch();
+      if (feedback.error) void feedback.refetch();
+    },
+  };
 }
 
 export function CountBadge({ count }: { count: number }) {
@@ -44,9 +54,21 @@ export function CountBadge({ count }: { count: number }) {
 const ITEM =
   "group inline-flex min-h-11 items-center gap-2 rounded-lg border border-amber-300/70 bg-background px-3 py-2 text-sm font-medium hover:border-amber-500 dark:border-amber-800";
 
-/** What is waiting on an admin. Renders nothing when nothing is waiting. */
+/** What is waiting on an admin. Renders nothing when nothing is waiting; a failed count says so instead of looking like nothing waits. */
 export function NeedsYouStrip({ className }: { className?: string }) {
-  const { tierRequests, feedback } = useAdminNeedsYou();
+  const { tierRequests, feedback, failed, retrying, retry } = useAdminNeedsYou();
+  if (failed) {
+    return (
+      <div className={className}>
+        <PageLoadError
+          inline
+          title="Couldn't check for pending tier requests and feedback. Check your connection and try again."
+          retrying={retrying}
+          onRetry={retry}
+        />
+      </div>
+    );
+  }
   if (tierRequests === 0 && feedback === 0) return null;
   return (
     <section

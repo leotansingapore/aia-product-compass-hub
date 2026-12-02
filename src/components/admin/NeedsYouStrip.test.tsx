@@ -4,10 +4,16 @@ import { MemoryRouter } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 
 const counts: Record<string, number> = {};
+const failing = new Set<string>();
 vi.mock("@/integrations/supabase/client", () => ({
   supabase: {
     from: (table: string) => ({
-      select: () => ({ eq: async () => ({ count: counts[table] ?? 0, error: null }) }),
+      select: () => ({
+        eq: async () =>
+          failing.has(table)
+            ? { count: null, error: { message: "network down" } }
+            : { count: counts[table] ?? 0, error: null },
+      }),
     }),
   },
 }));
@@ -28,6 +34,13 @@ function renderStrip() {
 describe("NeedsYouStrip", () => {
   beforeEach(() => {
     for (const k of Object.keys(counts)) delete counts[k];
+    failing.clear();
+  });
+
+  it("says the check failed instead of showing an empty strip", async () => {
+    failing.add("feedback_submissions");
+    renderStrip();
+    expect(await screen.findByText(/Couldn't check for pending tier requests and feedback/)).toBeTruthy();
   });
 
   it("links each waiting count to its admin tab", async () => {
