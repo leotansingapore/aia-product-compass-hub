@@ -21,7 +21,7 @@ import {
 import type { LucideIcon } from "lucide-react";
 import { CASES } from "@/data/caseVault";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
-import { FEATURES, type FeatureKey } from "@/lib/tiers";
+import { FEATURES, TIER_META, type FeatureKey } from "@/lib/tiers";
 
 interface PlaybookSection {
   key: string;
@@ -42,7 +42,7 @@ interface PlaybookSection {
 
 export function SalesPlaybooksList() {
   const caseVaultCount = useMemo(() => CASES.length, []);
-  const { can } = useFeatureAccess();
+  const { can, lowestTierFor } = useFeatureAccess();
 
   const sections: PlaybookSection[] = useMemo(
     () => [
@@ -131,10 +131,10 @@ export function SalesPlaybooksList() {
       <div className="grid gap-3 md:gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
         {sections.map((s) => {
           const Icon = s.icon;
-          // Sections the tier can't open stay on the page as muted, non-clickable
-          // cards so the hub still explains what exists — but they never send the
-          // user into a redirect.
+          // A locked section still links through: its route shows the lock
+          // screen, which says which stage opens it and how to get there.
           const unlocked = can(s.feature);
+          const opensAt = lowestTierFor(s.feature);
 
           const body = (
             <>
@@ -185,25 +185,14 @@ export function SalesPlaybooksList() {
                     <ArrowRight className="h-3.5 w-3.5" />
                   </div>
                 ) : (
-                  <div className="text-sm font-medium text-muted-foreground">
-                    Not included in your access
+                  <div className="flex items-center gap-1 text-sm font-medium text-muted-foreground">
+                    {opensAt ? `Opens at ${TIER_META[opensAt].label}` : "See how to open it"}
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </div>
                 )}
               </div>
             </>
           );
-
-          if (!unlocked) {
-            return (
-              <div
-                key={s.key}
-                aria-disabled="true"
-                className="relative rounded-2xl border bg-card shadow-sm overflow-hidden opacity-60 flex flex-col"
-              >
-                {body}
-              </div>
-            );
-          }
 
           return (
             <Link
