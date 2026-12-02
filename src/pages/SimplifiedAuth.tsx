@@ -143,11 +143,11 @@ const SimplifiedAuth = () => {
             <img
               src={FINTERNSHIP_LOGO_NAVY}
               alt="FINternship"
-              className="h-20 w-auto object-contain"
+              className="h-20 w-auto object-contain dark:brightness-0 dark:invert"
               decoding="async"
             />
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Sign in to your advisor learning dashboard—products, CMFAS, scripts, and practice tools.
+              Sign in to your advisor learning dashboard: products, CMFAS, scripts and practice tools.
             </p>
           </div>
 

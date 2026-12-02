@@ -117,7 +117,7 @@ export const TopNav = memo(function TopNav({
         <img
           src={FINTERNSHIP_LOGO_NAVY}
           alt="FINternship"
-          className="h-8 w-auto object-contain"
+          className="h-8 w-auto object-contain dark:brightness-0 dark:invert"
           decoding="async"
         />
       </NavLink>
