@@ -417,7 +417,7 @@ export function StudyProgressPanel() {
                 Active Learners
                 {/* "Active" here is question bank study, not signing in; say so, or a learner seen yesterday reads as wrongly At Risk. */}
                 <InfoTip label="What Active and At Risk mean">
-                  Counts question bank study only. Active: studied in the last {AT_RISK_INACTIVITY_DAYS} days with at least 50% of the questions they started mastered. At Risk: no study for {AT_RISK_INACTIVITY_DAYS} days, or under 50% mastered.
+                  Counts question bank study only. Active: studied in the last {AT_RISK_INACTIVITY_DAYS} days with at least 50% of the questions in the banks they have started mastered. At Risk: no study for {AT_RISK_INACTIVITY_DAYS} days, or under 50% mastered.
                 </InfoTip>
               </span>
               <Activity className="h-4 w-4 text-emerald-500" />
