@@ -468,6 +468,7 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
             size="sm"
             onClick={prev}
             disabled={index === 0}
+            aria-label="Back"
             className="min-h-[44px] justify-center text-white hover:bg-white/10 hover:text-white disabled:opacity-30 sm:w-auto"
           >
             <ArrowLeft className="h-4 w-4 sm:mr-2" />
