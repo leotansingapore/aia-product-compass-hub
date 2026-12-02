@@ -1,9 +1,9 @@
-import { useState, useRef, useCallback } from 'react';
+import { useState, useRef, useCallback, useEffect } from 'react';
 
 import { VideoEditingLayout } from './VideoEditingLayout';
 import { VideoEditingActions } from './VideoEditingActions';
 import { VideoOrderActions } from './VideoOrderActions';
-import { useFolderManagement } from '@/hooks/useFolderManagement';
+import { useFolderManagement, hasUnsavedFolders } from '@/hooks/useFolderManagement';
 import { useVideoActions } from '@/hooks/useVideoActions';
 import { useVideoOrderChanges } from '@/hooks/useVideoOrderChanges';
 import { useToast } from '@/hooks/use-toast';
@@ -31,6 +31,8 @@ interface VideoEditingInterfaceProps {
   /** Enables the ActionStepsEditor above the rich-content editor. Parent
    *  page sets this to `true` for CMFAS products only. */
   showActionSteps?: boolean;
+  /** Told whenever unsaved work (order, content, new empty folders) appears or clears, so the page can warn before closing the editor. */
+  onPendingChange?: (pending: boolean) => void;
 }
 
 export function VideoEditingInterface({
@@ -53,6 +55,7 @@ export function VideoEditingInterface({
   onCancel,
   onCreateCategory,
   showActionSteps = false,
+  onPendingChange,
 }: VideoEditingInterfaceProps) {
   console.log('🎬 VideoEditingInterface: Rendering editing interface', {
     editVideosCount: editVideos?.length || 0,
@@ -100,6 +103,15 @@ export function VideoEditingInterface({
       setSidebarSaveStatus('idle');
     }
   }, [onSave, videoOrderChanges.pendingVideos]);
+
+  // Folder order is saved through page order, so reorders, content edits and page-less new folders cover every unsaved change.
+  const hasPendingChanges =
+    videoOrderChanges.hasPendingChanges ||
+    hasContentChanges ||
+    hasUnsavedFolders(emptyFolders, videoOrderChanges.pendingVideos);
+  useEffect(() => {
+    onPendingChange?.(hasPendingChanges);
+  }, [hasPendingChanges, onPendingChange]);
 
   // Wrapper to update both pendingVideos and parent's editVideos when content is edited
   const handleUpdateVideo = (index: number, updatedVideo: TrainingVideo) => {

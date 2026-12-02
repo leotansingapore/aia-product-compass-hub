@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback, useMemo } from "react";
 import { useParams, useNavigate, useLocation, useSearchParams } from "react-router-dom";
 import { Eye, Pencil } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { ProductHeader } from "@/components/product-detail/ProductHeader";
 import { ProductUsefulLinks } from "@/components/product-detail/ProductUsefulLinks";
@@ -116,6 +117,15 @@ export default function ProductDetail() {
   const [searchParams, setSearchParams] = useSearchParams();
   const editing = searchParams.get("edit") === "1";
   const isAdminMode = isAdmin && editing;
+  // Reorders, new folders and unsaved edits live in the editor, so closing it loses them: ask first.
+  const [editorPending, setEditorPending] = useState(false);
+  const [confirmDiscard, setConfirmDiscard] = useState(false);
+  useEffect(() => {
+    if (!isAdminMode || !editorPending) return;
+    const warn = (e: BeforeUnloadEvent) => e.preventDefault();
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [isAdminMode, editorPending]);
 
   const coreRedirect = productSlugOrId ? LEGACY_TO_CORE_SLUG[productSlugOrId] : undefined;
 
@@ -255,13 +265,24 @@ export default function ProductDetail() {
   const hasExamProduct = PRODUCTS_WITH_EXAMS.has(product.id);
   const showContinueLearning = hasStudyProduct || hasExamProduct;
   const continueOriginalSlug = getOriginalSlug(product.id);
-  // Leaving the editor keeps unsaved changes: they live in useVideoManagement, not the editor.
-  const toggleEditing = () =>
-    setSearchParams((p) => {
-      if (editing) p.delete("edit");
-      else p.set("edit", "1");
-      return p;
-    });
+  const setEditing = (on: boolean) =>
+    setSearchParams(
+      (p) => {
+        if (on) p.set("edit", "1");
+        else p.delete("edit");
+        return p;
+      },
+      { replace: true },
+    );
+  const toggleEditing = () => {
+    if (editing && editorPending) setConfirmDiscard(true);
+    else setEditing(!editing);
+  };
+  const discardAndClose = () => {
+    videoManagement.handleCancel();
+    setEditorPending(false);
+    setEditing(false);
+  };
   const editLabel = (
     <>
       {editing ? <Eye className="mr-1.5 h-4 w-4" /> : <Pencil className="mr-1.5 h-4 w-4" />}
@@ -311,6 +332,23 @@ export default function ProductDetail() {
           onDescriptionEdit={isAdminMode ? (newDesc) => handleUpdate('description', newDesc) : undefined}
         />
         
+        <AlertDialog open={confirmDiscard} onOpenChange={setConfirmDiscard}>
+          <AlertDialogContent>
+            <AlertDialogHeader>
+              <AlertDialogTitle>Close the editor without saving?</AlertDialogTitle>
+              <AlertDialogDescription>
+                Some changes are not saved yet, such as a new order or a new folder. Keep editing to save them, or discard them.
+              </AlertDialogDescription>
+            </AlertDialogHeader>
+            <AlertDialogFooter>
+              <AlertDialogCancel>Keep editing</AlertDialogCancel>
+              <AlertDialogAction className="bg-destructive text-destructive-foreground hover:bg-destructive/90" onClick={discardAndClose}>
+                Discard changes
+              </AlertDialogAction>
+            </AlertDialogFooter>
+          </AlertDialogContent>
+        </AlertDialog>
+
         {/* Floating AI Assistant Chat - outside containing div to ensure fixed positioning works */}
         <FloatingAIChat
           productId={product.id}
@@ -359,6 +397,7 @@ export default function ProductDetail() {
                     onCancel={() => videoManagement.handleCancel()}
                     onCreateCategory={videoManagement.addEmptyFolder}
                     showActionSteps={product ? CMFAS_PRODUCT_IDS.has(product.id) : false}
+                    onPendingChange={setEditorPending}
                   />
                 </ErrorBoundary>
               ) : (
