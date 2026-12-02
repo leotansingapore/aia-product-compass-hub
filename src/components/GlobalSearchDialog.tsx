@@ -413,7 +413,7 @@ export function GlobalSearchDialog({
       ? cheatSheets.map((s) => ({
           value: `cheat-${s.section}-${s.slug} ${s.title} ${s.description}`,
           title: s.title,
-          meta: `Cheat sheet · ${s.course ?? s.section}`,
+          meta: `Cheat sheet · ${(s.course ?? s.section).replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())}`,
           href: `/cheat-sheets/${s.section}/${s.slug}`,
           keywords: ["cheat sheet", "summary", ...s.tags],
         }))
@@ -722,16 +722,18 @@ export function GlobalSearchDialog({
 
   return (
     <Dialog open={open} onOpenChange={handleOpenChange}>
-      <DialogContent className="max-w-2xl overflow-hidden p-0 shadow-lg">
+      {/* The built-in close button becomes a full-height square at the end of the search row, so it no longer sits on the field. */}
+      <DialogContent className="max-w-2xl overflow-hidden p-0 shadow-lg [&>button]:right-0 [&>button]:top-0 [&>button]:flex [&>button]:h-12 [&>button]:w-12 [&>button]:items-center [&>button]:justify-center">
         <DialogTitle className="sr-only">Search everything</DialogTitle>
         <Command
           shouldFilter={false}
-          className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted-foreground [&_[cmdk-group]:not([hidden])_~[cmdk-group]]:pt-0 [&_[cmdk-group]]:px-2 [&_[cmdk-input-wrapper]_svg]:h-5 [&_[cmdk-input-wrapper]_svg]:w-5 [&_[cmdk-input]]:h-12 [&_[cmdk-item]]:px-2 [&_[cmdk-item]]:py-2.5 [&_[cmdk-item]_svg]:h-5 [&_[cmdk-item]_svg]:w-5"
+          className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted-foreground [&_[cmdk-group]:not([hidden])_~[cmdk-group]]:pt-0 [&_[cmdk-group]]:px-2 [&_[cmdk-input-wrapper]]:pr-12 [&_[cmdk-input-wrapper]_svg]:h-5 [&_[cmdk-input-wrapper]_svg]:w-5 [&_[cmdk-input]]:h-12 [&_[cmdk-item]]:px-2 [&_[cmdk-item]]:py-2.5 [&_[cmdk-item]_svg]:h-5 [&_[cmdk-item]_svg]:w-5"
         >
           <CommandInput
             value={query}
             onValueChange={setQuery}
-            placeholder="Search lessons, scripts, products, questions, anything…"
+            aria-label="Search everything"
+            placeholder="Search lessons, scripts, products"
           />
           <CommandList className="max-h-[min(28rem,60vh)]">
             {!hasQuery && (
@@ -761,7 +763,7 @@ export function GlobalSearchDialog({
                     >
                       <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground" />
                       <div className="min-w-0 flex-1">
-                        <p className="truncate text-sm font-medium">{entry.title}</p>
+                        <p className="line-clamp-2 text-sm font-medium">{entry.title}</p>
                         <p className="truncate text-xs text-muted-foreground">{entry.meta}</p>
                       </div>
                     </CommandItem>
@@ -791,7 +793,7 @@ export function GlobalSearchDialog({
                       >
                         <g.icon className="h-4 w-4 shrink-0 text-muted-foreground" />
                         <div className="min-w-0 flex-1">
-                          <p className="truncate text-sm font-medium">{entry.title}</p>
+                          <p className="line-clamp-2 text-sm font-medium">{entry.title}</p>
                           <p className="truncate text-xs text-muted-foreground">{entry.meta}</p>
                         </div>
                       </CommandItem>
@@ -813,7 +815,7 @@ export function GlobalSearchDialog({
                     >
                       <Search className="h-4 w-4 shrink-0 text-muted-foreground" />
                       <div className="min-w-0 flex-1">
-                        <p className="truncate text-sm font-medium">{entry.title}</p>
+                        <p className="line-clamp-2 text-sm font-medium">{entry.title}</p>
                         <p className="truncate text-xs text-muted-foreground">{entry.meta}</p>
                       </div>
                     </CommandItem>
