@@ -69,6 +69,12 @@ describe("lastActiveLabel", () => {
     expect(lastActiveLabel(daysAgo(9), NOW)).toBe("9 days ago");
     expect(lastActiveLabel(null, NOW)).toBe("never");
   });
+  it("goes by the Singapore calendar date, not 24-hour blocks", () => {
+    const nineAm = Date.parse("2026-12-02T09:00:00+08:00");
+    expect(lastActiveLabel("2026-12-01T23:00:00+08:00", nineAm)).toBe("yesterday");
+    expect(lastActiveLabel("2026-12-02T00:30:00+08:00", nineAm)).toBe("today");
+    expect(lastActiveLabel("2026-11-29T23:30:00+08:00", nineAm)).toBe("3 days ago");
+  });
 });
 
 describe("summarizeWeek", () => {

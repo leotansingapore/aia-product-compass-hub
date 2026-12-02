@@ -52,9 +52,14 @@ export function quizAverage(rows: { score: number | null; total_questions: numbe
   return pcts.length ? Math.round(pcts.reduce((a, b) => a + b, 0) / pcts.length) : null;
 }
 
+// Singapore has no daylight saving, so its calendar date is UTC shifted 8 hours.
+const sgDate = (t: number) => Math.floor((t + 8 * 3_600_000) / DAY_MS);
+
+/** "today", "yesterday" or "N days ago" by Singapore calendar date, so 23:00 last night reads as yesterday at 09:00. */
 export function lastActiveLabel(iso: string | null | undefined, now = Date.now()): string {
-  const d = daysSince(iso, now);
-  if (!Number.isFinite(d)) return "never";
+  const t = iso ? new Date(iso).getTime() : NaN;
+  if (Number.isNaN(t)) return "never";
+  const d = sgDate(now) - sgDate(t);
   if (d <= 0) return "today";
   if (d === 1) return "yesterday";
   return `${d} days ago`;
