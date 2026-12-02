@@ -363,7 +363,7 @@ export function StudyProgressPanel() {
   // Top performers leaderboard
   const topPerformers = useMemo(() => {
     return statsWithStatus
-      .filter((s) => s.has_studied)
+      .filter((s) => s.mastery_pct > 0)
       .sort((a, b) => b.mastery_pct - a.mastery_pct)
       .slice(0, 3);
   }, [statsWithStatus]);
@@ -523,7 +523,7 @@ export function StudyProgressPanel() {
             </CardHeader>
             <CardContent>
               {topPerformers.length === 0 ? (
-                <p className="text-xs text-muted-foreground italic">No learners yet</p>
+                <p className="text-xs text-muted-foreground italic">No one has mastered a question yet</p>
               ) : (
                 <div className="space-y-2">
                   {topPerformers.map((stat, idx) => {

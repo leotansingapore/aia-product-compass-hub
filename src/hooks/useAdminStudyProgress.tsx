@@ -115,6 +115,12 @@ export function useAdminStudyProgress() {
           });
         }
 
+        const totalMastered = userRows.filter((r) => r.mastered).length;
+        // Mastery % is calculated across products the user has ENGAGED with,
+        // not the entire question bank (which would produce tiny, misleading %s).
+        // Summed before the stubs below are added, or every product counts.
+        const touchedTotalQuestions = breakdown.reduce((sum, b) => sum + b.study_total, 0);
+
         // Pad breakdown with stubs for products the user hasn't touched yet
         const touchedSlugs = new Set(breakdown.map((b) => b.product_slug));
         for (const slug of PRODUCT_SLUGS) {
@@ -129,10 +135,6 @@ export function useAdminStudyProgress() {
           }
         }
 
-        const totalMastered = userRows.filter((r) => r.mastered).length;
-        // Mastery % is calculated across products the user has ENGAGED with,
-        // not the entire question bank (which would produce tiny, misleading %s)
-        const touchedTotalQuestions = breakdown.reduce((sum, b) => sum + b.study_total, 0);
         const masteryPct = touchedTotalQuestions > 0
           ? Math.round((totalMastered / touchedTotalQuestions) * 100)
           : 0;
