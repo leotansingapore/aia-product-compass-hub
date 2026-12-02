@@ -4,15 +4,18 @@ import {
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
+  ChevronDown,
   ChevronRight,
   ExternalLink,
   Loader2,
+  Lock,
   Upload,
   X,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Input } from '@/components/ui/input';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Skeleton } from '@/components/ui/skeleton';
 import { cn } from '@/lib/utils';
 import { useChecklistProgress } from '@/hooks/useChecklistProgress';
@@ -597,6 +600,8 @@ export function StudyDeskStepFlow({
     slideIndex,
   ]);
 
+  const [stepsOpen, setStepsOpen] = useState(false);
+
   // While progress data hydrates, render a skeleton that mirrors the real
   // StudyDeskStepFlow layout so the user perceives the page as already loaded
   // — only the actual data fields are placeholders. Avoids the bad-UX flash
@@ -618,12 +623,64 @@ export function StudyDeskStepFlow({
             {roomTitle}
           </p>
         </div>
-        <p
-          className={cn('shrink-0 text-xs font-semibold tabular-nums sm:text-sm', cmfasRoom.brassText)}
-          data-testid="get-ready-progress"
-        >
-          {getReadyProgressLabel(slide)}
-        </p>
+        <Popover open={stepsOpen} onOpenChange={setStepsOpen}>
+          <PopoverTrigger asChild>
+            <button
+              type="button"
+              aria-live="polite"
+              className={cn(
+                'inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-md px-1 text-xs font-semibold tabular-nums hover:bg-primary/10 sm:text-sm',
+                cmfasRoom.brassText,
+              )}
+              data-testid="get-ready-progress"
+            >
+              {getReadyProgressLabel(slide)}
+              <ChevronDown className="h-3.5 w-3.5" aria-hidden />
+            </button>
+          </PopoverTrigger>
+          <PopoverContent align="end" className="w-72 p-1">
+            <ol aria-label="Get ready steps">
+              {GET_READY_STEPS.map((step, i) => {
+                const complete = isItemCompleted(step.id);
+                const current = step.id === slide.sectionId;
+                // Same target as the old step circles: the step's first unfinished slide, else its first slide.
+                const firstSlide = GET_READY_SLIDES.findIndex((s) => s.sectionId === step.id);
+                const firstOpen = GET_READY_SLIDES.findIndex((s) => s.sectionId === step.id && !isSlideDone(s.slideId));
+                const target = firstOpen === -1 ? firstSlide : firstOpen;
+                const reachable = canAccessSlideIndex(target, slideIndex, isSlideDone);
+                return (
+                  <li key={step.id}>
+                    <button
+                      type="button"
+                      disabled={!reachable}
+                      aria-current={current ? 'step' : undefined}
+                      onClick={() => {
+                        goToIndex(target);
+                        setStepsOpen(false);
+                      }}
+                      className={cn(
+                        'flex min-h-[44px] w-full items-center gap-2 rounded-md px-2 text-left text-sm hover:bg-primary/10 disabled:cursor-not-allowed disabled:opacity-50',
+                        current && 'font-semibold',
+                      )}
+                    >
+                      {complete ? (
+                        <CheckCircle2 className={cn('h-4 w-4 shrink-0', cmfasRoom.positiveText)} aria-hidden />
+                      ) : !reachable ? (
+                        <Lock className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
+                      ) : (
+                        <span className="w-4 shrink-0 text-center text-xs tabular-nums" aria-hidden>{i + 1}</span>
+                      )}
+                      <span className="min-w-0 flex-1">{i + 1}. {step.title}</span>
+                      <span className="sr-only">
+                        {complete ? 'done' : ''} {current ? 'current' : ''} {!reachable ? 'finish the earlier steps first' : ''}
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
+          </PopoverContent>
+        </Popover>
       </div>
 
       {/* Slide card */}
