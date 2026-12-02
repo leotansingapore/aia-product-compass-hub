@@ -4,6 +4,7 @@ import { MemoryRouter } from "react-router-dom";
 import { AnimatedOnboardingTour } from "./AnimatedOnboardingTour";
 
 vi.mock("@/hooks/useSimplifiedAuth", () => ({ useSimplifiedAuth: () => ({ user: { id: "u1", email: "sam@example.com" } }) }));
+vi.mock("@/hooks/useMyName", () => ({ useMyName: () => ({ name: "Sam", initial: "S" }) }));
 
 const withHover = (hover: boolean) => {
   window.matchMedia = ((q: string) => ({ matches: q.includes("hover: hover") ? hover : false, media: q, addEventListener() {}, removeEventListener() {} })) as unknown as typeof window.matchMedia;
