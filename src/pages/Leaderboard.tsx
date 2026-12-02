@@ -16,6 +16,7 @@ import {
 import { Link as RouterLink } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Badge } from "@/components/ui/badge";
 import {
   Table,
@@ -114,7 +115,7 @@ function prettyAssignment(slug: string): string {
 }
 
 function CompletedItemsPanel({ userId }: { userId: string }) {
-  const { data, isLoading, error } = useLearnerCompletedItems(userId, true);
+  const { data, isLoading, error, refetch } = useLearnerCompletedItems(userId, true);
 
   return (
     <div className="mt-3 border-t pt-3">
@@ -126,9 +127,12 @@ function CompletedItemsPanel({ userId }: { userId: string }) {
           <Loader2 className="h-3.5 w-3.5 animate-spin" /> Loading completions…
         </div>
       ) : error ? (
-        <div className="mt-2 text-xs text-destructive">
-          Couldn't load completed items:{" "}
-          {(error as { message?: string } | null)?.message ?? "Unknown error"}
+        <div className="mt-2">
+          <PageLoadError
+            inline
+            title="Couldn't load completed items. Check your connection and try again."
+            onRetry={() => void refetch()}
+          />
         </div>
       ) : !data || data.length === 0 ? (
         <div className="mt-2 text-xs italic text-muted-foreground">
@@ -465,12 +469,11 @@ export default function Leaderboard() {
       <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
     </div>
   ) : query.error ? (
-    <Card className="border-destructive/30 bg-destructive/5">
-      <CardContent className="p-4 text-sm text-destructive">
-        Failed to load leaderboard:{" "}
-        {(query.error as { message?: string } | null)?.message ?? "Unknown error"}
-      </CardContent>
-    </Card>
+    <PageLoadError
+      inline
+      title="Couldn't load the leaderboard. Check your connection and try again."
+      onRetry={() => void query.refetch()}
+    />
   ) : scopedTier ? (
     (() => {
       const tierRows = rows

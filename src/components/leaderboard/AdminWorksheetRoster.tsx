@@ -19,7 +19,7 @@ function fmtDate(iso: string | null): string {
 }
 
 export default function AdminWorksheetRoster({ enabled }: { enabled: boolean }) {
-  const { data, isLoading } = useQuery({
+  const { data, isLoading, error, refetch } = useQuery({
     queryKey: ["admin-worksheet-roster"],
     enabled,
     staleTime: 2 * 60_000,
@@ -53,7 +53,13 @@ export default function AdminWorksheetRoster({ enabled }: { enabled: boolean }) 
         saved worksheet (read-only).
       </p>
 
-      {isLoading ? (
+      {error ? (
+        <PageLoadError
+          inline
+          title="Couldn't load the worksheets. Check your connection and try again."
+          onRetry={() => void refetch()}
+        />
+      ) : isLoading ? (
         <div className="flex items-center justify-center py-8">
           <Loader2 className="h-5 w-5 animate-spin text-muted-foreground" />
         </div>

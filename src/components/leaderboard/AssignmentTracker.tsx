@@ -5,6 +5,7 @@ import { useSignedAssignmentUrl } from "@/hooks/useSignedAssignmentUrl";
 import { Check, Clock, ExternalLink, FileText, Loader2, Search, Users2 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import AdminWorksheetRoster from "@/components/leaderboard/AdminWorksheetRoster";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -177,7 +178,7 @@ function HeaderCell({ col, count, total }: { col: TrackerColumn; count: number; 
 }
 
 export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
-  const { data, isLoading, error } = useAssignmentTracker(enabled);
+  const { data, isLoading, error, refetch } = useAssignmentTracker(enabled);
   const [filter, setFilter] = useState("");
   const [view, setView] = useState<CellView | null>(null);
 
@@ -205,12 +206,11 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
 
   if (error) {
     return (
-      <Card className="border-destructive/30 bg-destructive/5">
-        <CardContent className="p-4 text-sm text-destructive">
-          Couldn't load the assignment tracker:{" "}
-          {(error as { message?: string } | null)?.message ?? "Unknown error"}
-        </CardContent>
-      </Card>
+      <PageLoadError
+        inline
+        title="Couldn't load the assignment tracker. Check your connection and try again."
+        onRetry={() => void refetch()}
+      />
     );
   }
 

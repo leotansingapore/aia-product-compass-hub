@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react';
+import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { InfoTip } from '@/components/InfoTip';
 import { Input } from '@/components/ui/input';
@@ -401,11 +402,7 @@ export function StudyProgressPanel() {
   if (loading) return <LoadingState message="Loading study progress..." />;
 
   if (error) {
-    return (
-      <Card>
-        <CardContent className="p-8 text-center text-destructive">{error}</CardContent>
-      </Card>
-    );
+    return <PageLoadError inline title="Couldn't load study progress. Check your connection and try again." onRetry={() => void refetch()} />;
   }
 
   const filterTabs: Array<{ key: StatusFilter; label: string; count: number; icon: React.ElementType }> = [

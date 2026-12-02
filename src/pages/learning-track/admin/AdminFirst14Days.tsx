@@ -4,6 +4,7 @@ import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { fetchAllRows } from "@/lib/fetchAllRows";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
@@ -165,11 +166,7 @@ export default function AdminFirst14Days() {
 
   if (query.isError) {
     return (
-      <Card>
-        <CardContent className="p-6 text-sm text-destructive">
-          Failed to load learner progress: {(query.error as Error).message}
-        </CardContent>
-      </Card>
+      <PageLoadError inline title="Couldn't load learner progress. Check your connection and try again." onRetry={() => void query.refetch()} />
     );
   }
 

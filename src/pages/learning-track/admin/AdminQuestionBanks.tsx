@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Loader2, ChevronDown, ChevronRight, ArrowUpDown } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
@@ -34,7 +35,7 @@ function staleLabel(iso: string | null): string {
 }
 
 export default function AdminQuestionBanks() {
-  const { stats, loading, error } = useAdminStudyProgress();
+  const { stats, loading, error, refetch } = useAdminStudyProgress();
   const isMobile = useIsMobile();
   const [filter, setFilter] = useState("");
   const [sortKey, setSortKey] = useState<SortKey>("mastery");
@@ -94,13 +95,7 @@ export default function AdminQuestionBanks() {
   }
 
   if (error) {
-    return (
-      <Card>
-        <CardContent className="p-6 text-sm text-destructive">
-          Failed to load question bank progress: {error}
-        </CardContent>
-      </Card>
-    );
+    return <PageLoadError inline title="Couldn't load question bank progress. Check your connection and try again." onRetry={() => void refetch()} />;
   }
 
   const activeLearners = stats.filter((l) => l.has_studied);

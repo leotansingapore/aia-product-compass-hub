@@ -79,9 +79,11 @@ export function useFeedback() {
 export function useAdminFeedback() {
   const [loading, setLoading] = useState(false);
   const [items, setItems] = useState<FeedbackSubmission[]>([]);
+  const [loadFailed, setLoadFailed] = useState(false);
 
   const fetchAll = async () => {
     setLoading(true);
+    setLoadFailed(false);
     try {
       const { data, error } = await supabase
         .from('feedback_submissions')
@@ -89,6 +91,9 @@ export function useAdminFeedback() {
         .order('created_at', { ascending: false });
       if (error) throw error;
       setItems((data ?? []) as FeedbackSubmission[]);
+    } catch {
+      // Shown as a Retry state; an empty list here would read as "no feedback".
+      setLoadFailed(true);
     } finally {
       setLoading(false);
     }
@@ -114,5 +119,5 @@ export function useAdminFeedback() {
     setItems(prev => prev.filter(i => i.id !== id));
   };
 
-  return { items, loading, fetchAll, updateStatus, deleteItem };
+  return { items, loading, loadFailed, fetchAll, updateStatus, deleteItem };
 }

@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { PageLoadError } from "@/components/PageLoadError";
 import { useQuery } from "@tanstack/react-query";
 import {
   Loader2,
@@ -310,7 +311,7 @@ export function TeamMemberDetail({
   qbCorrect: number;
   catalog: CoreVideoCatalogRow[];
 }) {
-  const { data, isLoading, error } = useLearnerCompletedItems(userId, true);
+  const { data, isLoading, error, refetch } = useLearnerCompletedItems(userId, true);
   const defsQuery = useAssignmentDefs();
 
   const bySource = useMemo(() => {
@@ -323,18 +324,23 @@ export function TeamMemberDetail({
     return map;
   }, [data]);
 
+  if (error || defsQuery.error) {
+    return (
+      <PageLoadError
+        inline
+        title="Couldn't load this person's progress. Check your connection and try again."
+        onRetry={() => {
+          if (error) void refetch();
+          if (defsQuery.error) void defsQuery.refetch();
+        }}
+      />
+    );
+  }
+
   if (isLoading || defsQuery.isLoading) {
     return (
       <div className="flex items-center gap-2 py-4 text-xs text-muted-foreground">
         <Loader2 className="h-3.5 w-3.5 animate-spin" /> Loading full progress…
-      </div>
-    );
-  }
-
-  if (error) {
-    return (
-      <div className="py-3 text-xs text-destructive">
-        Couldn't load progress detail: {(error as Error).message}
       </div>
     );
   }

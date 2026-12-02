@@ -19,6 +19,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -279,9 +280,15 @@ export default function TeamProgress() {
     }
   };
 
+  // Error wins over loading: a failed query leaves denominators null, which kept the spinner forever.
+  const loadError = teamQuery.error ?? catalogQuery.error ?? defsQuery.error;
   const loading =
     teamQuery.isLoading || catalogQuery.isLoading || defsQuery.isLoading || !denominators;
-  const loadError = teamQuery.error ?? catalogQuery.error;
+  const retry = () => {
+    if (teamQuery.error) void teamQuery.refetch();
+    if (catalogQuery.error) void catalogQuery.refetch();
+    if (defsQuery.error) void defsQuery.refetch();
+  };
 
   return (
     <div className="mx-auto max-w-6xl space-y-4 p-4 sm:p-6">
@@ -312,16 +319,16 @@ export default function TeamProgress() {
         </div>
       </div>
 
-      {loading ? (
+      {loadError ? (
+        <PageLoadError
+          inline
+          title="Couldn't load team progress. Check your connection and try again."
+          onRetry={retry}
+        />
+      ) : loading ? (
         <div className="flex items-center justify-center py-20">
           <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
         </div>
-      ) : loadError ? (
-        <Card className="border-destructive/30 bg-destructive/5">
-          <CardContent className="p-4 text-sm text-destructive">
-            Failed to load team progress: {(loadError as Error).message}
-          </CardContent>
-        </Card>
       ) : (
         <>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">

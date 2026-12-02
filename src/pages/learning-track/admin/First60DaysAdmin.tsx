@@ -7,6 +7,7 @@ import { Switch } from "@/components/ui/switch";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { toast } from "@/hooks/use-toast";
 import { useIsMobile } from "@/hooks/use-mobile";
@@ -78,6 +79,11 @@ export default function First60DaysAdmin() {
     if (draft && draft[key as keyof DayMeta] !== undefined) return draft[key as keyof DayMeta] as DayMeta[K];
     return byDay[dayNumber]?.[key];
   };
+
+  // Without the saved day settings the Day URLs tab would show blank fields that look editable.
+  if (metaQuery.error) {
+    return <PageLoadError inline title="Couldn't load the day settings. Check your connection and try again." onRetry={() => void metaQuery.refetch()} />;
+  }
 
   if (metaQuery.isLoading) {
     return (

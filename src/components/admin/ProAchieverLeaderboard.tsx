@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
@@ -63,7 +64,7 @@ export function ProAchieverLeaderboard() {
 
   if (loading) return <LoadingState message="Loading leaderboard…" />;
   if (error) return (
-    <Card><CardContent className="p-8 text-center text-destructive">{error}</CardContent></Card>
+    <PageLoadError inline title="Couldn't load quiz scores. Check your connection and try again." onRetry={() => void refetch()} />
   );
 
   const topScore = leaderboard[0]?.best_score_pct ?? 0;

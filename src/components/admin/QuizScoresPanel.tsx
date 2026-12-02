@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { PageLoadError } from "@/components/PageLoadError";
+import { InfoTip } from "@/components/InfoTip";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
@@ -337,11 +339,7 @@ export function QuizScoresPanel() {
   if (loading) return <LoadingState message="Loading quiz score data..." />;
 
   if (error)
-    return (
-      <Card>
-        <CardContent className="p-8 text-center text-destructive">{error}</CardContent>
-      </Card>
-    );
+    return <PageLoadError inline title="Couldn't load quiz scores. Check your connection and try again." onRetry={() => void refetch()} />;
 
   const filterTabs: Array<{ key: QuizStatusFilter; label: string; count: number }> = [
     { key: 'all', label: 'All', count: totalUsers },

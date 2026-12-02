@@ -14,6 +14,7 @@ import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
 import { fetchAllRows } from "@/lib/fetchAllRows";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -290,11 +291,7 @@ export default function AdminAssignments() {
 
   if (query.isError) {
     return (
-      <Card>
-        <CardContent className="p-6 text-sm text-destructive">
-          Failed to load submissions: {(query.error as Error).message}
-        </CardContent>
-      </Card>
+      <PageLoadError inline title="Couldn't load submissions. Check your connection and try again." onRetry={() => void query.refetch()} />
     );
   }
 

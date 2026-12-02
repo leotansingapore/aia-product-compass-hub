@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { PageLoadError } from "@/components/PageLoadError";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
@@ -260,11 +261,7 @@ export function VideoProgressPanel() {
   if (loading) return <LoadingState message="Loading video progress data..." />;
 
   if (error)
-    return (
-      <Card>
-        <CardContent className="p-8 text-center text-destructive">{error}</CardContent>
-      </Card>
-    );
+    return <PageLoadError inline title="Couldn't load video progress. Check your connection and try again." onRetry={() => void refetch()} />;
 
   return (
     <div className="space-y-4 sm:space-y-6">

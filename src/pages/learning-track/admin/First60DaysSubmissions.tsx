@@ -3,6 +3,7 @@ import { Loader2, ChevronDown, ChevronRight } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { Card, CardContent } from "@/components/ui/card";
+import { PageLoadError } from "@/components/PageLoadError";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import {
@@ -138,12 +139,11 @@ export default function First60DaysSubmissions() {
 
   if (query.error) {
     return (
-      <Card className="border-destructive/30 bg-destructive/5">
-        <CardContent className="p-4 text-sm text-destructive">
-          Failed to load submissions:{" "}
-          {query.error instanceof Error ? query.error.message : "Unknown error"}
-        </CardContent>
-      </Card>
+      <PageLoadError
+        inline
+        title="Couldn't load submissions. Check your connection and try again."
+        onRetry={() => void query.refetch()}
+      />
     );
   }
 
