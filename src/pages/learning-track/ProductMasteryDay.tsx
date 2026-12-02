@@ -20,6 +20,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
+import { useDayTabJump } from "@/hooks/useDayTabJump";
 import { cn } from "@/lib/utils";
 import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
 import { PageJumpIndex } from "@/components/navigation/PageJumpIndex";
@@ -105,6 +106,7 @@ export default function ProductMasteryDay() {
   const [day, setDay] = useState<Day | undefined>(undefined);
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState<string>("read");
+  const { tabsRef, goToTab } = useDayTabJump(setActiveTab);
   const progress = useProductMasteryProgress();
   const { markRead, isQuizPassed, isDayComplete, isUnlocked, isLoading: progressLoading } = progress;
   const { isActualAdmin } = useAdmin();
@@ -182,10 +184,7 @@ export default function ProductMasteryDay() {
     return () => window.removeEventListener("scroll", onScroll);
   }, [day, activeTab, quizPassed]);
 
-  const goToQuiz = () => {
-    setActiveTab("quiz");
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
+  const goToQuiz = () => goToTab("quiz");
 
   // Gate on BOTH the markdown chunk AND the progress query. If we render the
   // lock screen on a stale-empty progress map, the user sees a phantom "Day
@@ -309,7 +308,7 @@ export default function ProductMasteryDay() {
         </div>
       </section>
 
-      <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
+      <Tabs ref={tabsRef} value={activeTab} onValueChange={setActiveTab} className="w-full scroll-mt-4">
         <TabsList className="inline-flex h-auto w-full justify-start gap-1 overflow-x-auto rounded-xl border border-border/60 bg-card/80 p-1 shadow-sm backdrop-blur">
           <TabsTrigger
             value="read"

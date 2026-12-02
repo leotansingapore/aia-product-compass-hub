@@ -10,7 +10,6 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
-  CheckCircle2,
   Film,
   ClipboardCheck,
   NotebookPen,
@@ -21,7 +20,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Badge } from "@/components/ui/badge";
+import { DayStatusRow } from "@/components/learning-track/DayStatusRow";
+import { useDayTabJump } from "@/hooks/useDayTabJump";
 import { cn } from "@/lib/utils";
 import { useScrollToHash } from "@/hooks/useScrollToHash";
 import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
@@ -34,25 +34,6 @@ import { DayReflection } from "@/components/first-60-days/DayReflection";
 import { dayProgressPct } from "@/components/learning-track/dayProgress";
 
 const BASE = "/learning-track/next-60-days";
-
-type StatusChipProps = { icon: typeof BookOpen; label: string; done: boolean; dim?: boolean; onClick?: () => void };
-
-function StatusChip({ icon: Icon, label, done, dim = false, onClick }: StatusChipProps) {
-  // A chip with onClick opens its tab, so it is a real button (F70).
-  const Tag = onClick ? "button" : "span";
-  return (
-    <Tag type={onClick ? "button" : undefined} onClick={onClick} className={cn(
-      "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors",
-      onClick && "hover:border-primary/50",
-      done ? "border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
-        : dim ? "border-border/60 bg-muted/40 text-muted-foreground"
-        : "border-border/80 bg-background/60 text-foreground/80",
-    )}>
-      {done ? <CheckCircle2 className="h-3 w-3" /> : <Icon className="h-3 w-3" />}
-      {label}
-    </Tag>
-  );
-}
 
 function WeekWrapup({ weekNumber }: { weekNumber: number }) {
   const [body, setBody] = useState<string | null>(null);
@@ -85,6 +66,7 @@ export default function Next60DaysDay() {
   const [day, setDay] = useState<Day | undefined>(undefined);
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState<string>("read");
+  const { tabsRef, goToTab } = useDayTabJump(setActiveTab);
   const [showStickyQuiz, setShowStickyQuiz] = useState(false);
   const progress = useNext60DaysProgress();
   const { isUnlocked, isDayComplete, isQuizPassed, isReflectionSubmitted, markRead, isLoading: progressLoading } = progress;
@@ -128,7 +110,6 @@ export default function Next60DaysDay() {
     return () => window.removeEventListener("scroll", onScroll);
   }, [day, activeTab, quizPassed]);
 
-  const goToTab = (tab: string) => { setActiveTab(tab); window.scrollTo({ top: 0, behavior: "smooth" }); };
   const goToQuiz = () => goToTab("quiz");
 
   // Gate on BOTH the markdown chunk AND the progress query. If we render the
@@ -210,15 +191,14 @@ export default function Next60DaysDay() {
               <span>{day.dayNumber} / {TOTAL_DAYS}</span>
             </div>
             <h1 className="font-serif text-[1.625rem] font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">{day.title}</h1>
-            <div className="flex flex-wrap items-center gap-2 pt-1">
-              {completed ? (
-                <Badge className="border-emerald-500/40 bg-emerald-500/10 text-emerald-700 hover:bg-emerald-500/15 dark:text-emerald-300"><CheckCircle2 className="mr-1 h-3 w-3" /> Day complete</Badge>
-              ) : (
-                <Badge variant="outline" className="bg-background/60">In progress</Badge>
-              )}
-              {hasReflection && <StatusChip icon={NotebookPen} label="Reflection" done={reflectionSubmitted} dim={!reflectionSubmitted} onClick={() => goToTab("reflection")} />}
-              {hasQuiz && <StatusChip icon={ClipboardCheck} label="Quiz" done={quizPassed} dim={!quizPassed} onClick={goToQuiz} />}
-            </div>
+            <DayStatusRow
+              completed={completed}
+              hasReflection={hasReflection}
+              reflectionSubmitted={reflectionSubmitted}
+              hasQuiz={hasQuiz}
+              quizPassed={quizPassed}
+              onOpenTab={goToTab}
+            />
 
             {progress.isActualAdmin && (
               <div className="flex flex-wrap items-center gap-2 pt-2">
@@ -253,7 +233,7 @@ export default function Next60DaysDay() {
       </section>
 
       {/* Tabs */}
-      <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
+      <Tabs ref={tabsRef} value={activeTab} onValueChange={setActiveTab} className="w-full scroll-mt-4">
         <TabsList className="inline-flex h-auto w-full justify-start gap-1 overflow-x-auto rounded-xl border border-border/60 bg-card/80 p-1 shadow-sm backdrop-blur">
           <TabsTrigger value="read" className="gap-1.5 rounded-lg px-3.5 py-2 min-h-11 sm:min-h-0 text-sm font-medium text-muted-foreground transition-all data-[state=active]:bg-gradient-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-elegant"><BookOpen className="h-4 w-4" /> Read</TabsTrigger>
           {hasReflection && (
