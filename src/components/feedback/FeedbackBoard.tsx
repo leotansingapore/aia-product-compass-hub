@@ -19,7 +19,7 @@
  * Every app's copy is an exact copy. Change it there, then run scripts/sync-dock.mjs.
  */
 
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 
 // ---------- types ----------
 
@@ -190,9 +190,12 @@ function paragraphs(body: string): Block[] {
   return blocks;
 }
 
-function initials(name: string | null) {
-  if (!name) return "?";
-  return name.trim().split(/\s+/).slice(0, 2).map((p) => p[0]?.toUpperCase() ?? "").join("") || "?";
+/** The first letter of the first two words. A bracketed tag is not part of a name, so
+ *  "Warren (VA)" reads W, not W(, and a quote in front of a word is skipped. */
+export function initials(name: string | null) {
+  const words = (name ?? "").replace(/\([^)]*\)|\[[^\]]*\]/g, " ").trim().split(/\s+/);
+  const letters = words.map((w) => w.match(/[\p{L}\p{N}]/u)?.[0] ?? "").filter(Boolean);
+  return letters.slice(0, 2).join("").toUpperCase() || "?";
 }
 
 function hue(seed: string | null) {
@@ -287,6 +290,8 @@ class Api {
         "X-Voter": this.voter,
         ...(init?.headers ?? {}),
       },
+    }).catch(() => {
+      throw new Error("Could not reach us. Check your connection and try again.");
     });
     const data = (await res.json().catch(() => ({}))) as { error?: string } & T;
     if (!res.ok) throw new Error(data.error || "Something went wrong. Try again.");
@@ -349,12 +354,22 @@ class Api {
 
 const btn = {
   primary:
-    "inline-flex h-9 items-center justify-center gap-2 rounded-md bg-primary px-3.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md bg-primary px-3.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:pointer-events-none disabled:opacity-50",
   outline:
-    "inline-flex h-9 items-center justify-center gap-2 rounded-md border border-border bg-background px-3.5 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md border border-border bg-background px-3.5 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
   ghost:
-    "inline-flex h-9 items-center justify-center gap-2 rounded-md px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
 };
+
+/**
+ * What one app may change about how the board looks, from the props on its mount. Each
+ * default is the board every other app has, so a look one app asked for never reaches the
+ * rest. Touch targets are not here: they are classes that apply only under the root's
+ * data-touch-targets attribute (see FeedbackBoard's props).
+ */
+type Look = { hints: boolean; initials: (name: string | null) => string };
+const LookContext = createContext<Look>({ hints: true, initials });
+const useLook = () => useContext(LookContext);
 
 const input =
   "w-full rounded-md border border-border bg-background px-3 py-2 text-base placeholder:text-muted-foreground md:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
@@ -414,6 +429,7 @@ function MakerBadge() {
 }
 
 function Avatar({ name, size = 20 }: { name: string | null; size?: number }) {
+  const look = useLook();
   const h = hue(name);
   return (
     <span
@@ -421,7 +437,7 @@ function Avatar({ name, size = 20 }: { name: string | null; size?: number }) {
       className="inline-flex shrink-0 items-center justify-center rounded-full font-semibold"
       style={{ width: size, height: size, fontSize: size * 0.42, background: `hsl(${h} 45% 88%)`, color: `hsl(${h} 45% 30%)` }}
     >
-      {initials(name)}
+      {look.initials(name)}
     </span>
   );
 }
@@ -499,7 +515,14 @@ function Menu({
 
   return (
     <div className="relative" ref={box}>
-      <button type="button" aria-haspopup="menu" aria-expanded={open} aria-label={label} onClick={() => setOpen((o) => !o)}>
+      <button
+        type="button"
+        aria-haspopup="menu"
+        aria-expanded={open}
+        aria-label={label}
+        onClick={() => setOpen((o) => !o)}
+        className="in-data-[touch-targets]:pointer-coarse:flex in-data-[touch-targets]:pointer-coarse:min-h-11 in-data-[touch-targets]:pointer-coarse:items-center"
+      >
         {trigger(open)}
       </button>
       {open ? (
@@ -526,7 +549,7 @@ function MenuItem({ active, onClick, children }: { active?: boolean; onClick: ()
       type="button"
       role="menuitem"
       onClick={onClick}
-      className={`flex w-full items-center justify-between gap-3 px-3 py-2 text-left text-[13px] transition-colors hover:bg-accent hover:text-accent-foreground ${
+      className={`flex w-full items-center justify-between gap-3 px-3 py-2 in-data-[touch-targets]:pointer-coarse:min-h-11 text-left text-[13px] transition-colors hover:bg-accent hover:text-accent-foreground ${
         active ? "font-medium text-foreground" : "text-muted-foreground"
       }`}
     >
@@ -563,11 +586,13 @@ function VotePill({
   api,
   post,
   size = "md",
+  align = "start",
   onChange,
 }: {
   api: Api;
   post: Post;
   size?: "md" | "lg";
+  align?: "start" | "end";
   onChange?: (next: { voted: boolean; count: number }) => void;
 }) {
   const [state, setState] = useState({ voted: post.voted, count: post.vote_count });
@@ -576,6 +601,12 @@ function VotePill({
   // Fast clicks fire overlapping requests whose replies can land out of order; only the
   // newest click is allowed to write the server's answer into state.
   const seq = useRef(0);
+
+  useEffect(() => {
+    if (!error) return;
+    const t = window.setTimeout(() => setError(null), 6000);
+    return () => window.clearTimeout(t);
+  }, [error]);
 
   // The server snapshot is required in the Next.js apps that render this board on the server.
   const echo = useSyncExternalStore(subscribeVotes, () => voteEcho.get(post.number), () => undefined);
@@ -595,6 +626,7 @@ function VotePill({
     const ticket = ++seq.current;
     setState(next);
     publishVote(post.number, next);
+    onChange?.(next);
     setError(null);
     if (next.voted) {
       setPop(true);
@@ -610,6 +642,7 @@ function VotePill({
       if (ticket !== seq.current) return;
       setState(before);
       publishVote(post.number, before);
+      onChange?.(before);
       setError(err instanceof Error ? err.message : "Could not vote.");
     }
   }
@@ -624,7 +657,7 @@ function VotePill({
         aria-label={`${shown.voted ? "Remove your vote from" : "Vote for"} this post. ${shown.count} ${shown.count === 1 ? "vote" : "votes"} so far.`}
         title={shown.voted ? "Remove your vote" : "Vote for this"}
         className={`flex flex-col items-center justify-center gap-0.5 rounded-md border transition-all active:scale-[0.96] ${
-          lg ? "w-14 py-2" : "w-9 py-1"
+          lg ? "w-14 py-2" : "w-9 py-1 in-data-[touch-targets]:pointer-coarse:w-11"
         } ${
           shown.voted
             ? "border-primary bg-primary/10 text-foreground"
@@ -640,7 +673,7 @@ function VotePill({
         </span>
       </button>
       {error ? (
-        <p className="absolute left-1/2 top-full z-10 mt-1 w-40 -translate-x-1/2 rounded-md bg-destructive/15 px-2 py-1 text-center text-[11px] text-destructive">{error}</p>
+        <p className={`absolute top-full z-10 mt-1 w-40 rounded-md border border-destructive/40 bg-background px-2 py-1 text-[11px] text-destructive ${align === "end" ? "right-0 text-right" : "left-0 text-left"}`}>{error}</p>
       ) : null}
     </div>
   );
@@ -677,7 +710,7 @@ function TopBar({
   return (
     <header className="border-b border-border">
       {brand ? (
-        <div className="mx-auto flex w-full max-w-[960px] items-center gap-3 px-4 md:h-[59px] md:px-0 py-3 md:py-0">
+        <div className="mx-auto flex w-full max-w-[960px] items-center gap-3 px-4 md:h-[59px] lg:px-0 py-3 md:py-0">
           {(() => {
             const mark = (
               <>
@@ -708,7 +741,7 @@ function TopBar({
           </div>
         </div>
       ) : null}
-      <div className="mx-auto flex w-full max-w-[960px] items-center gap-1 px-2 sm:gap-5 sm:px-4 md:h-[42px] md:px-0">
+      <div className={`mx-auto flex w-full max-w-[960px] items-center gap-1 px-2 sm:gap-5 sm:px-4 md:h-[42px] ${brand ? "lg:px-0" : "md:px-0"}`}>
         <nav aria-label="Sections" className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto [scrollbar-width:none] sm:gap-5">
           {tabs.map((t) => (
             <button
@@ -759,6 +792,7 @@ function TopBar({
  * job, not the card's, so the same card also sits in a plain row on the roadmap.
  */
 function IdeaCard({ onRequest, row = false }: { onRequest: () => void; row?: boolean }) {
+  const { hints } = useLook();
   if (row) {
     return (
       <div className="flex flex-col gap-3 rounded-xl border border-border bg-card p-4 sm:flex-row sm:items-center sm:justify-between">
@@ -768,7 +802,7 @@ function IdeaCard({ onRequest, row = false }: { onRequest: () => void; row?: boo
           </span>
           <div>
             <p className="text-[15px] font-semibold">Got an idea?</p>
-            <p className="text-[13px] text-muted-foreground">Ask for it here, and vote on what gets built next.</p>
+            {hints ? <p className="text-[13px] text-muted-foreground">Ask for it here, and vote on what gets built next.</p> : null}
           </div>
         </div>
         <button type="button" onClick={onRequest} className={`${btn.primary} shrink-0`}>
@@ -783,7 +817,7 @@ function IdeaCard({ onRequest, row = false }: { onRequest: () => void; row?: boo
         <Icon path={ICONS.bulb} className="h-5 w-5" />
       </span>
       <h3 className="mt-3 text-[15px] font-semibold">Got an idea?</h3>
-      <p className="mt-1 text-[13px] leading-snug text-muted-foreground">Ask for it here, and vote on what gets built next.</p>
+      {hints ? <p className="mt-1 text-[13px] leading-snug text-muted-foreground">Ask for it here, and vote on what gets built next.</p> : null}
       <button type="button" onClick={onRequest} className={`${btn.primary} mt-4 w-full`}>
         Request a feature
       </button>
@@ -812,12 +846,47 @@ function RequestDialog({
   onCreated: (n: number) => void;
   onOpenPost: (n: number) => void;
 }) {
+  const panelRef = useRef<HTMLDivElement | null>(null);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") {
+        onClose();
+        return;
+      }
+      if (e.key !== "Tab") return;
+      const panel = panelRef.current;
+      if (!panel) return;
+      const focusable = Array.from(
+        panel.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+        ),
+      ).filter((el) => el.offsetParent !== null || el === document.activeElement);
+      if (focusable.length === 0) {
+        e.preventDefault();
+        return;
+      }
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const active = document.activeElement as HTMLElement | null;
+      if (!active || !panel.contains(active)) {
+        e.preventDefault();
+        (e.shiftKey ? last : first).focus();
+      } else if (e.shiftKey && active === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && active === last) {
+        e.preventDefault();
+        first.focus();
+      }
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    document.addEventListener("keydown", onKey);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      if (document.body.style.overflow === "hidden") document.body.style.overflow = prev;
+    };
   }, [onClose]);
   return (
     <div
@@ -826,7 +895,7 @@ function RequestDialog({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div role="dialog" aria-modal="true" aria-label="Request a feature" className="my-auto w-full max-w-xl rounded-xl border border-border bg-background text-foreground shadow-2xl">
+      <div ref={panelRef} role="dialog" aria-modal="true" aria-label="Request a feature" className="my-auto w-full max-w-xl rounded-xl border border-border bg-background text-foreground shadow-2xl">
         <header className="flex items-center justify-between gap-4 border-b border-border px-5 py-4">
           <h2 className="text-[15px] font-semibold">Request a feature</h2>
           <button type="button" onClick={onClose} aria-label="Close" className="rounded p-1 text-muted-foreground hover:bg-accent hover:text-foreground">
@@ -868,6 +937,7 @@ function RoadmapTab({
   onCategory: (c: Category) => void;
   onRequest: () => void;
 }) {
+  const { hints } = useLook();
   const [posts, setPosts] = useState<Post[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -980,11 +1050,22 @@ function RoadmapTab({
             </div>
           ))}
         </div>
+      ) : shown.length === 0 && posts.length > 0 ? (
+        <div className="mt-4 rounded-[10px] border border-border">
+          <Empty
+            title="Nothing matches these filters"
+            action={
+              <button type="button" className={btn.outline} onClick={() => setHidden(new Set())}>
+                Show all categories
+              </button>
+            }
+          />
+        </div>
       ) : shown.length === 0 ? (
         <div className="mt-4 rounded-[10px] border border-border">
           <Empty
             title="Nothing is on the roadmap yet"
-            body={`Once a request gets picked up it shows here, on its way from under review to being built. Ask for something and it starts in the Feedback tab.`}
+            body={hints ? `Once a request gets picked up it shows here, on its way from under review to being built. Ask for something and it starts in the Feedback tab.` : undefined}
             action={
               <button type="button" className={btn.primary} onClick={onRequest}>
                 Ask for something
@@ -1015,12 +1096,12 @@ function RoadmapTab({
                   <ul className="flex-1 space-y-4 overflow-y-auto p-4">
                     {items.map((p) => (
                       <li key={p.id} className="relative flex items-start gap-4">
-                        <div className="relative z-10">
+                        <div className="relative z-10 has-[p]:z-20">
                           <VotePill api={api} post={p} />
                         </div>
                         <div className="min-w-0 flex-1">
-                          <h4 className="text-[16px] leading-snug">
-                            <button type="button" onClick={() => onOpen(p.number)} className="text-left after:absolute after:inset-0 hover:underline">
+                          <h4 className="text-[16px] leading-snug [overflow-wrap:anywhere]">
+                            <button type="button" onClick={() => onOpen(p.number)} className="text-left [overflow-wrap:anywhere] after:absolute after:inset-0 hover:underline">
                               {p.title}
                             </button>
                           </h4>
@@ -1101,8 +1182,15 @@ function CreateCard({
   const hasIdentity = !!identity?.id;
 
   // A typed draft survives a closed tab; nobody loses an idea to a stray click.
+  const savedDraft = useRef(false);
   useEffect(() => {
-    if (draft.title || draft.body) storage(draftKey, JSON.stringify(draft));
+    if (draft.title || draft.body) {
+      storage(draftKey, JSON.stringify(draft));
+      savedDraft.current = true;
+    } else if (savedDraft.current) {
+      storage(draftKey, null);
+      savedDraft.current = false;
+    }
   }, [draft, draftKey]);
 
   // Picking a category in the rail should pre-set the kind of post being written. React
@@ -1351,7 +1439,8 @@ function FeedbackTab({
   status: ListStatus;
   category: Category | "all";
   q: string;
-  searchRef: React.RefObject<HTMLInputElement | null>;
+  /** Typed by shape: React 18 and React 19 type useRef(null) differently, and this file is in both. */
+  searchRef: { readonly current: HTMLInputElement | null };
   onSort: (s: Sort) => void;
   onStatus: (s: ListStatus) => void;
   onCategory: (c: Category | "all") => void;
@@ -1360,6 +1449,7 @@ function FeedbackTab({
   reloadKey: number;
   onReload: () => void;
 }) {
+  const { hints } = useLook();
   const [posts, setPosts] = useState<Post[] | null>(null);
   const [hasMore, setHasMore] = useState(false);
   const [total, setTotal] = useState(0);
@@ -1421,7 +1511,7 @@ function FeedbackTab({
               }`}
             >
               All posts
-              <span className="tabular-nums text-[12px] text-muted-foreground">{summary?.total ?? 0}</span>
+              {summary ? <span className="tabular-nums text-[12px] text-muted-foreground">{summary.total}</span> : null}
             </button>
           </li>
           {CATEGORIES.map((c) => (
@@ -1434,7 +1524,7 @@ function FeedbackTab({
                 }`}
               >
                 <span className="truncate">{c.plural}</span>
-                <span className="tabular-nums text-[12px] text-muted-foreground">{summary?.counts[c.value] ?? 0}</span>
+                {summary ? <span className="tabular-nums text-[12px] text-muted-foreground">{summary.counts[c.value] ?? 0}</span> : null}
               </button>
             </li>
           ))}
@@ -1443,9 +1533,11 @@ function FeedbackTab({
 
       <div className="min-w-0">
         <h1 className="text-[16px] font-semibold">{category === "all" ? "Feedback" : CATEGORIES.find((c) => c.value === category)?.plural}</h1>
-        <p className="mt-1 text-[14px] text-muted-foreground">
-          {board?.tagline ?? `Ask for what you need in ${appName}, see what everyone else has asked for, and vote so the most wanted work goes first.`}
-        </p>
+        {board?.tagline || hints ? (
+          <p className="mt-1 text-[14px] text-muted-foreground">
+            {board?.tagline ?? `Ask for what you need in ${appName}, see what everyone else has asked for, and vote so the most wanted work goes first.`}
+          </p>
+        ) : null}
 
         <div className="mt-4">
           <CreateCard
@@ -1532,7 +1624,6 @@ function FeedbackTab({
             filtered ? (
               <Empty
                 title="Nothing matches that"
-                body="Try another filter or a different search term."
                 action={
                   <button
                     type="button"
@@ -1548,7 +1639,7 @@ function FeedbackTab({
                 }
               />
             ) : (
-              <Empty title="Nothing here yet" body={`Be the first to say what ${appName} should do next. It takes about twenty seconds.`} />
+              <Empty title="Nothing here yet" />
             )
           ) : (
             <>
@@ -1556,8 +1647,8 @@ function FeedbackTab({
                 {posts.map((p) => (
                   <li key={p.id} className="relative flex items-start gap-4 px-4 py-4 transition-colors hover:bg-muted/30">
                     <div className="min-w-0 flex-1">
-                      <h3 className="text-[14px] font-semibold leading-snug">
-                        <button type="button" onClick={() => onOpen(p.number)} className="text-left after:absolute after:inset-0 hover:underline">
+                      <h3 className="text-[14px] font-semibold leading-snug [overflow-wrap:anywhere]">
+                        <button type="button" onClick={() => onOpen(p.number)} className="text-left [overflow-wrap:anywhere] after:absolute after:inset-0 hover:underline">
                           {p.pinned ? (
                             <span aria-label="Pinned" title="Pinned" className="mr-1.5 align-middle text-primary">
                               &#9679;
@@ -1566,7 +1657,7 @@ function FeedbackTab({
                           {p.title}
                         </button>
                       </h3>
-                      {p.body ? <p className="mt-1 line-clamp-2 text-[14px] leading-relaxed text-muted-foreground">{p.body}</p> : null}
+                      {p.body ? <p className="mt-1 line-clamp-2 text-[14px] leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">{p.body}</p> : null}
                       <div className="mt-2 flex flex-wrap items-center gap-2 text-[12px] text-muted-foreground">
                         <span className="inline-flex items-center gap-1">
                           <Icon path={ICONS.comment} className="h-3.5 w-3.5" />
@@ -1586,8 +1677,8 @@ function FeedbackTab({
                         ) : null}
                       </div>
                     </div>
-                    <div className="relative z-10">
-                      <VotePill api={api} post={p} />
+                    <div className="relative z-10 has-[p]:z-20">
+                      <VotePill api={api} post={p} align="end" />
                     </div>
                   </li>
                 ))}
@@ -1738,11 +1829,11 @@ function PostView({
           <div className="flex gap-3">
             <Avatar name={c.author_name} size={24} />
             <div className="min-w-0 flex-1">
-              <p className="text-[13px] font-semibold">
+              <p className="text-[13px] font-semibold [overflow-wrap:anywhere]">
                 {c.author_name || "Anonymous"}
                 {c.is_official ? <span className="ml-2 align-middle"><MakerBadge /></span> : null}
               </p>
-              <p className="mt-1 whitespace-pre-wrap text-[14px] leading-relaxed">{c.body}</p>
+              <p className="mt-1 whitespace-pre-wrap text-[14px] leading-relaxed [overflow-wrap:anywhere]">{c.body}</p>
               <p className="mt-1.5 flex items-center gap-2 text-[12px] text-muted-foreground">
                 <time dateTime={c.created_at}>{shortDate(c.created_at)}</time>
                 <span aria-hidden>&middot;</span>
@@ -1790,9 +1881,9 @@ function PostView({
               <p className="text-[13px] text-muted-foreground">
                 <span className="font-semibold text-foreground">{appName}</span> merged in a post:
               </p>
-              <div className="mt-2 rounded-lg border border-border p-3">
-                <p className="text-[14px] font-medium">{d.title}</p>
-                {d.body ? <p className="mt-1 line-clamp-3 text-[13px] leading-relaxed text-muted-foreground">{d.body}</p> : null}
+              <div className="mt-2 rounded-lg border border-border p-3 [overflow-wrap:anywhere]">
+                <p className="text-[14px] font-medium [overflow-wrap:anywhere]">{d.title}</p>
+                {d.body ? <p className="mt-1 line-clamp-3 text-[13px] leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">{d.body}</p> : null}
                 <p className="mt-2 flex items-center gap-2 text-[12px] text-muted-foreground">
                   <Avatar name={d.author_name} size={18} />
                   {d.author_name || "Anonymous"}
@@ -1860,7 +1951,7 @@ function PostView({
                 onChange={(r) => setData((d) => (d ? { ...d, post: { ...d.post, voted: r.voted, vote_count: r.count }, voters: { ...d.voters, votes: r.count } } : d))}
               />
               <div className="min-w-0 flex-1">
-                <h1 className="text-[20px] font-semibold leading-snug tracking-tight">{data.post.title}</h1>
+                <h1 className="text-[20px] font-semibold leading-snug tracking-tight [overflow-wrap:anywhere]">{data.post.title}</h1>
                 <p className="mt-1.5 flex flex-wrap items-center gap-2 text-[12px] font-semibold uppercase tracking-wide" style={{ color: STATUS_TONE[data.post.status].dot }}>
                   {STATUS_LABEL[data.post.status]}
                   <span className="font-normal normal-case tracking-normal text-muted-foreground">
@@ -1869,10 +1960,10 @@ function PostView({
                 </p>
                 <div className="mt-4 flex items-center gap-2 text-[13px]">
                   <Avatar name={data.post.author_name} size={24} />
-                  <span className="font-semibold">{data.post.author_name || "Anonymous"}</span>
+                  <span className="font-semibold [overflow-wrap:anywhere]">{data.post.author_name || "Anonymous"}</span>
                   {data.post.is_official ? <MakerBadge /> : null}
                 </div>
-                {data.post.body ? <div className="mt-3 whitespace-pre-wrap text-[15px] leading-7">{data.post.body}</div> : null}
+                {data.post.body ? <div className="mt-3 whitespace-pre-wrap text-[15px] leading-7 [overflow-wrap:anywhere]">{data.post.body}</div> : null}
                 <p className="mt-4 text-[12px] text-muted-foreground">{shortDate(data.post.created_at)}</p>
               </div>
             </article>
@@ -1956,7 +2047,7 @@ function PostView({
                 </div>
               </div>
               {feed.length === 0 ? (
-                <p className="py-8 text-center text-[13px] text-muted-foreground">Nothing has happened here yet. Say something and it will.</p>
+                <p className="py-8 text-center text-[13px] text-muted-foreground">Nothing has happened here yet.</p>
               ) : (
                 <ul className="mt-4 space-y-6">
                   {feed.map((row) => (
@@ -1995,6 +2086,7 @@ function ChangelogTab({
   onOpenEntry: (slug: string | null) => void;
   onRequest: () => void;
 }) {
+  const { hints } = useLook();
   const [items, setItems] = useState<ChangelogItem[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -2005,6 +2097,7 @@ function ChangelogTab({
   const [subEmail, setSubEmail] = useState("");
   const [subDone, setSubDone] = useState(false);
   const [subError, setSubError] = useState<string | null>(null);
+  const [subBusy, setSubBusy] = useState(false);
   const [collapsed, setCollapsed] = useState<Set<string>>(new Set());
 
   useEffect(() => {
@@ -2029,12 +2122,55 @@ function ChangelogTab({
     };
   }, [api, type, q, attempt]);
 
+  const entryAt = entryId && items ? items.findIndex((i) => i.id === entryId) : -1;
+  const entryHidden = entryAt >= shown;
+  const landedOn = useRef<string | null>(null);
+
   // A link straight to one entry should land on it, not at the top of the list.
-  useEffect(() => {
-    if (!entryId || !items) return;
+  useBrowserLayoutEffect(() => {
+    if (!entryId || !items || landedOn.current === entryId) return;
+    if (entryHidden) {
+      setShown(Math.ceil((entryAt + 1) / PAGE) * PAGE);
+      return;
+    }
     const el = document.getElementById(entryId);
-    if (el) el.scrollIntoView({ block: "center" });
-  }, [entryId, items]);
+    if (!el) return;
+    landedOn.current = entryId;
+    el.scrollIntoView({ block: "center" });
+    const observer = new ResizeObserver(() => el.scrollIntoView({ block: "center" }));
+    observer.observe(document.body);
+    const events = ["wheel", "touchstart", "keydown", "pointerdown"];
+    const release = () => {
+      observer.disconnect();
+      window.clearTimeout(stop);
+      for (const evt of events) window.removeEventListener(evt, release);
+    };
+    const stop = window.setTimeout(release, 5000);
+    for (const evt of events) window.addEventListener(evt, release, { passive: true });
+    return release;
+  }, [entryId, items, entryAt, entryHidden]);
+
+  const pendingMonth = useRef<string | null>(null);
+  const [jumpTick, setJumpTick] = useState(0);
+  useBrowserLayoutEffect(() => {
+    const key = pendingMonth.current;
+    if (!key) return;
+    pendingMonth.current = null;
+    const el = document.getElementById(`month-${key}`);
+    if (!el) return;
+    el.scrollIntoView({ block: "start" });
+    const observer = new ResizeObserver(() => el.scrollIntoView({ block: "start" }));
+    observer.observe(document.body);
+    const events = ["wheel", "touchstart", "keydown"];
+    const release = () => {
+      observer.disconnect();
+      window.clearTimeout(stop);
+      for (const evt of events) window.removeEventListener(evt, release);
+    };
+    const stop = window.setTimeout(release, 1500);
+    for (const evt of events) window.addEventListener(evt, release, { passive: true });
+    return release;
+  }, [jumpTick]);
 
   const retry = useCallback(() => {
     setError(null);
@@ -2047,6 +2183,7 @@ function ChangelogTab({
       setSubError("That email address does not look right.");
       return;
     }
+    setSubBusy(true);
     const website = String(new FormData(e.currentTarget).get("website") ?? "");
     try {
       await api.subscribe(subEmail, website);
@@ -2054,6 +2191,8 @@ function ChangelogTab({
       setSubError(null);
     } catch (err) {
       setSubError(err instanceof Error ? err.message : "Could not sign you up.");
+    } finally {
+      setSubBusy(false);
     }
   }
 
@@ -2091,8 +2230,9 @@ function ChangelogTab({
     return acc;
   }, []);
   function jump(m: { key: string; first: number }) {
+    pendingMonth.current = m.key;
     if (m.first >= shown) setShown(Math.ceil((m.first + 1) / PAGE) * PAGE);
-    window.setTimeout(() => document.getElementById(`month-${m.key}`)?.scrollIntoView({ block: "start", behavior: "smooth" }), 60);
+    setJumpTick((t) => t + 1);
   }
 
   // One entry, on its own, at its own address.
@@ -2127,7 +2267,7 @@ function ChangelogTab({
   }
 
   const rail = (
-    <aside className="flex flex-col gap-4 lg:sticky lg:top-4">
+    <aside className="mt-10 flex flex-col gap-4 lg:col-start-1 lg:row-start-1 lg:mt-0 lg:sticky lg:top-4">
       <div className="lg:hidden">
         <IdeaCard onRequest={onRequest} row />
       </div>
@@ -2214,8 +2354,8 @@ function ChangelogTab({
                   className={`${input} h-9 flex-1`}
                 />
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="absolute -left-[9999px] h-0 w-0" />
-                <button type="submit" className={btn.primary}>
-                  Subscribe
+                <button type="submit" disabled={subBusy} className={btn.primary}>
+                  {subBusy ? "Subscribing..." : "Subscribe"}
                 </button>
               </div>
               {subError ? (
@@ -2233,12 +2373,11 @@ function ChangelogTab({
   return (
     <div>
       <h1 className="text-[32px] font-bold tracking-tight">Changelog</h1>
-      <p className="mt-1 text-[14px] text-muted-foreground">Follow up on the latest improvements and updates in {appName}.</p>
 
+      {/* The entries come first, so a phone opens on the latest updates with the filters,
+          RSS, email and request below them; from lg the grid puts the rail back on the left. */}
       <div className="mt-6 lg:grid lg:grid-cols-[240px_minmax(0,1fr)] lg:items-start lg:gap-8">
-        {rail}
-
-        <div className="mt-6 min-w-0 lg:mt-0">
+        <div className="min-w-0 lg:col-start-2 lg:row-start-1">
           {error ? (
             <ErrorNote message={error} onRetry={retry} />
           ) : !items ? (
@@ -2246,7 +2385,7 @@ function ChangelogTab({
           ) : page.length === 0 ? (
             <Empty
               title={q || type !== "all" ? "Nothing matches that" : "Nothing has shipped here yet"}
-              body={q || type !== "all" ? "Try another filter or search term." : `When something changes in ${appName}, it lands here with the date.`}
+              body={q || type !== "all" || !hints ? undefined : `When something changes in ${appName}, it lands here with the date.`}
             />
           ) : (
             <>
@@ -2268,7 +2407,7 @@ function ChangelogTab({
                                   {longDate(item.date)}
                                 </time>
                               </div>
-                              <h3 className="mt-2 text-[20px] font-semibold leading-snug">
+                              <h3 className="mt-2 text-[20px] font-semibold leading-snug [overflow-wrap:anywhere]">
                                 {item.slug ? (
                                   <button type="button" onClick={() => onOpenEntry(item.slug)} className="text-left hover:underline">
                                     {item.title}
@@ -2295,7 +2434,7 @@ function ChangelogTab({
                             </button>
                           </div>
 
-                          {!isCollapsed ? <EntryMedia item={item} className="mt-3" onOpenPicture={() => onOpenEntry(item.slug)} /> : null}
+                          {!isCollapsed ? <EntryMedia item={item} className="mt-3" onOpenPicture={item.slug ? () => onOpenEntry(item.slug) : undefined} /> : null}
 
                           {!isCollapsed && (item.body || item.docs || item.postNumber) ? (
                             <div className="mt-4">
@@ -2322,6 +2461,8 @@ function ChangelogTab({
             </>
           )}
         </div>
+
+        {rail}
       </div>
     </div>
   );
@@ -2347,9 +2488,9 @@ function EntryMedia({ item, className = "", onOpenPicture }: { item: ChangelogIt
   // eslint-disable-next-line @next/next/no-img-element
   const picture = (
     <img
+      loading="lazy"
       src={poster}
       alt={item.image.alt}
-      loading="lazy"
       className={`object-cover ${square ? "h-full w-full" : "w-full"}`}
     />
   );
@@ -2392,7 +2533,7 @@ function EntryMedia({ item, className = "", onOpenPicture }: { item: ChangelogIt
 
 function EntryBody({ item, onOpen }: { item: ChangelogItem; onOpen: (n: number) => void }) {
   return (
-    <div className="space-y-[15px] text-[14px] leading-[1.6]">
+    <div className="space-y-[15px] text-[14px] leading-[1.6] [overflow-wrap:anywhere]">
       {paragraphs(item.body).map((b, i) =>
         b.kind === "p" ? (
           <p key={i}>{b.text}</p>
@@ -2540,7 +2681,7 @@ function ChangelogArticle({
 
       <article className="min-w-0">
         <TypePill type={item.type} />
-        <h1 className="mt-2 text-[20px] font-semibold leading-snug">{item.title}</h1>
+        <h1 className="mt-2 text-[20px] font-semibold leading-snug [overflow-wrap:anywhere]">{item.title}</h1>
 
         <EntryMedia item={item} className="mt-2" />
 
@@ -2573,6 +2714,7 @@ function ContactDialog({
   identity?: FeedbackIdentity;
   onClose: () => void;
 }) {
+  const { hints } = useLook();
   const remembered = useMemo(() => {
     if (identity?.id) return { name: identity.name ?? "", email: identity.email ?? "" };
     try {
@@ -2589,10 +2731,39 @@ function ContactDialog({
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const panelRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") {
+        onClose();
+        return;
+      }
+      if (e.key !== "Tab") return;
+      const panel = panelRef.current;
+      if (!panel) return;
+      const focusable = Array.from(
+        panel.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+        ),
+      ).filter((el) => el.offsetParent !== null || el === document.activeElement);
+      if (focusable.length === 0) {
+        e.preventDefault();
+        return;
+      }
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const active = document.activeElement as HTMLElement | null;
+      if (!active || !panel.contains(active)) {
+        e.preventDefault();
+        (e.shiftKey ? last : first).focus();
+      } else if (e.shiftKey && active === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && active === last) {
+        e.preventDefault();
+        first.focus();
+      }
     };
     document.addEventListener("keydown", onKey);
     const prev = document.body.style.overflow;
@@ -2635,7 +2806,7 @@ function ContactDialog({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div role="dialog" aria-modal="true" aria-label={`Contact the ${appName} team`} className="my-auto w-full max-w-lg rounded-xl border border-border bg-background text-foreground shadow-2xl">
+      <div ref={panelRef} role="dialog" aria-modal="true" aria-label={`Contact the ${appName} team`} className="my-auto w-full max-w-lg rounded-xl border border-border bg-background text-foreground shadow-2xl">
         {done ? (
           <div className="p-6 text-center">
             <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-800 dark:text-emerald-300">
@@ -2655,7 +2826,7 @@ function ContactDialog({
               <div>
                 <h2 className="text-[15px] font-semibold">Contact us</h2>
                 <p className="mt-0.5 text-[13px] text-muted-foreground">
-                  Tell us what happened or what you need. A person reads every message.
+                  {hints ? "Tell us what happened or what you need. " : ""}A person reads every message.
                   {board?.assistant ? " The assistant in the app answers faster for anything it already knows." : ""}
                 </p>
               </div>
@@ -2716,6 +2887,9 @@ export function FeedbackBoard({
   helpUrl,
   chrome = true,
   className = "",
+  hints = true,
+  touchTargets = false,
+  initialsOf = initials,
 }: {
   apiUrl: string;
   boardKey: string;
@@ -2728,6 +2902,13 @@ export function FeedbackBoard({
   /** False when the host app already draws a header around this. */
   chrome?: boolean;
   className?: string;
+  /** False drops the one-line explanations under headings, empty states and the contact
+   *  form's title, for an app that keeps labels bare (SearchBlueprint). */
+  hints?: boolean;
+  /** True makes buttons, menus and votes 44px on a touch screen (Tailwind 4.1 and later). */
+  touchTargets?: boolean;
+  /** The app's own initials for avatars, so the board matches the rest of the app. */
+  initialsOf?: (name: string | null) => string;
 }) {
   const api = useMemo(() => new Api(apiUrl.replace(/\/$/, ""), boardKey, voterId(identity)), [apiUrl, boardKey, identity?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -2744,7 +2925,11 @@ export function FeedbackBoard({
   const [entrySlug, setEntrySlug] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
   const searchRef = useRef<HTMLInputElement>(null);
-  const replaceNext = useRef(true);
+  const look = useMemo<Look>(() => ({ hints, initials: initialsOf }), [hints, initialsOf]);
+  const lastViewKeyRef = useRef<string | null>(null);
+  const fromPopRef = useRef(false);
+  const replaceNextRef = useRef(false);
+  const backAtRef = useRef(0);
 
   // Take the tab, post, filters and entry anchor out of the URL once, before the first
   // paint, so a shared link opens on what it points at without a visible jump.
@@ -2802,8 +2987,6 @@ export function FeedbackBoard({
   useEffect(() => {
     if (typeof window === "undefined" || !ready) return;
     const url = new URL(window.location.href);
-    const place = (u: URL) => ["post", "tab", "entry"].map((k) => u.searchParams.get(k)).join("|");
-    const was = place(url);
     url.searchParams.delete("post");
     url.searchParams.delete("tab");
     url.searchParams.delete("status");
@@ -2818,23 +3001,30 @@ export function FeedbackBoard({
         if (category !== "all") url.searchParams.set("category", category);
       }
     }
-    const push = chrome && !replaceNext.current && place(url) !== was;
-    replaceNext.current = false;
-    if (push) window.history.pushState(window.history.state, "", url.toString());
+    const key = view.kind === "post" ? `post:${view.number}` : view.kind === "changelog" ? `changelog:${entrySlug ?? ""}` : view.kind;
+    const from = lastViewKeyRef.current;
+    const push = chrome && from !== null && from !== key && !fromPopRef.current && !replaceNextRef.current;
+    lastViewKeyRef.current = key;
+    fromPopRef.current = false;
+    replaceNextRef.current = false;
+    if (push) window.history.pushState({ ...window.history.state, fbFrom: from }, "", url.toString());
     else window.history.replaceState(window.history.state, "", url.toString());
   }, [view, status, category, entrySlug, ready, chrome]);
 
   useEffect(() => {
-    if (typeof window === "undefined" || !chrome) return;
+    if (!chrome || typeof window === "undefined") return;
     const path = window.location.pathname;
     const onPop = () => {
+      backAtRef.current = 0;
       if (window.location.pathname !== path) return;
       const url = readUrl();
       if (!url) return;
-      replaceNext.current = true;
+      fromPopRef.current = true;
       setView(url.view);
-      setStatus(url.status);
-      setCategory(url.category);
+      if (url.view.kind === "feedback") {
+        setStatus(url.status);
+        setCategory(url.category);
+      }
       setEntryId(url.entryId);
       setEntrySlug(url.entrySlug);
     };
@@ -2844,14 +3034,27 @@ export function FeedbackBoard({
 
   const openPost = useCallback((n: number) => setView({ kind: "post", number: n }), []);
   const redirectPost = useCallback((n: number) => {
-    replaceNext.current = true;
+    replaceNextRef.current = true;
     setView({ kind: "post", number: n });
   }, []);
+  const leaveTo = useCallback(
+    (key: string, apply: () => void) => {
+      if (chrome && window.history.state?.fbFrom === key) {
+        if (Date.now() - backAtRef.current < 1000) return;
+        backAtRef.current = Date.now();
+        window.history.back();
+      } else {
+        replaceNextRef.current = true;
+        apply();
+      }
+    },
+    [chrome],
+  );
   const backToList = useCallback(() => {
-    setView({ kind: "feedback" });
+    leaveTo("feedback", () => setView({ kind: "feedback" }));
     clearVoteEcho();
     setReloadKey((k) => k + 1);
-  }, []);
+  }, [leaveTo]);
   const reload = useCallback(() => {
     clearVoteEcho();
     setReloadKey((k) => k + 1);
@@ -2894,8 +3097,8 @@ export function FeedbackBoard({
     };
   }, []);
 
-  return (
-    <div className={`min-h-full bg-background text-foreground ${className}`}>
+  const page = (
+    <div data-touch-targets={touchTargets || undefined} className={`min-h-full bg-background text-foreground ${className}`}>
       <TopBar
         appName={appName}
         tab={tab}
@@ -2905,13 +3108,14 @@ export function FeedbackBoard({
         brand={chrome}
         onTab={(t) => {
           setEntrySlug(null);
+          setEntryId(null);
           setView({ kind: t });
         }}
         onSearch={goSearch}
         onContact={() => setContactOpen(true)}
       />
 
-      <main className="mx-auto w-full max-w-[960px] px-4 py-8 md:px-0">
+      <main className={`mx-auto w-full max-w-[960px] px-4 py-8 ${chrome ? "lg:px-0" : "md:px-0"}`}>
         {view.kind === "post" ? (
           <PostView key={view.number} api={api} appName={appName} number={view.number} identity={identity} onBack={backToList} onRedirect={redirectPost} />
         ) : view.kind === "roadmap" ? (
@@ -2926,7 +3130,8 @@ export function FeedbackBoard({
             openSlug={entrySlug}
             chrome={chrome}
             onOpenEntry={(slug) => {
-              setEntrySlug(slug);
+              if (slug) setEntrySlug(slug);
+              else leaveTo("changelog:", () => setEntrySlug(null));
               window.scrollTo({ top: 0 });
             }}
             onRequest={() => setRequestOpen(true)}
@@ -2970,6 +3175,7 @@ export function FeedbackBoard({
       ) : null}
     </div>
   );
+  return <LookContext.Provider value={look}>{page}</LookContext.Provider>;
 }
 
 export default FeedbackBoard;
