@@ -141,7 +141,7 @@ function EvidenceLine({ request, state }: { request: TierUpgradeRequestWithProfi
           <dd className="font-medium tabular-nums">{done} of {track.total} days</dd>
         </div>
         <div className="flex gap-1">
-          <dt className="text-muted-foreground">Quiz average:</dt>
+          <dt className="text-muted-foreground">Product quiz average:</dt>
           <dd className="font-medium tabular-nums">{evidence.quizAvg === null ? 'no quizzes yet' : `${evidence.quizAvg}%`}</dd>
         </div>
         <div className="flex gap-1">
