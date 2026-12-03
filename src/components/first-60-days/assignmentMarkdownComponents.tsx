@@ -1,10 +1,8 @@
 import type { Components } from "react-markdown";
 import { Link } from "react-router-dom";
-import { dayMarkdownComponents } from "./dayMarkdownComponents";
+import { dayMarkdownComponents, resolveRelativeDocLink } from "./dayMarkdownComponents";
 import { markdownComponents } from "@/lib/markdown-config";
 import { detectVideoEmbed } from "@/lib/video-embed-utils";
-
-const DAY_HREF_RE = /(?:\.\.\/)*first-60-days\/week-\d+\/day-(\d+)\.md/;
 
 export const assignmentMarkdownComponents: Components = {
   ...dayMarkdownComponents,
@@ -42,13 +40,12 @@ export const assignmentMarkdownComponents: Components = {
         </Link>
       );
     }
-    // Day reference like ../../first-60-days/week-9/day-53.md → SPA Link to day page
-    const dayMatch = url.match(DAY_HREF_RE);
-    if (dayMatch) {
-      const dayNumber = Number(dayMatch[1]);
+    // Obsidian-style relative doc link (../../next-60-days/week-8/day-43.md) → its SPA route
+    const rel = resolveRelativeDocLink(url);
+    if (rel?.to) {
       return (
         <Link
-          to={`/learning-track/first-60-days/day/${dayNumber}`}
+          to={rel.to}
           className="text-primary underline underline-offset-2 hover:text-primary/80 transition-colors"
           {...rest}
         >
@@ -56,6 +53,7 @@ export const assignmentMarkdownComponents: Components = {
         </Link>
       );
     }
+    if (rel?.plain) return <span {...rest}>{children}</span>;
     // A standalone link to a video (Loom / YouTube) gets embedded as an inline
     // player, matching day-page behaviour — assignment instructions sometimes
     // walk through a tutorial video and want it playable in place. We only do

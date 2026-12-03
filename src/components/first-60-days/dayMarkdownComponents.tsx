@@ -3,10 +3,25 @@ import { Link } from "react-router-dom";
 import { markdownComponents } from "@/lib/markdown-config";
 import { MermaidDiagram } from "./MermaidDiagram";
 
-// Targets that have no web route — other learning tracks and Obsidian-only
-// source folders. Relative links to these render as plain text, not dead links.
+// Targets that have no web route — Obsidian-only source folders. Relative links
+// to these render as plain text, not dead links.
 const NON_SHIPPED_DOC =
-  /(?:next-60-days|first-14-days|first-30-days|product-mastery|pre-retiree|_source-|product-sales|appointment-setting|warm-market-flow|basic-cpf|behavioural-competency|-ingest|weekly-recaps)/i;
+  /(?:first-30-days|pre-retiree|_source-|product-sales|appointment-setting|warm-market-flow|basic-cpf|behavioural-competency|-ingest|weekly-recaps)/i;
+
+// docs/ folder of a track -> its /learning-track/<route>/day/N segment.
+const TRACK_ROUTE: Record<string, string> = {
+  "first-14-days": "first-14-days",
+  "first-60-days": "first-60-days",
+  "next-60-days": "next-60-days",
+  "product-mastery-track": "product-mastery",
+};
+
+// The track the reader is on, for links like `day-43.md` that name no folder.
+function currentTrack(pathname: string): string {
+  const m = pathname.match(/^\/learning-track\/(first-14-days|first-60-days|next-60-days|product-mastery)\//);
+  if (m) return m[1];
+  return pathname.startsWith("/learning-track/post-rnf") ? "next-60-days" : "first-60-days";
+}
 
 /**
  * Resolves a relative markdown link authored for Obsidian (e.g.
@@ -16,17 +31,24 @@ const NON_SHIPPED_DOC =
  * relative URL), or `null` when the href is not a relative doc link at all
  * (absolute, external, anchor) and should fall through to the normal handlers.
  */
-function resolveRelativeDocLink(url: string): { to?: string; plain?: boolean } | null {
+export function resolveRelativeDocLink(
+  url: string,
+  pathname: string = typeof window === "undefined" ? "" : window.location.pathname,
+): { to?: string; plain?: boolean } | null {
   // Only relative hrefs are our concern — absolute routes, externals, anchors,
   // and protocols fall through to the normal handlers.
   if (!url || /^(https?:|mailto:|tel:|#|\/)/i.test(url)) return null;
   const path = url.split("#")[0].split("?")[0];
   if (!NON_SHIPPED_DOC.test(path)) {
+    const folder = path.match(/(first-14-days|first-60-days|next-60-days|product-mastery-track)\//)?.[1];
+    const track = folder ? TRACK_ROUTE[folder] : currentTrack(pathname);
     let m: RegExpMatchArray | null;
     if ((m = path.match(/(?:^|\/)(?:week-\d+\/)?day-0*(\d+)(?:\.md)?$/)))
-      return { to: `/learning-track/first-60-days/day/${Number(m[1])}` };
-    if ((m = path.match(/(?:^|\/)assignment-0*(\d+)(?:\.md)?$/)))
-      return { to: `/learning-track/pre-rnf/assignments/assignment-${String(m[1]).padStart(2, "0")}` };
+      return { to: `/learning-track/${track}/day/${Number(m[1])}` };
+    if ((m = path.match(/(?:^|\/)assignment-0*(\d+)(?:\.md)?$/))) {
+      const stage = track === "next-60-days" ? "post-rnf" : "pre-rnf";
+      return { to: `/learning-track/${stage}/assignments/assignment-${String(m[1]).padStart(2, "0")}` };
+    }
   }
   // Any other relative link (other tracks, source folders, sibling docs,
   // directory links like `../week-1/`) has no SPA route and would render as a

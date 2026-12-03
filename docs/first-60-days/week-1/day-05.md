@@ -119,7 +119,7 @@ A prospect who hears this understands:
 
 Most people quietly enjoy rooting for someone who's clearly serious early. Pre-framing is how you give them the chance to do that for you, before you've had time to prove anything.
 
-> **What this matures into:** the elevator pitch is the personal layer. The next layer is *audience-specific* - being clear about which two or three groups you serve, and the exact transformation each one buys when they work with you. That's the work of [Day 54 - Concept Selling](../week-9/day-54.md), and it's run as a structured exercise in [Assignment 8 - Audience & Differentiation Worksheet](../assignments/assignment-08.md). For now, lock in the personal pitch - the audience layer comes once you've had your first 5-10 conversations.
+> **What this matures into:** the elevator pitch is the personal layer. The next layer is *audience-specific* - being clear about which two or three groups you serve, and the exact transformation each one buys when they work with you. That's the work of [Day 54 - Concept Selling](../week-9/day-54.md), and it's run as a structured exercise in [Next 60 Days Assignment 8 - Audience & Differentiation Worksheet](../../next-60-days/assignments/assignment-08.md). For now, lock in the personal pitch - the audience layer comes once you've had your first 5-10 conversations.
 
 ## 5. The underdog advantage
 

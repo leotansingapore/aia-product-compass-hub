@@ -489,7 +489,7 @@ After 14 days of daily drilling, you should hit ✅ on all 10 Tier 1 drawings in
 
 ## Pair drill (15 min)
 
-Partner with another FC. The partner picks a prospect scenario from the [Day 5 Case Study Vault](./day-05.md#case-study-vault), e.g., "30-yo with HSBC Pulsar, $1,000/mo, married, no kids yet."
+Partner with another FC. The partner picks a prospect scenario from the [Day 5 Case Study Vault](/case-vault), e.g., "30-yo with HSBC Pulsar, $1,000/mo, married, no kids yet."
 
 You draw the appropriate diagrams for that scenario in real-time, narrating what you'd say. Partner gives feedback on:
 - Which drawing did you pick? (Was it the right one?)
@@ -526,8 +526,8 @@ The pattern: **closes happen when the drawing makes the prospect feel the struct
 
 # Related
 
-- [Day 2: The Appointment Flow](./day-02.md): phase-by-phase, where each drawing fits
-- [Day 3: APA Product Knowledge (Q&A)](./day-03.md): the concepts behind the drawings
-- [Day 4: Objections + Closing Scripts](./day-04.md): the verbal pairs to each drawing
-- [Day 5: Competitor Analysis + Restructure Plays](./day-05.md): the case studies that use these drawings
-- [Day 5 Case Study Vault](./day-05.md#case-study-vault): real-receipt scenarios to practice against
+- [Day 2: The Appointment Flow](/learning-track/product-mastery/day/2): phase-by-phase, where each drawing fits
+- [Day 3: APA Product Knowledge (Q&A)](/learning-track/product-mastery/day/3): the concepts behind the drawings
+- [Day 4: Objections + Closing Scripts](/learning-track/product-mastery/day/4): the verbal pairs to each drawing
+- [Day 5: Competitor Analysis + Restructure Plays](/learning-track/product-mastery/day/5): the case studies that use these drawings
+- [Day 5 Case Study Vault](/case-vault): real-receipt scenarios to practice against

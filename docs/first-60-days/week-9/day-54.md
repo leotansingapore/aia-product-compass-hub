@@ -262,7 +262,7 @@ That clarity is what gets the second meeting, the introduction, and the long-ter
 
 ### The worksheet
 
-There's a structured worksheet that walks through this entire mapping for two audiences side-by-side, with pre-built profiles (busy professional, young adult, parents) you can adapt: see **[Assignment 8 - Audience & Differentiation Worksheet](../assignments/assignment-08.md)**. Run it before Week 8 - it sharpens every approach script you'll write later.
+There's a structured worksheet that walks through this entire mapping for two audiences side-by-side, with pre-built profiles (busy professional, young adult, parents) you can adapt: see **[Next 60 Days Assignment 8 - Audience & Differentiation Worksheet](../../next-60-days/assignments/assignment-08.md)**. Run it before Week 8 - it sharpens every approach script you'll write later.
 
 
 ## Quick quiz
