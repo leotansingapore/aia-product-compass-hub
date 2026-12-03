@@ -216,7 +216,7 @@ export default function ProductCategory() {
 
     if (error || !updated?.length) {
       toast.error("Failed to update module", {
-        description: error?.message ?? "The change wasn't saved — you may not have permission.",
+        description: error?.message ?? "The change wasn't saved. You may not have permission.",
       });
       console.error("Update module failed", { productId, error });
     } else {
@@ -234,7 +234,7 @@ export default function ProductCategory() {
 
     if (error || !deleted?.length) {
       toast.error("Failed to delete module", {
-        description: error?.message ?? "Nothing was deleted — you may not have permission.",
+        description: error?.message ?? "Nothing was deleted. You may not have permission.",
       });
       console.error("Delete module failed", { productId, error });
     } else {
@@ -254,7 +254,7 @@ export default function ProductCategory() {
       .select("id");
     if (error || !updated?.length) {
       toast.error("Failed to update product status", {
-        description: error?.message ?? "The change wasn't saved — you may not have permission.",
+        description: error?.message ?? "The change wasn't saved. You may not have permission.",
       });
       console.error("Toggle product publish failed", { productId, error });
     } else {
@@ -277,7 +277,7 @@ export default function ProductCategory() {
       .select("id");
     if (error || !updated?.length) {
       toast.error("Failed to update category title", {
-        description: error?.message ?? "The change wasn't saved — you may not have permission.",
+        description: error?.message ?? "The change wasn't saved. You may not have permission.",
       });
       console.error("Update category title failed", { categoryId, error });
     } else {
@@ -295,7 +295,7 @@ export default function ProductCategory() {
       .select("id");
     if (error || !updated?.length) {
       toast.error("Failed to update category description", {
-        description: error?.message ?? "The change wasn't saved — you may not have permission.",
+        description: error?.message ?? "The change wasn't saved. You may not have permission.",
       });
       console.error("Update category description failed", { categoryId, error });
     } else {
@@ -314,7 +314,7 @@ export default function ProductCategory() {
       .select("id");
     if (error || !updated?.length) {
       toast.error("Failed to update publish status", {
-        description: error?.message ?? "The change wasn't saved — you may not have permission.",
+        description: error?.message ?? "The change wasn't saved. You may not have permission.",
       });
       console.error("Toggle category publish failed", { categoryId, error });
     } else {
@@ -535,7 +535,7 @@ export default function ProductCategory() {
           <div className="mb-3 sm:mb-6 flex items-center justify-between rounded-lg border border-dashed border-muted-foreground/30 bg-muted/50 px-3 sm:px-4 py-2 sm:py-3">
             <div className="flex items-center gap-2 text-xs sm:text-sm text-muted-foreground">
               <EyeOff className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-              <span>Draft — only visible to admins</span>
+              <span>Draft: only visible to admins</span>
             </div>
             <div className="flex items-center gap-2">
               <Label

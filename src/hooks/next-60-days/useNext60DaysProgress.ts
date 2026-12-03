@@ -286,7 +286,7 @@ export function useNext60DaysProgress() {
       // A missed read mark is written again the next time the lesson end is reached; no quiz was lost.
       if (onlyMarksRead(input.patch)) return;
       toast.error("Progress didn't save", {
-        description: `${message}. Check your connection and try the quiz again — your last answer wasn't recorded.`,
+        description: `${message}. Check your connection and try the quiz again. Your last answer wasn't recorded.`,
       });
     },
     onSettled: () => {

@@ -82,7 +82,7 @@ function BranchCard({ branch }: { branch: FlowBranch }) {
         </div>
       ) : (
         <div className="border-t pt-3 text-[11px] text-muted-foreground italic">
-          Example cases pending — tag from /case-vault.
+          Example cases pending. Tag from /case-vault.
         </div>
       )}
     </div>
@@ -205,7 +205,7 @@ function FlowCard({ flow, defaultOpen }: { flow: AppointmentFlow; defaultOpen: b
 export default function FlowsPage() {
   return (
     <PageLayout
-      title="Appointment Flows — FINternship"
+      title="Appointment Flows | FINternship"
       description="5 canonical appointment tracks synthesised from 258 real Fireflies appointments. Pick a track at the opening, then run the branches."
     >
       <BrandedPageHeader
@@ -225,7 +225,7 @@ export default function FlowsPage() {
           </div>
           <ol className="text-sm space-y-1 list-decimal pl-5 mb-3">
             <li>How old are you, and any dependants?</li>
-            <li>Do you have any existing policies — or is this your first proper review?</li>
+            <li>Do you have any existing policies, or is this your first proper review?</li>
             <li>What's prompting the meeting today? (Coverage gap / Investment / Retirement / Review)</li>
           </ol>
           <div className="rounded-lg bg-muted/40 border px-3 py-2 text-xs font-mono leading-relaxed whitespace-pre">

@@ -129,7 +129,7 @@ function splitFrontmatter(raw: string): { fm: Record<string, unknown>; body: str
     // title/status_key and a "file" submission type. Surface it in dev so a
     // malformed .md is caught instead of shipping a garbled card + tracker column.
     if (import.meta.env.DEV && raw.trim().length > 0) {
-      console.warn("[assignments] Markdown has no frontmatter block — falling back to slug defaults.");
+      console.warn("[assignments] Markdown has no frontmatter block. Falling back to slug defaults.");
     }
     return { fm: {}, body: raw };
   }
@@ -158,7 +158,7 @@ function coerceFormFields(raw: unknown): AssignmentFormField[] | undefined {
     // A typo like `fil` silently becomes a textarea, turning a required file
     // upload into a text box. Warn in dev so the deliverable type is right.
     if (import.meta.env.DEV && !["text", "section", "check", "file", "textarea"].includes(kindStr)) {
-      console.warn(`[assignments] Unknown field kind "${kindStr}" for "${label}" — defaulting to textarea.`);
+      console.warn(`[assignments] Unknown field kind "${kindStr}" for "${label}". Defaulting to textarea.`);
     }
     const kind: AssignmentFormFieldKind =
       kindStr === "text"

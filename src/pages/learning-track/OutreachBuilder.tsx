@@ -105,10 +105,10 @@ async function saveOutreach(
 }
 
 const TEMP_LABEL: Record<Temperature, string> = {
-  "hot": "Hot — close",
-  "semi-warm": "Semi-warm — reconnect",
-  "cold-referral": "Cold — referral",
-  "cold-stranger": "Cold — stranger",
+  "hot": "Hot: close",
+  "semi-warm": "Semi-warm: reconnect",
+  "cold-referral": "Cold: referral",
+  "cold-stranger": "Cold: stranger",
 };
 
 const TEMP_BADGE: Record<Temperature, string> = {
@@ -184,7 +184,7 @@ function getSendUrl(channel: Channel, contact: string | undefined, message: stri
       return { url: `sms:${num}?&body=${text}`, opensCompose: true };
     }
     case "email": {
-      const subj = encodeURIComponent("Hi — quick hello");
+      const subj = encodeURIComponent("Hi, quick hello");
       if (c) return { url: `mailto:${c}?subject=${subj}&body=${text}`, opensCompose: true };
       return { url: `mailto:?subject=${subj}&body=${text}`, opensCompose: true };
     }
@@ -212,12 +212,12 @@ function generateFollowUp(p: Prospect, advisorName: string, index: number): stri
   const advisor = advisorName.trim() || "[Your name]";
   // index 0 = day 3 nudge, 1 = day 7 nudge, 2 = day 30 final
   if (index === 0) {
-    return `Hey ${first}, just bumping this back to the top in case it got buried 👆 totally fine if the timing's bad — just let me know either way!\n\n${advisor}`;
+    return `Hey ${first}, just bumping this back to the top in case it got buried 👆 totally fine if the timing's bad, just let me know either way!\n\n${advisor}`;
   }
   if (index === 1) {
-    return `Hi ${first}, no rush at all on this — last bump for now. If the next two weeks are bad, say the word and I'll circle back later in the year. Otherwise still happy to grab that coffee whenever you've got 20 min.\n\n${advisor}`;
+    return `Hi ${first}, no rush at all on this. Last bump for now. If the next two weeks are bad, say the word and I'll circle back later in the year. Otherwise still happy to grab that coffee whenever you've got 20 min.\n\n${advisor}`;
   }
-  return `Hi ${first}, last nudge from me on this one — totally OK if now's not the right time, just don't want to keep messaging if it's a no. Either way, take care and stay well.\n\n${advisor}`;
+  return `Hi ${first}, last nudge from me on this one. Totally OK if now's not the right time, just don't want to keep messaging if it's a no. Either way, take care and stay well.\n\n${advisor}`;
 }
 
 function daysSince(iso: string | undefined): number | null {
@@ -254,7 +254,7 @@ function generateMessage(p: Prospect, advisorName: string): string {
         ? `Hi ${first},`
         : `Hey ${first}!`;
       const reason = hook ? ` ${hook}.` : "";
-      return `${opener} long time no proper catch-up.${reason}\n\nWanted to share — I've recently moved into financial advisory, and I'm spending the first few months sitting down with the people closest to me to understand where they actually are with money (no pitch, no agenda). You're one of the first I thought of.\n\nFree for a coffee or a quick call in the next two weeks?\n\n${advisor}`;
+      return `${opener} long time no proper catch-up.${reason}\n\nWanted to share: I've recently moved into financial advisory, and I'm spending the first few months sitting down with the people closest to me to understand where they actually are with money (no pitch, no agenda). You're one of the first I thought of.\n\nFree for a coffee or a quick call in the next two weeks?\n\n${advisor}`;
     }
 
     case "semi-warm": {
@@ -262,24 +262,24 @@ function generateMessage(p: Prospect, advisorName: string): string {
         ? `Hi ${first}, hope this finds you well.`
         : `Hey ${first}, hope you're well!`;
       const reason = hook
-        ? ` ${hook} — got me thinking I haven't said hi properly in ages.`
+        ? ` ${hook}, got me thinking I haven't said hi properly in ages.`
         : ` Realised it's been ages since we properly caught up.`;
-      return `${opener}${reason}\n\nNot reaching out for anything specific — just want to reconnect and hear what you've been up to. If you're up for a 20-min coffee or even a phone call in the next couple of weeks, would love that.\n\nIf the timing's bad, no worries at all. Just let me know.\n\n${advisor}`;
+      return `${opener}${reason}\n\nNot reaching out for anything specific, just want to reconnect and hear what you've been up to. If you're up for a 20-min coffee or even a phone call in the next couple of weeks, would love that.\n\nIf the timing's bad, no worries at all. Just let me know.\n\n${advisor}`;
     }
 
     case "cold-referral": {
       const intro = referrer
         ? `${referrer} mentioned you'd be a great person to connect with`
         : `[a mutual contact] mentioned you'd be a great person to connect with`;
-      const reason = hook ? ` — specifically because ${hook}.` : ".";
-      return `Hi ${first}, my name is ${advisor}. ${intro}${reason}\n\nNo agenda from my side — I'm a financial advisor and I make it a point to actually meet the people ${referrer || "they"} introduce me to before doing anything else. If you'd be open to a 20-min coffee or call sometime in the next two weeks, would love to say hi.\n\nIf now's not a good time, completely understand.\n\nThanks,\n${advisor}`;
+      const reason = hook ? `, specifically because ${hook}.` : ".";
+      return `Hi ${first}, my name is ${advisor}. ${intro}${reason}\n\nNo agenda from my side. I'm a financial advisor and I make it a point to actually meet the people ${referrer || "they"} introduce me to before doing anything else. If you'd be open to a 20-min coffee or call sometime in the next two weeks, would love to say hi.\n\nIf now's not a good time, completely understand.\n\nThanks,\n${advisor}`;
     }
 
     case "cold-stranger": {
       const intro = hook
         ? `Came across your profile and noticed ${hook}.`
         : `Came across your profile and wanted to reach out.`;
-      return `Hi ${first}, my name is ${advisor}. ${intro}\n\nI'm a financial advisor based in Singapore and I've been making it a habit to connect with people whose work I find interesting — no pitch, just a chat. Would you be open to a 15-min virtual coffee or call sometime in the next two weeks?\n\nIf the timing's off or it's not your thing, completely fine — appreciate you reading this.\n\nThanks,\n${advisor}`;
+      return `Hi ${first}, my name is ${advisor}. ${intro}\n\nI'm a financial advisor based in Singapore and I've been making it a habit to connect with people whose work I find interesting, no pitch, just a chat. Would you be open to a 15-min virtual coffee or call sometime in the next two weeks?\n\nIf the timing's off or it's not your thing, completely fine, appreciate you reading this.\n\nThanks,\n${advisor}`;
     }
   }
 }
@@ -623,7 +623,7 @@ export default function OutreachBuilder() {
       // Fall back: copy to clipboard, since IG/LinkedIn etc. don't accept
       // pre-filled compose URLs without a known handle.
       await copyMessage(p);
-      toast.message(`${CHANNEL_LABEL[p.channel]} can't open pre-filled — message copied so you can paste it.`);
+      toast.message(`${CHANNEL_LABEL[p.channel]} can't open pre-filled. Message copied so you can paste it.`);
       return;
     }
     if (!link.opensCompose) {
@@ -634,7 +634,7 @@ export default function OutreachBuilder() {
       } catch {
         /* clipboard may be blocked; user can long-press */
       }
-      toast.message("Message copied — paste it in once the chat opens.");
+      toast.message("Message copied. Paste it in once the chat opens.");
     } else {
       toast.success(`Opening ${CHANNEL_LABEL[p.channel]}…`);
     }
@@ -693,14 +693,14 @@ export default function OutreachBuilder() {
         </div>
         <h1 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight">Generate first-message templates per prospect</h1>
         <p className="mt-2 text-muted-foreground text-sm sm:text-base">
-          Paste rows from your Project 1000 sheet (or add prospects one at a time). The tool generates a starter message per row based on temperature and channel — edit before sending, then one-tap copy to WhatsApp / Telegram / wherever.
+          Paste rows from your Project 1000 sheet (or add prospects one at a time). The tool generates a starter message per row based on temperature and channel. Edit before sending, then one-tap copy to WhatsApp / Telegram / wherever.
         </p>
       </div>
 
       <Card>
         <CardHeader className="pb-3">
           <CardTitle className="text-base">Your name (used in every message)</CardTitle>
-          <CardDescription className="text-xs">Saved to your account — syncs across your devices.</CardDescription>
+          <CardDescription className="text-xs">Saved to your account. Syncs across your devices.</CardDescription>
         </CardHeader>
         <CardContent>
           <Input
@@ -739,7 +739,7 @@ export default function OutreachBuilder() {
                 <code>Name</code>, <code>Temperature</code> (hot / semi-warm / cold-referral / cold-stranger), <code>Hook</code>, <code>Channel</code> (whatsapp / telegram / ig / linkedin / sms / email), <code>Referrer</code>, <code>Notes</code>
               </p>
               <p className="text-muted-foreground">
-                Only <code>Name</code> is required — the rest will get sensible defaults.
+                Only <code>Name</code> is required. The rest will get sensible defaults.
               </p>
             </div>
             <Textarea
@@ -1144,15 +1144,15 @@ function EditDialog({
               {channel === "telegram" && "@username if you have it. Otherwise tap-to-send opens Telegram with the message ready to forward."}
               {channel === "sms" && "Phone number with country code. Tap-to-send opens your SMS app pre-filled."}
               {channel === "email" && "Email address. Tap-to-send opens your mail client pre-filled."}
-              {channel === "ig" && "Instagram doesn't allow pre-filled DMs — we'll open the profile and copy your message so you can paste."}
-              {channel === "linkedin" && "Paste profile URL or vanity slug. LinkedIn doesn't allow pre-filled messages — we'll open the profile."}
+              {channel === "ig" && "Instagram doesn't allow pre-filled DMs. We'll open the profile and copy your message so you can paste."}
+              {channel === "linkedin" && "Paste profile URL or vanity slug. LinkedIn doesn't allow pre-filled messages. We'll open the profile."}
             </p>
           </div>
 
           <div>
             <Label htmlFor="ob-hook">Hook / context</Label>
             <Input id="ob-hook" value={hook} onChange={(e) => setHook(e.target.value)} placeholder="e.g. just had a baby, recently switched jobs" />
-            <p className="text-[11px] text-muted-foreground mt-1">A specific reason to reach out — life event, recent post, mutual context. Lowercase, naturally placed mid-sentence.</p>
+            <p className="text-[11px] text-muted-foreground mt-1">A specific reason to reach out: life event, recent post, mutual context. Lowercase, naturally placed mid-sentence.</p>
           </div>
 
           <div>

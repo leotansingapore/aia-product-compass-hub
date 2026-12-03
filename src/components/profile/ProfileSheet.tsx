@@ -368,7 +368,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
                       <RequestUpgradeButton
                         fromTier={tier}
                         toTier={nextTier.to}
-                        label={`Ready — request ${nextTier.label}`}
+                        label={`Ready: request ${nextTier.label}`}
                         className="w-full"
                       />
                     ) : (

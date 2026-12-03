@@ -561,7 +561,7 @@ function Whiteboard({
           style={{ background: '#ffffff', cursor: cursorStyle, touchAction: 'none' }}
         >
           <p className="sr-only">
-            Freehand drawing canvas. Drawing needs a mouse, stylus or touch — there is no
+            Freehand drawing canvas. Drawing needs a mouse, stylus or touch. There is no
             keyboard equivalent. If you can't draw, use the "Can't draw? Show me the
             reference instead" button to go straight to the reference drawing and its explanation.
           </p>
@@ -1015,13 +1015,13 @@ export function ConceptCardViewDialog({ card, onClose, initialTab = 'view' }: Pr
       if (error || !data) {
         // Surface the edge function's own message (e.g. 402 credits / 429 rate
         // limit) instead of the generic FunctionsHttpError text.
-        toast.error(await functionsErrorMessage(error, 'Comparison failed — please try again'));
+        toast.error(await functionsErrorMessage(error, 'Comparison failed. Please try again'));
         return;
       }
       if (data.error) { toast.error(data.error); return; }
       setCompareResult(data as CompareResult);
     } catch (e) {
-      toast.error('Comparison failed — please try again');
+      toast.error('Comparison failed. Please try again');
       console.error(e);
     } finally {
       setComparing(false);
@@ -1039,7 +1039,7 @@ export function ConceptCardViewDialog({ card, onClose, initialTab = 'view' }: Pr
     setIsCropping(false);
     // The crop lives in component state only — closing the dialog discards it.
     // Say so, otherwise "Image cropped" reads as a save.
-    toast.success('Cropped for this view — not saved to the card');
+    toast.success('Cropped for this view, not saved to the card');
   };
 
   return (

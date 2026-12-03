@@ -27,7 +27,7 @@ export const WORKSHEETS: Record<WorksheetSlug, WorksheetMeta> = {
   },
   "business-plan": {
     slug: "business-plan",
-    title: "Business Plan — Your First Five Years",
+    title: "Business Plan: Your First Five Years",
     short:
       "Your plan: goals, strengths, lead generation, weekly timetable, calling system, first three prospects, KPIs, income goal, and the accountability stakes you'll hold yourself to.",
   },

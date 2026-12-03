@@ -224,7 +224,7 @@ export function ChecklistProvider({ children }: { children: ReactNode }) {
           if (error) throw error;
         } catch (err) {
           console.warn(
-            '[useChecklistProgress] Supabase write failed — optimistic state retained.',
+            '[useChecklistProgress] Supabase write failed. Optimistic state retained.',
             err,
           );
         }

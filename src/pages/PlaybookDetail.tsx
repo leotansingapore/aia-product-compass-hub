@@ -104,7 +104,7 @@ function SectionAnchorLink({ anchor, shareToken }: { anchor: string; shareToken?
           setCopied(true);
           setTimeout(() => setCopied(false), 2000);
         } catch {
-          toast.error("Couldn't copy — your browser blocked clipboard access");
+          toast.error("Couldn't copy: your browser blocked clipboard access");
         }
       }}
       className="opacity-0 group-hover/section:opacity-100 touch:opacity-100 focus-visible:opacity-100 transition-opacity text-muted-foreground hover:text-foreground p-0.5"
@@ -130,7 +130,7 @@ function CopyButton({ text }: { text: string }) {
           setCopied(true);
           setTimeout(() => setCopied(false), 2000);
         } catch {
-          toast.error("Couldn't copy — your browser blocked clipboard access");
+          toast.error("Couldn't copy: your browser blocked clipboard access");
         }
       }}
     >
@@ -253,7 +253,7 @@ function ScriptCardBody({ item, index, isOwner, onRemove, onInlineSave, isAuthen
                     </Badge>
                   )}
                   {resolved.hasLocalEdits && (
-                    <Badge variant="outline" className="text-[10px] text-muted-foreground" title="This script was edited inside this playbook — the original script is unchanged">
+                    <Badge variant="outline" className="text-[10px] text-muted-foreground" title="This script was edited inside this playbook. The original script is unchanged">
                       Edited in playbook
                     </Badge>
                   )}
@@ -483,9 +483,9 @@ function SectionHeader({
               <button title="Change heading level" className="text-primary hover:text-primary/70 transition-colors shrink-0"><LevelIcon className="h-4 w-4" /></button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="start" className="w-36">
-              <DropdownMenuItem onClick={() => changeLevel(1)} className="gap-2"><Heading1 className="h-4 w-4" /> H1 — Stage</DropdownMenuItem>
-              <DropdownMenuItem onClick={() => changeLevel(2)} className="gap-2"><Heading2 className="h-4 w-4" /> H2 — Group</DropdownMenuItem>
-              <DropdownMenuItem onClick={() => changeLevel(3)} className="gap-2"><Heading3 className="h-4 w-4" /> H3 — Sub-group</DropdownMenuItem>
+              <DropdownMenuItem onClick={() => changeLevel(1)} className="gap-2"><Heading1 className="h-4 w-4" /> H1: Stage</DropdownMenuItem>
+              <DropdownMenuItem onClick={() => changeLevel(2)} className="gap-2"><Heading2 className="h-4 w-4" /> H2: Group</DropdownMenuItem>
+              <DropdownMenuItem onClick={() => changeLevel(3)} className="gap-2"><Heading3 className="h-4 w-4" /> H3: Sub-group</DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
         ) : (
@@ -519,7 +519,7 @@ function SectionHeader({
           <AlertDialogHeader>
             <AlertDialogTitle>Delete this section header?</AlertDialogTitle>
             <AlertDialogDescription>
-              "{item.custom_content?.label || "Section"}" will be removed. The scripts under it are kept — they'll merge into the section above.
+              "{item.custom_content?.label || "Section"}" will be removed. The scripts under it are kept. They'll merge into the section above.
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
@@ -798,7 +798,7 @@ export default function PlaybookDetail() {
   }, [updateScript, refetch, scripts, user, queryClient, playbookId]);
 
   const handleAISuggest = async () => {
-    if (scriptsLoading) { toast.info("Scripts are still loading — try again in a moment"); return; }
+    if (scriptsLoading) { toast.info("Scripts are still loading. Try again in a moment"); return; }
     const usedIds = new Set(items.map(i => i.script_id));
     const available = scripts.filter(s => !usedIds.has(s.id));
     if (available.length === 0) { toast.info("All scripts are already in this playbook"); return; }
@@ -953,7 +953,7 @@ export default function PlaybookDetail() {
                         <Label className="text-xs text-muted-foreground">View-only link</Label>
                         <div className="flex gap-1.5">
                           <Input readOnly value={`${window.location.origin}/playbooks/share/${playbook.share_token}`} className="h-8 text-xs font-mono bg-muted border-0" />
-                          <Button size="sm" variant="outline" className="h-8 px-2 shrink-0" onClick={() => { navigator.clipboard.writeText(`${window.location.origin}/playbooks/share/${playbook.share_token}`).then(() => toast.success("Link copied")).catch(() => toast.error("Couldn't copy — your browser blocked clipboard access")); }}><Copy className="h-3.5 w-3.5" /></Button>
+                          <Button size="sm" variant="outline" className="h-8 px-2 shrink-0" onClick={() => { navigator.clipboard.writeText(`${window.location.origin}/playbooks/share/${playbook.share_token}`).then(() => toast.success("Link copied")).catch(() => toast.error("Couldn't copy. Your browser blocked clipboard access")); }}><Copy className="h-3.5 w-3.5" /></Button>
                         </div>
                       </div>
                       <div className="flex items-center justify-between mb-3">
@@ -965,7 +965,7 @@ export default function PlaybookDetail() {
                           <Label className="text-xs text-muted-foreground">Edit link</Label>
                           <div className="flex gap-1.5">
                             <Input readOnly value={`${window.location.origin}/playbooks/share/${playbook.share_token}`} className="h-8 text-xs font-mono bg-muted border-0" />
-                            <Button size="sm" variant="outline" className="h-8 px-2 shrink-0" onClick={() => { navigator.clipboard.writeText(`${window.location.origin}/playbooks/share/${playbook.share_token}`).then(() => toast.success("Edit link copied")).catch(() => toast.error("Couldn't copy — your browser blocked clipboard access")); }}><Copy className="h-3.5 w-3.5" /></Button>
+                            <Button size="sm" variant="outline" className="h-8 px-2 shrink-0" onClick={() => { navigator.clipboard.writeText(`${window.location.origin}/playbooks/share/${playbook.share_token}`).then(() => toast.success("Edit link copied")).catch(() => toast.error("Couldn't copy. Your browser blocked clipboard access")); }}><Copy className="h-3.5 w-3.5" /></Button>
                           </div>
                         </div>
                       )}
@@ -995,9 +995,9 @@ export default function PlaybookDetail() {
                     committed the placeholder name before the owner could type
                     (traced: input at 201ms, stolen at 241ms). */}
                 <DropdownMenuContent align="end" className="w-44" onCloseAutoFocus={(e) => e.preventDefault()}>
-                  <DropdownMenuItem onClick={() => handleAddSection(1)} className="gap-2"><Heading1 className="h-4 w-4" /> H1 — Stage</DropdownMenuItem>
-                  <DropdownMenuItem onClick={() => handleAddSection(2)} className="gap-2"><Heading2 className="h-4 w-4" /> H2 — Group</DropdownMenuItem>
-                  <DropdownMenuItem onClick={() => handleAddSection(3)} className="gap-2"><Heading3 className="h-4 w-4" /> H3 — Sub-group</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => handleAddSection(1)} className="gap-2"><Heading1 className="h-4 w-4" /> H1: Stage</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => handleAddSection(2)} className="gap-2"><Heading2 className="h-4 w-4" /> H2: Group</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => handleAddSection(3)} className="gap-2"><Heading3 className="h-4 w-4" /> H3: Sub-group</DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
               <Button size="sm" onClick={() => setAddDialogOpen(true)} className="gap-1.5 col-span-2 sm:col-span-1">

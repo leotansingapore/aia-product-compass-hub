@@ -1042,7 +1042,7 @@ export function ProductModuleCourseLayout({
                 <div className="flex min-w-0 items-center gap-2">
                   <NotebookPen className="h-4 w-4 shrink-0 text-primary" />
                   <h3 className="text-sm font-semibold">My notes</h3>
-                  <span className="truncate text-xs text-muted-foreground">— {productTitle}</span>
+                  <span className="truncate text-xs text-muted-foreground">({productTitle})</span>
                 </div>
                 <button
                   type="button"

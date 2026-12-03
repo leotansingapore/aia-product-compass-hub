@@ -63,7 +63,7 @@ const OUTLINE: OutlineSection[] = [
         number: '2.2',
         id: 'register-m9-exam',
         title: 'Register for the M9 Exam',
-        hint: 'Book early — a real date pulls you through the study',
+        hint: 'Book early: a real date pulls you through the study',
         href: wizardStep("register-m9-exam"),
       },
     ],
@@ -111,28 +111,28 @@ const OUTLINE: OutlineSection[] = [
       {
         number: '4.2',
         id: 'syllabus-m9',
-        title: 'M9 Exam — Life Insurance and ILPs',
+        title: 'M9 Exam: Life Insurance and ILPs',
         hint: '100 MCQ · 120 min · 70% pass',
         href: '/cmfas-exams/syllabus',
       },
       {
         number: '4.3',
         id: 'syllabus-m9a',
-        title: 'M9A Exam — Structured Products & Derivatives',
+        title: 'M9A Exam: Structured Products & Derivatives',
         hint: '50 MCQ · 60 min · 70% pass',
         href: '/cmfas-exams/syllabus',
       },
       {
         number: '4.4',
         id: 'syllabus-hi',
-        title: 'HI Exam — Health Insurance',
+        title: 'HI Exam: Health Insurance',
         hint: '50 MCQ · 75 min · 70% pass',
         href: '/cmfas-exams/syllabus',
       },
       {
         number: '4.5',
         id: 'syllabus-res5',
-        title: 'RES5 Exam — Rules, Ethics & Skills',
+        title: 'RES5 Exam: Rules, Ethics & Skills',
         hint: '150 MCQ · 180 min · Part I ≥75% AND Part II ≥80%',
         href: '/cmfas-exams/syllabus',
       },
@@ -146,7 +146,7 @@ const OUTLINE: OutlineSection[] = [
       {
         number: '5.1',
         id: 'tutorial-m9',
-        title: 'M9 — Life Insurance',
+        title: 'M9: Life Insurance',
         hint: 'Day 1 Parts 1–3 · Day 2 Parts 1–2',
         href: '/cmfas/module/m9',
         locked: (ready) => !ready,
@@ -154,7 +154,7 @@ const OUTLINE: OutlineSection[] = [
       {
         number: '5.2',
         id: 'tutorial-m9a',
-        title: 'M9A — Life Insurance II',
+        title: 'M9A: Life Insurance II',
         hint: 'Day 1 · Day 2 Parts 1–2',
         href: '/cmfas/module/m9a',
         locked: (ready) => !ready,
@@ -162,14 +162,14 @@ const OUTLINE: OutlineSection[] = [
       {
         number: '5.3',
         id: 'tutorial-hi',
-        title: 'HI — Health Insurance',
+        title: 'HI: Health Insurance',
         href: '/cmfas/module/hi',
         locked: (ready) => !ready,
       },
       {
         number: '5.4',
         id: 'tutorial-res5',
-        title: 'RES5 — Rules, Ethics & Skills',
+        title: 'RES5: Rules, Ethics & Skills',
         hint: 'Day 1 Parts 1–4 · Day 2 Parts 1–5',
         href: '/cmfas/module/res5',
         locked: (ready) => !ready,
@@ -241,7 +241,7 @@ export function CourseOutlineView({ variant = 'default' }: { variant?: CourseOut
               Your course outline.
             </h1>
             <p className={cn('mt-2 max-w-2xl text-sm', cmfasRoom.textMuted)}>
-              Work through the sections in order. Check items off as you go — the Tutorials unlock
+              Work through the sections in order. Check items off as you go. The Tutorials unlock
               once you've finished Get Ready ({readyDone}/{READY_STEP_IDS.length}).
             </p>
             <div

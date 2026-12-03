@@ -49,10 +49,10 @@ const modeConfig = [
 
 function getModeWelcome(mode: ChatMode, name: string): string {
   const welcomes: Record<ChatMode, string> = {
-    knowledge: `🔍 **${name} — Knowledge Q&A**\n\nAsk me anything about this product. I'll give you concise, factual answers.\n\n**Try a quick question below or ask me anything!**`,
-    sales: `📈 **${name} — Sales Coach**\n\nI'll help you position this product, craft pitches, and close deals.\n\n**Pick a prompt below to get started.**`,
-    objections: `🛡️ **${name} — Objection Handling**\n\nPractice handling client pushbacks using the 4-step framework:\n1. **Acknowledge** 2. **Common Ground** 3. **Different Perspective** 4. **Safety Valve**\n\n**Choose a scenario below!**`,
-    roleplay: `🎭 **${name} — Role Play**\n\nI'll act as a **skeptical client**. Pitch me ${name} and handle my pushbacks.\n\nType **"end session"** when done for your scorecard.\n\n**Pick a client profile or just start pitching!**`,
+    knowledge: `🔍 **${name}: Knowledge Q&A**\n\nAsk me anything about this product. I'll give you concise, factual answers.\n\n**Try a quick question below or ask me anything!**`,
+    sales: `📈 **${name}: Sales Coach**\n\nI'll help you position this product, craft pitches, and close deals.\n\n**Pick a prompt below to get started.**`,
+    objections: `🛡️ **${name}: Objection Handling**\n\nPractice handling client pushbacks using the 4-step framework:\n1. **Acknowledge** 2. **Common Ground** 3. **Different Perspective** 4. **Safety Valve**\n\n**Choose a scenario below!**`,
+    roleplay: `🎭 **${name}: Role Play**\n\nI'll act as a **skeptical client**. Pitch me ${name} and handle my pushbacks.\n\nType **"end session"** when done for your scorecard.\n\n**Pick a client profile or just start pitching!**`,
   };
   return welcomes[mode];
 }

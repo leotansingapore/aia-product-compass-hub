@@ -141,7 +141,7 @@ export function AgentAccessCard() {
           <span>AI Agent Access</span>
         </CardTitle>
         <CardDescription className="mt-2">
-          Connect an AI agent (Claude, a bot, your own script) to your Hub account — it
+          Connect an AI agent (Claude, a bot, your own script) to your Hub account. It
           can read your learning progress, XP, quiz history, achievements, bookmarks and
           notes, and (with write access) save notes for you, over MCP or the REST API.
         </CardDescription>
@@ -236,10 +236,10 @@ export function AgentAccessCard() {
                   <CopyButton text={mcpUrl} label="Copy" />
                 </div>
               </li>
-              <li>Claude opens a <span className="text-foreground">Compass Hub approval screen</span>. Click <span className="text-foreground">Approve</span> — keep "Save notes" checked to let it write, or uncheck it for read-only.</li>
+              <li>Claude opens a <span className="text-foreground">Compass Hub approval screen</span>. Click <span className="text-foreground">Approve</span>. Keep "Save notes" checked to let it write, or uncheck it for read-only.</li>
               <li>Ask Claude <span className="text-foreground">"how am I doing in Compass Hub?"</span> and you're connected.</li>
             </ol>
-            <p className="text-muted-foreground text-xs">Approved apps show under "Connected apps" above — revoke anytime.</p>
+            <p className="text-muted-foreground text-xs">Approved apps show under "Connected apps" above. Revoke anytime.</p>
           </div>
 
           {/* Path B: API key / Claude Desktop config */}
@@ -253,7 +253,7 @@ export function AgentAccessCard() {
                   <pre className="px-3 py-2 rounded bg-background border text-xs overflow-x-auto text-foreground"><code>{desktopConfig}</code></pre>
                   <CopyButton text={desktopConfig} label="Copy config" />
                 </div>
-                Save the file and restart Claude — the Hub&apos;s tools appear automatically. (First run downloads the small <code className="text-xs">mcp-remote</code> helper via npx.)
+                Save the file and restart Claude. The Hub&apos;s tools appear automatically. (First run downloads the small <code className="text-xs">mcp-remote</code> helper via npx.)
               </li>
               <li>
                 Using a different MCP client? Point it at this address and send your key as a bearer token:
@@ -283,7 +283,7 @@ export function AgentAccessCard() {
                 "“Which products have I bookmarked?”",
                 "“Show my learning-track submissions and any feedback I got”",
                 "“Read back my notes on the whole-life products”",
-                "“Summarise what I’ve learned and what to study next” — it reads your history and coaches",
+                "“Summarise what I’ve learned and what to study next”. It reads your history and coaches",
               ].map((t, i) => (
                 <li key={i} className="flex gap-2">
                   <span className="text-primary flex-shrink-0">•</span>
@@ -302,7 +302,7 @@ export function AgentAccessCard() {
           <DialogHeader>
             <DialogTitle>Create an API key</DialogTitle>
             <DialogDescription>
-              You will see the full key once — copy it somewhere safe.
+              You will see the full key once. Copy it somewhere safe.
             </DialogDescription>
           </DialogHeader>
           <div className="space-y-4 py-2">

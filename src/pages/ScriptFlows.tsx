@@ -693,7 +693,7 @@ export default function ScriptFlows() {
                   onImportJson={(data) => {
                     try {
                       if (!controlsRef.current) {
-                        toast.error('Canvas is still loading — try again in a moment');
+                        toast.error('Canvas is still loading. Try again in a moment');
                         return;
                       }
                       // Exported files are React Flow-shaped (position/data);
@@ -725,7 +725,7 @@ export default function ScriptFlows() {
                       navigator.clipboard.writeText(url).then(() => {
                         toast.success('Share link copied!');
                       }).catch(() => {
-                        toast.error("Couldn't copy — your browser blocked clipboard access");
+                        toast.error("Couldn't copy. Your browser blocked clipboard access");
                       });
                     }}
                   >

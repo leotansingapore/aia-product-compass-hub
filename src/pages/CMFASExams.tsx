@@ -152,7 +152,7 @@ export default function CMFASExams() {
       .select("id");
     if (error || !updated?.length) {
       toast.error("Failed to update publish status", {
-        description: error?.message ?? "The change wasn't saved — you may not have permission.",
+        description: error?.message ?? "The change wasn't saved. You may not have permission.",
       });
       console.error("Toggle CMFAS category publish failed", { categoryId, error });
       return;
@@ -289,7 +289,7 @@ export default function CMFASExams() {
             >
               <div className={cn("flex items-center gap-2 text-xs", cmfasRoom.textMuted)}>
                 <EyeOff className="h-3.5 w-3.5" />
-                <span>Draft — only visible to admins</span>
+                <span>Draft: only visible to admins</span>
               </div>
               <div className="flex items-center gap-2">
                 <Label

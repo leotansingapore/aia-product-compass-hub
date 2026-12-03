@@ -27,13 +27,13 @@ import {
 const PASS_MARK = 70;
 
 const productDescriptions: Record<string, string> = {
-  'pro-achiever': "Regular premium ILP — AIA's best-selling investment plan.",
+  'pro-achiever': "Regular premium ILP, AIA's best-selling investment plan.",
   'platinum-wealth-venture': 'Limited premium ILP with wealth accumulation focus.',
   'healthshield-gold-max': 'Integrated Shield Plan for hospitalisation and surgical coverage.',
   'pro-lifetime-protector': 'Hybrid ILP combining lifetime protection with investment growth.',
   'solitaire-pa': 'Personal accident plan for outpatient and accident coverage.',
   'ultimate-critical-cover': 'Multi-pay critical illness plan with multi-claim cover.',
-  'guaranteed-protect-plus': 'Whole-life par plan — accumulator + booster multipliers with optional CI riders.',
+  'guaranteed-protect-plus': 'Whole-life par plan, accumulator + booster multipliers with optional CI riders.',
 };
 
 function useBankCounts() {
@@ -88,7 +88,7 @@ export default function QuestionBanks() {
   ];
 
   return (
-    <PageLayout title="Question Banks | FINternship" description="Master every AIA product — study, simulate exams, and track your progress.">
+    <PageLayout title="Question Banks | FINternship" description="Master every AIA product: study, simulate exams, and track your progress.">
       <div className="max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8 animate-fade-in">
         <div className="flex items-start justify-between gap-3 flex-wrap mb-5">
           <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">Question Banks</h1>

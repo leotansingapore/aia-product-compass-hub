@@ -424,7 +424,7 @@ export default function AssignDrawingsPage() {
 
   return (
     <PageLayout
-      title="Assign drawings — admin"
+      title="Assign drawings (admin)"
       description="Bind enhanced handwritten photos to concept cards"
     >
       <BrandedPageHeader
@@ -626,7 +626,7 @@ export default function AssignDrawingsPage() {
                 </div>
               ) : (
                 <div className="rounded-xl border border-dashed border-sky-300 bg-sky-50/50 dark:bg-sky-950/20 p-3 text-xs text-sky-900 dark:text-sky-200">
-                  No card selected — clicking a photo will open the{" "}
+                  No card selected. Clicking a photo will open the{" "}
                   <strong>Describe &amp; Bind</strong> dialog, where you can
                   either pick an existing concept card or create a new one
                   from the drawing.

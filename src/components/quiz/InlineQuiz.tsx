@@ -99,7 +99,7 @@ export function InlineQuiz({ title, description, quizConfig, onComplete }: Inlin
           <div className="rounded-lg border border-dashed p-6 text-center">
             <p className="font-medium">This quiz has no questions yet</p>
             <p className="mt-1 text-sm text-muted-foreground">
-              Your training coordinator is still building it — check back soon.
+              Your training coordinator is still building it. Check back soon.
             </p>
           </div>
         </CardContent>

@@ -69,7 +69,7 @@ export function CMFASAdminLayout() {
             CMFAS Exam Preparation
           </h1>
           <p className="mt-2 max-w-2xl text-sm opacity-90 sm:text-base">
-            Capital Markets Financial Advisory Services — Your path to certification
+            Capital Markets Financial Advisory Services: Your path to certification
           </p>
 
           {/* Tabs bar — bottom of hero, underline style */}

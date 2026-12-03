@@ -244,7 +244,7 @@ export function DescribeAndBindDialog({
         .select("id");
       if (error || !bound?.length) {
         setBusy(false);
-        toast.error("Failed to bind", { description: error?.message ?? "The card wasn't updated — you may not have permission." });
+        toast.error("Failed to bind", { description: error?.message ?? "The card wasn't updated. You may not have permission." });
         return;
       }
     }
@@ -255,7 +255,7 @@ export function DescribeAndBindDialog({
       if (error || !unbound?.length) {
         setBusy(false);
         toast.error(`Bound to new card, but couldn't unbind from "${sourceCard.title}"`, {
-          description: error?.message ?? "The card wasn't updated — you may not have permission.",
+          description: error?.message ?? "The card wasn't updated. You may not have permission.",
         });
         return;
       }
@@ -311,7 +311,7 @@ export function DescribeAndBindDialog({
     setBusy(false);
     if (error || !removed?.length) {
       toast.error("Failed to remove case tag", {
-        description: error?.message ?? "The tag wasn't removed — you may not have permission.",
+        description: error?.message ?? "The tag wasn't removed. You may not have permission.",
       });
       return;
     }
@@ -361,7 +361,7 @@ export function DescribeAndBindDialog({
       if (rmErr || !unbound?.length) {
         setBusy(false);
         toast.error(`Created new card, but couldn't unbind from "${sourceCard.title}"`, {
-          description: rmErr?.message ?? "The card wasn't updated — you may not have permission.",
+          description: rmErr?.message ?? "The card wasn't updated. You may not have permission.",
         });
         return;
       }
@@ -411,7 +411,7 @@ export function DescribeAndBindDialog({
         .select("id");
       if (updErr || !stripped?.length) {
         toast.error(`Failed to strip URL from card "${c.title}"`, {
-          description: updErr?.message ?? "The card wasn't updated — you may not have permission.",
+          description: updErr?.message ?? "The card wasn't updated. You may not have permission.",
         });
         setBusy(false);
         return;
@@ -684,7 +684,7 @@ export function DescribeAndBindDialog({
                         className="inline-flex items-center gap-1 rounded-md bg-amber-100 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-800 px-1.5 py-0.5 text-[11px]"
                       >
                         <Tag className="h-3 w-3" />
-                        {c?.code ? `${c.code} — ` : ""}
+                        {c?.code ? `${c.code}: ` : ""}
                         {c?.title ?? t.case_id}
                         <button
                           type="button"

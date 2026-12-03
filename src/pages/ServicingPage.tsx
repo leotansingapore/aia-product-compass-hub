@@ -562,7 +562,7 @@ function ServicingScriptCard({
                             await copyRichContent(v.content);
                             toast.success("Copied to clipboard");
                           } catch {
-                            toast.error("Couldn't copy — your browser blocked clipboard access");
+                            toast.error("Couldn't copy. Your browser blocked clipboard access");
                           }
                         }}>
                           <Copy className="h-3 w-3" /> Copy
@@ -608,7 +608,7 @@ function ServicingScriptCard({
                             await copyRichContent(uv.content);
                             toast.success("Copied to clipboard");
                           } catch {
-                            toast.error("Couldn't copy — your browser blocked clipboard access");
+                            toast.error("Couldn't copy. Your browser blocked clipboard access");
                           }
                         }}>
                           <Copy className="h-3 w-3" /> Copy

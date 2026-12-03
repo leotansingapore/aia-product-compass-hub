@@ -192,7 +192,7 @@ function SortableRow({
           )}
           {level === 0 && !canDemote && (
             <DropdownMenuItem disabled>
-              Cannot demote — has children
+              Cannot demote: has children
             </DropdownMenuItem>
           )}
           {moveTargets.length === 0 ? (
@@ -281,7 +281,7 @@ export function CategoryTreeEditor() {
         prev.some((r) => r.parent_id === rowId)
       ) {
         toast.error(
-          `Cannot move "${target.name}" — it has children. Move them out first.`,
+          `Cannot move "${target.name}": it has children. Move them out first.`,
         );
         return prev;
       }
@@ -290,7 +290,7 @@ export function CategoryTreeEditor() {
         const newParent = prev.find((r) => r.id === newParentId);
         if (newParent && newParent.parent_id !== null) {
           toast.error(
-            `Cannot nest under "${newParent.name}" — only top-level categories can hold children.`,
+            `Cannot nest under "${newParent.name}": only top-level categories can hold children.`,
           );
           return prev;
         }
@@ -340,7 +340,7 @@ export function CategoryTreeEditor() {
           .eq("id", r.id)
           .select("id");
         if (error) throw new Error(`${r.name}: ${error.message}`);
-        if (!saved?.length) throw new Error(`${r.name}: not saved — you may not have permission`);
+        if (!saved?.length) throw new Error(`${r.name}: not saved. You may not have permission`);
       }
       toast.success(`Saved ${dirty.length} change${dirty.length !== 1 ? "s" : ""}`);
       await refetch();

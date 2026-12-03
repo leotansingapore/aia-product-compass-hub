@@ -142,7 +142,7 @@ export const SimplifiedAuthProvider = ({ children }: { children: React.ReactNode
         // password is wrong sends them round the reset loop forever. Now that
         // "Suspend access" issues a real GoTrue ban, name the actual reason.
         if ((error as { code?: string } | null)?.code === 'user_banned') {
-          console.log('[SimplifiedAuth] Sign in refused — account suspended');
+          console.log('[SimplifiedAuth] Sign in refused: account suspended');
           toast({
             variant: "destructive",
             title: "Account Suspended",

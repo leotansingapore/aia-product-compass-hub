@@ -237,7 +237,7 @@ export function SlideSubmissionsProvider({ children }: { children: ReactNode }) 
           );
         if (error) throw error;
       } catch (err) {
-        console.warn('[useSlideSubmissions] Supabase upsert failed — optimistic state retained.', err);
+        console.warn('[useSlideSubmissions] Supabase upsert failed. Optimistic state retained.', err);
       }
     },
     [user, completeItem, submissions],

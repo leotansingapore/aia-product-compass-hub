@@ -35,7 +35,7 @@ export function LeaderboardVisibilityToggle({
         .eq("user_id", userId)
         .select("id");
       if (error) throw error;
-      if (!updated?.length) throw new Error("The profile wasn't updated — you may not have permission.");
+      if (!updated?.length) throw new Error("The profile wasn't updated. You may not have permission.");
       setValue(next);
       onChange?.(next);
       toast({

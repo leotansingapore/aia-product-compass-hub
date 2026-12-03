@@ -161,7 +161,7 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
                   </div>
                 </>
               );
-              const ariaLabel = `${step.label} — ${step.desc}${isLocked ? " (locked)" : ""}`;
+              const ariaLabel = `${step.label}: ${step.desc}${isLocked ? " (locked)" : ""}`;
               const node = accessible ? (
                 <NavLink to={step.path} className={stepClasses} aria-label={ariaLabel}>
                   {inner}

@@ -215,7 +215,7 @@ export function ObjectionEditorDialog({ open, onClose, onSave, editingEntry }: P
       setFormTags([]);
       setFormInitialResponse("");
       setStep("review");
-      toast.info("AI classification unavailable — fill in details manually.");
+      toast.info("AI classification unavailable. Fill in details manually.");
     } finally {
       setIsClassifying(false);
     }
@@ -397,7 +397,7 @@ export function ObjectionEditorDialog({ open, onClose, onSave, editingEntry }: P
             {/* Show detected items with selection */}
             {classifiedItems.length > 0 && (
               <div>
-                <Label className="text-xs mb-2 block">AI detected {classifiedItems.length} objection{classifiedItems.length > 1 ? "s" : ""} — select which to add:</Label>
+                <Label className="text-xs mb-2 block">AI detected {classifiedItems.length} objection{classifiedItems.length > 1 ? "s" : ""}. Select which to add:</Label>
                 <div className="space-y-1.5">
                   {classifiedItems.map((item, i) => (
                     <button
@@ -427,7 +427,7 @@ export function ObjectionEditorDialog({ open, onClose, onSave, editingEntry }: P
             {!isEditing && classifiedItems.length > 0 && (
               <div className="bg-primary/5 border border-primary/20 rounded-lg p-3">
                 <p className="text-xs font-medium text-primary mb-1.5 flex items-center gap-1">
-                  <Sparkles className="h-3 w-3" /> AI-detected — edit if needed
+                  <Sparkles className="h-3 w-3" /> AI-detected, edit if needed
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   <Badge variant="secondary" className="text-[10px]">

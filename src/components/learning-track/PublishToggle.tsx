@@ -28,7 +28,7 @@ export function PublishToggle({ publishedAt, onToggle, size = "sm" }: Props) {
           : "bg-amber-500/10 border-amber-500/30 text-amber-700 dark:text-amber-400 hover:bg-amber-500/20"
       }`}
       aria-label={isPublished ? "Unpublish (hide from learners)" : "Publish (show to learners)"}
-      title={isPublished ? "Published — click to unpublish" : "Draft — click to publish"}
+      title={isPublished ? "Published. Click to unpublish" : "Draft. Click to publish"}
     >
       {isPublished ? <Eye className={iconSize} /> : <EyeOff className={iconSize} />}
       {isPublished ? "Published" : "Draft"}

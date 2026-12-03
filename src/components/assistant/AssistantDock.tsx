@@ -53,7 +53,7 @@ const MODES: readonly Mode[] = [
     id: "lessons",
     label: "Lessons",
     icon: GraduationCap,
-    blurb: "Ask anything from the curriculum — it answers from the lessons and links the day.",
+    blurb: "Ask anything from the curriculum. It answers from the lessons and links the day.",
     prompts: [
       // Wording matches the curriculum: the shipped day files teach Project
       // 1000, not the Project 100 of the older source decks.

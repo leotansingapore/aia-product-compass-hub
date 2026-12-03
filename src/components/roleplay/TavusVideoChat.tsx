@@ -206,7 +206,7 @@ export function TavusVideoChat({ scenario }: TavusVideoChatProps) {
         body: requestBody
       });
       const timeoutPromise = new Promise<never>((_, reject) =>
-        setTimeout(() => reject(new Error('Session creation timed out after 30 seconds. The Tavus service may be unavailable — please try again.')), 30000)
+        setTimeout(() => reject(new Error('Session creation timed out after 30 seconds. The Tavus service may be unavailable. Please try again.')), 30000)
       );
       const { data: conversationData, error: conversationError } = await Promise.race([tavusPromise, timeoutPromise]);
 

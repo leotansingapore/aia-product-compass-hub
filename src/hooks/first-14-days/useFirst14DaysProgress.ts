@@ -363,7 +363,7 @@ export function useFirst14DaysProgress() {
     if (error) throw error;
     if (hadProgress && (!data || data.length === 0)) {
       throw new Error(
-        "Nothing was reset — the server rejected the delete. Your progress is unchanged.",
+        "Nothing was reset: the server rejected the delete. Your progress is unchanged.",
       );
     }
     qc.invalidateQueries({ queryKey: ["first-14-days-progress", userId] });

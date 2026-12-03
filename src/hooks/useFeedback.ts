@@ -51,7 +51,7 @@ export function useFeedback() {
       });
 
       if (error) throw error;
-      toast({ title: '✓ Submitted!', description: 'Thanks — we\'ll look into it.' });
+      toast({ title: '✓ Submitted!', description: 'Thanks, we\'ll look into it.' });
 
       // Send email notification to admin (fire-and-forget)
       supabase.functions.invoke('notify-feedback-submitted', {

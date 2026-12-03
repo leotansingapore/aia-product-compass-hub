@@ -302,7 +302,7 @@ const ConsultantLanding = () => {
                   updated on all product features."
                 </blockquote>
                 <div className="text-xs sm:text-sm text-foreground">
-                  — Sarah Chen, Senior Financial Consultant
+                  Sarah Chen, Senior Financial Consultant
                 </div>
               </div>
             </div>

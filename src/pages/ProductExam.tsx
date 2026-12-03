@@ -156,7 +156,7 @@ export default function ProductExam() {
   const recordAttempt = async (result: { score: number; correct: number; total: number }) => {
     const warn = (detail: string) =>
       toast.warning("Your score wasn't saved to your record", {
-        description: `${detail} Your result below is still correct — take a screenshot if you need it.`,
+        description: `${detail} Your result below is still correct. Take a screenshot if you need it.`,
       });
 
     if (!user?.id) {
@@ -195,13 +195,13 @@ export default function ProductExam() {
     <ProtectedPage pageId="product-exam">
       <PageLayout
         title={`${title} Exam | FINternship`}
-        description={`Test your knowledge of ${title} — product facts, sales angles, and objection handling.`}
+        description={`Test your knowledge of ${title}: product facts, sales angles, and objection handling.`}
       >
         <div className="max-w-3xl mx-auto px-3 sm:px-6 py-4 sm:py-8 animate-fade-in">
           {mode === 'intro' && (
             <>
               {backButton}
-              <h1 className="text-2xl sm:text-3xl font-bold mb-4">{title} — Product Exam</h1>
+              <h1 className="text-2xl sm:text-3xl font-bold mb-4">{title}: Product Exam</h1>
               <div className="flex flex-wrap gap-2 mb-6">
                 {Object.entries(categoryCounts).map(([cat, count]) => {
                   const Icon = CATEGORY_ICONS[cat];

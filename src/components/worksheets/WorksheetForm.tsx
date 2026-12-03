@@ -285,7 +285,7 @@ export default function WorksheetForm({
                   key={block.id}
                   className="rounded-lg border border-dashed bg-muted/20 p-5 text-center text-sm text-muted-foreground"
                 >
-                  <p>You haven't done your 100 Whys yet — that's the fuel behind this whole plan.</p>
+                  <p>You haven't done your 100 Whys yet. That's the fuel behind this whole plan.</p>
                   <a
                     href={block.link}
                     target="_blank"

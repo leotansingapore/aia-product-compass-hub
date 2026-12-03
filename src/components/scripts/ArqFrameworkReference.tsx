@@ -172,21 +172,21 @@ export function ArqFrameworkReference() {
               <Button asChild variant="outline" size="sm" className="gap-1.5 h-8">
                 <Link to="/learning-track/first-60-days/day/44">
                   <BookOpen className="h-3.5 w-3.5" />
-                  Day 44 — Full framework
+                  Day 44: Full framework
                   <ExternalLink className="h-3 w-3 opacity-60" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="sm" className="gap-1.5 h-8">
                 <Link to="/learning-track/first-60-days/day/47">
                   <BookOpen className="h-3.5 w-3.5" />
-                  Day 47 — ARQ deep-dive
+                  Day 47: ARQ deep-dive
                   <ExternalLink className="h-3 w-3 opacity-60" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="sm" className="gap-1.5 h-8">
                 <Link to="/learning-track/next-60-days/day/40">
                   <BookOpen className="h-3.5 w-3.5" />
-                  Day 40 (next-60) — Objection Turnaround
+                  Day 40 (next-60): Objection Turnaround
                   <ExternalLink className="h-3 w-3 opacity-60" />
                 </Link>
               </Button>

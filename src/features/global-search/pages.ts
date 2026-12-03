@@ -36,7 +36,7 @@ export const PAGE_ENTRIES: PageEntry[] = [
   {
     title: "First 60 Days",
     href: "/learning-track/first-60-days",
-    meta: "Pre-RNF curriculum — 10 weeks",
+    meta: "Pre-RNF curriculum, 10 weeks",
     keywords: ["curriculum", "lessons", "pre-rnf", "60 days"],
     features: [FEATURES.PRE_RNF_TRACK],
   },
@@ -119,7 +119,7 @@ export const PAGE_ENTRIES: PageEntry[] = [
   {
     title: "Browse All Questions",
     href: "/review-all",
-    meta: "Every question with answers — searchable & printable",
+    meta: "Every question with answers, searchable & printable",
     keywords: ["all questions", "print", "pdf", "answers"],
     features: [FEATURES.QUESTION_BANKS],
   },

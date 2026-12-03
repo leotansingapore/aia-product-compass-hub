@@ -91,7 +91,7 @@ function PublicFlowViewInner() {
       <div className="flex flex-col items-center justify-center h-screen gap-4 text-muted-foreground px-4">
         <GitBranch className="h-12 w-12 opacity-30" />
         <h1 className="text-2xl font-bold text-foreground">Couldn't load this flow</h1>
-        <p className="text-center">Something went wrong while fetching it — this is usually temporary.</p>
+        <p className="text-center">Something went wrong while fetching it. This is usually temporary.</p>
         <button
           onClick={() => setRetryKey(k => k + 1)}
           className="px-4 py-2 rounded-md bg-primary text-primary-foreground text-sm font-medium hover:opacity-90 transition-opacity"
@@ -123,7 +123,7 @@ function PublicFlowViewInner() {
           identical in a tab, a bookmark or history. Browser/bookmark/a11y only;
           social link previews would need SSR, which this SPA does not have. */}
       <Helmet>
-        <title>{title ? `${title} — Shared Flow | FINternship` : 'Shared Flow | FINternship'}</title>
+        <title>{title ? `${title} | Shared Flow | FINternship` : 'Shared Flow | FINternship'}</title>
       </Helmet>
       {/* Header */}
       <div className="border-b bg-background px-4 py-3 flex items-center justify-between gap-3">

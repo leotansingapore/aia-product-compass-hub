@@ -541,7 +541,7 @@ export default function TeamProgress() {
                     <th className="whitespace-nowrap px-2 py-2">Assign.</th>
                     <th className="whitespace-nowrap px-2 py-2">Videos</th>
                     <th className="whitespace-nowrap px-2 py-2">
-                      <span title="Question bank — questions answered correctly at least once">
+                      <span title="Question bank: questions answered correctly at least once">
                         QB
                       </span>
                     </th>

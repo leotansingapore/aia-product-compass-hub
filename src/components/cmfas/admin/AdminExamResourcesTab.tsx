@@ -12,7 +12,7 @@ import type { UsefulLink } from '@/hooks/useProducts';
 
 const PAPERS = [
   { id: 'm9', code: 'M9', tagline: 'Life Insurance & Investment-Linked Policies' },
-  { id: 'm9a', code: 'M9A', tagline: 'Life Insurance II — Structured Products & Derivatives' },
+  { id: 'm9a', code: 'M9A', tagline: 'Life Insurance II: Structured Products & Derivatives' },
   { id: 'hi', code: 'HI', tagline: 'Health Insurance' },
   { id: 'res5', code: 'RES5', tagline: 'Rules, Ethics & Skills for Financial Advisory' },
 ] as const;

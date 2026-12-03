@@ -143,7 +143,7 @@ function TrackDayGrid({
                 return (
                   <span
                     key={d.dayNumber}
-                    title={`Day ${d.dayNumber} — ${d.title}${
+                    title={`Day ${d.dayNumber}: ${d.title}${
                       item ? ` · Completed ${fmtDate(item.completedOn)}` : " · Not completed"
                     }`}
                     className={cn(

@@ -54,7 +54,7 @@ export default function UccSalesInfo() {
                 <p className="text-sm font-semibold text-foreground">73 critical illnesses</p>
                 <p className="mt-0.5 text-xs text-muted-foreground">
                   Major Stage covers all 73; 42 are also covered at Early Stage and 35 at
-                  Intermediate Stage — far beyond the 37 LIA standard severe-stage CIs.
+                  Intermediate Stage, far beyond the 37 LIA standard severe-stage CIs.
                 </p>
               </div>
             </CardContent>
@@ -65,7 +65,7 @@ export default function UccSalesInfo() {
               <div>
                 <p className="text-sm font-semibold text-foreground">Multi-stage payouts</p>
                 <p className="mt-0.5 text-xs text-muted-foreground">
-                  Pays at Early, Intermediate and Major Stage of the same condition — up to
+                  Pays at Early, Intermediate and Major Stage of the same condition, up to
                   100% of insured amount in total per CI, with separate Early/Intermediate
                   caps of S$350,000 each.
                 </p>
@@ -79,7 +79,7 @@ export default function UccSalesInfo() {
                 <p className="text-sm font-semibold text-foreground">Ultimate Reset Benefit</p>
                 <p className="mt-0.5 text-xs text-muted-foreground">
                   12 months after a paid CI claim, the Current Insured Amount restores to
-                  100% of the original insured amount — with <em>no cap</em> on the number
+                  100% of the original insured amount, with <em>no cap</em> on the number
                   of resets while the policy is in force.
                 </p>
               </div>
@@ -92,7 +92,7 @@ export default function UccSalesInfo() {
                 <p className="text-sm font-semibold text-foreground">500% early-stage cap</p>
                 <p className="mt-0.5 text-xs text-muted-foreground">
                   Total claims paid under Early- and Intermediate-Stage CIs may reach up to
-                  500% of the insured amount of the basic policy — meaningful payouts
+                  500% of the insured amount of the basic policy, meaningful payouts
                   before a Major Stage diagnosis.
                 </p>
               </div>
@@ -105,7 +105,7 @@ export default function UccSalesInfo() {
                 <p className="text-sm font-semibold text-foreground">AIA Vitality discount</p>
                 <p className="mt-0.5 text-xs text-muted-foreground">
                   Integrate with AIA Vitality for an upfront 5% discount (95% Cumulative
-                  Premium Percentage at inception) and ongoing Status-based adjustments —
+                  Premium Percentage at inception) and ongoing Status-based adjustments:
                   Platinum saves up to 15% (floor 85%).
                 </p>
               </div>
@@ -117,7 +117,7 @@ export default function UccSalesInfo() {
               <div>
                 <p className="text-sm font-semibold text-foreground">3 plan terms</p>
                 <p className="mt-0.5 text-xs text-muted-foreground">
-                  UCC (To Age 65), UCC (To Age 75), and UCC (To Age 85) — match the term
+                  UCC (To Age 65), UCC (To Age 75), and UCC (To Age 85). Match the term
                   to the client's protection horizon (income years vs. lifetime CI cover).
                 </p>
               </div>
@@ -150,14 +150,14 @@ export default function UccSalesInfo() {
               </TableRow>
               <TableRow>
                 <TableCell>
-                  Major Stage — Angioplasty &amp; Other Invasive Treatment for Coronary
+                  Major Stage: Angioplasty &amp; Other Invasive Treatment for Coronary
                   Artery
                 </TableCell>
                 <TableCell className="text-right font-mono">S$25,000</TableCell>
               </TableRow>
               <TableRow>
                 <TableCell>
-                  Major Stage — all other 72 conditions
+                  Major Stage: all other 72 conditions
                 </TableCell>
                 <TableCell className="text-right font-mono">No cap</TableCell>
               </TableRow>
@@ -229,7 +229,7 @@ export default function UccSalesInfo() {
                 12 months after a CI claim is admitted, the Current Insured Amount is
                 restored to <span className="font-medium">100% of the original insured
                 amount</span>. There is <span className="font-medium">no cap</span> on the
-                number of resets while the basic policy remains in force — the client can
+                number of resets while the basic policy remains in force. The client can
                 effectively re-arm UCC after each major event.
               </p>
             </CardContent>
@@ -300,7 +300,7 @@ export default function UccSalesInfo() {
                 <span className="font-medium">90-day waiting period</span> applies for Heart
                 Attack of Specified Severity, Major Cancer, Coronary Artery By-pass Surgery,
                 Angioplasty &amp; Other Invasive Treatment for Coronary Artery, and Other
-                Serious Coronary Artery Disease — diagnoses within 90 days of issue or
+                Serious Coronary Artery Disease: diagnoses within 90 days of issue or
                 reinstatement are excluded.
               </p>
             </CardContent>
@@ -309,7 +309,7 @@ export default function UccSalesInfo() {
             <CardContent className="flex items-start gap-3 p-3">
               <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden />
               <p className="text-sm text-foreground/90">
-                <span className="font-medium">Premiums are non-guaranteed</span> — AIA may
+                <span className="font-medium">Premiums are non-guaranteed</span>. AIA may
                 revise on a class basis (never on an individual basis). Set this expectation
                 upfront.
               </p>

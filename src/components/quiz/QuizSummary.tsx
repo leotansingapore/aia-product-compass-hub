@@ -22,7 +22,7 @@ function getGrade(pct: number) {
 function getFeedback(pct: number): string {
   if (pct === 100) return "Flawless! You have a complete command of this product. You're ready to discuss it confidently with any client.";
   if (pct >= 80)  return "Strong performance! You know this product well. Review the questions you missed to sharpen your edge before client meetings.";
-  if (pct >= 60)  return "Solid foundation. A few gaps to fill — revisit the explanations for incorrect answers and re-take the exam.";
+  if (pct >= 60)  return "Solid foundation. A few gaps to fill: revisit the explanations for incorrect answers and re-take the exam.";
   if (pct >= 40)  return "You've got the basics but need more depth. Study the product overview and training materials, then try again.";
   return "More study needed before presenting this product to clients. Review all training materials and focus on the explanations.";
 }

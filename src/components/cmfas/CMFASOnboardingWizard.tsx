@@ -80,18 +80,18 @@ So treat this as a **two-way test**: for yourself, to learn more about the busin
 
 The more you study and pass the exams, the more courses you will unlock, and you will progress to the next level. Think of it this way: anyone can join BMT, but not everyone will enter OCS Foundation Term, and OCS Pro Term, and eventually commission as an officer.
 
-## Finternship™ Bootcamp — everyone starts here
+## Finternship™ Bootcamp: everyone starts here
 
 Just focus your time: study around **2 hours per day** for the exams.
 
 - Unlock basic financial planning modules
 
-## Finternship™ Fastrack — progress here after passing 1 exam
+## Finternship™ Fastrack: progress here after passing 1 exam
 
 - Unlock more financial planning modules
 - Start to shadow me for my appointments to learn on the job
 
-## Finternship™ Accelerator — progress here after passing 4 exams
+## Finternship™ Accelerator: progress here after passing 4 exams
 
 - Start to learn how to do cold prospecting
 - Unlock my scripts and presentation templates
@@ -130,7 +130,7 @@ After your account is active, [open the exam resources here](https://www.skool.c
 
 ## 4. Book when you're semi-confident
 
-You don't need to book an exam yet — but once you feel roughly ready, [register for the CMFAS exams here](https://tinyurl.com/CMFASregistration2025). A real exam date is the best study motivator.
+You don't need to book an exam yet, but once you feel roughly ready, [register for the CMFAS exams here](https://tinyurl.com/CMFASregistration2025). A real exam date is the best study motivator.
 
 **Next Step:** When you're done, tap the **Next Step** button below to mark this checked.`,
         actionTitle: 'Register at SCI College',
@@ -154,10 +154,10 @@ Go to **[app.cmfas-exams-prep.com](https://app.cmfas-exams-prep.com/login)** and
 Pick your paper (M9, M9A, HI, RES 5, M8, M8A, BCP, ComGI, PGI), then choose **Simulation** (a full, timed mock under exam conditions) or **Study** mode (instant feedback and an explanation after every question). You can also drill a single chapter.
 
 ## 💡 Study Strategy:
-**Learn by doing** — answer a question, read the explanation, and repeat. Skip the lecture videos and reading the textbook cover to cover.
+**Learn by doing**: answer a question, read the explanation, and repeat. Skip the lecture videos and reading the textbook cover to cover.
 
 ## 📱 Mobile Access:
-CMFAS Prep works in your phone browser too — open **app.cmfas-exams-prep.com** and practise anywhere.`
+CMFAS Prep works in your phone browser too. Open **app.cmfas-exams-prep.com** and practise anywhere.`
       },
       {
         id: 'understand-costs-timeline',
@@ -208,9 +208,9 @@ Register for M9 at [tinyurl.com/CMFASregistration2025](https://tinyurl.com/CMFAS
 
 - Each paper is about **20–30 hours** of study.
 - Aim for **1–2 papers per month**, starting with M9.
-- Book **before** you start studying so you have a real deadline — or, if you'd rather warm up first, book once you've done **500 questions** on CMFAS Prep. Either works; just pick one and commit.
+- Book **before** you start studying so you have a real deadline. Or, if you'd rather warm up first, book once you've done **500 questions** on CMFAS Prep. Either works; just pick one and commit.
 
-## Exam costs (first attempt — we cover it)
+## Exam costs (first attempt, we cover it)
 
 | Paper | Cost |
 | --- | --- |
@@ -223,7 +223,7 @@ Retakes are on you. That's the whole reason we push you to pass on the first att
 
 ## Our support
 
-With everything we give you — Flashcards, Personal Tutoring, Question Bank, Chatbot, Key Concepts, Study Tips — passing first time is very doable.
+With everything we give you (Flashcards, Personal Tutoring, Question Bank, Chatbot, Key Concepts, Study Tips), passing first time is very doable.
 
 **Next Step:** Once you've booked your M9 exam, tap the **Next Step** button below to mark this checked.`
       },

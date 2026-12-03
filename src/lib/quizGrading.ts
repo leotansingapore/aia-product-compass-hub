@@ -103,4 +103,4 @@ export function gradeShuffledQuiz(
 
 /** One-line copy for the review screen, so an excluded question isn't a mystery. */
 export const EXCLUDED_QUESTION_NOTE =
-  'This question had a data error and was excluded from your score — it was not counted for or against you.';
+  'This question had a data error and was excluded from your score. It was not counted for or against you.';

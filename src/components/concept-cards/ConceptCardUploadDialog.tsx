@@ -99,7 +99,7 @@ export function ConceptCardUploadDialog({ open, onClose, onCreated }: Props) {
           : e
       ));
       if (error || !data?.enhancedUrl) {
-        toast.error(await functionsErrorMessage(error, 'AI enhancement failed for one image — original will be used'));
+        toast.error(await functionsErrorMessage(error, 'AI enhancement failed for one image. Original will be used'));
       }
     } catch {
       setEntries(prev => prev.map(e => e.id === id ? { ...e, enhancing: false } : e));
@@ -129,7 +129,7 @@ export function ConceptCardUploadDialog({ open, onClose, onCreated }: Props) {
         e.id === id ? { ...e, duplicate: { ...data, checking: false } } : e
       ));
       if (data.isDuplicate) {
-        toast.warning(`Possible duplicate detected — matches "${data.matchedCardTitle}"`, { duration: 5000 });
+        toast.warning(`Possible duplicate detected: matches "${data.matchedCardTitle}"`, { duration: 5000 });
       } else if (data.isSimilar && data.similarity >= 60) {
         toast.info(`Similar card exists: "${data.matchedCardTitle}" (${data.similarity}% match)`, { duration: 4000 });
       }
@@ -147,12 +147,12 @@ export function ConceptCardUploadDialog({ open, onClose, onCreated }: Props) {
       // Pasted images can arrive without a filename.
       const label = file.name || 'Pasted image';
       if (!ACCEPTED_IMAGE_TYPES.includes(file.type)) {
-        toast.error(`${label} isn't a supported image — use JPG, PNG, WebP or GIF`);
+        toast.error(`${label} isn't a supported image. Use JPG, PNG, WebP or GIF`);
         return false;
       }
       if (file.size > MAX_IMAGE_BYTES) {
         toast.error(
-          `${label} is ${(file.size / 1024 / 1024).toFixed(1)}MB — the limit is ${MAX_IMAGE_MB}MB per image`,
+          `${label} is ${(file.size / 1024 / 1024).toFixed(1)}MB. The limit is ${MAX_IMAGE_MB}MB per image`,
         );
         return false;
       }
@@ -268,7 +268,7 @@ export function ConceptCardUploadDialog({ open, onClose, onCreated }: Props) {
       const originalUrl = await uploadOriginalImage(entry.file);
       if (!originalUrl) {
         // Upload failed — never save the card with a null image or claim success.
-        toast.error(`Image upload failed for "${entry.title.trim()}" — card not saved`);
+        toast.error(`Image upload failed for "${entry.title.trim()}": card not saved`);
         failCount++;
         continue;
       }
@@ -399,7 +399,7 @@ export function ConceptCardUploadDialog({ open, onClose, onCreated }: Props) {
                   </div>
                   <div>
                     <p className="text-sm font-medium text-muted-foreground">Paste images, drag & drop, or click to browse</p>
-                    <p className="text-xs text-muted-foreground/60 mt-0.5">Multiple images supported — one card per image · AI auto-enhances to clean B&W</p>
+                    <p className="text-xs text-muted-foreground/60 mt-0.5">Multiple images supported, one card per image · AI auto-enhances to clean B&W</p>
                     <p className="text-xs text-muted-foreground/60 mt-0.5">JPG, PNG, WebP or GIF · up to {MAX_IMAGE_MB}MB each</p>
                   </div>
                 </div>
@@ -517,7 +517,7 @@ export function ConceptCardUploadDialog({ open, onClose, onCreated }: Props) {
                       <div className="flex items-start gap-2">
                         <Copy className="h-3.5 w-3.5 text-destructive shrink-0 mt-0.5" />
                         <div>
-                          <p className="font-semibold text-destructive">Likely duplicate — {active.duplicate.similarity}% match</p>
+                          <p className="font-semibold text-destructive">Likely duplicate: {active.duplicate.similarity}% match</p>
                           <p className="text-muted-foreground mt-0.5">Matches: <span className="font-medium text-foreground">"{active.duplicate.matchedCardTitle}"</span></p>
                           <p className="text-muted-foreground mt-0.5">{active.duplicate.reason}</p>
                         </div>
@@ -570,7 +570,7 @@ export function ConceptCardUploadDialog({ open, onClose, onCreated }: Props) {
                       <div className="flex items-start gap-2">
                         <AlertTriangle className="h-3.5 w-3.5 text-primary shrink-0 mt-0.5" />
                         <div>
-                          <p className="font-semibold text-foreground">Similar card — {active.duplicate.similarity}% match</p>
+                          <p className="font-semibold text-foreground">Similar card: {active.duplicate.similarity}% match</p>
                           <p className="text-muted-foreground mt-0.5">Similar to: <span className="font-medium text-foreground">"{active.duplicate.matchedCardTitle}"</span></p>
                           <p className="text-muted-foreground mt-0.5">{active.duplicate.reason}</p>
                         </div>

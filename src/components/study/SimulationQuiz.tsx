@@ -209,7 +209,7 @@ export function SimulationQuiz({
     if (
       unanswered > 0 &&
       !window.confirm(
-        `You have ${unanswered} unanswered question${unanswered !== 1 ? 's' : ''} — ${
+        `You have ${unanswered} unanswered question${unanswered !== 1 ? 's' : ''}: ${
           unanswered !== 1 ? 'they' : 'it'
         } will be marked wrong. Submit anyway?`,
       )
@@ -282,7 +282,7 @@ export function SimulationQuiz({
   useEffect(() => {
     if (!results || results.excludedSet.size === 0) return;
     console.error(
-      `SimulationQuiz(${productSlug}): ${results.excludedSet.size} question(s) excluded from scoring — ` +
+      `SimulationQuiz(${productSlug}): ${results.excludedSet.size} question(s) excluded from scoring: ` +
         'correct_answer is out of range for the option list. Question ids: ' +
         Array.from(results.excludedSet)
           .map((i) => questions[i]?.id ?? `#${i + 1}`)
@@ -338,7 +338,7 @@ export function SimulationQuiz({
             {results.excludedSet.size > 0 && (
               <p className="text-xs text-amber-700 dark:text-amber-400 mt-1">
                 {results.excludedSet.size} question{results.excludedSet.size !== 1 ? 's were' : ' was'} excluded from
-                scoring because of a data error — {results.excludedSet.size !== 1 ? 'they' : 'it'} did not count for or
+                scoring because of a data error. {results.excludedSet.size !== 1 ? 'They' : 'It'} did not count for or
                 against you.
               </p>
             )}

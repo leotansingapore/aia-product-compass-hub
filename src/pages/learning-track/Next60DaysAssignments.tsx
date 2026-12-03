@@ -621,7 +621,7 @@ function SubmissionPanel({
                   ) : (
                     <span className="text-foreground">{submission.file_name}</span>
                   )}
-                  {" "}— kept unless you upload a new one.
+                  , kept unless you upload a new one.
                 </span>
               </p>
             )}

@@ -441,7 +441,7 @@ export default function ConceptCardsPage() {
   };
 
   return (
-    <PageLayout title="Concept Cards — FINternship" description="Visual concept flashcards for financial advisors">
+    <PageLayout title="Concept Cards | FINternship" description="Visual concept flashcards for financial advisors">
       <BrandedPageHeader
         tone="dark"
         showOnMobile
@@ -561,7 +561,7 @@ export default function ConceptCardsPage() {
                     </Button>
                   </TooltipTrigger>
                   <TooltipContent side="bottom" className="max-w-[220px] text-center text-xs">
-                    Full-screen session — ideal for rapid drill before an exam.
+                    Full-screen session, ideal for rapid drill before an exam.
                   </TooltipContent>
                 </Tooltip>
               </TooltipProvider>
@@ -647,7 +647,7 @@ export default function ConceptCardsPage() {
         <p className="text-sm text-muted-foreground mb-4">
           {loading ? 'Loading...' : `${filtered.length} card${filtered.length !== 1 ? 's' : ''}`}
           {quizMode && !showReviewOnly && filtered.length > 0 && (
-            <span className="ml-2 text-xs text-muted-foreground/70">— Tap or press Enter on a card to flip, then mark yourself</span>
+            <span className="ml-2 text-xs text-muted-foreground/70">(Tap or press Enter on a card to flip, then mark yourself)</span>
           )}
         </p>
 

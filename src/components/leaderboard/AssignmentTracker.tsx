@@ -162,7 +162,7 @@ function HeaderCell({ col, count, total }: { col: TrackerColumn; count: number; 
   return (
     <th
       className="sticky top-0 z-10 bg-muted/60 px-1.5 py-2 text-center align-bottom backdrop-blur"
-      title={`Assignment ${col.order}: ${col.title} — ${count}/${total} submitted. Click to open the assignment.`}
+      title={`Assignment ${col.order}: ${col.title}. ${count}/${total} submitted. Click to open the assignment.`}
     >
       <Link
         to={`/learning-track/pre-rnf/assignments/${col.urlSlug}`}
@@ -311,7 +311,7 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
                               type="button"
                               onClick={() => setView({ user: u, col, kind: "submitted" })}
                               className="mx-auto flex h-6 w-6 items-center justify-center rounded-full bg-green-500/15 text-green-600 transition-transform hover:scale-110 hover:bg-green-500/25 dark:text-green-400"
-                              title={`${col.title} — submitted ${fmtDate(u.completedAt[col.statusKey])}. Click to view.`}
+                              title={`${col.title}: submitted ${fmtDate(u.completedAt[col.statusKey])}. Click to view.`}
                             >
                               <Check className="h-3.5 w-3.5" />
                             </button>
@@ -320,14 +320,14 @@ export default function AssignmentTracker({ enabled }: { enabled: boolean }) {
                               type="button"
                               onClick={() => setView({ user: u, col, kind: "draft" })}
                               className="mx-auto flex h-6 w-6 items-center justify-center rounded-full bg-amber-500/20 text-amber-600 transition-transform hover:scale-110 hover:bg-amber-500/30 dark:text-amber-400"
-                              title={`${col.title} — in progress (not submitted). Click to view.`}
+                              title={`${col.title}: in progress (not submitted). Click to view.`}
                             >
                               <Clock className="h-3 w-3" />
                             </button>
                           ) : (
                             <span
                               className="mx-auto block h-1 w-3 rounded-full bg-border"
-                              title={`${col.title} — not started`}
+                              title={`${col.title}: not started`}
                             />
                           )}
                         </td>

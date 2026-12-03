@@ -106,7 +106,7 @@ export default function SignaturePad({
         />
         {!hasInk && (
           <span className="pointer-events-none absolute inset-0 flex items-center justify-center text-sm text-muted-foreground/50">
-            {readOnly ? "Not signed" : "Sign here — draw with your mouse or finger"}
+            {readOnly ? "Not signed" : "Sign here: draw with your mouse or finger"}
           </span>
         )}
       </div>

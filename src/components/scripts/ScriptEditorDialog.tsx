@@ -179,7 +179,7 @@ function CategoryOverridePicker({
           </div>
           {isNew && (
             <span className="text-[10px] text-amber-600 dark:text-amber-400 font-medium mt-1 inline-block">
-              ✦ New category — will be created
+              ✦ New category: will be created
             </span>
           )}
         </button>
@@ -401,7 +401,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
       } else {
         // Multiple scripts: show selection UI
         setPdfExtractedScripts(scripts.map(s => ({ ...s, selected: true })));
-        toast.success(`Found ${scripts.length} scripts in PDF — select which ones to add`);
+        toast.success(`Found ${scripts.length} scripts in PDF. Select which ones to add`);
       }
     } catch (e) {
       console.error("Extract PDF error:", e);
@@ -697,9 +697,9 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
         setSimilarScripts(duplicates);
         setStep("duplicates");
         if (highest === "near-identical") {
-          toast.warning("Near-identical script found — consider adding as a version instead.");
+          toast.warning("Near-identical script found. Consider adding as a version instead.");
         } else {
-          toast.info("Found similar existing scripts — please review.");
+          toast.info("Found similar existing scripts. Please review.");
         }
       } else {
         setStep("review");
@@ -709,7 +709,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
       console.error("Classification error:", err);
       setVersions([{ author: userName, content: pasteContent }]);
       setStep("review");
-      toast.info("AI classification unavailable — please fill in details manually.");
+      toast.info("AI classification unavailable. Please fill in details manually.");
     } finally {
       setIsClassifying(false);
     }
@@ -835,7 +835,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
           {step === "paste" && !isEditing && (
             <div className="space-y-4">
               <p className="text-sm text-muted-foreground">
-                Paste your script below, or just add an image — AI will auto-detect the category, audience, role, and tags.
+                Paste your script below, or just add an image. AI will auto-detect the category, audience, role, and tags.
               </p>
               <div>
                 <Label>Script Content</Label>
@@ -989,7 +989,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
                 {pdfExtractedScripts.length > 1 && (
                   <div className="mt-3 rounded-lg border border-primary/20 bg-primary/5 p-3 space-y-2">
                     <div className="flex items-center justify-between">
-                      <p className="text-xs font-semibold text-primary">{pdfExtractedScripts.length} scripts found — select which to add</p>
+                      <p className="text-xs font-semibold text-primary">{pdfExtractedScripts.length} scripts found. Select which to add</p>
                       <div className="flex gap-1">
                         <button type="button" className="text-[10px] text-primary underline" onClick={() => setPdfExtractedScripts(p => p.map(s => ({ ...s, selected: true })))}>All</button>
                         <span className="text-[10px] text-muted-foreground">·</span>
@@ -1027,7 +1027,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
                           const [first, ...rest] = selected;
                           setPasteContent(prev => prev ? `${prev}\n\n${first.content}` : first.content);
                           if (rest.length > 0) {
-                            toast.success(`First script loaded. ${rest.length} more in queue — add each after saving.`);
+                            toast.success(`First script loaded. ${rest.length} more in queue. Add each after saving.`);
                           }
                         }
                         setPdfExtractedScripts([]);
@@ -1168,7 +1168,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
               {!isEditing && (
                 <div className="flex items-center gap-1.5 text-xs text-primary font-medium">
                   <Sparkles className="h-3.5 w-3.5" />
-                  AI-detected — tap any field to change it
+                  AI-detected. Tap any field to change it
                 </div>
               )}
 
@@ -1198,7 +1198,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
               {/* === Script Title === */}
               <div>
                 <Label className="text-xs text-muted-foreground uppercase tracking-wide mb-1.5 block">Script Title / Stage</Label>
-                <Input value={stage} onChange={e => setStage(e.target.value)} placeholder="e.g. Cold Calling — Original Script" />
+                <Input value={stage} onChange={e => setStage(e.target.value)} placeholder="e.g. Cold Calling: Original Script" />
               </div>
 
               {/* === Inline editable metadata chips === */}

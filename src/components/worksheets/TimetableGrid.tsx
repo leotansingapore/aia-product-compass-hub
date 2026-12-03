@@ -121,7 +121,7 @@ export default function TimetableGrid({
                     onChange={(e) => patchCat(c.key, { label: e.target.value })}
                     size={Math.max(4, c.label.length)}
                     className="cursor-text rounded bg-transparent px-1 py-0.5 outline-none focus:bg-background"
-                    title="Rename — click to also select this activity"
+                    title="Rename. Click to also select this activity"
                   />
                   {isCustom && (
                     <button

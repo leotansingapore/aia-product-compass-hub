@@ -13,7 +13,7 @@ import type { ParsedItem } from "@/lib/parseLearningItemsMarkdown";
  * so an error-only check reports success for a change that never happened.
  */
 function assertRowsChanged(rows: { id: string }[] | null, label: string) {
-  if (!rows?.length) throw new Error(`${label} was not changed — you may not have permission.`);
+  if (!rows?.length) throw new Error(`${label} was not changed. You may not have permission.`);
 }
 
 export function useCreatePhase() {

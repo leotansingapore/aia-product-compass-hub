@@ -57,7 +57,7 @@ export const CMFASGettingStartedProminent = memo(function CMFASGettingStartedPro
           </h2>
           <p className="max-w-prose text-sm text-amber-200/90">
             Finish this module before the four exam papers (M9, M9A, HI, RES5) unlock. Everything
-            else—rules, SCI account, the CMFAS Prep question bank, and chatbot access—is walked through
+            else (rules, SCI account, the CMFAS Prep question bank, and chatbot access) is walked through
             there, in order.
           </p>
           <ul className="list-inside list-disc space-y-1.5 text-sm text-amber-100/90 marker:text-amber-400/80">

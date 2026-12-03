@@ -73,7 +73,7 @@ export function ActionStepsEditor({ steps, onChange }: ActionStepsEditorProps) {
           <h3 className="text-sm font-semibold text-foreground">Action steps</h3>
           <p className="text-xs text-muted-foreground">
             Explicit things the learner must check off before they can mark this lesson complete.
-            Keep it 3–5 steps — longer lists get ignored.
+            Keep it 3–5 steps. Longer lists get ignored.
           </p>
         </div>
         <span className="shrink-0 rounded-md border bg-muted/40 px-2 py-0.5 text-[11px] font-medium tabular-nums text-muted-foreground">
@@ -252,7 +252,7 @@ function ActionStepRow({ step, index, onUpdate, onRemove }: ActionStepRowProps) 
               id={`step-social-${step.id}`}
               value={step.socialProof ?? ''}
               onChange={(e) => onUpdate({ socialProof: e.target.value || undefined })}
-              placeholder="e.g. Most consultants finish this in 20 min — #1 place people get stuck."
+              placeholder="e.g. Most consultants finish this in 20 min. #1 place people get stuck."
               className="h-9"
             />
           </div>

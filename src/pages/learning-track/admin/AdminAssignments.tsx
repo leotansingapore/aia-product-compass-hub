@@ -309,7 +309,7 @@ export default function AdminAssignments() {
     <div className="space-y-3">
       <Card>
         <CardContent className="p-4 text-sm text-muted-foreground">
-          One row per learner. Click a row to see each assignment they've submitted — plus any they've
+          One row per learner. Click a row to see each assignment they've submitted, plus any they've
           started but not submitted yet (shown as <span className="font-medium text-amber-600 dark:text-amber-400">In progress</span>).
           Counts show submitted / {assignments.length}.
         </CardContent>
@@ -409,7 +409,7 @@ export default function AdminAssignments() {
                         {draft && (
                           <div className="space-y-2 rounded-md border border-amber-500/30 bg-amber-500/5 p-3">
                             <div className="text-[11px] font-medium text-amber-600 dark:text-amber-400">
-                              Started but not submitted yet — latest saved answers.
+                              Started but not submitted yet. Latest saved answers.
                             </div>
                             {(() => {
                               const fieldDefs =

@@ -73,7 +73,7 @@ export default function Library() {
   return (
     <PageLayout
       title="Library | FINternship"
-      description="Product categories, question banks, cheat sheets, and the sales playbooks hub — all in one place."
+      description="Product categories, question banks, cheat sheets, and the sales playbooks hub, all in one place."
     >
       <BrandedPageHeader
         title="Library"

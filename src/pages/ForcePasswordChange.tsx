@@ -34,7 +34,7 @@ export default function ForcePasswordChange() {
     <div className="min-h-[60vh] flex items-center justify-center px-4">
       <Helmet>
         <title>Reset Password - FINternship</title>
-        <meta name="description" content="Optional password reset to secure your account—change it now or later." />
+        <meta name="description" content="Optional password reset to secure your account. Change it now or later." />
         <link rel="canonical" href={`${window.location.origin}/force-password`} />
       </Helmet>
 

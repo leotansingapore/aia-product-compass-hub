@@ -230,7 +230,7 @@ export function NodeEditorDialog({ open, onClose, onSave, node, scripts }: Props
                         !scriptId ? "bg-primary/10 text-primary" : "text-muted-foreground hover:bg-muted/50"
                       )}
                     >
-                      — No linked script —
+                      No linked script
                     </button>
                     {filteredScripts.length === 0 ? (
                       <p className="text-xs text-muted-foreground text-center py-4">No scripts match</p>

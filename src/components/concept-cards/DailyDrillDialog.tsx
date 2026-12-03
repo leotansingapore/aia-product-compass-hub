@@ -222,7 +222,7 @@ export function DailyDrillDialog({ open, onOpenChange, cards, loading = false }:
             <DialogDescription>
               No Tier 1 cards found. The drill picks from cards tagged
               <Badge variant="outline" className="mx-1 text-[10px]">tier-1</Badge>
-              — make sure the concept cards are seeded with playbook tier tags.
+              . Make sure the concept cards are seeded with playbook tier tags.
             </DialogDescription>
           </DialogHeader>
         </DialogContent>
@@ -269,7 +269,7 @@ export function DailyDrillDialog({ open, onOpenChange, cards, loading = false }:
               </div>
               {drilledToday && (
                 <div className="text-xs text-emerald-600 dark:text-emerald-400">
-                  ✓ You've already drilled today — going again counts as bonus practice.
+                  ✓ You've already drilled today. Going again counts as bonus practice.
                 </div>
               )}
               <div className="text-xs text-muted-foreground border-t border-border/40 pt-2">
@@ -351,7 +351,7 @@ export function DailyDrillDialog({ open, onOpenChange, cards, loading = false }:
                     />
                   ) : (
                     <div className="text-xs text-muted-foreground italic">
-                      No reference drawing uploaded yet — compare against the description below.
+                      No reference drawing uploaded yet. Compare against the description below.
                     </div>
                   )}
                   {currentCard.description && (

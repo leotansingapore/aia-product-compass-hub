@@ -10,7 +10,7 @@ const FEATURED_REFERENCES: Array<{ href: string; title: string; description: str
     href: "/learning-track/resources/competitor-products",
     title: "Singapore Competitor Product Inventory",
     description:
-      "Current retail life and health policies sold by AIA, Great Eastern, Prudential, Singlife, Income, and Manulife — classified into Life, Endowment, Medical, and Investment-linked. Use this when a client mentions a policy from another insurer.",
+      "Current retail life and health policies sold by AIA, Great Eastern, Prudential, Singlife, Income, and Manulife, classified into Life, Endowment, Medical, and Investment-linked. Use this when a client mentions a policy from another insurer.",
   },
 ];
 

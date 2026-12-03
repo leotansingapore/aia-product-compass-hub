@@ -285,7 +285,7 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
           .eq("id", analysisId)
           .select("id");
         if (resetError) throw resetError;
-        if (!reset?.length) throw new Error("Couldn't restart this analysis — it may have been removed.");
+        if (!reset?.length) throw new Error("Couldn't restart this analysis. It may have been removed.");
         setAnalysis(prev => prev ? { ...prev, status: "pending" } : prev);
       }
 
@@ -487,7 +487,7 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                     <div className="space-y-2">
                       <label className="text-sm font-medium">Session Title <span className="text-muted-foreground font-normal">(optional)</span></label>
                       <Input
-                        placeholder="e.g. John Doe — Pro Achiever pitch attempt 1"
+                        placeholder="e.g. John Doe, Pro Achiever pitch attempt 1"
                         value={videoTitle}
                         onChange={e => setVideoTitle(e.target.value)}
                       />
@@ -509,7 +509,7 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                         <p className="text-xs text-muted-foreground">
                           {manualTranscript.trim().split(/\s+/).filter(Boolean).length} words
                           {manualTranscript.trim().split(/\s+/).filter(Boolean).length < 100 && manualTranscript.length > 0 && (
-                            <span className="text-amber-600 ml-1">— aim for at least 100 words for a good analysis</span>
+                            <span className="text-amber-600 ml-1">(aim for at least 100 words for a good analysis)</span>
                           )}
                         </p>
                         {!videoUrl.trim() && (
@@ -586,8 +586,8 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                   <div className="bg-muted/40 rounded-lg p-4 text-sm space-y-1.5">
                     <p className="font-medium">Tips to resolve this:</p>
                     <ul className="list-disc list-inside space-y-1 text-muted-foreground">
-                      <li>For Loom — enable captions in your Loom workspace settings before recording</li>
-                      <li>For YouTube — ensure auto-captions or manual captions are available</li>
+                      <li>For Loom: enable captions in your Loom workspace settings before recording</li>
+                      <li>For YouTube: ensure auto-captions or manual captions are available</li>
                       <li>Use the "Paste transcript manually" option as a reliable alternative</li>
                     </ul>
                   </div>

@@ -162,7 +162,7 @@ export function PageJumpIndex({
             setOpen(true);
           }}
           onFocus={() => setOpen(true)}
-          placeholder={`Jump to ${label} — ${sectionCount} sections`}
+          placeholder={`Jump to ${label}, ${sectionCount} sections`}
           aria-label={`Search this page and jump to ${label}`}
           aria-expanded={open}
           aria-controls="page-jump-list"

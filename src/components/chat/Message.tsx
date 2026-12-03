@@ -32,7 +32,7 @@ export const Message = memo(({ message, isMobile = false, onCopy }: MessageProps
         setIsCopied(true);
         setTimeout(() => setIsCopied(false), 2000);
       }).catch(() => {
-        toast.error("Couldn't copy — your browser blocked clipboard access");
+        toast.error("Couldn't copy: your browser blocked clipboard access");
       });
     }
   };

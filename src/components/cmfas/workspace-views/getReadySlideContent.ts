@@ -52,13 +52,13 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
     blocks: [
       {
         kind: 'intro',
-        text: 'Welcome to the first 60 days. Most of that time goes into clearing four CMFAS papers — M9, M9A, HI, and RES5. There is a deliberate reason for that order of operations.',
+        text: 'Welcome to the first 60 days. Most of that time goes into clearing four CMFAS papers: M9, M9A, HI, and RES5. There is a deliberate reason for that order of operations.',
       },
 
       { kind: 'heading', text: 'The exams are the licence' },
       {
         kind: 'paragraph',
-        text: 'In Singapore, advising on regulated products requires clearing all four papers. No licence, no client work. The exams are not a hurdle bolted onto training — they are the gate that lets the rest of the career happen.',
+        text: 'In Singapore, advising on regulated products requires clearing all four papers. No licence, no client work. The exams are not a hurdle bolted onto training. They are the gate that lets the rest of the career happen.',
       },
       {
         kind: 'paragraph',
@@ -78,13 +78,13 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       { kind: 'heading', text: 'Each pass unlocks more of the program' },
       {
         kind: 'paragraph',
-        text: 'The curriculum tiers open as papers fall. Anyone can enter BMT, but not everyone makes it through OCS Foundation Term and Pro Term to commission as an Officer. The same logic applies here: each paper cleared opens up more of the next-stage content — financial planning modules first, then live-appointment shadowing, then cold prospecting and the full team script library.',
+        text: 'The curriculum tiers open as papers fall. Anyone can enter BMT, but not everyone makes it through OCS Foundation Term and Pro Term to commission as an Officer. The same logic applies here: each paper cleared opens up more of the next-stage content: financial planning modules first, then live-appointment shadowing, then cold prospecting and the full team script library.',
       },
 
       { kind: 'heading', text: 'The exams are not the career' },
       {
         kind: 'paragraph',
-        text: "The licence is the foot in the door — it does not prepare anyone for the actual job. What prepares an FC for real client work is the [First 60 Days curriculum](/learning-track/first-60-days) and the [8 assignments](/learning-track/pre-rnf/assignments). Those are at least as important as the papers, and arguably more so, because they cover what happens after the licence: prospecting, the right questions to ask, building trust, structuring a recommendation, closing, and onboarding the client.",
+        text: "The licence is the foot in the door. It does not prepare anyone for the actual job. What prepares an FC for real client work is the [First 60 Days curriculum](/learning-track/first-60-days) and the [8 assignments](/learning-track/pre-rnf/assignments). Those are at least as important as the papers, and arguably more so, because they cover what happens after the licence: prospecting, the right questions to ask, building trust, structuring a recommendation, closing, and onboarding the client.",
       },
       {
         kind: 'paragraph',
@@ -102,7 +102,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       { kind: 'heading', text: 'How long does this actually take?' },
       {
         kind: 'paragraph',
-        text: 'Plan for at most a month per paper at a steady pace — four months total. Most trainees move faster than this once the second paper makes the first feel easier in hindsight.',
+        text: 'Plan for at most a month per paper at a steady pace, four months total. Most trainees move faster than this once the second paper makes the first feel easier in hindsight.',
       },
 
       { kind: 'heading', text: "What's the pass mark?" },
@@ -114,13 +114,13 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       { kind: 'heading', text: 'Where are the exams taken?' },
       {
         kind: 'paragraph',
-        text: 'Bookings and the exams themselves run through SCI College. The very next slide walks through creating an SCI student account — that is the first hard prerequisite before any paper can be booked.',
+        text: 'Bookings and the exams themselves run through SCI College. The very next slide walks through creating an SCI student account. That is the first hard prerequisite before any paper can be booked.',
       },
 
       { kind: 'heading', text: 'What happens after a fail?' },
       {
         kind: 'paragraph',
-        text: 'Re-sit. SCI College allows resits with a fee. Drop a note in the FINternship support chat first — the team will help regroup on the weak topics before the next attempt rather than rushing into another booking blind.',
+        text: 'Re-sit. SCI College allows resits with a fee. Drop a note in the FINternship support chat first. The team will help regroup on the weak topics before the next attempt rather than rushing into another booking blind.',
       },
 
       { kind: 'heading', text: 'How do you know when to book a paper?' },
@@ -131,7 +131,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
     ],
     closingParagraphs: [
       'NEXT STEPS:',
-      'To go to the next step, just click Mark as done — next slide in the right column.',
+      'To go to the next step, just click Mark as done. Next slide in the right column.',
     ],
   },
   'create-student-account': {
@@ -175,7 +175,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
   },
   'access-question-bank': {
     section: 'Section 3 · Exam Resources',
-    slideHeading: 'Exam resources — everything you need to study',
+    slideHeading: 'Exam resources: everything you need to study',
     paragraphs: [],
     blocks: [
       // ───── Part 1 / 4 — Get access to the exam question bank ─────
@@ -185,7 +185,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       },
       {
         kind: 'intro',
-        text: 'Your question bank is CMFAS Prep — an unlimited bank of real exam-style questions with an instant explanation after every answer. Your FINternship account already works there, so this takes about a minute.',
+        text: 'Your question bank is CMFAS Prep, an unlimited bank of real exam-style questions with an instant explanation after every answer. Your FINternship account already works there, so this takes about a minute.',
       },
       { kind: 'heading', text: 'Step 1 · Log in to CMFAS Prep' },
       {
@@ -195,16 +195,16 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       { kind: 'heading', text: 'Step 2 · Pick your exam and start practising' },
       {
         kind: 'paragraph',
-        text: 'Choose your paper (M9, M9A, HI, RES 5, M8, M8A, BCP, ComGI, PGI), then start a **Simulation** — a full, timed mock under real exam conditions — or a **Study** session with instant feedback and an explanation after every question. You can also drill a single chapter.',
+        text: 'Choose your paper (M9, M9A, HI, RES 5, M8, M8A, BCP, ComGI, PGI), then start a **Simulation** (a full, timed mock under real exam conditions) or a **Study** session with instant feedback and an explanation after every question. You can also drill a single chapter.',
       },
       { kind: 'heading', text: 'The #1 rule: drill questions, skip the videos and textbook' },
       {
         kind: 'paragraph',
-        text: 'Passing CMFAS comes down to one thing: **do as many practice questions as you can**. Do not spend your time watching lecture videos or reading the textbook cover to cover — spam the questions on CMFAS Prep, read the explanation after each one, and repeat until the answers are second nature.',
+        text: 'Passing CMFAS comes down to one thing: **do as many practice questions as you can**. Do not spend your time watching lecture videos or reading the textbook cover to cover. Spam the questions on CMFAS Prep, read the explanation after each one, and repeat until the answers are second nature.',
       },
       {
         kind: 'paragraph',
-        text: 'CMFAS Prep works on your phone too — just open **[app.cmfas-exams-prep.com](https://app.cmfas-exams-prep.com/login)** in your mobile browser and practise anywhere.',
+        text: 'CMFAS Prep works on your phone too. Just open **[app.cmfas-exams-prep.com](https://app.cmfas-exams-prep.com/login)** in your mobile browser and practise anywhere.',
       },
 
       // ───── Part 2 / 4 — Exam study tips & resources ────────────────
@@ -228,12 +228,12 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       // ───── Part 3 / 4 — Chatbot access ─────────────────────────────
       {
         kind: 'partDivider',
-        title: 'Chatbot access — your 24/7 CMFAS tutor',
+        title: 'Chatbot access: your 24/7 CMFAS tutor',
       },
       { kind: 'loom', videoId: '353d3c4931ad48669287fccdee69ab44', title: 'CMFAS chatbot walkthrough' },
       {
         kind: 'paragraph',
-        text: 'Open [@cmfas_bot on Telegram](https://t.me/cmfas_bot) and start chatting. You can ask the bot literally anything about the CMFAS exams — it is your 24/7 personal tutor.',
+        text: 'Open [@cmfas_bot on Telegram](https://t.me/cmfas_bot) and start chatting. You can ask the bot literally anything about the CMFAS exams. It is your 24/7 personal tutor.',
       },
 
       // ───── Part 4 / 4 — Learn faster with flashcards ───────────────
@@ -277,7 +277,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       { kind: 'heading', text: 'How to register' },
       {
         kind: 'paragraph',
-        text: 'Use the [CMFAS registration link](https://tinyurl.com/CMFASregistration2025), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram. Either path works — pick one and do it.',
+        text: 'Use the [CMFAS registration link](https://tinyurl.com/CMFASregistration2025), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram. Either path works. Pick one and do it.',
       },
       { kind: 'heading', text: 'When to book' },
       {
@@ -285,10 +285,10 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
         items: [
           'Each paper is about 20-30 hours of study.',
           'Aim for 1-2 papers per month, starting with M9.',
-          "Book before you start studying so you have a real deadline, or — if you'd rather warm up first — book once you've done 500 questions on CMFAS Prep. Either way, lock in a date.",
+          "Book before you start studying so you have a real deadline, or, if you'd rather warm up first, book once you've done 500 questions on CMFAS Prep. Either way, lock in a date.",
         ],
       },
-      { kind: 'heading', text: 'Exam costs (first attempt — we cover it)' },
+      { kind: 'heading', text: 'Exam costs (first attempt, we cover it)' },
       {
         kind: 'table',
         headers: ['Paper', 'Cost'],
@@ -306,7 +306,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       { kind: 'heading', text: 'Our support' },
       {
         kind: 'paragraph',
-        text: 'With everything we give you — Flashcards, Personal Tutoring, Question Bank, Chatbot, Key Concepts, Study Tips — passing first time is very doable.',
+        text: 'With everything we give you (Flashcards, Personal Tutoring, Question Bank, Chatbot, Key Concepts, Study Tips), passing first time is very doable.',
       },
     ],
     linkResources: [
@@ -318,7 +318,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
     section: 'Section 5 · Practice',
     slideHeading: 'First practice set',
     paragraphs: [
-      "Do a short block of real practice questions in the bank — for example, ten items — in one sitting. The goal is to break the ice: timer on, work like it's exam day, then review what you got wrong and why.",
+      "Do a short block of real practice questions in the bank (for example, ten items) in one sitting. The goal is to break the ice: timer on, work like it's exam day, then review what you got wrong and why.",
       'This is the transition from “I’ve set everything up” to “I’m actually learning the exam style.” You do not need a perfect score; you need evidence you started.',
       "When you have completed a first practice set and you have reviewed the answers, mark this step. After this, the hub unlocks the next phase of your exam prep (tutorials, papers, and practice) as configured for your path.",
     ],
@@ -546,7 +546,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
       },
       {
         kind: 'paragraph',
-        text: 'Learn by doing — answer a question, read the explanation, and repeat. Skip the lecture videos and reading the textbook cover to cover.',
+        text: 'Learn by doing: answer a question, read the explanation, and repeat. Skip the lecture videos and reading the textbook cover to cover.',
       },
     ],
     verification: [
@@ -568,7 +568,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
     blocks: [
       {
         kind: 'paragraph',
-        text: 'CMFAS Prep works on your phone too — open [app.cmfas-exams-prep.com](https://app.cmfas-exams-prep.com/login) in your mobile browser and practise anywhere, no app install needed.',
+        text: 'CMFAS Prep works on your phone too. Open [app.cmfas-exams-prep.com](https://app.cmfas-exams-prep.com/login) in your mobile browser and practise anywhere, no app install needed.',
       },
     ],
     verification: [],
@@ -607,7 +607,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
     indexWithinSection: 6,
     totalInSection: 6,
     section: 'Section 3 · Exam Resources',
-    slideHeading: 'Chatbot access — your 24/7 CMFAS tutor',
+    slideHeading: 'Chatbot access: your 24/7 CMFAS tutor',
     eyebrow: 'Part 3 · Ask anything anytime',
     blocks: [
       { kind: 'loom', videoId: '353d3c4931ad48669287fccdee69ab44', title: 'CMFAS chatbot walkthrough' },
@@ -638,7 +638,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
       },
       {
         kind: 'paragraph',
-        text: 'Use the [CMFAS registration link](https://tinyurl.com/CMFASregistration2025), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram. Either path works — pick one and do it.',
+        text: 'Use the [CMFAS registration link](https://tinyurl.com/CMFASregistration2025), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram. Either path works. Pick one and do it.',
       },
       {
         kind: 'paragraph',
@@ -667,7 +667,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
         items: [
           'Each paper is about 20–30 hours of study.',
           'Aim for 1–2 papers per month, starting with M9.',
-          "Book before you start studying so you have a real deadline, or — if you'd rather warm up first — book once you've done 500 questions on CMFAS Prep. Either way, lock in a date.",
+          "Book before you start studying so you have a real deadline, or, if you'd rather warm up first, book once you've done 500 questions on CMFAS Prep. Either way, lock in a date.",
         ],
       },
     ],
@@ -682,7 +682,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
     slideHeading: 'Understand costs & our support',
     eyebrow: 'Step 3 of 3',
     blocks: [
-      { kind: 'heading', text: 'Exam costs (first attempt — we cover it)' },
+      { kind: 'heading', text: 'Exam costs (first attempt, we cover it)' },
       {
         kind: 'table',
         headers: ['Paper', 'Cost'],
@@ -700,7 +700,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
       { kind: 'heading', text: 'Our support' },
       {
         kind: 'paragraph',
-        text: 'With everything we give you — Flashcards, Personal Tutoring, Question Bank, Chatbot, Key Concepts, Study Tips — passing first time is very doable.',
+        text: 'With everything we give you (Flashcards, Personal Tutoring, Question Bank, Chatbot, Key Concepts, Study Tips), passing first time is very doable.',
       },
     ],
     verification: [],

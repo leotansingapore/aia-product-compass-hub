@@ -190,7 +190,7 @@ export default function Changelog() {
     <>
       <Helmet>
         <title>Changelog · FINternship</title>
-        <meta name="description" content="See what's new in FINternship — new pages, features, and improvements." />
+        <meta name="description" content="See what's new in FINternship: new pages, features, and improvements." />
       </Helmet>
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
@@ -203,11 +203,11 @@ export default function Changelog() {
               </div>
               <div>
                 <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">Changelog</h1>
-                <p className="text-sm text-muted-foreground">What's new in FINternship — updated automatically</p>
+                <p className="text-sm text-muted-foreground">What's new in FINternship, updated automatically</p>
               </div>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xl">
-              All meaningful changes to the platform — new pages, features, videos, and improvements. AI-generated weekly entries are marked with a 🤖 badge.
+              All meaningful changes to the platform: new pages, features, videos, and improvements. AI-generated weekly entries are marked with a 🤖 badge.
             </p>
           </div>
           <Button variant="ghost" size="sm" onClick={refetch} className="shrink-0 gap-1.5 text-xs">
@@ -226,7 +226,7 @@ export default function Changelog() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search the changelog — a product, a page, a feature"
+              placeholder="Search the changelog: a product, a page, a feature"
               aria-label="Search changelog entries"
               className="pl-10 pr-10"
             />

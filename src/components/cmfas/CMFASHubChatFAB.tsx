@@ -63,8 +63,8 @@ export function CMFASHubChatFAB({ className, moduleId }: CMFASHubChatFABProps) {
         }
         title={
           moduleId
-            ? `AI tutor${moduleLabel} — ask questions about this module`
-            : "Open AI tutor — ask CMFAS questions"
+            ? `AI tutor${moduleLabel}: ask questions about this module`
+            : "Open AI tutor: ask CMFAS questions"
         }
       >
         <AITutorFABIcon className="drop-shadow-[0_1px_2px_rgba(0,0,0,0.2)]" />

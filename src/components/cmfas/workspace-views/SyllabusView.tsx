@@ -73,7 +73,7 @@ const PAPERS: PaperSyllabus[] = [
     code: 'HI',
     name: 'Health Insurance',
     forWhom:
-      'All life and general insurance intermediaries and staff involved in advising on or selling Health Insurance products — Medical Expense, Disability Income, Long-Term Care, Critical Illness, and Managed Healthcare.',
+      'All life and general insurance intermediaries and staff involved in advising on or selling Health Insurance products: Medical Expense, Disability Income, Long-Term Care, Critical Illness, and Managed Healthcare.',
     objective:
       'Ensures requisite knowledge of Singapore healthcare, the range of Health Insurance products, pricing, underwriting, MAS Notice 120 disclosure, and needs analysis.',
     chapters: [
@@ -105,27 +105,27 @@ const PAPERS: PaperSyllabus[] = [
     objective:
       'Part I: Financial Advisers Act, MAS Notices and Guidelines, AML/CFT, CPF, Code on CIS, market conduct. Part II: professional ethics, client relationships, fact-finding, analysis, strategy, review.',
     chapters: [
-      'Part I — Financial Advisers Act & Regulations: Advisers and Representatives',
-      'Part I — FAA & Regulations: Conduct, Authority, Offences',
-      'Part I — MAS Notices (FAA-N16, FAA-N03, FAA-N11)',
-      'Part I — MAS Notices (FAA-N02, N10, N12, N14, N20, N26)',
-      'Part I — FAA-N06: AML/CFT for Financial Advisers',
-      'Part I — MAS Notices (FAA-N17, N18, N19, N21)',
-      'Part I — Notice MAS 307: Investment-linked Policies',
-      'Part I — Guidelines Part I (FAA-G01, FSG-G01, FAA-G04, G05) + CMI 01/2011',
-      'Part I — Guidelines Part II (FAA-G09, G10, G11, G14)',
-      'Part I — Guidelines Part III (FAA-G13, G15, G16, CMG-G02, FSG-G02)',
-      'Part I — Revised Code On Collective Investment Schemes',
-      'Part I — Securities Dealing: Market Conduct',
-      'Part I — Central Provident Fund',
-      'Part II — Why Professional Ethics Matter',
-      'Part II — Professionalism · Ethical Behaviour · Unethical Behaviour',
-      'Part II — Conflict Of Interest · Fair Dealing',
-      'Part II — Ethical Marketing & Sale Of Financial Products',
-      'Part II — Developing Client–Representative Relationships',
-      'Part II — Fact Finding, Needs Analysis, Analysing Client Status',
-      'Part II — Developing Strategies, Presenting Solutions, Reviewing Portfolios',
-      'Part II — Basic Financial Planning Guide',
+      'Part I: Financial Advisers Act & Regulations: Advisers and Representatives',
+      'Part I: FAA & Regulations: Conduct, Authority, Offences',
+      'Part I: MAS Notices (FAA-N16, FAA-N03, FAA-N11)',
+      'Part I: MAS Notices (FAA-N02, N10, N12, N14, N20, N26)',
+      'Part I: FAA-N06: AML/CFT for Financial Advisers',
+      'Part I: MAS Notices (FAA-N17, N18, N19, N21)',
+      'Part I: Notice MAS 307: Investment-linked Policies',
+      'Part I: Guidelines Part I (FAA-G01, FSG-G01, FAA-G04, G05) + CMI 01/2011',
+      'Part I: Guidelines Part II (FAA-G09, G10, G11, G14)',
+      'Part I: Guidelines Part III (FAA-G13, G15, G16, CMG-G02, FSG-G02)',
+      'Part I: Revised Code On Collective Investment Schemes',
+      'Part I: Securities Dealing: Market Conduct',
+      'Part I: Central Provident Fund',
+      'Part II: Why Professional Ethics Matter',
+      'Part II: Professionalism · Ethical Behaviour · Unethical Behaviour',
+      'Part II: Conflict Of Interest · Fair Dealing',
+      'Part II: Ethical Marketing & Sale Of Financial Products',
+      'Part II: Developing Client–Representative Relationships',
+      'Part II: Fact Finding, Needs Analysis, Analysing Client Status',
+      'Part II: Developing Strategies, Presenting Solutions, Reviewing Portfolios',
+      'Part II: Basic Financial Planning Guide',
     ],
     questionCount: 150,
     durationMinutes: 180,
@@ -162,13 +162,13 @@ export function SyllabusView() {
             <p className={cn('mt-2 text-sm leading-relaxed', cmfasRoom.textMuted)}>
               To become a certified financial advisor in Singapore you must clear four CMFAS papers
               conducted by the Singapore College of Insurance (SCI). The exams are administered under
-              MAS — the Monetary Authority of Singapore — which regulates and licenses every financial
+              MAS (the Monetary Authority of Singapore) which regulates and licenses every financial
               advisor in the country. Without these certifications you aren't eligible to sell or
               advise on financial products.
             </p>
             <p className={cn('mt-3 text-sm leading-relaxed', cmfasRoom.textMuted)}>
               Expect regulatory + industry standards (RES5), life insurance and ILPs (M9, M9A), and
-              health insurance (HI). Stressful yes, but it's one step — and we provide the coaching,
+              health insurance (HI). Stressful yes, but it's one step, and we provide the coaching,
               question bank, AI tutor and flashcards so you pass on the first try.
             </p>
           </div>

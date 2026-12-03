@@ -591,7 +591,7 @@ export function InlineImageEditor({
           ? selRect ? 'Drag inside selection to move it · Esc to deselect' : 'Drag to select a region'
           : tool === 'text'
             ? textInput ? 'Type then press Enter to stamp · click elsewhere for a new line' : 'Click anywhere on the image to add text'
-            : tool === 'eraser' ? 'Erasing — draw over areas to remove' : 'Drawing — add black marks'
+            : tool === 'eraser' ? 'Erasing: draw over areas to remove' : 'Drawing: add black marks'
         } · Ctrl+Z to undo
       </p>
     </div>

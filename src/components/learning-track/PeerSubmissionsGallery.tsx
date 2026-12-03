@@ -423,7 +423,7 @@ export default function PeerSubmissionsGallery({
           <h3 className="font-serif text-lg font-bold">What your cohort shared</h3>
           <p className="text-xs text-muted-foreground">
             {rows.length > 0
-              ? `${rows.length} teammate${rows.length === 1 ? "" : "s"} have submitted theirs — see what they put down.`
+              ? `${rows.length} teammate${rows.length === 1 ? "" : "s"} have submitted theirs. See what they put down.`
               : "Unlocked because you submitted yours."}
           </p>
         </div>

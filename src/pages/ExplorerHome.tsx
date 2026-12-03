@@ -97,7 +97,7 @@ export default function ExplorerHome() {
             Welcome to Academy 👋
           </h1>
           <p className="text-muted-foreground text-base sm:text-lg max-w-2xl leading-relaxed">
-            You&rsquo;re here as an <strong className="text-foreground">Explorer</strong> — the start of the
+            You&rsquo;re here as an <strong className="text-foreground">Explorer</strong>, the start of the
             Finternship journey. Get grounded in the fundamentals before taking your first papers.
           </p>
         </div>

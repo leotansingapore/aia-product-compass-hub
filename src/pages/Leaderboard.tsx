@@ -67,12 +67,12 @@ type BreakdownRow = {
 };
 
 const BREAKDOWN_ROWS: readonly BreakdownRow[] = [
-  { key: "first14Days", label: "First 14 Days — days completed", weight: 5, unit: "days" },
-  { key: "first60Days", label: "First 60 Days — days completed", weight: 5, unit: "days" },
-  { key: "next60Days", label: "Next 60 Days — days completed", weight: 5, unit: "days" },
-  { key: "productMastery", label: "Product Mastery — days completed", weight: 5, unit: "days" },
+  { key: "first14Days", label: "First 14 Days: days completed", weight: 5, unit: "days" },
+  { key: "first60Days", label: "First 60 Days: days completed", weight: 5, unit: "days" },
+  { key: "next60Days", label: "Next 60 Days: days completed", weight: 5, unit: "days" },
+  { key: "productMastery", label: "Product Mastery: days completed", weight: 5, unit: "days" },
   { key: "assignments", label: "Pre-RNF assignments submitted", weight: 50, unit: "assignments" },
-  { key: "questionBank", label: "Question bank — correct answers", weight: 0.2, unit: "questions" },
+  { key: "questionBank", label: "Question bank: correct answers", weight: 0.2, unit: "questions" },
   { key: "videos", label: "Core Products videos completed", weight: 2.5, unit: "videos" },
 ];
 
@@ -111,7 +111,7 @@ function prettyAssignment(slug: string): string {
     .split("-")
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(" ");
-  return `Assignment ${Number(m[1])} — ${words}`;
+  return `Assignment ${Number(m[1])}: ${words}`;
 }
 
 function CompletedItemsPanel({ userId }: { userId: string }) {
@@ -151,7 +151,7 @@ function CompletedItemsPanel({ userId }: { userId: string }) {
               return (
                 <div key={source}>
                   <div className="text-[11px] font-medium text-muted-foreground">
-                    {label} — {items.length} {items.length === 1 ? "day" : "days"}
+                    {label}: {items.length} {items.length === 1 ? "day" : "days"}
                   </div>
                   <div className="mt-1 flex flex-wrap gap-1">
                     {sorted.map((item) => (
@@ -303,7 +303,7 @@ function LeaderboardTable({
                     })}
                     {BREAKDOWN_ROWS.every(({ key }) => row.breakdown[key] === 0) && (
                       <div className="text-xs italic text-muted-foreground">
-                        No points yet — time to get started.
+                        No points yet. Time to get started.
                       </div>
                     )}
                   </div>
@@ -341,7 +341,7 @@ function YourRankBanner({ rows, tier }: { rows: LeaderboardRow[]; tier: TierLeve
             Your rank
           </div>
           <div className="text-sm font-semibold">
-            #{me.rank} — {formatPoints(me.totalPoints)} pts
+            #{me.rank}: {formatPoints(me.totalPoints)} pts
           </div>
         </div>
         <div className="text-right text-xs text-muted-foreground">

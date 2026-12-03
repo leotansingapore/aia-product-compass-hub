@@ -151,7 +151,7 @@ export default function TestimonialGenerator() {
       await navigator.clipboard.writeText(text);
       toast.success(`${label} copied`);
     } catch {
-      toast.error("Copy failed — select and copy manually");
+      toast.error("Copy failed. Select and copy manually");
     }
   };
 
@@ -178,7 +178,7 @@ export default function TestimonialGenerator() {
           <div className="min-w-0 space-y-2">
             <h1 className="text-xl sm:text-3xl font-serif font-bold leading-tight">Testimonial Generator</h1>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Clients don't know what to write — so let them <strong>pick</strong>, not write. Build your bank of
+              Clients don't know what to write, so let them <strong>pick</strong>, not write. Build your bank of
               short testimonial statements below, then drop them into a Google Form as a checkbox question. A client
               ticks the ones that fit them, and their picks become their testimonial in seconds.
             </p>
@@ -242,7 +242,7 @@ export default function TestimonialGenerator() {
               value={draft}
               onChange={(e) => setDraft(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && addStatement()}
-              placeholder="Add your own statement — in a client's voice…"
+              placeholder="Add your own statement, in a client's voice…"
               className="flex-1"
             />
             <Button onClick={addStatement} className="gap-1.5 shrink-0">
@@ -287,7 +287,7 @@ export default function TestimonialGenerator() {
               <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/15 text-xs font-bold text-primary">3</span>
               <div className="flex-1 space-y-2">
                 <p>
-                  Copy your {included.length} options, then <strong>paste them into the first option box</strong> —
+                  Copy your {included.length} options, then <strong>paste them into the first option box</strong>.
                   Google Forms splits each line into its own checkbox automatically.
                 </p>
                 <div className="rounded-lg border bg-muted/30 p-3">
@@ -309,7 +309,7 @@ export default function TestimonialGenerator() {
             <strong className="text-foreground/80">Keep it clean:</strong> add a short “Anything else to add?” text
             box and a permission checkbox (they agree you may use their picked words, with their first name /
             initials). Only ever use what a client genuinely ticked, and keep every line about the experience of
-            working with you — never guaranteed returns, product performance, or “best / cheapest”. Follow your
+            working with you, never guaranteed returns, product performance, or “best / cheapest”. Follow your
             firm's rules on using testimonials.
           </p>
         </CardContent>
@@ -318,7 +318,7 @@ export default function TestimonialGenerator() {
       {/* Client picker preview */}
       <Card>
         <CardHeader>
-          <CardTitle className="font-serif">Preview — what your client sees</CardTitle>
+          <CardTitle className="font-serif">Preview: what your client sees</CardTitle>
           <CardDescription>Tick a few to see how their selections read as a testimonial.</CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">

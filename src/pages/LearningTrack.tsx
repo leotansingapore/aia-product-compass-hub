@@ -54,7 +54,7 @@ export default function LearningTrack() {
   // ---- Admin: keep tab navigation ----
   if (isAdmin) {
     return (
-      <PageLayout title={`${trackName} — Learning Track`} description="Your learning journey.">
+      <PageLayout title={`${trackName} | Learning Track`} description="Your learning journey.">
         <BrandedPageHeader
           tone="dark"
           showOnMobile

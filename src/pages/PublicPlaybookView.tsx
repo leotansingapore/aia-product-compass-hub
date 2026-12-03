@@ -39,7 +39,7 @@ function CopyButton({ text }: { text: string }) {
           setCopied(true);
           setTimeout(() => setCopied(false), 2000);
         }).catch(() => {
-          toast.error("Couldn't copy — your browser blocked clipboard access");
+          toast.error("Couldn't copy. Your browser blocked clipboard access");
         });
       }}
     >
@@ -60,7 +60,7 @@ function SectionAnchorLink({ anchor }: { anchor: string }) {
           setCopied(true);
           setTimeout(() => setCopied(false), 2000);
         }).catch(() => {
-          toast.error("Couldn't copy — your browser blocked clipboard access");
+          toast.error("Couldn't copy. Your browser blocked clipboard access");
         });
       }}
       className="opacity-0 group-hover/section:opacity-100 touch:opacity-100 focus-visible:opacity-100 transition-opacity text-muted-foreground hover:text-foreground"
@@ -103,7 +103,7 @@ function InlineEditor({ initialValue, onSave, onCancel }: { initialValue: string
           Save
         </Button>
       </div>
-      <p className="text-[10px] text-muted-foreground">Edits are saved to this playbook only — they don't affect the original script.</p>
+      <p className="text-[10px] text-muted-foreground">Edits are saved to this playbook only. They don't affect the original script.</p>
     </div>
   );
 }
@@ -281,7 +281,7 @@ function PublicPlaybookViewInner() {
           those read the served HTML, and this is a client-rendered SPA with no
           prerender, so og: tags would need SSR to matter. */}
       <Helmet>
-        <title>{`${playbook.title} — Shared Playbook | FINternship`}</title>
+        <title>{`${playbook.title} | Shared Playbook | FINternship`}</title>
       </Helmet>
       <div className="max-w-3xl mx-auto px-4 py-8 sm:py-12">
         {/* Header */}

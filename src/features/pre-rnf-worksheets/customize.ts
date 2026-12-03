@@ -92,7 +92,7 @@ export const PRINT_THEMES: PrintTheme[] = [
   {
     key: "classic",
     label: "Classic",
-    blurb: "Clean and familiar — the original look",
+    blurb: "Clean and familiar, the original look",
     headFont: HELV,
     bodyFont: HELV,
     headWeight: 800,
@@ -155,7 +155,7 @@ export const PRINT_THEMES: PrintTheme[] = [
   {
     key: "minimal",
     label: "Minimal",
-    blurb: "Airy and quiet — hairlines and whitespace",
+    blurb: "Airy and quiet, hairlines and whitespace",
     headFont: HELV,
     bodyFont: HELV,
     headWeight: 700,

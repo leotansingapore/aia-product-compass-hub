@@ -29,7 +29,7 @@ export function ItemHistoryDialog({ open, onClose, itemId, itemTitle }: Props) {
     <Dialog open={open} onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="max-w-2xl">
         <DialogHeader>
-          <DialogTitle>Version history — {itemTitle}</DialogTitle>
+          <DialogTitle>Version history: {itemTitle}</DialogTitle>
           <p className="text-sm text-muted-foreground">Click a snapshot to revert.</p>
         </DialogHeader>
 
@@ -38,7 +38,7 @@ export function ItemHistoryDialog({ open, onClose, itemId, itemTitle }: Props) {
             <p className="text-sm text-muted-foreground">Loading history...</p>
           ) : !revisions || revisions.length === 0 ? (
             <p className="text-sm text-muted-foreground">
-              No edits yet — history starts accumulating from the next change.
+              No edits yet. History starts accumulating from the next change.
             </p>
           ) : (
             revisions.map((rev) => {

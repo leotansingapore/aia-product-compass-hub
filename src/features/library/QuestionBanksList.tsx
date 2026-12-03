@@ -20,13 +20,13 @@ interface ProductQuizEntry {
 }
 
 const productDescriptions: Record<string, string> = {
-  "pro-achiever": "Regular premium ILP — AIA's best-selling investment plan.",
+  "pro-achiever": "Regular premium ILP, AIA's best-selling investment plan.",
   "platinum-wealth-venture": "Limited premium ILP with wealth accumulation focus.",
   "healthshield-gold-max": "Integrated Shield Plan for hospitalization and surgical coverage.",
   "pro-lifetime-protector": "Hybrid ILP combining lifetime protection with investment growth.",
   "solitaire-pa": "Personal accident plan for outpatient and accident coverage.",
   "ultimate-critical-cover": "Multi-pay critical illness plan with unlimited claims.",
-  "guaranteed-protect-plus": "Whole-life par plan — accumulator + booster multipliers with optional CI riders.",
+  "guaranteed-protect-plus": "Whole-life par plan: accumulator + booster multipliers with optional CI riders.",
 };
 
 const products: ProductQuizEntry[] = PRODUCT_SLUGS.map((slug) => ({
@@ -148,7 +148,7 @@ export function QuestionBanksList() {
                   />
                 ) : examCount > 0 ? (
                   <p className="text-xs text-muted-foreground">
-                    No study bank yet — exam available below.
+                    No study bank yet. Exam available below.
                   </p>
                 ) : (
                   <p className="text-xs text-muted-foreground">Questions coming soon.</p>

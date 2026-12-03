@@ -38,7 +38,7 @@ export default function CustomizePanel({
       <div className="mb-3 flex items-center gap-2">
         <Palette className="h-4 w-4 text-primary" />
         <h3 className="text-sm font-semibold">Personalise</h3>
-        <span className="text-xs text-muted-foreground">— name, theme &amp; colours on your PDF</span>
+        <span className="text-xs text-muted-foreground">(name, theme &amp; colours on your PDF)</span>
       </div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div className="space-y-1.5">
@@ -162,7 +162,7 @@ export default function CustomizePanel({
             className="h-4 w-4 accent-primary"
           />
           <span className="text-xs font-medium">
-            Add a cover page <span className="text-muted-foreground">— title, your name &amp; date on page 1</span>
+            Add a cover page <span className="text-muted-foreground">(title, your name &amp; date on page 1)</span>
           </span>
         </label>
       )}
@@ -171,7 +171,7 @@ export default function CustomizePanel({
         <div className="mt-4 space-y-1.5">
           <Label className="text-xs font-medium">
             Sections in your PDF{" "}
-            <span className="font-normal text-muted-foreground">— untick anything you don't want exported</span>
+            <span className="font-normal text-muted-foreground">(untick anything you don't want exported)</span>
           </Label>
           <div className="grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2">
             {sections.map((s) => (
@@ -230,7 +230,7 @@ export default function CustomizePanel({
               value={values._contact ?? ""}
               readOnly={readOnly}
               onChange={(e) => onChange?.("_contact", e.target.value)}
-              placeholder="Contact line for the cover (optional) — e.g. +65 9123 4567 · jane@aia.com.sg"
+              placeholder="Contact line for the cover (optional), e.g. +65 9123 4567 · jane@aia.com.sg"
               className={cn("h-9 text-sm", readOnly && "bg-muted/40")}
             />
           </div>

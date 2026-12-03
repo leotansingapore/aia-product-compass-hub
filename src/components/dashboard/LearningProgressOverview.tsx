@@ -104,7 +104,7 @@ export const LearningProgressOverview = memo(function LearningProgressOverview()
           <CardHeader className="p-3 sm:p-6 pb-1 sm:pb-2">
             <CardTitle className="text-xs sm:text-sm font-medium flex items-center gap-2">
               <BookOpen className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-              Start Learning — Top Courses
+              Start Learning: Top Courses
             </CardTitle>
           </CardHeader>
           <CardContent className="p-3 sm:p-6 pt-0 space-y-1 sm:space-y-3">

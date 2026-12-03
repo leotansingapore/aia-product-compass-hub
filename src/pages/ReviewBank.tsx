@@ -123,7 +123,7 @@ export default function ReviewBank() {
                 <Inbox className="h-10 w-10 mx-auto text-muted-foreground mb-3" />
                 <p className="font-medium">Your Review Bank is empty</p>
                 <p className="text-sm text-muted-foreground mt-1 max-w-sm mx-auto">
-                  Take a product Simulation exam — any questions you miss are saved here automatically so you can
+                  Take a product Simulation exam. Any questions you miss are saved here automatically so you can
                   master them before your next attempt.
                 </p>
                 <Button className="mt-4" variant="outline" onClick={() => navigate('/question-banks')}>

@@ -247,7 +247,7 @@ export function useUserActions() {
       if (error) throw error;
       // RLS can filter an UPDATE to zero rows and still return error === null.
       if (!data || data.length === 0) {
-        throw new Error('No approval request was updated — you may not have permission to change this user.');
+        throw new Error('No approval request was updated. You may not have permission to change this user.');
       }
 
       toast({

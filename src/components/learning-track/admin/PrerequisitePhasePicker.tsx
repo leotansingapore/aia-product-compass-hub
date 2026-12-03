@@ -39,7 +39,7 @@ export function PrerequisitePhasePicker({ phase, trackPhases }: Props) {
         onChange={handleChange}
         className="bg-transparent border border-muted-foreground/30 rounded px-1.5 py-0.5 text-xs outline-none focus:border-primary max-w-[180px] truncate"
       >
-        <option value="">— no prereq —</option>
+        <option value="">(no prereq)</option>
         {eligible.map((p) => (
           <option key={p.id} value={p.id}>
             {p.title}

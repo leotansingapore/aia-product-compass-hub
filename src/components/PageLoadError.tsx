@@ -42,7 +42,7 @@ export function PageLoadError({ title, description, onRetry, retrying, secondary
         <AlertTriangle className="h-8 w-8 text-muted-foreground" aria-hidden="true" />
         <h1 className="text-xl font-semibold">{title}</h1>
         <p className="text-sm text-muted-foreground">
-          {description || "Something went wrong on the way. Check your connection and try again — nothing has been deleted."}
+          {description || "Something went wrong on the way. Check your connection and try again. Nothing has been deleted."}
         </p>
         <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
           {retryButton}

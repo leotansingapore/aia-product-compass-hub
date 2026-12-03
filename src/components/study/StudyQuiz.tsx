@@ -279,7 +279,7 @@ export function StudyQuiz({
   useEffect(() => {
     if (graded.excluded.length === 0) return;
     console.error(
-      `StudyQuiz(${productSlug || 'unscoped'}): ${graded.excluded.length} question(s) excluded from scoring — ` +
+      `StudyQuiz(${productSlug || 'unscoped'}): ${graded.excluded.length} question(s) excluded from scoring: ` +
         'correct_answer is out of range for the option list. Question ids: ' +
         graded.excluded
           .map((i) => (questions[i] as unknown as { id?: string }).id ?? `#${i + 1}`)
@@ -318,7 +318,7 @@ export function StudyQuiz({
             {graded.correct}/{graded.gradable}
           </CardTitle>
           <CardDescription className="text-base font-medium">
-            {gradeLabel} — {scorePercent}%
+            {gradeLabel}: {scorePercent}%
           </CardDescription>
           {graded.excluded.length > 0 && (
             <p className="text-xs text-amber-700 dark:text-amber-400 mt-1">
@@ -454,8 +454,8 @@ export function StudyQuiz({
             // Once answered, spell out in text what the colours convey.
             let stateLabel = '';
             if (hasAnswered) {
-              if (displayIdx === correctDisplay) stateLabel = ' — correct answer';
-              else if (displayIdx === selected) stateLabel = ' — your answer, incorrect';
+              if (displayIdx === correctDisplay) stateLabel = ', correct answer';
+              else if (displayIdx === selected) stateLabel = ', your answer, incorrect';
             }
 
             return (

@@ -24,13 +24,13 @@ interface AccessibleAIChatProps {
 
 const modeWelcome: Record<ChatMode, (name: string) => string> = {
   knowledge: (name) =>
-    `🔍 **${name} — Knowledge Q&A**\n\nAsk me anything about this product and I'll give you concise, factual answers. Think of me as your product encyclopedia.\n\n**Try a quick question below!**`,
+    `🔍 **${name}: Knowledge Q&A**\n\nAsk me anything about this product and I'll give you concise, factual answers. Think of me as your product encyclopedia.\n\n**Try a quick question below!**`,
   sales: (name) =>
-    `📈 **${name} — Sales Coach**\n\nI'll help you position this product, craft elevator pitches, and close deals. Let's sharpen your sales game!\n\n**Pick a prompt below to get started.**`,
+    `📈 **${name}: Sales Coach**\n\nI'll help you position this product, craft elevator pitches, and close deals. Let's sharpen your sales game!\n\n**Pick a prompt below to get started.**`,
   objections: (name) =>
-    `🛡️ **${name} — Objection Handling**\n\nPractice handling client pushbacks using the 4-step framework:\n1. **Acknowledge** — validate the concern\n2. **Common Ground** — relate to them\n3. **Different Perspective** — reframe the value\n4. **Safety Valve** — give them control\n\n**Choose a scenario below!**`,
+    `🛡️ **${name}: Objection Handling**\n\nPractice handling client pushbacks using the 4-step framework:\n1. **Acknowledge**: validate the concern\n2. **Common Ground**: relate to them\n3. **Different Perspective**: reframe the value\n4. **Safety Valve**: give them control\n\n**Choose a scenario below!**`,
   roleplay: (name) =>
-    `🎭 **${name} — Role Play**\n\nI'll act as a **skeptical client**. Your job is to pitch ${name} and handle my questions and pushbacks.\n\nWhen you're done, type **"end session"** and I'll score your performance across key areas.\n\n**Pick a client profile below or just start pitching!**`,
+    `🎭 **${name}: Role Play**\n\nI'll act as a **skeptical client**. Your job is to pitch ${name} and handle my questions and pushbacks.\n\nWhen you're done, type **"end session"** and I'll score your performance across key areas.\n\n**Pick a client profile below or just start pitching!**`,
 };
 
 const modePlaceholder: Record<ChatMode, (name?: string) => string> = {

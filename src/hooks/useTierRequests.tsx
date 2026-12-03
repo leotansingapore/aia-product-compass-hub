@@ -175,7 +175,7 @@ export function useAdminTierRequests(statusFilter: TierRequestStatus | 'all' = '
         .eq('id', request.id)
         .select('id');
       if (updErr) throw updErr;
-      if (!approved?.length) throw new Error("The request wasn't updated — you may not have permission.");
+      if (!approved?.length) throw new Error("The request wasn't updated. You may not have permission.");
 
       // 3. Email the user via edge function (best-effort — don't fail the whole flow if this fails)
       try {
@@ -218,7 +218,7 @@ export function useAdminTierRequests(statusFilter: TierRequestStatus | 'all' = '
         .eq('id', request.id)
         .select('id');
       if (error) throw error;
-      if (!rejected?.length) throw new Error("The request wasn't updated — you may not have permission.");
+      if (!rejected?.length) throw new Error("The request wasn't updated. You may not have permission.");
 
       try {
         await supabase.functions.invoke('notify-tier-change', {

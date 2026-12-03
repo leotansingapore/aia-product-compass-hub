@@ -328,7 +328,7 @@ export default function Playbooks() {
           {/* Favourites */}
           <TabsContent value="favourites">
             {favourites.length === 0 ? (
-              <EmptyState icon={Star} message="No favourites yet — star a playbook from the menu on any card to add it here." />
+              <EmptyState icon={Star} message="No favourites yet. Star a playbook from the menu on any card to add it here." />
             ) : filteredFavourites.length === 0 ? (
               <EmptyState icon={Search} message={`No favourites matching "${search}"`} />
             ) : (

@@ -35,7 +35,7 @@ export function handleStorageError() {
   storageWarned = true;
   try {
     toast.error("Couldn't save your progress", {
-      description: 'Your browser storage is full or disabled — recent results may not be kept.',
+      description: 'Your browser storage is full or disabled. Recent results may not be kept.',
     });
   } catch {
     /* toast unavailable outside the app — ignore */
@@ -310,7 +310,7 @@ function handleMirrorError(operation: string, error: unknown): void {
   try {
     toast.warning("Your results aren't syncing to your account", {
       description:
-        'They are saved on this device, but the server copy could not be updated — they may not appear on another device.',
+        'They are saved on this device, but the server copy could not be updated. They may not appear on another device.',
     });
   } catch {
     /* toast unavailable outside the app — ignore */

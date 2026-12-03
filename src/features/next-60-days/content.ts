@@ -28,11 +28,11 @@ export { TOTAL_DAYS };
 
 export const WEEK_META: Record<number, { title: string; tagline: string }> = {
   1: { title: "Reset & Activate", tagline: "Who you are now the licence is real." },
-  2: { title: "Your Voice I — Intent & Positioning", tagline: "The 90-second intent statement, delivered live." },
-  3: { title: "Your Voice II — Content & Digital Trust", tagline: "Posts, DMs, and the 5 silent questions." },
+  2: { title: "Your Voice I: Intent & Positioning", tagline: "The 90-second intent statement, delivered live." },
+  3: { title: "Your Voice II: Content & Digital Trust", tagline: "Posts, DMs, and the 5 silent questions." },
   4: { title: "Prospecting at Volume", tagline: "30 real outreaches in a week. Reps beat cleverness." },
-  5: { title: "Referrals From Day One", tagline: "Asking is ritual, not ambush — FACT + the flywheel." },
-  6: { title: "Reading People — DISC Complete", tagline: "4 profiles, 4 tailored openers, 4 matched closes." },
+  5: { title: "Referrals From Day One", tagline: "Asking is ritual, not ambush. FACT + the flywheel." },
+  6: { title: "Reading People: DISC Complete", tagline: "4 profiles, 4 tailored openers, 4 matched closes." },
   7: { title: "Hot Buttons + Pitch Mechanics", tagline: "Make it about them, then land the close they're wired for." },
   8: { title: "The Pitch", tagline: "Questions, silence, sales angles, feature-to-benefit integration." },
   9: { title: "The Close", tagline: "Closing techniques, top-10 objection drills, first case closed." },

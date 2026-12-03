@@ -11,9 +11,9 @@ interface StudyModePickerProps {
 }
 
 const modes: { mode: StudyMode; label: string; count: (p: StudyModePickerProps) => number }[] = [
-  { mode: 'fresh', label: 'Fresh — unseen questions', count: (p) => p.freshCount },
-  { mode: 'review', label: 'Review — attempted, not mastered', count: (p) => p.reviewCount },
-  { mode: 'all', label: 'Redo All — every question', count: (p) => p.totalCount },
+  { mode: 'fresh', label: 'Fresh: unseen questions', count: (p) => p.freshCount },
+  { mode: 'review', label: 'Review: attempted, not mastered', count: (p) => p.reviewCount },
+  { mode: 'all', label: 'Redo All: every question', count: (p) => p.totalCount },
 ];
 
 export function StudyModePicker(props: StudyModePickerProps) {

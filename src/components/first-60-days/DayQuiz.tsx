@@ -423,7 +423,7 @@ function FeedbackPanel({
   const isCorrect = verdict === "correct";
   const isMulti = correctOpts.length > 1;
   const fallback = isCorrect
-    ? "You've got it. This concept is a foundation — the next question builds on it."
+    ? "You've got it. This concept is a foundation. The next question builds on it."
     : `Revisit the Day ${dayNumber} reading for this concept. The correct framing is stated directly in the lesson.`;
   return (
     <div
@@ -544,7 +544,7 @@ function ResultCard({
               Day {dayNumber} · Quiz
             </div>
             <div className="font-serif text-2xl font-semibold leading-tight text-foreground sm:text-3xl">
-              {passed ? "Day unlocked." : "Almost — try again."}
+              {passed ? "Day unlocked." : "Almost. Try again."}
             </div>
             <div className="text-sm text-muted-foreground">
               You scored{" "}
@@ -554,7 +554,7 @@ function ResultCard({
               {". "}
               {passed
                 ? "Perfect run. You can move to the next day."
-                : `100% is required to advance — review the ones you missed and retry.`}
+                : `100% is required to advance. Review the ones you missed and retry.`}
             </div>
           </div>
         </div>

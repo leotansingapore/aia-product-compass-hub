@@ -193,7 +193,7 @@ export default function PledgeSheetCalculator({ values, onChange, readOnly = fal
             </div>
             <div className="space-y-1.5 border-t pt-4">
               <p className="text-sm font-semibold text-foreground">
-                Work these numbers out — the FYC you need, your case mix, and how your income builds over time:
+                Work these numbers out (the FYC you need, your case mix, and how your income builds over time):
               </p>
               <div className="flex flex-wrap gap-2">
                 <a
@@ -320,7 +320,7 @@ export default function PledgeSheetCalculator({ values, onChange, readOnly = fal
             <CardTitle className="flex flex-wrap items-center gap-2 text-base">
               <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-primary-foreground">3</span>
               <Calendar className="h-4 w-4 flex-shrink-0" />
-              Pledge Targets — over {d.months} months
+              Pledge Targets: over {d.months} months
             </CardTitle>
           </CardHeader>
           <CardContent className="px-2 sm:px-6">
@@ -368,7 +368,7 @@ export default function PledgeSheetCalculator({ values, onChange, readOnly = fal
                 <TrendingUp className="mt-0.5 h-5 w-5 flex-shrink-0 text-primary" />
                 <p className="text-sm text-muted-foreground">
                   To hit <strong>S${d.fycGoal.toLocaleString()} FYC</strong> in <strong>{d.months} months</strong>, you need{" "}
-                  <strong>{d.annual.cases} cases</strong> — that's{" "}
+                  <strong>{d.annual.cases} cases</strong>, that's{" "}
                   <strong>{d.annual.sets} sets → {d.annual.openings} openings → {d.annual.closings} closings → {d.annual.cases} cases</strong>{" "}
                   a year, or roughly <strong>{d.weekly.sets} sets / {d.weekly.openings} openings / {d.weekly.closings} closings per week</strong>.
                 </p>
@@ -404,7 +404,7 @@ export default function PledgeSheetCalculator({ values, onChange, readOnly = fal
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-              <Area id="motivation_why" label="My motivation — why I'm doing this" values={values} onChange={onChange} readOnly={readOnly} placeholder="What drives you?" />
+              <Area id="motivation_why" label="My motivation: why I'm doing this" values={values} onChange={onChange} readOnly={readOnly} placeholder="What drives you?" />
               <Area id="life_better" label="How life gets better if I achieve this" values={values} onChange={onChange} readOnly={readOnly} placeholder="Paint the picture of success…" />
               <Area id="consequence" label="Consequence if I don't achieve this" values={values} onChange={onChange} readOnly={readOnly} placeholder="What's the cost of not acting?" />
               <Area id="new_skills" label="New skills I need to develop" values={values} onChange={onChange} readOnly={readOnly} placeholder="e.g. Better closing, planning knowledge…" />

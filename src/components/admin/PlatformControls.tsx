@@ -86,7 +86,7 @@ export function PlatformControls() {
                 Reset Welcome Tour?
               </AlertDialogTitle>
               <AlertDialogDescription>
-                Every user — including those who've already completed the tour —
+                Every user, including those who've already completed the tour,
                 will see the full animated welcome tour again the next time they
                 open the app. Use this after a major platform update.
               </AlertDialogDescription>

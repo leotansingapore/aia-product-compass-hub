@@ -81,7 +81,7 @@ export function ProAchieverLeaderboard() {
         <div>
           <h3 className="font-semibold flex items-center gap-2">
             <Trophy className="h-4 w-4 text-yellow-500" />
-            Pro Achiever 3.0 — Exam Leaderboard
+            Pro Achiever 3.0: Exam Leaderboard
           </h3>
           <p className="text-xs text-muted-foreground mt-0.5">
             Ranked by best score · {TOTAL_QUESTIONS} questions

@@ -173,7 +173,7 @@ Feel free to ask me anything or use one of the quick starters above to get going
           {/* Disclaimer */}
           <div className="shrink-0 border-t bg-background/95 px-3 py-2 md:px-4 md:py-3">
             <p className="text-[11px] leading-snug text-muted-foreground">
-              AI-generated guidance — verify critical facts with official materials and your compliance team.
+              AI-generated guidance. Verify critical facts with official materials and your compliance team.
             </p>
           </div>
         </div>

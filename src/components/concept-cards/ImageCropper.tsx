@@ -84,7 +84,7 @@ export function ImageCropper({
         onCrop(canvas.toDataURL('image/png'));
       } catch (err) {
         console.error('Crop failed:', err);
-        toast.error('Crop failed — the image may not support canvas export');
+        toast.error('Crop failed: the image may not support canvas export');
       } finally {
         setApplying(false);
       }

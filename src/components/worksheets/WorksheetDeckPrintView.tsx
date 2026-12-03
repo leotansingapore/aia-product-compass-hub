@@ -30,7 +30,7 @@ const DECK_SPLITS: Record<string, { title: string; sub?: string; stripLabel?: bo
   eps: { title: "My EPS pace", sub: "The cumulative FYC I promised to validate, month by month." },
   objections: {
     title: "Objection handling",
-    sub: "The objections I knew I'd meet — and how I chose to answer them.",
+    sub: "The objections I knew I'd meet, and how I chose to answer them.",
     stripLabel: true,
   },
   prospect_ready: {

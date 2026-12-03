@@ -202,7 +202,7 @@ export function CreateUserForm() {
               <SelectContent>
                 {TIER_LEVELS.map((t) => (
                   <SelectItem key={t} value={t}>
-                    {TIER_META[t].label} — {TIER_META[t].description}
+                    {TIER_META[t].label}: {TIER_META[t].description}
                   </SelectItem>
                 ))}
               </SelectContent>

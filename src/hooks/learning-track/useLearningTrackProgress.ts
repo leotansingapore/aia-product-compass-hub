@@ -79,7 +79,7 @@ export function useLearningTrackProgress(userId: string | undefined) {
     },
     onSuccess: (_data, params) => {
       if (params.status === "completed") {
-        toast({ title: "Lesson complete!", description: "Keep going — you're making progress." });
+        toast({ title: "Lesson complete!", description: "Keep going, you're making progress." });
       }
     },
     onSettled: () => {

@@ -232,7 +232,7 @@ export function BrochureBuilderCard({ brandBrief, formData, framework }: Props) 
         polish(
           "tagline",
           "Brochure tagline (hero one-liner)",
-          "Headline copy printed under the FC name on the brochure cover — one sentence, plain English, no marketing fluff.",
+          "Headline copy printed under the FC name on the brochure cover: one sentence, plain English, no marketing fluff.",
           taglineDraft,
         ),
       );
@@ -240,7 +240,7 @@ export function BrochureBuilderCard({ brandBrief, formData, framework }: Props) 
         polish(
           "mission",
           "Brochure mission paragraph",
-          "Mission paragraph on the brochure body — two to three sentences, professional warm, anchored on the audience the FC is here to serve.",
+          "Mission paragraph on the brochure body: two to three sentences, professional warm, anchored on the audience the FC is here to serve.",
           missionDraft,
         ),
       );
@@ -248,14 +248,14 @@ export function BrochureBuilderCard({ brandBrief, formData, framework }: Props) 
       await Promise.all(calls);
 
       if (!next.tagline && !next.mission) {
-        toast.error("AI polish returned nothing — try again.");
+        toast.error("AI polish returned nothing. Try again.");
         return;
       }
       setPolishedCopy((prev) => ({ ...prev, ...next }));
       toast.success("AI-polished brochure copy ready.");
     } catch (err) {
       console.warn("polishBrochureCopy failed", err);
-      toast.error("AI polish failed — the original copy is still in the brochure.");
+      toast.error("AI polish failed. The original copy is still in the brochure.");
     } finally {
       setPolishingCopy(false);
     }
@@ -388,7 +388,7 @@ export function BrochureBuilderCard({ brandBrief, formData, framework }: Props) 
             <Loader2 className="h-10 w-10 text-primary mx-auto animate-spin" />
             <p className="font-semibold">Generating your headshots...</p>
             <p className="text-sm text-muted-foreground">
-              The AI is training on your photos and creating 4 styled variants. This usually takes 2–5 minutes — feel free to leave this tab open or come back later.
+              The AI is training on your photos and creating 4 styled variants. This usually takes 2–5 minutes. Feel free to leave this tab open or come back later.
             </p>
             <p className="text-xs text-muted-foreground italic">Status: {brochure.row?.status}</p>
           </div>
@@ -465,7 +465,7 @@ export function BrochureBuilderCard({ brandBrief, formData, framework }: Props) 
                       <Input id="brochure-email" value={contact.email} onChange={e => setContact(c => ({ ...c, email: e.target.value }))} placeholder="you@example.com" />
                     </div>
                   </div>
-                  <p className="text-xs text-muted-foreground italic">Saved locally — only edit once unless you change them.</p>
+                  <p className="text-xs text-muted-foreground italic">Saved locally. Only edit once unless you change them.</p>
                 </div>
 
                 <div className="border rounded-lg p-4 bg-muted/30 space-y-3">
@@ -533,7 +533,7 @@ export function BrochureBuilderCard({ brandBrief, formData, framework }: Props) 
             <details className="text-xs">
               <summary className="cursor-pointer text-muted-foreground hover:underline">Not happy with these? Start over.</summary>
               <div className="mt-2 pt-2 border-t">
-                <p className="text-muted-foreground mb-2">Uploading a new set will create a new brochure job — the existing one stays in your history.</p>
+                <p className="text-muted-foreground mb-2">Uploading a new set will create a new brochure job. The existing one stays in your history.</p>
                 <Button size="sm" variant="outline" onClick={handleStartOver} className="gap-2">
                   <RefreshCw className="h-3 w-3" /> Upload different photos
                 </Button>
@@ -612,14 +612,14 @@ const BrochurePage = forwardRef<HTMLDivElement, BrochurePageProps>(({ brandBrief
           <section>
             <p style={{ fontSize: "11px", fontWeight: 700, color: "#3b82f6", letterSpacing: "1px", textTransform: "uppercase", margin: 0 }}>Who I serve</p>
             <p style={{ fontSize: "15px", marginTop: "6px", lineHeight: 1.5 }}>
-              <strong>{audience}</strong>{audienceDesc ? ` — who want ${audienceDesc.replace(/\.$/, "").toLowerCase()}` : ""}.
+              <strong>{audience}</strong>{audienceDesc ? `, who want ${audienceDesc.replace(/\.$/, "").toLowerCase()}` : ""}.
             </p>
           </section>
         )}
 
         {framework && (
           <section>
-            <p style={{ fontSize: "11px", fontWeight: 700, color: "#3b82f6", letterSpacing: "1px", textTransform: "uppercase", margin: 0 }}>How I work — {framework.name}</p>
+            <p style={{ fontSize: "11px", fontWeight: 700, color: "#3b82f6", letterSpacing: "1px", textTransform: "uppercase", margin: 0 }}>How I work: {framework.name}</p>
             <p style={{ fontSize: "13px", marginTop: "4px", color: "#666" }}>{framework.description}</p>
             <ol style={{ marginTop: "8px", paddingLeft: "20px", fontSize: "14px", lineHeight: 1.6 }}>
               {framework.steps.map((s, i) => (
@@ -648,7 +648,7 @@ const BrochurePage = forwardRef<HTMLDivElement, BrochurePageProps>(({ brandBrief
         </div>
         <div style={{ textAlign: "right", maxWidth: "55%" }}>
           <p style={{ margin: 0, fontStyle: "italic" }}>
-            This brochure is for general information only — not financial advice. Suitability depends on your circumstances.
+            This brochure is for general information only, not financial advice. Suitability depends on your circumstances.
           </p>
         </div>
       </div>

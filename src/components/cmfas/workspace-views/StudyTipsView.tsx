@@ -37,7 +37,7 @@ const RESOURCES: ReadonlyArray<{ label: string; href?: string; to?: string; hint
   { label: 'SCI key concepts + textbooks', href: 'https://drive.google.com/drive/folders/1zPgxvcCkB7WKaIhDYPi1PYKLamUca2CQ', hint: 'Reference, not required reading.' },
   { label: 'SCI chapter checkpoint questions', hint: 'Inside the SCI student account.' },
   { label: 'SCI mock exam', hint: 'Only after you book the exam. Run 4–5 times max; questions repeat.' },
-  { label: 'Lecture videos', to: '/cmfas-exams/lecture-videos', hint: 'Recorded SCI lectures by paper. Optional — most learners pass without watching.' },
+  { label: 'Lecture videos', to: '/cmfas-exams/lecture-videos', hint: 'Recorded SCI lectures by paper. Optional: most learners pass without watching.' },
 ];
 
 const DAILY_STEPS: ReadonlyArray<{ title: string; body: string; icon: React.ComponentType<{ className?: string }> }> = [
@@ -45,7 +45,7 @@ const DAILY_STEPS: ReadonlyArray<{ title: string; body: string; icon: React.Comp
     title: 'Step 1 · Start a daily routine',
     icon: ClipboardList,
     body:
-      'No need to read the textbook cover to cover. Drill the CMFAS Prep questions in batches of 25, aiming for 100–150 a day — about 2–3 hours of studying. Cap each question at 2 minutes. Log your daily count in your phone notes so progress is visible.',
+      'No need to read the textbook cover to cover. Drill the CMFAS Prep questions in batches of 25, aiming for 100–150 a day, about 2–3 hours of studying. Cap each question at 2 minutes. Log your daily count in your phone notes so progress is visible.',
   },
   {
     title: 'Step 2 · Gain understanding',
@@ -57,13 +57,13 @@ const DAILY_STEPS: ReadonlyArray<{ title: string; body: string; icon: React.Comp
     title: 'Step 3 · Build memory retention',
     icon: Brain,
     body:
-      'Some questions are hard to remember — math with workings, exact figures, technical definitions. Copy those questions into a personal doc and paste the chatbot answer or key-concept text alongside. That doc becomes the personal cheat-sheet for end-of-day revision.',
+      'Some questions are hard to remember: math with workings, exact figures, technical definitions. Copy those questions into a personal doc and paste the chatbot answer or key-concept text alongside. That doc becomes the personal cheat-sheet for end-of-day revision.',
   },
   {
     title: 'Step 4 · Develop accuracy',
     icon: Target,
     body:
-      "By the end of week 1, repeat questions start clicking. New ones in the same topic also start clicking — that's the explanations doing their work. Keep the cycle running.",
+      "By the end of week 1, repeat questions start clicking. New ones in the same topic also start clicking. That's the explanations doing their work. Keep the cycle running.",
   },
   {
     title: 'Step 5 · Increase exam stamina',
@@ -75,13 +75,13 @@ const DAILY_STEPS: ReadonlyArray<{ title: string; body: string; icon: React.Comp
     title: 'Step 6 · Book the exam',
     icon: CalendarCheck,
     body:
-      'After ~800 questions, book a date roughly one week out. Use the remaining runway for the last 500 questions, repeats, and the SCI mock papers (max 5 attempts — questions cycle). Move into the SCI chapter checkpoints once you have worked through the CMFAS Prep bank. Log every score so progress is visible.',
+      'After ~800 questions, book a date roughly one week out. Use the remaining runway for the last 500 questions, repeats, and the SCI mock papers (max 5 attempts, questions cycle). Move into the SCI chapter checkpoints once you have worked through the CMFAS Prep bank. Log every score so progress is visible.',
   },
   {
     title: 'Step 7 · Day before the exam',
     icon: ListChecks,
     body:
-      "Sleep early. Open the personal notes doc and delete anything fully internalised. What's left should be the essentials still slipping — that becomes the morning-of revision sheet.",
+      "Sleep early. Open the personal notes doc and delete anything fully internalised. What's left should be the essentials still slipping. That becomes the morning-of revision sheet.",
   },
   {
     title: 'Step 8 · Exam day',
@@ -94,7 +94,7 @@ const DAILY_STEPS: ReadonlyArray<{ title: string; body: string; icon: React.Comp
 const PRACTICE_TACTICS: ReadonlyArray<string> = [
   'Read each question carefully and pick the best fit, not the first plausible one.',
   'Use the speed reference (magnifying-glass icon) to jump to the relevant textbook section.',
-  "Don't memorise blindly — read the supporting chapter so the concept actually sticks.",
+  "Don't memorise blindly. Read the supporting chapter so the concept actually sticks.",
   'Always read the post-question explanation, especially on wrong answers.',
 ];
 
@@ -116,7 +116,7 @@ export function StudyTipsView() {
           Pass M9, M9A and HI in a month.
         </h1>
         <p className={cn('mt-2 max-w-2xl text-sm', cmfasRoom.textMuted)}>
-          By <span className={cmfasRoom.text}>Christopher Ng</span> — cleared three CMFAS papers in 30 days. The exact strategy he used,
+          By <span className={cmfasRoom.text}>Christopher Ng</span>, cleared three CMFAS papers in 30 days. The exact strategy he used,
           step by step. The papers earn the licence; this guide earns the licence fast.
         </p>
       </header>
@@ -431,7 +431,7 @@ export function StudyTipsView() {
         </div>
         <p className={cn('mt-1 max-w-2xl text-xs', cmfasRoom.textMuted)}>
           The textbooks live in the Drive folder, but they are <span className={cn('font-semibold', cmfasRoom.text)}>not required reading</span>.
-          Time is far better spent in the question bank — read the textbook only when an explanation isn't enough.
+          Time is far better spent in the question bank. Read the textbook only when an explanation isn't enough.
         </p>
         <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {RESOURCES.map((r) => {
@@ -555,7 +555,7 @@ export function StudyTipsView() {
           </div>
           <p className={cn('mt-3 text-sm leading-relaxed', cmfasRoom.text)}>
             Start with <span className={cn('font-semibold', cmfasRoom.text)}>M9</span>. Then M9A, then HI, then RES5.
-            Clear each one before moving on — the foundation each paper lays makes the next one feel lighter.
+            Clear each one before moving on: the foundation each paper lays makes the next one feel lighter.
           </p>
           <p className={cn('mt-3 text-xs', cmfasRoom.textMuted)}>
             Daily habit: use small pockets of time. 1–2 hours of consistent practice beats an occasional 5-hour session.
@@ -590,9 +590,9 @@ export function StudyTipsView() {
           Keep the team in the loop
         </h2>
         <ul className={cn('mt-3 space-y-1.5 text-sm leading-relaxed', cmfasRoom.textMuted)}>
-          <li>Modules unlock as papers fall — book the paper, drop a note, the next tier opens.</li>
+          <li>Modules unlock as papers fall: book the paper, drop a note, the next tier opens.</li>
           <li>Update the FINternship support chat after booking each exam or starting a new paper.</li>
-          <li>Anything blocked or unclear — raise it in the support chat. Quiet doesn't get help.</li>
+          <li>Anything blocked or unclear, raise it in the support chat. Quiet doesn't get help.</li>
         </ul>
       </section>
     </div>

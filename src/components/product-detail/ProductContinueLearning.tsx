@@ -91,7 +91,7 @@ export function ProductContinueLearning({
             </div>
             <div className="min-w-0 flex-1">
               <h4 className="text-sm font-medium">Study Bank</h4>
-              <p className="text-xs text-muted-foreground">Practice questions with instant feedback &mdash; no scoring</p>
+              <p className="text-xs text-muted-foreground">Practice questions with instant feedback, no scoring</p>
             </div>
             <Button
               variant="outline"
@@ -122,7 +122,7 @@ export function ProductContinueLearning({
                   </Badge>
                 )}
               </h4>
-              <p className="text-xs text-muted-foreground">Timed &amp; scored &mdash; best score shown on your profile. Retake anytime.</p>
+              <p className="text-xs text-muted-foreground">Timed &amp; scored. Best score shown on your profile. Retake anytime.</p>
             </div>
             <Button size="sm" className="shrink-0" onClick={() => navigate(`/product/${originalSlug}/exam`)}>
               <Brain className="mr-1.5 h-3.5 w-3.5" />

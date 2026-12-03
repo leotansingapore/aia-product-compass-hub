@@ -117,7 +117,7 @@ export function ConceptCardFocusMode({ cards, initialIndex = 0, onClose }: Props
     if (!card) return;
     const ok = await gradeCard(card.id, grade);
     if (!ok) {
-      toast.error("Couldn't save that rating — check your connection and try again");
+      toast.error("Couldn't save that rating. Check your connection and try again");
       return;
     }
     setGradedIds(prev => new Set([...prev, card.id]));
@@ -216,7 +216,7 @@ export function ConceptCardFocusMode({ cards, initialIndex = 0, onClose }: Props
       onClick={onClose}
     >
       <h2 id={titleId} className="sr-only">
-        Concept cards focus mode — card {index + 1} of {total}: {card.title}
+        Concept cards focus mode, card {index + 1} of {total}: {card.title}
       </h2>
       <p aria-live="polite" className="sr-only">
         Card {index + 1} of {total}: {card.title}. Showing {step === 0 ? 'the question' : step === 1 ? 'the drawing' : 'the explanation'}.
@@ -294,10 +294,10 @@ export function ConceptCardFocusMode({ cards, initialIndex = 0, onClose }: Props
               <div className="flex-1 min-w-0">
                 <p className="text-sm font-semibold text-green-700 dark:text-green-300">Session complete! 🎉</p>
                 <p className="text-xs text-green-600 dark:text-green-400 hidden sm:block">
-                  {gradedCount} cards graded — intervals saved to your schedule
+                  {gradedCount} cards graded, intervals saved to your schedule
                 </p>
               </div>
-              <Button size="sm" variant="outline" onClick={onClose} aria-label="Done — exit focus mode" className="text-xs border-green-300 dark:border-green-700 shrink-0">
+              <Button size="sm" variant="outline" onClick={onClose} aria-label="Done, exit focus mode" className="text-xs border-green-300 dark:border-green-700 shrink-0">
                 Done
               </Button>
             </div>
@@ -501,7 +501,7 @@ export function ConceptCardFocusMode({ cards, initialIndex = 0, onClose }: Props
                 type="button"
                 onClick={() => handleGrade(grade)}
                 aria-keyshortcuts={key}
-                aria-label={`${label} — next review in ${formatInterval(intervals[grade])}. Keyboard shortcut ${key}`}
+                aria-label={`${label}, next review in ${formatInterval(intervals[grade])}. Keyboard shortcut ${key}`}
                 className={cn(
                   "flex flex-col items-center gap-0.5 px-1 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all border shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2",
                   lastGrade === grade ? activeClass : hoverClass

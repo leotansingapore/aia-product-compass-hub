@@ -38,7 +38,7 @@ export function LessonActionStepsPanel({
       <div className="flex items-center gap-2 rounded-xl border-2 border-emerald-200 bg-emerald-50 px-4 py-3 dark:border-emerald-800/40 dark:bg-emerald-950/20">
         <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600" />
         <p className="text-sm font-semibold text-emerald-700 dark:text-emerald-300">
-          All action steps complete — finish the lesson
+          All action steps complete: finish the lesson
         </p>
       </div>
     );

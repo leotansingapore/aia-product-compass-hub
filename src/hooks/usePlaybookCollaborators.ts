@@ -179,7 +179,7 @@ export function usePlaybookCollaborators(playbookId: string | null | undefined) 
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['playbook-edit-requests', playbookId] });
       queryClient.invalidateQueries({ queryKey: ['playbook-collaborators', playbookId] });
-      toast.success('Request approved — user can now edit');
+      toast.success('Request approved. User can now edit');
     },
     onError: () => toast.error('Failed to approve request'),
   });

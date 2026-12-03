@@ -106,7 +106,7 @@ export function ConceptCardEditDialog({ card, onClose, onUpdated }: Props) {
         body: { imageBase64: base64, fileName: file.name },
       });
       if (error || !data?.enhancedUrl) {
-        toast.error(await functionsErrorMessage(error, 'Enhancement failed — original will be used'));
+        toast.error(await functionsErrorMessage(error, 'Enhancement failed. Original will be used'));
       } else {
         setImages(prev => prev.map(img => img.key === key ? { ...img, enhancedUrl: data.enhancedUrl } : img));
         toast.success('Image enhanced ✨');
@@ -172,7 +172,7 @@ export function ConceptCardEditDialog({ card, onClose, onUpdated }: Props) {
     // save doesn't go through (best-effort — never blocks the user).
     const uploadedThisSave: string[] = [];
     const abortSave = () => {
-      toast.error('Image upload failed — changes not saved. Please try again.');
+      toast.error('Image upload failed: changes not saved. Please try again.');
       void removeConceptCardImages(uploadedThisSave);
       setSaving(false);
     };

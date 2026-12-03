@@ -92,7 +92,7 @@ export function LeaderboardRankCard({ className }: { className?: string }) {
             </div>
           ) : (
             <div className="truncate text-sm font-semibold">
-              Join the leaderboard — complete a day to get on the board
+              Join the leaderboard: complete a day to get on the board
             </div>
           )}
         </div>

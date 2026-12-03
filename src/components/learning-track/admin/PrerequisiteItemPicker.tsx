@@ -83,7 +83,7 @@ export function PrerequisiteItemPicker({ item, trackPhases }: Props) {
 
       {!open && selected.length === 0 && (
         <p className="text-xs text-muted-foreground">
-          No prerequisites — this item is unlocked from the start.
+          No prerequisites: this item is unlocked from the start.
         </p>
       )}
 
@@ -94,7 +94,7 @@ export function PrerequisiteItemPicker({ item, trackPhases }: Props) {
             return (
               <li key={id} className="text-muted-foreground">
                 · {match?.title ?? "(unknown item)"}{" "}
-                {match && <span className="text-muted-foreground/60">— {match.phaseTitle}</span>}
+                {match && <span className="text-muted-foreground/60">({match.phaseTitle})</span>}
               </li>
             );
           })}
@@ -105,7 +105,7 @@ export function PrerequisiteItemPicker({ item, trackPhases }: Props) {
         <div className="space-y-3 max-h-[300px] overflow-y-auto">
           {eligible.length === 0 ? (
             <p className="text-xs text-muted-foreground">
-              No eligible items yet — add items in this phase or earlier phases first.
+              No eligible items yet. Add items in this phase or earlier phases first.
             </p>
           ) : (
             Object.entries(

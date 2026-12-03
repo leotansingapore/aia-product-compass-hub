@@ -278,14 +278,14 @@ export function GlobalSearchDialog({
       ? PRODUCT_STUDY_PAGES.flatMap((p) => [
           {
             value: `study-${p.slug} ${p.title} study guide`,
-            title: `${p.title} — Study`,
+            title: `${p.title}: Study`,
             meta: "Product study guide",
             href: `/product/${p.slug}/study`,
             keywords: ["study", "guide", p.slug],
           },
           {
             value: `exam-${p.slug} ${p.title} exam simulation practice`,
-            title: `${p.title} — Exam`,
+            title: `${p.title}: Exam`,
             meta: "Practice & timed simulation",
             href: `/product/${p.slug}/exam`,
             keywords: ["exam", "simulation", "test", p.slug],
@@ -588,7 +588,7 @@ export function GlobalSearchDialog({
       out.push({
         value: `h-${track}-${day}-${slug} ${text}`,
         title: text,
-        meta: `${TRACK_LABELS[track]} · Day ${day}${dayTitle ? ` — ${dayTitle}` : ""}`,
+        meta: `${TRACK_LABELS[track]} · Day ${day}${dayTitle ? `: ${dayTitle}` : ""}`,
         href: `${TRACK_ROUTES[track]}${day}#${slug}`,
         keywords: dayTitle ? [dayTitle] : [],
         onWarm:
@@ -646,7 +646,7 @@ export function GlobalSearchDialog({
   const groups = useMemo<GroupDef[]>(
     () => [
       { heading: "Pages & Tools", icon: Compass, entries: pageEntries },
-      { heading: "Lessons — First 60 Days", icon: GraduationCap, entries: f60Entries },
+      { heading: "Lessons: First 60 Days", icon: GraduationCap, entries: f60Entries },
       { heading: "Product Mastery", icon: Sparkles, entries: pmEntries },
       { heading: "Next 60 Days", icon: BookOpenCheck, entries: n60Entries },
       { heading: "First 14 Days", icon: Lightbulb, entries: f14Entries },

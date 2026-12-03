@@ -80,7 +80,7 @@ export function ProvisionUserDialog({ user, open, onOpenChange, onSuccess }: Pro
       if (data?.error) throw new Error(data.error);
 
       const newUserId = data?.user?.id;
-      if (!newUserId) throw new Error('The account was not created — no user id came back.');
+      if (!newUserId) throw new Error('The account was not created: no user id came back.');
 
       // Mark approval request as approved.
       if (user.approval_request_id) {
@@ -157,7 +157,7 @@ export function ProvisionUserDialog({ user, open, onOpenChange, onSuccess }: Pro
                     <SelectItem key={t} value={t}>
                       <div className="flex items-center gap-2">
                         <Icon className="h-4 w-4" />
-                        {TIER_META[t].label} — {TIER_META[t].description}
+                        {TIER_META[t].label}: {TIER_META[t].description}
                       </div>
                     </SelectItem>
                   );

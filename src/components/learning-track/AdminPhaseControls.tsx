@@ -464,7 +464,7 @@ export default function AdminPhaseControls({
           ) : showTemplates ? (
             <div className="space-y-3">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-medium text-muted-foreground">Pick a template — click to preview before inserting</span>
+                <span className="text-xs font-medium text-muted-foreground">Pick a template. Click to preview before inserting</span>
                 <button onClick={() => setShowTemplates(false)} className="text-xs text-muted-foreground hover:text-foreground">Cancel</button>
               </div>
               {TEMPLATE_CATEGORY_ORDER.map((cat) => {

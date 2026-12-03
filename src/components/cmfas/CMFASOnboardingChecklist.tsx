@@ -79,9 +79,9 @@ Go to **[app.cmfas-exams-prep.com](https://app.cmfas-exams-prep.com/login)** and
 **📚 Start practising:**
 Pick your paper (M9, M9A, HI, RES 5, M8, M8A, BCP, ComGI, PGI), then choose **Simulation** (a full, timed mock) or **Study** mode (instant feedback and an explanation after every question). You can also drill a single chapter.
 
-💡 **Study Strategy:** Learn by doing — answer a question, read the explanation, and repeat, instead of reading the textbook first.
+💡 **Study Strategy:** Learn by doing: answer a question, read the explanation, and repeat, instead of reading the textbook first.
 
-📱 **Mobile Access:** CMFAS Prep works in your phone browser too — open app.cmfas-exams-prep.com and practise anywhere.`
+📱 **Mobile Access:** CMFAS Prep works in your phone browser too. Open app.cmfas-exams-prep.com and practise anywhere.`
       },
       {
         id: 'understand-costs-timeline',

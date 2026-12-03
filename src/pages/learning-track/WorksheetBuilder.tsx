@@ -346,7 +346,7 @@ export default function WorksheetBuilder() {
       rowIdRef.current = id;
       lastSavedRef.current = JSON.stringify(values);
       setLastSavedAt(new Date().toISOString());
-      toast.success("Worksheet saved — you can come back to it any time.");
+      toast.success("Worksheet saved. You can come back to it any time.");
     } catch (err: any) {
       toast.error(err?.message ?? "Couldn't save.");
     } finally {
@@ -367,7 +367,7 @@ export default function WorksheetBuilder() {
       ([k, v]) => !k.startsWith("_") && typeof v === "string" && v.trim().length > 0,
     );
     if (!hasContent) {
-      toast.error("This worksheet is empty — add some content before exporting.");
+      toast.error("This worksheet is empty. Add some content before exporting.");
       return;
     }
     // Deck mode: landscape pages, full-bleed slides (the slide supplies its own
@@ -669,7 +669,7 @@ export default function WorksheetBuilder() {
           className="flex items-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/5 px-3 py-2 text-sm text-amber-700 dark:text-amber-300"
         >
           <ShieldCheck className="h-4 w-4 shrink-0" />
-          Admin view — {viewerName.data ?? "loading…"}'s worksheet (read-only).
+          Admin view: {viewerName.data ?? "loading…"}'s worksheet (read-only).
         </div>
       )}
 
@@ -714,7 +714,7 @@ export default function WorksheetBuilder() {
           onClick={() => !generating && setPreviewOpen(false)}
         >
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 px-4 py-3">
-            <span className="text-sm font-semibold text-white">Preview — {meta.title}</span>
+            <span className="text-sm font-semibold text-white">Preview: {meta.title}</span>
             <div className="flex items-center gap-2">
               {!isPledge && (
                 <div className="flex overflow-hidden rounded-md border border-white/25 text-xs font-semibold">
@@ -761,7 +761,7 @@ export default function WorksheetBuilder() {
                 ) : pdfLayout === "deck" ? (
                   <WorksheetDeckPrintView
                     title={meta.title}
-                    subtitle="My plan for the next five years — my goals, my strengths, how I'll find and win clients, and the standards I'm holding myself to."
+                    subtitle="My plan for the next five years: my goals, my strengths, how I'll find and win clients, and the standards I'm holding myself to."
                     schema={schema}
                     values={values}
                     images={images}
@@ -770,7 +770,7 @@ export default function WorksheetBuilder() {
                 ) : (
                   <WorksheetPrintView
                     title={meta.title}
-                    subtitle="My plan for the next five years — my goals, my strengths, how I'll find and win clients, and the standards I'm holding myself to."
+                    subtitle="My plan for the next five years: my goals, my strengths, how I'll find and win clients, and the standards I'm holding myself to."
                     schema={schema}
                     values={values}
                     images={images}
@@ -799,7 +799,7 @@ export default function WorksheetBuilder() {
 
       {!isAdminView && (
         <p data-no-print className="text-center text-xs text-muted-foreground">
-          Everything you type saves automatically — to this device instantly and to your account a
+          Everything you type saves automatically: to this device instantly and to your account a
           moment later. Come back any time, on any device, even after logging out. The Save button is
           optional.
         </p>

@@ -69,11 +69,11 @@ export function ReadyChecklistCard() {
           </p>
           <p className="mt-0.5 text-sm text-foreground">
             {allDone ? (
-              <>All 6 setup steps done — nothing blocking you now.</>
+              <>All 6 setup steps done. Nothing blocking you now.</>
             ) : (
               <>
                 <span className="font-semibold tabular-nums">{completed} of {total}</span>{' '}
-                setup steps done — {completed === 0 ? "let's start here" : "nice momentum"}.
+                setup steps done, {completed === 0 ? "let's start here" : "nice momentum"}.
               </>
             )}
           </p>

@@ -167,7 +167,7 @@ function ObjectionCard({ entry, responses, isAdmin, isAuthenticated, userId, use
       setCopiedId(id);
       setTimeout(() => setCopiedId(null), 2000);
     } catch {
-      toast.error("Couldn't copy — your browser blocked clipboard access");
+      toast.error("Couldn't copy: your browser blocked clipboard access");
     }
   };
 
@@ -407,7 +407,7 @@ import type { ScriptEntry, ScriptVersion } from "@/hooks/useScripts";
 /** Theme buckets for the scripts-table objections. First match (by tag) wins. */
 const OBJECTION_SCRIPT_THEMES: ReadonlyArray<{ key: string; label: string; emoji: string; match: (tags: string[]) => boolean }> = [
   { key: "faq", label: "Free Course & FAQ (Telemarketer)", emoji: "❓", match: (t) => t.includes("faq") },
-  { key: "comprehensive", label: "By Audience — All-Objections Guides", emoji: "🧭", match: (t) => t.includes("comprehensive") },
+  { key: "comprehensive", label: "By Audience: All-Objections Guides", emoji: "🧭", match: (t) => t.includes("comprehensive") },
   { key: "warm", label: "Warm Market & Texting", emoji: "💬", match: (t) => t.includes("texting-eq") || t.includes("warm-market") },
   { key: "appointment", label: "Appointment & Meeting", emoji: "📅", match: (t) => t.includes("appointment") || t.includes("zoom") },
   { key: "money", label: "Insurance & Money", emoji: "🛡️", match: (t) => t.includes("insurance") || t.includes("retirement") || t.includes("investment") || t.includes("savings") },
@@ -549,7 +549,7 @@ function ObjectionScriptCard({ script, firstVersion, isTarget }: { script: Scrip
       setCopiedVersionIdx(idx);
       setTimeout(() => setCopiedVersionIdx(null), 2000);
     } catch {
-      toast.error("Couldn't copy — your browser blocked clipboard access");
+      toast.error("Couldn't copy: your browser blocked clipboard access");
     }
   };
 
@@ -858,10 +858,10 @@ export function ObjectionHandlingDatabase() {
             <button className="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-dashed border-border/60 bg-muted/20 hover:bg-muted/40 transition-colors text-left">
               <div className="flex-1 min-w-0">
                 <div className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-                  Admin only — legacy objection DB (deprecated)
+                  Admin only: legacy objection DB (deprecated)
                 </div>
                 <p className="text-[11px] text-muted-foreground/80 mt-0.5">
-                  Old seeded entries + user-contributed versions. Phased out — content has been merged into the curated library above.
+                  Old seeded entries + user-contributed versions. Phased out: content has been merged into the curated library above.
                 </p>
               </div>
               <ChevronDown className={`h-4 w-4 text-muted-foreground transition-transform shrink-0 ${legacyOpen ? "rotate-180" : ""}`} />

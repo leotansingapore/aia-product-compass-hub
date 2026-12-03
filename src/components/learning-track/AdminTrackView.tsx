@@ -284,7 +284,7 @@ function CourseEditor({
         ),
       );
       if (patchResults.some((r) => r.error || !r.data?.length)) {
-        toast.error("Moved, but some lessons didn't update their module — refresh and try again");
+        toast.error("Moved, but some lessons didn't update their module. Refresh and try again");
       }
     }
     await qc.invalidateQueries({ queryKey: ["learning-track-phases"] });

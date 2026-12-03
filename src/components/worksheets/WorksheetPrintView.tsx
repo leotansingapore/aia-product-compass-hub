@@ -466,7 +466,7 @@ export default function WorksheetPrintView({
                   if (item.type === "scale") {
                     return (
                       <div key={item.id} className="wpv-check">
-                        {item.text} — <b>&nbsp;{v !== "" ? v : "__"}</b>&nbsp;/ 10
+                        {item.text}: <b>&nbsp;{v !== "" ? v : "__"}</b>&nbsp;/ 10
                       </div>
                     );
                   }
@@ -474,7 +474,7 @@ export default function WorksheetPrintView({
                   const ink = v === "Done" ? "#15803d" : v === "In progress" ? "#b45309" : "#64748b";
                   return (
                     <div key={item.id} className="wpv-check">
-                      {item.text} —&nbsp;
+                      {item.text}:&nbsp;
                       <span className="wpv-st" style={{ background: sw }} />
                       <span className="wpv-pill" style={{ color: ink }}>{v || "Not done"}</span>
                     </div>
@@ -497,7 +497,7 @@ export default function WorksheetPrintView({
             return (
               <div key={block.id} className="wpv-field">
                 <div className="wpv-table-label">
-                  EPS target: {money(Number(level))} / month — cumulative FYC to validate, by month
+                  EPS target: {money(Number(level))} / month. Cumulative FYC to validate, by month
                 </div>
                 <table>
                   <thead>

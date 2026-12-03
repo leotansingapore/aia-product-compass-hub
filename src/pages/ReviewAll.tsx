@@ -110,7 +110,7 @@ export default function ReviewAll() {
 
           <div className="flex items-start justify-between gap-3 flex-wrap mb-4">
             <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">All Questions &amp; Answers</h1>
-            <Button variant="outline" className="gap-1.5" onClick={() => window.print()} title="Opens the print dialog — choose 'Save as PDF' as the destination to download">
+            <Button variant="outline" className="gap-1.5" onClick={() => window.print()} title="Opens the print dialog. Choose 'Save as PDF' as the destination to download">
               <Printer className="h-4 w-4" /> Print / Save as PDF
             </Button>
           </div>

@@ -48,7 +48,7 @@ export default function PledgeSheetPrintView({ values }: { values: WorksheetValu
       ["Sales angles to try", g("angles_to_try")],
       ["Key touchpoints & events", g("touchpoints")],
       ["Focus strategies", g("focus_strategies")],
-      ["My motivation — why", g("motivation_why")],
+      ["My motivation: why", g("motivation_why")],
       ["How life gets better", g("life_better")],
       ["Consequence if I don't", g("consequence")],
       ["New skills I need", g("new_skills")],

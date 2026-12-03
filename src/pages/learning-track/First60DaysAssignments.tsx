@@ -1236,7 +1236,7 @@ const MAX_MB = 50;
           <div className="min-w-0 flex-1">
             <p className="text-sm font-semibold text-foreground">Book your session with Leo</p>
             <p className="text-xs text-muted-foreground">
-              Part of this assignment — pick a time, then tick the booking box below.
+              Part of this assignment: pick a time, then tick the booking box below.
             </p>
           </div>
           <ArrowUpRight className="h-4 w-4 shrink-0 text-primary" />
@@ -1306,7 +1306,7 @@ const MAX_MB = 50;
       {!submission && (
         <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
           <CheckCircle2 className="h-3.5 w-3.5 text-green-600 dark:text-green-400" />
-          Your answers save automatically on this device — leave and come back any time.
+          Your answers save automatically on this device. Leave and come back any time.
         </p>
       )}
 
@@ -1320,7 +1320,7 @@ const MAX_MB = 50;
           {submitting ? (
             <>
               <Loader2 className="h-4 w-4 animate-spin" />
-              {Object.keys(pendingFiles).length > 0 ? "Uploading file — keep this tab open…" : "Submitting…"}
+              {Object.keys(pendingFiles).length > 0 ? "Uploading file. Keep this tab open…" : "Submitting…"}
             </>
           ) : (
             <>
@@ -1399,7 +1399,7 @@ function AssignmentFileUpload({
             ) : (
               <span className="text-foreground">{existingName}</span>
             )}
-            {" "}— kept unless you upload a new one.
+            , kept unless you upload a new one.
           </span>
         </p>
       )}

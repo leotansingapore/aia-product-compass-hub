@@ -292,7 +292,7 @@ export function ContentBlockEditor({ blocks, itemId }: Props) {
                     ref={richEditorRef}
                     value={newBody}
                     onChange={setNewBody}
-                    placeholder="Paste or type lesson content — Google Docs formatting is auto-cleaned"
+                    placeholder="Paste or type lesson content. Google Docs formatting is auto-cleaned"
                     autoFocus
                   />
                 </Suspense>
@@ -314,12 +314,12 @@ export function ContentBlockEditor({ blocks, itemId }: Props) {
                 />
                 {adding === "link" && newUrl.trim() && isVideoUrl(newUrl.trim()) && (
                   <p className="text-[11px] text-amber-600 dark:text-amber-400 mt-1">
-                    Detected video link — will be saved as a video block.
+                    Detected video link: will be saved as a video block.
                   </p>
                 )}
                 {adding === "link" && newUrl.trim() && isImageUrl(newUrl.trim()) && (
                   <p className="text-[11px] text-blue-600 dark:text-blue-400 mt-1">
-                    Detected image — will be saved as an image block.
+                    Detected image: will be saved as an image block.
                   </p>
                 )}
               </div>

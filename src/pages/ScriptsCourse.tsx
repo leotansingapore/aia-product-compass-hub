@@ -228,7 +228,7 @@ export default function ScriptsCourse() {
                     </Button>
                     {isLast ? (
                       <Button size="sm" onClick={() => navigate("/scripts")}>
-                        Finish — browse the scripts <ArrowRight className="h-3.5 w-3.5 ml-1.5" />
+                        Finish: browse the scripts <ArrowRight className="h-3.5 w-3.5 ml-1.5" />
                       </Button>
                     ) : (
                       <Button size="sm" onClick={() => goToLesson(lessons[activeIndex + 1])}>

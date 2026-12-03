@@ -237,7 +237,7 @@ export function CreateModuleForm({
         </div>
         {!moduleData.visiblePapersTaker && !moduleData.visiblePostRnf && (
           <p className="text-xs text-amber-600 dark:text-amber-400">
-            Both tiers off — only admins will see this module. Saving will reset to "visible to all".
+            Both tiers off: only admins will see this module. Saving will reset to "visible to all".
           </p>
         )}
       </div>

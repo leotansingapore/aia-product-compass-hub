@@ -30,7 +30,7 @@ function CopyBtn({ text }: { text: string }) {
           setTimeout(() => setCopied(false), 2000);
         } catch {
           // navigator.clipboard rejects on insecure context or denied permission
-          toast.error("Couldn't copy — your browser blocked clipboard access");
+          toast.error("Couldn't copy: your browser blocked clipboard access");
         }
       }}
     >

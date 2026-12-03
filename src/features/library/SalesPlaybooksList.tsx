@@ -54,7 +54,7 @@ export function SalesPlaybooksList() {
         icon: MessageSquare,
         description:
           "Sales scripts (cold-call openers, WhatsApp warm-ups, referral asks, follow-ups), in-force servicing touchpoints (claim follow-ups, anniversary check-ins, lapse rescues, COSA conversions), and a verified rebuttal for every objection. Copy, tweak, send.",
-        useFor: "When you need the exact words — opening, servicing, or under pushback",
+        useFor: "When you need the exact words: opening, servicing, or under pushback",
         accent: {
           iconBg: "bg-blue-100 dark:bg-blue-950/40",
           iconColor: "text-blue-600 dark:text-blue-400",
@@ -68,7 +68,7 @@ export function SalesPlaybooksList() {
         feature: FEATURES.PLAYBOOKS,
         icon: BookOpen,
         description:
-          "Multi-step plays bundled end-to-end — Goals-Mapper close, Pre-Retiree CST, BTIR restructure, MUM2BABY rider close. Each playbook is the full sequence.",
+          "Multi-step plays bundled end-to-end: Goals-Mapper close, Pre-Retiree CST, BTIR restructure, MUM2BABY rider close. Each playbook is the full sequence.",
         useFor: "When you want a proven, end-to-end sequence",
         accent: {
           iconBg: "bg-violet-100 dark:bg-violet-950/40",
@@ -83,7 +83,7 @@ export function SalesPlaybooksList() {
         feature: FEATURES.FLOWS,
         icon: Workflow,
         description:
-          "Visual diagrams of decision trees — if prospect says X, branch to Y. Built for prep before tough conversations, especially objection-heavy meetings.",
+          "Visual diagrams of decision trees: if prospect says X, branch to Y. Built for prep before tough conversations, especially objection-heavy meetings.",
         useFor: "When you want to map a conversation visually",
         accent: {
           iconBg: "bg-teal-100 dark:bg-teal-950/40",
@@ -98,7 +98,7 @@ export function SalesPlaybooksList() {
         feature: FEATURES.CONCEPT_CARDS,
         icon: Pencil,
         description:
-          "Drawable explanations — Term vs Life, BTIR decoupling, 4-quadrant grid, Welcome+Loyalty stack, retirement-gap. With reference photos to copy in the meeting.",
+          "Drawable explanations: Term vs Life, BTIR decoupling, 4-quadrant grid, Welcome+Loyalty stack, retirement-gap. With reference photos to copy in the meeting.",
         useFor: "When you need to draw it on paper",
         accent: {
           iconBg: "bg-emerald-100 dark:bg-emerald-950/40",
@@ -113,7 +113,7 @@ export function SalesPlaybooksList() {
         feature: FEATURES.CASE_VAULT,
         icon: FolderOpen,
         description:
-          "Real-prospect receipts across all 7 AIA products — what the prospect had, the play used, the close shape, and the numbers. Drill these before any appointment.",
+          "Real-prospect receipts across all 7 AIA products: what the prospect had, the play used, the close shape, and the numbers. Drill these before any appointment.",
         useFor: "When you want a real receipt to anchor the math",
         badge: `${caseVaultCount} cases`,
         accent: {
