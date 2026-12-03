@@ -2,6 +2,29 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Components } from 'react-markdown';
 import { detectVideoEmbed } from './video-embed-utils';
 
+// A diagram drawn on white paper glares as a white slab in dark mode. Flag it when all
+// four corners are near-white (photos and ads are not) and index.css inverts it.
+// Opt an image out with `|dark=keep` in its alt, e.g. an illustration with people in it.
+function flagWhitePaper(e: React.SyntheticEvent<HTMLImageElement>) {
+  const img = e.currentTarget;
+  const { naturalWidth: w, naturalHeight: h } = img;
+  const c = document.createElement('canvas');
+  c.width = c.height = 1;
+  const g = c.getContext('2d', { willReadFrequently: true });
+  if (!g || w < 16 || h < 16) return;
+  try {
+    const paper = [[2, 2], [w - 6, 2], [2, h - 6], [w - 6, h - 6]].every(([x, y]) => {
+      g.clearRect(0, 0, 1, 1);
+      g.drawImage(img, x, y, 4, 4, 0, 0, 1, 1);
+      const [r, gr, b, a] = g.getImageData(0, 0, 1, 1).data;
+      return a > 200 && r >= 240 && gr >= 240 && b >= 240;
+    });
+    img.toggleAttribute('data-paper', paper);
+  } catch {
+    // shortcut: a cross-origin image (Supabase storage) taints the canvas and stays white; add crossOrigin if those need it.
+  }
+}
+
 // Hook that tracks left/right overflow edges on a horizontally scrollable
 // element. Returns a ref to attach to the scroll element and an `edges`
 // flag set updated on scroll + resize.
@@ -336,6 +359,7 @@ export const markdownComponents: Components = {
     let width: string | undefined;
     let alignment = 'center';
     let cropX = 0, cropY = 0, cropW = 100, cropH = 100;
+    let keepInDark = false;
 
     const pipeIdx = realAlt.indexOf('|');
     if (pipeIdx !== -1) {
@@ -352,6 +376,7 @@ export const markdownComponents: Components = {
       if (attrs.cy) cropY = Number(attrs.cy);
       if (attrs.cw) cropW = Number(attrs.cw);
       if (attrs.ch) cropH = Number(attrs.ch);
+      if (attrs.dark === 'keep') keepInDark = true;
     }
 
     const hasCrop = cropX !== 0 || cropY !== 0 || cropW !== 100 || cropH !== 100;
@@ -371,6 +396,7 @@ export const markdownComponents: Components = {
             src={webpSrc}
             alt={realAlt}
             loading="lazy"
+            onLoad={keepInDark ? undefined : flagWhitePaper}
             className={hasCrop ? 'absolute' : 'block w-full rounded-md'}
             style={hasCrop ? {
               left: `${-(cropX / cropW) * 100}%`,

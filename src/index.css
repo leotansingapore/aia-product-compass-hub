@@ -807,6 +807,11 @@
   --heat-4: #1c5cab;
   --heat-5: #104281;
 }
+/* White-paper diagrams (flagged in markdown-config's img) flip to the dark page instead of glaring. */
+.dark img[data-paper] {
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: lighten;
+}
 .dark .aia-viz {
   --lane-1: #3987e5;
   --lane-2: #d95926;
