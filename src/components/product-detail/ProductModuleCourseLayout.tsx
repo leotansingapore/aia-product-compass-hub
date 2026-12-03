@@ -34,7 +34,7 @@ import { getVideoSlug, resolveLessonIndexFromSlug } from "@/utils/slugUtils";
 const LessonRichMarkdown = lazy(() =>
   import("./LessonRichMarkdown").then((m) => ({ default: m.LessonRichMarkdown })),
 );
-import { cn } from "@/lib/utils";
+import { cn, cleanTranscript } from "@/lib/utils";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useIsTabletOrMobile } from "@/hooks/use-mobile";
 
@@ -581,7 +581,7 @@ export function ProductModuleCourseLayout({
           </summary>
           <div className="mt-2 max-h-[min(40vh,20rem)] overflow-y-auto rounded-md border bg-muted/30 p-3">
             <p className="whitespace-pre-wrap text-xs leading-relaxed text-muted-foreground">
-              {currentVideo.transcript}
+              {cleanTranscript(currentVideo.transcript)}
             </p>
           </div>
         </details>

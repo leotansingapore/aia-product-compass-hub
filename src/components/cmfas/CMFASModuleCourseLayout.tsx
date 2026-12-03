@@ -27,7 +27,7 @@ import { markdownSanitizeSchema } from "@/lib/markdown-sanitize";
 import { markdownComponents } from "@/lib/markdown-config";
 import { areSameVideoEmbedSource, detectVideoEmbed } from "@/lib/video-embed-utils";
 import { VideoEmbed } from "@/lib/video-embed";
-import { cn } from "@/lib/utils";
+import { cn, cleanTranscript } from "@/lib/utils";
 import { useIsTabletOrMobile } from "@/hooks/use-mobile";
 
 const OUTLINE_SHEET_ID = "cmf-course-outline";
@@ -173,7 +173,7 @@ export function CMFASModuleCourseLayout({
           </summary>
           <div className="mt-2 max-h-[min(40vh,20rem)] overflow-y-auto rounded-md border bg-muted/30 p-3">
             <p className="whitespace-pre-wrap text-xs leading-relaxed text-muted-foreground">
-              {currentVideo.transcript}
+              {cleanTranscript(currentVideo.transcript)}
             </p>
           </div>
         </details>

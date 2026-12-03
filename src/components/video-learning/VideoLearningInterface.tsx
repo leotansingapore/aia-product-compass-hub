@@ -21,6 +21,7 @@ import type { InlineQuizOutcome } from '@/components/quiz/InlineQuiz';
 import { useLessonActionStepProgress } from '@/hooks/useLessonActionStepProgress';
 import { LessonActionStepsPanel } from '@/components/cmfas/LessonActionStepsPanel';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
+import { cleanTranscript } from '@/lib/utils';
 
 const InlineQuiz = lazy(() => import('@/components/quiz/InlineQuiz').then(m => ({ default: m.InlineQuiz })));
 const InlineAssignment = lazy(() => import('@/components/assignments/InlineAssignment'));
@@ -326,7 +327,7 @@ export const VideoLearningInterface = memo(function VideoLearningInterface({
             <CardContent className="pt-0">
               {currentVideo?.transcript ? (
                 <div className="max-h-[400px] overflow-y-auto">
-                  <p className="whitespace-pre-wrap text-muted-foreground text-sm leading-relaxed">{currentVideo.transcript}</p>
+                  <p className="whitespace-pre-wrap text-muted-foreground text-sm leading-relaxed">{cleanTranscript(currentVideo.transcript)}</p>
                 </div>
               ) : (
                 <div className="text-center py-4 text-muted-foreground">
