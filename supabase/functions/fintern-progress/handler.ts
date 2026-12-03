@@ -32,7 +32,8 @@ export interface Reader {
 
 /** Questions answered and the last sitting per paper. A retest of their mistakes repeats questions, so it is not counted. */
 export function cmfasPractice(rows: { module: string; total: number; mode: string | null; taken_at: string }[]) {
-  const out: Record<string, { answered: number; last_at: string }> = {}
+  // null prototype: a module named __proto__ stays a plain key on any runtime (Deno already strips __proto__)
+  const out: Record<string, { answered: number; last_at: string }> = Object.create(null)
   for (const r of rows) {
     if (r.mode === 'mistakes') continue
     const m = (out[r.module] ??= { answered: 0, last_at: r.taken_at })
