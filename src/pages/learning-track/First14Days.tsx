@@ -140,7 +140,7 @@ export default function First14Days() {
                 </div>
                 <div className="space-y-1">
                   <CardTitle className="text-lg font-bold font-serif leading-snug tracking-tight">
-                    Week {week.weekNumber} — {week.title}
+                    Week {week.weekNumber}: {week.title}
                   </CardTitle>
                   <CardDescription className="line-clamp-2 text-sm leading-relaxed">
                     {week.tagline}

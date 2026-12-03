@@ -304,7 +304,7 @@ export function GlobalSearchDialog({
         return {
           value: `f60-day-${d.dayNumber} ${d.title} ${week?.title ?? ""}`,
           title: d.title,
-          meta: `Day ${d.dayNumber} · Week ${d.week} — ${week?.title ?? ""} · ${d.duration} min`,
+          meta: `Day ${d.dayNumber} · Week ${d.week}: ${week?.title ?? ""} · ${d.duration} min`,
           href: `/learning-track/first-60-days/day/${d.dayNumber}`,
           keywords: [`day ${d.dayNumber}`, `week ${d.week}`, week?.tagline ?? ""],
           onWarm: () => prefetchF60Day(d.dayNumber),
