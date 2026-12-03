@@ -267,7 +267,7 @@ Anonymised case studies from real PWV closes: pre-retiree restructures, ILP cros
 
 ## Case L: The Citibank PIW SGD-redirect
 
-> <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=pwv-l) · 🎨 [Drill the drawings used](/concept-cards)
+> 📂 [Open in Case Vault](/case-vault?case=pwv-l) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - 50-yo prospect proposed a $300K PIW (Premier Income Wealth) by a Citibank private banker
@@ -303,7 +303,7 @@ Anonymised case studies from real PWV closes: pre-retiree restructures, ILP cros
 
 ## Case M: The pre-retiree OA-redirect (retirement healthcare funding)
 
-> <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=pwv-m) · 🎨 [Drill the drawings used](/concept-cards)
+> 📂 [Open in Case Vault](/case-vault?case=pwv-m) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - 58-yo prospect with **$185K in CPF OA** doing nothing (0% interest after 65, illiquid in RA after top-up)
@@ -345,7 +345,7 @@ This is Leo's canonical "retirement healthcare funding angle". See the [Drawings
 
 ## Case N: The Manulife multi-policy DBS-banker portfolio
 
-> <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=pwv-n) · 🎨 [Drill the drawings used](/concept-cards)
+> 📂 [Open in Case Vault](/case-vault?case=pwv-n) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - 56-yo IT manager with **5 Manulife plans** placed by **4 different DBS bankers** over 5 years
@@ -387,7 +387,7 @@ This is Leo's canonical "retirement healthcare funding angle". See the [Drawings
 
 ## Case O: The pre-retiree $7.2K/mo retirement target
 
-> <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=pwv-o) · 🎨 [Drill the drawings used](/concept-cards)
+> 📂 [Open in Case Vault](/case-vault?case=pwv-o) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - 50-yo, currently FRS-on-track via SA alone
