@@ -1,23 +1,23 @@
 ---
 week: 5
 day: 23
-title: "HealthShield Gold Max — The Math + The Q&A — Numbers, Charges, Top 5 Client Questions"
+title: "HealthShield Gold Max: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions"
 primary_source: healthshield-gold-max-product-summary
 primary_slides: "n/a"
 duration_minutes: 55
 tags: [product-mastery-track, week-5, healthshield-gold-max]
 ---
-# Day 3 — The Math + The Q&A: Numbers, Charges, Top 5 Client Questions
+# Day 3: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions
 
-> **Today's frame:** Internalise three pieces of math — the premium structure (MediSave AWL + cash), the deductible / co-insurance / cap mechanics, and Cancer Care Pro outpatient ceilings — plus the 5 questions every prospect asks. That covers about 80% of the appointment without slides.
+> **Today's frame:** Internalise three pieces of math: the premium structure (MediSave AWL + cash), the deductible / co-insurance / cap mechanics, and Cancer Care Pro outpatient ceilings, plus the 5 questions every prospect asks. That covers about 80% of the appointment without slides.
 
 Part 1 covers the numbers. Part 2 covers the top 5 client questions.
 
 ---
 
-# Part 1 — The Numbers: Premiums, Deductibles, Claim Limits, Cancer Care Pro Mechanics
+# Part 1: The Numbers: Premiums, Deductibles, Claim Limits, Cancer Care Pro Mechanics
 
-HSGM's premium has two layers — MediSave-payable (base + AIA top-up, capped by AWL) and cash-only (the rider). Lead the quote with the cash component. The 90-cent cheque story makes the deductible memorable; the worked example on brochure page 9 makes pre-authorisation matter.
+HSGM's premium has two layers: MediSave-payable (base + AIA top-up, capped by AWL) and cash-only (the rider). Lead the quote with the cash component. The 90-cent cheque story makes the deductible memorable; the worked example on brochure page 9 makes pre-authorisation matter.
 
 By the end of Part 1 you should be able to: explain the MediSave / cash split correctly (no "fully MediSave-payable" claim), draw the deductible / co-insurance / cap structure on a whiteboard, recite the brochure-page-9 Tom worked example from memory, and quote Cancer Care Pro outpatient ceilings without notes.
 
@@ -34,17 +34,17 @@ HSGM premium has two layers. The FC who quotes "fully MediSave-payable" is wrong
 | AIA Max VitalHealth Pro rider | **100% cash** |
 | Cancer Care Pro / Emergency Care Pro add-ons | **100% cash** |
 
-For young adults, AWL on the AIA top-up is **S$300/year**. Typical AIA top-up Plan A is ~S$348/year at age 25 and below — leaving ~S$48/year cash shortfall on the "MediSave portion" alone. [Video 8]
+For young adults, AWL on the AIA top-up is **S$300/year**. Typical AIA top-up Plan A is ~S$348/year at age 25 and below, leaving ~S$48/year cash shortfall on the "MediSave portion" alone. [Video 8]
 
 The script that prevents the most common confusion:
 
-> *"There is a maximum withdrawal limit from MediSave. For the AIA hospital plan portion, the limit is S$300 a year. The shortfall — usually around S$48 — has to be paid in cash. So the hospital plan is not 100% MediSave-payable, even before the rider."*
+> *"There is a maximum withdrawal limit from MediSave. For the AIA hospital plan portion, the limit is S$300 a year. The shortfall, usually around S$48, has to be paid in cash. So the hospital plan is not 100% MediSave-payable, even before the rider."*
 
-When quoting, lead with the **cash all-in** — that's what hits the prospect's wallet.
+When quoting, lead with the **cash all-in**. That's what hits the prospect's wallet.
 
-## Deductible — the doorway
+## Deductible: the doorway
 
-Ward-tied, not plan-tied. Deductible only applies to inpatient and day-surgery / short-stay benefits — outpatient benefits are not subject to deductible (but are subject to co-insurance).
+Ward-tied, not plan-tied. Deductible only applies to inpatient and day-surgery / short-stay benefits. Outpatient benefits are not subject to deductible (but are subject to co-insurance).
 
 | Ward (age 81 next birthday or younger) | Deductible |
 |---|---|
@@ -57,7 +57,7 @@ Ward-tied, not plan-tied. Deductible only applies to inpatient and day-surgery /
 
 [Brochure p.12]
 
-## Co-insurance — the % you keep paying inside
+## Co-insurance: the % you keep paying inside
 
 | Without rider | **10%** of bill above deductible |
 | With AIA Max VitalHealth Pro A | **5%** capped at **S$6,000/policy year** |
@@ -71,21 +71,21 @@ If none of the three applies, the 5% co-insurance has no cap. [Brochure p.16]
 
 The disclosure script that builds trust:
 
-> *"Small bills, the deductible is irritating. Large bills, the co-insurance is scary. Without a rider, both ends hurt. With the rider, your maximum is S$9,500 a year — capped, no matter how big the bill."*
+> *"Small bills, the deductible is irritating. Large bills, the co-insurance is scary. Without a rider, both ends hurt. With the rider, your maximum is S$9,500 a year. Capped, no matter how big the bill."*
 
 ## The 90-cent cheque story (memorise)
 
-> *"If your bill is S$3,500, can you claim anything? No. If your bill is S$3,501, how much can you claim? S$1, but you still pay 10 cents in co-insurance. AIA gave my client a cheque for 90 cents — the postage cost more than the cheque."*
+> *"If your bill is S$3,500, can you claim anything? No. If your bill is S$3,501, how much can you claim? S$1, but you still pay 10 cents in co-insurance. AIA gave my client a cheque for 90 cents. The postage cost more than the cheque."*
 
 Sells the deductible AND the rider in one anecdote.
 
 ## The S$1M worked example
 
-> *"Imagine your bill is S$100,000. The deductible is S$3,500 — you pay that yourself. The co-insurance is 10% of the remainder, which is S$9,650. Total out of pocket without a rider: about S$13,150."*
+> *"Imagine your bill is S$100,000. The deductible is S$3,500. You pay that yourself. The co-insurance is 10% of the remainder, which is S$9,650. Total out of pocket without a rider: about S$13,150."*
 
 Then scale up:
 
-> *"On a S$1 million bill, the 10% co-insurance alone is roughly S$99,650. Without rider, that's S$103,150 out of pocket — for one event."*
+> *"On a S$1 million bill, the 10% co-insurance alone is roughly S$99,650. Without rider, that's S$103,150 out of pocket, for one event."*
 
 The rider converts unbounded medical risk into a known annual maximum.
 
@@ -94,7 +94,7 @@ The rider converts unbounded medical risk into a known annual maximum.
 The reference number to anchor "why pre-auth matters":
 
 ```
-Tom — S$200,000 private hospital bill
+Tom: S$200,000 private hospital bill
 HSG Max A + AIA Max VitalHealth Pro A
 
 Scenario A: AIA preferred provider AND pre-authorisation
@@ -107,7 +107,7 @@ Scenario B: Non-preferred provider, no pre-auth
 + 5% straight:       S$9,825  (5% of S$196,500, no cap)
 = TOTAL OUT-OF-POCKET: S$13,325
 
-Difference: S$3,825 — just because of how the surgery was set up.
+Difference: S$3,825, just because of how the surgery was set up.
 ```
 
 [Brochure p.9]
@@ -124,7 +124,7 @@ Under MediShield Life alone, a private-hospital bill is pro-rated to **16%** of 
 | HSG Max B | 70% for inpatient/outpatient/day-surgery in private hospitals |
 | HSG Max B Lite | 90% B1 (PR), 80% A-class, private inpatient (check the current AIA product summary for the exact rate), 65% private outpatient |
 
-This is why a prospect who says "I'll only ever go public" still benefits from at least Plan B Lite — emergencies don't ask which ward you wanted.
+This is why a prospect who says "I'll only ever go public" still benefits from at least Plan B Lite: emergencies don't ask which ward you wanted.
 
 ## Cancer Care Pro mechanics
 
@@ -177,71 +177,71 @@ Optional add-on to AIA Max VitalHealth Pro A:
 
 ---
 
-# Part 2 — Top 5 Client Questions: Crisp, Scripted Answers
+# Part 2: Top 5 Client Questions: Crisp, Scripted Answers
 
-Five questions cover roughly 80% of what comes up in a real meeting. Memorise the answer in two clean sentences each — looking like an expert means not flipping through the brochure.
+Five questions cover roughly 80% of what comes up in a real meeting. Memorise the answer in two clean sentences each. Looking like an expert means not flipping through the brochure.
 
 By the end of Part 2 you should be able to deliver each answer in under 30 seconds, with a closing question that hands the conversation back.
 
 ---
 
-## Q1 — "Can I use this for an A&E visit if I just need stitches?"
+## Q1: "Can I use this for an A&E visit if I just need stitches?"
 
 **A:** No. HSGM is an inpatient plan. The trigger is being warded for at least six hours or undergoing surgery. For minor accident-only outpatient cover, that's what a **Personal Accident plan** is for.
 
-> *"Hospital plan is for inpatient. For the everyday bumps and bruises — stitches, sprains, minor accidents — that's where the Personal Accident plan comes in."*
+> *"Hospital plan is for inpatient. For the everyday bumps and bruises (stitches, sprains, minor accidents), that's where the Personal Accident plan comes in."*
 
 [Source: Video 4]
 
-## Q2 — "What's the difference between this and CI insurance? Don't I already have CI?"
+## Q2: "What's the difference between this and CI insurance? Don't I already have CI?"
 
-**A:** A CI plan is a **lump-sum payout** — money to you, to replace lost income for the years you cannot work. HSGM is **reimbursement** — money to the hospital, to cover the bill itself.
+**A:** A CI plan is a **lump-sum payout**: money to you, to replace lost income for the years you cannot work. HSGM is **reimbursement**: money to the hospital, to cover the bill itself.
 
 > *"CI alone gets eaten up by the bill. HSGM alone leaves no income while you recover. The two products solve different problems."*
 
 [Source: Video 4 + Video 10]
 
-## Q3 — "I already have employer/corporate medical. Why do I need this?"
+## Q3: "I already have employer/corporate medical. Why do I need this?"
 
 **A:** Three reasons:
-1. **Portability** — corporate cover disappears when the job disappears (retrenchment, career break, retirement, job switch)
-2. **Pre-existing exclusion** — anything that develops while you're with this employer becomes uninsurable later if you lose the cover
-3. **Cap gap** — corporate caps are typically well below S$2M annually
+1. **Portability**: corporate cover disappears when the job disappears (retrenchment, career break, retirement, job switch)
+2. **Pre-existing exclusion**: anything that develops while you're with this employer becomes uninsurable later if you lose the cover
+3. **Cap gap**: corporate caps are typically well below S$2M annually
 
-> *"HSGM is portable and lifetime — you keep it whether or not you keep the job. Lock it in now while you're healthy and underwriting is clean."*
+> *"HSGM is portable and lifetime: you keep it whether or not you keep the job. Lock it in now while you're healthy and underwriting is clean."*
 
 [Source: Video 9]
 
-## Q4 — "Is the hospital plan fully payable through MediSave?"
+## Q4: "Is the hospital plan fully payable through MediSave?"
 
 **A:** No, and any FC who tells you yes is wrong:
-- MediShield Life base — paid from MediSave (auto)
-- AIA top-up — MediSave-payable but only up to **S$300/year** AWL for young adults; ~S$48/year typically in cash (Plan A, age 25 and below)
-- Rider (AIA Max VitalHealth Pro) — **100% cash, no MediSave**
+- MediShield Life base: paid from MediSave (auto)
+- AIA top-up: MediSave-payable but only up to **S$300/year** AWL for young adults; ~S$48/year typically in cash (Plan A, age 25 and below)
+- Rider (AIA Max VitalHealth Pro): **100% cash, no MediSave**
 
 > *"So expect a small MediSave shortfall plus the full rider premium in cash."*
 
 [Source: Video 8]
 
-## Q5 — "What if I claim — do my premiums go up?"
+## Q5: "What if I claim, do my premiums go up?"
 
-**A:** **No.** AIA HealthShield Gold Max has **no change in premiums after a claim** — that's stated on the brochure cover.
+**A:** **No.** AIA HealthShield Gold Max has **no change in premiums after a claim**. That's stated on the brochure cover.
 
-> *"Premiums move with age and with periodic re-pricing across the whole portfolio, but they don't load up against you individually just because you claimed. That's the no-claim-loading guarantee. Worth knowing — Prudential's PruShield uses Claims-Based Pricing where each claim pushes the next year's premium higher (prudential.com.sg/products/health-insurance/medical/claims-based-pricing). AIA does not work that way."*
+> *"Premiums move with age and with periodic re-pricing across the whole portfolio, but they don't load up against you individually just because you claimed. That's the no-claim-loading guarantee. Worth knowing: Prudential's PruShield uses Claims-Based Pricing where each claim pushes the next year's premium higher (prudential.com.sg/products/health-insurance/medical/claims-based-pricing). AIA does not work that way."*
 
 Worth also flagging: Great Eastern paused pre-authorisation certificates for Mount Elizabeth admissions (straitstimes.com/singapore/insurer-great-eastern-pauses-pre-authorisation-certificates-for-mount-elizabeth-admissions). Mention only if the prospect cross-shops GE on the pre-auth feature.
 
 [Source: Brochure p.1 + p.2, Video 4, Video 7, Video 19]
 
-## Bonus question (rare but loaded) — "What about pre-existing conditions / waiting periods?"
+## Bonus question (rare but loaded): "What about pre-existing conditions / waiting periods?"
 
-> *"Pre-existing exclusions apply. Pregnancy complications: 10-month waiting. Congenital abnormalities: 10-month waiting (eligible expenses within first 24 months from child's birth). Living donor organ transplant: 24-month waiting. Anything that's pre-existing or surgery before policy start — not covered."*
+> *"Pre-existing exclusions apply. Pregnancy complications: 10-month waiting. Congenital abnormalities: 10-month waiting (eligible expenses within first 24 months from child's birth). Living donor organ transplant: 24-month waiting. Anything that's pre-existing or surgery before policy start: not covered."*
 
 [Brochure p.20]
 
 ## The handover-to-day-4 transition
 
-If a prospect asks Q1–Q5 — they're curious. Today's answers handle them.
+If a prospect asks Q1–Q5, they're curious. Today's answers handle them.
 
 But if they push back with:
 - *"MediShield Life is enough"*
@@ -250,7 +250,7 @@ But if they push back with:
 - *"Why ward A vs B?"*
 - *"What if I switch jobs / want to leave AIA later?"*
 
-— those are **objections**, not questions. Day 4 Part 1 has the conviction stories.
+Those are **objections**, not questions. Day 4 Part 1 has the conviction stories.
 
 ---
 
@@ -258,24 +258,24 @@ But if they push back with:
 1. **The HSGM premium is best described as:**
 - A) Fully MediSave-payable for all components
 - B) Fully cash, no MediSave
-- C) Two layers — MediShield Life base + AIA top-up (MediSave-payable up to AWL) and the rider (100% cash) ✓
+- C) Two layers: MediShield Life base + AIA top-up (MediSave-payable up to AWL) and the rider (100% cash) ✓
 - D) Paid only on claim, never upfront
 
 **Why:** The base + AIA top-up is MediSave-payable up to the Additional Withdrawal Limit; the rider (Pro A/B) is 100% cash. The "fully MediSave-payable" claim is wrong.
 
 2. **The deductible is described as:**
 - A) The annual policy claim limit
-- B) The doorway — the amount you pay before insurance kicks in (ward-tied, applies to inpatient and day-surgery only) ✓
+- B) The doorway: the amount you pay before insurance kicks in (ward-tied, applies to inpatient and day-surgery only) ✓
 - C) The co-insurance percentage
 - D) The premium loading for smokers
 
-**Why:** Deductible is the doorway, ward-tied not plan-tied, and only applies to inpatient and day-surgery / short-stay benefits — outpatient is not subject to deductible.
+**Why:** Deductible is the doorway, ward-tied not plan-tied, and only applies to inpatient and day-surgery / short-stay benefits. Outpatient is not subject to deductible.
 
 3. **With the AIA Max VitalHealth Pro rider, co-insurance is:**
 - A) 10% with no cap
 - B) 5% with no cap
 - C) 5% capped at S$6,000 per policy year (subject to cap conditions) ✓
-- D) 0% — the rider eliminates co-insurance entirely
+- D) 0%: the rider eliminates co-insurance entirely
 
 **Why:** The rider takes co-insurance to 5% capped at S$6,000/year, provided one of: AIA preferred provider OR pre-authorisation OR A&E referral [Brochure p.16].
 
@@ -312,20 +312,20 @@ But if they push back with:
 **Why:** The Additional Withdrawal Limit on the AIA top-up portion is S$300/year for young adults; typical AIA top-up Plan A is ~S$348/year at age 25 and below, leaving ~S$48/year cash shortfall on the "MediSave portion" alone.
 
 8. **A prospect asks, "Can I claim HSGM if I just need stitches at A&E?" The correct answer is:**
-- A) "Yes — HSGM covers any A&E visit."
-- B) "No — HSGM is an inpatient plan, triggered by being warded for at least 6 hours or undergoing surgery. For minor outpatient cover, that's a Personal Accident plan." ✓
+- A) "Yes, HSGM covers any A&E visit."
+- B) "No, HSGM is an inpatient plan, triggered by being warded for at least 6 hours or undergoing surgery. For minor outpatient cover, that's a Personal Accident plan." ✓
 - C) "Yes, but only at AIA-preferred providers."
 - D) "Only if you have the rider."
 
-**Why:** HSGM is inpatient — minimum 6 hours warded or surgery. Stitches without admission go to Personal Accident, not HSGM.
+**Why:** HSGM is inpatient: minimum 6 hours warded or surgery. Stitches without admission go to Personal Accident, not HSGM.
 
 9. **A prospect asks, "If I claim, will my premiums go up?" The correct answer is:**
-- A) "Yes — every claim adds 5% to next year's premium."
+- A) "Yes, every claim adds 5% to next year's premium."
 - B) "Premiums increase only after large claims over S$50K."
-- C) "No — AIA HealthShield Gold Max has no change in premiums after a claim. Premiums move with age and portfolio re-pricing, not individual claims." ✓
+- C) "No, AIA HealthShield Gold Max has no change in premiums after a claim. Premiums move with age and portfolio re-pricing, not individual claims." ✓
 - D) "Only the rider portion goes up, not the base."
 
-**Why:** No claim-based loading — this is on the brochure cover. Premiums move with age and portfolio re-pricing, but they don't load against the individual because that individual claimed.
+**Why:** No claim-based loading: this is on the brochure cover. Premiums move with age and portfolio re-pricing, but they don't load against the individual because that individual claimed.
 
 10. **Scenario: Your 38-year-old client receives a S$1,000,000 cancer treatment bill. He has HSG Max A but no rider. What is his approximate out-of-pocket?**
 - A) ~S$3,500
@@ -333,7 +333,7 @@ But if they push back with:
 - C) ~S$13,150
 - D) ~S$103,150 ✓
 
-**Why:** S$3,500 deductible + 10% of S$996,500 (~S$99,650) = ~S$103,150 OOP. The rider converts that unbounded exposure into a known S$9,500 annual maximum (S$3,500 deductible plus the S$6,000 cap) — that's why the rider is non-negotiable.
+**Why:** S$3,500 deductible + 10% of S$996,500 (~S$99,650) = ~S$103,150 OOP. The rider converts that unbounded exposure into a known S$9,500 annual maximum (S$3,500 deductible plus the S$6,000 cap). That's why the rider is non-negotiable.
 
 ## Related
 

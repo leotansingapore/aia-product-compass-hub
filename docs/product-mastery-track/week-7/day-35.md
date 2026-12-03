@@ -1,21 +1,21 @@
 ---
 week: 7
 day: 35
-title: "Platinum Wealth Venture — Compliance + Close — ILP Disclosures + Gentle Close + 12-Item Execution Checklist"
+title: "Platinum Wealth Venture: Compliance + Close: ILP Disclosures + Gentle Close + 12-Item Execution Checklist"
 primary_source: platinum-wealth-venture-product-summary
 primary_slides: "n/a"
 duration_minutes: 65
 tags: [product-mastery-track, week-7, platinum-wealth-venture]
 ---
-# Day 5 — Compliance + Close: ILP Disclosures + Gentle Close + 12-Item Execution Checklist
+# Day 5: Compliance + Close: ILP Disclosures + Gentle Close + 12-Item Execution Checklist
 
-> **Today's frame:** Compliance is foundation, not tax. Deliver crisply (not mumbled, not buried). Then gentle close — pre-retirees have time, capital, and skepticism, so high-pressure closes don't work. Always Two Never Three converts decisions into preferences. Complete the full 12-item checklist in one 89-minute session — every follow-up is a future cancellation in disguise.
+> **Today's frame:** Compliance is foundation, not tax. Deliver crisply (not mumbled, not buried). Then gentle close: pre-retirees have time, capital, and skepticism, so high-pressure closes don't work. Always Two Never Three converts decisions into preferences. Complete the full 12-item checklist in one 89-minute session. Every follow-up is a future cancellation in disguise.
 
 ---
 
-# Part 1 — Compliance + Risk Disclosures (10 Critical Points)
+# Part 1: Compliance + Risk Disclosures (10 Critical Points)
 
-> **The one idea for Part 1:** PWV is an ILP. Capital NOT guaranteed during the term. Dividends NOT guaranteed. Past performance NOT indicative. The FC who delivers these crisply earns trust because the client has been waiting to find out the catch — and naming risks first, then reframing, turns compliance into reassurance.
+> **The one idea for Part 1:** PWV is an ILP. Capital NOT guaranteed during the term. Dividends NOT guaranteed. Past performance NOT indicative. The FC who delivers these crisply earns trust because the client has been waiting to find out the catch, and naming risks first, then reframing, turns compliance into reassurance.
 
 By the end of Part 1 you should be able to deliver the critical risk disclosures as objection reframes, and use the 14-day free-look as a closing tool for "I want to think about it" rather than as a defensive disclosure.
 
@@ -23,7 +23,7 @@ By the end of Part 1 you should be able to deliver the critical risk disclosures
 
 ## The 3 ILP pillar disclosures (verbatim, every meeting)
 
-### Pillar 1 — Capital not guaranteed
+### Pillar 1: Capital not guaranteed
 
 > *"AIA Platinum Wealth Venture 3.0 is an Investment-Linked Plan. Investments in this plan are subject to investment risks including the possible loss of the principal amount invested."*
 
@@ -31,31 +31,31 @@ By the end of Part 1 you should be able to deliver the critical risk disclosures
 
 [Sources: PS p.13, Important Notes; Brochure p.10]
 
-### Pillar 2 — Dividends not guaranteed
+### Pillar 2: Dividends not guaranteed
 
-> *"Dividends are not guaranteed — both the rate and the frequency are determined at AIA's sole discretion. AIA may distribute dividends out of capital, which would reduce your original investment."*
+> *"Dividends are not guaranteed. Both the rate and the frequency are determined at AIA's sole discretion. AIA may distribute dividends out of capital, which would reduce your original investment."*
 
 [Sources: PS p.13; Brochure p.9, footnote #]
 
-### Pillar 3 — When you say 6%, you mean a working assumption
+### Pillar 3: When you say 6%, you mean a working assumption
 
-> *"When I project at 6%, that is a conservative working assumption — not a promise. Our fund has historically delivered around 7% on average, but historical performance is not a guarantee of future performance."*
+> *"When I project at 6%, that is a conservative working assumption, not a promise. Our fund has historically delivered around 7% on average, but historical performance is not a guarantee of future performance."*
 
-The discipline: ALWAYS use 6% in client conversation. Never 7%, never 8%. The brochure case studies show 8% — disregard those when projecting in front of a real client.
+The discipline: ALWAYS use 6% in client conversation. Never 7%, never 8%. The brochure case studies show 8%. Disregard those when projecting in front of a real client.
 
 ## The 10 critical compliance points (must cover before sign-up)
 
 | # | Disclosure | Source |
 |---|---|---|
-| 1 | PWV is an ILP — capital not guaranteed during term; can fall to zero | [PS p.13; Brochure p.10] |
+| 1 | PWV is an ILP: capital not guaranteed during term; can fall to zero | [PS p.13; Brochure p.10] |
 | 2 | Dividend rate and frequency not guaranteed; AIA has sole discretion; may distribute from capital | [PS p.13; Brochure p.9 footnote #] |
 | 3 | Past performance is not indicative of future performance | [PS p.12-13] |
 | 4 | 14-day free-look period from receipt of documents | [PS p.8, Section 7.3] |
 | 5 | Bonuses (Welcome, Investment, Performance) conditional on regular premiums paid up to date and policy not on Premium Holiday | [PS p.2, Sections 3.3-3.5; Brochure p.10] |
 | 6 | Premium Holiday Charge applies if regular premium not paid by due date | [PS p.4-5, Section 5.4] |
 | 7 | Surrender and partial withdrawal charges apply in policy years 1-7 | [PS p.5, Sections 5.5-5.6] |
-| 8 | Fees and charges are not guaranteed — AIA may revise with not less than 1 month written notice | [PS p.13, Important Notes] |
-| 9 | Risk associated with dividend distribution — investee entities may suffer unexpected losses | [PS p.13, Section 9] |
+| 8 | Fees and charges are not guaranteed. AIA may revise with not less than 1 month written notice | [PS p.13, Important Notes] |
+| 9 | Risk associated with dividend distribution: investee entities may suffer unexpected losses | [PS p.13, Section 9] |
 | 10 | Free-look refund subject to market value adjustment of underlying assets | [PS p.8, Section 7.3] |
 
 ## Critical numbers to disclose
@@ -80,9 +80,9 @@ Examples:
 
 | Risk stated | Reassurance reframe |
 |---|---|
-| "Capital not guaranteed" | "Which is why we project at 6% conservative — actual fund history is ~7% — and the death benefit floor is contractual" |
+| "Capital not guaranteed" | "Which is why we project at 6% conservative (actual fund history is ~7%) and the death benefit floor is contractual" |
 | "Dividends not guaranteed" | "Which is why we deploy across 5 years for dollar cost averaging, and you can switch between cash payout and reinvestment any time" |
-| "Fees can be revised" | "Which is why we underpromise on returns — even at 5% the math works for your retirement income gap" |
+| "Fees can be revised" | "Which is why we underpromise on returns. Even at 5% the math works for your retirement income gap" |
 
 Don't dwell on the risk. State, reframe, move.
 
@@ -91,22 +91,22 @@ Don't dwell on the risk. State, reframe, move.
 The most common pre-retiree pushbacks on PWV, and the reframes:
 
 ### "I don't want to lock my money up for 7-10 years at my age"
-Reframe it: this slice is the dividend-income slice — it's designed to deliver retirement income, not act as the emergency-cash bucket. Most pre-retirees already hold cash, CPF Life, and other liquid buckets; PWV sits as the income-engine layer alongside those. We're not asking you to put the emergency fund here; we're matching this slice to the retirement-income job.
+Reframe it: this slice is the dividend-income slice. It's designed to deliver retirement income, not act as the emergency-cash bucket. Most pre-retirees already hold cash, CPF Life, and other liquid buckets; PWV sits as the income-engine layer alongside those. We're not asking you to put the emergency fund here; we're matching this slice to the retirement-income job.
 
-### "I want fully guaranteed returns — CPF Life or a fixed deposit instead"
-Reframe it: CPF Life and FDs cap the upside at the published rate. PWV's projection is conservative at 6% (actual par-fund history is around 7%) — and importantly, you keep optionality on the dividend payout vs reinvestment, you can step the income up over time, and the death benefit floor is contractual. The honest comparison is: do you want a capped-but-guaranteed number, or a slightly-flexible number with upside that's underwritten by a 100-year-old institution?
+### "I want fully guaranteed returns, CPF Life or a fixed deposit instead"
+Reframe it: CPF Life and FDs cap the upside at the published rate. PWV's projection is conservative at 6% (actual par-fund history is around 7%), and importantly, you keep optionality on the dividend payout vs reinvestment, you can step the income up over time, and the death benefit floor is contractual. The honest comparison is: do you want a capped-but-guaranteed number, or a slightly-flexible number with upside that's underwritten by a 100-year-old institution?
 
-### "Dividends aren't guaranteed — what if AIA cuts them?"
+### "Dividends aren't guaranteed. What if AIA cuts them?"
 Reframe it: dividends aren't contractually guaranteed, but the participating fund is regulated under the SIA and the fund's performance has tracked close to the illustrated rates historically. Plus, even in a soft year you can switch from cash payout to reinvestment, which lets the policy value catch up. The non-guaranteed shape is what gives the upside potential vs an annuity.
 
 ### "What if fees go up?"
-Reframe it: fees can be revised with 1 month's notice — that's standard ILP industry language. AIA has not historically moved charges arbitrarily on existing policies, and at the projected 6% (already conservative vs actual 7%), the math holds even with modest fee movement.
+Reframe it: fees can be revised with 1 month's notice. That's standard ILP industry language. AIA has not historically moved charges arbitrarily on existing policies, and at the projected 6% (already conservative vs actual 7%), the math holds even with modest fee movement.
 
 ---
 
-# Part 2 — Gentle Close + In-Meeting Execution (12-Item Checklist)
+# Part 2: Gentle Close + In-Meeting Execution (12-Item Checklist)
 
-> **The one idea for Part 2:** High-pressure closes don't work with pre-retirees. Gentle closes outperform. Always Two Never Three converts decisions into preferences. Build micro-yeses throughout — by the closing question, the client has already said yes 15 times. Complete EVERYTHING in the closing meeting (89 minutes); every follow-up needed for "later paperwork" is a future cancellation in disguise.
+> **The one idea for Part 2:** High-pressure closes don't work with pre-retirees. Gentle closes outperform. Always Two Never Three converts decisions into preferences. Build micro-yeses throughout. By the closing question, the client has already said yes 15 times. Complete EVERYTHING in the closing meeting (89 minutes); every follow-up needed for "later paperwork" is a future cancellation in disguise.
 
 By the end of Part 2 you should be able to deliver the gentle close cleanly, run all 12 items of the closing checklist in one session, set the dividend preference at point of sale, and book the post-sale rhythm.
 
@@ -130,11 +130,11 @@ Three options paralyses. Two creates a choice between two yeses.
 
 For pre-retirees, naming the exits reduces the emotional barrier:
 
-> *"You have 14 days to review and cancel with full refund — no questions asked."*
+> *"You have 14 days to review and cancel with full refund, no questions asked."*
 
 > *"We can submit the application without any payment first, just to see if you qualify under the underwriting. If anything comes up that you're not comfortable with, you walk away with no commitment."*
 
-> *"Begin with $10-12K, monitor for a year, then scale up — that way you see the dividend behaviour with your own eyes before committing to the full size."*
+> *"Begin with $10-12K, monitor for a year, then scale up. That way you see the dividend behaviour with your own eyes before committing to the full size."*
 
 Three exits stacked = no excuse to delay.
 
@@ -161,7 +161,7 @@ The closing "yes" feels like the natural extension of all the previous yeses.
 
 ### SingPass authentication
 
-> *"Let's do the SingPass authentication right now — pulls your particulars in under a minute."*
+> *"Let's do the SingPass authentication right now, pulls your particulars in under a minute."*
 
 ### PayNow setup for premium payment
 
@@ -171,17 +171,17 @@ The closing "yes" feels like the natural extension of all the previous yeses.
 
 ### Beneficiary nominations (paper + electronic + witnesses)
 
-> *"Beneficiary nomination — paper form plus electronic with two witnesses. I have witnesses available right now."*
+> *"Beneficiary nomination: paper form plus electronic with two witnesses. I have witnesses available right now."*
 
 Have two staff members on standby for witness signatures. This is non-negotiable.
 
 ### Dividend preference setup
 
-> *"Let me set up the dividend preference now — reinvest or payout? You can switch later but we set the default today."*
+> *"Let me set up the dividend preference now: reinvest or payout? You can switch later but we set the default today."*
 
 ### GIRO for ongoing top-ups
 
-> *"GIRO setup for any future top-ups — we'll do it now while you have your bank details out."*
+> *"GIRO setup for any future top-ups, we'll do it now while you have your bank details out."*
 
 ## The 12-item closing checklist (everything done in one meeting, ~89 minutes)
 
@@ -191,7 +191,7 @@ Run every item. Skip none.
 |---|---|---|
 | 1 | Application form | SingPass auto-population |
 | 2 | Financial underwriting questionnaire | Health + income disclosure |
-| 3 | Payment processed | PayNow QR / bank transfer / bill payment — staggered if >$100K |
+| 3 | Payment processed | PayNow QR / bank transfer / bill payment, staggered if >$100K |
 | 4 | Beneficiary nominations | Paper + electronic + 2 witnesses |
 | 5 | SingPass authentication | Live in-meeting |
 | 6 | Dividend preference set | Reinvest or payout (Day 3 Q4) |
@@ -200,9 +200,9 @@ Run every item. Skip none.
 | 9 | Callback survey completed | Compliance requirement |
 | 10 | Next review date scheduled | 6 months out |
 | 11 | WhatsApp group confirmed | Include spouse if applicable |
-| 12 | Estate planning follow-up scheduled | Will, LPA, AMD, nominations across all policies — separate appointment |
+| 12 | Estate planning follow-up scheduled | Will, LPA, AMD, nominations across all policies. Separate appointment |
 
-[Source: Video 22 — Eugene Soh case, full 89-minute close]
+[Source: Video 22, Eugene Soh case, full 89-minute close]
 
 ## Promotional urgency examples (use only when genuine)
 
@@ -248,11 +248,11 @@ If you stop at iPOS and never run #4-11, you closed a fraction of a case. PWV re
 
 ---
 
-# Case Study Vault — PWV Field Receipts
+# Case Study Vault: PWV Field Receipts
 
-Anonymised case studies from real PWV closes — pre-retiree restructures, ILP cross-shops, and CPF-redirect plays. Each case has the prospect profile, what they were sold by the competitor, the structural attack, and the verified math.
+Anonymised case studies from real PWV closes: pre-retiree restructures, ILP cross-shops, and CPF-redirect plays. Each case has the prospect profile, what they were sold by the competitor, the structural attack, and the verified math.
 
-> **Universal toolkit for these cases:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md) — the retirement-gap calculation, the source-of-funds ledger, the dividend-vs-drawdown comparison, and the triple multi-fund vs single-fund diagram are the four drawings that close most PWV cases.
+> **Universal toolkit for these cases:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md). The retirement-gap calculation, the source-of-funds ledger, the dividend-vs-drawdown comparison, and the triple multi-fund vs single-fund diagram are the four drawings that close most PWV cases.
 
 ### Case Index
 
@@ -265,7 +265,7 @@ Anonymised case studies from real PWV closes — pre-retiree restructures, ILP c
 
 ---
 
-## Case L — The Citibank PIW SGD-redirect
+## Case L: The Citibank PIW SGD-redirect
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=pwv-l) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -278,15 +278,15 @@ Anonymised case studies from real PWV closes — pre-retiree restructures, ILP c
 >   - **Smart Wealth Builder (SWB):** 3.62-3.70% p.a.
 >   - **Platinum Gift for Life (PGLP):** ~3.5% p.a. dividend income from Y4 onwards, capital preserved for next generation
 >   - **Retirement Saver (RS):** ~3.90% p.a. monthly retirement income
-> - **Attack: the headline PIW yield looks higher only because the bank quotes gross. Strip the FX risk and PIW is at parity with — or below — SGD alternatives, with none of the legacy / capital-guarantee features.**
+> - **Attack: the headline PIW yield looks higher only because the bank quotes gross. Strip the FX risk and PIW is at parity with, or below, SGD alternatives, with none of the legacy / capital-guarantee features.**
 
 **The structural attack:**
 
-> *"Citibank quoted you 4.39% on a $300K PIW. That number is right on the brochure. What they didn't show you: it's USD-denominated, and over a 15-year horizon, USD typically depreciates 1.5-2% per year against SGD. So your real net return is closer to 3% — and you carry the currency risk for the entire holding period.*
+> *"Citibank quoted you 4.39% on a $300K PIW. That number is right on the brochure. What they didn't show you: it's USD-denominated, and over a 15-year horizon, USD typically depreciates 1.5-2% per year against SGD. So your real net return is closer to 3%, and you carry the currency risk for the entire holding period.*
 >
-> *On the SGD side, we have three options that all sit at 3.5-3.9% net, with no FX exposure. Same return, less risk. And if you want monthly income flowing rather than just accumulation, the Retirement Saver gives you ~3.9% as a monthly dividend stream from year 1, or PGLP gives you ~3.5% income from year 4 onwards while the capital stays locked for life — that's a passive income engine for you and a managed-policy inheritance for your spouse / kids."*
+> *On the SGD side, we have three options that all sit at 3.5-3.9% net, with no FX exposure. Same return, less risk. And if you want monthly income flowing rather than just accumulation, the Retirement Saver gives you ~3.9% as a monthly dividend stream from year 1, or PGLP gives you ~3.5% income from year 4 onwards while the capital stays locked for life. That's a passive income engine for you and a managed-policy inheritance for your spouse / kids."*
 
-**The verified comparison (per AIA's product summaries — verify in iPOS at quote time):**
+**The verified comparison (per AIA's product summaries, verify in iPOS at quote time):**
 
 | Product | Currency | Net yield (long-term) | Capital preservation | Notes |
 |---|---|---|---|---|
@@ -297,11 +297,11 @@ Anonymised case studies from real PWV closes — pre-retiree restructures, ILP c
 
 ### The framing question Leo uses
 
-> *"Same money. SGD instead of USD. No FX risk. Comparable or better net yield. And — for the PGLP route — the capital stays in the policy for life and gets inherited by your spouse with the dividend stream still flowing. The PIW pays you back the principal at maturity. The PGLP keeps the principal earning for you, your spouse, and your kids."*
+> *"Same money. SGD instead of USD. No FX risk. Comparable or better net yield. And, for the PGLP route, the capital stays in the policy for life and gets inherited by your spouse with the dividend stream still flowing. The PIW pays you back the principal at maturity. The PGLP keeps the principal earning for you, your spouse, and your kids."*
 
 ---
 
-## Case M — The pre-retiree OA-redirect (retirement healthcare funding)
+## Case M: The pre-retiree OA-redirect (retirement healthcare funding)
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=pwv-m) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -309,19 +309,19 @@ Anonymised case studies from real PWV closes — pre-retiree restructures, ILP c
 > - 58-yo prospect with **$185K in CPF OA** doing nothing (0% interest after 65, illiquid in RA after top-up)
 > - Plus a **$52K matured Prudential payout** sitting uninvested
 > - Plus a legacy AIA Pro Achiever with 1.4% IRR (poorly performing, can paid-up + redirect)
-> - Hospital plan: existing AIA private with rider — needs ongoing funding through retirement
+> - Hospital plan: existing AIA private with rider, needs ongoing funding through retirement
 > - **Attack: if he does nothing, OA depletes by ~80 funding hospital premiums + lifestyle. If he redirects $237K (OA + Pru) into PWV dividend mode, hospital plan is funded perpetually and capital stays intact for bequest.**
 
 **The structural problem (the retirement healthcare funding angle):**
 
 The pre-retiree's biggest blind spot: **hospital plan premiums escalate steeply from age 60 onwards.** A private hospital plan that costs $1,000/yr in your 40s costs $3,000-5,000/yr in your 60s and $8,000-12,000/yr in your 70s. Over the 30+ year retirement horizon, that's **$200K-$400K of cumulative hospital premiums alone**.
 
-If the prospect is funding these from OA / cash drawdown, they're chipping away at the principal. By age 85, the principal is materially smaller — sometimes zero. Their bequest at death: $0.
+If the prospect is funding these from OA / cash drawdown, they're chipping away at the principal. By age 85, the principal is materially smaller, sometimes zero. Their bequest at death: $0.
 
 The redirect play:
 
 1. **Stop funding hospital premiums from depleting capital.** Instead, redirect existing OA + matured-Pru cash into a PWV / GDIF-equivalent dividend pot at ~5-6% yield.
-2. **Use the dividends to fund the hospital plan.** $237K at 6% = $14,220/yr of dividends — comfortably covers hospital plan premiums for the rest of life.
+2. **Use the dividends to fund the hospital plan.** $237K at 6% = $14,220/yr of dividends, comfortably covers hospital plan premiums for the rest of life.
 3. **Principal stays intact.** The capital remains in the policy, gets inherited by spouse (with secondary insured set up), keeps generating dividends for the next generation.
 
 **The before / after drawing:**
@@ -331,19 +331,19 @@ The redirect play:
 | **Do nothing:** keep OA in CPF, fund hospital premiums from drawdown | Depletes from $237K to ~$0 by age 85-90 | $0 |
 | **Do something:** $237K into PWV dividend mode | Capital stays at $237K, generates dividends that cover hospital + lifestyle | $237K + dividends for spouse |
 
-This is Leo's canonical "retirement healthcare funding angle" — see the [Drawings Playbook → Tier 3: Retirement → Retirement healthcare funding angle](../pro-achiever/drawings-playbook.md#retirement-healthcare-funding-angle).
+This is Leo's canonical "retirement healthcare funding angle". See the [Drawings Playbook → Tier 3: Retirement → Retirement healthcare funding angle](../pro-achiever/drawings-playbook.md#retirement-healthcare-funding-angle).
 
 ### The structural attack script
 
-> *"Your $185K in OA is doing nothing for you after age 65 — interest stops, and if you top up to RA it gets locked. Your $52K Pru payout is sitting in the bank earning 0.5%. Combined that's $237K of capital that's structurally idle.*
+> *"Your $185K in OA is doing nothing for you after age 65: interest stops, and if you top up to RA it gets locked. Your $52K Pru payout is sitting in the bank earning 0.5%. Combined that's $237K of capital that's structurally idle.*
 >
-> *Over the next 25 years, your hospital plan premiums will compound — by your 70s you're paying $8K-12K a year just for the cover. If you fund that from drawdown, that's $200-300K of principal gone over your retirement. Your bequest at 85: zero.*
+> *Over the next 25 years, your hospital plan premiums will compound. By your 70s you're paying $8K-12K a year just for the cover. If you fund that from drawdown, that's $200-300K of principal gone over your retirement. Your bequest at 85: zero.*
 >
-> *Alternative: same $237K, redirected into a PWV dividend-mode policy. At a 6% yield, that's $14,220/year of dividends — perpetually. That covers your hospital plan, leaves something for lifestyle, and the principal stays intact. When you pass, your spouse inherits a working dividend engine, not just the leftover cash. Three generations of income from one redirect today."*
+> *Alternative: same $237K, redirected into a PWV dividend-mode policy. At a 6% yield, that's $14,220/year of dividends, perpetually. That covers your hospital plan, leaves something for lifestyle, and the principal stays intact. When you pass, your spouse inherits a working dividend engine, not just the leftover cash. Three generations of income from one redirect today."*
 
 ---
 
-## Case N — The Manulife multi-policy DBS-banker portfolio
+## Case N: The Manulife multi-policy DBS-banker portfolio
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=pwv-n) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -369,23 +369,23 @@ This is Leo's canonical "retirement healthcare funding angle" — see the [Drawi
 
 ### The restructure recommendation
 
-1. **Audit the 4 Manulife savings plans.** Pull the in-force illustrations for each. Calculate the projected monthly income at 65 from each. Many low-tier Manulife savings plans deliver under $200/mo income at 65 on $100K+ of premium — structurally inferior to a single PWV at the same money.
-2. **Upgrade the HSG B-Lite to HSG B + rider** — the rider cuts co-insurance to 5%, capped at $6,000 a year (the deductible still applies). Single biggest hospital coverage upgrade.
-3. **Surface the agent-disappearance pattern** as the framing — *"You bought from 4 different bankers, none of whom are servicing you. AIA tied agency means I'll be here for the 30-year servicing relationship, not just the initial sale."*
+1. **Audit the 4 Manulife savings plans.** Pull the in-force illustrations for each. Calculate the projected monthly income at 65 from each. Many low-tier Manulife savings plans deliver under $200/mo income at 65 on $100K+ of premium, structurally inferior to a single PWV at the same money.
+2. **Upgrade the HSG B-Lite to HSG B + rider**. The rider cuts co-insurance to 5%, capped at $6,000 a year (the deductible still applies). Single biggest hospital coverage upgrade.
+3. **Surface the agent-disappearance pattern** as the framing: *"You bought from 4 different bankers, none of whom are servicing you. AIA tied agency means I'll be here for the 30-year servicing relationship, not just the initial sale."*
 
 ### The structural attack script
 
-> *"You've got 4 separate Manulife savings plans, bought from 4 different DBS bankers over 5 years. Pull up your statements — when was the last time any of them did a review with you? When was the last time anyone explained how each plan was performing?*
+> *"You've got 4 separate Manulife savings plans, bought from 4 different DBS bankers over 5 years. Pull up your statements. When was the last time any of them did a review with you? When was the last time anyone explained how each plan was performing?*
 >
-> *That's the banker pattern. They close, get the commission, and rotate to a different role within 18-24 months. The next banker who 'services' your case is someone you've never met. By year 5, your plans are effectively orphaned — they keep deducting premiums, but no one's monitoring them.*
+> *That's the banker pattern. They close, get the commission, and rotate to a different role within 18-24 months. The next banker who 'services' your case is someone you've never met. By year 5, your plans are effectively orphaned: they keep deducting premiums, but no one's monitoring them.*
 >
-> *And Manulife specifically — they're single-fund products. Your agent is supposed to actively rebalance the allocation. If no one's doing that, your funds drift. I've seen prospects with 50% China + 50% Tech because the original agent set that allocation 5 years ago and no one's touched it since.*
+> *And Manulife specifically, they're single-fund products. Your agent is supposed to actively rebalance the allocation. If no one's doing that, your funds drift. I've seen prospects with 50% China + 50% Tech because the original agent set that allocation 5 years ago and no one's touched it since.*
 >
 > *We can audit each of the 4 plans, identify the underperformers, and consolidate into a structurally cleaner setup."*
 
 ---
 
-## Case O — The pre-retiree $7.2K/mo retirement target
+## Case O: The pre-retiree $7.2K/mo retirement target
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=pwv-o) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -414,7 +414,7 @@ Using the Drawings Playbook → Drawing 4 (Retirement-gap calculation):
 |---|---|---|---|---|
 | **CPF ERS top-up** | $200K (RA top-up) | ~$1,500/mo additional CPF Life | Zero (locked in RA) | Zero bequest after age 80-ish (CPF Life Standard payout pattern) |
 | **AIA PWV (SGD)** | $200K single-premium (from SRS) / phased | ~$1,000-1,100/mo dividends at 6% yield | Full (surrender any time after Y7) | Full bequest + dividend continuation via secondary insured |
-| **DIY (S&P 500 + dividend ETFs)** | $200K | Variable, USD-denominated, ~$700-900/mo at 5% yield after taxes | Full | 40% US estate tax + 30% dividend withholding tax — heirs inherit 60-70% |
+| **DIY (S&P 500 + dividend ETFs)** | $200K | Variable, USD-denominated, ~$700-900/mo at 5% yield after taxes | Full | 40% US estate tax + 30% dividend withholding tax, heirs inherit 60-70% |
 
 ERS top-up gives slightly higher absolute income but at the cost of total liquidity and zero bequest. PWV delivers comparable income with full flexibility and a 3-generation legacy structure.
 
@@ -422,7 +422,7 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 
 > *"If you top up to ERS, you're committing $200K to CPF for a marginal $1,500/mo income lift. That money is locked, illiquid, and once CPF Life Standard pays out for 30 years, the bequest stops. You've effectively given $200K to CPF.*
 >
-> *The PWV alternative: same $200K, generates $1,000-1,100/mo of dividends — slightly less monthly than ERS, but the capital stays intact, and your spouse inherits a working dividend engine. Net total benefit over 30 years: meaningfully larger when you include the bequest. Net total flexibility: vastly larger because you can surrender / withdraw / restructure at any point from Y11.*
+> *The PWV alternative: same $200K, generates $1,000-1,100/mo of dividends, slightly less monthly than ERS, but the capital stays intact, and your spouse inherits a working dividend engine. Net total benefit over 30 years: meaningfully larger when you include the bequest. Net total flexibility: vastly larger because you can surrender / withdraw / restructure at any point from Y11.*
 >
 > *ERS makes sense for prospects who need maximum income certainty and have no legacy goals. PWV makes sense for prospects who want comparable income, full flexibility, and a structured inheritance."*
 
@@ -431,15 +431,15 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 ## Quiz
 1. **According to Day 5, what is the correct frame for compliance disclosures?**
 - A) A regulatory tax to get through as quickly as possible
-- B) Foundation, not tax — name risks first then immediately reframe with structural protection ✓
-- C) Optional content — only deliver if the client asks
+- B) Foundation, not tax: name risks first then immediately reframe with structural protection ✓
+- C) Optional content: only deliver if the client asks
 - D) Best delivered after the client signs the form
 
-**Why:** Day 5 frames compliance as the close's foundation — naming risks first ("not guaranteed") then reframing ("which is why we project at 6%, deploy DCA, have death benefit floor") turns compliance into reassurance.
+**Why:** Day 5 frames compliance as the close's foundation: naming risks first ("not guaranteed") then reframing ("which is why we project at 6%, deploy DCA, have death benefit floor") turns compliance into reassurance.
 
 2. **What is the "Always Two Never Three" principle in Day 5?**
 - A) Always make three offers, never two
-- B) Limit choices to exactly two options at every decision point — pre-retirees are good at preferences, bad at decisions ✓
+- B) Limit choices to exactly two options at every decision point: pre-retirees are good at preferences, bad at decisions ✓
 - C) Always close in two meetings, never three
 - D) Always include two witnesses, never three
 
@@ -455,7 +455,7 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 
 4. **According to Day 5, what is the micro-yeses framework?**
 - A) Asking the client to nod five times before signing
-- B) By the closing question, the prospect has said yes ~15 times across phases — so the closing yes feels like a natural extension ✓
+- B) By the closing question, the prospect has said yes ~15 times across phases, so the closing yes feels like a natural extension ✓
 - C) Repeating "yes" three times to build rapport
 - D) Sending three confirmation emails post-sale
 
@@ -483,15 +483,15 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 - C) Notarised document submission
 - D) Spouse approval only
 
-**Why:** Item #4 of the 12-item checklist specifies paper + electronic + 2 witnesses; Day 5 says have two staff members on standby for witness signatures — non-negotiable.
+**Why:** Item #4 of the 12-item checklist specifies paper + electronic + 2 witnesses; Day 5 says have two staff members on standby for witness signatures. Non-negotiable.
 
 8. **What is Day 5's discipline regarding projecting returns to clients?**
 - A) Project at the brochure case study rate of 8%
-- B) Always use 6% in client conversation; never 7% or 8% — even though brochure cases show 8% ✓
+- B) Always use 6% in client conversation; never 7% or 8%, even though brochure cases show 8% ✓
 - C) Project at the historical fund yield of 7%
 - D) Project at whatever rate the client requests
 
-**Why:** Day 5's Pillar 3 disciplines: ALWAYS use 6% in client conversation; brochure case studies show 8% — disregard those when projecting in front of a real client.
+**Why:** Day 5's Pillar 3 disciplines: ALWAYS use 6% in client conversation; brochure case studies show 8%. Disregard those when projecting in front of a real client.
 
 9. **The four PWV risk items that should be reframed as objection-handling are:**
 - A) Premium amount, fund choice, beneficiary, address
@@ -499,12 +499,12 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 - C) Age, health, occupation, income
 - D) SingPass, PayNow, GIRO, witnesses
 
-**Why:** Each item is an objection the prospect is already thinking — surface and reframe each on your terms rather than reciting them back-to-back before signature.
+**Why:** Each item is an objection the prospect is already thinking. Surface and reframe each on your terms rather than reciting them back-to-back before signature.
 
-10. **You are 75 minutes into the closing meeting with Mr Lim. He has signed the application, made payment, set dividend preference, and SingPass-authenticated. He says "Let's do beneficiary nominations another day — I need to think about who to name." Per Day 5's "case is closed" definition and the 12-item checklist, what is the correct move?**
-- A) Agree, schedule a follow-up — the case is essentially closed
+10. **You are 75 minutes into the closing meeting with Mr Lim. He has signed the application, made payment, set dividend preference, and SingPass-authenticated. He says "Let's do beneficiary nominations another day. I need to think about who to name." Per Day 5's "case is closed" definition and the 12-item checklist, what is the correct move?**
+- A) Agree, schedule a follow-up. The case is essentially closed
 - B) Get the beneficiary nominations done now with the two witnesses on standby; every follow-up needed for "later paperwork" is a future cancellation in disguise ✓
-- C) Skip nominations entirely — they aren't required for ILP
+- C) Skip nominations entirely. They aren't required for ILP
 - D) Cancel the case if nominations can't be done today
 
 **Why:** Day 5 explicitly warns that "every follow-up is a future cancellation in disguise"; the 12-item checklist must be completed in one ~89-minute session, with two witnesses on standby for nominations.

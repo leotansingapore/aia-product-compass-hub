@@ -33,7 +33,7 @@ function stripFrontmatter(raw: string): string {
  */
 function normaliseHeading(raw: string): string {
   // Strip "Drawing N — " prefix
-  const stripped = raw.replace(/^Drawing\s+\d+\s+[—–-]\s+/i, "").trim();
+  const stripped = raw.replace(/^Drawing\s+\d+(?:\s+[—–-]|:)\s+/i, "").trim();
   // Lowercase + collapse whitespace; we use this as a loose match key.
   return stripped.toLowerCase().replace(/\s+/g, " ");
 }
@@ -198,7 +198,7 @@ function DrawingsQuickJump({ ready }: { ready: boolean }) {
             setOpen(true);
           }}
           onFocus={() => setOpen(true)}
-          placeholder={`Jump to a drawing — ${headings.filter((h) => h.level === 2).length} sections`}
+          placeholder={`Jump to a drawing, ${headings.filter((h) => h.level === 2).length} sections`}
           aria-label="Search the playbook and jump to a drawing"
           aria-expanded={open}
           aria-controls="drawings-jump-list"
@@ -332,7 +332,7 @@ export default function DrawingsPlaybookPage() {
                   <div className="flex items-center justify-center gap-2 rounded-lg border border-dashed border-border/60 bg-muted/20 px-4 py-6 text-xs text-muted-foreground">
                     <ImageIcon className="h-4 w-4" />
                     <span>
-                      No drawing uploaded yet — open the Concept Card to add one
+                      No drawing uploaded yet. Open the Concept Card to add one
                     </span>
                   </div>
                 )}
@@ -364,7 +364,7 @@ export default function DrawingsPlaybookPage() {
 
   return (
     <PageLayout
-      title="Drawings Playbook — FINternship"
+      title="Drawings Playbook | FINternship"
       description="The 30+ diagrams that close cases. Methodology, scripts, and drilling protocol for every drawing in the APA appointment flow."
     >
       <BrandedPageHeader

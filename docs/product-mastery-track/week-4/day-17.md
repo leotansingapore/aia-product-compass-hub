@@ -1,21 +1,21 @@
 ---
 week: 4
 day: 17
-title: "Ultimate Critical Cover — Run the Meeting — 5 Power Questions + 5-Phase Pitch Flow"
+title: "Ultimate Critical Cover: Run the Meeting: 5 Power Questions + 5-Phase Pitch Flow"
 primary_source: ultimate-critical-cover-product-summary
 primary_slides: "n/a"
 duration_minutes: 60
 tags: [product-mastery-track, week-4, ultimate-critical-cover]
 ---
-# Day 2 — Run the Meeting: 5 Power Questions + 5-Phase Pitch Flow
+# Day 2: Run the Meeting: 5 Power Questions + 5-Phase Pitch Flow
 
-Open every UCC conversation with discovery questions, not product. The 5 power questions surface the four structural gaps in the prospect's existing cover. The 5-phase flow then converts those gaps into a closed case in about 25 minutes — with the prospect calculating their own total premium on their own calculator.
+Open every UCC conversation with discovery questions, not product. The 5 power questions surface the four structural gaps in the prospect's existing cover. The 5-phase flow then converts those gaps into a closed case in about 25 minutes, with the prospect calculating their own total premium on their own calculator.
 
 Part 1 covers the 5-power-question fact-find. Part 2 covers the source's explicit 5-phase pitch flow.
 
 ---
 
-# Part 1 — The Fact-Find: 5 Power Questions That Surface Bundled-CI Gaps
+# Part 1: The Fact-Find: 5 Power Questions That Surface Bundled-CI Gaps
 
 The questions do more work than the calculator. Calculators confirm; the close comes from the prospect's own answers exposing the four structural gaps: (1) no Early CI, (2) no multi-claim, (3) CI bundled with death/savings, (4) coverage shortfall vs 5-year income-replacement need.
 
@@ -27,40 +27,40 @@ By the end of Part 1 you should be able to run the 5 power questions in sequence
 
 The discipline: ask, listen, mirror back. Don't pitch UCC until you've gotten at least 3 of these answered.
 
-### Question 1 — "Does your existing CI plan cover Early CI?"
+### Question 1: "Does your existing CI plan cover Early CI?"
 
 > *"Does your whole life plan actually cover you for early CI?"* [Video 4]
 
 If "no" → UCC covers 42 Early-Stage conditions. Gap surfaced.
 If "yes" → ask which conditions and the cap. Most bundled Early CI riders cap at $50K-$100K. UCC's per-life Early/Intermediate cap is S$350K [Brochure p.14].
 
-### Question 2 — "Is your existing plan multi-claim?"
+### Question 2: "Is your existing plan multi-claim?"
 
 > *"Is your policy a multi-claim? If it's not then I would suggest that you also look into this."* [Video 9]
 
 If "no" or "I don't know" → the staircase concept lands. Gap surfaced.
 
-### Question 3 — "If you claim once, can you claim again?"
+### Question 3: "If you claim once, can you claim again?"
 
 > *"Once you claim once, can you claim again? The answer is no. If you claim once, can you claim for death? The answer is no as well. If you claim once, can you claim for savings? The answer is no."* [Video 4]
 
 This is the question that surfaces the "bundled collapse" problem. The prospect's brain finishes the sentence themselves.
 
-### Question 4 — "Does the CI claim affect your death cover and surrender value?"
+### Question 4: "Does the CI claim affect your death cover and surrender value?"
 
 > *"If you claim for early CI, what do you think happens to the major CI? In fact, the early CI will actually reduce the coverage for the major CI."* [Video 4]
 
-The accelerated-CI mechanic makes bundled plans inferior — every Early CI claim shrinks the death benefit. UCC doesn't.
+The accelerated-CI mechanic makes bundled plans inferior: every Early CI claim shrinks the death benefit. UCC doesn't.
 
-### Question 5 — "Can you buy another CI plan after claiming?"
+### Question 5: "Can you buy another CI plan after claiming?"
 
-After a CI claim on a bundled plan, the prospect typically becomes uninsurable for fresh CI. UCC's Ultimate Reset Benefit means you don't need a new plan — the existing one resets.
+After a CI claim on a bundled plan, the prospect typically becomes uninsurable for fresh CI. UCC's Ultimate Reset Benefit means you don't need a new plan. The existing one resets.
 
 ## The 5-year recovery-period frame
 
 The default income-replacement multiple in fact-find is **5 years** (extend to 10 years for prospects with dependants):
 
-> *"The reason and the rationale why 5 years is the norm is because most critical illnesses last for 5 years. You can't work for 5 years. And it's not just for yourself — when you can't work for that few years, you also don't want your family members to work."* [Video 9]
+> *"The reason and the rationale why 5 years is the norm is because most critical illnesses last for 5 years. You can't work for 5 years. And it's not just for yourself. When you can't work for that few years, you also don't want your family members to work."* [Video 9]
 
 Concrete:
 - $80,000/year income × 5 years = $400,000 CI need
@@ -86,7 +86,7 @@ Use the DBR (Don't Buy Insurance Again) calculator only as visual confirmation o
 
 5–8 minutes max. You should walk away with:
 
-- ✅ Existing CI plan(s) — coverage amount, plan type (single-claim or multi-claim), Early CI rider yes/no
+- ✅ Existing CI plan(s): coverage amount, plan type (single-claim or multi-claim), Early CI rider yes/no
 - ✅ Annual income (the 5x or 10x anchor)
 - ✅ Dependants (5-year vs 10-year frame)
 - ✅ The "if you claim, what happens" answer in their own words
@@ -96,7 +96,7 @@ If any is missing, the close fumbles. Go back and ask.
 
 ---
 
-# Part 2 — The 5-Phase Pitch Flow
+# Part 2: The 5-Phase Pitch Flow
 
 > **The one idea for Part 2:** Phase 1 Opening → Phase 2 The Pitch (one picture) → Phase 3 Time Value of Money (optional, for restructure) → Phase 4 Riders → Phase 5 Case Studies / Close. Always make the prospect calculate total premium themselves on their own calculator. Hand them the choice; no matter which one they choose is still a purchase.
 
@@ -115,13 +115,13 @@ Open    →   Pitch (picture) → TVM         →  Riders      →   Case Studie
 | Phase | Time | Micro-commit |
 |---|---|---|
 | 1. Open with 5 power questions | 5–8 min | At least 3 gaps surfaced |
-| 2. Pitch — the staircase visual | 5 min | "Yes, I can claim again" |
+| 2. Pitch: the staircase visual | 5 min | "Yes, I can claim again" |
 | 3. TVM math (only if restructuring existing CI) | 4 min | "I see the savings" |
 | 4. Term decision + riders sequenced | 5 min | Term picked, Enhancer in, ECPWP added |
 | 5. Case studies + close | 4 min | Sign |
 | **Total** | **~25 min** | **Term picked, riders sequenced** |
 
-## Phase 2 — The Pitch (the staircase + 3-option close)
+## Phase 2: The Pitch (the staircase + 3-option close)
 
 After the staircase visual (Day 1 Part 2), drive to the pricing question:
 
@@ -143,11 +143,11 @@ Then make the prospect own the math:
 
 Ownership of the number drives ownership of the decision.
 
-## Phase 2 — The risk-reward reframe
+## Phase 2: The risk-reward reframe
 
 Don't frame the term decision as "more expensive" vs "cheaper." Frame as risk:
 
-> *"It's more expensive because it's riskier for the company — they know you'll most likely claim something before 85. But it's safer for you."* [Video 5]
+> *"It's more expensive because it's riskier for the company. They know you'll most likely claim something before 85. But it's safer for you."* [Video 5]
 
 Then the choice question:
 
@@ -155,9 +155,9 @@ Then the choice question:
 
 The closing principle:
 
-> *"Always try to give clients a choice — when you give them a choice, no matter which one they choose is still a purchase."* [Video 9]
+> *"Always try to give clients a choice. When you give them a choice, no matter which one they choose is still a purchase."* [Video 9]
 
-## Phase 4 — Rider sequencing
+## Phase 4: Rider sequencing
 
 Order matters. Two rules:
 
@@ -165,11 +165,11 @@ Order matters. Two rules:
 
 > *"By default I will always select the Enhancer."* [Video 7]
 
-The Enhancer adds same-illness recurrence cover. Don't ask the prospect to opt in — default it in. Mention it at the close, never the opening.
+The Enhancer adds same-illness recurrence cover. Don't ask the prospect to opt in. Default it in. Mention it at the close, never the opening.
 
 ### Rule 2: Hold ECPWP (Premium Waiver) until AFTER the term decision
 
-> *"This rider — share this rider at the end, so that you can stack your value."* [Video 7]
+> *"This rider. Share this rider at the end, so that you can stack your value."* [Video 7]
 
 If you mention Premium Waiver in Phase 2, you've fragmented the term decision. Wait until Phase 4.
 
@@ -182,7 +182,7 @@ The Premium Waiver math (Day 5 Part 2 covers fully):
 
 That's the asymmetric risk-reward close on the Premium Waiver.
 
-## Phase 4 — AIA Vitality (mention if relevant)
+## Phase 4: AIA Vitality (mention if relevant)
 
 | Vitality benefit | Value |
 |---|---|
@@ -193,7 +193,7 @@ That's the asymmetric risk-reward close on the Premium Waiver.
 
 For health-conscious prospects, this is a real reason to enrol Vitality at delivery.
 
-## Phase 5 — Case studies (the source's 6 restructure examples)
+## Phase 5: Case studies (the source's 6 restructure examples)
 
 Video 8 has 6 real restructure cases. Use whichever matches the prospect's current cover:
 
@@ -234,7 +234,7 @@ If you're approaching the 30-minute mark and still in Phase 4, you're losing the
 - C) "Have you heard of AIA's UCC plan before?"
 - D) "What is your retirement age?"
 
-**Why:** The fact-find opens with "Does your whole life plan actually cover you for early CI?" — surfacing the Early CI gap first [Video 4].
+**Why:** The fact-find opens with "Does your whole life plan actually cover you for early CI?", surfacing the Early CI gap first [Video 4].
 
 2. **What are the five phases of the UCC pitch flow, in order?**
 - A) Discover → Demonstrate → Decide → Document → Deliver
@@ -250,7 +250,7 @@ If you're approaching the 30-minute mark and still in Phase 4, you're losing the
 - C) Five years matches the average policy term
 - D) AIA caps illness payouts at five years
 
-**Why:** The script states most critical illnesses last about 5 years during which the prospect cannot work, and the family also stops working — that is why the 5x income default holds [Video 9].
+**Why:** The script states most critical illnesses last about 5 years during which the prospect cannot work, and the family also stops working. That is why the 5x income default holds [Video 9].
 
 4. **According to the LIA Protection Gap Study 2022 cited in the brochure, what percentage of Singaporeans and PRs have a CI protection gap?**
 - A) 24%
@@ -288,9 +288,9 @@ If you're approaching the 30-minute mark and still in Phase 4, you're losing the
 - A) "Most people just go with the cheapest option."
 - B) "Would you prefer something that's safer at S$2,512 a year, or something that's riskier at S$1,436 a year?" ✓
 - C) "You should buy what you can afford."
-- D) "Let me decide for you — go with To 85."
+- D) "Let me decide for you. Go with To 85."
 
-**Why:** The reframe positions higher premium as "safer for you" because the company is taking more risk, then offers the binary choice — and any choice is still a purchase [Video 5, Video 9].
+**Why:** The reframe positions higher premium as "safer for you" because the company is taking more risk, then offers the binary choice, and any choice is still a purchase [Video 5, Video 9].
 
 9. **The "calculator-handover" technique works by having the prospect:**
 - A) Calculate their own total premium across the term on their own calculator ✓
@@ -298,7 +298,7 @@ If you're approaching the 30-minute mark and still in Phase 4, you're losing the
 - C) Receive a printed PDF of premium projections
 - D) Estimate roughly without exact numbers
 
-**Why:** The prospect calculates total premium themselves on their own calculator — ownership of the number drives ownership of the decision [Video 5].
+**Why:** The prospect calculates total premium themselves on their own calculator. Ownership of the number drives ownership of the decision [Video 5].
 
 10. **Sarah holds a GPP S$1,900/year + ASCC S$1,100/year bundle (S$200K single-claim CI). After restructure to UCC S$300K multi-claim with Premium Waiver at S$2,719/year, what is the outcome?**
 - A) Coverage drops 50% but premium drops S$281

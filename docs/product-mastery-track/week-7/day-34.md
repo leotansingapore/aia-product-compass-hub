@@ -1,21 +1,21 @@
 ---
 week: 7
 day: 34
-title: "Platinum Wealth Venture — Defence + Expansion — Top 5 Objections + APA→PWV Restructure"
+title: "Platinum Wealth Venture: Defence + Expansion: Top 5 Objections + APA→PWV Restructure"
 primary_source: platinum-wealth-venture-product-summary
 primary_slides: "n/a"
 duration_minutes: 65
 tags: [product-mastery-track, week-7, platinum-wealth-venture]
 ---
-# Day 4 — Defence + Expansion: Top 5 Objections + APA→PWV Restructure
+# Day 4: Defence + Expansion: Top 5 Objections + APA→PWV Restructure
 
-> **Today's frame:** Objections in Meeting 2 mean the client is close — they're processing the actual decision, not deflecting. Slow down, narrow, answer with a specific number. The cross-sell is the legacy-ILP restructure — the FC's biggest case-size lever. Always document both scenarios in writing before recommending surrender.
+> **Today's frame:** Objections in Meeting 2 mean the client is close. They're processing the actual decision, not deflecting. Slow down, narrow, answer with a specific number. The cross-sell is the legacy-ILP restructure, the FC's biggest case-size lever. Always document both scenarios in writing before recommending surrender.
 
 Part 1 covers the 5 objections. Part 2 covers the APA→PWV restructure sequence.
 
 ---
 
-# Part 1 — Top 5 Objections
+# Part 1: Top 5 Objections
 
 Every objection is a buying signal. The discipline is to slow down, narrow vague objections to specifics, and answer with a specific number rather than a reassurance. The FC who memorises these five and responds without hesitation closes Meeting 2.
 
@@ -23,13 +23,13 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 ---
 
-## Objection 1 — "I need to think about it"
+## Objection 1: "I need to think about it"
 
 **The frame:** Vague stall. Cushion, then narrow to a specific concern.
 
 **The script (cushion → narrowing question):**
 
-> *"Totally fair — and I want you to think it through properly, not feel rushed. To help you think clearly, what specifically would you want to consider? Is it the amount, the timing, or the product itself?"*
+> *"Totally fair, and I want you to think it through properly, not feel rushed. To help you think clearly, what specifically would you want to consider? Is it the amount, the timing, or the product itself?"*
 
 **The conviction:**
 - Vague objections collapse when narrowed
@@ -40,30 +40,30 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 ---
 
-## Objection 2 — "I want to discuss with my spouse"
+## Objection 2: "I want to discuss with my spouse"
 
 **The frame:** Don't agree and lose momentum. Cushion, then offer to meet both.
 
 **The script:**
 
-> *"Of course — that's how it should be done. Would it help if I sat down with both of you together? Any question your spouse has, I'd rather address directly than have it relayed through you. When works for both of you?"*
+> *"Of course, that's how it should be done. Would it help if I sat down with both of you together? Any question your spouse has, I'd rather address directly than have it relayed through you. When works for both of you?"*
 
 **The conviction:**
 - Single-spouse meetings to "go discuss" rarely return
 - Dual-spouse meeting = same content delivered once, both sides aligned
 - Offering to meet both signals confidence and respects the household decision-maker
 
-**Sources:** Video 30 — and this is why Phase 1 of Day 2 ("Is there anyone else who's involved in financial decisions?") matters at the meeting start
+**Sources:** Video 30, and this is why Phase 1 of Day 2 ("Is there anyone else who's involved in financial decisions?") matters at the meeting start
 
 ---
 
-## Objection 3 — "The market is too volatile right now"
+## Objection 3: "The market is too volatile right now"
 
 **The frame:** Volatility is the reason for dollar-cost averaging, not the reason against.
 
 **The script (cushion → reframe → trial close):**
 
-> *"Honestly, fair — and I'd be uncomfortable with any plan that asked you to lump-sum into a volatile market too. The shape of PWV is actually a 5-year staggered premium, so you're buying at different price points across the cycle by design. On top of that, the death benefit floor means your family receives at least the total premiums you've paid in, regardless of where the market sits. Does that change how you'd weigh the timing concern?"*
+> *"Honestly, fair, and I'd be uncomfortable with any plan that asked you to lump-sum into a volatile market too. The shape of PWV is actually a 5-year staggered premium, so you're buying at different price points across the cycle by design. On top of that, the death benefit floor means your family receives at least the total premiums you've paid in, regardless of where the market sits. Does that change how you'd weigh the timing concern?"*
 
 **The conviction:**
 - 5-year DCA = buy at different price points = average down the entry
@@ -78,20 +78,20 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 ---
 
-## Objection 4 — "I prefer fixed deposits — they're guaranteed"
+## Objection 4: "I prefer fixed deposits, they're guaranteed"
 
 **The frame:** PWV's capital floor on death is also "guaranteed." The yield differential is the real story.
 
 **The script (cushion → reframe with numbers → trial close):**
 
-> *"That makes total sense — guaranteed is reassuring, especially at this stage of life. Two things worth flagging though. Your capital is also contractually protected here on death — your family receives at least what you invested. The bigger difference is the yield: 6% conservative on PWV vs 2.5% on FD. On $200K of capital, that's around $7,000 a year — and over 20 years, roughly $300K in compounded growth you'd otherwise leave on the table.*
+> *"That makes total sense. Guaranteed is reassuring, especially at this stage of life. Two things worth flagging though. Your capital is also contractually protected here on death: your family receives at least what you invested. The bigger difference is the yield: 6% conservative on PWV vs 2.5% on FD. On $200K of capital, that's around $7,000 a year, and over 20 years, roughly $300K in compounded growth you'd otherwise leave on the table.*
 >
-> *FDs also roll at the prevailing rate — when SIBOR drops, your income drops with it. PWV pays quarterly dividends and the underlying fund yield has been more stable than FD rates historically. Worth at least pressure-testing both side-by-side?"*
+> *FDs also roll at the prevailing rate. When SIBOR drops, your income drops with it. PWV pays quarterly dividends and the underlying fund yield has been more stable than FD rates historically. Worth at least pressure-testing both side-by-side?"*
 
 **The conviction:**
 - Capital floor on death is contractual (re-emphasise)
 - Yield differential = $7,000/year on $200K capital = ~$300K over 20 years (Video 30)
-- FD reset risk — when SIBOR drops, income drops
+- FD reset risk: when SIBOR drops, income drops
 - PWV stability historically better than FD rate fluctuation
 
 **Numbers:**
@@ -102,13 +102,13 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 ---
 
-## Objection 5 — "I'll do it next year"
+## Objection 5: "I'll do it next year"
 
 **The frame:** Cushion, then turn the delay into a number.
 
 **The script:**
 
-> *"Totally fair — life rarely has a perfect moment for something this size. The one thing I'd want you to weigh is the cost of waiting. You're 52 today. If we start now, your $144K OA excess at 55 lines up to fund Year 4 of the premiums. Wait a year, you're 53 starting — same plan, same outcome, but you've burned a year of compounding.*
+> *"Totally fair. Life rarely has a perfect moment for something this size. The one thing I'd want you to weigh is the cost of waiting. You're 52 today. If we start now, your $144K OA excess at 55 lines up to fund Year 4 of the premiums. Wait a year, you're 53 starting. Same plan, same outcome, but you've burned a year of compounding.*
 >
 > *On a 5-year staggered plan, a one-year delay reduces your year-21 policy value by roughly $60K. Mind if I show you the delay-cost analysis side-by-side?"*
 
@@ -119,10 +119,10 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 **Numbers:**
 - 1-year delay impact on year-21 policy value: **~$60K loss** [Video 30]
-- This compounds — 2-year delay ≈ $120K-$130K loss
-- Funding mechanism timing reference: Day 1 Part 2 Panel 7 — CPF OA excess unlocks at 55
+- This compounds: 2-year delay ≈ $120K-$130K loss
+- Funding mechanism timing reference: Day 1 Part 2 Panel 7, CPF OA excess unlocks at 55
 
-**Sources:** Video 30, Video 4 (PWV Drawing Concept — for funding mechanism timing)
+**Sources:** Video 30, Video 4 (PWV Drawing Concept, for funding mechanism timing)
 
 ---
 
@@ -130,15 +130,15 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 When a prospect drifts back to "let me consider", cushion before reframing:
 
-> *"Totally respect that — and the good news is, you don't need new money for this. The plan funds itself from resources you already have. The actual question isn't whether to do this — it's whether to start now while the funding mechanism aligns with your CPF OA timing, or wait and lose a year of compounding. Every concern so far has been solvable. Which one is actually stopping you?"*
+> *"Totally respect that, and the good news is, you don't need new money for this. The plan funds itself from resources you already have. The actual question isn't whether to do this. It's whether to start now while the funding mechanism aligns with your CPF OA timing, or wait and lose a year of compounding. Every concern so far has been solvable. Which one is actually stopping you?"*
 
 This narrows the conversation to the real concern. Ask. Wait.
 
 ---
 
-# Part 2 — Cross-Sell: APA→PWV Legacy ILP Restructuring Sequence
+# Part 2: Cross-Sell: APA→PWV Legacy ILP Restructuring Sequence
 
-A pre-retiree with three under-performing legacy policies represents $150K-$300K of redeployable capital sitting in the wrong vehicle. The capital is invisible to the client until the FC pulls it together via SingPass and quantifies true yield. The discipline: never recommend surrender without writing the comparison both ways. The FC who handles this cleanly earns trust that compounds — the client refers spouse, sibling, colleague.
+A pre-retiree with three under-performing legacy policies represents $150K-$300K of redeployable capital sitting in the wrong vehicle. The capital is invisible to the client until the FC pulls it together via SingPass and quantifies true yield. The discipline: never recommend surrender without writing the comparison both ways. The FC who handles this cleanly earns trust that compounds: the client refers spouse, sibling, colleague.
 
 By the end of Part 2 you should be able to: deploy the 5-step restructure sequence, recognise when to surrender vs hold, document the trade-off in writing, and redeploy freed-up cashflow into PWV.
 
@@ -148,7 +148,7 @@ By the end of Part 2 you should be able to: deploy the 5-step restructure sequen
 
 Run in order. Skip any step and the recommendation lacks credibility.
 
-### Step 1 — Audit (pull the legacy ILP via SingPass)
+### Step 1: Audit (pull the legacy ILP via SingPass)
 
 Get from SingPass:
 - Total premiums paid (all years)
@@ -160,9 +160,9 @@ Get from SingPass:
 
 The script:
 
-> *"Your Pro Achiever ILP — let's audit it. You've paid in $X over Y years. Current fund value is $Z. That's a true yield of [%]. Show me what the original projection said versus reality."*
+> *"Your Pro Achiever ILP, let's audit it. You've paid in $X over Y years. Current fund value is $Z. That's a true yield of [%]. Show me what the original projection said versus reality."*
 
-### Step 2 — Quantify true yield
+### Step 2: Quantify true yield
 
 Total premiums paid → current value over years held = annualised IRR.
 
@@ -177,7 +177,7 @@ Real-meeting yield findings (from Video 19):
 
 These are real client cases. Use the same pattern.
 
-### Step 3 — Compare PWV alternative
+### Step 3: Compare PWV alternative
 
 Same capital deployed into PWV at:
 - 6% conservative dividend
@@ -198,7 +198,7 @@ Restructure scenario (surrender + redeploy into PWV):
   Projected at 6% dividend with capital floor
 ```
 
-### Step 4 — Document the trade-off
+### Step 4: Document the trade-off
 
 The discipline:
 
@@ -217,7 +217,7 @@ The script:
 
 > *"I'm not going to recommend surrender unless the math is clearly better after fees. And I'll document both scenarios in writing for your file."*
 
-### Step 5 — Redeploy + sequence
+### Step 5: Redeploy + sequence
 
 Surrender proceeds + freed-up monthly premiums become the funding source for the new PWV.
 
@@ -233,9 +233,9 @@ The reframe of "I can't afford new premium":
 
 ```
 Before restructure:
-  $4,800/year — Pro Achiever (yielding 1.4%)
-+ $2,400/year — NTUC whole life (yielding 1.07%)
-+ $1,800/year — GE Living Assurance (death benefit gone)
+  $4,800/year, Pro Achiever (yielding 1.4%)
++ $2,400/year, NTUC whole life (yielding 1.07%)
++ $1,800/year, GE Living Assurance (death benefit gone)
 = $9,000/year going into low-return legacy plans
 
 After restructure (surrender + redeploy):
@@ -252,15 +252,15 @@ This is the funding mechanism that makes PWV "self-funding."
 
 The compliance discipline. Don't restructure if:
 
-1. **Surrender charge + lost benefits > redeployment gain** — math says hold
-2. **Legacy policy has guaranteed bonuses approaching vesting** — wait for vesting first
-3. **Existing rider provides protection that PWV doesn't replace** — keep the rider, layer PWV on
-4. **Client is in a claim period** (CI claim pending, pre-existing condition disclosed) — fresh underwriting may decline
-5. **Surrender would lock in a loss in a market downturn** — wait for market recovery
+1. **Surrender charge + lost benefits > redeployment gain**: math says hold
+2. **Legacy policy has guaranteed bonuses approaching vesting**: wait for vesting first
+3. **Existing rider provides protection that PWV doesn't replace**: keep the rider, layer PWV on
+4. **Client is in a claim period** (CI claim pending, pre-existing condition disclosed): fresh underwriting may decline
+5. **Surrender would lock in a loss in a market downturn**: wait for market recovery
 
 Respect any case where the math says hold. The FC who acknowledges this earns more trust than the FC who always recommends surrender.
 
-## The full surrender charge schedule (PWV 3.0 — for comparison purposes)
+## The full surrender charge schedule (PWV 3.0, for comparison purposes)
 
 | Policy Year | Charge (illustrative) |
 |---|---|
@@ -271,31 +271,31 @@ Respect any case where the math says hold. The FC who acknowledges this earns mo
 
 [PS ver 1.0 (Oct 2026) Section 5.5. Verify the exact year-by-year tapering schedule in iPOS or the policy contract.]
 
-The legacy ILP's surrender schedule will differ — pull it from its policy contract. Compare both schedules side-by-side before recommending surrender.
+The legacy ILP's surrender schedule will differ. Pull it from its policy contract. Compare both schedules side-by-side before recommending surrender.
 
 ## Cross-sell discipline rules
 
 1. **Always pull SingPass IN the meeting** (Phase 3 of Day 2). Don't accept "I'll send later."
 2. **Document surrender-vs-hold in writing** before recommending surrender.
-3. **Respect the math** — sometimes hold is the right answer.
-4. **Frame as "redeployment" not "cancellation"** — the client's mental frame matters.
-5. **Use freed cashflow as the funding mechanism** — Day 1 Part 2 Panel 7 carries through.
+3. **Respect the math**: sometimes hold is the right answer.
+4. **Frame as "redeployment" not "cancellation"**: the client's mental frame matters.
+5. **Use freed cashflow as the funding mechanism**: Day 1 Part 2 Panel 7 carries through.
 
 ---
 
 ## Quiz
 1. **According to Day 4, what is the right frame for objections raised in Meeting 2?**
 - A) The client is rejecting the recommendation; close the case
-- B) Every objection is a buying signal — the client is processing the actual decision, not deflecting ✓
+- B) Every objection is a buying signal: the client is processing the actual decision, not deflecting ✓
 - C) Objections mean you ran the discovery poorly
 - D) Objections are personality issues to ignore
 
-**Why:** Day 4 frames objections as buying signals — if the client didn't care, they'd just say no; the discipline is to slow down, narrow, and answer with a number.
+**Why:** Day 4 frames objections as buying signals: if the client didn't care, they'd just say no; the discipline is to slow down, narrow, and answer with a number.
 
 2. **When a prospect says "I need to think about it," what is Day 4's narrowing technique?**
 - A) Push back with urgency to close immediately
 - B) Agree and rebook the meeting in 2 weeks
-- C) Ask which specific aspect — the amount, the timing, or the product itself ✓
+- C) Ask which specific aspect: the amount, the timing, or the product itself ✓
 - D) Send a follow-up email and wait
 
 **Why:** Day 4 supplies the verbatim narrowing question with three options (amount/timing/product) to surface the actual concern from a vague stall.
@@ -333,32 +333,32 @@ The legacy ILP's surrender schedule will differ — pull it from its policy cont
 **Why:** Day 4's Step 2 (Quantify) lists these real-meeting yield findings: Pro Achiever ~1.4% IRR ($67K paid → $74K over 7 years), NTUC 1.07%, GE Living Assurance $48K cash vs $50K death after 29 years.
 
 7. **According to Day 4, what is the verbatim discipline script for the surrender-vs-hold trade-off?**
-- A) "Always surrender — it's the only way to grow your wealth"
+- A) "Always surrender, it's the only way to grow your wealth"
 - B) "I'm not going to recommend surrender unless the math is clearly better after fees. And I'll document both scenarios in writing for your file" ✓
 - C) "Trust me, I've done this 100 times"
 - D) "We need to decide today or you lose the bonus"
 
-**Why:** Day 4 specifies this exact line in Step 4 (Document the trade-off) — never recommend surrender without a paper trail.
+**Why:** Day 4 specifies this exact line in Step 4 (Document the trade-off): never recommend surrender without a paper trail.
 
 8. **Which of the following is listed in Day 4 as a reason NOT to restructure?**
 - A) The client mentions liking dividends
-- B) Surrender charge plus lost benefits exceed the redeployment gain — math says hold ✓
+- B) Surrender charge plus lost benefits exceed the redeployment gain: math says hold ✓
 - C) The legacy ILP is more than 5 years old
 - D) The legacy ILP pays less than 6%
 
 **Why:** Day 4's "When NOT to restructure" list begins with: surrender charge + lost benefits > redeployment gain → math says hold. Other reasons include guaranteed bonuses approaching vesting and irreplaceable rider protection.
 
 9. **When a prospect says "The market is too volatile right now," what is Day 4's reframe?**
-- A) "Wait until things calm down — let's reconnect in 6 months"
-- B) "Volatility is exactly why dollar-cost averaging over 5 years works — buying at different price points across the cycle, plus the death benefit floor caps catastrophic risk" ✓
+- A) "Wait until things calm down, let's reconnect in 6 months"
+- B) "Volatility is exactly why dollar-cost averaging over 5 years works: buying at different price points across the cycle, plus the death benefit floor caps catastrophic risk" ✓
 - C) "Volatility doesn't matter because dividends are guaranteed"
 - D) "You should switch to fixed deposits instead"
 
-**Why:** Day 4 reframes volatility as the REASON for DCA, not the reason against — 5 years of premium contributions at quarterly bid pricing plus death benefit floor (PS p.1 Section 3.1, PS p.3 Section 4.1).
+**Why:** Day 4 reframes volatility as the REASON for DCA, not the reason against: 5 years of premium contributions at quarterly bid pricing plus death benefit floor (PS p.1 Section 3.1, PS p.3 Section 4.1).
 
 10. **A 54-year-old prospect has three legacy policies pulled from SingPass: $4,800/year Pro Achiever (1.4% IRR), $2,400/year NTUC whole life (1.07%), and $1,800/year GE Living Assurance (death benefit gone). She says "I can't afford new premium for PWV." Per Day 4's cash flow transformation, what is the correct move?**
 - A) Lower the PWV premium to fit her current cashflow
-- B) Restructure the three legacy policies to free up ~$9,000/year of cashflow plus surrender proceeds, redeploy into PWV — funded with no new money out of pocket ✓
+- B) Restructure the three legacy policies to free up ~$9,000/year of cashflow plus surrender proceeds, redeploy into PWV, funded with no new money out of pocket ✓
 - C) Drop the PWV recommendation and pitch a smaller plan
 - D) Wait until she has a salary increase
 

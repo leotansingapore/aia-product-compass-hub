@@ -1,23 +1,23 @@
 ---
 week: 4
 day: 16
-title: "Ultimate Critical Cover — UCC Foundations — Pure-CI Distinction + Multi-Claim Staircase"
+title: "Ultimate Critical Cover: UCC Foundations: Pure-CI Distinction + Multi-Claim Staircase"
 primary_source: ultimate-critical-cover-product-summary
 primary_slides: "n/a"
 duration_minutes: 55
 tags: [product-mastery-track, week-4, ultimate-critical-cover]
 ---
-# Day 1 — UCC Foundations: Pure-CI Distinction + Multi-Claim Staircase
+# Day 1: UCC Foundations: Pure-CI Distinction + Multi-Claim Staircase
 
 > **Today's frame:** UCC is the layered CI plan that fills the gap GPP and whole-life plans leave open. Master the pure-CI definition and the staircase visual; the rest of the curriculum builds from there.
 
-Part 1 covers what UCC is and who it's for. Part 2 covers the signature pitch concept — the multi-claim staircase.
+Part 1 covers what UCC is and who it's for. Part 2 covers the signature pitch concept: the multi-claim staircase.
 
 ---
 
-# Part 1 — UCC in 5 Minutes: What It Is, Who It's For, Why It Exists
+# Part 1: UCC in 5 Minutes: What It Is, Who It's For, Why It Exists
 
-UCC is a regular-premium, non-participating CI plan covering 73 critical illnesses across 150 condition-stage entries. Three plan terms (To 65 / 75 / 85), no cash value, but unlimited claims for major-stage CI with a 12-month reset between claims — the Ultimate Reset Benefit.
+UCC is a regular-premium, non-participating CI plan covering 73 critical illnesses across 150 condition-stage entries. Three plan terms (To 65 / 75 / 85), no cash value, but unlimited claims for major-stage CI with a 12-month reset between claims, the Ultimate Reset Benefit.
 
 By the end of Part 1 you should be able to state the three plan terms, name the 42/35/73 condition counts, explain how UCC differs from single-claim CI bundled into GPP/PLP, and recognise the 4 trigger conditions that point to UCC.
 
@@ -28,9 +28,9 @@ By the end of Part 1 you should be able to state the three plan terms, name the 
 A SGD-denominated, **non-participating regular-premium critical illness plan** issued by AIA. Three plan terms: **To Age 65, To Age 75, To Age 85** [Product Summary p.1].
 
 Distinguishing features:
-- **No cash value** — pure CI, no surrender benefit, no maturity benefit
+- **No cash value**: pure CI, no surrender benefit, no maturity benefit
 - **73 underlying critical illnesses** mapped across 150 condition-stage entries: 42 Early Stage, 35 Intermediate Stage, 73 Major Stage [Brochure p.13]
-- **Unlimited claims for major-stage CI**, with the Current Insured Amount resetting to 100% twelve months after the latest admitted claim — the **Ultimate Reset Benefit** [Product Summary p.7]
+- **Unlimited claims for major-stage CI**, with the Current Insured Amount resetting to 100% twelve months after the latest admitted claim, the **Ultimate Reset Benefit** [Product Summary p.7]
 
 The line that opens every UCC conversation:
 
@@ -48,10 +48,10 @@ This is the gap UCC closes:
 
 | Single-claim CI (GPP, PLP, SFT, bundled whole-life) | UCC |
 |---|---|
-| One CI claim — coverage exhausted | Unlimited major-stage claims |
+| One CI claim, coverage exhausted | Unlimited major-stage claims |
 | Claim CI → death cover reduced (accelerated) | CI claim does NOT affect death cover (separate product) |
 | Claim CI → surrender value gone | No cash value to lose |
-| Same illness recurrence — not covered | Enhancer rider covers 5 named relapse conditions |
+| Same illness recurrence: not covered | Enhancer rider covers 5 named relapse conditions |
 
 The script:
 
@@ -59,11 +59,11 @@ The script:
 
 Then the bridge:
 
-> *"That's why UCC exists — it decouples CI from death and savings, and it lets you claim again."*
+> *"That's why UCC exists. It decouples CI from death and savings, and it lets you claim again."*
 
 ## The 4 trigger conditions for UCC
 
-Use these as your internal qualification — if at least one is true, UCC is on the table:
+Use these as your internal qualification. If at least one is true, UCC is on the table:
 
 | Trigger | Why it points to UCC |
 |---|---|
@@ -79,7 +79,7 @@ Every UCC sale starts with at least one of these gaps. If none apply, UCC may no
 | # | Number | What it means |
 |---|---|---|
 | 1 | **150 / 42 / 35 / 73** | Total condition-stage entries / Early / Intermediate / Major Stage (73 underlying CIs) [Brochure p.13] |
-| 2 | **12 months** | Ultimate Reset Benefit — restores Insured Amount to 100% after latest admitted claim [PS p.7] |
+| 2 | **12 months** | Ultimate Reset Benefit: restores Insured Amount to 100% after latest admitted claim [PS p.7] |
 | 3 | **S$350,000** | Per-life cap on combined Early + Intermediate stage payouts for the same CI [Brochure p.14] |
 | 4 | **500%** | Combined cap on total Early + Intermediate stage payouts (across all stages) [PS p.4] |
 | 5 | **S$3,000,000** | CI per-life limit, aggregated across all AIA CI policies on the same insured [PS p.11] |
@@ -91,17 +91,17 @@ Every UCC sale starts with at least one of these gaps. If none apply, UCC may no
 | 25-year-old male non-smoker, S$100,000 cover, To Age 75 | ~S$87/month |
 | 20-year-old non-smoker, S$100,000 cover, To Age 65 | ~S$44/month base [Video 2] |
 
-Always pull live IPOS quote — these are illustrative only.
+Always pull live IPOS quote. These are illustrative only.
 
 ## Intro shape
 
-Open with a question, not a feature list. Most CI prospects are worried about one of two scenarios — being stuck on a single big claim, or losing other cover because a CI claim ate it up.
+Open with a question, not a feature list. Most CI prospects are worried about one of two scenarios: being stuck on a single big claim, or losing other cover because a CI claim ate it up.
 
-> *"Quick one — your concern with CI cover, is it more about not having enough on one big claim, or more about your other cover surviving if you have to claim?"*
+> *"Quick one. Your concern with CI cover, is it more about not having enough on one big claim, or more about your other cover surviving if you have to claim?"*
 
 Then the contrast that puts UCC in context:
 
-> *"Most CI plans pay once and stop. UCC is multi-claim — after a major-stage claim, the full cover resets 12 months later. And it's standalone, so a CI claim doesn't touch your other policies."*
+> *"Most CI plans pay once and stop. UCC is multi-claim. After a major-stage claim, the full cover resets 12 months later. And it's standalone, so a CI claim doesn't touch your other policies."*
 
 Permission to walk them through:
 
@@ -109,13 +109,13 @@ Permission to walk them through:
 
 ### Talk-track when they ask "so how does it actually work?"
 
-> *"Three pieces. One — pure CI, no cash value or death cover bundled in. Two — multi-claim: after a major-stage claim, full cover resets to 100% twelve months later. Three — 150 conditions across three stages, including early-stage where most modern diagnoses land. Term options are To 65, To 75, or To 85."*
+> *"Three pieces. One, pure CI, no cash value or death cover bundled in. Two, multi-claim: after a major-stage claim, full cover resets to 100% twelve months later. Three, 150 conditions across three stages, including early-stage where most modern diagnoses land. Term options are To 65, To 75, or To 85."*
 
 ---
 
-# Part 2 — The Signature Pitch Concept: The Multi-Claim Staircase
+# Part 2: The Signature Pitch Concept: The Multi-Claim Staircase
 
-The staircase is the visual that does the heavy lifting for UCC. The heart-condition progression — claim → 12-month wait → reset → claim again — is the whole conviction in one diagram. Walking the prospect up the staircase also surfaces where single-claim competitors fall short (Prudential's 24-month wait for a same-category claim, Great Eastern's three-claim cap).
+The staircase is the visual that does the heavy lifting for UCC. The heart-condition progression (claim → 12-month wait → reset → claim again) is the whole conviction in one diagram. Walking the prospect up the staircase also surfaces where single-claim competitors fall short (Prudential's 24-month wait for a same-category claim, Great Eastern's three-claim cap).
 
 By the end of Part 2 you should be able to draw the staircase from memory, run the heart-condition progression script, recall the per-episode caps without notes, and use the staircase to handle single-claim competitor comparisons.
 
@@ -146,13 +146,13 @@ After each step, ask:
 
 > *"Can you still claim again? Yes."*
 
-The repetition lands the multi-claim mechanic. The brochure illustrates this with **Robert at age 43** — 4 separate claims totalling S$500,000 across 8 years from a single S$100,000 base [Brochure p.10]. Use this when the prospect wants a worked example before they trust the mechanic.
+The repetition lands the multi-claim mechanic. The brochure illustrates this with **Robert at age 43**: 4 separate claims totalling S$500,000 across 8 years from a single S$100,000 base [Brochure p.10]. Use this when the prospect wants a worked example before they trust the mechanic.
 
 ## The verbatim Phase-2 script
 
 > *"The moment you claim, let's just say for coronary artery disease, you can claim that first amount, $100,000, $200,000, and after you claim once, the great thing about this plan is that it will help you to claim again a second time, you can claim a second time for coronary artery bypass, as long as you wait for one more year."* [Video 5]
 
-> *"Even after multiple times of claims, can you still claim again? The answer is yes — you can claim again."* [Video 5]
+> *"Even after multiple times of claims, can you still claim again? The answer is yes, you can claim again."* [Video 5]
 
 > *"All you need is just one picture. That's all you need."* [Video 5]
 
@@ -172,16 +172,16 @@ The brochure framing:
 
 ## Differentiation while walking the staircase
 
-When a prospect mentions another insurer, cushion before you compare. Something like *"that's totally fair — most of the multi-pay plans on the market do look similar at first glance"* — and then walk them through the mechanics. UCC covers **73 underlying critical illnesses across 150 condition-stage entries**.
+When a prospect mentions another insurer, cushion before you compare. Something like *"that's totally fair, most of the multi-pay plans on the market do look similar at first glance"*, and then walk them through the mechanics. UCC covers **73 underlying critical illnesses across 150 condition-stage entries**.
 
 ### vs Prudential PRUActive Protect
 
-> *"For Prudential, you cannot claim because it's a related CI. Coronary artery disease versus bypass versus heart attack — as long as it's related to the same area, all the future claims related to heart conditions are not claimable anymore."* [Video 5]
+> *"For Prudential, you cannot claim because it's a related CI. Coronary artery disease versus bypass versus heart attack. As long as it's related to the same area, all the future claims related to heart conditions are not claimable anymore."* [Video 5]
 
 Note: on PRUActive Protect II, a further claim needs the optional Protect Plus rider (up to 500% in total), and a claim in the same category waits 24 months (12 months for a different category).
 
 - 64 critical illnesses covered at severe stage on PRUActive Protect II (vs UCC's 73)
-- Multi-claim is NOT built in — requires the optional "Protect Plus" rider (up to 500% in total)
+- Multi-claim is NOT built in: requires the optional "Protect Plus" rider (up to 500% in total)
 - Coverage term: 10 to 99 years (customisable)
 - Sum assured: $50K – $500K
 - UCC has no 24-month wait for a same-category claim, no 500% cap on major-stage claims, and multi-claim is built in (no extra rider)
@@ -195,7 +195,7 @@ Note: on PRUActive Protect II, a further claim needs the optional Protect Plus r
 - Multi-claim caps at 3 (with rider)
 - Coverage term: To age 65 or 85
 - Sum assured: $50K – $350K
-- Death benefit only $25K — minimal legacy value
+- Death benefit only $25K, minimal legacy value
 - UCC has no claim-count cap on major-stage claims, and a higher sum-assured ceiling
 - Source: https://www.greateasternlife.com
 
@@ -217,25 +217,25 @@ Note: on PRUActive Protect II, a further claim needs the optional Protect Plus r
 | GE GREAT Critical Cover: Complete | 53 | Up to 3 (rider) | To age 65 or 85 |
 | Singlife Multipay CI II | 60 (severe stage) | Multiple | 10 years up to age 99 |
 
-Pricing comparisons go stale fast — always pull the live iPOS quote before quoting a premium.
+Pricing comparisons go stale fast. Always pull the live iPOS quote before quoting a premium.
 
-## Same-illness recurrence — why the Enhancer matters
+## Same-illness recurrence: why the Enhancer matters
 
-The base UCC is unlimited across **different** CIs but pays only **once per illness**. Same-illness recurrence — for example a cancer relapse — needs the **UCC Enhancer rider** (covered in detail Day 3 Part 1).
+The base UCC is unlimited across **different** CIs but pays only **once per illness**. Same-illness recurrence, for example a cancer relapse, needs the **UCC Enhancer rider** (covered in detail Day 3 Part 1).
 
 The verbatim:
 
 > *"UCC's unlimited payout does not mean unlimited claims for the same illness. The reset is not recurring for the same condition."* [Video 2]
 
-> *"The most common CIs — cancer, heart attack — often recur. But the base plan only covers once. That's why the Enhancer matters."* [Video 2]
+> *"The most common CIs (cancer, heart attack) often recur. But the base plan only covers once. That's why the Enhancer matters."* [Video 2]
 
 The Enhancer adds 5 named relapse conditions at 50% of cover per episode (capped at 100% total) plus a one-time Catastrophic 100% top-up that doesn't reduce base cover.
 
 ## When NOT to pull out the staircase
 
-- **Prospect already understands multi-claim mechanics** — skip to numbers
-- **Time-boxed appointment <15 min** — staircase needs 3 minutes; truncate to verbal version
-- **Prospect's primary need is death cover, not CI** — wrong product, pivot to GPP or term
+- **Prospect already understands multi-claim mechanics**: skip to numbers
+- **Time-boxed appointment <15 min**: staircase needs 3 minutes; truncate to verbal version
+- **Prospect's primary need is death cover, not CI**: wrong product, pivot to GPP or term
 
 ---
 
@@ -266,7 +266,7 @@ The Enhancer adds 5 named relapse conditions at 50% of cover per episode (capped
 
 4. **What does it mean that UCC is "pure CI"?**
 - A) It only pays out if the diagnosis is in its earliest stage
-- B) It has no cash value, no surrender benefit, and no maturity benefit — covering only critical illness ✓
+- B) It has no cash value, no surrender benefit, and no maturity benefit, covering only critical illness ✓
 - C) It only covers cancer-related conditions
 - D) It is sold without any optional riders
 
@@ -296,10 +296,10 @@ The Enhancer adds 5 named relapse conditions at 50% of cover per episode (capped
 
 **Why:** The survival period is 7 days from the date of diagnosis or surgical procedure for any claim to be payable [PS p.3].
 
-8. **A prospect says: "I already have CI in my whole-life plan — why do I need UCC?" Which is the strongest immediate response from the script?**
+8. **A prospect says: "I already have CI in my whole-life plan. Why do I need UCC?" Which is the strongest immediate response from the script?**
 - A) "Whole-life plans are obsolete; you should cancel and replace."
 - B) "Once you claim once, can you claim again? No. If you claim once, can you still claim for death? No. UCC decouples CI from death and savings." ✓
-- C) "Whole-life premiums are too expensive — UCC saves money."
+- C) "Whole-life premiums are too expensive. UCC saves money."
 - D) "Whole-life plans don't cover cancer."
 
 **Why:** The verbatim discovery script surfaces the bundled-collapse problem by walking the prospect through each "no" answer, then bridges to UCC's decoupled design [Video 4].

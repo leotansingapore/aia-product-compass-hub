@@ -1,23 +1,23 @@
 ---
 week: 5
 day: 25
-title: "HealthShield Gold Max — Compliance + Close — Disclosures, Two-Option Close, Paperwork, Delivery"
+title: "HealthShield Gold Max: Compliance + Close: Disclosures, Two-Option Close, Paperwork, Delivery"
 primary_source: healthshield-gold-max-product-summary
 primary_slides: "n/a"
 duration_minutes: 50
 tags: [product-mastery-track, week-5, healthshield-gold-max]
 ---
-# Day 5 — Compliance + Close: Disclosures, Two-Option Close, Paperwork, Delivery
+# Day 5: Compliance + Close: Disclosures, Two-Option Close, Paperwork, Delivery
 
-> **Today's frame:** Compliance moves aren't optional and they aren't boring. The four MAS-required disclosures, said out loud and acknowledged, are what stand between a clean sale and a chargeback during free-look. The two-option close — "private or public?" with the rider assumed in — is the natural end of a meeting run correctly from the four-pillar question onward.
+> **Today's frame:** Compliance moves aren't optional and they aren't boring. The four MAS-required disclosures, said out loud and acknowledged, are what stand between a clean sale and a chargeback during free-look. The two-option close ("private or public?" with the rider assumed in) is the natural end of a meeting run correctly from the four-pillar question onward.
 
 Part 1 covers the four mandatory disclosures plus RNF-relevant phrasing. Part 2 covers the two-option close, iPOS workflow, breakfast-comparison framing, and post-close service rhythm.
 
 ---
 
-# Part 1 — Compliance + Risk Disclosures
+# Part 1: Compliance + Risk Disclosures
 
-Four items — premiums-not-guaranteed, one-IP-per-MediSave, the MAS switching disclosure, value-added-services-not-contractual — are real and need to be in the prospect's awareness. But surface each as an objection reframe when it comes up naturally; don't recite them back-to-back as a defensive block right before iPOS authentication.
+Four items (premiums-not-guaranteed, one-IP-per-MediSave, the MAS switching disclosure, value-added-services-not-contractual) are real and need to be in the prospect's awareness. But surface each as an objection reframe when it comes up naturally; don't recite them back-to-back as a defensive block right before iPOS authentication.
 
 By the end of Part 1 you should be able to reframe each of the four items as objection-handling, and use the MAS switching disclosure verbatim where required.
 
@@ -25,7 +25,7 @@ By the end of Part 1 you should be able to reframe each of the four items as obj
 
 ## The four mandatory disclosures
 
-### Disclosure 1 — Premiums are not guaranteed
+### Disclosure 1: Premiums are not guaranteed
 
 > *"Premiums are not guaranteed. AIA reserves the right to review and increase premiums on renewal, and premiums also rise with age."*
 
@@ -33,39 +33,39 @@ The brochure citation: [Brochure p.20]
 
 The full script:
 
-> *"Just to flag clearly — your premium today is not locked in for life the way a whole-life premium is. AIA can re-price the portfolio. Premiums also climb with age automatically. The good news: premiums don't go up because YOU claimed individually — that's the no-claim-loading guarantee. But across the whole HSGM portfolio, AIA can re-price."*
+> *"Just to flag clearly, your premium today is not locked in for life the way a whole-life premium is. AIA can re-price the portfolio. Premiums also climb with age automatically. The good news: premiums don't go up because YOU claimed individually. That's the no-claim-loading guarantee. But across the whole HSGM portfolio, AIA can re-price."*
 
-### Disclosure 2 — One MediSave-approved IP per Insured
+### Disclosure 2: One MediSave-approved IP per Insured
 
 > *"You can use your CPF MediSave account to purchase only one MediSave-approved medical insurance scheme per Insured at any one time."* [Brochure p.22]
 
-This is critical because: if the prospect has an existing IP elsewhere, buying HSGM via MediSave **automatically terminates the old IP on the back-end.** They don't choose which to keep — the system enforces the rule.
+This is critical because: if the prospect has an existing IP elsewhere, buying HSGM via MediSave **automatically terminates the old IP on the back-end.** They don't choose which to keep. The system enforces the rule.
 
 The script:
 
-> *"Important — only one MediSave-approved IP per person at a time. If we move forward with HSGM, the IP system back-end will auto-terminate any existing IP you have. Want to confirm you've checked the CPF Healthcare Dashboard already?"*
+> *"Important: only one MediSave-approved IP per person at a time. If we move forward with HSGM, the IP system back-end will auto-terminate any existing IP you have. Want to confirm you've checked the CPF Healthcare Dashboard already?"*
 
-### Disclosure 3 — MAS switching disclosure (verbatim)
+### Disclosure 3: MAS switching disclosure (verbatim)
 
-> *"You are discouraged from switching from an existing accident and/or health insurance policy to a new one without considering whether the switch is detrimental, as there may be potential disadvantages with switching. A penalty may be imposed for early policy termination and the new policy may cost more or have fewer benefits at the same cost."* [Brochure p.22 — verbatim]
+> *"You are discouraged from switching from an existing accident and/or health insurance policy to a new one without considering whether the switch is detrimental, as there may be potential disadvantages with switching. A penalty may be imposed for early policy termination and the new policy may cost more or have fewer benefits at the same cost."* [Brochure p.22, verbatim]
 
 This is **MAS-required language.** Don't paraphrase it. Read it or recite it word-for-word.
 
 The lead-in:
 
-> *"I want to flag this clearly — MAS requires me to say this. You're discouraged from switching from an existing health insurance policy to a new one without considering whether the switch is detrimental. There may be potential disadvantages — early termination penalty, the new policy may cost more or have fewer benefits at the same cost. Let's go through the comparison together before you decide."*
+> *"I want to flag this clearly: MAS requires me to say this. You're discouraged from switching from an existing health insurance policy to a new one without considering whether the switch is detrimental. There may be potential disadvantages: early termination penalty, the new policy may cost more or have fewer benefits at the same cost. Let's go through the comparison together before you decide."*
 
-### Disclosure 4 — Value-added services are not contractual
+### Disclosure 4: Value-added services are not contractual
 
-> *"These services — Teladoc, AIA Vitality, WhiteCoat consultations, AIA Quality Healthcare Partners — are great current value-adds, but they are not contractual benefits. AIA can change or withdraw them. What is contractual is on the policy schedule and the policy contract."* [Brochure p.21]
+> *"These services (Teladoc, AIA Vitality, WhiteCoat consultations, AIA Quality Healthcare Partners) are great current value-adds, but they are not contractual benefits. AIA can change or withdraw them. What is contractual is on the policy schedule and the policy contract."* [Brochure p.21]
 
 This protects the FC against future "but you said Teladoc was free!" complaints.
 
 ## Who HSGM is NOT for
 
-Be straight about who the plan doesn't suit — cushion first, then the honest disqualifier:
+Be straight about who the plan doesn't suit. Cushion first, then the honest disqualifier:
 
-> *"To be straight with you — HSGM isn't right for everyone. If you genuinely only ever see yourself using C-class public-hospital wards, MediShield Life is enough on its own. If you don't want to pay any premium for upgrade options, this isn't your plan. And if you've already got a pre-existing condition that's likely to be excluded, it's worth a conversation with an underwriter before we even apply. If any of those describe you, just say so — the right move is sometimes not to sell."*
+> *"To be straight with you, HSGM isn't right for everyone. If you genuinely only ever see yourself using C-class public-hospital wards, MediShield Life is enough on its own. If you don't want to pay any premium for upgrade options, this isn't your plan. And if you've already got a pre-existing condition that's likely to be excluded, it's worth a conversation with an underwriter before we even apply. If any of those describe you, just say so. The right move is sometimes not to sell."*
 
 If the prospect hesitates on any of these, slow down.
 
@@ -84,7 +84,7 @@ The waiting periods to disclose:
 
 The script:
 
-> *"Pre-existing exclusions apply. Anything diagnosed or treated before the policy start date isn't covered. That's why we buy HSGM when you're young and healthy — to lock in coverage before anything shows up on a medical report."*
+> *"Pre-existing exclusions apply. Anything diagnosed or treated before the policy start date isn't covered. That's why we buy HSGM when you're young and healthy, to lock in coverage before anything shows up on a medical report."*
 
 ## Other disclosures to know
 
@@ -99,18 +99,18 @@ The script:
 
 ## Reframe each of the four items as objection-handling
 
-The four items above are real and need to be in the prospect's awareness. But don't recite them back-to-back before iPOS authentication — that plants doubt at the wrong moment. Surface each as an objection reframe when it naturally comes up:
+The four items above are real and need to be in the prospect's awareness. But don't recite them back-to-back before iPOS authentication. That plants doubt at the wrong moment. Surface each as an objection reframe when it naturally comes up:
 
-- **"Premiums aren't guaranteed and climb with age"** → reframe: yes, premiums step up with age — that's structural for all IP plans across all insurers, not unique to AIA. The trade-off is full-life cover with lifetime guaranteed renewability. Worth far more long-term than a flat-premium term IP that runs out at 65.
-- **"Only one MediSave-approved IP per person"** → reframe: that's MediSave policy, not an AIA constraint. Take a moment to verify their existing IP — usually they're switching from a less comprehensive plan, in which case the auto-termination is the right move, not a loss.
+- **"Premiums aren't guaranteed and climb with age"** → reframe: yes, premiums step up with age. That's structural for all IP plans across all insurers, not unique to AIA. The trade-off is full-life cover with lifetime guaranteed renewability. Worth far more long-term than a flat-premium term IP that runs out at 65.
+- **"Only one MediSave-approved IP per person"** → reframe: that's MediSave policy, not an AIA constraint. Take a moment to verify their existing IP. Usually they're switching from a less comprehensive plan, in which case the auto-termination is the right move, not a loss.
 - **"MAS switching disclosure"** → MAS does require this language, so deliver the verbatim. Then immediately reframe: this is the standard MAS warning attached to ANY IP switch. The reason we're moving them is the specific cover gap we've already discussed.
 - **"Value-added services aren't contractual"** → reframe: Teladoc, Vitality, WhiteCoat are bonus features on top of the core contractual IP cover. The cover that pays your hospital bills is contractual. The value-adds are extras AIA layers in; if any one of them changes, the core IP cover is unaffected.
 
 ---
 
-# Part 2 — The Two-Option Close, Paperwork, Delivery, Post-Close Service Rhythm
+# Part 2: The Two-Option Close, Paperwork, Delivery, Post-Close Service Rhythm
 
-A clean close looks like one question — *"private or public?"* — followed by a smooth iPOS workflow while you reinforce value, walk through the four mandatory disclosures, and book the policy-anniversary review. The close isn't an event; it's the natural end of a meeting that was run correctly.
+A clean close looks like one question: *"private or public?"*, followed by a smooth iPOS workflow while you reinforce value, walk through the four mandatory disclosures, and book the policy-anniversary review. The close isn't an event; it's the natural end of a meeting that was run correctly.
 
 By the end of Part 2 you should be able to deliver the two-option close cleanly in under 5 minutes, set up iPOS in front of the prospect with rider + Cancer Care Pro defaulted in, run the breakfast-comparison reframe naturally, and book the post-close review rhythm.
 
@@ -120,7 +120,7 @@ By the end of Part 2 you should be able to deliver the two-option close cleanly 
 
 > *"There is really only one decision to make. Would you prefer to go private or public?"*
 
-Both answers move forward. The rider is **assumed in** — never offer with-rider/without-rider as the choice (that fragments the decision and signals doubt).
+Both answers move forward. The rider is **assumed in**: never offer with-rider/without-rider as the choice (that fragments the decision and signals doubt).
 
 If the prospect picks **private** → HSG Max A + AIA Max VitalHealth Pro A + Cancer Care Pro (default).
 
@@ -132,27 +132,27 @@ If the prospect picks **B Lite** → HSG Max B Lite + AIA Max VitalHealth Pro B 
 
 Use the time to reinforce value. The kopi-vs-cover frame:
 
-> *"While I set up the quote — quick summary. Up to S$2 million a year at an AIA Partner Facility, covered for life, 13 months either side of any hospitalisation, you can claim every year and the limit resets. Cheaper than a daily Singaporean breakfast."*
+> *"While I set up the quote, quick summary. Up to S$2 million a year at an AIA Partner Facility, covered for life, 13 months either side of any hospitalisation, you can claim every year and the limit resets. Cheaper than a daily Singaporean breakfast."*
 
-> *"Out of curiosity — what does a typical kopitiam breakfast set you back these days? S$5 or S$6? Times 30 days, that's S$150 to S$180 a month. Your hospital plan with rider lands around S$80 a month for private — roughly S$2 a day, less than a kopi and toast."*
+> *"Out of curiosity, what does a typical kopitiam breakfast set you back these days? S$5 or S$6? Times 30 days, that's S$150 to S$180 a month. Your hospital plan with rider lands around S$80 a month for private, roughly S$2 a day, less than a kopi and toast."*
 
 That reframe handles most price hesitations.
 
-## Cancer Care Pro — included by default
+## Cancer Care Pro: included by default
 
-Don't ask "do you want Cancer Care Pro?" — that fragments the decision. Default it in:
+Don't ask "do you want Cancer Care Pro?" That fragments the decision. Default it in:
 
-> *"I include Cancer Care Pro on Plan A by default — it lifts your outpatient cancer drug ceilings significantly. Let me know if you want to take it out, but it's what most clients keep on."*
+> *"I include Cancer Care Pro on Plan A by default. It lifts your outpatient cancer drug ceilings significantly. Let me know if you want to take it out, but it's what most clients keep on."*
 
 Most clients keep it. Opt-out frames convert better than opt-in for cover decisions like this.
 
-## Quote one number — cash all-in
+## Quote one number: cash all-in
 
 When the iPOS quote is ready:
 
-> *"I'll pull up the iPOS quote now. The cash portion all-in is S$[X] a month — that's the rider plus the small MediSave shortfall. The base plan and the MediShield Life portion come out of MediSave automatically."*
+> *"I'll pull up the iPOS quote now. The cash portion all-in is S$[X] a month. That's the rider plus the small MediSave shortfall. The base plan and the MediShield Life portion come out of MediSave automatically."*
 
-ONE number. Don't introduce a fork between with-rider/without-rider — the without-rider version is structurally weaker and offering it signals doubt.
+ONE number. Don't introduce a fork between with-rider/without-rider. The without-rider version is structurally weaker and offering it signals doubt.
 
 ## iPOS workflow path
 
@@ -180,7 +180,7 @@ If the meeting room allows:
 
 Physical demo > slides > verbal description.
 
-## Delivery — the documents and the rhythm
+## Delivery: the documents and the rhythm
 
 At end of meeting, hand over:
 
@@ -199,10 +199,10 @@ HSGM is a 30-year asset. Set up the rhythm at delivery:
 
 | Trigger | What to do |
 |---|---|
-| Day 7–14 (free-look window) | Check-in WhatsApp — "anything you want to ask before free-look closes?" |
+| Day 7–14 (free-look window) | Check-in WhatsApp: "anything you want to ask before free-look closes?" |
 | Day 30 | First GIRO debit confirmation |
 | Day 90 | Cross-sell ask (PA, CI, spouse) + referral ask |
-| Annual policy anniversary | Review meeting — Vitality status check, life event check |
+| Annual policy anniversary | Review meeting: Vitality status check, life event check |
 | Major life event (marriage, child, job change) | Re-engagement |
 
 Set the calendar entry **in front of the prospect.** They see you do it. Trust signal compounds.
@@ -212,7 +212,7 @@ Set the calendar entry **in front of the prospect.** They see you do it. Trust s
 A senior FC running this close discipline at full strength produces:
 
 - **3–5 HSGM cases per week** (closed)
-- **60%+ first-appointment close rate** (HSGM has the highest close rate in the AIA stack — the need is concrete)
+- **60%+ first-appointment close rate** (HSGM has the highest close rate in the AIA stack: the need is concrete)
 - **~90% rider attach rate** (almost everyone takes Pro A/B with rider)
 - **~80% Cancer Care Pro attach rate** on Plan A
 - **2+ adjacent sells per closed case within 90 days** (PA, CI, APA, spouse)
@@ -221,11 +221,11 @@ That's the target the entire 5-day track is calibrated to.
 
 ---
 
-# Case Study Vault — HSGM Field Receipts
+# Case Study Vault: HSGM Field Receipts
 
 Hospital plan case studies from real closes. Pattern: prospect has a B-Lite or C-only plan, no rider, no idea about the deductible ($2,500 in a B1 ward) or 10% co-insurance, and assumes "I'm covered." On inspection, the gap is significant.
 
-> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md) — hospital plan with/without rider (Tier 3), Plan A vs B vs C ward comparison, accident vs hospital scope Venn.
+> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md): hospital plan with/without rider (Tier 3), Plan A vs B vs C ward comparison, accident vs hospital scope Venn.
 
 ### Case Index
 
@@ -237,36 +237,36 @@ Hospital plan case studies from real closes. Pattern: prospect has a B-Lite or C
 
 ---
 
-## Case H1 — The HSG B-Lite + no rider upgrade
+## Case H1: The HSG B-Lite + no rider upgrade
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=hsgm-h1) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
-> - Prospect has **AIA HSG B-Lite, no rider** — basic hospital cover at lowest tier
+> - Prospect has **AIA HSG B-Lite, no rider**: basic hospital cover at lowest tier
 > - **Exposure on a typical $10K hospital bill:** $2,500 deductible (B1 ward) + 10% co-insurance ($750) = **$3,250 out of pocket**
-> - With rider: deductible still applies; co-insurance drops from 10% to 5% capped at $6,000/year (subject to preferred provider/pre-auth/A&E referral) — significantly lower exposure than without rider
+> - With rider: deductible still applies; co-insurance drops from 10% to 5% capped at $6,000/year (subject to preferred provider/pre-auth/A&E referral), significantly lower exposure than without rider
 > - **Attack: most prospects don't realise the deductible exists. Walk them through the actual claim math on a $10K and $30K bill.**
 
 ### The deductible / co-insurance math (the visceral attack)
 
-| Bill scenario | HSG B-Lite, no rider — out of pocket | HSG B + rider — out of pocket |
+| Bill scenario | HSG B-Lite, no rider: out of pocket | HSG B + rider: out of pocket |
 |---|---|---|
 | $5,000 bill | $2,500 deductible + 10% of remainder ($250) = **$2,750** | $2,500 deductible + 5% of remainder ($125) = **$2,625** (B1-class deductible) |
 | $10,000 bill | $2,500 deductible + 10% of remainder ($750) = **$3,250** | $2,500 deductible + 5% of remainder ($375) = **$2,875** |
 | $30,000 bill | $2,500 deductible + 10% of remainder ($2,750) = **$5,250** | $2,500 deductible + 5% of remainder ($1,375) = **$3,875** |
 | $100,000 bill | $2,500 deductible + 10% of remainder ($9,750) = **$12,250** | $2,500 deductible + 5% of remainder ($4,875, under the $6,000/yr cap) = **$7,375** (with preferred provider/pre-auth) |
 
-The rider is the **single biggest delta in the entire AIA hospital product line**. At ~$200-500/yr depending on ward tier, it significantly reduces the co-insurance exposure on any significant claim — converting an uncapped 10% to 5% capped at $6,000/year (with preferred provider/pre-auth/A&E referral).
+The rider is the **single biggest delta in the entire AIA hospital product line**. At ~$200-500/yr depending on ward tier, it significantly reduces the co-insurance exposure on any significant claim, converting an uncapped 10% to 5% capped at $6,000/year (with preferred provider/pre-auth/A&E referral).
 
 ### Rider urgency
 
-The AIA Max VitalHealth Pro rider's co-insurance cap is $6,000 per policy year (subject to preferred provider/pre-auth/A&E referral). Adding the rider now — while the prospect is healthy and underwriting is clean — locks in co-insurance protection before any conditions develop.
+The AIA Max VitalHealth Pro rider's co-insurance cap is $6,000 per policy year (subject to preferred provider/pre-auth/A&E referral). Adding the rider now, while the prospect is healthy and underwriting is clean, locks in co-insurance protection before any conditions develop.
 
 ### The structural attack script
 
-> *"Your HSG B-Lite covers the hospital bill — that's true. What it doesn't tell you on the surface is that there's a $2,500 deductible you pay upfront, plus 10% of everything above that. On a $10,000 bill, that's $3,250 out of your pocket. On a $30,000 bill, $5,250. The cover isn't 'fully paid' — there's a meaningful exposure window.*
+> *"Your HSG B-Lite covers the hospital bill, that's true. What it doesn't tell you on the surface is that there's a $2,500 deductible you pay upfront, plus 10% of everything above that. On a $10,000 bill, that's $3,250 out of your pocket. On a $30,000 bill, $5,250. The cover isn't 'fully paid'. There's a meaningful exposure window.*
 >
-> *Adding the rider: the deductible still applies (e.g. $2,500 for B1-class), but co-insurance drops from 10% to 5% capped at $6,000/year — with preferred provider or pre-authorisation. So on a $30K bill with pre-auth: $2,500 deductible + $1,375 co-insurance = $3,875 out of pocket, vs $5,250 without a rider. The rider is the single biggest cover delta in the entire AIA hospital product line.*
+> *Adding the rider: the deductible still applies (e.g. $2,500 for B1-class), but co-insurance drops from 10% to 5% capped at $6,000/year, with preferred provider or pre-authorisation. So on a $30K bill with pre-auth: $2,500 deductible + $1,375 co-insurance = $3,875 out of pocket, vs $5,250 without a rider. The rider is the single biggest cover delta in the entire AIA hospital product line.*
 >
 > *Cost: roughly $200-500/year depending on ward tier. For a fraction of one expected hospital claim, you convert an uncapped 10% co-insurance exposure into a capped 5%. Worth doing now, not later."*
 
@@ -276,13 +276,13 @@ While the prospect is in restructure mode, the second move: upgrade from B-Lite 
 
 - **B-Lite** → can stay in B1 ward or lower
 - **B** → can stay in A ward or lower
-- **A** → can stay in a private hospital standard ward or lower — full flexibility
+- **A** → can stay in a private hospital standard ward or lower, full flexibility
 
-Typical upgrade cost: $50-100/mo for the ward tier upgrade. Combined with the rider, the prospect goes from "$2,500 deductible exposed + uncapped 10% co-insurance + restricted to B1 ward or lower" to "deductible applies + 5% co-ins capped at $6,000/yr + can choose any ward" — the actual structural answer for someone planning to retire with proper coverage.
+Typical upgrade cost: $50-100/mo for the ward tier upgrade. Combined with the rider, the prospect goes from "$2,500 deductible exposed + uncapped 10% co-insurance + restricted to B1 ward or lower" to "deductible applies + 5% co-ins capped at $6,000/yr + can choose any ward", the actual structural answer for someone planning to retire with proper coverage.
 
 ---
 
-## Case H2 — The GE P-Optimum private hospital cross-shop
+## Case H2: The GE P-Optimum private hospital cross-shop
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=hsgm-h2) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -291,7 +291,7 @@ Typical upgrade cost: $50-100/mo for the ward tier upgrade. Combined with the ri
 > - GE's headline price is cheaper, **but the cover scope is significantly narrower** with hard limitations
 > - AIA equivalent (Vitalcare A Saver): roughly **$800-1,100** for full private coverage
 > - Note: VitalCare is no longer sold. Today's private rider is AIA Max VitalHealth Pro A (5% co-payment capped at $6,000 a year, deductible not covered); quote its premium in iPOS, the figures here are from the original case
-> - **GE recently suspended pre-authorisation** — meaning prospects can't get treatment pre-approved, causing claim delays and out-of-pocket exposure
+> - **GE recently suspended pre-authorisation**, meaning prospects can't get treatment pre-approved, causing claim delays and out-of-pocket exposure
 > - **Attack: cheaper headline price ≠ better coverage. Decompose the limitations.**
 
 ### The structural comparison
@@ -308,30 +308,30 @@ Typical upgrade cost: $50-100/mo for the ward tier upgrade. Combined with the ri
 
 ### The closer line
 
-> *"GE P-Optimum is cheaper on the brochure — about $300 a year vs $800-1,100 for AIA's equivalent. But pull up the actual policy summary and you'll see GE has multiple sub-limits per claim category, and they recently suspended pre-authorisation — meaning you can't get treatment pre-approved before going in. That's a real exposure for anyone with elective procedures.*
+> *"GE P-Optimum is cheaper on the brochure, about $300 a year vs $800-1,100 for AIA's equivalent. But pull up the actual policy summary and you'll see GE has multiple sub-limits per claim category, and they recently suspended pre-authorisation, meaning you can't get treatment pre-approved before going in. That's a real exposure for anyone with elective procedures.*
 >
 > *AIA's HSGM with the Vitalcare A rider gives you up to $1M of private hospital coverage per year ($2M at an AIA Partner Facility), active pre-authorisation, 13 months of cover before and after each event with an AIA Preferred Provider, and access to the full premier private panel. Plus, the plan was rated #1 by over 200 Singapore doctors in the latest poll.*
 >
-> *The price difference is $500-700/year. For a mother who'll likely use the plan within the next 10-15 years, that's structurally well worth the upgrade — and arguing the lower-cost plan would only save money if you never claim, which is the opposite of why you bought the plan."*
+> *The price difference is $500-700/year. For a mother who'll likely use the plan within the next 10-15 years, that's structurally well worth the upgrade, and arguing the lower-cost plan would only save money if you never claim, which is the opposite of why you bought the plan."*
 
 ---
 
-## Case H3 — The parents' plan upgrade for multi-generational coverage
+## Case H3: The parents' plan upgrade for multi-generational coverage
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=hsgm-h3) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
-> - Prospect (working adult) wants to upgrade parents' hospital coverage — currently on **MediShield Life only** or basic Plan C
-> - Mother on **GE DPS** (Dependent Protection Scheme, basic group cover) — token coverage at most
-> - Recommended: **B + rider for both parents** at $1.3K/yr per parent — covers what MediShield doesn't
+> - Prospect (working adult) wants to upgrade parents' hospital coverage, currently on **MediShield Life only** or basic Plan C
+> - Mother on **GE DPS** (Dependent Protection Scheme, basic group cover), token coverage at most
+> - Recommended: **B + rider for both parents** at $1.3K/yr per parent, covers what MediShield doesn't
 > - **Attack: most older parents are on a C-tier or no-rider plan because no one upgraded them. Adult children paying for parents' coverage is a high-LTV moment.**
 
 ### The structural gap for elderly parents
 
 Older parents typically have:
 - **MediShield Life** (universal, but limited claim caps and only covers C / B2 wards in restructured hospitals)
-- **No private rider** — exposed to large out-of-pocket on significant claims
-- **No accident plan** — exposed to fall-related injuries, fractures, etc.
+- **No private rider**: exposed to large out-of-pocket on significant claims
+- **No accident plan**: exposed to fall-related injuries, fractures, etc.
 
 A common elderly-parent claim scenario:
 - Mother falls, breaks hip, requires surgery + 2 weeks of inpatient rehab
@@ -352,11 +352,11 @@ For a working adult earning $80K+/yr, this is a small fraction of income that tr
 
 ### The structural attack script
 
-> *"Your parents are on MediShield Life with a basic GE DPS plan. That gives them C-tier ward access and minimal claim caps. The structural problem: most elderly hospital claims are bigger than MediShield's caps. A hip fracture, a stroke, a cancer diagnosis — these run $30K-$80K in private hospital, and MediShield covers maybe 30-50% of that. The rest is out of pocket — yours or theirs.*
+> *"Your parents are on MediShield Life with a basic GE DPS plan. That gives them C-tier ward access and minimal claim caps. The structural problem: most elderly hospital claims are bigger than MediShield's caps. A hip fracture, a stroke, a cancer diagnosis: these run $30K-$80K in private hospital, and MediShield covers maybe 30-50% of that. The rest is out of pocket, yours or theirs.*
 >
-> *Upgrade plan: B + rider for both parents at ~$1,300/yr each. The rider reduces co-insurance from 10% to 5% capped at $6,000/year (subject to preferred provider/pre-auth/A&E referral) — the deductible still applies, but the co-insurance exposure is capped. Plus an accident plan at ~$200-400/yr each for fall-related coverage that the hospital plan doesn't fully address.*
+> *Upgrade plan: B + rider for both parents at ~$1,300/yr each. The rider reduces co-insurance from 10% to 5% capped at $6,000/year (subject to preferred provider/pre-auth/A&E referral). The deductible still applies, but the co-insurance exposure is capped. Plus an accident plan at ~$200-400/yr each for fall-related coverage that the hospital plan doesn't fully address.*
 >
-> *Total: about $3,000-3,400/yr for both parents. Versus the alternative — a single uncovered medical event in your parents' 70s costing $30K-50K out of pocket. The math is structurally one-sided."*
+> *Total: about $3,000-3,400/yr for both parents. Versus the alternative: a single uncovered medical event in your parents' 70s costing $30K-50K out of pocket. The math is structurally one-sided."*
 
 ---
 
@@ -371,11 +371,11 @@ For a working adult earning $80K+/yr, this is a small fraction of income that tr
 
 2. **The MAS switching disclosure must be:**
 - A) Paraphrased to fit the prospect's language preference
-- B) Read or recited verbatim — word-for-word as on Brochure p.22 ✓
+- B) Read or recited verbatim, word-for-word as on Brochure p.22 ✓
 - C) Written but not spoken
 - D) Skipped if the prospect has no existing IP
 
-**Why:** The MAS switching disclosure is mandatory verbatim language — paraphrasing risks an audit fail [Brochure p.22].
+**Why:** The MAS switching disclosure is mandatory verbatim language: paraphrasing risks an audit fail [Brochure p.22].
 
 3. **The "one MediSave-approved IP per Insured" rule means:**
 - A) The prospect can hold two IPs as long as one is paid in cash
@@ -383,15 +383,15 @@ For a working adult earning $80K+/yr, this is a small fraction of income that tr
 - C) If the prospect moves forward with HSGM via MediSave, the IP-system back-end auto-terminates any existing IP ✓
 - D) MediSave can only be used for the base, never the rider
 
-**Why:** The CPF system enforces the one-IP rule on the back-end — buying HSGM via MediSave automatically terminates any existing IP. The prospect doesn't choose which to keep.
+**Why:** The CPF system enforces the one-IP rule on the back-end: buying HSGM via MediSave automatically terminates any existing IP. The prospect doesn't choose which to keep.
 
 4. **Value-added services (Teladoc, Vitality, WhiteCoat, AIA Quality Healthcare Partners) are:**
 - A) Contractual benefits guaranteed for life
-- B) Current value-adds that are NOT contractual — AIA can change or withdraw them ✓
+- B) Current value-adds that are NOT contractual: AIA can change or withdraw them ✓
 - C) Available only on Plan A
 - D) Charged separately at S$100/year
 
-**Why:** VAS are not contractual. What is contractual is on the policy schedule and policy contract — disclose this to protect against future "but you said Teladoc was free!" complaints [Brochure p.21].
+**Why:** VAS are not contractual. What is contractual is on the policy schedule and policy contract. Disclose this to protect against future "but you said Teladoc was free!" complaints [Brochure p.21].
 
 5. **The pre-existing waiting period for living donor organ transplant is:**
 - A) 6 months
@@ -415,31 +415,31 @@ For a working adult earning $80K+/yr, this is a small fraction of income that tr
 - C) 7 working days
 - D) 14 working days
 
-**Why:** Pre-authorisation is processed in 3 working days BEFORE the surgery — the bill goes direct to AIA so the prospect doesn't pay upfront [Brochure p.6].
+**Why:** Pre-authorisation is processed in 3 working days BEFORE the surgery. The bill goes direct to AIA so the prospect doesn't pay upfront [Brochure p.6].
 
 8. **The two-option close question is:**
 - A) "With rider or without rider?"
 - B) "Plan A, B, or B Lite?"
-- C) "Private or public?" — with rider assumed in ✓
+- C) "Private or public?", with rider assumed in ✓
 - D) "Do you want to buy today?"
 
-**Why:** The two-option close is "private or public?" — both answers move the meeting forward to IPOS. Rider is assumed in; offering with-rider/without-rider fragments the decision.
+**Why:** The two-option close is "private or public?" Both answers move the meeting forward to IPOS. Rider is assumed in; offering with-rider/without-rider fragments the decision.
 
 9. **A prospect says "S$80/month for the private rider feels expensive." Which reframe converts most price hesitations?**
 - A) "It's only the cost of one Netflix subscription."
-- B) "The kopi-vs-cover frame: a kopitiam breakfast is S$5–S$6, times 30 days = S$150–S$180/month. Your hospital plan with rider is ~S$80/month for private — about S$2/day, less than a kopi and toast." ✓
+- B) "The kopi-vs-cover frame: a kopitiam breakfast is S$5–S$6, times 30 days = S$150–S$180/month. Your hospital plan with rider is ~S$80/month for private, about S$2/day, less than a kopi and toast." ✓
 - C) "Try the base plan only and see how it goes."
 - D) "Premiums will go up next year, so lock it now."
 
-**Why:** The kopi-vs-cover frame anchors S$80/month against a daily Singaporean breakfast — about S$2/day for a hard ceiling on lifetime medical risk.
+**Why:** The kopi-vs-cover frame anchors S$80/month against a daily Singaporean breakfast, about S$2/day for a hard ceiling on lifetime medical risk.
 
 10. **Scenario: After delivery of the policy contract, the senior FC sets up a post-close service rhythm. Which sequence is correct?**
 - A) Day 7–14 free-look check-in, Day 30 GIRO confirmation, Day 90 cross-sell + referral, annual policy-anniversary review, life-event re-engagement ✓
-- B) Annual review only — call once a year
+- B) Annual review only, call once a year
 - C) Day 1 cross-sell PA, Day 2 cross-sell CI, Day 3 cross-sell APA
 - D) No follow-up needed once the policy is issued
 
-**Why:** HSGM is a 30-year asset. The rhythm: free-look check-in (Day 7–14), GIRO confirmation (Day 30), cross-sell + referral ask (Day 90), annual anniversary review, and re-engagement on major life events (marriage, child, job change). Set the calendar entry in front of the prospect — trust signal compounds.
+**Why:** HSGM is a 30-year asset. The rhythm: free-look check-in (Day 7–14), GIRO confirmation (Day 30), cross-sell + referral ask (Day 90), annual anniversary review, and re-engagement on major life events (marriage, child, job change). Set the calendar entry in front of the prospect. Trust signal compounds.
 
 ## Related
 

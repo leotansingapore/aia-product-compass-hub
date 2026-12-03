@@ -1,21 +1,21 @@
 ---
 week: 6
 day: 30
-title: "Solitaire PA — Compliance + Close — Disclosures, Direct Close, Self-Claim Handoff"
+title: "Solitaire PA: Compliance + Close: Disclosures, Direct Close, Self-Claim Handoff"
 primary_source: solitaire-pa-product-summary
 primary_slides: "n/a"
 duration_minutes: 50
 tags: [product-mastery-track, week-6, solitaire-pa]
 ---
-# Day 5 — Compliance + Close: Disclosures, Direct Close, Self-Claim Handoff
+# Day 5: Compliance + Close: Disclosures, Direct Close, Self-Claim Handoff
 
-> **Today's frame:** Three honest disclosures (yearly-renewable, premium not guaranteed, 50%-at-75 plus age-80 termination) plus the standard exclusion list. Then close on the four-option question. SQS paperwork is the lightest in the AIA stack — SingPass, no medical, no FHR for Plans 1-3. Post-sale: turn every claim into a referral.
+> **Today's frame:** Three honest disclosures (yearly-renewable, premium not guaranteed, 50%-at-75 plus age-80 termination) plus the standard exclusion list. Then close on the four-option question. SQS paperwork is the lightest in the AIA stack: SingPass, no medical, no FHR for Plans 1-3. Post-sale: turn every claim into a referral.
 
 Part 1 covers compliance and disclosures. Part 2 covers the direct close, SQS workflow, AIA+ self-claim handoff, and post-sale rhythm.
 
 ---
 
-# Part 1 — Compliance + Risk Disclosures
+# Part 1: Compliance + Risk Disclosures
 
 Three honest disclosures (yearly-renewable not guaranteed, price can change, cover steps down at 75 and ends at 80) plus the standard exclusion list. Solitaire PA's compliance burden is the same as any RNF-regulated H&S product despite the lighter paperwork.
 
@@ -25,7 +25,7 @@ By the end of Part 1 you should be able to reframe each disclosure as objection-
 
 ## The 3 honest disclosures
 
-### Disclosure 1 — Yearly-renewable, NOT guaranteed renewable
+### Disclosure 1: Yearly-renewable, NOT guaranteed renewable
 
 > *"This is a short-term accident and health policy. It's renewable yearly but **not guaranteed renewable**. AIA can decline renewal or change premiums with at least 31 days' written notice. The insurer can also give 30 days' notice to terminate."* [PS p.13]
 
@@ -33,17 +33,17 @@ The script:
 
 > *"It's not a long-term policy like whole life. It renews every year. AIA can re-price the portfolio with 31 days' notice."*
 
-### Disclosure 2 — 50% reduction at 75 + termination at 80
+### Disclosure 2: 50% reduction at 75 + termination at 80
 
 > *"From your 75th birthday renewal date, the basic-benefit insured amounts reduce by 50%. The policy itself terminates at age 80."* [PS p.3, p.14] For the optional benefits, check the current AIA product summary for when they end.
 
 This is critical for older prospects:
 
-> *"Get the cover now while you're young — it's at full strength until 75. After 75, basic benefits halve. After 80, gone."*
+> *"Get the cover now while you're young. It's at full strength until 75. After 75, basic benefits halve. After 80, gone."*
 
-### Disclosure 3 — Premium not guaranteed
+### Disclosure 3: Premium not guaranteed
 
-> *"Premium not guaranteed — AIA reserves the right to adjust at renewal with at least 31 days' written notice."* [PS p.13]
+> *"Premium not guaranteed: AIA reserves the right to adjust at renewal with at least 31 days' written notice."* [PS p.13]
 
 ## Other compliance points
 
@@ -108,11 +108,11 @@ This is verbatim MAS language. Recite it word-for-word when applicable.
 
 [PS p.12]
 
-## Pre-existing conditions — guaranteed issue ≠ covered for claims
+## Pre-existing conditions: guaranteed issue ≠ covered for claims
 
 This is the most-misunderstood compliance point:
 
-> *"Solitaire PA is guaranteed-issue — clients with pre-existing conditions (even cancer) can buy the policy."* [Video 8]
+> *"Solitaire PA is guaranteed-issue: clients with pre-existing conditions (even cancer) can buy the policy."* [Video 8]
 
 BUT:
 
@@ -124,30 +124,30 @@ BUT:
 
 The four items above (yearly-renewable / not-guaranteed renewable, age-75 step-down + age-80 termination, pre-existing exclusion, 14-day free-look) need to be in the prospect's awareness. Surface each as a reframe when it naturally comes up, not as a back-to-back block before signature:
 
-- **"Not guaranteed renewable"** → reframe: this is standard for accident plans across the market — AIA can re-price with 31 days' notice, same as every competitor. The trade-off is guaranteed-issue at the start with no underwriting. Worth far more than a fixed-premium plan that requires medicals.
+- **"Not guaranteed renewable"** → reframe: this is standard for accident plans across the market, AIA can re-price with 31 days' notice, same as every competitor. The trade-off is guaranteed-issue at the start with no underwriting. Worth far more than a fixed-premium plan that requires medicals.
 - **"Benefits reduce at 75, policy terminates at 80"** → reframe: the high-utility years are precisely the working/family-responsibility years before 75. By 75 most retirees have hospital plans + savings to absorb minor accidents. The age-80 cut-off is when accident plans across the market typically taper anyway.
 - **"Pre-existing conditions excluded"** → reframe: pre-existing exclusion is universal across accident plans. The distinction worth flagging: guaranteed-issue means no underwriting at entry, but pre-existing conditions still won't claim. Most prospects don't have material pre-existing accident-relevant conditions, so in practice this rarely bites.
-- **"14-day free-look"** → use as a closing tool for "let me think about it" — not as a defensive disclosure.
+- **"14-day free-look"** → use as a closing tool for "let me think about it", not as a defensive disclosure.
 
 ---
 
-# Part 2 — Direct Close, SQS Workflow, AIA+ Self-Claim Handoff
+# Part 2: Direct Close, SQS Workflow, AIA+ Self-Claim Handoff
 
-Close is one sentence — *"Plan 1, 2, 3, or 4?"*. SQS paperwork is the lightest in the AIA stack: SingPass, no medical, no FHR for Plans 1-3. Post-sale, every PA claim processed within days via PayNow becomes a referral-quality moment. PA is a service-relationship product, not a one-off.
+Close is one sentence: *"Plan 1, 2, 3, or 4?"*. SQS paperwork is the lightest in the AIA stack: SingPass, no medical, no FHR for Plans 1-3. Post-sale, every PA claim processed within days via PayNow becomes a referral-quality moment. PA is a service-relationship product, not a one-off.
 
 By the end of Part 2 you should be able to deliver the close cleanly, run SQS without notes, demo the AIA+ self-claim app, and book the post-sale claim-handoff service.
 
 ---
 
-## The close — direct, single-sentence
+## The close: direct, single-sentence
 
-> *"So which plan would you prefer — Plan 1, 2, 3, or 4?"* [Video 3, Video 7]
+> *"So which plan would you prefer: Plan 1, 2, 3, or 4?"* [Video 3, Video 7]
 
 Most prospects pick Plan 3 or 4 after the comparison framing.
 
 If they ask for guidance:
 
-> *"For your profile and lifestyle, Plan 3 or Plan 4. Plan 4 if budget allows — the 4×/7× value matters at the higher tier. Plan 3 if you want a lighter premium with most of the cover."*
+> *"For your profile and lifestyle, Plan 3 or Plan 4. Plan 4 if budget allows. The 4×/7× value matters at the higher tier. Plan 3 if you want a lighter premium with most of the cover."*
 
 ## The light-hearted close pattern
 
@@ -161,13 +161,13 @@ If the prospect is wavering on price:
 
 If a prospect is comparing on $1 differences:
 
-> *"If $1 a year is the deciding factor, that competitor's plan is fine for you. I won't compete on $1. What I compete on is the AIA+ self-claim experience and the relationship of having someone — me — handle your claims fast."*
+> *"If $1 a year is the deciding factor, that competitor's plan is fine for you. I won't compete on $1. What I compete on is the AIA+ self-claim experience and the relationship of having someone (me) handle your claims fast."*
 
 Don't compete on price. Compete on service.
 
 ## SQS quotation flow
 
-[Video 8 walks through this — verify the live SQS console label as it may have changed]
+[Video 8 walks through this. Verify the live SQS console label as it may have changed]
 
 1. **Create SQS Quotation**
 2. **Category:** HealthShield Gold Max (note: this is the SQS category label at time of recording; Solitaire PA is housed under HSGM in SQS)
@@ -176,9 +176,9 @@ Don't compete on price. Compete on service.
 5. **Choose plan level** (1, 2, 3, or 4)
 6. **Add to Quotation**
 7. **SingPass verification** (mandatory)
-8. **Continue without e-picture** — skip the full illustration step
+8. **Continue without e-picture**: skip the full illustration step
 9. **No FHR for Plans 1-3** regardless of income. **FHR required for Plan 4** if income insufficient.
-10. **No medical underwriting** — guaranteed issue.
+10. **No medical underwriting**, guaranteed issue.
 
 ## Occupation classification (Class 1-4)
 
@@ -199,9 +199,9 @@ Class 3-4 loads the premium ~75% above Class 1-2.
 
 | Scenario | Action |
 |---|---|
-| Cancer (pre-existing) | Issue policy (guaranteed-issue) — but disclose claim exclusion clearly |
-| Active medical condition | Issue policy — disclose claim exclusion |
-| Recent A&E history | Issue policy — claim eligibility depends on whether condition is pre-existing |
+| Cancer (pre-existing) | Issue policy (guaranteed-issue), but disclose claim exclusion clearly |
+| Active medical condition | Issue policy, disclose claim exclusion |
+| Recent A&E history | Issue policy. Claim eligibility depends on whether condition is pre-existing |
 
 The discipline: issuance ≠ claim eligibility. Make this crystal clear.
 
@@ -214,7 +214,7 @@ Demo at point of sale. The 5-minute claim demo is the AIA differentiator:
 3. AIA pays out via PayNow
 4. Usually within a few working days
 
-> *"These are real claim approvals from actual clients — TCM, chiropractor, $14.50, $156. Just send a receipt to me and AIA pays now to you, usually within a few working days."* [Video 10]
+> *"These are real claim approvals from actual clients: TCM, chiropractor, $14.50, $156. Just send a receipt to me and AIA pays now to you, usually within a few working days."* [Video 10]
 
 > *"It's easy to claim and easy to process."* [Video 10]
 
@@ -227,18 +227,18 @@ Solitaire PA is a service-relationship product. Set up the rhythm at delivery:
 | Trigger | What to do |
 |---|---|
 | Day 7-14 (free-look window) | Check-in WhatsApp |
-| Any minor accident (claim event) | Process the claim immediately via AIA+ — turn it into a relationship deepener |
+| Any minor accident (claim event) | Process the claim immediately via AIA+, turn it into a relationship deepener |
 | Annual renewal (~13 months) | Vitality status check, plan review, any life-event coverage updates |
 | Major life event (marriage, kid, job change) | Re-engagement |
-| Age 70 | Final entry-age window — ensure plan is locked in |
-| Age 75 | Reduction reminder — flag the 50% basic benefit cut |
+| Age 70 | Final entry-age window, ensure plan is locked in |
+| Age 75 | Reduction reminder: flag the 50% basic benefit cut |
 
 ## The benchmark (what good looks like)
 
 A senior FC running this discipline produces:
 
 - **3-5 Solitaire PA cases per week** (always paired with HSGM)
-- **70%+ first-appointment close rate** — highest in the AIA stack
+- **70%+ first-appointment close rate**, highest in the AIA stack
 - **~90% Plan 3 or Plan 4 attach rate** (after 4×/7× framing)
 - **1-2 PA claims processed per week per book** (the relationship-deepener)
 - **2+ adjacent sells per closed case within 90 days** (HSGM upgrade, kids' plans via Star Protector Plus, GPP layered)
@@ -261,11 +261,11 @@ If you stop at SQS and never run #5-7, you closed half a case.
 
 ---
 
-# Case Study Vault — Solitaire PA Field Receipts
+# Case Study Vault: Solitaire PA Field Receipts
 
-Accident plan case studies. Solitaire PA is the lowest-friction close in the AIA stack — small premium, broad coverage, clear value-add. Most prospects under-buy it because the dollar amounts feel small, but on a per-claim ratio it's often the highest-utility plan in the portfolio.
+Accident plan case studies. Solitaire PA is the lowest-friction close in the AIA stack: small premium, broad coverage, clear value-add. Most prospects under-buy it because the dollar amounts feel small, but on a per-claim ratio it's often the highest-utility plan in the portfolio.
 
-> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md) — accident vs hospital scope Venn, Plan 1 vs Plan 2 SPA comparison, and the 4-quadrant coverage grid (where accident is the bottom-right quadrant).
+> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md): accident vs hospital scope Venn, Plan 1 vs Plan 2 SPA comparison, and the 4-quadrant coverage grid (where accident is the bottom-right quadrant).
 
 ### Case Index
 
@@ -273,28 +273,28 @@ Accident plan case studies. Solitaire PA is the lowest-friction close in the AIA
 |---|---|---|---|
 | **S1** | Young Singlife client paying $200/mo for wrong coverage | Cancel wrong plan, redirect to basic medical | $200/mo Singlife death/TPD/CI cancelled → $36/mo SPA + HSGM (basic medical) |
 | **S2** | Plan 1 vs Plan 2 upsell | Plan tier upgrade | $12/mo more → 2.5× cover for death/disability/dismemberment + more reimbursement |
-| **S3** | Parents accident coverage | Multi-generational accident cover | $740+/yr accident plan for both parents — covers fall-related injuries MediShield doesn't |
+| **S3** | Parents accident coverage | Multi-generational accident cover | $740+/yr accident plan for both parents, covers fall-related injuries MediShield doesn't |
 
 ---
 
-## Case S1 — The young Singlife client redirect
+## Case S1: The young Singlife client redirect
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=spa-s1) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - Young working adult, **<$1K in savings, no dependants, no accident or hospital plan**
-> - Singlife agent had him buy a **$200/mo Death/TPD/CI plan** — structurally wrong for his situation
+> - Singlife agent had him buy a **$200/mo Death/TPD/CI plan**, structurally wrong for his situation
 > - Leo's recommendation: **cancel the Singlife plan (save $200/mo), buy SPA + HSGM at $36/mo** (covers the actual gap)
-> - **Attack: responsible advisor frame — what they need is basic medical and accident coverage at his stage of life, not Death/TPD/CI without dependants.**
+> - **Attack: responsible advisor frame. What they need is basic medical and accident coverage at his stage of life, not Death/TPD/CI without dependants.**
 
 ### The structural problem
 
 A young single adult with no dependants and minimal savings has a specific coverage hierarchy:
 
-1. **First**: Hospital plan (medical expense protection — the most likely large claim)
-2. **Second**: Accident plan (covers minor injuries, accidental death, dismemberment — high-frequency, low-severity)
-3. **Third**: CI / ECI (income replacement when ill — matters more once income is meaningful)
-4. **Fourth**: Death / TPD (for dependants — irrelevant until there are dependants or significant debt)
+1. **First**: Hospital plan (medical expense protection, the most likely large claim)
+2. **Second**: Accident plan (covers minor injuries, accidental death, dismemberment: high-frequency, low-severity)
+3. **Third**: CI / ECI (income replacement when ill, matters more once income is meaningful)
+4. **Fourth**: Death / TPD (for dependants, irrelevant until there are dependants or significant debt)
 
 The Singlife agent inverted this hierarchy. They sold a $200/mo Death/TPD/CI plan to a young client with no dependants, no debt, no savings, and no basic medical coverage. Structurally wrong.
 
@@ -302,7 +302,7 @@ The Singlife agent inverted this hierarchy. They sold a $200/mo Death/TPD/CI pla
 
 > *"Let's pause and look at what you actually need at your stage of life. You're 26, working, no dependants, less than $1,000 in savings. The thing most likely to wipe you out financially is a $5K-$20K medical bill from a hospital stay or an accident. That's the first protection priority.*
 >
-> *What you currently have: a $200-a-month Singlife plan covering Death and CI. The Death coverage is structurally irrelevant — you have no dependants to protect. The CI coverage might matter eventually, but at your income level the priority is far lower than medical.*
+> *What you currently have: a $200-a-month Singlife plan covering Death and CI. The Death coverage is structurally irrelevant: you have no dependants to protect. The CI coverage might matter eventually, but at your income level the priority is far lower than medical.*
 >
 > *What you don't have: hospital plan, accident plan. The two things most likely to actually trigger a claim at your age.*
 >
@@ -310,13 +310,13 @@ The Singlife agent inverted this hierarchy. They sold a $200/mo Death/TPD/CI pla
 
 ### The "responsible advisor" frame
 
-This case is one of Leo's canonical examples of *responsible advisory* — refusing to upsell when the prospect needs to downsell to the right structure. From the chat log: *"I think we need to be responsible advisors, looking out for our clients, ensuring what they buy is really what they need at their current situation."*
+This case is one of Leo's canonical examples of *responsible advisory*: refusing to upsell when the prospect needs to downsell to the right structure. From the chat log: *"I think we need to be responsible advisors, looking out for our clients, ensuring what they buy is really what they need at their current situation."*
 
 The trust this builds long-term is significant. The prospect saves money now, gets the right coverage, and remembers the FC who told them the truth instead of pushing more product. LTV over 30 years dwarfs the $200/mo near-term loss.
 
 ---
 
-## Case S2 — The Plan 1 vs Plan 2 upsell
+## Case S2: The Plan 1 vs Plan 2 upsell
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=spa-s2) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -342,18 +342,18 @@ The differential between Plan 1 and Plan 2 is roughly $12/mo for the same prospe
 
 ### The closer line
 
-> *"Plan 1 is the entry plan, Plan 2 is what I'd actually recommend for you. The differential is about $12 a month — basically a meal out. For that $12/mo, your accidental death cover jumps from $100K to $250K, your major dismemberment from $300K to $750K, and your per-accident medical reimbursement from $2K to $3K. Same structural plan, just sized to actually handle a real claim. It's structurally one-sided to skip the upgrade."*
+> *"Plan 1 is the entry plan, Plan 2 is what I'd actually recommend for you. The differential is about $12 a month, basically a meal out. For that $12/mo, your accidental death cover jumps from $100K to $250K, your major dismemberment from $300K to $750K, and your per-accident medical reimbursement from $2K to $3K. Same structural plan, just sized to actually handle a real claim. It's structurally one-sided to skip the upgrade."*
 
 ---
 
-## Case S3 — Parents accident coverage (multi-generational)
+## Case S3: Parents accident coverage (multi-generational)
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=spa-s3) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - Working-adult prospect (35-45-yo) considering coverage for elderly parents
 > - **Highest accident claim window: age 65+** (fall-related fractures, mobility incidents, vehicular accidents)
-> - Recommend **Plan 2 SPA for each parent at $372-560/yr** — covers what MediShield won't (TCM, outpatient injuries, dengue, food poisoning)
+> - Recommend **Plan 2 SPA for each parent at $372-560/yr**, covers what MediShield won't (TCM, outpatient injuries, dengue, food poisoning)
 > - **Attack: parents on basic medical only have a high accident-claim exposure. SPA fills the gap at very low cost.**
 
 ### Why parents need SPA specifically
@@ -367,7 +367,7 @@ MediShield Life and most hospital plans require **hospitalisation ≥6 hours or 
 - Accidental death lump sum
 - Permanent dismemberment
 
-For elderly parents, falls are the dominant claim trigger — and most fall injuries are either outpatient (sprain, hairline fracture) or short hospital stays. SPA covers the wider scope.
+For elderly parents, falls are the dominant claim trigger, and most fall injuries are either outpatient (sprain, hairline fracture) or short hospital stays. SPA covers the wider scope.
 
 ### The structural recommendation
 
@@ -377,13 +377,13 @@ For elderly parents, falls are the dominant claim trigger — and most fall inju
 | Father | ~$372-560/yr | Same |
 | **Total for both** | **~$744-1,121/yr** | Comprehensive accident cover |
 
-[PS p.1, Brochure p.2-3 — daily hospital cash requires Accidental Hospitalisation Benefits Group to be elected]
+[PS p.1, Brochure p.2-3: daily hospital cash requires Accidental Hospitalisation Benefits Group to be elected]
 
 ### The closer line
 
-> *"Your parents' hospital plan covers them if they're warded for 6 hours or have surgery. What it doesn't cover: a sprain at A&E, a TCM visit for a back injury, dengue treatment, food poisoning. And those are the most common claims for people in their 60s and 70s — they're not always hospitalised, but they generate real expenses.*
+> *"Your parents' hospital plan covers them if they're warded for 6 hours or have surgery. What it doesn't cover: a sprain at A&E, a TCM visit for a back injury, dengue treatment, food poisoning. And those are the most common claims for people in their 60s and 70s. They're not always hospitalised, but they generate real expenses.*
 >
-> *Solitaire PA Plan 2 for both your parents is about $744-1,121 a year combined. That covers $3K per accident in medical reimbursement (Plan 2 basic), $250K of accidental death cover each, and — if you add the Accidental Hospitalisation group — $150/day hospital cash if they are warded. For a few hundred a year, you've closed a coverage gap that has a real claim probability for elderly parents."*
+> *Solitaire PA Plan 2 for both your parents is about $744-1,121 a year combined. That covers $3K per accident in medical reimbursement (Plan 2 basic), $250K of accidental death cover each, and, if you add the Accidental Hospitalisation group, $150/day hospital cash if they are warded. For a few hundred a year, you've closed a coverage gap that has a real claim probability for elderly parents."*
 
 ---
 
@@ -402,7 +402,7 @@ For elderly parents, falls are the dominant claim trigger — and most fall inju
 - C) Pre-existing conditions are covered after a 90-day waiting period
 - D) Pre-existing conditions are covered only on Plan 4
 
-**Why:** Day 5 stresses that issuance does not equal claim eligibility — clients with pre-existing conditions can buy the policy, but claims arising from those conditions are excluded (Product Summary p.13).
+**Why:** Day 5 stresses that issuance does not equal claim eligibility: clients with pre-existing conditions can buy the policy, but claims arising from those conditions are excluded (Product Summary p.13).
 
 3. **Per Product Summary p.13 cited in Day 5, what is the free-look period for Solitaire PA?**
 - A) 7 days from policy issue
@@ -415,7 +415,7 @@ For elderly parents, falls are the dominant claim trigger — and most fall inju
 4. **According to Day 5, can Medisave be used to pay Solitaire PA premiums?**
 - A) Yes, fully Medisave-eligible
 - B) Yes, but only for Plan 1
-- C) No — Solitaire PA is NOT a Medisave-approved policy ✓
+- C) No, Solitaire PA is NOT a Medisave-approved policy ✓
 - D) Only after age 65
 
 **Why:** Day 5 cites Product Summary p.13: this policy is not Medisave-approved and Medisave cannot be used to pay the premium.
@@ -446,27 +446,27 @@ For elderly parents, falls are the dominant claim trigger — and most fall inju
 
 8. **The "single-sentence close" recommended in Day 5 Part 2 is:**
 - A) "Would you like to think about it overnight?"
-- B) "So which plan would you prefer — Plan 1, 2, 3, or 4?" ✓
+- B) "So which plan would you prefer: Plan 1, 2, 3, or 4?" ✓
 - C) "Shall we start with Plan 1 and upgrade later?"
 - D) "Do you want me to send the brochure?"
 
 **Why:** Day 5 Part 2 cites Videos 3 and 7: the close is the four-option direct question "Plan 1, 2, 3, or 4?" without elaboration.
 
-9. **Per Day 5, the price-discipline rule says the FC competes on what — not on price?**
+9. **Per Day 5, the price-discipline rule says the FC competes on what, not on price?**
 - A) Brand awareness and TV advertising
 - B) The AIA+ self-claim experience and the FC relationship handling claims fast ✓
 - C) Free gifts and referral incentives
 - D) Lower distribution cost
 
-**Why:** Day 5 states "I won't compete on $1. What I compete on is the AIA+ self-claim experience and the relationship of having someone — me — handle your claims fast."
+**Why:** Day 5 states "I won't compete on $1. What I compete on is the AIA+ self-claim experience and the relationship of having someone (me) handle your claims fast."
 
 10. **Scenario: a Solitaire PA case has been SQS-submitted, the policy was issued, and the 14-day free-look passed without cancellation. Per Day 5's "case is closed" definition, what additional steps are required before the case is fully closed?**
-- A) Nothing — issuance ends the FC's responsibility
+- A) Nothing: issuance ends the FC's responsibility
 - B) First GIRO debit confirmed, AIA+ app installed, at least one claim processed (proof of service moat), and at least one referral or family-member follow-up ✓
 - C) Wait until the next renewal anniversary
 - D) Only a thank-you card needs to be sent
 
-**Why:** Day 5 Part 2 defines a closed case across 7 checkpoints; SQS submission is only the first — first GIRO confirmed, AIA+ app installed, at least one claim processed, and at least one referral or family follow-up are required to fully close.
+**Why:** Day 5 Part 2 defines a closed case across 7 checkpoints; SQS submission is only the first: first GIRO confirmed, AIA+ app installed, at least one claim processed, and at least one referral or family follow-up are required to fully close.
 
 ## Related
 

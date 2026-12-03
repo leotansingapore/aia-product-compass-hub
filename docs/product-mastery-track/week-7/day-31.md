@@ -1,25 +1,25 @@
 ---
 week: 7
 day: 31
-title: "Platinum Wealth Venture — PWV Foundations — 5-Min Intro + THE Drawing Concept"
+title: "Platinum Wealth Venture: PWV Foundations: 5-Min Intro + THE Drawing Concept"
 primary_source: platinum-wealth-venture-product-summary
 primary_slides: "n/a"
 duration_minutes: 70
 tags: [product-mastery-track, week-7, platinum-wealth-venture]
 ---
-# Day 1 — PWV Foundations: 5-Min Intro + THE PWV Drawing Concept
+# Day 1: PWV Foundations: 5-Min Intro + THE PWV Drawing Concept
 
-> **Today's frame:** PWV 3.0 is the pre-retiree spine product. The 7-panel Drawing Concept is its irreplaceable asset — built live on whiteboard or iPad using the prospect's OWN CPF balances and existing policies. Master this single move and the rest of the curriculum is application; skip it and you're reading a brochure.
+> **Today's frame:** PWV 3.0 is the pre-retiree spine product. The 7-panel Drawing Concept is its irreplaceable asset, built live on whiteboard or iPad using the prospect's OWN CPF balances and existing policies. Master this single move and the rest of the curriculum is application; skip it and you're reading a brochure.
 
 Part 1 covers what PWV is. Part 2 covers the Drawing Concept (the 7-panel signature whiteboard).
 
 ---
 
-# Part 1 — PWV in 5 Minutes: What It Is, Who It's For, Why It Exists
+# Part 1: PWV in 5 Minutes: What It Is, Who It's For, Why It Exists
 
-PWV 3.0 is a 5-year premium-paying ILP designed for pre-retirees converting accumulated wealth (CPF excess, maturing endowments, lazy cash) into a quarterly dividend income stream while preserving capital. The first 5 minutes aren't a product pitch — they're permission to have the rest of the conversation.
+PWV 3.0 is a 5-year premium-paying ILP designed for pre-retirees converting accumulated wealth (CPF excess, maturing endowments, lazy cash) into a quarterly dividend income stream while preserving capital. The first 5 minutes aren't a product pitch. They're permission to have the rest of the conversation.
 
-By the end of Part 1 you should be able to: describe PWV in two sentences, name the three structural "moats" vs CPF Life, recite the four bonus mechanisms, and recognise the personas most likely to push back on PWV (under-50 prospects, no accumulated wealth) — and the reframes for each.
+By the end of Part 1 you should be able to: describe PWV in two sentences, name the three structural "moats" vs CPF Life, recite the four bonus mechanisms, and recognise the personas most likely to push back on PWV (under-50 prospects, no accumulated wealth), and the reframes for each.
 
 ---
 
@@ -39,17 +39,17 @@ PWV converts these into a quarterly dividend income stream that the client can e
 
 Don't lead with the product. Start with a discovery question that surfaces what the prospect actually wants out of retirement:
 
-> *"Out of curiosity — when you picture your retirement, what does the monthly cashflow side of it look like? Have you mapped out where the income actually comes from?"*
+> *"Out of curiosity, when you picture your retirement, what does the monthly cashflow side of it look like? Have you mapped out where the income actually comes from?"*
 
 Most pre-retirees pause. Then the bridge:
 
-> *"That's the question I sit on with most pre-retirees I meet. There's usually CPF Life, maybe a maturing endowment or two, possibly rental — but the gap between what they want and what those produce is rarely closed. Mind if I sketch out what your picture might look like, using your actual CPF numbers?"*
+> *"That's the question I sit on with most pre-retirees I meet. There's usually CPF Life, maybe a maturing endowment or two, possibly rental, but the gap between what they want and what those produce is rarely closed. Mind if I sketch out what your picture might look like, using your actual CPF numbers?"*
 
 This is a permission close, not a pitch. The client agreeing to the sketch is the first micro-yes of the meeting.
 
 ## The 3 structural moats vs CPF Life
 
-PWV's positioning is NOT "CPF Life is bad" — CPF Life is compulsory and provides guaranteed income. PWV's three structural advantages address CPF Life's three structural limitations:
+PWV's positioning is NOT "CPF Life is bad". CPF Life is compulsory and provides guaranteed income. PWV's three structural advantages address CPF Life's three structural limitations:
 
 | | CPF Life | PWV |
 |---|---|---|
@@ -61,7 +61,7 @@ PWV's positioning is NOT "CPF Life is bad" — CPF Life is compulsory and provid
 
 The bridge:
 
-> *"We're not saying CPF Life is bad — it's compulsory and it provides guaranteed income. But it may not be the most efficient tool for your full retirement picture."*
+> *"We're not saying CPF Life is bad. It's compulsory and it provides guaranteed income. But it may not be the most efficient tool for your full retirement picture."*
 
 ## The 4 bonus mechanisms (memorise)
 
@@ -91,16 +91,16 @@ The bridge:
 
 ## Who this plan is NOT for
 
-Be straight about who the plan doesn't suit — cushion first, then the honest disqualifier:
+Be straight about who the plan doesn't suit. Cushion first, then the honest disqualifier:
 
-> *"To be straight with you — PWV isn't right for everyone. If you're under 50 without accumulated wealth to redeploy, or if you might need short-term liquidity in the first 7 years, or if you don't have 5 years of stable premium-paying capacity, this isn't your plan. If any of those describe you, just say so — we can map a different direction. The wrong sale here is worse than no sale."*
+> *"To be straight with you, PWV isn't right for everyone. If you're under 50 without accumulated wealth to redeploy, or if you might need short-term liquidity in the first 7 years, or if you don't have 5 years of stable premium-paying capacity, this isn't your plan. If any of those describe you, just say so. We can map a different direction. The wrong sale here is worse than no sale."*
 
 ## The PWV talk-track (after discovery surfaces the gap)
 
 Three points, in order:
 
 1. **Capital preservation.** The death benefit is the higher of total regular premiums paid plus top-ups (less withdrawals) or current policy value. Your family never receives less than what you put in.
-2. **Quarterly dividends.** From the time the fund declares dividends, you choose each quarter — cash payout via PayNow, or reinvestment. Switchable.
+2. **Quarterly dividends.** From the time the fund declares dividends, you choose each quarter: cash payout via PayNow, or reinvestment. Switchable.
 3. **Liquidity after year 7.** Full access to cash value with no surrender charges from year 8. Partial withdrawals are available from year 1 with a declining charge factor.
 
 Then the permission close into the Drawing Concept:
@@ -109,9 +109,9 @@ Then the permission close into the Drawing Concept:
 
 ---
 
-# Part 2 — THE PWV Drawing Concept (7-Panel Signature Whiteboard)
+# Part 2: THE PWV Drawing Concept (7-Panel Signature Whiteboard)
 
-The PWV Drawing Concept is a 7-panel sequential whiteboard built live in front of the client using their own CPF balances and existing policies. The client watches a story being constructed using their numbers — by Panel 7, they've invested 25 minutes of attention, and the conclusion feels like theirs.
+The PWV Drawing Concept is a 7-panel sequential whiteboard built live in front of the client using their own CPF balances and existing policies. The client watches a story being constructed using their numbers. By Panel 7, they've invested 25 minutes of attention, and the conclusion feels like theirs.
 
 By the end of Part 2 you should be able to draw all 7 panels from memory in under 25 minutes, deploy each panel's verbatim script, recognise when to use the FRS-vs-ERS optional aside, and recognise when to skip the drawing (if the prospect is hostile or time-pressured).
 
@@ -121,9 +121,9 @@ By the end of Part 2 you should be able to draw all 7 panels from memory in unde
 
 Three reasons the live drawing beats slides:
 
-1. **Specificity** — using the client's own OA, SA, MA balances (pulled live from CPF Healthcare Dashboard or SingPass) makes the gap feel real, not generic
-2. **Construction** — watching a story being built in real time (vs reading slides) creates 3-5x more retention
-3. **Ownership** — by Panel 7, the client has invested 25 minutes of attention, and the conclusion feels like their conclusion
+1. **Specificity**: using the client's own OA, SA, MA balances (pulled live from CPF Healthcare Dashboard or SingPass) makes the gap feel real, not generic
+2. **Construction**: watching a story being built in real time (vs reading slides) creates 3-5x more retention
+3. **Ownership**: by Panel 7, the client has invested 25 minutes of attention, and the conclusion feels like their conclusion
 
 > *"If they can re-tell it to their spouse that night, they will buy it."*
 
@@ -131,9 +131,9 @@ Replicate the drawing exactly. Don't innovate.
 
 ---
 
-## The canonical demo case (Cynthia's example — Video 4)
+## The canonical demo case (Cynthia's example, Video 4)
 
-Use this in training. **Never use it with a real client** — always use the client's own numbers.
+Use this in training. **Never use it with a real client**. Always use the client's own numbers.
 
 | Variable | Value |
 |---|---|
@@ -158,7 +158,7 @@ Use this in training. **Never use it with a real client** — always use the cli
 
 ## The 7 panels (verbatim sequence)
 
-### Panel 1 — Setup the CPF picture (use client's REAL numbers)
+### Panel 1: Setup the CPF picture (use client's REAL numbers)
 
 > *"Mrs Tan, you're 52 today. Let me draw your CPF picture. Your OA is $140,000, your SA is $235,000, your MA is $75,000. Combined OA plus SA: $380,000. At age 55, your OA and SA accounts are going to merge into something called the Retirement Account."*
 
@@ -171,13 +171,13 @@ SA  S$235,000              Excess: S$144,000 (stays in OA)
 MA  S$75,000
 ```
 
-### Panel 2 — The FRS reveal
+### Panel 2: The FRS reveal
 
-> *"Let me check the CPF Life Estimator inside our presenter. Female, 52 years old, choosing FRS — the amount you need to set aside at 55 is $236,000. So out of your $380,000 combined balance, $236,000 is locked into the RA. The remaining $144,000 stays in your OA. That $144,000 is your ammunition."*
+> *"Let me check the CPF Life Estimator inside our presenter. Female, 52 years old, choosing FRS. The amount you need to set aside at 55 is $236,000. So out of your $380,000 combined balance, $236,000 is locked into the RA. The remaining $144,000 stays in your OA. That $144,000 is your ammunition."*
 
-The phrase "**your ammunition**" is the verbatim — use it. It plants the funding-mechanism idea for Panel 7.
+The phrase "**your ammunition**" is the verbatim. Use it. It plants the funding-mechanism idea for Panel 7.
 
-### Panel 3 — The growth from 55 to 65
+### Panel 3: The growth from 55 to 65
 
 > *"From 55 to 65, your $236,000 RA grows at 4% per annum. By age 65, it becomes about $350,000. At 65, you start receiving CPF Life payouts of about $1,760 per month. For as long as you live."*
 
@@ -190,35 +190,35 @@ RA $236K  →    RA $350K (4% p.a.)
               CPF Life payout: ~$1,760/month for life
 ```
 
-### Panel 4 — The three limitations (the emotional pivot)
+### Panel 4: The three limitations (the emotional pivot)
 
 This is the panel that creates the gap.
 
-> *"Now here's something most people don't know. After age 65, your RA stops accumulating interest. The $1,760 you receive monthly is simply a drawdown of your own capital. Take out your calculator: $350,000 divided by $1,760 — that's 198 months, about 16 years. Your RA balance hits zero around age 81."*
+> *"Now here's something most people don't know. After age 65, your RA stops accumulating interest. The $1,760 you receive monthly is simply a drawdown of your own capital. Take out your calculator: $350,000 divided by $1,760. That's 198 months, about 16 years. Your RA balance hits zero around age 81."*
 
 Pause. Let it land.
 
 > *"Three things to notice:*
-> *One: no interest after 65 — you lose 4% of $350K every year.*
-> *Two: no bequest after 81 — if you pass at 81 or later, your kids receive zero.*
-> *Three: no liquidity — the $350K is fully locked up. If an emergency happens, you cannot touch it."*
+> *One: no interest after 65. You lose 4% of $350K every year.*
+> *Two: no bequest after 81. If you pass at 81 or later, your kids receive zero.*
+> *Three: no liquidity. The $350K is fully locked up. If an emergency happens, you cannot touch it."*
 
 Three things. Memorise the list.
 
-### Panel 4b — Optional FRS vs ERS aside (only if client raises topping-up)
+### Panel 4b: Optional FRS vs ERS aside (only if client raises topping-up)
 
-> *"FRS requires you to set aside $236K and pays $1,760/month. ERS requires $472K — exactly twice the capital — but pays $3,420/month, which is only 1.94 times. So topping up to ERS is actually less efficient on a per-dollar basis, plus you lock up more liquidity."*
+> *"FRS requires you to set aside $236K and pays $1,760/month. ERS requires $472K, exactly twice the capital, but pays $3,420/month, which is only 1.94 times. So topping up to ERS is actually less efficient on a per-dollar basis, plus you lock up more liquidity."*
 
 Don't volunteer this. Use only if the prospect asks about ERS or topping up CPF.
 
-### Panel 5 — Side-by-side PWV vs CPF Life
+### Panel 5: Side-by-side PWV vs CPF Life
 
-> *"Now let me draw the alternative. Same starting point — $200,000 invested over 5 years, $40,000 per year. Inside our PWV illustrator, at age 65 the value is also about $350,000.*
+> *"Now let me draw the alternative. Same starting point: $200,000 invested over 5 years, $40,000 per year. Inside our PWV illustrator, at age 65 the value is also about $350,000.*
 >
 > *But look at the difference:*
 > *CPF Life gives you $1,760/month. PWV at 6% dividend on $350K gives you about $2,041/month.*
 > *CPF Life: no interest after 65. PWV: dividends continue.*
-> *CPF Life: zero bequest after 81. PWV: capital guaranteed on death — the higher of account value or capital invested.*
+> *CPF Life: zero bequest after 81. PWV: capital guaranteed on death, the higher of account value or capital invested.*
 > *CPF Life: no liquidity. PWV: capital fully liquid after 7 years."*
 
 Sketch:
@@ -231,7 +231,7 @@ Bequest at 85:  $0          capital floor + value
 Liquidity:      None        Full after Year 7
 ```
 
-### Panel 6 — The Retirement Income Gap chart
+### Panel 6: The Retirement Income Gap chart
 
 > *"What income do you actually want in retirement? Let's say $5,000 a month.*
 >
@@ -249,15 +249,15 @@ Capital Requirement Spectrum:
 
 The number that lands: **6% needs HALF the capital that 3% needs.** That's the leverage.
 
-### Panel 7 — The Funding Mechanism (the "no new money" reveal)
+### Panel 7: The Funding Mechanism (the "no new money" reveal)
 
 This is the panel that turns the close.
 
 > *"Here's the beautiful part. You don't need new money.*
 >
-> *Year 1, 2, 3 — you fund $40K from cash.*
-> *Year 4 — your $144K OA excess unlocks at 55, that funds the next year.*
-> *Year 5 — surrender value from your old endowment that matures at 56.*
+> *Year 1, 2, 3: you fund $40K from cash.*
+> *Year 4: your $144K OA excess unlocks at 55, that funds the next year.*
+> *Year 5: surrender value from your old endowment that matures at 56.*
 >
 > *The plan funds itself from resources you already have."*
 
@@ -274,9 +274,9 @@ The clinching line:
 
 ## Verbatim phrases to memorise
 
-These appear across multiple panels — drill them cold:
+These appear across multiple panels. Drill them cold:
 
-> *"We're not saying CPF Life is bad — it's compulsory and it provides guaranteed income. But it may not be the most efficient tool for your full retirement picture."*
+> *"We're not saying CPF Life is bad. It's compulsory and it provides guaranteed income. But it may not be the most efficient tool for your full retirement picture."*
 
 > *"CPF Life is an annuity, not a savings account."*
 
@@ -284,7 +284,7 @@ These appear across multiple panels — drill them cold:
 
 > *"Your $144,000 excess at 55 is your ammunition."*
 
-> *"If your account value drops below your invested capital — say, $150,000 in a market crash — your family still gets back the higher amount, $200,000."*
+> *"If your account value drops below your invested capital (say, $150,000 in a market crash), your family still gets back the higher amount, $200,000."*
 
 > *"You don't need new money to fund this plan. The plan funds itself from resources you already have."*
 
@@ -304,9 +304,9 @@ These appear across multiple panels — drill them cold:
 
 ## When NOT to draw the 7 panels
 
-- **Time-pressured meeting (<30 min)** — truncate to Panels 1-4 only, save Panels 5-7 for Meeting 2
-- **Prospect is hostile or skeptical** — switch to Capital Requirement Spectrum chart only (Panel 6)
-- **Prospect already understands CPF Life mechanics** — skip Panels 1-4, jump to Panel 5
+- **Time-pressured meeting (<30 min)**: truncate to Panels 1-4 only, save Panels 5-7 for Meeting 2
+- **Prospect is hostile or skeptical**: switch to Capital Requirement Spectrum chart only (Panel 6)
+- **Prospect already understands CPF Life mechanics**: skip Panels 1-4, jump to Panel 5
 
 For a fresh, normal pre-retiree, all 7 panels at full delivery in 25 minutes.
 
@@ -372,7 +372,7 @@ For a fresh, normal pre-retiree, all 7 panels at full delivery in 25 minutes.
 8. **In Phase 4 (the "three limitations" panel), what is the verbatim closing line about CPF Life?**
 - A) "CPF Life is unfair to your family"
 - B) "Three things to notice: no interest after 65, no bequest after 81, no liquidity" ✓
-- C) "The CPF system is broken — you need to opt out"
+- C) "The CPF system is broken. You need to opt out"
 - D) "After 65 your CPF Life balance disappears overnight"
 
 **Why:** Day 1 instructs you to memorise this exact three-item list as the emotional pivot of Panel 4.
@@ -383,7 +383,7 @@ For a fresh, normal pre-retiree, all 7 panels at full delivery in 25 minutes.
 - C) $600,000
 - D) $800,000
 
-**Why:** Day 1 teaches that 6% PWV needs HALF the capital that 3% needs ($400K vs $800K) — that's the leverage that lands.
+**Why:** Day 1 teaches that 6% PWV needs HALF the capital that 3% needs ($400K vs $800K). That's the leverage that lands.
 
 10. **Mrs Lim is 58, has S$180K in OA (S$45K excess after FRS at 55 already taken), a Manulife endowment maturing next year for S$60K, and S$80K cash. Per Day 1 Panel 7's funding priority, what is the correct order to fund her PWV premiums?**
 - A) Cash first, then endowment, then CPF excess

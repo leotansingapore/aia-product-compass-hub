@@ -1,21 +1,21 @@
 ---
 week: 7
 day: 33
-title: "Platinum Wealth Venture — The Math + The Q&A — Healthcare Cost Angle, Color-Coded Review, Top 5 Questions"
+title: "Platinum Wealth Venture: The Math + The Q&A: Healthcare Cost Angle, Color-Coded Review, Top 5 Questions"
 primary_source: platinum-wealth-venture-product-summary
 primary_slides: "n/a"
 duration_minutes: 60
 tags: [product-mastery-track, week-7, platinum-wealth-venture]
 ---
-# Day 3 — The Math + The Q&A: Healthcare Cost Angle, Color-Coded Review, Top 5 Questions
+# Day 3: The Math + The Q&A: Healthcare Cost Angle, Color-Coded Review, Top 5 Questions
 
-> **Today's frame:** Move from problem-painting to problem-pricing. The healthcare angle works because pre-retirees already feel the pain — naming it as $412K converts vague worry into a sharp number. The asset-vs-expense reframe gives the client a way out. The color-coded policy review shifts the FC from product-pitcher to portfolio-doctor. Then memorise the five questions every prospect asks.
+> **Today's frame:** Move from problem-painting to problem-pricing. The healthcare angle works because pre-retirees already feel the pain. Naming it as $412K converts vague worry into a sharp number. The asset-vs-expense reframe gives the client a way out. The color-coded policy review shifts the FC from product-pitcher to portfolio-doctor. Then memorise the five questions every prospect asks.
 
 Part 1 covers the healthcare angle and policy review numbers. Part 2 covers the top 5 questions.
 
 ---
 
-# Part 1 — The Numbers: Healthcare Angle + Color-Coded Policy Review
+# Part 1: The Numbers: Healthcare Angle + Color-Coded Policy Review
 
 Loss aversion is roughly twice as strong as gain motivation, which is the conversion lever for pre-retirees. The healthcare angle ($412K lifetime premium) is loss made specific. The Color-Coded Policy Review (Green = Keep, Orange = Optimize, Red = Restructure / Surrender) makes the recommendation visual. Both convert PWV from a product into a portfolio decision.
 
@@ -25,7 +25,7 @@ By the end of Part 1 you should be able to recite the healthcare premium escalat
 
 ## The Healthcare Cost Angle (the loss aversion hook)
 
-This is the single most powerful emotional driver for pre-retirees. Every client already feels the pain of rising hospital premiums — the FC names it as a number.
+This is the single most powerful emotional driver for pre-retirees. Every client already feels the pain of rising hospital premiums. The FC names it as a number.
 
 The opener:
 
@@ -59,7 +59,7 @@ PWV income that COVERS the HSGM premium AND has excess for lifestyle AND preserv
 
 If the prospect threatens to downgrade hospital cover:
 
-> *"Once you downgrade to public, the cost drops — for yourself. But what about for your wife? Now we're looking at $600,000 for both of you."*
+> *"Once you downgrade to public, the cost drops, for yourself. But what about for your wife? Now we're looking at $600,000 for both of you."*
 
 The number doubles. Most prospects rebound.
 
@@ -78,15 +78,15 @@ The number doubles. Most prospects rebound.
 After the healthcare angle, walk through the prospect's existing policies (pulled from SingPass at Phase 3). Label each:
 
 ### Green = KEEP
-> *"Green means Keep — good value, adequate coverage, reasonable premiums."*
+> *"Green means Keep: good value, adequate coverage, reasonable premiums."*
 
 Examples:
-- HSGM (regardless of plan tier — keep, possibly Optimize at the rider level)
+- HSGM (regardless of plan tier: keep, possibly Optimize at the rider level)
 - Recently bought CI plans with strong rider stack
 - Term plans at favourable legacy premium rates
 
 ### Orange = OPTIMIZE
-> *"Orange means Optimize — same plan, but we improve riders, switch funds, or change payment frequency."*
+> *"Orange means Optimize: same plan, but we improve riders, switch funds, or change payment frequency."*
 
 Examples:
 - HSGM rider could be downgraded or upgraded
@@ -96,24 +96,24 @@ Examples:
 Premium savings examples [Video 19]:
 | Optimisation | Annual savings |
 |---|---|
-| Rider downgrade (e.g. AIA Max VitalHealth Pro A → Pro B-rider) — **verify in iPOS for the specific client's case** | ~S$1,400/year (illustrative) |
+| Rider downgrade (e.g. AIA Max VitalHealth Pro A → Pro B-rider). **Verify in iPOS for the specific client's case** | ~S$1,400/year (illustrative) |
 | Annual vs monthly payment | 2-3% |
 | Junior to adult policy upgrade | 3x coverage for $30 more |
 
 > **Verify in iPOS:** the rider downgrade savings shown here are illustrative. Run the actual two quotes side-by-side for any specific client before recommending a downgrade.
 
 ### Red = RESTRUCTURE / SURRENDER
-> *"Red means Restructure or Surrender — poor returns, redundant coverage, or excessive cost."*
+> *"Red means Restructure or Surrender: poor returns, redundant coverage, or excessive cost."*
 
 Examples (real client cases from Video 19):
-- **NTUC whole life** — yielding 1.07% on long-held policy
-- **GE Living Assurance** — $48K cash value vs $50K death after 29 years (protection essentially gone)
-- **Pro Achiever ILP** — $2,800 growth over 7 years (~1.4% IRR)
-- **Prudential** — cost of insurance escalation ($11/$1K at 55 → $67/$1K at 69)
+- **NTUC whole life**: yielding 1.07% on long-held policy
+- **GE Living Assurance**: $48K cash value vs $50K death after 29 years (protection essentially gone)
+- **Pro Achiever ILP**: $2,800 growth over 7 years (~1.4% IRR)
+- **Prudential**: cost of insurance escalation ($11/$1K at 55 → $67/$1K at 69)
 
 The reframe script:
 
-> *"Your NTUC whole life is yielding 1.07% — your bank fixed deposit gives you 2.5%. By restructuring this and your other two red policies, you'll save $7,000 per year. That's money that could be working for you instead."*
+> *"Your NTUC whole life is yielding 1.07%. Your bank fixed deposit gives you 2.5%. By restructuring this and your other two red policies, you'll save $7,000 per year. That's money that could be working for you instead."*
 
 ## The PWV fee architecture (worth memorising)
 
@@ -136,7 +136,7 @@ Sample Benefit Charges (per S$1,000 SAR, annual):
 | 55 | $7.12 | $5.22 |
 | 60 | $10.89 | $8.44 |
 
-[PS Appendix A] (Verify in iPOS at quote time — these are illustrative.)
+[PS Appendix A] (Verify in iPOS at quote time. These are illustrative.)
 
 ## The 4 PWV bonus mechanisms (offset against the fees)
 
@@ -154,7 +154,7 @@ Sample Benefit Charges (per S$1,000 SAR, annual):
 | Minimum partial withdrawal | S$1,000 |
 | Minimum policy value remaining after | S$10,000 |
 | Availability | **From Year 1** |
-| Withdrawal charge factor | **Declining** — highest in early years, scaling to 0 from Year 8+ |
+| Withdrawal charge factor | **Declining**: highest in early years, scaling to 0 from Year 8+ |
 
 [PS Section 6.4. Verify the exact year-by-year factor in iPOS at quote time.]
 
@@ -181,21 +181,21 @@ Sample Benefit Charges (per S$1,000 SAR, annual):
 
 ---
 
-# Part 2 — Top 5 Client Questions: Crisp, Scripted Answers
+# Part 2: Top 5 Client Questions: Crisp, Scripted Answers
 
-Pre-retirees ask the same five questions in 80% of meetings. Memorise scripted answers with specific numbers from the Product Summary — the FC who quotes "3.60% supplementary charge for the first 7 policy years" (not "around 3.5%") is read as a technician, not a salesperson. That perception shift is what turns a hesitant client into a buyer.
+Pre-retirees ask the same five questions in 80% of meetings. Memorise scripted answers with specific numbers from the Product Summary. The FC who quotes "3.60% supplementary charge for the first 7 policy years" (not "around 3.5%") is read as a technician, not a salesperson. That perception shift is what turns a hesitant client into a buyer.
 
 By the end of Part 2 you should be able to deliver each answer in under 60 seconds with the page citation, distinguish curiosity from objection, and run all 5 answers in random order.
 
 ---
 
-## Q1 — "What's the dividend rate, and is it guaranteed?"
+## Q1: "What's the dividend rate, and is it guaranteed?"
 
 **A (cushion → conservative projection → proof):**
 
-> *"Great question — and I'm glad you asked because the honest answer matters. Dividends are not guaranteed; that's regulated and I'll always say it. We project at 6% conservatively. The AIA Global Adventurous Income Fund has historically achieved around 7% per annum since inception, but past performance is not a guarantee.*
+> *"Great question, and I'm glad you asked because the honest answer matters. Dividends are not guaranteed; that's regulated and I'll always say it. We project at 6% conservatively. The AIA Global Adventurous Income Fund has historically achieved around 7% per annum since inception, but past performance is not a guarantee.*
 >
-> *That said — I can show you actual quarterly payouts from real clients so you can see what's been happening, not just projections. One client with $120K invested received about $2,100 last quarter. Real money, not a slide deck."*
+> *That said, I can show you actual quarterly payouts from real clients so you can see what's been happening, not just projections. One client with $120K invested received about $2,100 last quarter. Real money, not a slide deck."*
 
 [Sources: Brochure p.5, PS p.13]
 
@@ -204,9 +204,9 @@ The discipline:
 - Always project at 6%, never 7% or 8%
 - Show real client payouts when possible
 
-## Q2 — "What happens to my money if I die?"
+## Q2: "What happens to my money if I die?"
 
-**A:** Capital floor — your family receives the **higher** of two amounts:
+**A:** Capital floor. Your family receives the **higher** of two amounts:
 - Total premiums you've paid in (less any withdrawals)
 - Policy value at the time
 
@@ -216,7 +216,7 @@ The discipline:
 
 This is the single most reassuring fact about PWV. Always emphasise.
 
-## Q3 — "Can I take my money out early if I need it?"
+## Q3: "Can I take my money out early if I need it?"
 
 **A:** Yes, with two layers:
 
@@ -225,19 +225,19 @@ This is the single most reassuring fact about PWV. Always emphasise.
 | **Partial withdrawal** | Allowed from Year 1, declining charge factor over time, zero from Year 8+ |
 | **Full surrender** | Charge tapers from 60% Y1 → 30% Y5 → 10% Y7 → 0% Y8+ |
 
-> *"The plan is built to be fully liquid after year 7 on a full surrender. You can also take partial withdrawals from Year 1 — the charge factor declines each year. So if you need access in years 1-7, you have it — you just pay a charge. Most of my clients never need to trigger it."*
+> *"The plan is built to be fully liquid after year 7 on a full surrender. You can also take partial withdrawals from Year 1. The charge factor declines each year. So if you need access in years 1-7, you have it, you just pay a charge. Most of my clients never need to trigger it."*
 
 [Sources: PS Section 5.5, PS Section 6.4. Verify the exact partial-withdrawal year-by-year factor in iPOS at quote time.]
 
-## Q4 — "How are the dividends paid out?"
+## Q4: "How are the dividends paid out?"
 
 **A:** Quarterly. Two options:
 
-### Option A — Cash payout
+### Option A: Cash payout
 - Paid into wallet via PayNow NRIC every quarter
 - Use however you want
 
-### Option B — Reinvestment
+### Option B: Reinvestment
 - Dividends buy more units inside your fund
 - Grows your future dividend base
 
@@ -245,18 +245,18 @@ This is the single most reassuring fact about PWV. Always emphasise.
 
 [Source: PS p.10, Section 8.4]
 
-## Q5 — "What are the actual fees?"
+## Q5: "What are the actual fees?"
 
 **A:** Three to know:
 
-### 1. Supplementary Charge — 3.60% p.a.
+### 1. Supplementary Charge: 3.60% p.a.
 On Regular Premium Policy Value, deducted monthly, **first 7 policy years only**. **Zero from year 8 onwards.** Charged even during Premium Holiday. [PS ver 1.0 (Oct 2026) Section 5.2]
 
-### 2. Top-up Premium Charge — 3%
+### 2. Top-up Premium Charge: 3%
 On any top-up premiums you make. [PS Section 5.1]
 
-### 3. Benefit Charge — age/gender-rated
-Per S$1,000 of Sum-at-Risk per year. Sample at age 55 male: $7.12; female: $5.22. [PS Appendix A — verify in iPOS]
+### 3. Benefit Charge: age/gender-rated
+Per S$1,000 of Sum-at-Risk per year. Sample at age 55 male: $7.12; female: $5.22. [PS Appendix A, verify in iPOS]
 
 ### Against these fees, you receive bonuses:
 
@@ -268,28 +268,28 @@ Per S$1,000 of Sum-at-Risk per year. Sample at age 55 male: $7.12; female: $5.22
 
 > *"The bonuses largely offset the fees through the first 7 years, and from year 8 the supplementary charge stops while the Investment and Performance Bonuses kick in."*
 
-## Bonus question — "Why not just keep my money in fixed deposit at 2.85%?"
+## Bonus question: "Why not just keep my money in fixed deposit at 2.85%?"
 
 **A:** Three reasons:
 
-1. **Capital floor** — FD has FDIC up to limits but no insurance death benefit; PWV has the higher-of capital guarantee
-2. **Yield** — 6% PWV vs 2.5% FD = $7,000 extra annual income on $200K capital. Over 20 years, ~$300K of lost compounding
-3. **Reset risk** — FDs roll at the prevailing rate; SIBOR drops, your income drops. PWV dividend frequency is quarterly and the underlying fund yield has historically been more stable than FD rates.
+1. **Capital floor**: FD has FDIC up to limits but no insurance death benefit; PWV has the higher-of capital guarantee
+2. **Yield**: 6% PWV vs 2.5% FD = $7,000 extra annual income on $200K capital. Over 20 years, ~$300K of lost compounding
+3. **Reset risk**: FDs roll at the prevailing rate; SIBOR drops, your income drops. PWV dividend frequency is quarterly and the underlying fund yield has historically been more stable than FD rates.
 
 [Source: Video 30]
 
 ## The handover-to-Day-4 transition
 
-If a prospect asks Q1-Q5 — they're curious. Today's answers handle them.
+If a prospect asks Q1-Q5, they're curious. Today's answers handle them.
 
 But if they push:
 - *"I need to think about it"*
 - *"I want to discuss with my spouse"*
 - *"The market is too volatile"*
-- *"I prefer fixed deposits — they're guaranteed"*
+- *"I prefer fixed deposits, they're guaranteed"*
 - *"I'll do it next year"*
 
-— those are objections. Day 4 has the conviction stories.
+Those are objections. Day 4 has the conviction stories.
 
 ---
 
@@ -300,7 +300,7 @@ But if they push:
 - C) It triggers urgency from MAS-imposed deadlines
 - D) It is the only angle approved for client conversation
 
-**Why:** Day 3 frames the healthcare angle as loss made specific — leveraging loss aversion (~2x stronger than gain motivation) by naming $412K of premium leakage.
+**Why:** Day 3 frames the healthcare angle as loss made specific, leveraging loss aversion (~2x stronger than gain motivation) by naming $412K of premium leakage.
 
 2. **What does the Color-Coded Policy Review classify policies into?**
 - A) Buy / Hold / Sell
@@ -356,15 +356,15 @@ But if they push:
 - C) The HIGHER of total premiums paid (less withdrawals) OR current policy value ✓
 - D) A guaranteed S$200,000 sum assured
 
-**Why:** PS p.1 Section 3.1 (cited in Q2): the death benefit is the higher of total regular premium paid plus top-ups less withdrawals, or the policy value — the "capital floor."
+**Why:** PS p.1 Section 3.1 (cited in Q2): the death benefit is the higher of total regular premium paid plus top-ups less withdrawals, or the policy value: the "capital floor."
 
 9. **A prospect says: "Once I retire I'll just downgrade to a public hospital plan, so the $412K doesn't apply." Per Day 3's pre-emption script, what is the correct response?**
-- A) "That's fine — let's not discuss healthcare anymore"
+- A) "That's fine, let's not discuss healthcare anymore"
 - B) "Once you downgrade, the cost drops for yourself. But what about your wife? Now we're looking at $600,000 for both of you" ✓
-- C) "You can't downgrade — it's not allowed under MAS rules"
+- C) "You can't downgrade, it's not allowed under MAS rules"
 - D) "Public hospitals are unsafe, you shouldn't downgrade"
 
-**Why:** Day 3 supplies this verbatim pre-emption — doubling the number to ~$600K when the spouse is included usually rebounds the prospect.
+**Why:** Day 3 supplies this verbatim pre-emption: doubling the number to ~$600K when the spouse is included usually rebounds the prospect.
 
 10. **A prospect asks: "Why not just keep my money in fixed deposit at 2.85%?" Day 3 lists three reasons. Which set is correct?**
 - A) Tax efficiency, government backing, FDIC limits

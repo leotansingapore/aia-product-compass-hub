@@ -1,23 +1,23 @@
 ---
 week: 7
 day: 32
-title: "Platinum Wealth Venture — Run the Meeting — 16-Point Discovery + 7-Phase Pitch Flow"
+title: "Platinum Wealth Venture: Run the Meeting: 16-Point Discovery + 7-Phase Pitch Flow"
 primary_source: platinum-wealth-venture-product-summary
 primary_slides: "n/a"
 duration_minutes: 65
 tags: [product-mastery-track, week-7, platinum-wealth-venture]
 ---
-# Day 2 — Run the Meeting: 16-Point Discovery + 7-Phase Pitch Flow
+# Day 2: Run the Meeting: 16-Point Discovery + 7-Phase Pitch Flow
 
-> **Today's frame:** Discovery is where amateur FCs reveal themselves. The 16-point checklist is non-negotiable — every minute saved in discovery costs five minutes in objection handling. Then the explicit 7 phases run in order, with Phase 5 (Gap Analysis) as the emotional fulcrum and Phase 6 (Solution) showing the discipline of restraint.
+> **Today's frame:** Discovery is where amateur FCs reveal themselves. The 16-point checklist is non-negotiable. Every minute saved in discovery costs five minutes in objection handling. Then the explicit 7 phases run in order, with Phase 5 (Gap Analysis) as the emotional fulcrum and Phase 6 (Solution) showing the discipline of restraint.
 
 Part 1 covers the 16-point Discovery. Part 2 covers the 7-phase pitch flow.
 
 ---
 
-# Part 1 — The Fact-Find: 16-Point Discovery Deep Dive
+# Part 1: The Fact-Find: 16-Point Discovery Deep Dive
 
-Run the full 16-point checklist every time, even when the client seems impatient. Use SingPass in the meeting — never accept "I'll send you my policies later." Every data point you skip becomes a hole in your proposal that the client uses to delay.
+Run the full 16-point checklist every time, even when the client seems impatient. Use SingPass in the meeting. Never accept "I'll send you my policies later." Every data point you skip becomes a hole in your proposal that the client uses to delay.
 
 By the end of Part 1 you should be able to: deliver the SingPass-in-meeting move fluently, run the 16-point checklist in 15-20 minutes, identify the household decision-maker, and walk away with everything Phase 5 (Gap Analysis) needs.
 
@@ -35,7 +35,7 @@ This converts the discovery from "interrogation" to "professional work."
 
 A permission close that compresses two weeks of document chasing into ten minutes:
 
-> *"Mind if I help you log in via SingPass right now? It pulls every insurance policy across every insurer into one screen — saves us both a lot of follow-up emails, and we can actually look at the gaps in this meeting."*
+> *"Mind if I help you log in via SingPass right now? It pulls every insurance policy across every insurer into one screen. Saves us both a lot of follow-up emails, and we can actually look at the gaps in this meeting."*
 
 This single move:
 - Converts a 2-week document-chasing cycle into a 10-minute live extraction
@@ -64,9 +64,9 @@ Run in any order, but capture all 16:
 6. **Previous investment experience** (good AND bad)
 
 ### Capital sources
-7. **CPF balances** — OA, SA, MA, RA (request screenshot or pull live via Healthcare Dashboard)
-8. **Properties** — own/rent, mortgage balance, remaining tenure, rental income
-9. **Investments** — stocks, bonds, unit trusts, fixed deposits, ETFs
+7. **CPF balances**: OA, SA, MA, RA (request screenshot or pull live via Healthcare Dashboard)
+8. **Properties**: own/rent, mortgage balance, remaining tenure, rental income
+9. **Investments**: stocks, bonds, unit trusts, fixed deposits, ETFs
 10. **SRS account and balance** (deductions up to S$15,300/year for citizens/PRs)
 11. **Endowment plans** + maturity dates + amounts
 
@@ -74,8 +74,8 @@ Run in any order, but capture all 16:
 12. **ALL insurance policies across ALL insurers** (use SingPass)
 
 ### Family + estate
-13. **Family** — spouse income/assets, children ages, dependents
-14. **Estate planning** — will, LPA, AMD, nominations status
+13. **Family**: spouse income/assets, children ages, dependents
+14. **Estate planning**: will, LPA, AMD, nominations status
 15. **Who makes financial decisions** in the household
 
 ### Underwriting
@@ -83,7 +83,7 @@ Run in any order, but capture all 16:
 
 ## The bridging question between sections
 
-> *"What have you done so far for your retirement? Walk me through everything — CPF, properties, insurance, investments, even fixed deposits and SRS."*
+> *"What have you done so far for your retirement? Walk me through everything: CPF, properties, insurance, investments, even fixed deposits and SRS."*
 
 Open-ended. Captures most of points 7-12 in a single answer.
 
@@ -101,9 +101,9 @@ If any data point is missing, the gap analysis fumbles. Go back and ask.
 
 ---
 
-# Part 2 — The 7-Phase Pitch Flow (Phases 1-7)
+# Part 2: The 7-Phase Pitch Flow (Phases 1-7)
 
-The 7 phases run in non-negotiable order. Phase 5 (Gap Analysis) is the emotional fulcrum — the moment the client feels the cost of doing nothing. Phase 6 must not collapse into a product pitch — restraint at Phase 6 is what separates closers from pitchers. Phase 7 closes with a same-day summary PDF.
+The 7 phases run in non-negotiable order. Phase 5 (Gap Analysis) is the emotional fulcrum, the moment the client feels the cost of doing nothing. Phase 6 must not collapse into a product pitch. Restraint at Phase 6 is what separates closers from pitchers. Phase 7 closes with a same-day summary PDF.
 
 By the end of Part 2 you should be able to deliver all 7 phases by name with time budgets, deploy the verbatim phrases for each, recognise Phase 5's emotional fulcrum, and avoid the Phase 6 collapse.
 
@@ -131,11 +131,11 @@ Total: ~60 minutes for opening meeting (Meeting 1).
 
 ---
 
-## Phase 1 — Rapport (FORM framework)
+## Phase 1: Rapport (FORM framework)
 
 | Element | What to ask |
 |---|---|
-| **F**amily | Spouse, children, parents — relationships and dependants |
+| **F**amily | Spouse, children, parents: relationships and dependants |
 | **O**ccupation | Current role, years of experience, retirement target |
 | **R**ecreation | Hobbies, travel, wellness |
 | **M**oney | Surface the primary concern |
@@ -144,9 +144,9 @@ The bridging question:
 
 > *"What does your ideal retirement look like?"*
 
-Listen for emotional language — "I want to travel," "I worry about my parents," "I don't want to be a burden." These become anchors for Phase 5.
+Listen for emotional language: "I want to travel," "I worry about my parents," "I don't want to be a burden." These become anchors for Phase 5.
 
-## Phase 2 — Framework Introduction (5 minutes)
+## Phase 2: Framework Introduction (5 minutes)
 
 Present the **4-Step Golden Retirement Planning Framework** without yet pitching PWV:
 
@@ -167,11 +167,11 @@ Then plant the no-pressure frame:
 
 Use a sample case study (NOT the prospect's data yet) to demonstrate the framework.
 
-## Phase 3 — Discovery Deep Dive
+## Phase 3: Discovery Deep Dive
 
 This is Day 2 Part 1's 16-point checklist compressed into the meeting. Run all 16. SingPass in-meeting.
 
-## Phase 4 — CPF Education (10 minutes)
+## Phase 4: CPF Education (10 minutes)
 
 This is where the 7-panel Drawing Concept (Day 1 Part 2) Panels 1-4 land. Walk the prospect through:
 - CPF setup (their actual numbers)
@@ -189,7 +189,7 @@ Verbatim phrases:
 
 The age 81 fact is the emotional anchor. Let it land.
 
-## Phase 5 — Gap Analysis (the emotional fulcrum)
+## Phase 5: Gap Analysis (the emotional fulcrum)
 
 This is THE moment the client feels the cost of doing nothing. Walk the gap:
 
@@ -199,9 +199,9 @@ This is THE moment the client feels the cost of doing nothing. Walk the gap:
 
 The inflation reframe (always include):
 
-> *"$5,000 today equals $7,000 at 65 equals $9,500 at 75. Inflation isn't a future problem — it's a today problem."*
+> *"$5,000 today equals $7,000 at 65 equals $9,500 at 75. Inflation isn't a future problem. It's a today problem."*
 
-[Inflation reference: 2.5-3% annually — Video 6]
+[Inflation reference: 2.5-3% annually, Video 6]
 
 The Capital Requirement Spectrum:
 
@@ -215,7 +215,7 @@ The Capital Requirement Spectrum:
 
 Pause. Let it land. **Don't pitch PWV here.**
 
-## Phase 6 — Solution Introduction (the restraint)
+## Phase 6: Solution Introduction (the restraint)
 
 This is the discipline test. The prospect now WANTS the solution. The temptation is to pitch PWV. **DON'T.**
 
@@ -229,7 +229,7 @@ The discipline:
 
 > *"The client who watches you not pitch trusts you twice as much."*
 
-## Phase 7 — Close the Meeting (2 minutes)
+## Phase 7: Close the Meeting (2 minutes)
 
 Three moves:
 
@@ -247,16 +247,16 @@ Beyond 10 days, urgency dies. Push for within 7 days.
 
 ### 3. WhatsApp group + same-day summary PDF
 
-> *"Before you leave — please add me on WhatsApp. I'll send you the summary PDF tonight."*
+> *"Before you leave, please add me on WhatsApp. I'll send you the summary PDF tonight."*
 
-Include spouse on WhatsApp if applicable. Send the summary PDF that NIGHT — it reinforces the gap during the gap between meetings.
+Include spouse on WhatsApp if applicable. Send the summary PDF that NIGHT. It reinforces the gap during the gap between meetings.
 
 ## The 4 passive income methods (mention at Phase 6)
 
-1. **Dividend-paying portfolio** (PWV — but don't name it yet)
-2. **Annuities** (CPF Life — already in play)
-3. **Rental income** (property — surface only if relevant)
-4. **Optimizing redundant assets** (the restructure cross-sell — Day 4 Part 2)
+1. **Dividend-paying portfolio** (PWV, but don't name it yet)
+2. **Annuities** (CPF Life, already in play)
+3. **Rental income** (property, surface only if relevant)
+4. **Optimizing redundant assets** (the restructure cross-sell, Day 4 Part 2)
 
 This positions PWV as ONE of four methods, which makes the eventual recommendation feel considered, not pushed.
 
@@ -276,12 +276,12 @@ Meeting 1 should NEVER cross 75 minutes. If you're at 75 and still in Phase 5, c
 **Why:** Day 2 specifies this exact line as the bridge to handle client resistance to depth of discovery.
 
 2. **The 7-phase pitch flow runs in non-negotiable order. Which phase is identified as the "emotional fulcrum"?**
-- A) Phase 2 — Framework Introduction
-- B) Phase 4 — CPF Education
-- C) Phase 5 — Gap Analysis ✓
-- D) Phase 6 — Solution Introduction
+- A) Phase 2: Framework Introduction
+- B) Phase 4: CPF Education
+- C) Phase 5: Gap Analysis ✓
+- D) Phase 6: Solution Introduction
 
-**Why:** Day 2 explicitly names Phase 5 (Gap Analysis) as the emotional fulcrum — the moment the client FEELS the cost of doing nothing.
+**Why:** Day 2 explicitly names Phase 5 (Gap Analysis) as the emotional fulcrum, the moment the client FEELS the cost of doing nothing.
 
 3. **What does FORM stand for in Phase 1 (Rapport)?**
 - A) Family, Occupation, Recreation, Money ✓
@@ -329,7 +329,7 @@ Meeting 1 should NEVER cross 75 minutes. If you're at 75 and still in Phase 5, c
 - C) Forgetting to get the SingPass authentication
 - D) Failing to add spouse to the WhatsApp group
 
-**Why:** Day 2 says Phase 6 must NOT collapse into a product pitch — discipline of restraint is what separates closers from pitchers; outline the direction without naming the product.
+**Why:** Day 2 says Phase 6 must NOT collapse into a product pitch. Discipline of restraint is what separates closers from pitchers; outline the direction without naming the product.
 
 9. **In Phase 7, what are the three closing moves a meeting must have?**
 - A) Sign the form, take payment, send a thank-you email
@@ -341,7 +341,7 @@ Meeting 1 should NEVER cross 75 minutes. If you're at 75 and still in Phase 5, c
 
 10. **You're 50 minutes into Meeting 1. You've completed Phases 1-4 but Phase 5 (Gap Analysis) still needs 15 minutes. Per Day 2's pacing rule, what should you do?**
 - A) Skip Phase 5 and go straight to Phase 6
-- B) Run all phases fully — never compromise content
+- B) Run all phases fully, never compromise content
 - C) Run Phase 5 fully, then compress Phase 6 to 2 minutes and book Meeting 2; never cross 75 minutes ✓
 - D) Pause and rebook the entire meeting
 

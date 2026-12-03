@@ -1,13 +1,13 @@
 ---
 week: 6
 day: 27
-title: "Solitaire PA — Run the Meeting — Fact-Find + 7-Phase Pitch Flow"
+title: "Solitaire PA: Run the Meeting: Fact-Find + 7-Phase Pitch Flow"
 primary_source: solitaire-pa-product-summary
 primary_slides: "n/a"
 duration_minutes: 50
 tags: [product-mastery-track, week-6, solitaire-pa]
 ---
-# Day 2 — Run the Meeting: Fact-Find + 7-Phase Pitch Flow
+# Day 2: Run the Meeting: Fact-Find + 7-Phase Pitch Flow
 
 > **Today's frame:** The fact-find for PA is short but not skippable. Three confirmations, then the 7-phase pitch flow. Always sold paired with HSGM (basic-medical bundle), never standalone.
 
@@ -15,7 +15,7 @@ Part 1 covers the 5-minute fact-find. Part 2 covers the 7-phase pitch flow.
 
 ---
 
-# Part 1 — The Fact-Find: 5 Minutes, 3 Confirmations
+# Part 1: The Fact-Find: 5 Minutes, 3 Confirmations
 
 The PA fact-find is shorter than for life or wealth, but skipping it costs the close. Three confirmations carry the rest of the meeting: outpatient gap exists, lifestyle/commute creates real probability of minor accident, occupation class and income are clean for the recommended plan.
 
@@ -25,7 +25,7 @@ By the end of Part 1 you should be able to: deploy the existing-coverage audit, 
 
 ## The 3 confirmations
 
-### Confirmation 1 — Outpatient gap exists
+### Confirmation 1: Outpatient gap exists
 
 Audit existing coverage:
 - Hospital plan? (HSGM, Income Shield, Pru, GE, etc.)
@@ -36,13 +36,13 @@ If hospital plan exists but no PA → confirmed gap. Move on.
 
 If employer GPA exists → ask cap. Most are S$50K-S$200K and tied to job. Solitaire PA Plan 4 covers up to S$2.25M with portability.
 
-### Confirmation 2 — Lifestyle/commute creates probability
+### Confirmation 2: Lifestyle/commute creates probability
 
-Question stack — out of curiosity, help me understand:
+Question stack. Out of curiosity, help me understand:
 
-> *"Out of curiosity — what do your weekends usually look like? Sports, hiking, anything active?"*
+> *"Out of curiosity, what do your weekends usually look like? Sports, hiking, anything active?"*
 >
-> *"Help me understand — how do you usually get to work? MRT, drive, motorbike?"*
+> *"Help me understand, how do you usually get to work? MRT, drive, motorbike?"*
 >
 > *"Anyone in the family ever picked up dengue? Or had a stomach bug from a buffet?"*
 
@@ -57,7 +57,7 @@ Capture in fact-find:
 
 Any "yes" to lifestyle risk = stronger pitch for Plan 3 or 4.
 
-### Confirmation 3 — Occupation class + income clean for recommended plan
+### Confirmation 3: Occupation class + income clean for recommended plan
 
 | Class | Examples | Premium loading |
 |---|---|---|
@@ -68,11 +68,11 @@ Any "yes" to lifestyle risk = stronger pitch for Plan 3 or 4.
 
 [Brochure p.3, PS p.2]
 
-**Plan 4 has an income threshold** — prospects on S$2,000-S$3,000/month income are auto-capped at Plan 3 by the SQS system [Video 8]. Verify before quoting Plan 4 to a borderline-income prospect.
+**Plan 4 has an income threshold**: prospects on S$2,000-S$3,000/month income are auto-capped at Plan 3 by the SQS system [Video 8]. Verify before quoting Plan 4 to a borderline-income prospect.
 
 ## The KK Hospital opener (use only if prospect doesn't have own story)
 
-> *"My client bought a hospitalization plan. The agent told him everything is covered. His child got injured and needed stitches at KK Hospital. He assumed — it's a hospital plan, going to a hospital, should be covered, right? But it wasn't. Why? Because it was outpatient. That's the loophole."* [Video 3, Video 5]
+> *"My client bought a hospitalization plan. The agent told him everything is covered. His child got injured and needed stitches at KK Hospital. He assumed: it's a hospital plan, going to a hospital, should be covered, right? But it wasn't. Why? Because it was outpatient. That's the loophole."* [Video 3, Video 5]
 
 Then:
 
@@ -99,7 +99,7 @@ If the prospect has their own story (recent denial, outpatient bill paid out of 
 - ✅ Lifestyle / commute / activity risk
 - ✅ Income (for Plan 4 qualification)
 - ✅ Family unit (kids? Plan 2+ unlocks Star Protector Plus 10% discount)
-- ✅ Recent accident or A&E story (theirs or family's — use as opener)
+- ✅ Recent accident or A&E story (theirs or family's, use as opener)
 
 If any are missing, the close fumbles. Go back and ask.
 
@@ -114,7 +114,7 @@ If any are missing, the close fumbles. Go back and ask.
 
 ---
 
-# Part 2 — The 7-Phase Pitch Flow
+# Part 2: The 7-Phase Pitch Flow
 
 Open with the loophole story (theirs or KK), define accident, run the 3 coverage tiers (relatable → serious → extreme), draw the partial-disability gap, frame 4×/7× price-vs-coverage, anchor on daily cost, demo the AIA+ app, close on "Plan 1, 2, 3, or 4?". About 30 minutes total when bundled with HSGM.
 
@@ -141,19 +141,19 @@ Open    →   Define +     →   Partial         →   Plan 1 vs 4 →   Daily c
 | 7. "Plan 1/2/3/4?" close | 2 min | Plan picked |
 | **Total** | **~24 min** | **Plan + bundle locked** |
 
-## Phase 1 — Open with loophole story
+## Phase 1: Open with loophole story
 
-If prospect has own story (recent A&E denial, outpatient bill) — use theirs.
+If prospect has own story (recent A&E denial, outpatient bill), use theirs.
 
 Otherwise, the KK Hospital story:
 
-> *"My client bought a hospitalization plan. The agent told him everything is covered. His child got injured and needed stitches at KK Hospital. He assumed — it's a hospital plan, going to a hospital, should be covered, right? But it wasn't. Why? Because it was outpatient. That's the loophole."* [Video 3, Video 5]
+> *"My client bought a hospitalization plan. The agent told him everything is covered. His child got injured and needed stitches at KK Hospital. He assumed: it's a hospital plan, going to a hospital, should be covered, right? But it wasn't. Why? Because it was outpatient. That's the loophole."* [Video 3, Video 5]
 
 Then:
 
 > *"Hospital plans require either minimum 6 hours hospitalization, or a surgical procedure. Outpatient treatments don't qualify."* [Video 5]
 
-## Phase 2 — Define accident + 3 coverage tiers
+## Phase 2: Define accident + 3 coverage tiers
 
 The definition:
 
@@ -161,31 +161,31 @@ The definition:
 
 Then walk the 3 coverage tiers:
 
-### Tier 1 — Day-to-day (high frequency)
+### Tier 1: Day-to-day (high frequency)
 
-> *"Amateur sports, recreational sports, food poisoning, dengue fever... You play football, sprain your ankle. You go to a buffet, eat some oysters, lao sai. Insect bites — got bitten by a wasp at Botanic Gardens, hospital bills all covered."* [Video 1, Video 6]
+> *"Amateur sports, recreational sports, food poisoning, dengue fever... You play football, sprain your ankle. You go to a buffet, eat some oysters, lao sai. Insect bites: got bitten by a wasp at Botanic Gardens, hospital bills all covered."* [Video 1, Video 6]
 
-### Tier 2 — Moderate (medium frequency)
+### Tier 2: Moderate (medium frequency)
 
 > *"Vehicle accidents, motorcycle bumps, falls down stairs, food contamination at restaurants. Things that happen but you don't expect."*
 
-### Tier 3 — Extreme (low frequency)
+### Tier 3: Extreme (low frequency)
 
 > *"Strike, riot, civil commotion, terrorism, natural disasters, hijack, murder, assault. Coverage is global, 24/7."* [PS p.12]
 
 > *"It's a global coverage. JB also can."* [Video 6]
 
-## Phase 3 — Partial-disability gap diagram
+## Phase 3: Partial-disability gap diagram
 
 This is Day 1 Part 2's signature concept. Draw it. The TPD column vs Schedule of Indemnity column.
 
 Live computation:
 
-> *"Plan 4, Benefit 4 insured amount is S$750,000. Lose one finger phalanx — 5% payout. That's S$37,500 to you. Lose sight in one eye — 100% payout. That's S$750,000."*
+> *"Plan 4, Benefit 4 insured amount is S$750,000. Lose one finger phalanx, 5% payout. That's S$37,500 to you. Lose sight in one eye, 100% payout. That's S$750,000."*
 
 Pause. Let it land.
 
-## Phase 4 — Plan 1 vs Plan 4 (4×/7× framing)
+## Phase 4: Plan 1 vs Plan 4 (4×/7× framing)
 
 The verbatim:
 
@@ -206,7 +206,7 @@ The framing:
 
 > *"For 4× the price, you're getting 7× the value. It's more worth it."*
 
-## Phase 5 — Daily cost anchor
+## Phase 5: Daily cost anchor
 
 > *"$2 a day is still cheaper than your cai fan. You're already spending so much on so many things. Why not just spend $1 per day for this?"* [Video 4, Video 7]
 
@@ -221,7 +221,7 @@ The daily-cost ladder:
 | Plan 3 | S$1.63 | Cheaper than bubble tea |
 | Plan 4 | S$2.34 | Cheaper than cai fan |
 
-## Phase 6 — AIA+ self-claim demo (the differentiator)
+## Phase 6: AIA+ self-claim demo (the differentiator)
 
 This is the AIA service moat. Demo live if possible:
 
@@ -233,25 +233,25 @@ Show the actual process:
 3. AIA pays out via PayNow
 4. Usually within a few working days
 
-If possible, show **real claim screenshots** from your own book — claim amounts ranging S$14.50 to S$156. Concrete > abstract.
+If possible, show **real claim screenshots** from your own book, claim amounts ranging S$14.50 to S$156. Concrete > abstract.
 
-> *"Through AIA, very easy. The AIA+ app has a self-claiming feature — the claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA pays you directly via PayNow, usually within a few working days. Other companies — you call someone, fill in forms, go down in person. Through us, it's seamless."* [Video 4, Video 10]
+> *"Through AIA, very easy. The AIA+ app has a self-claiming feature. The claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA pays you directly via PayNow, usually within a few working days. Other companies, you call someone, fill in forms, go down in person. Through us, it's seamless."* [Video 4, Video 10]
 
-## Phase 7 — The "Plan 1, 2, 3, or 4?" close
+## Phase 7: The "Plan 1, 2, 3, or 4?" close
 
 Direct question. Don't elaborate:
 
-> *"So which plan would you prefer — Plan 1, 2, 3, or 4?"* [Video 3, Video 7]
+> *"So which plan would you prefer: Plan 1, 2, 3, or 4?"* [Video 3, Video 7]
 
 Most prospects pick Plan 3 or 4 after the comparison framing. If they ask for guidance:
 
-> *"For your profile and lifestyle, Plan 3 or Plan 4. Plan 4 if budget allows — the 4×/7× value matters at the higher tier."*
+> *"For your profile and lifestyle, Plan 3 or Plan 4. Plan 4 if budget allows. The 4×/7× value matters at the higher tier."*
 
 ## The price-discipline rule
 
 If a prospect is comparing on $1 differences with a competitor, refer them to that competitor:
 
-> *"If $1 a year is the deciding factor, that competitor's plan is fine for you. I won't compete on $1. What I compete on is the AIA+ self-claim experience and the relationship of having someone — me — handle your claims fast."*
+> *"If $1 a year is the deciding factor, that competitor's plan is fine for you. I won't compete on $1. What I compete on is the AIA+ self-claim experience and the relationship of having someone (me) handle your claims fast."*
 
 ## The pacing rule
 
@@ -318,7 +318,7 @@ If you're approaching the 30-minute mark and still in Phase 5, you're losing the
 
 8. **In Phase 6, the AIA+ self-claim demo is described as taking approximately how long?**
 - A) Around 30 seconds
-- B) About 5 minutes — snap a photo of the receipt, submit via app, AIA pays via PayNow within a few working days ✓
+- B) About 5 minutes: snap a photo of the receipt, submit via app, AIA pays via PayNow within a few working days ✓
 - C) About 30 days
 - D) Up to 60 days
 
@@ -334,7 +334,7 @@ If you're approaching the 30-minute mark and still in Phase 5, you're losing the
 
 10. **Scenario: a prospect is a motorbike-riding food delivery driver earning S$2,500/month. Per Day 2 Part 1, what should the FC do before quoting Plan 4?**
 - A) Quote Plan 4 immediately because lifestyle risk is high
-- B) Verify Plan 4 income threshold — at S$2,000-3,000/month income, SQS may auto-cap at Plan 3, so check if FHR is required for Plan 4 ✓
+- B) Verify Plan 4 income threshold: at S$2,000-3,000/month income, SQS may auto-cap at Plan 3, so check if FHR is required for Plan 4 ✓
 - C) Decline the case because of the occupation
 - D) Quote Plan 1 as the default for any low-income prospect
 

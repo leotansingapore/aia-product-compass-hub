@@ -1,21 +1,21 @@
 ---
 week: 6
 day: 28
-title: "Solitaire PA — The Math + The Q&A — 4 Plans × 8 Benefits + Top 5 Questions"
+title: "Solitaire PA: The Math + The Q&A: 4 Plans × 8 Benefits + Top 5 Questions"
 primary_source: solitaire-pa-product-summary
 primary_slides: "n/a"
 duration_minutes: 50
 tags: [product-mastery-track, week-6, solitaire-pa]
 ---
-# Day 3 — The Math + The Q&A: 4 Plans × 8 Benefits + Top 5 Questions
+# Day 3: The Math + The Q&A: 4 Plans × 8 Benefits + Top 5 Questions
 
-> **Today's frame:** The numbers split into headline drama (lump sums, benefits 1-5) and workhorse cover (reimbursement, benefits 6-7, plus the broken bones rider). Memorise both layers. The 5 client questions all loop back to "is this worth it?" — answer with frequency, not lifetime probabilities.
+> **Today's frame:** The numbers split into headline drama (lump sums, benefits 1-5) and workhorse cover (reimbursement, benefits 6-7, plus the broken bones rider). Memorise both layers. The 5 client questions all loop back to "is this worth it?" Answer with frequency, not lifetime probabilities.
 
 Part 1 covers the numbers. Part 2 covers the top 5 client questions.
 
 ---
 
-# Part 1 — The Numbers: 4 Plans × 8 Benefits + Optional Riders
+# Part 1: The Numbers: 4 Plans × 8 Benefits + Optional Riders
 
 4 plans, 8 basic benefits per plan, 3 optional benefit groups. Premium tables vary by age band, occupation class, and payment frequency. Basic benefit insured amounts reduce 50% at age 75 and the policy terminates at 80. For when the optional benefits end, check the current AIA product summary.
 
@@ -67,7 +67,7 @@ S$855.69 (basic) + S$222.23 (Lifestyle) + S$140.89 (Hospitalisation) + S$162.96 
 ≈ S$3.79/day
 ```
 
-For a fully-loaded young-adult prospect — under S$4/day for the most comprehensive PA cover in the market.
+For a fully-loaded young-adult prospect, under S$4/day for the most comprehensive PA cover in the market.
 
 ## Optional benefits insured amounts (Plan 4 examples)
 
@@ -100,11 +100,11 @@ Highlights to memorise:
 | Lower leg/skull/clavicle/ankle/elbow/upper or lower arm (multi-fracture compound complete) | 24% |
 | Colles' Fracture lower arm compound | 12% |
 | Spinal Column compression fractures or fracture leading to permanent neurological damage | 12% |
-| Dislocations requiring surgery — Spine | 48% |
-| Dislocations — Hip | 30% |
-| Dislocations — Knee | 15% |
-| Dislocations — Wrist/elbow | 12% |
-| Dislocations — Ankle/shoulder/collarbone | 6% |
+| Dislocations requiring surgery: Spine | 48% |
+| Dislocations: Hip | 30% |
+| Dislocations: Knee | 15% |
+| Dislocations: Wrist/elbow | 12% |
+| Dislocations: Ankle/shoulder/collarbone | 6% |
 | Internal injuries requiring open surgery | 15% |
 | Concussion with loss of consciousness and amnesia | 15% |
 | Hospital admission ≥48 hrs (no other A-J benefit applies) | 1.2% |
@@ -123,19 +123,19 @@ Aggregate lifetime cap: **100% of Broken Bones insured amount**.
 
 [Brochure p.2, PS p.6]
 
-The trade-off: claim Benefit 4 → lose all accumulated renewal bonus. Most clients never claim Benefit 4 (partial-disability event) — so the bonus quietly compounds.
+The trade-off: claim Benefit 4 → lose all accumulated renewal bonus. Most clients never claim Benefit 4 (partial-disability event), so the bonus quietly compounds.
 
 ## Coverage reduction at 75 + termination at 80
 
 > *"From your 75th birthday renewal date, the basic-benefit insured amounts reduce by 50%. The policy itself terminates at age 80."* [PS p.3, p.14] For the optional benefits, check the current AIA product summary for when they end.
 
-This is a critical disclosure — Day 5 covers in detail.
+This is a critical disclosure. Day 5 covers in detail.
 
 ## Per-accident reimbursement reset (the workhorse)
 
 > *"Is this $5K a lifetime benefit? No, it's not. It's a per accident benefit. That means you can claim again and again and again all the time."* [Video 7]
 
-> *"If your bill is $100, we give you $100. If your bill is $5,000, we give you $5,000. If your bill is $10,000, we still give you $5,000 — it's capped."* [Video 1, Video 7]
+> *"If your bill is $100, we give you $100. If your bill is $5,000, we give you $5,000. If your bill is $10,000, we still give you $5,000. It's capped."* [Video 1, Video 7]
 
 This is the highest-frequency-claims feature in the AIA stack. Multiple accidents in a year = multiple reimbursement claims (up to S$2,000–S$5,000 per accident depending on plan).
 
@@ -172,7 +172,7 @@ Mention only if asked. The cost is justified by the per-accident reimbursement w
 
 ---
 
-# Part 2 — Top 5 Client Questions: Crisp, Scripted Answers
+# Part 2: Top 5 Client Questions: Crisp, Scripted Answers
 
 Five questions cover roughly 80% of every Solitaire PA conversation. The KK Hospital story answers Q1 and Q2 simultaneously. Memorise the answers as one-paragraph deliveries with supporting numbers.
 
@@ -180,47 +180,47 @@ By the end of Part 2 you should be able to deliver each answer in under 30 secon
 
 ---
 
-## Q1 — "I rarely get into accidents. Is this necessary?"
+## Q1: "I rarely get into accidents. Is this necessary?"
 
 **A (cushion → reframe → trial close):**
 
-> *"Totally fair — most people I sit with say that, and they're usually right that they're careful. The thing is, "accident" by definition means the bit you didn't see coming. Of all the policies I service across my book, the accident plan is the one I claim on the most — every week I'm processing one or two claims for clients. Buffet that didn't sit right, kid needing stitches at the playground, finger jammed at the gym. Worth at least seeing the numbers?"*
+> *"Totally fair. Most people I sit with say that, and they're usually right that they're careful. The thing is, "accident" by definition means the bit you didn't see coming. Of all the policies I service across my book, the accident plan is the one I claim on the most. Every week I'm processing one or two claims for clients. Buffet that didn't sit right, kid needing stitches at the playground, finger jammed at the gym. Worth at least seeing the numbers?"*
 
 [Video 2, Video 5, Video 10]
 
-## Q2 — "I already have health insurance. Why do I need PA?"
+## Q2: "I already have health insurance. Why do I need PA?"
 
 **A (cushion → reframe → trial close):**
 
-> *"That's a fair question — it's not obvious from the policy wording. Your hospital plan only triggers when you're warded six hours or undergoing surgery. PA covers the wider net — minor injuries, insect bites, food poisoning, outpatient stuff. I had a client whose kid needed stitches at KK Hospital and came home with a few-hundred-dollar bill that the hospital plan denied flat. PA's where that gets paid. Make sense?"*
+> *"That's a fair question. It's not obvious from the policy wording. Your hospital plan only triggers when you're warded six hours or undergoing surgery. PA covers the wider net: minor injuries, insect bites, food poisoning, outpatient stuff. I had a client whose kid needed stitches at KK Hospital and came home with a few-hundred-dollar bill that the hospital plan denied flat. PA's where that gets paid. Make sense?"*
 
 [Video 2, Video 5]
 
-## Q3 — "Is the $5K medical reimbursement a lifetime cap?"
+## Q3: "Is the $5K medical reimbursement a lifetime cap?"
 
 **A:** **No.** It's a **per-accident** benefit. The cap resets every accident.
 
 > *"If you have multiple accidents in a year, you can claim multiple times of $5,000."* [Video 7]
 
-This is the single most common misunderstanding — clarify it crisply.
+This is the single most common misunderstanding. Clarify it crisply.
 
-## Q4 — "How easy is it to claim?"
+## Q4: "How easy is it to claim?"
 
 **A:** Through AIA, very easy.
 
-> *"The AIA+ app has a self-claiming feature — the claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA pays you directly via PayNow, usually within a few working days."* [Video 4, Video 10]
+> *"The AIA+ app has a self-claiming feature. The claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA pays you directly via PayNow, usually within a few working days."* [Video 4, Video 10]
 
 Compare with competitors:
 
-> *"Other companies — you call someone, fill in forms, go down in person. Through us, it's seamless."*
+> *"Other companies, you call someone, fill in forms, go down in person. Through us, it's seamless."*
 
-If you have real claim screenshots, show them. Range S$14.50 to S$156 [Video 10] — the spread tells the prospect that PA claims happen frequently for everyday amounts.
+If you have real claim screenshots, show them. Range S$14.50 to S$156 [Video 10]. The spread tells the prospect that PA claims happen frequently for everyday amounts.
 
-## Q5 — "Why Plan 4 instead of Plan 1?"
+## Q5: "Why Plan 4 instead of Plan 1?"
 
 **A (cushion → math → trial close):**
 
-> *"Honestly, fair question — that's the right thing to push back on. Plan 4 is roughly 4× the premium of Plan 1, but the headline insured amounts are about 7.5× higher."*
+> *"Honestly, fair question. That's the right thing to push back on. Plan 4 is roughly 4× the premium of Plan 1, but the headline insured amounts are about 7.5× higher."*
 
 | | Plan 1 | Plan 4 | Multiplier |
 |---|---|---|---|
@@ -230,15 +230,15 @@ If you have real claim screenshots, show them. Range S$14.50 to S$156 [Video 10]
 
 > *"For roughly 4× the cost, you're getting 7× the value. That's the curve that makes Plan 4 the better dollar for most people I sit with. Want me to run both sets of numbers for your age and class?"* [Video 3, Video 4, Video 7]
 
-## Bonus question — "What happens at age 75?"
+## Bonus question: "What happens at age 75?"
 
 **A:** Basic benefits insured amounts reduce by 50%. For the optional benefits, check the current AIA product summary. Policy itself terminates at age 80.
 
-> *"Get the cover now while you're young — it's at full strength until 75. After that it steps down. After 80 it's gone."* [PS p.3, p.14]
+> *"Get the cover now while you're young. It's at full strength until 75. After that it steps down. After 80 it's gone."* [PS p.3, p.14]
 
 ## The handover-to-Day-4 transition
 
-If a prospect asks Q1-Q5 — they're curious. Today's answers handle them.
+If a prospect asks Q1-Q5, they're curious. Today's answers handle them.
 
 But if they push:
 - *"I'm careful, I won't have an accident"*
@@ -247,7 +247,7 @@ But if they push:
 - *"What's the actual claim probability?"*
 - *"Let me think about it"*
 
-— those are objections. Day 4 has the conviction stories.
+Those are objections. Day 4 has the conviction stories.
 
 ---
 
@@ -310,7 +310,7 @@ But if they push:
 
 8. **The Day 3 answer to Q5 ("Why Plan 4 instead of Plan 1?") leverages what comparative framing?**
 - A) Plan 4 is more popular than Plan 1
-- B) "For 4 times the price, you're getting 7 times the value" — basic premium ~3.8× higher, headline insured amounts 7.5× higher ✓
+- B) "For 4 times the price, you're getting 7 times the value": basic premium ~3.8× higher, headline insured amounts 7.5× higher ✓
 - C) Plan 4 is mandatory for high-net-worth clients
 - D) Plan 4 has fewer exclusions than Plan 1
 
@@ -324,7 +324,7 @@ But if they push:
 
 **Why:** Per Product Summary p.3 and p.14, basic benefits halve from the 75th-birthday renewal and the policy ends at 80. Check the current AIA product summary for when the optional benefits end.
 
-10. **Scenario: a client tells the FC, "I almost never go to a doctor — accident insurance feels useless." Based on Day 3 Q1, which response best uses frequency rather than probability?**
+10. **Scenario: a client tells the FC, "I almost never go to a doctor. Accident insurance feels useless." Based on Day 3 Q1, which response best uses frequency rather than probability?**
 - A) "Statistically only 5% of people claim PA each year"
 - B) "Of all the policies I service, the accident plan is the one I claim for the most. Every week I'm processing one or two claims for clients." ✓
 - C) "You can buy the cheapest plan to feel safe"

@@ -1,27 +1,27 @@
 ---
 week: 4
 day: 18
-title: "Ultimate Critical Cover — The Math + The Q&A — Caps, Enhancer Mechanics, Top 5 Questions"
+title: "Ultimate Critical Cover: The Math + The Q&A: Caps, Enhancer Mechanics, Top 5 Questions"
 primary_source: ultimate-critical-cover-product-summary
 primary_slides: "n/a"
 duration_minutes: 55
 tags: [product-mastery-track, week-4, ultimate-critical-cover]
 ---
-# Day 3 — The Math + The Q&A: Caps, Enhancer Mechanics, Top 5 Client Questions
+# Day 3: The Math + The Q&A: Caps, Enhancer Mechanics, Top 5 Client Questions
 
-> **Today's frame:** Internalise three pieces of math (single-claim base mechanics, Enhancer 50% relapse + 100% Catastrophic top-up, per-episode caps). Then memorise the 5 questions every prospect asks on "unlimited" — and the exact mechanic for each answer. The FC's fluency is the trust test.
+> **Today's frame:** Internalise three pieces of math (single-claim base mechanics, Enhancer 50% relapse + 100% Catastrophic top-up, per-episode caps). Then memorise the 5 questions every prospect asks on "unlimited", and the exact mechanic for each answer. The FC's fluency is the trust test.
 
 ---
 
-# Part 1 — The Numbers: Single-Claim Mechanics, Caps, Enhancer Economics
+# Part 1: The Numbers: Single-Claim Mechanics, Caps, Enhancer Economics
 
-> **The one idea for Part 1:** "Unlimited" means unlimited DIFFERENT major-stage CIs across the policy life — NOT unlimited claims for the same illness. Same-illness recurrence requires the Enhancer (5 named relapse conditions, 50% per claim, 100% total cap) plus a one-time Catastrophic CI Benefit (100% top-up that doesn't reduce base cover).
+> **The one idea for Part 1:** "Unlimited" means unlimited DIFFERENT major-stage CIs across the policy life, NOT unlimited claims for the same illness. Same-illness recurrence requires the Enhancer (5 named relapse conditions, 50% per claim, 100% total cap) plus a one-time Catastrophic CI Benefit (100% top-up that doesn't reduce base cover).
 
 By the end of Part 1 you should be able to: state every key number from memory, draw the Enhancer's relapse + catastrophic mechanics on a whiteboard, recite the per-episode caps without notes, and walk through the Premium Waiver ROI math.
 
 ---
 
-## Base UCC — single-claim per illness
+## Base UCC: single-claim per illness
 
 Critical foundation: only one claim per critical illness stage per illness. Total payouts across all stages of one illness cannot exceed 100% of coverage amount [PS p.3-4].
 
@@ -29,7 +29,7 @@ Critical foundation: only one claim per critical illness stage per illness. Tota
 
 This is why the Enhancer matters:
 
-> *"The most common CIs — cancer, heart attack — often recur. But the base plan only covers once. That's why the Enhancer matters."* [Video 2]
+> *"The most common CIs (cancer, heart attack) often recur. But the base plan only covers once. That's why the Enhancer matters."* [Video 2]
 
 > *"For just $7 more a month, you get coverage if cancer or heart attack comes back."* [Video 2]
 
@@ -40,14 +40,14 @@ This is why the Enhancer matters:
 | Early Stage per episode | S$350,000 per life across all UCC policies (same insured, same CI) [Brochure p.14] |
 | Intermediate Stage per episode | S$350,000 per life [Brochure p.14] |
 | Combined Early + Intermediate (across all stages) | 500% of coverage amount in aggregate [PS p.4] |
-| Major Stage — Angioplasty & Other Invasive Treatment for Coronary Artery | 10% of Current Insured Amount, **capped at S$25,000** [PS p.3] |
+| Major Stage: Angioplasty & Other Invasive Treatment for Coronary Artery | 10% of Current Insured Amount, **capped at S$25,000** [PS p.3] |
 | Survival period (all stages) | 7 days from diagnosis or surgery [PS p.3] |
 | 90-day waiting period (cardiac + cancer) | Heart Attack of Specified Severity, Major Cancer, Coronary Artery By-pass Surgery, Angioplasty, Other Serious Coronary Artery Disease [PS p.7] |
 | Death Benefit (non-accidental) | 5% of Insured Amount [PS p.1-2] |
 | Accidental Death Benefit | 100% of Insured Amount, capped at S$5,000,000 aggregate [PS p.1-2] |
 | CI per-life limit (across all AIA CI policies) | S$3,000,000 [PS p.11] |
 
-## The Enhancer — what it adds
+## The Enhancer: what it adds
 
 ### Ultimate Relapse Critical Illness Benefit
 
@@ -64,20 +64,20 @@ Pays the lower of **50% of coverage amount or current insured amount** per relap
 
 **Relapse waiting period:** 2 years from prior admitted claim of the same illness [Enhancer p.6].
 
-### Catastrophic CI Benefit — the asymmetric add-on
+### Catastrophic CI Benefit: the asymmetric add-on
 
 > *"The Catastrophic CI Benefit pays an additional 100% of your coverage amount, regardless of any claims made previously, and this payout does not reduce the coverage amount of your AIA Ultimate Critical Cover."* [Brochure p.4]
 
 5 Catastrophic conditions:
-1. Major Cancer (Catastrophic — Stage IV with distant metastasis)
-2. Heart Attack (Catastrophic — ejection fraction persistently <30%, NYHA Class IV)
+1. Major Cancer (Catastrophic: Stage IV with distant metastasis)
+2. Heart Attack (Catastrophic: ejection fraction persistently <30%, NYHA Class IV)
 3. Major Organ Transplant (heart and lung simultaneously)
-4. Stroke (Catastrophic — permanent loss of 3 of 6 ADLs)
-5. Paralysis (Catastrophic — total irreversible loss of all four limbs ≥6 weeks)
+4. Stroke (Catastrophic: permanent loss of 3 of 6 ADLs)
+5. Paralysis (Catastrophic: total irreversible loss of all four limbs ≥6 weeks)
 
 [Enhancer p.7-8, Brochure p.4]
 
-This is the **one-time 100% top-up** — pays on first eligible diagnosis, doesn't reduce base coverage.
+This is the **one-time 100% top-up**: pays on first eligible diagnosis, doesn't reduce base coverage.
 
 ## Sample premium build (20-yo non-smoker, S$100,000 cover, To Age 65)
 
@@ -115,7 +115,7 @@ Asymmetric risk-reward.
 |---|---|
 | Critical Protector Waiver of Premium (II) | 72 major-stage CIs |
 | Early Critical Protector Waiver of Premium (II) | 149 early/intermediate/major CIs |
-| Payor Benefit / Early Critical Protector Payor Benefit (II) | For child policies — waives child's premium until child's 25th birthday or end of waiver rider term, whichever is earlier |
+| Payor Benefit / Early Critical Protector Payor Benefit (II) | For child policies: waives child's premium until child's 25th birthday or end of waiver rider term, whichever is earlier |
 
 [Brochure p.5]
 
@@ -141,33 +141,33 @@ Asymmetric risk-reward.
 
 ---
 
-# Part 2 — Top 5 Client Questions: Crisp, Scripted Answers
+# Part 2: Top 5 Client Questions: Crisp, Scripted Answers
 
-> **The one idea for Part 2:** Five questions cover ~80% of what comes up in a real meeting. Each hinges on the small print of "unlimited." Memorise the exact mechanic — the prospect's fluency test is asking the same question 3 different ways.
+> **The one idea for Part 2:** Five questions cover ~80% of what comes up in a real meeting. Each hinges on the small print of "unlimited." Memorise the exact mechanic. The prospect's fluency test is asking the same question 3 different ways.
 
 By the end of Part 2 you should be able to deliver each answer in under 30 seconds with a closing question.
 
 ---
 
-## Q1 — "Is UCC really unlimited?"
+## Q1: "Is UCC really unlimited?"
 
 **A:** Unlimited for major-stage claims across **different** critical illnesses, with a 12-month reset between claims. Same-illness recurrence requires the Enhancer rider, which pays the lower of 50% of cover or current insured amount per relapse, capped at 100% of coverage in total.
 
 [Sources: PS p.3, Enhancer p.1-2, Video 2]
 
-## Q2 — "What does the 100% reset actually mean?"
+## Q2: "What does the 100% reset actually mean?"
 
 **A:** Quoting the Product Summary directly:
 
 > *"If your basic policy is in force 12 months after the date of the latest diagnosed critical illness, you will enjoy the benefit of having the Current Insured Amount restored to 100%. There is no cap on the number of times the Ultimate Reset Benefit is granted, as long as your basic policy is in force."* [PS p.7]
 
-## Q3 — "What happens to my Early CI cover if I claim?"
+## Q3: "What happens to my Early CI cover if I claim?"
 
 **A:** Total Early + Intermediate payouts across all UCC policies covering the same insured cannot exceed S$350,000 per life for the same CI. Combined Early + Intermediate stage payouts cannot exceed 500% of coverage amount in aggregate. Each stage of a critical illness can only be claimed once.
 
 [Sources: PS p.4, Brochure p.14]
 
-## Q4 — "What's the survival period and waiting period?"
+## Q4: "What's the survival period and waiting period?"
 
 **A:** Three waiting periods to know:
 
@@ -181,7 +181,7 @@ The 90-day waiting applies specifically to: Heart Attack of Specified Severity, 
 
 [Sources: PS p.3, p.7, Enhancer p.6]
 
-## Q5 — "What if I die — does my family get anything?"
+## Q5: "What if I die, does my family get anything?"
 
 **A:** Yes, but UCC is pure-CI. Death benefits are limited:
 
@@ -192,13 +192,13 @@ The 90-day waiting applies specifically to: Heart Attack of Specified Severity, 
 
 The policy terminates upon either payout.
 
-For full death cover, the prospect needs GPP / Term / PLP — UCC is the CI layer, not the death layer.
+For full death cover, the prospect needs GPP / Term / PLP. UCC is the CI layer, not the death layer.
 
 [Sources: PS p.1-2, Brochure p.3]
 
-## Bonus question — "Will Vitality help?"
+## Bonus question: "Will Vitality help?"
 
-**A:** Yes — AIA Vitality offers an immediate **10% premium discount** on UCC and the UCC Enhancer for the first year, with future discounts up to **15%** based on Vitality status. Annual adjustment by Bronze (+2%) / Silver (+1%) / Gold (-1%) / Platinum (-2%); minimum cumulative 85%, maximum 100%.
+**A:** Yes, AIA Vitality offers an immediate **10% premium discount** on UCC and the UCC Enhancer for the first year, with future discounts up to **15%** based on Vitality status. Annual adjustment by Bronze (+2%) / Silver (+1%) / Gold (-1%) / Platinum (-2%); minimum cumulative 85%, maximum 100%.
 
 [Sources: PS p.9, Brochure p.8]
 
@@ -206,16 +206,16 @@ For full death cover, the prospect needs GPP / Term / PLP — UCC is the CI laye
 
 ## The handover to Day 4
 
-If a prospect asks Q1–Q5 — they're curious. Today's answers handle them.
+If a prospect asks Q1–Q5, they're curious. Today's answers handle them.
 
 But if they push:
 - *"I already have CI in my GPP / PLP"*
-- *"Multi-claim is rare — is it worth it?"*
+- *"Multi-claim is rare. Is it worth it?"*
 - *"Early CI redundant"*
 - *"Recurrence probability?"*
 - *"Competitor X looks similar"*
 
-— those are objections. Day 4 Part 1 has the 5 conviction stories.
+Those are objections. Day 4 Part 1 has the 5 conviction stories.
 
 ---
 
@@ -266,7 +266,7 @@ But if they push:
 - C) ~S$50,000 paid in rider premiums
 - D) Rider premiums increase year-over-year
 
-**Why:** With no claim across the 50 years, the prospect pays approximately S$8,400 in rider premiums and never uses the waiver — the trade-off in the asymmetric risk-reward framing [Video 7].
+**Why:** With no claim across the 50 years, the prospect pays approximately S$8,400 in rider premiums and never uses the waiver: the trade-off in the asymmetric risk-reward framing [Video 7].
 
 7. **Which of the following is the correct UCC death-benefit structure?**
 - A) 100% on all deaths, capped at S$3M
@@ -293,7 +293,7 @@ But if they push:
 **Why:** Survival period is 7 days from diagnosis or surgery; 90-day waiting on the named cardiac and cancer conditions runs from issue/reinstatement; the Enhancer's relapse benefit requires 2 years between same-illness claims [PS p.3, p.7, Enhancer p.6].
 
 10. **Aileen, 35, asks: "If I get diagnosed with major cancer at year 1.5 of my UCC policy, will I be paid?" Based on the waiting period rules, what should the FC say?**
-- A) "No claim possible — the 90-day waiting period excludes all cancer claims for the first year."
+- A) "No claim possible: the 90-day waiting period excludes all cancer claims for the first year."
 - B) "Yes, the 90-day waiting on Major Cancer is from policy issue, so 1.5 years in is well past it; you'd need to satisfy the 7-day survival period from diagnosis." ✓
 - C) "Major cancer is excluded under UCC."
 - D) "You must wait 2 years from issue to claim cancer."

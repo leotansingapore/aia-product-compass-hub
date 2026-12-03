@@ -1,21 +1,21 @@
 ---
 week: 4
 day: 20
-title: "Ultimate Critical Cover — Compliance + Close — 6 Compliance Pillars + Term-Then-Rider Close"
+title: "Ultimate Critical Cover: Compliance + Close: 6 Compliance Pillars + Term-Then-Rider Close"
 primary_source: ultimate-critical-cover-product-summary
 primary_slides: "n/a"
 duration_minutes: 50
 tags: [product-mastery-track, week-4, ultimate-critical-cover]
 ---
-# Day 5 — Compliance + Close: 6 Compliance Pillars + Term-Then-Rider Close
+# Day 5: Compliance + Close: 6 Compliance Pillars + Term-Then-Rider Close
 
 > **Today's frame:** State the 6 compliance pillars in your own voice, in plain English, before the prospect signs. Then close on the prospect's choice of term, sequence the Enhancer (default) and ECPWP (after term), and hand off Teladoc/WhiteCoat/Vitality at delivery. The prospect who signs is also the prospect who refers.
 
 ---
 
-# Part 1 — Compliance + Risk Disclosures (6 Pillars)
+# Part 1: Compliance + Risk Disclosures (6 Pillars)
 
-> **The frame for Part 1:** Six structural items — 14-day free-look, 7-day survival, 90-day waiting, 2-year Enhancer relapse interval, pre-existing exclusion, no cash value — are real. Use each as an objection reframe when it comes up naturally, not as a defensive block before signature. The LIA 2019 standard definitions cover the 37 severe-stage conditions; the early/intermediate definitions are AIA-determined.
+> **The frame for Part 1:** Six structural items (14-day free-look, 7-day survival, 90-day waiting, 2-year Enhancer relapse interval, pre-existing exclusion, no cash value) are real. Use each as an objection reframe when it comes up naturally, not as a defensive block before signature. The LIA 2019 standard definitions cover the 37 severe-stage conditions; the early/intermediate definitions are AIA-determined.
 
 By the end of Part 1 you should be able to reframe each of the 6 items as objection-handling, and recognise the few prospects for whom UCC's structural shape (no cash value, 5% non-accidental death benefit) genuinely doesn't fit.
 
@@ -23,7 +23,7 @@ By the end of Part 1 you should be able to reframe each of the 6 items as object
 
 ## The 6 compliance pillars
 
-### Pillar 1 — 14-day free-look period
+### Pillar 1: 14-day free-look period
 
 > *"You have 14 days from receipt of the policy documents to free-look. If you change your mind, you can cancel and get the premium back."* [PS p.8]
 
@@ -32,39 +32,39 @@ Trigger windows:
 - Mailed: 7 days after posting
 - Hand-delivered: 7 days from courier handover
 
-### Pillar 2 — 7-day survival period
+### Pillar 2: 7-day survival period
 
-> *"Survival period — you must survive 7 days from the date of diagnosis or surgical procedure for any claim to be payable."* [PS p.3, Enhancer p.1]
+> *"Survival period: you must survive 7 days from the date of diagnosis or surgical procedure for any claim to be payable."* [PS p.3, Enhancer p.1]
 
 This applies to all stages, all claims.
 
-### Pillar 3 — 90-day waiting period (cardiac and cancer)
+### Pillar 3: 90-day waiting period (cardiac and cancer)
 
-> *"There's a 90-day waiting period for the named cardiac and cancer conditions — heart attack, major cancer, coronary artery bypass, angioplasty, and other serious coronary artery disease — measured from the policy issue or reinstatement date."* [PS p.7]
+> *"There's a 90-day waiting period for the named cardiac and cancer conditions (heart attack, major cancer, coronary artery bypass, angioplasty, and other serious coronary artery disease) measured from the policy issue or reinstatement date."* [PS p.7]
 
 Plus for Catastrophic CI Benefit under the Enhancer: 90-day waiting for Heart Attack (Catastrophic) and Major Cancer (Catastrophic), measured from the later of issue/reinstatement of the basic policy or the supplementary benefit. [Enhancer p.7]
 
-### Pillar 4 — 2-year Enhancer relapse waiting
+### Pillar 4: 2-year Enhancer relapse waiting
 
 > *"The Enhancer's relapse benefit requires 2 years between claims for the same illness. So if you claim for cancer this year, the next cancer claim under the relapse benefit can only be paid 2 years later."* [Enhancer p.6]
 
 This applies to all 5 Ultimate Relapse Critical Illness Conditions.
 
-### Pillar 5 — Pre-existing exclusion
+### Pillar 5: Pre-existing exclusion
 
-> *"Pre-existing conditions are excluded unless declared and specifically accepted at underwriting. Suicide within 1 year of issue or reinstatement returns premiums only — no benefit payable."* [PS p.10-11]
+> *"Pre-existing conditions are excluded unless declared and specifically accepted at underwriting. Suicide within 1 year of issue or reinstatement returns premiums only, no benefit payable."* [PS p.10-11]
 
 The brochure phrasing:
 
 > *"There are exclusions such as pre-existing conditions, whereby no benefits will be payable. Waiting period and survival period are applicable before the benefits will be payable."* [Brochure p.14]
 
-### Pillar 6 — Non-guaranteed premium + zero/low surrender value
+### Pillar 6: Non-guaranteed premium + zero/low surrender value
 
 Two parts:
 
 **Premium not guaranteed:**
 
-> *"Premiums payable for your policy are not guaranteed. These rates may be adjusted based on future experience or to meet our obligations under your policy. But the adjustment is made across the portfolio, not on an individual basis — your premium doesn't go up because YOU claimed."* [PS p.9]
+> *"Premiums payable for your policy are not guaranteed. These rates may be adjusted based on future experience or to meet our obligations under your policy. But the adjustment is made across the portfolio, not on an individual basis. Your premium doesn't go up because YOU claimed."* [PS p.9]
 
 **No cash value / zero surrender value:**
 
@@ -74,17 +74,17 @@ UCC is non-participating, no cash value. Early termination = lose all premiums p
 
 ## Use the six pillars as objection-handling, not a defensive block
 
-The six items above (14-day free-look, 7-day survival, 90-day waiting, 2-year Enhancer relapse interval, pre-existing exclusion, premium-not-guaranteed + no cash value) are real and should be in the prospect's awareness. But don't recite them back-to-back before signature as a defensive block — that plants doubt at the worst moment.
+The six items above (14-day free-look, 7-day survival, 90-day waiting, 2-year Enhancer relapse interval, pre-existing exclusion, premium-not-guaranteed + no cash value) are real and should be in the prospect's awareness. But don't recite them back-to-back before signature as a defensive block. That plants doubt at the worst moment.
 
 Surface them as objection reframes when they come up naturally:
 
-- **"No cash value, no surrender value"** → reframe: UCC is pure CI, decoupled from any cash-value structure. That's precisely the structural reason it's affordable for $1M+ of cover. If you want cash value alongside CI, GPP is the layered product — but it's a different premium conversation.
+- **"No cash value, no surrender value"** → reframe: UCC is pure CI, decoupled from any cash-value structure. That's precisely the structural reason it's affordable for $1M+ of cover. If you want cash value alongside CI, GPP is the layered product, but it's a different premium conversation.
 - **"What if I get diagnosed in the first 90 days?"** → reframe: 90-day waiting is industry-wide and applies to the named cardiac + cancer conditions specifically (not the full list). Honest framing: "no insurer covers Day-1 cancer claims to prevent fraud. Your unrelated CIs are covered from day 1."
 - **"7-day survival is harsh"** → reframe: 7 days is among the shortest survival periods in the market. Many competitor plans require 14 or 30 days. For CI claims that pay out hundreds of thousands, 7 days is the industry's working compromise.
 
 For UCC specifically, the wrong-fit redirects:
 - **"I want cash value"** → UCC isn't the cash-value product. PLP or GPP carries that. UCC's structural decoupling is what makes the multi-claim + unlimited Major-stage claims affordable.
-- **"I want death cover as primary"** → UCC's death benefit is only 5% non-accidental — by design. If death is the primary need, that's a term-life or whole-life conversation. UCC slots in alongside, not instead of.
+- **"I want death cover as primary"** → UCC's death benefit is only 5% non-accidental, by design. If death is the primary need, that's a term-life or whole-life conversation. UCC slots in alongside, not instead of.
 
 ## Coverage caps and aggregate limits to disclose
 
@@ -98,7 +98,7 @@ If the prospect is asking for more cover than the aggregate limit allows, refer 
 
 ## LIA 2019 standard definitions disclosure
 
-> *"The 37 severe-stage critical illness conditions marked in your policy follow the LIA Standard Definitions Version 2019 — that's the industry-standard wording. The early-stage and intermediate-stage definitions are AIA-determined, which means they may differ from a competitor's plan. Read both carefully — I'll point out the key ones."* [PS p.7]
+> *"The 37 severe-stage critical illness conditions marked in your policy follow the LIA Standard Definitions Version 2019. That's the industry-standard wording. The early-stage and intermediate-stage definitions are AIA-determined, which means they may differ from a competitor's plan. Read both carefully. I'll point out the key ones."* [PS p.7]
 
 Important disclosure for cross-shopping prospects.
 
@@ -111,7 +111,7 @@ Important disclosure for cross-shopping prospects.
 
 ---
 
-# Part 2 — The Term-Then-Rider Close, AIA Vitality, Post-Close Handoff
+# Part 2: The Term-Then-Rider Close, AIA Vitality, Post-Close Handoff
 
 > **The one idea for Part 2:** Close on the term, then sequence riders. Enhancer is default. ECPWP comes after the term decision with the asymmetric ROI framing (best case ~557x, worst case ~S$8,400). Hand off Teladoc, WhiteCoat, AIA Vitality before the prospect leaves the meeting.
 
@@ -132,9 +132,9 @@ Don't reverse. If you mention ECPWP before the term is locked, you fragment the 
 
 The choice principle from Video 9:
 
-> *"Always try to give clients a choice — when you give them a choice, no matter which one they choose is still a purchase."*
+> *"Always try to give clients a choice. When you give them a choice, no matter which one they choose is still a purchase."*
 
-## ECPWP — the asymmetric risk-reward close
+## ECPWP: the asymmetric risk-reward close
 
 Frame the rider as a one-way bet:
 
@@ -144,7 +144,7 @@ Frame the rider as a one-way bet:
 >
 > *The worst case is you pay an extra S$8,400 over your lifetime and never use it."*
 
-[Video 7 — verbatim]
+[Video 7, verbatim]
 
 Sample math (25-yo, S$200,000 cover, To Age 75): +S$168/year (~S$15/month). At ~S$1,908/year base premium, claim in year 2 = S$1,908 × 49 = **S$93,492 waived**. That's a ~557x return on the rider in best case.
 
@@ -165,7 +165,7 @@ The annual adjustment by status:
 
 Range: minimum cumulative 85%, maximum 100% [PS p.9].
 
-For health-conscious prospects, this is a real reason to enrol Vitality — set up at delivery.
+For health-conscious prospects, this is a real reason to enrol Vitality, set up at delivery.
 
 ## Other riders to mention if relevant
 
@@ -173,19 +173,19 @@ For health-conscious prospects, this is a real reason to enrol Vitality — set 
 |---|---|
 | Critical Protector Waiver of Premium (II) | 72 major-stage CIs [Brochure p.5] |
 | Early Critical Protector Waiver of Premium (II) | 149 early/intermediate/major CIs [Brochure p.5] |
-| Payor Benefit / Early Critical Protector Payor Benefit (II) | For child policies — waives child's premium until child's 25th birthday or end of waiver rider term, whichever earlier |
+| Payor Benefit / Early Critical Protector Payor Benefit (II) | For child policies: waives child's premium until child's 25th birthday or end of waiver rider term, whichever earlier |
 
 For a prospect buying UCC for a child, Payor Benefit is essentially mandatory.
 
 ## The Teladoc + WhiteCoat handoff at delivery
 
-These are post-sale value-adds — set them up at delivery, not at the close (would dilute the term decision):
+These are post-sale value-adds. Set them up at delivery, not at the close (would dilute the term decision):
 
 ### Teladoc Personal Case Management
 
-> *"You have access to Teladoc Health's Personal Case Management service — a dedicated physician case manager and medical advice from a panel of over 50,000 leading global specialists. Daily service from 0900 to 2100 hrs."* [Brochure p.6]
+> *"You have access to Teladoc Health's Personal Case Management service: a dedicated physician case manager and medical advice from a panel of over 50,000 leading global specialists. Daily service from 0900 to 2100 hrs."* [Brochure p.6]
 
-This is a real benefit for any future medical decision — second opinions on cancer treatment, surgical options, etc.
+This is a real benefit for any future medical decision: second opinions on cancer treatment, surgical options, etc.
 
 ### WhiteCoat Telemedicine + Chronic Home Care
 
@@ -239,11 +239,11 @@ That's the target.
 
 ---
 
-# Case Study Vault — UCC Field Receipts
+# Case Study Vault: UCC Field Receipts
 
 Anonymised CI case studies from real closes. The pattern: most prospects believe they have CI coverage but on inspection have either nothing, an under-coverage figure (e.g., $30-50K), or a hybrid life-plan that erodes on claim.
 
-> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md) — the CI / ECI / Relapse "buffet" analogy, the GPP vs UCC comparison drawing, and the decoupling diagram (term + standalone CI + pure invest) are the three drawings that close most UCC cases.
+> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md). The CI / ECI / Relapse "buffet" analogy, the GPP vs UCC comparison drawing, and the decoupling diagram (term + standalone CI + pure invest) are the three drawings that close most UCC cases.
 
 ### Case Index
 
@@ -256,7 +256,7 @@ Anonymised CI case studies from real closes. The pattern: most prospects believe
 
 ---
 
-## Case U1 — The "company insurance" exposure (Full Suite close)
+## Case U1: The "company insurance" exposure (Full Suite close)
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=ucc-u1) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -301,27 +301,27 @@ Outcome added to the prospect:
 - Accident plan
 - Long-term wealth accumulation engine
 
-**FYC: ~$2K in one hour** (per Leo's chat log). All from "don't always believe your clients when they say they're covered — dig deeper."
+**FYC: ~$2K in one hour** (per Leo's chat log). All from "don't always believe your clients when they say they're covered. Dig deeper."
 
 ### The structural attack script
 
 > *"For many years, you've said you've got 'company insurance.' Let me pull up the actual policy summary with you... ok. Death cover: $60,000. CI cover: $30,000.*
 >
-> *If something happens — death or CI — your family has roughly 5-10 months of your current expenses covered. After that, they're on their own.*
+> *If something happens, death or CI, your family has roughly 5-10 months of your current expenses covered. After that, they're on their own.*
 >
-> *And the part most people don't realise: company insurance lapses the moment you change jobs. The next job, you'll be older, possibly with conditions that make private cover more expensive — or impossible. So this $60K / $30K isn't even guaranteed; it goes away with the job.*
+> *And the part most people don't realise: company insurance lapses the moment you change jobs. The next job, you'll be older, possibly with conditions that make private cover more expensive, or impossible. So this $60K / $30K isn't even guaranteed; it goes away with the job.*
 >
-> *The structural answer: build the actual cover now, while you're young and healthy. $1M term plan for death — that's just $70-100/month at your age. $300K Critical Illness with multi-claim depth — that's another $150/month. Private hospital plan, accident plan, and a wealth slot for retirement. All in, roughly $800-1,000/month. Your family is then properly covered, and the cover doesn't depend on your job."*
+> *The structural answer: build the actual cover now, while you're young and healthy. $1M term plan for death, that's just $70-100/month at your age. $300K Critical Illness with multi-claim depth, that's another $150/month. Private hospital plan, accident plan, and a wealth slot for retirement. All in, roughly $800-1,000/month. Your family is then properly covered, and the cover doesn't depend on your job."*
 
 ---
 
-## Case U2 — The young adult's $200/mo whole-life restructure
+## Case U2: The young adult's $200/mo whole-life restructure
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=ucc-u2) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - Young working adult, paying **$200/mo whole-life plan** placed by parents' family agent years ago
-> - Coverage: **$200K death + $200K TPD + $200K CI + $100K Early CI** — all bundled in one life plan
+> - Coverage: **$200K death + $200K TPD + $200K CI + $100K Early CI**, all bundled in one life plan
 > - **Structural flaw:** once Early CI is claimed, the death / TPD cover is partially terminated; cash value forfeited on full CI claim
 > - Restructure into **GPP term plan with recurring CI coverage + APA** at $1.6K/yr (down from $2.4K/yr), redirecting $800/yr savings into investments
 > - Result at 65 (8%): roughly **+$100K of extra retirement value** + CI cover that pays out repeatedly + death cover intact
@@ -337,7 +337,7 @@ The prospect's bundled $200/mo whole-life is structurally three plans crammed in
 The problems:
 - **Coverage erodes on claim.** Claim Early CI → death cover reduced by claim amount. Claim full CI → death cover wiped and cash value forfeited.
 - **Single-claim limit.** No multi-claim depth. If you recover from cancer and then have a heart attack at 60, the second CI doesn't pay.
-- **Cash-value side is conservative.** The "investment" component projects at ~2-3% p.a. — lower than CPF OA's guaranteed 2.5%.
+- **Cash-value side is conservative.** The "investment" component projects at ~2-3% p.a., lower than CPF OA's guaranteed 2.5%.
 - **Costs more for less coverage.** $2.4K/yr for $200K death + $200K CI. A term plan delivers the same death cover for ~$70/mo ($840/yr) at the same age.
 
 ### The decoupled restructure (3 separate optimised pieces)
@@ -345,7 +345,7 @@ The problems:
 | New structure | Annual premium | What it does |
 |---|---|---|
 | **GPP term plan ($500K-$1M death + $300K recurring CI)** | $1,600 | Cover, decoupled, multi-claim CI |
-| **APA wealth slot** | $9,600 ($800/mo) — assuming the prospect commits more | Pure investment, compounds at 8% |
+| **APA wealth slot** | $9,600 ($800/mo), assuming the prospect commits more | Pure investment, compounds at 8% |
 | **Or just redirect the $800/yr savings** | Saved $800/yr from the original $2,400/yr | Compounded to retirement |
 | **Old whole-life** | $0 (surrender / paid-up) | Loss of bundled cover, but cover replaced by decoupled term |
 
@@ -353,11 +353,11 @@ If just the $800/yr savings is redirected (the lower-commitment version): $800/y
 
 ### The structural attack script
 
-> *"You've had this whole-life plan since you were 18 — your parents' family agent set it up. $200 a month, $200K of death cover, $200K of CI, $100K Early CI. Let me show you what most people don't realise about whole-life plans.*
+> *"You've had this whole-life plan since you were 18. Your parents' family agent set it up. $200 a month, $200K of death cover, $200K of CI, $100K Early CI. Let me show you what most people don't realise about whole-life plans.*
 >
-> *Once you claim for CI, the death cover gets reduced by the same amount. Claim TPD, the cash value goes to zero. The plan partially terminates the moment you actually use it. And it only pays once — if you recover from cancer at 45 and have a heart attack at 60, the second event doesn't pay.*
+> *Once you claim for CI, the death cover gets reduced by the same amount. Claim TPD, the cash value goes to zero. The plan partially terminates the moment you actually use it. And it only pays once: if you recover from cancer at 45 and have a heart attack at 60, the second event doesn't pay.*
 >
-> *Same $200 a month, decoupled: a term plan with recurring CI multi-claim ($500K-$1M death + $300K CI that pays multiple times) for about $130 a month, and you save $70 a month — roughly $800 a year — to invest in APA. That $800 invested over the next 35 years at 8% compounds to about $100K at retirement.*
+> *Same $200 a month, decoupled: a term plan with recurring CI multi-claim ($500K-$1M death + $300K CI that pays multiple times) for about $130 a month, and you save $70 a month, roughly $800 a year, to invest in APA. That $800 invested over the next 35 years at 8% compounds to about $100K at retirement.*
 >
 > *Yes, you lose the surrender value from the existing whole-life. But you gain: CI cover that pays out repeatedly, death cover that stays intact, and an additional ~$100K of liquid retirement savings. More coverage, more cash value, more flexibility."*
 
@@ -365,7 +365,7 @@ If just the $800/yr savings is redirected (the lower-commitment version): $800/y
 
 ---
 
-## Case U3 — The GPP-only upsell to add Early CI
+## Case U3: The GPP-only upsell to add Early CI
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=ucc-u3) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -380,34 +380,34 @@ If just the $800/yr savings is redirected (the lower-commitment version): $800/y
 
 > *"Think of CI claims as a buffet. There are three tables.*
 >
-> *The **Major CI buffet** is the biggest — unlimited servings of every dish. Stage 3 cancer, severe stroke, major heart attack, every late-stage illness. You can claim as many times as you need, as long as it's a different illness. That's what your GPP covers right now.*
+> *The **Major CI buffet** is the biggest: unlimited servings of every dish. Stage 3 cancer, severe stroke, major heart attack, every late-stage illness. You can claim as many times as you need, as long as it's a different illness. That's what your GPP covers right now.*
 >
-> *But there's a second table — the **Early CI buffet**. It covers Stage 0 cancer, carcinoma in situ, mild stroke, early-stage heart attack. Up to 5 servings — meaning up to 5 separate Early CI claims over your life. Same illnesses as Major CI, but caught earlier and claimable when the diagnosis is far less severe.*
+> *But there's a second table: the **Early CI buffet**. It covers Stage 0 cancer, carcinoma in situ, mild stroke, early-stage heart attack. Up to 5 servings, meaning up to 5 separate Early CI claims over your life. Same illnesses as Major CI, but caught earlier and claimable when the diagnosis is far less severe.*
 >
-> *The third table — **Relapse** — is for 5 specific illnesses: cancer, heart attack, stroke, organ transplant, and one more. If you've already claimed and recovered, you can come back to the buffet 2 years later and claim again for the same illness.*
+> *The third table, **Relapse**, is for 5 specific illnesses: cancer, heart attack, stroke, organ transplant, and one more. If you've already claimed and recovered, you can come back to the buffet 2 years later and claim again for the same illness.*
 >
-> *Right now you're at the Major CI buffet only. Most of the cases that actually arise — and the ones where early intervention matters most — are at the Early CI buffet. Adding the Early CI layer is roughly $150-180/month for $300K of recurring multi-claim coverage. The earlier the diagnosis, the easier the recovery, and the less your career and income get disrupted."*
+> *Right now you're at the Major CI buffet only. Most of the cases that actually arise, and the ones where early intervention matters most, are at the Early CI buffet. Adding the Early CI layer is roughly $150-180/month for $300K of recurring multi-claim coverage. The earlier the diagnosis, the easier the recovery, and the less your career and income get disrupted."*
 
 ### Why this case is structurally important
 
-- **Most CI claims are caught early.** Carcinoma in situ, Stage 0 / Stage 1 cancer, mild stroke, early Type 2 diabetes complications — these are the diagnoses that show up at routine medical checkups in your 40s-50s.
+- **Most CI claims are caught early.** Carcinoma in situ, Stage 0 / Stage 1 cancer, mild stroke, early Type 2 diabetes complications. These are the diagnoses that show up at routine medical checkups in your 40s-50s.
 - **GPP alone misses these.** The prospect thinks they have "CI cover" but doesn't realise the GPP covers Major CI only.
 - **Cost is modest compared to the gap closed.** $1,852-2,185/yr buys $300K of recurring Early CI coverage with multi-claim depth.
 
 ### The structural attack
 
-> *"You bought GPP at 25, 13 years ago. Major CI cover is solid. But the medical landscape has shifted — most serious illnesses now get caught at Stage 0 or Stage 1, before they qualify for Major CI claims. Your GPP wouldn't pay out for those.*
+> *"You bought GPP at 25, 13 years ago. Major CI cover is solid. But the medical landscape has shifted: most serious illnesses now get caught at Stage 0 or Stage 1, before they qualify for Major CI claims. Your GPP wouldn't pay out for those.*
 >
 > *The Early CI rider closes that gap. $300K of recurring Early CI cover until 65 is about $150-180 a month. Over 27 years to retirement, that's roughly $48K-$58K of total premium for what could be a $300K-$1.5M (multi-claim) payout if cancer / heart attack / stroke gets caught early. Single biggest gap-close move in the CI category."*
 
 ---
 
-## Case U4 — The pre-retiree CI restructure to standalone multi-claim
+## Case U4: The pre-retiree CI restructure to standalone multi-claim
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=ucc-u4) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
-> - Pre-retiree (~55), has **CI bundled inside a $100K whole-life plan** — single-claim only, cover erodes on claim
+> - Pre-retiree (~55), has **CI bundled inside a $100K whole-life plan**, single-claim only, cover erodes on claim
 > - Existing whole-life cash value: ~$33K (modest, but unlocks if surrendered or paid-up)
 > - Restructure: replace bundled $100K CI with **$300K recurring multi-claim Early CI (UCC) + term-rider death cover**
 > - Pricing comparison: **$96/mo new structure vs $108/mo old structure = $12/mo more for 3× CI cover + multi-claim + recurring**
@@ -417,7 +417,7 @@ If just the $800/yr savings is redirected (the lower-commitment version): $800/y
 
 - **CI risk peaks 50-70.** This is the window where the prospect's CI exposure is highest, and where multi-claim depth matters most (e.g., one cancer event in 50s, recovery, possible secondary event in 60s).
 - **Bundled life-plan CI doesn't multi-claim.** Single-claim only, and the death cover gets reduced.
-- **Cash value forfeited on full CI claim** — the prospect's "retirement savings" inside the whole-life evaporates.
+- **Cash value forfeited on full CI claim**: the prospect's "retirement savings" inside the whole-life evaporates.
 
 ### The restructure setup
 
@@ -437,11 +437,11 @@ Net change for the prospect:
 
 ### The structural attack script
 
-> *"Your current life plan gives you $100K of CI cover, single-claim. If you have one CI event, the cover pays out and your death cover reduces. If a second CI event happens later — different illness, same body — the policy doesn't pay again. Your cash value is also gone the moment the CI claim is paid.*
+> *"Your current life plan gives you $100K of CI cover, single-claim. If you have one CI event, the cover pays out and your death cover reduces. If a second CI event happens later (different illness, same body), the policy doesn't pay again. Your cash value is also gone the moment the CI claim is paid.*
 >
-> *At 55, your CI risk window is just starting. Most prospects in their 50s and 60s will have either a cancer scare, a cardiovascular event, or a metabolic complication — and the chance of more than one event over 20 years is meaningful.*
+> *At 55, your CI risk window is just starting. Most prospects in their 50s and 60s will have either a cancer scare, a cardiovascular event, or a metabolic complication, and the chance of more than one event over 20 years is meaningful.*
 >
-> *Restructure: standalone $300K recurring multi-claim CI from UCC, plus a separate term rider for death cover. Same monthly outflow — actually $12/mo cheaper. 3× the CI cover, multi-claim depth, death cover doesn't erode on CI claim, and your existing $33K cash value gets released as an APA top-up to compound for retirement. Multiple wins from one restructure."*
+> *Restructure: standalone $300K recurring multi-claim CI from UCC, plus a separate term rider for death cover. Same monthly outflow, actually $12/mo cheaper. 3× the CI cover, multi-claim depth, death cover doesn't erode on CI claim, and your existing $33K cash value gets released as an APA top-up to compound for retirement. Multiple wins from one restructure."*
 
 ---
 
@@ -504,23 +504,23 @@ Net change for the prospect:
 
 8. **A prospect asks "Will my premium go up because I claimed?" What is the correct compliance disclosure?**
 - A) "Yes, claimants get individual premium loadings."
-- B) "Premiums are not guaranteed and may be adjusted, but the adjustment is made across the portfolio, not on an individual basis — your premium does not go up because YOU claimed." ✓
-- C) "Premiums are guaranteed for life — they will never change."
+- B) "Premiums are not guaranteed and may be adjusted, but the adjustment is made across the portfolio, not on an individual basis. Your premium does not go up because YOU claimed." ✓
+- C) "Premiums are guaranteed for life. They will never change."
 - D) "I cannot answer that question."
 
 **Why:** Pillar 6 disclosure clarifies premiums are non-guaranteed and may be adjusted, but adjustments are portfolio-wide rather than triggered by an individual's claim [PS p.9].
 
 9. **A prospect's primary need is death cover and they want surrender value. What is the correct wrong-fit disclosure?**
 - A) Sell them UCC anyway and explain it later
-- B) "UCC has no cash value, and the death benefit is only 5% non-accidental — if death cover is your primary need, UCC is not the right plan; let's look at GPP, Term, or PLP instead." ✓
+- B) "UCC has no cash value, and the death benefit is only 5% non-accidental. If death cover is your primary need, UCC is not the right plan; let's look at GPP, Term, or PLP instead." ✓
 - C) "Buy UCC and cancel after the free-look period."
 - D) Tell them the death benefit is 100%.
 
-**Why:** The wrong-fit call-out tells the prospect honestly when UCC is wrong for them — including primary death-cover needs, where UCC's 5% non-accidental death benefit makes it unsuitable.
+**Why:** The wrong-fit call-out tells the prospect honestly when UCC is wrong for them, including primary death-cover needs, where UCC's 5% non-accidental death benefit makes it unsuitable.
 
 10. **The 37 severe-stage critical illness conditions on UCC follow which definitional standard, and how should the FC frame this for a cross-shopping prospect?**
 - A) AIA-determined for all 150 conditions, no industry standard
-- B) The 37 severe-stage conditions follow LIA Standard Definitions Version 2019 (industry-standard wording); the early- and intermediate-stage definitions are AIA-determined and may differ from competitors — read both carefully ✓
+- B) The 37 severe-stage conditions follow LIA Standard Definitions Version 2019 (industry-standard wording); the early- and intermediate-stage definitions are AIA-determined and may differ from competitors. Read both carefully ✓
 - C) MAS-issued definitions for all conditions
 - D) WHO definitions applied across all stages
 

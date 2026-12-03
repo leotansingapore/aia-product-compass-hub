@@ -125,7 +125,7 @@ export default function ProductMasteryHub() {
           <div className="flex-1 min-w-0">
             <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Required</p>
             <h3 className="text-sm sm:text-base font-bold font-serif leading-snug">Core Training</h3>
-            <p className="text-xs text-muted-foreground line-clamp-1">Library of all AIA core-product training modules — deep dives, slides, and product videos.</p>
+            <p className="text-xs text-muted-foreground line-clamp-1">Library of all AIA core-product training modules: deep dives, slides, and product videos.</p>
           </div>
           <ChevronRight className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
         </Link>
@@ -201,7 +201,7 @@ export default function ProductMasteryHub() {
                           Watch first
                         </div>
                         <div className="text-[12px] text-muted-foreground line-clamp-1">
-                          AIA training course — watch before drilling this week
+                          AIA training course. Watch before drilling this week
                         </div>
                       </div>
                     </div>
@@ -238,7 +238,7 @@ export default function ProductMasteryHub() {
                     ) : (
                       <span className="h-3.5 w-3.5 rounded-full border border-muted-foreground/40 shrink-0" />
                     );
-                    const dayTitle = d.title.replace(`${week.title} \u2014 `, "");
+                    const dayTitle = d.title.replace(`${week.title} \u2014 `, "").replace(`${week.title}: `, "");
                     return (
                       <li key={d.dayNumber} className="flex items-center gap-2 text-[13px]">
                         {StatusIcon}

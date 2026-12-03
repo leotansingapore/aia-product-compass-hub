@@ -1,21 +1,21 @@
 ---
 week: 6
 day: 26
-title: "Solitaire PA — Solitaire PA Foundations — Universal-Fit + Partial-Disability Gap"
+title: "Solitaire PA: Solitaire PA Foundations: Universal-Fit + Partial-Disability Gap"
 primary_source: solitaire-pa-product-summary
 primary_slides: "n/a"
 duration_minutes: 50
 tags: [product-mastery-track, week-6, solitaire-pa]
 ---
-# Day 1 — Solitaire PA Foundations: Universal-Fit + Partial-Disability Gap
+# Day 1: Solitaire PA Foundations: Universal-Fit + Partial-Disability Gap
 
-> **Today's frame:** Solitaire PA sits between the hospital plan and the life/CI cover. It's universally suitable — almost every prospect has a gap here. The signature pitch is the partial-disability gap diagram: TPD claims trigger only on lose-two-of-any. The Schedule of Indemnity pays on lose-one (single finger, single eye, single ear, fracture-with-non-union).
+> **Today's frame:** Solitaire PA sits between the hospital plan and the life/CI cover. It's universally suitable. Almost every prospect has a gap here. The signature pitch is the partial-disability gap diagram: TPD claims trigger only on lose-two-of-any. The Schedule of Indemnity pays on lose-one (single finger, single eye, single ear, fracture-with-non-union).
 
 ---
 
-# Part 1 — Solitaire PA in 5 Minutes: What It Is, Who It's For, Why It Exists
+# Part 1: Solitaire PA in 5 Minutes: What It Is, Who It's For, Why It Exists
 
-Hospital plans cover inpatient (at least 6 hours warded or a surgical procedure). Life/CI plans cover catastrophic events (death, TPD-strict, major CI). Solitaire PA covers everything in the middle — outpatient injury, minor accidents, partial disability — for as little as S$0.62/day.
+Hospital plans cover inpatient (at least 6 hours warded or a surgical procedure). Life/CI plans cover catastrophic events (death, TPD-strict, major CI). Solitaire PA covers everything in the middle (outpatient injury, minor accidents, partial disability) for as little as S$0.62/day.
 
 By the end of Part 1 you should be able to describe Solitaire PA in two sentences, name the four plan tiers, state the four most-quoted numbers cold, and recognise why this is universal-fit.
 
@@ -23,9 +23,9 @@ By the end of Part 1 you should be able to describe Solitaire PA in two sentence
 
 ## What Solitaire PA actually is
 
-A SGD-denominated, **yearly-renewable Personal Accident plan** issued by AIA. Covers death, dismemberment, partial disability, accident medical reimbursement, TCM, and various accident-specific benefits. **No medical underwriting** — guaranteed issue.
+A SGD-denominated, **yearly-renewable Personal Accident plan** issued by AIA. Covers death, dismemberment, partial disability, accident medical reimbursement, TCM, and various accident-specific benefits. **No medical underwriting**, guaranteed issue.
 
-Definition of "accident" — memorise:
+Definition of "accident", memorise:
 
 > *"Accident = unexpected and unintentional. NOT self-inflicted... NOT minor illnesses (cough, fever don't count)."* [Video 1, Video 6]
 
@@ -46,11 +46,11 @@ Specific exposures **policy-extended in**:
 
 Don't lead with a slogan. Open with a discovery question that surfaces the prospect's own thinking:
 
-> *"Out of curiosity — if your kid sliced their hand chopping veg and needed stitches at KK Hospital tomorrow, do you know if any of your existing policies actually pay for that?"*
+> *"Out of curiosity, if your kid sliced their hand chopping veg and needed stitches at KK Hospital tomorrow, do you know if any of your existing policies actually pay for that?"*
 
 Most prospects pause. Then bridge:
 
-> *"That's the gap Solitaire PA fills — outpatient injury, food poisoning, insect bites, partial-disability events. Your hospital plan only kicks in if you're warded six hours or have surgery. Your life and CI only trigger on the catastrophic stuff. Everything in between sits in this product."*
+> *"That's the gap Solitaire PA fills: outpatient injury, food poisoning, insect bites, partial-disability events. Your hospital plan only kicks in if you're warded six hours or have surgery. Your life and CI only trigger on the catastrophic stuff. Everything in between sits in this product."*
 
 The brochure framings (use sparingly, as flavour):
 
@@ -84,39 +84,39 @@ Plus the issue ages: **16–70 last birthday** for new entries, renewals to age 
 
 ## Universal-fit positioning
 
-> *"Get covered for life's unexpected accidents — without medical checkups."* [Video 2]
+> *"Get covered for life's unexpected accidents, without medical checkups."* [Video 2]
 
 > *"Accidents are among the top causes of hospitalisation in Singapore."* [Brochure p.1, citing MOH 2024]
 
 Every prospect:
 - Office worker (Class 1-2): low-risk but still needs cover for weekend activities, commute, food poisoning
-- Manual labour (Class 3-4): higher claim probability — the loaded premium is justified
+- Manual labour (Class 3-4): higher claim probability, the loaded premium is justified
 - Active lifestyle (cycling, sports): essential
 - Parents of young children: one stitches event = S$280 you'd pay out of pocket
-- Pre-retirees: cover steps down at 75 — get it now while still cheap
-- Frequent travellers: 24/7 worldwide — covers overseas accidents
+- Pre-retirees: cover steps down at 75, get it now while still cheap
+- Frequent travellers: 24/7 worldwide, covers overseas accidents
 
 ## Who this plan is NOT for
 
-Be straight about who the plan doesn't suit — cushion first, then the honest disqualifier:
+Be straight about who the plan doesn't suit. Cushion first, then the honest disqualifier:
 
-> *"To be honest — Solitaire PA isn't right for everyone. If you've got a genuinely portable, lifetime employer group PA with no caps that follows you across jobs, you may not need this. Or if you'd actually rather just absorb outpatient bills from cash without ever bothering to claim, this isn't your plan. For most people though, neither of those holds."*
+> *"To be honest, Solitaire PA isn't right for everyone. If you've got a genuinely portable, lifetime employer group PA with no caps that follows you across jobs, you may not need this. Or if you'd actually rather just absorb outpatient bills from cash without ever bothering to claim, this isn't your plan. For most people though, neither of those holds."*
 
 ## The Solitaire PA talk-track (after discovery surfaces the gap)
 
 Three points, in order:
 
-1. **Accidents are unpredictable and high-frequency.** The bills you don't expect are the ones that hurt — and outpatient bills slip through both hospital plans and life cover.
-2. **Your hospital plan only triggers on inpatient.** Six-hour warding minimum, or surgery. Stitches at KK, food poisoning, motorcycle bumps — those come out of your pocket.
-3. **Your life and TPD only trigger on catastrophic events** — lose two arms, two legs, two eyes. Lose one finger or one eye and nothing pays. Solitaire PA's Schedule of Indemnity is where partial losses get paid.
+1. **Accidents are unpredictable and high-frequency.** The bills you don't expect are the ones that hurt, and outpatient bills slip through both hospital plans and life cover.
+2. **Your hospital plan only triggers on inpatient.** Six-hour warding minimum, or surgery. Stitches at KK, food poisoning, motorcycle bumps: those come out of your pocket.
+3. **Your life and TPD only trigger on catastrophic events**: lose two arms, two legs, two eyes. Lose one finger or one eye and nothing pays. Solitaire PA's Schedule of Indemnity is where partial losses get paid.
 
 Starting at S$0.62 a day, no medical check-up. Four plan tiers, Plan 1 to 4. Once the prospect's nodding through these, the natural next move is a permission close: *"Mind if I sketch out what Plan 1 and Plan 4 look like side by side?"*
 
 ---
 
-# Part 2 — The Signature Pitch Concept: The Partial-Disability Coverage Gap
+# Part 2: The Signature Pitch Concept: The Partial-Disability Coverage Gap
 
-Life and TPD plans only pay on lose-TWO. Solitaire PA's Schedule of Indemnity pays on lose-ONE — a single finger phalanx is 5%, a single eye is 100%, a single ear is 25%. At Plan 4 Benefit 4 of S$750,000, a single finger phalanx loss pays S$37,500. Draw the diagram for the prospect; when they see the gap on paper, the case mostly makes itself.
+Life and TPD plans only pay on lose-TWO. Solitaire PA's Schedule of Indemnity pays on lose-ONE: a single finger phalanx is 5%, a single eye is 100%, a single ear is 25%. At Plan 4 Benefit 4 of S$750,000, a single finger phalanx loss pays S$37,500. Draw the diagram for the prospect; when they see the gap on paper, the case mostly makes itself.
 
 By the end of Part 2 you should be able to: draw the partial-disability gap diagram from memory, recite the Schedule of Indemnity highlights, compute partial payouts on the spot for any plan tier, and reframe Solitaire PA from "cheap minor cover" to "the only place partial losses get paid at meaningful sums."
 
@@ -157,15 +157,15 @@ Aggregate cap: **125% of insured amount per accident** [PS p.4].
 
 ## The verbatim scripts
 
-> *"Death coverage — you have to lose two legs, two arms, or two eyes. Accident plan — just one finger."* [Video 3]
+> *"Death coverage: you have to lose two legs, two arms, or two eyes. Accident plan: just one finger."* [Video 3]
 
-> *"Your term plan covers total permanent disability — that means losing two arms, two legs, or two eyes. But what happens if you fracture a bone or lose just one finger? That won't trigger your TPD coverage, but it still impacts your life and income. That's where accident coverage becomes essential."* [Video 5]
+> *"Your term plan covers total permanent disability. That means losing two arms, two legs, or two eyes. But what happens if you fracture a bone or lose just one finger? That won't trigger your TPD coverage, but it still impacts your life and income. That's where accident coverage becomes essential."* [Video 5]
 
 > *"If you get an accident plan, it's only maybe one finger, you know, one eyeball, or one cut, or one ear lost."* [Video 1]
 
 The price-anchor reframe (use when the prospect cross-shops against death cover):
 
-> *"Out of curiosity — you pay roughly $100 to $200 a month for death coverage, and most people I sit with go their whole lives without it ever triggering. Solitaire PA is about $20 a month, and the claim window is the everyday stuff — fall off a bike, burn a hand, food poisoning. Same insurer, very different probability of using it."* [adapted from Video 3]
+> *"Out of curiosity, you pay roughly $100 to $200 a month for death coverage, and most people I sit with go their whole lives without it ever triggering. Solitaire PA is about $20 a month, and the claim window is the everyday stuff: fall off a bike, burn a hand, food poisoning. Same insurer, very different probability of using it."* [adapted from Video 3]
 
 ## Compute partial payouts on the spot
 
@@ -187,7 +187,7 @@ This is the live demo move. Using **Plan 4 Benefit 4 insured amount = S$750,000*
 
 The script:
 
-> *"Let me show you the math live. Plan 4 — your Benefit 4 insured amount is S$750,000. If you lose just ONE finger phalanx — that's a 5% payout. S$37,500 to you. None of your existing covers pay for this."*
+> *"Let me show you the math live. Plan 4: your Benefit 4 insured amount is S$750,000. If you lose just ONE finger phalanx, that's a 5% payout. S$37,500 to you. None of your existing covers pay for this."*
 
 Pull up the calculator if needed. The number lands.
 
@@ -199,9 +199,9 @@ The signature concept reframes Solitaire PA from "cheap minor cover" into the on
 
 ## When NOT to pull out the gap diagram
 
-- **Time-boxed appointment <15 min** — diagram needs 90 seconds; truncate to verbal version
-- **Prospect is hardcore quant** — diagram feels qualitative; switch to claim-frequency stats
-- **Prospect already convinced on PA** — skip the diagram, jump to plan tier comparison
+- **Time-boxed appointment <15 min**: diagram needs 90 seconds; truncate to verbal version
+- **Prospect is hardcore quant**: diagram feels qualitative; switch to claim-frequency stats
+- **Prospect already convinced on PA**: skip the diagram, jump to plan tier comparison
 
 ---
 
@@ -264,8 +264,8 @@ The signature concept reframes Solitaire PA from "cheap minor cover" into the on
 
 8. **In the Day 1 5-minute intro script, the FC names three reasons every prospect needs accident cover. Which reason addresses the partial-disability gap?**
 - A) "Accidents are unpredictable AND high-frequency"
-- B) "Your hospital plan only covers inpatient — six-hour warding minimum or surgery"
-- C) "Your life and TPD coverage only triggers on catastrophic events — lose ONE finger or ONE eye, nothing" ✓
+- B) "Your hospital plan only covers inpatient, six-hour warding minimum or surgery"
+- C) "Your life and TPD coverage only triggers on catastrophic events: lose ONE finger or ONE eye, nothing" ✓
 - D) "Starting at S$0.62 a day, no medical check-up needed"
 
 **Why:** The third pillar of the intro script directly names the lose-one trigger gap that life/TPD does not pay on, which is the partial-disability gap concept.
@@ -280,11 +280,11 @@ The signature concept reframes Solitaire PA from "cheap minor cover" into the on
 
 10. **Scenario: a 34-year-old office worker (Class 1) cycles to work, plays weekend football, and has two children. He has HSGM and a term life plan but no PA. Based on Day 1, what is the most accurate framing?**
 - A) He doesn't need PA because his hospital plan covers all medical events
-- B) He is a universal-fit prospect — outpatient gap exists, lifestyle creates probability, and his term plan won't pay on lose-one partial events ✓
+- B) He is a universal-fit prospect: outpatient gap exists, lifestyle creates probability, and his term plan won't pay on lose-one partial events ✓
 - C) He should buy whole life instead of PA
 - D) He should self-insure outpatient costs because PA is only useful for manual workers
 
-**Why:** Day 1's universal-fit positioning identifies office workers with active lifestyles and dependants as classic Solitaire PA candidates — hospital plan misses outpatient, term plan misses partial disability.
+**Why:** Day 1's universal-fit positioning identifies office workers with active lifestyles and dependants as classic Solitaire PA candidates: hospital plan misses outpatient, term plan misses partial disability.
 
 ## Related
 
