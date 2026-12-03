@@ -207,7 +207,7 @@ function parseDoc(raw: string): ParsedDoc {
         if (!trimmed || horizontalRule.test(trimmed)) continue;
         // Strip leading bold prefix (e.g. "**Brand note:**" or "**Important flag — no IP.**")
         const stripped = trimmed.replace(/^\*\*[^*]+\*\*\s*/, "").trim();
-        const segment = stripped || trimmed.replace(/^\*\*|\*\*$/g, "");
+        const segment = (stripped || trimmed.replace(/^\*\*|\*\*$/g, "")).replace(/\*\*/g, ""); // note renders as plain text, so inline bold would show raw
         currentInsurer.brandNote = ((currentInsurer.brandNote ?? "") + " " + segment).trim();
         continue;
       }
