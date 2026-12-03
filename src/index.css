@@ -263,6 +263,12 @@
     max-width: 40rem;
     margin-inline: auto;
   }
+  /* Base-layer rules lose to utilities, so block margins (tables' sm:mx-0, lists' ml-5) pinned them left of the text. Phones keep the table bleed. */
+  @media (min-width: 640px) {
+    .lesson-measure > * {
+      margin-inline: auto !important;
+    }
+  }
 
   /* Mobile app specific styles */
   .safe-area-pb {
