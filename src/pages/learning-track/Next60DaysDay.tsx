@@ -291,7 +291,7 @@ export default function Next60DaysDay() {
       </div>
 
       {showStickyQuiz && (
-        <div className="pointer-events-none fixed inset-x-0 bottom-16 z-30 px-3 sm:px-4 md:bottom-4" aria-live="polite">
+        <div className="pointer-events-none fixed inset-x-0 bottom-16 z-30 pl-3 pr-20 sm:pl-4 md:bottom-4 md:pr-24 lg:pr-4" aria-live="polite">
           <div className="pointer-events-auto mx-auto max-w-3xl">
             <div className="flex items-center gap-3 rounded-2xl border border-primary/30 bg-background/95 p-2 pl-4 shadow-elegant backdrop-blur">
               <ClipboardCheck className="h-5 w-5 shrink-0 text-primary" />

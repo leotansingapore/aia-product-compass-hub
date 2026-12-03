@@ -637,10 +637,11 @@ export default function First60DaysDay() {
 
       {/* Sticky "Take the quiz" CTA — only when scrolled deep into Read /
           Video / Reflection content, quiz still pending, and the day actually
-          has quiz questions. Sits above the mobile bottom nav. */}
+          has quiz questions. Sits above the mobile bottom nav; the right padding
+          keeps its button out from under the AI launcher below lg. */}
       {showStickyQuiz && (
         <div
-          className="pointer-events-none fixed inset-x-0 bottom-16 z-30 px-3 sm:px-4 md:bottom-4"
+          className="pointer-events-none fixed inset-x-0 bottom-16 z-30 pl-3 pr-20 sm:pl-4 md:bottom-4 md:pr-24 lg:pr-4"
           aria-live="polite"
         >
           <div className="pointer-events-auto mx-auto max-w-3xl">
