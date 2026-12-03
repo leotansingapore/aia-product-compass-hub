@@ -102,6 +102,6 @@ Tomorrow we look at the high-income skills you'll build, which stay with you for
 
 ## Related
 
-- Previous: [[day-01|Day 1 — Why You're Even Reading This]]
-- Next: [[day-03|Day 3 — High-Income Skills You Build Either Way]]
-- Week 1 overview: [[README|Week 1 — The Opportunity]]
+- Previous: [[day-01|Day 1: Why You're Even Reading This]]
+- Next: [[day-03|Day 3: High-Income Skills You Build Either Way]]
+- Week 1 overview: [[README|Week 1: The Opportunity]]

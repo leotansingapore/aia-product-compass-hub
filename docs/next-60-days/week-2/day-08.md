@@ -3,7 +3,7 @@ week: 2
 day: 8
 title: "The intent statement: your pattern interrupt"
 big_idea: "The pattern interrupt is the line that makes your opener sound like you, and today you write it."
-kpi_link: "Week 2 KPI — intent statement v2 delivered to 3 real people"
+kpi_link: "Week 2 KPI: intent statement v2 delivered to 3 real people"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-03-11-intent-statement]]"
   - "[[../_source-articles/prospecting-training-workbook-moneybees]]"
@@ -184,6 +184,6 @@ Usually that means getting more specific. Narrow the audience, sharpen the outco
 
 ## Related
 
-- Previous: [[day-07|Day 7 — The Intent Statement (Framework)]]
-- Next: [[day-09|Day 9 — Positioning: The Objective Advisor]]
-- Week 2 overview: [[README|Week 2 — Your Voice I: Intent & Positioning]]
+- Previous: [[day-07|Day 7: The Intent Statement (Framework)]]
+- Next: [[day-09|Day 9: Positioning: The Objective Advisor]]
+- Week 2 overview: [[README|Week 2: Your Voice I: Intent & Positioning]]

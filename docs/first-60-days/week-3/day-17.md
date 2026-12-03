@@ -28,16 +28,16 @@ By the end of today you should be able to:
 
 ## 1. Mindset is the asset nobody puts on their balance sheet
 
-Day 9 was the mechanical model — assets, liabilities, cash flow, cleanly demonstrated. Two FCs in the same team, same starting income, same mechanics — one ends Year 5 with $300K of real net worth, the other with $1.3M. The mechanics were identical. The 4x gap sat between the ears.
+Day 9 was the mechanical model: assets, liabilities, cash flow, cleanly demonstrated. Two FCs in the same team, same starting income, same mechanics: one ends Year 5 with $300K of real net worth, the other with $1.3M. The mechanics were identical. The 4x gap sat between the ears.
 
 Some asset classes don't show up on any balance sheet but explain more of the outcome than anything that does:
 
-- The decision to save before spending — made ~200 times a year.
-- The decision to pick up the phone instead of the takeaway menu — made every week.
-- The decision to stay 30 minutes past comfort on a call session — made daily.
-- The refusal to blame the market, the upline, the prospect, or the weather — made every time a meeting goes badly.
+- The decision to save before spending, made ~200 times a year.
+- The decision to pick up the phone instead of the takeaway menu, made every week.
+- The decision to stay 30 minutes past comfort on a call session, made daily.
+- The refusal to blame the market, the upline, the prospect, or the weather, made every time a meeting goes badly.
 
-Call it **mindset capital.** It compounds the same way money does, except most people never notice it because it doesn't show up in a number. The four sections below are the four pieces — and they predict more of where you end up than any product knowledge.
+Call it **mindset capital.** It compounds the same way money does, except most people never notice it because it doesn't show up in a number. The four sections below are the four pieces, and they predict more of where you end up than any product knowledge.
 
 ## 2. The definite aim - a goal with edges
 

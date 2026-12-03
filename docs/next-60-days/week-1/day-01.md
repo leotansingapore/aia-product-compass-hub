@@ -3,7 +3,7 @@ week: 1
 day: 1
 title: "Day 1 of your real career: what changes now you're licensed"
 big_idea: "Facts tell, stories sell. Before you pitch anything, the prospect has already asked: why should I give you a chance?"
-kpi_link: "Week 1 KPI — 90-day scorecard signed; intent statement v1 recorded"
+kpi_link: "Week 1 KPI: 90-day scorecard signed; intent statement v1 recorded"
 prerequisite: "[[../../first-60-days/week-10/day-60]]"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-01-15-your-story]]"
@@ -177,6 +177,6 @@ These 7 traits describe the person who makes that call. You choose them each day
 
 ## Related
 
-- Next: [[day-02|Day 2 — The Activity Math]]
-- Previous (prerequisite): [[../../first-60-days/week-10/day-60|First 60 Days — Day 60: Graduation]]
-- Week 1 overview: [[README|Week 1 — Reset & Activate]]
+- Next: [[day-02|Day 2: The Activity Math]]
+- Previous (prerequisite): [[../../first-60-days/week-10/day-60|First 60 Days, Day 60: Graduation]]
+- Week 1 overview: [[README|Week 1: Reset & Activate]]

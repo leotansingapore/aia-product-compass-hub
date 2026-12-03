@@ -3,7 +3,7 @@ week: 5
 day: 29
 title: "The flywheel and the CAR diagnostic"
 big_idea: "Your sales cycle is either slow or self-regenerating. Today you learn how to move from one to the other, and how to find the bottleneck that's stopping you."
-kpi_link: "Week 5 KPI — 10 referral asks made; 3 referrals received"
+kpi_link: "Week 5 KPI: 10 referral asks made; 3 referrals received"
 primary_sources:
   - "[[../_source-articles/social-proof-scripts-and-sales-cycle]]"
   - "[[../_source-articles/strategic-target-list-abc-123]]"
@@ -215,7 +215,7 @@ You probably won't run an event in month 2, so treat this as planning for your s
 
 ## Related
 
-- Previous: [[day-28|Day 28 — The Scripts Day]]
-- Next: [[day-30|Day 30 — Practice: 10 Asks Delivered, 3 Logged]]
-- Week 5 overview: [[README|Week 5 — Referrals From Day One]]
-- Callback: [[../week-1/day-03|Day 3 — Your 90-Day Scorecard]] (CAR scorecard setup)
+- Previous: [[day-28|Day 28: The Scripts Day]]
+- Next: [[day-30|Day 30: Practice: 10 Asks Delivered, 3 Logged]]
+- Week 5 overview: [[README|Week 5: Referrals From Day One]]
+- Callback: [[../week-1/day-03|Day 3: Your 90-Day Scorecard]] (CAR scorecard setup)

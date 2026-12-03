@@ -3,7 +3,7 @@ week: 6
 day: 32
 title: "D profile: direct, dominant, decisive"
 big_idea: "With a D, get to the point in your first sentence. A long intro loses them before you reach the fact-find."
-kpi_link: "Week 6 KPI — 4-profile self-assessment + 4 recorded roleplays"
+kpi_link: "Week 6 KPI: 4-profile self-assessment + 4 recorded roleplays"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-07-22-disc-personality-profiling]]"
   - "[[../_source-holos-decks/disc-personality-profiling]]"
@@ -226,6 +226,6 @@ Avoid procedural closes with a D, where you walk through each step in order, bec
 
 ## Related
 
-- Previous: [[day-31|Day 31 — DISC Overview]]
-- Next: [[day-33|Day 33 — I Profile: Influencing, Social, Expressive]]
-- Week 6 overview: [[README|Week 6 — Reading People I: DISC]]
+- Previous: [[day-31|Day 31: DISC Overview]]
+- Next: [[day-33|Day 33: I Profile: Influencing, Social, Expressive]]
+- Week 6 overview: [[README|Week 6: Reading People I: DISC]]

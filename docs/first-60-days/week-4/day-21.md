@@ -151,7 +151,7 @@ New FCs talk when they're nervous. Top producers know silence is productive.
 
 ## 6. Delivery mistakes that kill the close
 
-Four anti-patterns that sink appointments — separate from the 5-phase structure, these are about how you behave inside the structure. New FCs lose deals here even when their phases are correctly sequenced.
+Four anti-patterns that sink appointments. Separate from the 5-phase structure, these are about how you behave inside the structure. New FCs lose deals here even when their phases are correctly sequenced.
 
 ### The "knowledge trap" - why over-explaining kills the close
 
@@ -159,7 +159,7 @@ A common new-FC failure pattern: the FC has just learned a lot of product detail
 
 The reality:
 
-> *"It's called a 'knowledge trap.' You know too much and you expect that because you gave so much value and info to the client, he needs to buy. But that's actually your downfall."* — your mentor
+> *"It's called a 'knowledge trap.' You know too much and you expect that because you gave so much value and info to the client, he needs to buy. But that's actually your downfall."*, your mentor
 
 The prospect's brain has limited capacity. When you overload it, two things happen:
 

@@ -3,7 +3,7 @@ week: 7
 day: 40
 title: "Objection turnaround: Anchor-Disrupt-Ask, ART and Iceberg"
 big_idea: "An objection is usually a request for more information or reassurance, not a final no. Three tools cover most of what prospects say."
-kpi_link: "Week 7 KPI — 3 pitches delivered — 3 different DISC types, 3 different hot buttons"
+kpi_link: "Week 7 KPI: 3 pitches delivered, 3 different DISC types, 3 different hot buttons"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-08-26-disc-ii]]"
   - "[[../_source-holos-decks/disc-ii]]"
@@ -285,6 +285,6 @@ Loop at most three times in one meeting. If new objections are still coming afte
 
 ## Related
 
-- Previous: [[day-39|Day 39 — Hot Buttons III]]
-- Next: [[day-41|Day 41 — Pitch Mechanics: Confidence + Closing]]
-- Week 7 overview: [[README|Week 7 — Hot Buttons + Pitch Mechanics]]
+- Previous: [[day-39|Day 39: Hot Buttons III]]
+- Next: [[day-41|Day 41: Pitch Mechanics: Confidence + Closing]]
+- Week 7 overview: [[README|Week 7: Hot Buttons + Pitch Mechanics]]

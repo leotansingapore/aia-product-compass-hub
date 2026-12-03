@@ -12,7 +12,7 @@ related_days: [37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
 status_key: "n60-assignment-05-integration-pitch"
 form_fields:
   - "Pitch recording link|text|Loom or Google Drive. 8–15 min continuous take."
-  - "Live delivery or simulation?|text|e.g. 'Live — Thursday FHR with A. (consent to record given)' OR 'Sim with mentor as S-profile prospect'"
+  - "Live delivery or simulation?|text|e.g. 'Live: Thursday FHR with A. (consent to record given)' OR 'Sim with mentor as S-profile prospect'"
   - "Prospect profile (DISC) + primary sales angle (W/R/L/LS)|text|e.g. 'S profile, Risk primary, Legacy secondary'"
   - "Self-score — Intent statement (1-5) + evidence|text|Quote the opener; did it have hook + impression + pattern interrupt + buy-in?"
   - "Self-score — Tonality (1-5) + evidence|text|Certainty on load-bearing lines? Reason on the close?"

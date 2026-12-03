@@ -69,6 +69,6 @@ Tomorrow we do the math on what your time is worth in this business.
 
 ## Related
 
-- Previous: [[day-03|Day 3 — High-Income Skills You Build Either Way]]
-- Next: [[day-05|Day 5 — The Hidden Math: $40 vs $667 an Hour]]
-- Week 1 overview: [[README|Week 1 — The Opportunity]]
+- Previous: [[day-03|Day 3: High-Income Skills You Build Either Way]]
+- Next: [[day-05|Day 5: The Hidden Math: $40 vs $667 an Hour]]
+- Week 1 overview: [[README|Week 1: The Opportunity]]

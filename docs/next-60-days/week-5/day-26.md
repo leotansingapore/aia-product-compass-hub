@@ -3,7 +3,7 @@ week: 5
 day: 26
 title: "The referral asking framework"
 big_idea: "Before you design the ask, understand the referrer: when they refer, what they feel when they do, and whether they know how."
-kpi_link: "Week 5 KPI — 10 referral asks made; 3 referrals received"
+kpi_link: "Week 5 KPI: 10 referral asks made; 3 referrals received"
 primary_sources:
   - "[[../_source-holos-decks/referral-asking]]"
   - "[[../_source-articles/prospecting-training-workbook-moneybees]]"
@@ -232,6 +232,6 @@ Use this when the client has just made the intro and you're sending your first m
 
 ## Related
 
-- Previous: [[day-25|Day 25 — Why New FCs Under-Ask]]
-- Next: [[day-27|Day 27 — Quality of the Ask: Context > Script]]
-- Week 5 overview: [[README|Week 5 — Referrals From Day One]]
+- Previous: [[day-25|Day 25: Why New FCs Under-Ask]]
+- Next: [[day-27|Day 27: Quality of the Ask: Context > Script]]
+- Week 5 overview: [[README|Week 5: Referrals From Day One]]

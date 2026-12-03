@@ -3,7 +3,7 @@ week: 4
 day: 23
 title: "Your pipeline board: tools and weekly review"
 big_idea: "Having no appointments wears you out more than having lots of them. An empty calendar drains your energy, and a packed one keeps you moving, even when it's packed imperfectly."
-kpi_link: "Week 4 KPI — 30 outreaches; 5 appointments booked"
+kpi_link: "Week 4 KPI: 30 outreaches; 5 appointments booked"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-02-19-prospecting]]"
   - "[[../_source-articles/strategic-target-list-abc-123]]"
@@ -245,7 +245,7 @@ The team's rule of thumb is 60% of your calling block on Levels 5-6, 30% on Leve
 
 ## Related
 
-- Previous: [[day-22|Day 22 — Cold Prospecting + ABCD Promises]]
-- Next: [[day-24|Day 24 — Practice: 30 Outreaches, 5 Appointments]]
-- Week 4 overview: [[README|Week 4 — Prospecting at Volume]]
-- Callback: [[../week-1/day-03|Day 3 — Your 90-Day Scorecard]] (CAR diagnostic + revenue-per-appointment math)
+- Previous: [[day-22|Day 22: Cold Prospecting + ABCD Promises]]
+- Next: [[day-24|Day 24: Practice: 30 Outreaches, 5 Appointments]]
+- Week 4 overview: [[README|Week 4: Prospecting at Volume]]
+- Callback: [[../week-1/day-03|Day 3: Your 90-Day Scorecard]] (CAR diagnostic + revenue-per-appointment math)

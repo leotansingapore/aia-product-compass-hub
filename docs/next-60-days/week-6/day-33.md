@@ -3,7 +3,7 @@ week: 6
 day: 33
 title: "I profile: influencing, social, expressive"
 big_idea: "With an I, the relationship comes first. Lead with warmth, then turn it into a firm next step."
-kpi_link: "Week 6 KPI — 4-profile self-assessment + 4 recorded roleplays"
+kpi_link: "Week 6 KPI: 4-profile self-assessment + 4 recorded roleplays"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-07-22-disc-personality-profiling]]"
   - "[[../_source-holos-decks/disc-personality-profiling]]"
@@ -221,6 +221,6 @@ A procedural close, where you walk through each step in order, is too dry for an
 
 ## Related
 
-- Previous: [[day-32|Day 32 — D Profile]]
-- Next: [[day-34|Day 34 — S Profile: Steady, Supportive, Patient]]
-- Week 6 overview: [[README|Week 6 — Reading People I: DISC]]
+- Previous: [[day-32|Day 32: D Profile]]
+- Next: [[day-34|Day 34: S Profile: Steady, Supportive, Patient]]
+- Week 6 overview: [[README|Week 6: Reading People I: DISC]]

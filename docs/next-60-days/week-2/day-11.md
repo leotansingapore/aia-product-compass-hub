@@ -3,7 +3,7 @@ week: 2
 day: 11
 title: "Personal branding P2: content and stories rhythm"
 big_idea: "Feed earns leads. Stories earn trust. Inbox earns sales. One engine, three surfaces."
-kpi_link: "Week 2 KPI — intent statement v2 delivered to 3 real people"
+kpi_link: "Week 2 KPI: intent statement v2 delivered to 3 real people"
 primary_sources:
   - "[[../_source-articles/content-multiplier-rsp-method]]"
   - "[[../_source-articles/instagram-selling-secrets-eric-feng]]"
@@ -232,6 +232,6 @@ Don't run story-selling before week 4 of posting. Those weeks plant three things
 
 ## Related
 
-- Previous: [[day-10|Day 10 — Personal Branding P1: Profile as Compound Asset]]
-- Next: [[day-12|Day 12 — Practice: Deliver Intent Statement to 3 Prospects]]
-- Week 2 overview: [[README|Week 2 — Your Voice I: Intent & Positioning]]
+- Previous: [[day-10|Day 10: Personal Branding P1: Profile as Compound Asset]]
+- Next: [[day-12|Day 12: Practice: Deliver Intent Statement to 3 Prospects]]
+- Week 2 overview: [[README|Week 2: Your Voice I: Intent & Positioning]]

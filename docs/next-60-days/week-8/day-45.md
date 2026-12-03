@@ -3,7 +3,7 @@ week: 8
 day: 45
 title: "Sales angles: wealth, risk, legacy, lifestyle"
 big_idea: "Four angles cover almost every prospect's motivation. Pick the one that matches what this person cares about and the pitch gets much easier to write."
-kpi_link: "Week 8 KPI — 1 live pitch delivered; recorded + self-reviewed"
+kpi_link: "Week 8 KPI: 1 live pitch delivered; recorded + self-reviewed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-03-18-sales-angles]]"
   - "[[../_source-holos-decks/sales-angles]]"
@@ -261,6 +261,6 @@ For the last three prospects you met, note their signals and the primary and sec
 
 ## Related
 
-- Previous: [[day-44|Day 44 — Asking the Right Questions II: Silence as a Tool]]
-- Next: [[day-46|Day 46 — Choosing the Right Angle for This Prospect]]
-- Week 8 overview: [[README|Week 8 — The Pitch]]
+- Previous: [[day-44|Day 44: Asking the Right Questions II: Silence as a Tool]]
+- Next: [[day-46|Day 46: Choosing the Right Angle for This Prospect]]
+- Week 8 overview: [[README|Week 8: The Pitch]]

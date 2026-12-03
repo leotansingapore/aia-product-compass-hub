@@ -3,7 +3,7 @@ week: 4
 day: 24
 title: "Practice: 30 outreaches, 5 appointments booked"
 big_idea: "Week 4 counts when the proof is in your calendar. Five booked slots are worth more than fifty good intentions."
-kpi_link: "Week 4 KPI — 30 outreaches; 5 appointments booked"
+kpi_link: "Week 4 KPI: 30 outreaches; 5 appointments booked"
 practice_submission: loom
 primary_sources:
   - "[[day-19]]"
@@ -206,6 +206,6 @@ If you're short at 6pm on Sunday, use Sunday to close the gap. Week 5 opens auto
 
 ## Related
 
-- Previous: [[day-23|Day 23 — Your Pipeline Board + Weekly Review]]
-- Next: Week 5 unlocks after outreach + appointments + submission — [[../week-5/day-25|Day 25 — Why Newly-Joined FCs Under-Ask]]
-- Week 4 overview: [[README|Week 4 — Prospecting at Volume]]
+- Previous: [[day-23|Day 23: Your Pipeline Board + Weekly Review]]
+- Next: Week 5 unlocks after outreach + appointments + submission: [[../week-5/day-25|Day 25: Why Newly-Joined FCs Under-Ask]]
+- Week 4 overview: [[README|Week 4: Prospecting at Volume]]

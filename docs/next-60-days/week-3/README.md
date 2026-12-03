@@ -22,22 +22,22 @@ Week 4 opens once the posts are live, the DMs have real back-and-forth in them, 
 
 ## The 6 days
 
-- [ ] [[day-13|Day 13 — The 5 Silent Questions]]
+- [ ] [[day-13|Day 13: The 5 Silent Questions]]
   *The 5 checks a prospect runs on your profile before they DM you, and the content pillar map that answers them.*
 
-- [ ] [[day-14|Day 14 — Testimonials That Actually Convert]]
+- [ ] [[day-14|Day 14: Testimonials That Actually Convert]]
   *The pre-during-post structure. How to ask a client for a testimonial you can use. What to post before your first close.*
 
-- [ ] [[day-15|Day 15 — Digital Pipeline Hygiene]]
+- [ ] [[day-15|Day 15: Digital Pipeline Hygiene]]
   *The 4 places leads sit on your IG, plus a 30-minute weekly routine.*
 
-- [ ] [[day-16|Day 16 — The DM Funnel: Reply Scripts]]
+- [ ] [[day-16|Day 16: The DM Funnel: Reply Scripts]]
   *11 texting rules, the 6-step objection reply and hook openers by life stage.*
 
-- [ ] [[day-17|Day 17 — CRAB Framework: Handling Blue Ticks]]
+- [ ] [[day-17|Day 17: CRAB Framework: Handling Blue Ticks]]
   *Care, Reason, Alleviate, Book. The ABC booking format, and when to use CRAB and when to leave it.*
 
-- [ ] [[day-18|Day 18 — Practice: 3 Posts + 5 DMs Opened]]
+- [ ] [[day-18|Day 18: Practice: 3 Posts + 5 DMs Opened]]
   *Ship 3 posts that answer different silent questions and open 5 DM conversations. Screenshot log, Loom and mentor review.*
 
 ---
@@ -82,6 +82,6 @@ Week 4 KPI: 30 outreaches; 5 appointments booked.
 
 ## Related
 
-- Previous week: [[../week-2/README|Week 2 — Your Voice I: Intent & Positioning]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-2/README|Week 2: Your Voice I: Intent & Positioning]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]

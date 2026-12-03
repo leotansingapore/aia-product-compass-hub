@@ -22,22 +22,22 @@ This is the last week of the module, and there's no Week 11. After Day 60 you ru
 
 ## The 6 days
 
-- [ ] [[day-55|Day 55 — Policy Restructuring: When and Ethics]]
+- [ ] [[day-55|Day 55: Policy Restructuring: When and Ethics]]
   *The 5 objectives of a legitimate restructure, the 4 factors to check on existing policies, the cash-value trap, and how to tell whether a restructure serves the client or only you.*
 
-- [ ] [[day-56|Day 56 — After Sales: Onboarding Your First Client]]
+- [ ] [[day-56|Day 56: After Sales: Onboarding Your First Client]]
   *The onboarding checklist, the Day-7, Day-30 and Day-90 rhythm, the free-look period, the fighter posture on hard cases, and small gestures clients remember.*
 
-- [ ] [[day-57|Day 57 — Building Moments: The Touch-Point Calendar]]
+- [ ] [[day-57|Day 57: Building Moments: The Touch-Point Calendar]]
   *Why clients remember moments more than policies, the 4 touchpoint types (Review, Value, Celebration, Reach-out), a yearly cadence, and the 8-Step Recovery conversation.*
 
-- [ ] [[day-58|Day 58 — How a Top Producer Runs a Week]]
+- [ ] [[day-58|Day 58: How a Top Producer Runs a Week]]
   *The three-way split of the week (new business, relationships, systems at roughly 50/35/15%), Monday calling day, the protected meeting grid, and where new FCs' weeks break down.*
 
-- [ ] [[day-59|Day 59 — Your First $X FYC: Reviewing Your Numbers]]
+- [ ] [[day-59|Day 59: Your First $X FYC: Reviewing Your Numbers]]
   *Pull your 60-day numbers honestly, run the CAR diagnostic over the whole window, ask yourself four honest questions, and pick the one thing for Month 3.*
 
-- [ ] [[day-60|Day 60 — Graduation: The 12-Month Plan]]
+- [ ] [[day-60|Day 60: Graduation: The 12-Month Plan]]
   *Your Year-1 FYC target, quarterly milestones, the weekly non-negotiables, the signed 12-month plan, and graduation.*
 
 ---
@@ -93,7 +93,7 @@ See you at the 12-month review.
 
 ## Related
 
-- Previous week: [[../week-9/README|Week 9 — The Close]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-9/README|Week 9: The Close]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]
-- The beginning: [[../week-1/day-01|Day 1 — Your Real Career]]
+- The beginning: [[../week-1/day-01|Day 1: Your Real Career]]

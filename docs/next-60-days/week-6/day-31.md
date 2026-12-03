@@ -3,7 +3,7 @@ week: 6
 day: 31
 title: "DISC: four profiles and the 5-minute speed-read"
 big_idea: "Stop selling the way *you* buy. You get about 5 minutes to read the prospect before the meeting settles into a pace, and after that you're stuck with whatever you assumed walking in."
-kpi_link: "Week 6 KPI — 4-profile self-assessment + 4 recorded roleplays"
+kpi_link: "Week 6 KPI: 4-profile self-assessment + 4 recorded roleplays"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-07-22-disc-personality-profiling]]"
   - "[[../_source-holos-decks/disc-personality-profiling]]"
@@ -289,6 +289,6 @@ Most new FCs skip step 5. They hear the answer, nod and move to the next questio
 
 ## Related
 
-- Previous: [[../week-5/day-30|Day 30 — Practice: 10 Asks, 3 Referrals]]
-- Next: [[day-32|Day 32 — D Profile: Direct, Dominant, Decisive]]
-- Week 6 overview: [[README|Week 6 — Reading People: DISC Complete]]
+- Previous: [[../week-5/day-30|Day 30: Practice: 10 Asks, 3 Referrals]]
+- Next: [[day-32|Day 32: D Profile: Direct, Dominant, Decisive]]
+- Week 6 overview: [[README|Week 6: Reading People: DISC Complete]]

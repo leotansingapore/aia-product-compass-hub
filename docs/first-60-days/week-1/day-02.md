@@ -137,9 +137,9 @@ Two things change against the client every year they wait:
 | 10 years later, still healthy | 40-80% more | Still likely standard | None |
 | After a diagnosis | Loaded or declined | Not guaranteed | Likely on the diagnosed condition |
 
-**The reframe to give the client:** "Insurance is the only product where the time you don't need it is the only time you can buy it. Buy it now while you're healthy and the premium is locked in. Wait, and you're betting that nothing in your body will change between today and the day you decide — and every birthday is around 5% more expensive even if nothing does change."
+**The reframe to give the client:** "Insurance is the only product where the time you don't need it is the only time you can buy it. Buy it now while you're healthy and the premium is locked in. Wait, and you're betting that nothing in your body will change between today and the day you decide, and every birthday is around 5% more expensive even if nothing does change."
 
-The textbook objection — *"I'll save the premium and invest it instead"* — fails on its own terms too. The premium gap from waiting usually exceeds whatever investment return the savings would have earned, and no investment return brings back lost insurability.
+The textbook objection, *"I'll save the premium and invest it instead"*, fails on its own terms too. The premium gap from waiting usually exceeds whatever investment return the savings would have earned, and no investment return brings back lost insurability.
 
 ## 6. The frame to use with every prospect
 
@@ -147,7 +147,7 @@ You'll use this three-layer model in every client conversation for the rest of y
 
 ![The financial planning frame as a pyramid, built base-up: Layer 1 Risk Management (the foundation), Layer 2 Wealth Accumulation, Layer 3 Wealth Preservation (the apex).](/first-60-days/images/day02-three-layer-frame.webp)
 
-A client who jumps to Layer 2 without Layer 1 is investing on a foundation that hasn't been built. One uncovered event — a CI diagnosis, a serious accident — forces them to liquidate the investments at exactly the worst time. Your job is to explain the order without shaming them and without selling.
+A client who jumps to Layer 2 without Layer 1 is investing on a foundation that hasn't been built. One uncovered event (a CI diagnosis, a serious accident) forces them to liquidate the investments at exactly the worst time. Your job is to explain the order without shaming them and without selling.
 
 
 ## Quick quiz

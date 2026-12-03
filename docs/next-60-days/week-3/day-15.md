@@ -3,7 +3,7 @@ week: 3
 day: 15
 title: "Digital pipeline hygiene: where leads actually live"
 big_idea: "Your pipeline is bigger than your CRM. Most of your real leads are sitting in the apps you already open 30 times a day, and you just haven't counted them."
-kpi_link: "Week 3 KPI — 3 posts shipped; 5 DMs opened"
+kpi_link: "Week 3 KPI: 3 posts shipped; 5 DMs opened"
 primary_sources:
   - "[[../_source-holos-decks/personal-branding]]"
   - "[[../_source-articles/instagram-selling-secrets-eric-feng]]"
@@ -206,6 +206,6 @@ Set up your branding assets so the team can build marketing material and landing
 
 ## Related
 
-- Previous: [[day-14|Day 14 — Testimonials That Actually Convert]]
-- Next: [[day-16|Day 16 — The DM Funnel: Reply Scripts]]
-- Week 3 overview: [[README|Week 3 — Your Voice II: Content & Digital Trust]]
+- Previous: [[day-14|Day 14: Testimonials That Actually Convert]]
+- Next: [[day-16|Day 16: The DM Funnel: Reply Scripts]]
+- Week 3 overview: [[README|Week 3: Your Voice II: Content & Digital Trust]]

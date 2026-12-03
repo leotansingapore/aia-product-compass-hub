@@ -22,22 +22,22 @@ Week 6 unlocks when the asks are logged, your Day 30 Loom is submitted and your 
 
 ## The 6 days
 
-- [ ] [[day-25|Day 25 — Why New FCs Under-Ask]]
+- [ ] [[day-25|Day 25: Why New FCs Under-Ask]]
   *The four mental blocks, endorsed referrals versus cold names, what Singapore culture changes, and why asking is a responsibility rather than a favour.*
 
-- [ ] [[day-26|Day 26 — The Referral Asking Framework]]
+- [ ] [[day-26|Day 26: The Referral Asking Framework]]
   *What goes on in a referrer's head, the 4 principles that make you referable, the 3 ways to handle a hard case, and giving clients the words to use.*
 
-- [ ] [[day-27|Day 27 — Quality of the Ask: Context > Script]]
+- [ ] [[day-27|Day 27: Quality of the Ask: Context > Script]]
   *Moment, tone and specificity. Good and bad moments to ask, why a specific angle beats a generic ask, and closing on a timeline.*
 
-- [ ] [[day-28|Day 28 — The Scripts Day]]
+- [ ] [[day-28|Day 28: The Scripts Day]]
   *The FACT Method (Favour, Angle, Connect, Timeline), 4 word-for-word angle scripts, the 10-Name admin-window script and a text your client can forward.*
 
-- [ ] [[day-29|Day 29 — The Flywheel + CAR Diagnostic]]
+- [ ] [[day-29|Day 29: The Flywheel + CAR Diagnostic]]
   *The slow cycle and the self-regenerating one, the CAR diagnostic with referrals added, the 3 behaviours that turn the flywheel, and events for extra volume.*
 
-- [ ] [[day-30|Day 30 — Practice: 10 Asks, 3 Referrals]]
+- [ ] [[day-30|Day 30: Practice: 10 Asks, 3 Referrals]]
   *Deliver 10 structured asks and log 3 warm referrals, then submit the ask log and Loom and get a mentor review.*
 
 ---
@@ -81,6 +81,6 @@ Week 6 KPI: 4-profile self-assessment and 4 recorded roleplays.
 
 ## Related
 
-- Previous week: [[../week-4/README|Week 4 — Prospecting at Volume]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-4/README|Week 4: Prospecting at Volume]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]

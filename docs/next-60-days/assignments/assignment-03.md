@@ -18,7 +18,7 @@ form_fields:
   - "Total FACT Method asks delivered (Week 5)|text|Spoken aloud, structured, timelined. e.g. 11"
   - "Warm referrals received — with endorsement|text|Name + contact + how client endorsed. e.g. 3: Aaron, Mei Ling, Kelly"
   - "Which angle (retirement / young pros / new parents / compliment / other) converted best for YOUR pipeline|text|"
-  - "Where do asks flatline for you — moment, tone, or specificity?|textarea|Day 27 diagnostic. Be specific — quote a case if you can.|4"
+  - "Where do asks flatline for you — moment, tone, or specificity?|textarea|Day 27 diagnostic. Be specific: quote a case if you can.|4"
   - "Loom reflection link|text|5 min video on your Week-5 adjustment."
 ---
 

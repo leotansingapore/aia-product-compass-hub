@@ -22,22 +22,22 @@ Week 5 opens once you've submitted the outreach log, the Friday pipeline review 
 
 ## The 6 days
 
-- [ ] [[day-19|Day 19 — Prospecting Mindset: The Master Map]]
+- [ ] [[day-19|Day 19: Prospecting Mindset: The Master Map]]
   *Market Temperature (Hot, Warm, Semi-Warm, Cold). Lead generation versus prospecting. The 4 types of prospects (10/20/60/10). Why this takes three years.*
 
-- [ ] [[day-20|Day 20 — Reaching Out Without Feeling Salesy]]
+- [ ] [[day-20|Day 20: Reaching Out Without Feeling Salesy]]
   *The 6-step honest message, life-stage hook openers, and the 5 steps to build rapport, including the art of acknowledging.*
 
-- [ ] [[day-21|Day 21 — Market Survey: The Warm-Market Framework]]
+- [ ] [[day-21|Day 21: Market Survey: The Warm-Market Framework]]
   *The 4-question phone script. Warm Up meetings versus Educational Fact Finds. Objection handlers that acknowledge, reframe and re-ask. The Attraction Script for your closest contacts.*
 
-- [ ] [[day-22|Day 22 — Cold Prospecting + ABCD Promises]]
+- [ ] [[day-22|Day 22: Cold Prospecting + ABCD Promises]]
   *Why warm and cold need different voices. The 5 pillars of cold prospecting. The favour opener for cold calls. The ABCD Four Promises for every Fact-Find.*
 
-- [ ] [[day-23|Day 23 — Your Pipeline Board + Weekly Review]]
+- [ ] [[day-23|Day 23: Your Pipeline Board + Weekly Review]]
   *A Strategic Target List of 20 names a month, Current versus Recurring Inventory, the pack-the-schedule math and a 30-minute Friday review.*
 
-- [ ] [[day-24|Day 24 — Practice: 30 Outreaches, 5 Appointments]]
+- [ ] [[day-24|Day 24: Practice: 30 Outreaches, 5 Appointments]]
   *The whole weekly routine in one go: outreach log, Friday review and Loom reflection. Soft bookings don't count.*
 
 ---
@@ -83,6 +83,6 @@ Week 5 KPI: 10 referral asks made, 3 referrals received.
 
 ## Related
 
-- Previous week: [[../week-3/README|Week 3 — Your Voice II: Content & Digital Trust]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-3/README|Week 3: Your Voice II: Content & Digital Trust]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]

@@ -3,7 +3,7 @@ week: 10
 day: 56
 title: "After sales: onboarding your first client"
 big_idea: "The 90 days after the close decide whether a client refers you or forgets you. Build the onboarding system before you have your first client."
-kpi_link: "Week 10 KPI — onboarding checklist live; touchpoint calendar built; Year-1 plan written"
+kpi_link: "Week 10 KPI: onboarding checklist live; touchpoint calendar built; Year-1 plan written"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-10-28-after-sales]]"
   - "[[../_source-holos-decks/post-sales]]"
@@ -259,6 +259,6 @@ Use this when a claim for this client has been paid. It's the moment of highest 
 
 ## Related
 
-- Previous: [[day-55|Day 55 — Policy Restructuring]]
-- Next: [[day-57|Day 57 — Building Moments: The Touch-Point Calendar]]
-- Week 10 overview: [[README|Week 10 — After the Close + Graduation]]
+- Previous: [[day-55|Day 55: Policy Restructuring]]
+- Next: [[day-57|Day 57: Building Moments: The Touch-Point Calendar]]
+- Week 10 overview: [[README|Week 10: After the Close + Graduation]]

@@ -3,7 +3,7 @@ week: 7
 day: 39
 title: "Hot buttons III: pain-before-gain framing"
 big_idea: "People feel a loss about twice as strongly as an equal gain. Showing what they'd lose moves more people than showing what they'd gain."
-kpi_link: "Week 7 KPI — 3 pitches delivered — 3 different DISC types, 3 different hot buttons"
+kpi_link: "Week 7 KPI: 3 pitches delivered, 3 different DISC types, 3 different hot buttons"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-01-22-hot-buttons]]"
   - "[[../_source-holos-decks/hot-buttons]]"
@@ -216,6 +216,6 @@ Moving from fear to action keeps this ethical, because you never leave the prosp
 
 ## Related
 
-- Previous: [[day-38|Day 38 — Hot Buttons II]]
-- Next: [[day-40|Day 40 — Objection Turnaround]]
-- Week 7 overview: [[README|Week 7 — Hot Buttons + Pitch Mechanics]]
+- Previous: [[day-38|Day 38: Hot Buttons II]]
+- Next: [[day-40|Day 40: Objection Turnaround]]
+- Week 7 overview: [[README|Week 7: Hot Buttons + Pitch Mechanics]]

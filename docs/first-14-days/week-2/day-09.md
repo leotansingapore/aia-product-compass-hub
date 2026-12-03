@@ -149,6 +149,6 @@ If your answer is yes, everything we've built is waiting for you. The only varia
 
 ## Related
 
-- Previous: [[day-08|Day 8 — Why the Agency Matters More Than Most People Realise]]
-- Next: [[day-10|Day 10 — Warm + Cold Market: Your Full Pipeline]]
-- Week 2 overview: [[README|Week 2 — The Fit Test]]
+- Previous: [[day-08|Day 8: Why the Agency Matters More Than Most People Realise]]
+- Next: [[day-10|Day 10: Warm + Cold Market: Your Full Pipeline]]
+- Week 2 overview: [[README|Week 2: The Fit Test]]

@@ -3,7 +3,7 @@ week: 10
 day: 57
 title: "Building moments: the touchpoint calendar"
 big_idea: "Clients remember the moments more than the policy. Build the calendar that makes sure the moments happen."
-kpi_link: "Week 10 KPI — onboarding checklist live; touchpoint calendar built; Year-1 plan written"
+kpi_link: "Week 10 KPI: onboarding checklist live; touchpoint calendar built; Year-1 plan written"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-11-11-how-to-build-moments]]"
   - "[[../_source-articles/sapt-workbook-moneybees]]"
@@ -205,6 +205,6 @@ One well-handled recovery conversation often rebuilds more goodwill than five ro
 
 ## Related
 
-- Previous: [[day-56|Day 56 — After Sales: Onboarding]]
-- Next: [[day-58|Day 58 — Case Study: How a Top Producer Runs a Week]]
-- Week 10 overview: [[README|Week 10 — After the Close + Graduation]]
+- Previous: [[day-56|Day 56: After Sales: Onboarding]]
+- Next: [[day-58|Day 58: Case Study: How a Top Producer Runs a Week]]
+- Week 10 overview: [[README|Week 10: After the Close + Graduation]]

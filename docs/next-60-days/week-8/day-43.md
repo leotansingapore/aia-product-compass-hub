@@ -3,7 +3,7 @@ week: 8
 day: 43
 title: "Asking the right questions I: the power question"
 big_idea: "A hundred statements won't do what one right question does."
-kpi_link: "Week 8 KPI — 1 live pitch delivered; recorded + self-reviewed"
+kpi_link: "Week 8 KPI: 1 live pitch delivered; recorded + self-reviewed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-06-03-asking-the-right-questions]]"
   - "[[../_source-holos-decks/asking-the-right-questions]]"
@@ -226,6 +226,6 @@ Run each of your 3 questions through the 3-point checklist, then use them in you
 
 ## Related
 
-- Previous: [[../week-7/day-42|Day 42 — Practice: 3 Pitches]]
-- Next: [[day-44|Day 44 — Asking the Right Questions II: Silence as a Tool]]
-- Week 8 overview: [[README|Week 8 — The Pitch]]
+- Previous: [[../week-7/day-42|Day 42: Practice: 3 Pitches]]
+- Next: [[day-44|Day 44: Asking the Right Questions II: Silence as a Tool]]
+- Week 8 overview: [[README|Week 8: The Pitch]]

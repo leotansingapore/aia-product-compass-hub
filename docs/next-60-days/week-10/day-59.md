@@ -3,7 +3,7 @@ week: 10
 day: 59
 title: "Your first $X FYC: reviewing your numbers"
 big_idea: "Sixty days in, the numbers tell the truth. Read them honestly, because what you measure now shapes what you build next."
-kpi_link: "Week 10 KPI — onboarding checklist live; touchpoint calendar built; Year-1 plan written"
+kpi_link: "Week 10 KPI: onboarding checklist live; touchpoint calendar built; Year-1 plan written"
 primary_sources:
   - "[[../week-1/day-02]]"
   - "[[../week-1/day-03]]"
@@ -218,7 +218,7 @@ Each one is specific and measurable, and within four weeks you'll be able to see
 
 ## Related
 
-- Previous: [[day-58|Day 58 — How a Top Producer Runs a Week]]
-- Next: [[day-60|Day 60 — Graduation: The 12-Month Plan]]
-- Week 10 overview: [[README|Week 10 — After the Close + Graduation]]
-- Callback: [[../week-1/day-02|Day 2 — Activity Math]], [[../week-1/day-03|Day 3 — 90-Day Scorecard]]
+- Previous: [[day-58|Day 58: How a Top Producer Runs a Week]]
+- Next: [[day-60|Day 60: Graduation: The 12-Month Plan]]
+- Week 10 overview: [[README|Week 10: After the Close + Graduation]]
+- Callback: [[../week-1/day-02|Day 2: Activity Math]], [[../week-1/day-03|Day 3: 90-Day Scorecard]]

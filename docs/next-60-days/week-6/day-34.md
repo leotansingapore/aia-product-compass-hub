@@ -3,7 +3,7 @@ week: 6
 day: 34
 title: "S profile: steady, supportive, patient"
 big_idea: "With an S, trust builds slowly and a yes needs permission. Rush them and you lose them."
-kpi_link: "Week 6 KPI — 4-profile self-assessment + 4 recorded roleplays"
+kpi_link: "Week 6 KPI: 4-profile self-assessment + 4 recorded roleplays"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-07-22-disc-personality-profiling]]"
   - "[[../_source-holos-decks/disc-personality-profiling]]"
@@ -234,6 +234,6 @@ Never use an assumptive close with an S, who will hear "credit card or bank tran
 
 ## Related
 
-- Previous: [[day-33|Day 33 — I Profile]]
-- Next: [[day-35|Day 35 — C Profile: Conscientious, Analytical, Cautious]]
-- Week 6 overview: [[README|Week 6 — Reading People I: DISC]]
+- Previous: [[day-33|Day 33: I Profile]]
+- Next: [[day-35|Day 35: C Profile: Conscientious, Analytical, Cautious]]
+- Week 6 overview: [[README|Week 6: Reading People I: DISC]]

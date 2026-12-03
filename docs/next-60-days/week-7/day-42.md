@@ -3,7 +3,7 @@ week: 7
 day: 42
 title: "Practice: 3 pitches, 3 profiles, 3 hot buttons"
 big_idea: "This week's proof is three full pitches, each tailored to a different profile and built on a different hot button. The product can stay the same all three times."
-kpi_link: "Week 7 KPI — 3 pitches delivered — 3 different DISC types, 3 different hot buttons"
+kpi_link: "Week 7 KPI: 3 pitches delivered, 3 different DISC types, 3 different hot buttons"
 practice_submission: loom
 primary_sources:
   - "[[day-37]]"
@@ -219,6 +219,6 @@ If one of the 3 doesn't qualify (a repeated profile, or no clear hot button), ba
 
 ## Related
 
-- Previous: [[day-41|Day 41 — Pitch Mechanics: Confidence + Closing]]
-- Next: Week 8 unlocks after 3 pitches + submission — [[../week-8/day-43|Day 43 — Asking the Right Questions I]]
-- Week 7 overview: [[README|Week 7 — Hot Buttons + Pitch Mechanics]]
+- Previous: [[day-41|Day 41: Pitch Mechanics: Confidence + Closing]]
+- Next: Week 8 unlocks after 3 pitches + submission: [[../week-8/day-43|Day 43: Asking the Right Questions I]]
+- Week 7 overview: [[README|Week 7: Hot Buttons + Pitch Mechanics]]

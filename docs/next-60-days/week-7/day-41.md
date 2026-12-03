@@ -3,7 +3,7 @@ week: 7
 day: 41
 title: "Pitch mechanics: confident language and the 4 closes"
 big_idea: "Ask with confidence and people say yes far more often than when you hedge. You don't need a new script, just a handful of verbal habits and a close that suits the profile."
-kpi_link: "Week 7 KPI — 3 pitches delivered — 3 different DISC types, 3 different hot buttons"
+kpi_link: "Week 7 KPI: 3 pitches delivered, 3 different DISC types, 3 different hot buttons"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-08-26-disc-ii]]"
   - "[[../_source-holos-decks/disc-ii]]"
@@ -282,6 +282,6 @@ For the follow-up itself:
 
 ## Related
 
-- Previous: [[day-40|Day 40 — Objection Turnaround]]
-- Next: [[day-42|Day 42 — Practice: 3 Pitches, 3 Profiles, 3 Hot Buttons]]
-- Week 7 overview: [[README|Week 7 — Hot Buttons + Pitch Mechanics]]
+- Previous: [[day-40|Day 40: Objection Turnaround]]
+- Next: [[day-42|Day 42: Practice: 3 Pitches, 3 Profiles, 3 Hot Buttons]]
+- Week 7 overview: [[README|Week 7: Hot Buttons + Pitch Mechanics]]

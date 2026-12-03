@@ -3,7 +3,7 @@ week: 8
 day: 44
 title: "Asking the right questions II: silence as a tool"
 big_idea: "The real answer comes in the pause after a good question. If you fill the pause, you lose it."
-kpi_link: "Week 8 KPI — 1 live pitch delivered; recorded + self-reviewed"
+kpi_link: "Week 8 KPI: 1 live pitch delivered; recorded + self-reviewed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-06-03-asking-the-right-questions]]"
   - "[[../_source-holos-decks/asking-the-right-questions]]"
@@ -191,6 +191,6 @@ Expect to crack at around 4 the first few times. For the next 2 weeks, count on 
 
 ## Related
 
-- Previous: [[day-43|Day 43 — Asking the Right Questions I]]
-- Next: [[day-45|Day 45 — Sales Angles: Wealth, Risk, Legacy, Lifestyle]]
-- Week 8 overview: [[README|Week 8 — The Pitch]]
+- Previous: [[day-43|Day 43: Asking the Right Questions I]]
+- Next: [[day-45|Day 45: Sales Angles: Wealth, Risk, Legacy, Lifestyle]]
+- Week 8 overview: [[README|Week 8: The Pitch]]

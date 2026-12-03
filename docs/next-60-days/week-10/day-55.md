@@ -3,7 +3,7 @@ week: 10
 day: 55
 title: "Policy restructuring: when it helps and where the ethical line sits"
 big_idea: "Restructuring is a scalpel. Used well, it fixes a real gap for the client, and used badly it does nothing except earn you a commission."
-kpi_link: "Week 10 KPI — onboarding checklist live; touchpoint calendar built; Year-1 plan written"
+kpi_link: "Week 10 KPI: onboarding checklist live; touchpoint calendar built; Year-1 plan written"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-09-02-policy-restructuring]]"
   - "[[../_source-holos-decks/policy-restructuring]]"
@@ -274,6 +274,6 @@ Clients who've been shown everything, commission included, tend to stay for twen
 
 ## Related
 
-- Previous: [[../week-9/day-54|Day 54 — Practice: 5 Objection Drills]]
-- Next: [[day-56|Day 56 — After Sales: Onboarding Your First Client]]
-- Week 10 overview: [[README|Week 10 — After the Close + Graduation]]
+- Previous: [[../week-9/day-54|Day 54: Practice: 5 Objection Drills]]
+- Next: [[day-56|Day 56: After Sales: Onboarding Your First Client]]
+- Week 10 overview: [[README|Week 10: After the Close + Graduation]]

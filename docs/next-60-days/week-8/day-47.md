@@ -3,7 +3,7 @@ week: 8
 day: 47
 title: "Analysing products and writing the pitch"
 big_idea: "A feature is what the product does. A benefit is what it does for them. Build the pitch from benefits and keep the feature list for questions."
-kpi_link: "Week 8 KPI — 1 live pitch delivered; recorded + self-reviewed"
+kpi_link: "Week 8 KPI: 1 live pitch delivered; recorded + self-reviewed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-04-22-how-to-analyze-products-and-craft-pitch]]"
   - "[[../_source-holos-decks/how-to-analyze-products]]"
@@ -279,6 +279,6 @@ The core plans to know by heart: APA (AIA Pro Achiever), PLP (AIA Pro Lifetime P
 
 ## Related
 
-- Previous: [[day-46|Day 46 — Choosing the Right Angle]]
-- Next: [[day-48|Day 48 — Practice: 1 Live Pitch on Camera]]
-- Week 8 overview: [[README|Week 8 — The Pitch]]
+- Previous: [[day-46|Day 46: Choosing the Right Angle]]
+- Next: [[day-48|Day 48: Practice: 1 Live Pitch on Camera]]
+- Week 8 overview: [[README|Week 8: The Pitch]]

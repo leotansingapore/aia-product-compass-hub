@@ -3,7 +3,7 @@ week: 1
 day: 3
 title: "Your 90-day scorecard: KPIs and revenue math"
 big_idea: "The scorecard is a promise you sign. Three numbers, one page."
-kpi_link: "Week 1 KPI — 90-day scorecard signed; intent statement v1 recorded"
+kpi_link: "Week 1 KPI: 90-day scorecard signed; intent statement v1 recorded"
 see_also:
   - "[[../../first-60-days/week-5/day-27]]"
   - "[[../../first-60-days/week-7/day-39]]"
@@ -199,7 +199,7 @@ Do the business plan doc this week, not today. Follow the [instructions in Lark]
 
 ## Related
 
-- Previous: [[day-02|Day 2 — The Activity Math]]
-- Next: [[day-04|Day 4 — Your Story (First Draft)]]
-- Week 1 overview: [[README|Week 1 — Reset & Activate]]
-- Cross-reference: [[../../first-60-days/week-5/day-27|First 60 Days D27 — Activity Scorecard]], [[../../first-60-days/week-7/day-39|First 60 Days D39 — Project 1000]]
+- Previous: [[day-02|Day 2: The Activity Math]]
+- Next: [[day-04|Day 4: Your Story (First Draft)]]
+- Week 1 overview: [[README|Week 1: Reset & Activate]]
+- Cross-reference: [[../../first-60-days/week-5/day-27|First 60 Days D27: Activity Scorecard]], [[../../first-60-days/week-7/day-39|First 60 Days D39: Project 1000]]

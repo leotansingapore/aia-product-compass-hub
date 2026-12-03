@@ -3,7 +3,7 @@ week: 2
 day: 12
 title: "Practice: deliver your intent statement to 3 prospects"
 big_idea: "An intent statement doesn't exist until you've said it to a real person. This is where Week 2 gets real."
-kpi_link: "Week 2 KPI — intent statement v2 delivered to 3 real people"
+kpi_link: "Week 2 KPI: intent statement v2 delivered to 3 real people"
 practice_submission: loom
 primary_sources:
   - "[[day-07]]"
@@ -185,6 +185,6 @@ If you're one delivery short at 6pm on Sunday, get it done by 9pm. Week 3 opens 
 
 ## Related
 
-- Previous: [[day-11|Day 11 — Personal Branding P2: Content + Stories]]
-- Next: Week 3 unlocks after deliveries + Loom submitted — [[../week-3/day-13|Day 13 — The 5 Silent Questions]]
-- Week 2 overview: [[README|Week 2 — Your Voice I: Intent & Positioning]]
+- Previous: [[day-11|Day 11: Personal Branding P2: Content + Stories]]
+- Next: Week 3 unlocks after deliveries + Loom submitted: [[../week-3/day-13|Day 13: The 5 Silent Questions]]
+- Week 2 overview: [[README|Week 2: Your Voice I: Intent & Positioning]]

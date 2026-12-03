@@ -3,7 +3,7 @@ week: 5
 day: 30
 title: "Practice: 10 referral asks delivered, 3 referrals logged"
 big_idea: "Week 5 is done when you've said 10 asks out loud and 3 warm names are in your book. The flywheel turns one ask at a time."
-kpi_link: "Week 5 KPI — 10 referral asks made; 3 referrals received"
+kpi_link: "Week 5 KPI: 10 referral asks made; 3 referrals received"
 practice_submission: loom
 primary_sources:
   - "[[day-26]]"
@@ -204,6 +204,6 @@ If you're short at 6pm on Sunday, say so honestly and keep going into next week.
 
 ## Related
 
-- Previous: [[day-29|Day 29 — The Flywheel + CAR Diagnostic]]
-- Next: Week 6 unlocks after asks + referrals + submission — [[../week-6/day-31|Day 31 — DISC Overview]]
-- Week 5 overview: [[README|Week 5 — Referrals From Day One]]
+- Previous: [[day-29|Day 29: The Flywheel + CAR Diagnostic]]
+- Next: Week 6 unlocks after asks + referrals + submission: [[../week-6/day-31|Day 31: DISC Overview]]
+- Week 5 overview: [[README|Week 5: Referrals From Day One]]

@@ -1,7 +1,7 @@
 ---
 week: 7
 title: "Week 7: Hot buttons and pitch mechanics"
-kpi: "3 pitches delivered — 3 different DISC types, 3 different hot buttons"
+kpi: "3 pitches delivered: 3 different DISC types, 3 different hot buttons"
 unlocks: "week-8"
 tags: [next-60-days, week-7, week-overview]
 ---
@@ -22,22 +22,22 @@ Week 8 unlocks once the 3 pitches, the pitch log, the Looms, the Day 42 reflecti
 
 ## The 6 days
 
-- [ ] [[day-37|Day 37 — Hot Buttons I: What Actually Drives Buying]]
+- [ ] [[day-37|Day 37: Hot Buttons I: What Actually Drives Buying]]
   *What a hot button is. Emotion drives the decision and logic justifies it. The 7 categories, and the 4 signals you can see when one fires (gaze, emotion, body, tone).*
 
-- [ ] [[day-38|Day 38 — Hot Buttons II: Mapping Value to Emotion]]
+- [ ] [[day-38|Day 38: Hot Buttons II: Mapping Value to Emotion]]
   *9 social and 6 sales questions that bring hot buttons up. Matching each hot button to a product benefit. The callback. Writing them down as you hear them.*
 
-- [ ] [[day-39|Day 39 — Hot Buttons III: Pain-Before-Gain Framing]]
+- [ ] [[day-39|Day 39: Hot Buttons III: Pain-Before-Gain Framing]]
   *The 3 parts (gather intel, prepare, present), the 4 steps inside the presentation, the visualisation technique and the rules that keep it honest.*
 
-- [ ] [[day-40|Day 40 — Objection Turnaround: Anchor-Disrupt-Ask + ART + Iceberg]]
+- [ ] [[day-40|Day 40: Objection Turnaround: Anchor-Disrupt-Ask + ART + Iceberg]]
   *Three kinds of objection (reflex, clear, ambiguous) and a tool for each: Anchor-Disrupt-Ask for brush-offs, ART for clear objections, Iceberg for vague ones. The 4 things "I need to think about it" can mean.*
 
-- [ ] [[day-41|Day 41 — Pitch Mechanics: Confidence + the 4 Closes]]
+- [ ] [[day-41|Day 41: Pitch Mechanics: Confidence + the 4 Closes]]
   *The 70% rule on asking assertively. Swapping hedged phrases for direct ones. What "because" does to a request. The Assumptive Position. The 4 closes (Assumptive, Procedural, Reassurance, Follow-up) and which profile each one suits.*
 
-- [ ] [[day-42|Day 42 — Practice: 3 Pitches, 3 Profiles, 3 Hot Buttons]]
+- [ ] [[day-42|Day 42: Practice: 3 Pitches, 3 Profiles, 3 Hot Buttons]]
   *First full integration test: pitch log, 3 Looms, self-scoring, reflection, 15-minute mentor review.*
 
 ---
@@ -90,6 +90,6 @@ Week 8 KPI: 1 live pitch delivered, recorded and self-reviewed.
 
 ## Related
 
-- Previous week: [[../week-6/README|Week 6 — Reading People: DISC Complete]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-6/README|Week 6: Reading People: DISC Complete]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]

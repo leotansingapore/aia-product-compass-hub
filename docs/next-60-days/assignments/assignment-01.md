@@ -11,7 +11,7 @@ weeks_covered: [1, 2]
 related_days: [1, 4, 5, 6, 7, 8, 12]
 status_key: "n60-assignment-01-intent-statement"
 form_fields:
-  - "Delivery 1 — prospect + context|text|First name + how you know them (warm / semi-warm). e.g. 'Amir — ex-colleague, 2-year gap'"
+  - "Delivery 1 — prospect + context|text|First name + how you know them (warm / semi-warm). e.g. 'Amir, ex-colleague, 2-year gap'"
   - "Delivery 1 — what landed / didn't|textarea|Hook? Pattern interrupt? Buy-in? Quote their reaction if you can.|4"
   - "Delivery 2 — prospect + context|text|"
   - "Delivery 2 — what landed / didn't|textarea|"

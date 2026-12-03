@@ -1,17 +1,17 @@
 ---
-title: "Video Courses Master Index — First 60 Days (Light Reference)"
+title: "Video Courses Master Index: First 60 Days (Light Reference)"
 course: first-60-days
 type: master-index
 tags: [first-60-days, video-courses, supplementary, master-index]
 ---
 
-# Video Courses — Master Index (First 60 Days)
+# Video Courses: Master Index (First 60 Days)
 
 This is the entry point for **all transcribed video courses** that supplement the First 60 Days curriculum. Each course lives in its own subfolder with: per-video markdown files (lecture notes + raw transcript), a README, and a manifest.json.
 
-> **Scope split:** First 60 Days uses these courses **lightly** — gist, foundational vocabulary, one or two key phrases per concept. The deep merge (full proficiency by graduation) lives in [next-60-days/_source-supplementary/INDEX-VIDEO-COURSES.md](../../next-60-days/_source-supplementary/INDEX-VIDEO-COURSES.md). New FCs see the shape; advanced FCs in Next 60 Days see the substance.
+> **Scope split:** First 60 Days uses these courses **lightly**: gist, foundational vocabulary, one or two key phrases per concept. The deep merge (full proficiency by graduation) lives in [next-60-days/_source-supplementary/INDEX-VIDEO-COURSES.md](../../next-60-days/_source-supplementary/INDEX-VIDEO-COURSES.md). New FCs see the shape; advanced FCs in Next 60 Days see the substance.
 
-10 courses, 180+ videos, ~6 MB of source material — all retrievable, all mapped to specific curriculum days. (CPF lives separately in the pre-retiree track.)
+10 courses, 180+ videos, ~6 MB of source material, all retrievable, all mapped to specific curriculum days. (CPF lives separately in the pre-retiree track.)
 
 ## Courses by audience
 
@@ -41,7 +41,7 @@ This is the entry point for **all transcribed video courses** that supplement th
 
 | Course | Videos | Purpose | Where it lives |
 |---|---|---|---|
-| Basic CPF Knowledge | 19 | CPF mechanics + retirement-cashflow planning | **Pre-retiree track** — see [pre-retiree CPF index](../../pre-retiree-sales-track/_source-supplementary/basic-cpf-knowledge-video-course/README.md). Not in this catalog by design (CPF mastery is pre-retiree territory). |
+| Basic CPF Knowledge | 19 | CPF mechanics + retirement-cashflow planning | **Pre-retiree track**: see [pre-retiree CPF index](../../pre-retiree-sales-track/_source-supplementary/basic-cpf-knowledge-video-course/README.md). Not in this catalog by design (CPF mastery is pre-retiree territory). |
 
 ## How to use this index
 
@@ -68,11 +68,11 @@ Use the courses as **source material**, not lessons. The day files in [week-1/](
 
 Several recurring patterns the index calls out so an agent can chain courses:
 
-- **General Flow 6-phase ↔ PWV 7-phase variant** — General Flow is the generalist baseline; PWV is the pre-retiree-specific expansion. Use General Flow for generic prospects, PWV when prospect is 50-65 with retirement as primary frame.
-- **HSGM → APA cross-sell** — Healthcare cost projections (HSGM video 30 specifically) become the door-opener for APA accumulation. The "protection floor first, accumulation second" sequence.
-- **APA → PWV product sequence** — APA for accumulation phase; convert to PWV near retirement. Pre-retiree restructures often move legacy ILPs into APA, then into PWV.
-- **Basic CPF Knowledge ↔ PWV CPF videos (35-37)** — Basic CPF is technical mastery; PWV videos 35-37 are the sales delivery of the same content inside a meeting flow.
-- **GoalsMapper ↔ PWV Retirement Funding Calculator** — Two different presentation tools for the Phase-2 plan-building moment. GoalsMapper for generalist; PWV calc for pre-retirees.
+- **General Flow 6-phase ↔ PWV 7-phase variant**: General Flow is the generalist baseline; PWV is the pre-retiree-specific expansion. Use General Flow for generic prospects, PWV when prospect is 50-65 with retirement as primary frame.
+- **HSGM → APA cross-sell**: Healthcare cost projections (HSGM video 30 specifically) become the door-opener for APA accumulation. The "protection floor first, accumulation second" sequence.
+- **APA → PWV product sequence**: APA for accumulation phase; convert to PWV near retirement. Pre-retiree restructures often move legacy ILPs into APA, then into PWV.
+- **Basic CPF Knowledge ↔ PWV CPF videos (35-37)**: Basic CPF is technical mastery; PWV videos 35-37 are the sales delivery of the same content inside a meeting flow.
+- **GoalsMapper ↔ PWV Retirement Funding Calculator**: Two different presentation tools for the Phase-2 plan-building moment. GoalsMapper for generalist; PWV calc for pre-retirees.
 
 ## Highest-leverage videos across all courses
 
@@ -83,9 +83,9 @@ The single best video per course (by transcript depth + sales-mechanics density)
 | Pro Achiever | #0 Pro Achiever Lecture (57 KB) | Comprehensive product foundation |
 | PWV | #4 PWV Drawing Concept (31 KB) | The signature whiteboard move that anchors every PWV pitch |
 | FINternship Online | #11 Client Engagement & Sales Strategies (134 KB) | Largest single sales-content source |
-| General Flow | #14 Phase 0 and 1 New Version (128 KB) | Largest single source — foundational Phase 0-1 mechanics |
+| General Flow | #14 Phase 0 and 1 New Version (128 KB) | Largest single source, foundational Phase 0-1 mechanics |
 | HSGM | #4 Mock 1-1 HSG Training (42 KB) | Full mock end-to-end |
-| UCC | #0 UCC Lecture 1 (varies — see manifest) | Product foundation |
+| UCC | #0 UCC Lecture 1 (varies, see manifest) | Product foundation |
 | PLP | (see README) | Whole-life mechanics + positioning |
 | GPP | (see README) | Term + accelerated CI mechanics |
 | Warm Market Flow | (see README) | Warm-market-specific approach |
@@ -99,9 +99,9 @@ The single best video per course (by transcript depth + sales-mechanics density)
 
 ## What's NOT in this index
 
-- **Spartans Arche supplementary** (the 22 `2021-spartans-arche-*` folders alongside this) — those are PDF deck rips, not video courses. They have their own pattern.
-- **Real appointments** ([real-appointments/](real-appointments/)) — Fireflies meeting transcripts, separate source.
-- **Standalone references** ([cst-risks-script-full.md](cst-risks-script-full.md), [sales-books-canon.md](sales-books-canon.md), [sp500-vs-ilp-conviction.md](sp500-vs-ilp-conviction.md)) — these are committed standalone docs, not course folders.
+- **Spartans Arche supplementary** (the 22 `2021-spartans-arche-*` folders alongside this): those are PDF deck rips, not video courses. They have their own pattern.
+- **Real appointments** ([real-appointments/](real-appointments/)): Fireflies meeting transcripts, separate source.
+- **Standalone references** ([cst-risks-script-full.md](cst-risks-script-full.md), [sales-books-canon.md](sales-books-canon.md), [sp500-vs-ilp-conviction.md](sp500-vs-ilp-conviction.md)): these are committed standalone docs, not course folders.
 
 ## Provenance
 

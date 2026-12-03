@@ -3,7 +3,7 @@ week: 3
 day: 13
 title: "The 5 silent questions: what prospects check before they DM you"
 big_idea: "Before anyone DMs you, they run 5 silent checks on your profile. If your content doesn't answer them, you lose the lead before you knew it existed."
-kpi_link: "Week 3 KPI — 3 posts shipped; 5 DMs opened"
+kpi_link: "Week 3 KPI: 3 posts shipped; 5 DMs opened"
 primary_sources:
   - "[[../_source-articles/5-questions-building-trust]]"
   - "[[../_source-articles/instagram-selling-secrets-eric-feng]]"
@@ -177,7 +177,7 @@ Two more versions:
 
 ## Related
 
-- Previous: [[../week-2/day-12|Day 12 — Practice: Deliver Intent Statement to 3 Prospects]]
-- Next: [[day-14|Day 14 — Testimonials That Actually Convert]]
-- Week 3 overview: [[README|Week 3 — Your Voice II: Content & Digital Trust]]
-- Callback: [[../week-1/day-04|Day 4 — Your Story]] (origin-post source)
+- Previous: [[../week-2/day-12|Day 12: Practice: Deliver Intent Statement to 3 Prospects]]
+- Next: [[day-14|Day 14: Testimonials That Actually Convert]]
+- Week 3 overview: [[README|Week 3: Your Voice II: Content & Digital Trust]]
+- Callback: [[../week-1/day-04|Day 4: Your Story]] (origin-post source)

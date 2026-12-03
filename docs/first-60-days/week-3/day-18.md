@@ -30,7 +30,7 @@ Stripped to mechanics:
 
 > **Set targets 10x bigger than what you believe you can achieve. Then take actions 10x bigger than what you believe are necessary.**
 
-Not a motivational slogan — a planning discipline. Aim for 5 calls and you'll find a reason to make zero. Aim for 50 and you might land at 30 — and 30 still beats whatever 5 would have produced. The 10x number isn't a forecast. It's the **forcing function** that makes you change *how* you work, not just how hard. The better question becomes "what would I have to do differently to hit 10x this?" rather than "what's a realistic number?"
+Not a motivational slogan, a planning discipline. Aim for 5 calls and you'll find a reason to make zero. Aim for 50 and you might land at 30, and 30 still beats whatever 5 would have produced. The 10x number isn't a forecast. It's the **forcing function** that makes you change *how* you work, not just how hard. The better question becomes "what would I have to do differently to hit 10x this?" rather than "what's a realistic number?"
 
 ### The five principles, in sequence
 

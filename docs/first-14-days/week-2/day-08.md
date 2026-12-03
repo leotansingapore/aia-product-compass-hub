@@ -219,6 +219,6 @@ So ask yourself this: do you want to spend the next two years struggling to buil
 
 ## Related
 
-- Previous: [[../week-1/day-07|Day 7 — The Three I's: Income, Independence, Impact]]
-- Next: [[day-09|Day 9 — The 6 C's — Honest Self-Assessment]]
-- Week 2 overview: [[README|Week 2 — The Fit Test]]
+- Previous: [[../week-1/day-07|Day 7: The Three I's: Income, Independence, Impact]]
+- Next: [[day-09|Day 9: The 6 C's, Honest Self-Assessment]]
+- Week 2 overview: [[README|Week 2: The Fit Test]]

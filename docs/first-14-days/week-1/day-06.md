@@ -105,6 +105,6 @@ That is how you grow without the stress growing at the same rate.
 
 ## Related
 
-- Previous: [[day-05|Day 5 — The Hidden Math: $40 vs $667 an Hour]]
-- Next: [[day-07|Day 7 — The Three I's: Income, Independence, Impact]]
-- Week 1 overview: [[README|Week 1 — The Opportunity]]
+- Previous: [[day-05|Day 5: The Hidden Math: $40 vs $667 an Hour]]
+- Next: [[day-07|Day 7: The Three I's: Income, Independence, Impact]]
+- Week 1 overview: [[README|Week 1: The Opportunity]]

@@ -3,7 +3,7 @@ week: 9
 day: 50
 title: "Closing II: assumptive, choice, urgency"
 big_idea: "Different prospects respond to different closes. Know all three, and know which one fits the person in front of you."
-kpi_link: "Week 9 KPI — 5 objection drills recorded; first case closed"
+kpi_link: "Week 9 KPI: 5 objection drills recorded; first case closed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-07-08-closing]]"
 duration_minutes: 20
@@ -192,6 +192,6 @@ The close is also where onboarding starts, and Week 10 picks up from here. Movin
 
 ## Related
 
-- Previous: [[day-49|Day 49 — Closing I: Trial Close + Paper-Flip]]
-- Next: [[day-51|Day 51 — Closing III: Emotional vs Logical]]
-- Week 9 overview: [[README|Week 9 — The Close]]
+- Previous: [[day-49|Day 49: Closing I: Trial Close + Paper-Flip]]
+- Next: [[day-51|Day 51: Closing III: Emotional vs Logical]]
+- Week 9 overview: [[README|Week 9: The Close]]

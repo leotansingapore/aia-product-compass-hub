@@ -3,7 +3,7 @@ week: 9
 day: 51
 title: "Closing III: emotional close vs logical close"
 big_idea: "Emotion moves the decision and logic backs it up. A good close uses both, and you choose which one goes first."
-kpi_link: "Week 9 KPI — 5 objection drills recorded; first case closed"
+kpi_link: "Week 9 KPI: 5 objection drills recorded; first case closed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-07-08-closing]]"
 duration_minutes: 20
@@ -188,6 +188,6 @@ After any close, the prospect will give you one of four responses:
 
 ## Related
 
-- Previous: [[day-50|Day 50 — Closing II: Assumptive, Choice, Urgency]]
-- Next: [[day-52|Day 52 — 3 Magic Questions on Objections]]
-- Week 9 overview: [[README|Week 9 — The Close]]
+- Previous: [[day-50|Day 50: Closing II: Assumptive, Choice, Urgency]]
+- Next: [[day-52|Day 52: 3 Magic Questions on Objections]]
+- Week 9 overview: [[README|Week 9: The Close]]

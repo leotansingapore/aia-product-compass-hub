@@ -6,7 +6,7 @@ primary_source: internal-reference
 primary_slides: "n/a"
 supporting_sources:
   - internal-reference:9
-  - "[[../_source-supplementary/appointment-setting-product/27-resources--resource-touch-points|Touch Points cadence — NSF + working-adult milestone map]]"
+  - "[[../_source-supplementary/appointment-setting-product/27-resources--resource-touch-points|Touch Points cadence: NSF + working-adult milestone map]]"
 duration_minutes: 30
 tags: [first-60-days, week-7, skills, touchpoints]
 ---
@@ -276,26 +276,26 @@ A great list (Project 1000) and a great Marketing Kit are the two halves of bein
 
 Project 1000 is the names. The Marketing Kit is what you show them. **Touchpoints are what you do for the next 4–10 years.**
 
-Most prospects don't buy in the first conversation. They buy when their life shifts — promotion, marriage, kid, parent diagnosis, mortgage approval. Your job is to be the one they already know on the day that shift happens. That only happens if you stayed present, on the right cadence, around milestones that mattered to them.
+Most prospects don't buy in the first conversation. They buy when their life shifts: promotion, marriage, kid, parent diagnosis, mortgage approval. Your job is to be the one they already know on the day that shift happens. That only happens if you stayed present, on the right cadence, around milestones that mattered to them.
 
 ### The 4 intake questions that unlock the whole timeline
 
 Ask these in the first meeting. From four data points you can extrapolate years of touchpoints:
 
-1. **"How old are you? When's your birthday?"** — annual birthday touch (recurring forever).
-2. **"When's your POP?"** — extrapolates enlistment, ORD, and university entry (for NSF prospects).
-3. **"When's your ORD?"** — anchors the post-NS life shift.
-4. **"When are you entering university?"** — maps semesters and graduation.
+1. **"How old are you? When's your birthday?"**: annual birthday touch (recurring forever).
+2. **"When's your POP?"**: extrapolates enlistment, ORD, and university entry (for NSF prospects).
+3. **"When's your ORD?"**: anchors the post-NS life shift.
+4. **"When are you entering university?"**: maps semesters and graduation.
 
 (For working adults: substitute "When's your work anniversary?", "When does your current policy come up for review?", "When's your next bonus typically paid?")
 
-### Singapore NSF milestone map — durations worth memorising
+### Singapore NSF milestone map: durations worth memorising
 
 | Milestone | Standard duration |
 |---|---|
 | BMT | 2 months (1 month for PES E/F, ~4 months for PTB) |
 | POP (Passing Out Parade) | Usually a **Saturday**, ~2 months after enlistment |
-| Block leave | 1 week after POP — prospect is home every day, ideal window for a meet-up |
+| Block leave | 1 week after POP: prospect is home every day, ideal window for a meet-up |
 | Posting results | **Friday** of block-leave week |
 | SCS (Specialist Cadet School) | 6 months |
 | OCS (Officer Cadet School) | 9 months |
@@ -308,22 +308,22 @@ Ask these in the first meeting. From four data points you can extrapolate years 
 | # | Touchpoint | Timing | What to send |
 |---|---|---|---|
 | 1 | Enlistment day | 13 Sep | "All the best for your enlistment today." |
-| 2 | First book-out | ~2 Fridays after enlistment | "Congrats on your first book-out — let's catch up next time you're out." |
+| 2 | First book-out | ~2 Fridays after enlistment | "Congrats on your first book-out. Let's catch up next time you're out." |
 | 3 | POP | ~2 months in | "Congrats on finishing BMT." |
-| 4 | Posting results | Friday after POP | "How was the posting — did you get what you wanted?" |
-| 5 | SCS / OCS graduation | +6 or +9 months | "Congrats on SCGP / OCS — proud of you." |
-| 6 | ORD | ~2 years in | "Congrats on ORD — what's the plan from here?" |
-| 7 | University starts | Aug after ORD | "Welcome to uni life — make it count." |
+| 4 | Posting results | Friday after POP | "How was the posting, did you get what you wanted?" |
+| 5 | SCS / OCS graduation | +6 or +9 months | "Congrats on SCGP / OCS. Proud of you." |
+| 6 | ORD | ~2 years in | "Congrats on ORD. What's the plan from here?" |
+| 7 | University starts | Aug after ORD | "Welcome to uni life. Make it count." |
 | 8–11 | Each new semester | 1 Aug, yearly for 4 years | "All the best for the new semester." |
-| 12 | Graduation | ~May, year 4 | "Congrats on graduating — how's the job hunt? Want to catch up?" → arrange meeting |
+| 12 | Graduation | ~May, year 4 | "Congrats on graduating. How's the job hunt? Want to catch up?" → arrange meeting |
 
-That's 12 deliberate touches over 4–6 years, every one tied to something meaningful to the prospect — not a generic check-in. **Receptiveness rises roughly 3–4x when the prospect realises you remember the dates that mattered to them.**
+That's 12 deliberate touches over 4–6 years, every one tied to something meaningful to the prospect, not a generic check-in. **Receptiveness rises roughly 3–4x when the prospect realises you remember the dates that mattered to them.**
 
 ### The Google Calendar SOP (do it the day you meet them)
 
 While the meeting is still fresh, open Google Calendar and create the events. Title format:
 
-> `Wish [message] — [Prospect Name] — [Number] — [Your initials]`
+> `Wish [message], [Prospect Name], [Number], [Your initials]`
 
 - Mark **All Day**.
 - Birthdays → repeat **annually** indefinitely.
@@ -336,26 +336,26 @@ If the prospect doesn't become a client today, the calendar carries them for you
 
 ### Working-adult adaptations
 
-NSFs are the cleanest case because the milestones are scheduled. Working adults need a slightly different cadence — but the principle is identical:
+NSFs are the cleanest case because the milestones are scheduled. Working adults need a slightly different cadence, but the principle is identical:
 
 - Annual birthday + work anniversary (every year, recurring).
 - Annual policy-review window (set 11 months after every purchase).
-- Major-life-event radar — when they tell you about an engagement, a kid on the way, a parent's health issue, a promotion, a property purchase: that's a hot touchpoint within 7 days.
+- Major-life-event radar: when they tell you about an engagement, a kid on the way, a parent's health issue, a promotion, a property purchase: that's a hot touchpoint within 7 days.
 - Quarterly "anything I should know?" check-ins for top-tier (A) clients.
 
 The shape is the same: extract dates in the first meeting, set the calendar that night, never miss a milestone.
 
 ---
 
-## Submit your work — Assignment 2
+## Submit your work: Assignment 2
 
 This page is the lesson; the deliverable is the assignment. Head to **[Assignment 2 - Contact List + Personal Outreach Playbook](../assignments/assignment-02.md)** and complete it before moving on:
 
 - Build out the full Project 1000 list with priority quotas (≥100 Hot/warm, ≥500 Semi-Warm, the rest Cold/Referred).
 - Fill in the per-contact context columns (life stage, last touch, priority, mapped angle).
-- Write your three customised messages — opener, objection handler, follow-up — using the lower-pressure angles from [Day 37](day-37.md).
+- Write your three customised messages (opener, objection handler, follow-up) using the lower-pressure angles from [Day 37](day-37.md).
 
-Don't move on to Day 40 until the list and the playbook exist as a real document. Everything in Weeks 8-10 assumes you have this in hand — the Marketing Kit, the cold-call ladder, the FHC scripts, and the referral asks all run on top of the names you produce here. **No list = no week 8.**
+Don't move on to Day 40 until the list and the playbook exist as a real document. Everything in Weeks 8-10 assumes you have this in hand: the Marketing Kit, the cold-call ladder, the FHC scripts, and the referral asks all run on top of the names you produce here. **No list = no week 8.**
 
 ---
 

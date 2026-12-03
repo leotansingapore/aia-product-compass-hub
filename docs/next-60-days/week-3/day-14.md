@@ -3,7 +3,7 @@ week: 3
 day: 14
 title: "Testimonials that actually convert"
 big_idea: "A testimonial earns trust only when it shows the before, the during and the after. Miss one beat and it reads as a claim, where you wanted evidence."
-kpi_link: "Week 3 KPI — 3 posts shipped; 5 DMs opened"
+kpi_link: "Week 3 KPI: 3 posts shipped; 5 DMs opened"
 primary_sources:
   - "[[../_source-articles/5-questions-building-trust]]"
   - "[[../_source-articles/instagram-selling-secrets-eric-feng]]"
@@ -177,6 +177,6 @@ One post does three jobs: the testimonial earns trust, the ask is small (a check
 
 ## Related
 
-- Previous: [[day-13|Day 13 — The 5 Silent Questions]]
-- Next: [[day-15|Day 15 — Digital Pipeline Hygiene]]
-- Week 3 overview: [[README|Week 3 — Your Voice II: Content & Digital Trust]]
+- Previous: [[day-13|Day 13: The 5 Silent Questions]]
+- Next: [[day-15|Day 15: Digital Pipeline Hygiene]]
+- Week 3 overview: [[README|Week 3: Your Voice II: Content & Digital Trust]]

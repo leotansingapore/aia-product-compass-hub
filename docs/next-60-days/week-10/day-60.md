@@ -3,7 +3,7 @@ week: 10
 day: 60
 title: "Graduation: the 12-month plan"
 big_idea: "Day 60 is a start line. The question now is what you're going to build over the next 10 months."
-kpi_link: "Week 10 KPI — onboarding checklist live; touchpoint calendar built; Year-1 plan written"
+kpi_link: "Week 10 KPI: onboarding checklist live; touchpoint calendar built; Year-1 plan written"
 primary_sources:
   - "[[../week-1/day-01]]"
   - "[[../week-1/day-03]]"
@@ -247,7 +247,7 @@ Then sign it, put a photo of it on your phone's lock screen, and read it every M
 
 ## Related
 
-- Previous: [[day-59|Day 59 — Your First $X FYC: Reviewing Your Numbers]]
-- Week 10 overview: [[README|Week 10 — After the Close + Graduation]]
-- Full module: [[../INDEX|Your Next 60 Days — Index]]
-- Callback to start: [[../week-1/day-01|Day 1 — Your Real Career]]
+- Previous: [[day-59|Day 59: Your First $X FYC: Reviewing Your Numbers]]
+- Week 10 overview: [[README|Week 10: After the Close + Graduation]]
+- Full module: [[../INDEX|Your Next 60 Days: Index]]
+- Callback to start: [[../week-1/day-01|Day 1: Your Real Career]]

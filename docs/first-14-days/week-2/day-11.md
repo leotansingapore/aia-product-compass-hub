@@ -78,6 +78,6 @@ If you're lazy and work short hours, you won't earn much. But if you're hardwork
 
 ## Related
 
-- Previous: [[day-10|Day 10 — Warm + Cold Market: Your Full Pipeline]]
-- Next: [[day-12|Day 12 — "I Don't Have Time / I Need a Big Office / I Need IFA Range"]]
-- Week 2 overview: [[README|Week 2 — The Fit Test]]
+- Previous: [[day-10|Day 10: Warm + Cold Market: Your Full Pipeline]]
+- Next: [[day-12|Day 12: "I Don't Have Time / I Need a Big Office / I Need IFA Range"]]
+- Week 2 overview: [[README|Week 2: The Fit Test]]

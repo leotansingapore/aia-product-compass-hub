@@ -3,7 +3,7 @@ week: 3
 day: 17
 title: "CRAB framework: handling blue ticks"
 big_idea: "A blue tick usually means a scheduling problem that looks like silence, and seldom a rejection. CRAB is how you get back on their calendar."
-kpi_link: "Week 3 KPI — 3 posts shipped; 5 DMs opened"
+kpi_link: "Week 3 KPI: 3 posts shipped; 5 DMs opened"
 primary_sources:
   - "[[../_source-articles/crab-framework-blue-ticks]]"
   - "[[../_source-articles/texting-eq-warm-client]]"
@@ -249,6 +249,6 @@ Use this when the blue tick finally replies with an objection. The steps are ack
 
 ## Related
 
-- Previous: [[day-16|Day 16 — The DM Funnel: Reply Scripts]]
-- Next: [[day-18|Day 18 — Practice: 3 Posts + 5 DMs Opened]]
-- Week 3 overview: [[README|Week 3 — Your Voice II: Content & Digital Trust]]
+- Previous: [[day-16|Day 16: The DM Funnel: Reply Scripts]]
+- Next: [[day-18|Day 18: Practice: 3 Posts + 5 DMs Opened]]
+- Week 3 overview: [[README|Week 3: Your Voice II: Content & Digital Trust]]

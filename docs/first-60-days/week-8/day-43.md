@@ -49,23 +49,23 @@ That framing matters. The prospect's brain hears "help me out for 5 minutes" and
 
 **Internal reframe:** the survey isn't a sales tool. It's a **practice tool** for you - and a way to legitimately reconnect with people you've drifted from. The appointments come naturally as a by-product, not as the point.
 
-### The 3 Cs of Communication — what's running underneath the script
+### The 3 Cs of Communication: what's running underneath the script
 
 The underlying communication framework that makes any script land: **Connect** (smile + sincere compliment + ask about them + listen + acknowledge), **Convince** (match their logic by DISC profile), **Comfort** (tonality, pace, body language, choice of words).
 
 The script you pick below is the *what*. The 3 Cs are the *how*. Without Connect, the prospect doesn't open up. Without Convince, the appointment ask falls flat. Without Comfort, you sound scripted even when you aren't.
 
-> **Full treatment in [Next 60 Days Day 31](../../next-60-days/week-6/day-31.md#the-bigger-frame-disc-sits-inside--the-3-cs-of-communication)** — including the full 5 Steps to Build Rapport and the profile-tuned variant of every move. Today's sidebar is the prerequisite gist; the deep-dive is post-RNF when you're running real meetings.
+> **Full treatment in [Next 60 Days Day 31](../../next-60-days/week-6/day-31.md#the-bigger-frame-the-3-cs-of-communication)**, including the full 5 Steps to Build Rapport and the profile-tuned variant of every move. Today's sidebar is the prerequisite gist; the deep-dive is post-RNF when you're running real meetings.
 
-### Sincere compliment — the four-rule micro-skill
+### Sincere compliment: the four-rule micro-skill
 
 Almost every market-survey call lands or dies on the first 30 seconds, and the first 30 seconds usually contain a compliment. Most new FCs get this wrong because they over-rehearse and the line comes out generic.
 
 The four rules:
 
-1. **Sincere — don't rush it.** A compliment fired off in the first three seconds reads as scripted. Slow down. Make it the third or fourth thing you say, not the first.
-2. **Compliment the subject, not the object.** Bad: *"Wow, your house is so nice."* Good: *"You really put a lot of thought into how you set up the place — it shows."* The first compliments the *thing*; the second compliments *them*.
-3. **Personalised, not generic.** Cut *"quite friendly"*, *"approachable"*, *"easygoing"* — these read as filler. Use something only this person would recognise: *"You always had the most thought-out answers in tutorial — I remember that"* or *"You handled the [specific situation] way better than I would've."*
+1. **Sincere: don't rush it.** A compliment fired off in the first three seconds reads as scripted. Slow down. Make it the third or fourth thing you say, not the first.
+2. **Compliment the subject, not the object.** Bad: *"Wow, your house is so nice."* Good: *"You really put a lot of thought into how you set up the place. It shows."* The first compliments the *thing*; the second compliments *them*.
+3. **Personalised, not generic.** Cut *"quite friendly"*, *"approachable"*, *"easygoing"*. These read as filler. Use something only this person would recognise: *"You always had the most thought-out answers in tutorial. I remember that"* or *"You handled the [specific situation] way better than I would've."*
 4. **Profile-tailored.** D and DC profiles want recognition of *what they did* (results, decisions, calls they made). I and IS profiles want recognition of *who they are* (energy, warmth, the kind of friend they are). S profiles want recognition of *consistency* (showing up, being there, dependability). C profiles want recognition of *thinking* (the rigour, the analysis, the care taken).
 
 A sincere, personalised, profile-tailored compliment in the first 30 seconds drops the prospect's guard more than any script line will. Without it, the survey ask works mechanically; with it, the conversation opens.

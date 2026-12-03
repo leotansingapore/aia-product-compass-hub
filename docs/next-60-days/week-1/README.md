@@ -22,22 +22,22 @@ Week 2 unlocks when both are logged, your Day 6 Loom is submitted and your mento
 
 ## The 6 days
 
-- [ ] [[day-01|Day 1 — Day 1 of Your Real Career]]
+- [ ] [[day-01|Day 1: Day 1 of Your Real Career]]
   *Every prospect silently asks why they should give you a chance. Your story answers that, and the 4-part frame gives it a shape.*
 
-- [ ] [[day-02|Day 2 — The Activity Math]]
+- [ ] [[day-02|Day 2: The Activity Math]]
   *FYC = appointments x close rate x case size. Close rate and case size grow with reps. Appointments you can move today.*
 
-- [ ] [[day-03|Day 3 — Your 90-Day Scorecard + Revenue Math]]
+- [ ] [[day-03|Day 3: Your 90-Day Scorecard + Revenue Math]]
   *Build the scorecard, learn the CAR diagnostic, tag clients ABC and prospects 1/2/3, and see what one appointment is worth.*
 
-- [ ] [[day-04|Day 4 — Your Story (First Draft)]]
+- [ ] [[day-04|Day 4: Your Story (First Draft)]]
   *Write v1 of your 4-part story. Honest beats polished. Read it aloud, listen back and mark where it goes flat.*
 
-- [ ] [[day-05|Day 5 — Tonality & Salesmanship]]
+- [ ] [[day-05|Day 5: Tonality & Salesmanship]]
   *How you say it changes how it lands. The 6 tonalities and the three-tone close (certainty, sincerity, reason).*
 
-- [ ] [[day-06|Day 6 — Practice: Record Your 90-Second Intro]]
+- [ ] [[day-06|Day 6: Practice: Record Your 90-Second Intro]]
   *Put the week into one recording: 4 beats in about 90 seconds, submitted on Loom.*
 
 ---
@@ -75,6 +75,6 @@ Week 2 KPI: intent statement v2 delivered to 3 real people.
 
 ## Related
 
-- [[../INDEX|Your Next 60 Days — Index]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]
-- [[../../first-60-days/week-10/day-60|First 60 Days — Day 60 (prerequisite)]]
+- [[../../first-60-days/week-10/day-60|First 60 Days: Day 60 (prerequisite)]]

@@ -29,7 +29,7 @@ By the end of today you should be able to:
 
 ## 1. The full 10-problem run
 
-Open **[Day 28 Section 13](../week-5/day-28.md#13-practice-problems--the-10-essentials)** in another tab. **Solve all 10 problems back-to-back, timed.**
+Open **[Day 28 Section 13](../week-5/day-28.md#13-practice-problems---the-10-essentials)** in another tab. **Solve all 10 problems back-to-back, timed.**
 
 | Target time | What it means |
 |---|---|
@@ -76,7 +76,7 @@ If you missed any of the four bars, **the issue is reps, not knowledge**. Run th
 
 ## 3. The 5 error patterns - your personal mitigation
 
-From [Day 28 Section 14](../week-5/day-28.md#14-common-error-patterns--the-80-trap). Mark the one that trips *you* up most:
+From [Day 28 Section 14](../week-5/day-28.md#14-common-error-patterns---the-80-trap). Mark the one that trips *you* up most:
 
 | # | Error | Mitigation |
 |---|---|---|

@@ -3,7 +3,7 @@ week: 5
 day: 27
 title: "Quality of the ask: context beats script"
 big_idea: "The same script fails at the wrong moment and in the wrong tone. Delivered in the right context, the same five sentences get you names."
-kpi_link: "Week 5 KPI — 10 referral asks made; 3 referrals received"
+kpi_link: "Week 5 KPI: 10 referral asks made; 3 referrals received"
 primary_sources:
   - "[[../_source-holos-decks/referral-asking]]"
   - "[[../_source-articles/prospecting-training-workbook-moneybees]]"
@@ -185,7 +185,7 @@ Without a timeline, most soft commitments fade. Psychologist Peter Gollwitzer's 
 
 ## Related
 
-- Previous: [[day-26|Day 26 — The Referral Asking Framework]]
-- Next: [[day-28|Day 28 — The Scripts Day: FACT Method + 10-Name Ask]]
-- Week 5 overview: [[README|Week 5 — Referrals From Day One]]
-- Callback: [[../week-1/day-05|Day 5 — Tonality]] (Reason tone for the ask)
+- Previous: [[day-26|Day 26: The Referral Asking Framework]]
+- Next: [[day-28|Day 28: The Scripts Day: FACT Method + 10-Name Ask]]
+- Week 5 overview: [[README|Week 5: Referrals From Day One]]
+- Callback: [[../week-1/day-05|Day 5: Tonality]] (Reason tone for the ask)

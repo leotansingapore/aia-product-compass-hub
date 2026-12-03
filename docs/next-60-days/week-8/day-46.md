@@ -3,7 +3,7 @@ week: 8
 day: 46
 title: "Choosing the right angle for this prospect"
 big_idea: "You choose the angle in the fact-find, before the pitch starts. If it feels wrong, go back and listen again."
-kpi_link: "Week 8 KPI — 1 live pitch delivered; recorded + self-reviewed"
+kpi_link: "Week 8 KPI: 1 live pitch delivered; recorded + self-reviewed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-03-18-sales-angles]]"
   - "[[../_source-holos-decks/sales-angles]]"
@@ -218,6 +218,6 @@ If you can answer all five clearly, the pitch is ready. If any answer is vague, 
 
 ## Related
 
-- Previous: [[day-45|Day 45 — Sales Angles: Wealth, Risk, Legacy, Lifestyle]]
-- Next: [[day-47|Day 47 — Analyzing Products + Crafting the Pitch]]
-- Week 8 overview: [[README|Week 8 — The Pitch]]
+- Previous: [[day-45|Day 45: Sales Angles: Wealth, Risk, Legacy, Lifestyle]]
+- Next: [[day-47|Day 47: Analyzing Products + Crafting the Pitch]]
+- Week 8 overview: [[README|Week 8: The Pitch]]

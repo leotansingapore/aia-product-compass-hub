@@ -37,8 +37,8 @@ Forget income brackets. The three classes are behavioural.
 ### The Middle Class
 - **Income:** covers expenses comfortably. Sometimes very comfortably.
 - **Savings:** some. Usually sitting in a bank account earning less than inflation, quietly losing purchasing power every year.
-- **Between pay cheques:** lifestyle expands to match income — bigger car, condo upgrade, the new phone every 18 months, the holiday once a quarter. Income up, free cash flow flat.
-- **The trap to name out loud:** the things the middle class buys *feel like* assets — the car, the watch, the condo — but they take money out of the pocket every month. Real assets put money *in*. Most middle-class clients have never had anyone draw that line for them.
+- **Between pay cheques:** lifestyle expands to match income: bigger car, condo upgrade, the new phone every 18 months, the holiday once a quarter. Income up, free cash flow flat.
+- **The trap to name out loud:** the things the middle class buys *feel like* assets (the car, the watch, the condo) but they take money out of the pocket every month. Real assets put money *in*. Most middle-class clients have never had anyone draw that line for them.
 - **Primary need right now:** the asset-vs-liability distinction, then redirecting one slice of lifestyle growth into asset acquisition every year.
 
 ### The Wealthy
@@ -168,7 +168,7 @@ None of these moments feel heroic on the day. Stack enough of them across a care
  - C) Paying too much tax
  - D) Living in expensive cities
 
- **Why:** Day 9's core point is exactly this — the middle-class trap is acquiring things that *look* like assets (car, condo, watch) but take money out of the pocket every month. The trap is not income level (A) — the middle class often earns comfortably — it's the misclassification. Tax (C) and city costs (D) are real pressures but not the structural behavioural trap.
+ **Why:** Day 9's core point is exactly this: the middle-class trap is acquiring things that *look* like assets (car, condo, watch) but take money out of the pocket every month. The trap is not income level (A): the middle class often earns comfortably. It's the misclassification. Tax (C) and city costs (D) are real pressures but not the structural behavioural trap.
 
 3. **The defining feature of being wealthy, by this framework:**
  - A) Earning above $500K/year

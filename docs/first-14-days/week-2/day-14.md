@@ -113,9 +113,9 @@ Before you're licensed | our 12 weeks of training, papers and practice || Your f
 
 ## Related
 
-- Previous: [[day-13|Day 13 — The FLEXI Scheme + 15 Rapid-Fire FAQs]]
-- Next step (if Commit): [[../../first-60-days/INDEX|First 60 Days — post-licensing]]
-- Following step: [[../../next-60-days/INDEX|Next 60 Days — post-RNF]]
-- Week 2 overview: [[README|Week 2 — The Fit Test]]
-- The beginning: [[../week-1/day-01|Day 1 — Why You're Even Reading This]]
-- [[../INDEX|Your First 14 Days — Index]]
+- Previous: [[day-13|Day 13: The FLEXI Scheme + 15 Rapid-Fire FAQs]]
+- Next step (if Commit): [[../../first-60-days/INDEX|First 60 Days: post-licensing]]
+- Following step: [[../../next-60-days/INDEX|Next 60 Days: post-RNF]]
+- Week 2 overview: [[README|Week 2: The Fit Test]]
+- The beginning: [[../week-1/day-01|Day 1: Why You're Even Reading This]]
+- [[../INDEX|Your First 14 Days: Index]]

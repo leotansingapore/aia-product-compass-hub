@@ -24,22 +24,22 @@ Week 7 unlocks when all 4 roleplays, the written self-assessment, the Day 36 Loo
 
 ## The 6 days
 
-- [ ] [[day-31|Day 31 — DISC + the 5-Minute Speed-Read]]
+- [ ] [[day-31|Day 31: DISC + the 5-Minute Speed-Read]]
   *Where DISC comes from and its limits, the 4 profiles, the 2 axes this course uses (Thinker/Feeler and Fast/Slow), the 5-minute window, the 6-signal scan and the 3-signal rule. You also make a first guess at your own default profile.*
 
-- [ ] [[day-32|Day 32 — D Profile: Direct, Dominant, Decisive]]
+- [ ] [[day-32|Day 32: D Profile: Direct, Dominant, Decisive]]
   *Spotting a D, what works, what loses them, the D opener and the assumptive close.*
 
-- [ ] [[day-33|Day 33 — I Profile: Influencing, Social, Expressive]]
+- [ ] [[day-33|Day 33: I Profile: Influencing, Social, Expressive]]
   *Spotting an I, what works, what loses them, a story-led opener using true stories only, and the reassurance close.*
 
-- [ ] [[day-34|Day 34 — S Profile: Steady, Supportive, Patient]]
+- [ ] [[day-34|Day 34: S Profile: Steady, Supportive, Patient]]
   *Spotting an S, the hardest profile to read, plus an honest visualisation, the S opener and a procedural close with gentle reassurance.*
 
-- [ ] [[day-35|Day 35 — C Profile: Conscientious, Analytical, Cautious]]
+- [ ] [[day-35|Day 35: C Profile: Conscientious, Analytical, Cautious]]
   *Spotting a C, how to handle data honestly, the C opener and a procedural close with a follow-up.*
 
-- [ ] [[day-36|Day 36 — Practice: 4 Recorded Roleplays with Tailored Open + Close]]
+- [ ] [[day-36|Day 36: Practice: 4 Recorded Roleplays with Tailored Open + Close]]
   *A 90-second roleplay per profile showing the opener and the matching close, a self-review on pace, energy, content and close, then the self-assessment, the Loom and a 15-minute mentor review.*
 
 ---
@@ -90,6 +90,6 @@ Week 7 KPI: 3 pitches delivered to 3 different DISC types with 3 different hot b
 
 ## Related
 
-- Previous week: [[../week-5/README|Week 5 — Referrals From Day One]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-5/README|Week 5: Referrals From Day One]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]

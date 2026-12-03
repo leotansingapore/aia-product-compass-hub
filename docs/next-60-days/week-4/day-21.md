@@ -3,7 +3,7 @@ week: 4
 day: 21
 title: "Market Survey: the warm-market framework"
 big_idea: "The Market Survey is a phone call with an honest reason behind it: four short questions that end in a Fact-Find appointment, with no pitch and no favour to ask."
-kpi_link: "Week 4 KPI — 30 outreaches; 5 appointments booked"
+kpi_link: "Week 4 KPI: 30 outreaches; 5 appointments booked"
 primary_sources:
   - "[[../_source-articles/market-survey-warm-market]]"
   - "[[../_source-articles/warm-prospecting-methodology]]"
@@ -249,6 +249,6 @@ Use this when you have a specific life moment to anchor the survey ask on, such 
 
 ## Related
 
-- Previous: [[day-20|Day 20 — Reaching Out Without Feeling Salesy]]
-- Next: [[day-22|Day 22 — Cold Prospecting + ABCD Promises]]
-- Week 4 overview: [[README|Week 4 — Prospecting at Volume]]
+- Previous: [[day-20|Day 20: Reaching Out Without Feeling Salesy]]
+- Next: [[day-22|Day 22: Cold Prospecting + ABCD Promises]]
+- Week 4 overview: [[README|Week 4: Prospecting at Volume]]

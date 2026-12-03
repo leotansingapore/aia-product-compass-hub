@@ -57,11 +57,11 @@ A purpose-driven FC keeps showing up because the work answers a question bigger 
 
 > Only one of these three still works in Month 4.
 
-When the vision is clear, the dials make themselves and the late-night study feels like an investment, not a punishment. When the vision is foggy, every small task feels heavy — and you start negotiating with yourself before lunch.
+When the vision is clear, the dials make themselves and the late-night study feels like an investment, not a punishment. When the vision is foggy, every small task feels heavy, and you start negotiating with yourself before lunch.
 
 The compressed version: **a real why outlasts any rough week.** Tuesday's rejection and Wednesday's no-show lose their power to derail you once the work is connected to something bigger than this month's number.
 
-**The reframe:** You are not selling insurance. You are building a life around work that compounds for the people closest to you — and if that sentence still reads as marketing, that's the work of Week 1 to actually decide it's true.
+**The reframe:** You are not selling insurance. You are building a life around work that compounds for the people closest to you. And if that sentence still reads as marketing, that's the work of Week 1 to actually decide it's true.
 
 ## 3. Defining your "why" - past the surface reasons
 
@@ -117,7 +117,7 @@ A prospect who hears this understands:
 - You have a direction.
 - You're investing in yourself before asking them to invest in you.
 
-Most people quietly enjoy rooting for someone who's clearly serious early. Pre-framing is how you give them the chance to do that for you — before you've had time to prove anything.
+Most people quietly enjoy rooting for someone who's clearly serious early. Pre-framing is how you give them the chance to do that for you, before you've had time to prove anything.
 
 > **What this matures into:** the elevator pitch is the personal layer. The next layer is *audience-specific* - being clear about which two or three groups you serve, and the exact transformation each one buys when they work with you. That's the work of [Day 54 - Concept Selling](../week-9/day-54.md), and it's run as a structured exercise in [Assignment 8 - Audience & Differentiation Worksheet](../assignments/assignment-08.md). For now, lock in the personal pitch - the audience layer comes once you've had your first 5-10 conversations.
 
@@ -187,16 +187,16 @@ This is the most important thing on this page.
 
 ### What "sales" actually means in this profession
 
-Most new FCs flinch at the word *"sales"* because they associate it with the bad version — pressure, manipulation, closing the prospect on something they don't really need. The professional definition worth memorising is different:
+Most new FCs flinch at the word *"sales"* because they associate it with the bad version: pressure, manipulation, closing the prospect on something they don't really need. The professional definition worth memorising is different:
 
 > **Sales is helping someone act upon a decision that is important and good for them.**
 
 Two halves, equally weighted:
 
-- **Part 1 — *helping them act*.** A prospect who agrees with you that protection matters but doesn't actually buy the policy is a prospect you've failed, not respected. Conviction without action is wasted on both sides. The job includes pushing past the inertia — *"can we settle the application now while it's fresh?"* — without pushing past their best interest.
-- **Part 2 — *important and good for them*.** Anything you push that fails this test is no longer sales — it's a transaction at someone else's expense. The first half makes the work matter; the second half is what keeps you sleeping at night for the next 30 years.
+- **Part 1: *helping them act*.** A prospect who agrees with you that protection matters but doesn't actually buy the policy is a prospect you've failed, not respected. Conviction without action is wasted on both sides. The job includes pushing past the inertia, *"can we settle the application now while it's fresh?"*, without pushing past their best interest.
+- **Part 2: *important and good for them*.** Anything you push that fails this test is no longer sales. It's a transaction at someone else's expense. The first half makes the work matter; the second half is what keeps you sleeping at night for the next 30 years.
 
-When you feel uncomfortable closing — and most FCs do, in Year 1 — sit with this definition. The discomfort usually isn't about Part 1 (pushing for commitment); it's about whether you've fully internalised Part 2 (this product, for this person, right now). When Part 2 is genuinely true, Part 1 stops feeling like pressure and starts feeling like your job.
+When you feel uncomfortable closing (and most FCs do, in Year 1), sit with this definition. The discomfort usually isn't about Part 1 (pushing for commitment); it's about whether you've fully internalised Part 2 (this product, for this person, right now). When Part 2 is genuinely true, Part 1 stops feeling like pressure and starts feeling like your job.
 
 ### Two markers of success that don't lie
 

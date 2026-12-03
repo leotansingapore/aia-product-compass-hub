@@ -3,7 +3,7 @@ week: 1
 title: "Week 1: The opportunity"
 author: "Leo Tan"
 kpi: "By the end of Day 7, you can answer one question: does this business model fit how I want to live and work?"
-unlocks: "Week 2 — The Fit Test"
+unlocks: "Week 2: The Fit Test"
 tags: [first-14-days, week-1, week-overview, opportunity, leo-voice]
 ---
 

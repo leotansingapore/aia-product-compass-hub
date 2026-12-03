@@ -3,7 +3,7 @@ week: 9
 day: 54
 title: "Practice: 5 objection drills recorded"
 big_idea: "Handling objections has to be a reflex you can use without thinking. Today's recordings show whether yours is there yet."
-kpi_link: "Week 9 KPI — 5 objection drills recorded; first case closed"
+kpi_link: "Week 9 KPI: 5 objection drills recorded; first case closed"
 practice_submission: loom
 primary_sources:
   - "[[day-49]]"
@@ -220,6 +220,6 @@ Bonus: your first case closed and written up. Week 10 opens without it, but writ
 
 ## Related
 
-- Previous: [[day-53|Day 53 — Top 10 Objections + Scripts]]
-- Next (opens after your drills and submission): [[../week-10/day-55|Day 55 — Policy Restructuring]]
-- Week 9 overview: [[README|Week 9 — The Close]]
+- Previous: [[day-53|Day 53: Top 10 Objections + Scripts]]
+- Next (opens after your drills and submission): [[../week-10/day-55|Day 55: Policy Restructuring]]
+- Week 9 overview: [[README|Week 9: The Close]]

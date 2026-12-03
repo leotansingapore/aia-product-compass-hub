@@ -3,7 +3,7 @@ week: 3
 day: 16
 title: "The DM funnel: reply scripts"
 big_idea: "Every text has three jobs: link back, give a reason to meet and end with an easy question. When one is missing, the chat usually dies there."
-kpi_link: "Week 3 KPI — 3 posts shipped; 5 DMs opened"
+kpi_link: "Week 3 KPI: 3 posts shipped; 5 DMs opened"
 primary_sources:
   - "[[../_source-articles/texting-eq-warm-client]]"
   - "[[../_source-articles/winning-warm-market-value-first]]"
@@ -243,7 +243,7 @@ Use this when the contact knows their finances or already has a financial advise
 
 ## Related
 
-- Previous: [[day-15|Day 15 — Digital Pipeline Hygiene]]
-- Next: [[day-17|Day 17 — CRAB Framework: Handling Blue Ticks]]
-- Week 3 overview: [[README|Week 3 — Your Voice II: Content & Digital Trust]]
-- Callback: [[../week-1/day-05|Day 5 — Tonality]] (Reason tone = safe-feeling DM tone)
+- Previous: [[day-15|Day 15: Digital Pipeline Hygiene]]
+- Next: [[day-17|Day 17: CRAB Framework: Handling Blue Ticks]]
+- Week 3 overview: [[README|Week 3: Your Voice II: Content & Digital Trust]]
+- Callback: [[../week-1/day-05|Day 5: Tonality]] (Reason tone = safe-feeling DM tone)

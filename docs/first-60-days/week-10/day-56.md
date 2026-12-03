@@ -59,11 +59,11 @@ Day 56 is the Module 2 *overview* - it gives you the schematic and the high-leve
 
 | Product | Core product page | Companion sales track |
 |---|---|---|
-| **GPP** — whole life par + booster (cornerstone) | [Guaranteed Protect Plus](/product/core-guaranteed-protect-plus) | `product-sales/guaranteed-protect-plus/` |
-| **PLP** — ILP whole-life | [Pro Lifetime Protector](/product/core-pro-lifetime-protector) | `product-sales/pro-lifetime-protector/` |
-| **UCC** — multi-claim CI | [Ultimate Critical Cover](/product/core-ultimate-critical-cover) | `product-sales/ultimate-critical-cover/` |
-| **HSGM** — Integrated Shield | [HealthShield Gold Max](/product/core-healthshield-gold-max) | `product-sales/healthshield-gold-max/` |
-| **Solitaire PA** — Personal Accident | [Solitaire PA](/product/core-solitaire-pa) | `product-sales/solitaire-pa/` |
+| **GPP**: whole life par + booster (cornerstone) | [Guaranteed Protect Plus](/product/core-guaranteed-protect-plus) | `product-sales/guaranteed-protect-plus/` |
+| **PLP**: ILP whole-life | [Pro Lifetime Protector](/product/core-pro-lifetime-protector) | `product-sales/pro-lifetime-protector/` |
+| **UCC**: multi-claim CI | [Ultimate Critical Cover](/product/core-ultimate-critical-cover) | `product-sales/ultimate-critical-cover/` |
+| **HSGM**: Integrated Shield | [HealthShield Gold Max](/product/core-healthshield-gold-max) | `product-sales/healthshield-gold-max/` |
+| **Solitaire PA**: Personal Accident | [Solitaire PA](/product/core-solitaire-pa) | `product-sales/solitaire-pa/` |
 
 The tracks are post-licence reps. The deep-dives in this Day 56 file (0b GPP, 0c SFT, 0d UCC, 0e PLP, 0f Solitaire PA, 0g2 HSGM) are the pre-licence overview - enough to understand the product map and answer prospects' top questions, not enough to run a full appointment.
 

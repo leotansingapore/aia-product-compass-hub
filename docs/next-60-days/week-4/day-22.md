@@ -3,7 +3,7 @@ week: 4
 day: 22
 title: "Cold prospecting and the ABCD promises"
 big_idea: "Warm and cold markets need different voices. Warm runs on honesty between people who know each other; cold runs on showing you know your stuff. Mix them up and both channels fail."
-kpi_link: "Week 4 KPI — 30 outreaches; 5 appointments booked"
+kpi_link: "Week 4 KPI: 30 outreaches; 5 appointments booked"
 primary_sources:
   - "[[../_source-articles/market-survey-warm-market]]"
   - "[[../_source-articles/cold-prospecting-5-pillars]]"
@@ -295,7 +295,7 @@ Use this when you're about to start a cold-call block. Smile, slow down by 10-15
 
 ## Related
 
-- Previous: [[day-21|Day 21 — Market Survey: The Warm-Market Framework]]
-- Next: [[day-23|Day 23 — Your Pipeline Board + Weekly Review]]
-- Week 4 overview: [[README|Week 4 — Prospecting at Volume]]
-- Callback: [[../week-2/day-10|Day 10 — Personal Branding: Profile as Compound Asset]] (profile = cold market's trust gate)
+- Previous: [[day-21|Day 21: Market Survey: The Warm-Market Framework]]
+- Next: [[day-23|Day 23: Your Pipeline Board + Weekly Review]]
+- Week 4 overview: [[README|Week 4: Prospecting at Volume]]
+- Callback: [[../week-2/day-10|Day 10: Personal Branding: Profile as Compound Asset]] (profile = cold market's trust gate)

@@ -3,7 +3,7 @@ week: 3
 day: 18
 title: "Practice: 3 posts shipped, 5 DM conversations opened"
 big_idea: "Week 3 counts once you've shipped posts someone can screenshot and opened DMs someone could reply to, whatever you meant to do."
-kpi_link: "Week 3 KPI — 3 posts shipped; 5 DMs opened"
+kpi_link: "Week 3 KPI: 3 posts shipped; 5 DMs opened"
 practice_submission: loom
 primary_sources:
   - "[[day-13]]"
@@ -200,6 +200,6 @@ If you're short at 6 pm on Sunday, use the rest of Sunday to finish. Week 4 open
 
 ## Related
 
-- Previous: [[day-17|Day 17 — CRAB Framework: Handling Blue Ticks]]
-- Next: Week 4 unlocks after posts + DMs + submission — [[../week-4/day-19|Day 19 — Prospecting Mindset]]
-- Week 3 overview: [[README|Week 3 — Your Voice II: Content & Digital Trust]]
+- Previous: [[day-17|Day 17: CRAB Framework: Handling Blue Ticks]]
+- Next: Week 4 unlocks after posts + DMs + submission: [[../week-4/day-19|Day 19: Prospecting Mindset]]
+- Week 3 overview: [[README|Week 3: Your Voice II: Content & Digital Trust]]

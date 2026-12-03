@@ -22,22 +22,22 @@ Week 10 unlocks once your 5 drills, objection log, Day 54 Loom and a booked 20-m
 
 ## The 6 days
 
-- [ ] [[day-49|Day 49 — Closing I: Trial Close + Paper-Flip Social Proof]]
+- [ ] [[day-49|Day 49: Closing I: Trial Close + Paper-Flip Social Proof]]
   *Small trial closes through the meeting, a social-proof close that stays honest, Cialdini's principles, and three ways to ask for the decision.*
 
-- [ ] [[day-50|Day 50 — Closing II: Assumptive, Choice, Urgency]]
+- [ ] [[day-50|Day 50: Closing II: Assumptive, Choice, Urgency]]
   *Three closes, which profiles each suits, and the rule that urgency has to be real.*
 
-- [ ] [[day-51|Day 51 — Closing III: Emotional vs Logical]]
+- [ ] [[day-51|Day 51: Closing III: Emotional vs Logical]]
   *Emotion moves the decision and logic backs it. The two-part close, sequence A vs B, and the "what's holding you back?" question.*
 
-- [ ] [[day-52|Day 52 — The 3 Magic Questions]]
+- [ ] [[day-52|Day 52: The 3 Magic Questions]]
   *"Anything else?", "Suppose that wasn't a concern?" and "What would need to be true?". How to tell a hard no from a soft no from a hidden concern.*
 
-- [ ] [[day-53|Day 53 — Top 10 Objections + Scripts]]
+- [ ] [[day-53|Day 53: Top 10 Objections + Scripts]]
   *The ten objections new FCs hear most, what each usually means, and a response for each.*
 
-- [ ] [[day-54|Day 54 — Practice: 5 Objection Drills]]
+- [ ] [[day-54|Day 54: Practice: 5 Objection Drills]]
   *Five 2-minute drills on camera: diagnose, respond, re-close. Self-review rubric, first-case notes if you closed one, and a 20-minute mentor review.*
 
 ---
@@ -75,6 +75,6 @@ Week 10 KPI: onboarding checklist live, touchpoint calendar built, Year 1 plan w
 
 ## Related
 
-- Previous week: [[../week-8/README|Week 8 — The Pitch]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-8/README|Week 8: The Pitch]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]

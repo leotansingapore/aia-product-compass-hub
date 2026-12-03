@@ -3,7 +3,7 @@ week: 9
 day: 49
 title: "Closing I: the trial close and paper-flip social proof"
 big_idea: "You close in small agreements all through the meeting, so the final ask is a confirmation. Any social proof you show has to be true, anonymised and something the prospect can see."
-kpi_link: "Week 9 KPI — 5 objection drills recorded; first case closed"
+kpi_link: "Week 9 KPI: 5 objection drills recorded; first case closed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-07-08-closing]]"
   - "[[../_source-articles/social-proof-scripts-and-sales-cycle]]"
@@ -215,6 +215,6 @@ A healthy 60-minute meeting has 3 to 5 trial closes, 1 main close, the paper-fli
 
 ## Related
 
-- Previous: [[../week-8/day-48|Day 48 — Practice: 1 Live Pitch on Camera]]
-- Next: [[day-50|Day 50 — Closing II: Assumptive, Choice, Urgency]]
-- Week 9 overview: [[README|Week 9 — The Close]]
+- Previous: [[../week-8/day-48|Day 48: Practice: 1 Live Pitch on Camera]]
+- Next: [[day-50|Day 50: Closing II: Assumptive, Choice, Urgency]]
+- Week 9 overview: [[README|Week 9: The Close]]

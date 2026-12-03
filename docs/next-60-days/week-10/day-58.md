@@ -3,7 +3,7 @@ week: 10
 day: 58
 title: "Case study: how a top producer actually runs a week"
 big_idea: "What separates top producers from everyone else is rarely talent or luck. It's the weekly system they refuse to break."
-kpi_link: "Week 10 KPI — onboarding checklist live; touchpoint calendar built; Year-1 plan written"
+kpi_link: "Week 10 KPI: onboarding checklist live; touchpoint calendar built; Year-1 plan written"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-04-01-guest-speaker-apr-2024]]"
   - "[[../_source-holos-transcripts/2024-07-29-guest-speaker-jul-2024]]"
@@ -255,6 +255,6 @@ What 62.5 hours a year of professional reading gives you:
 
 ## Related
 
-- Previous: [[day-57|Day 57 — Building Moments: Touch-Point Calendar]]
-- Next: [[day-59|Day 59 — Your First $X FYC: Reviewing Your Numbers]]
-- Week 10 overview: [[README|Week 10 — After the Close + Graduation]]
+- Previous: [[day-57|Day 57: Building Moments: Touch-Point Calendar]]
+- Next: [[day-59|Day 59: Your First $X FYC: Reviewing Your Numbers]]
+- Week 10 overview: [[README|Week 10: After the Close + Graduation]]

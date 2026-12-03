@@ -116,7 +116,7 @@ The warm market has three concentric rings, and the real career lives in the mid
 
 ![Why warm-market financial consultants fail, in one view: the number-one reason is inconsistency in prospecting and database management, not product knowledge or market conditions. Building a sustainable practice takes a three-year commitment of massive outreach, diligent follow-up, and consistent engagement. A typical 500-contact network splits into roughly 20 hot (4%), 330 lukewarm (66%, the biggest opportunity), and 150 cold (30%). Most consultants start strong on the hot market, make a few early sales, then lose momentum on the hundreds of lukewarm and cold contacts where the long-term pipeline actually lives.](/first-60-days/images/day37-why-warm-market-fails.webp)
 
-> **The bigger picture:** the #1 reason warm-market FCs wash out isn't product knowledge — it's failing to consistently work the database over the *three years* it actually takes. The lukewarm ring (~66% of a typical 500-contact network) is exactly where most give up, and exactly where the career lives. The table above is the *who*; this is the *why it's worth the grind*.
+> **The bigger picture:** the #1 reason warm-market FCs wash out isn't product knowledge. It's failing to consistently work the database over the *three years* it actually takes. The lukewarm ring (~66% of a typical 500-contact network) is exactly where most give up, and exactly where the career lives. The table above is the *who*; this is the *why it's worth the grind*.
 
 **Cast wide before you cast deep.** A practical test: scroll your full WhatsApp contact list, your full LinkedIn connections, and your full Instagram following list - all of them, not the favourites tab. Anyone you can place a memory to (their wedding, a project at work, a class in school, a holiday) belongs on the Project 1000 list. **Most new FCs underestimate this number by 5-10x.** They count maybe 30 names; their actual reachable warm pool runs into the hundreds - and past a thousand once you add in every WhatsApp group chat you sit in.
 
@@ -124,16 +124,16 @@ The Day 39 - Project 1000 page treats this in full, with the priority quota (at 
 
 > **Worth saying twice:** the friend you haven't spoken to in 7 years is more valuable than the cousin you message every day. The cousin will say yes once. The drifted friend has untouched relationship equity, no other FC has reconnected with them yet, and the reconnect itself is a gift to both sides.
 
-### Asking for a favour the right way — a transferable life skill
+### Asking for a favour the right way: a transferable life skill
 
-Several of the openers below are framed as *"can you help me out?"* That's the asking-for-a-favour move, and most FCs do it badly because they only learned it under pressure. The pattern below works for almost any favour ask — survey, intro, feedback, time:
+Several of the openers below are framed as *"can you help me out?"* That's the asking-for-a-favour move, and most FCs do it badly because they only learned it under pressure. The pattern below works for almost any favour ask (survey, intro, feedback, time):
 
-1. **Courtesy** — open with politeness and acknowledgement that you're asking for time. *"Quick one"*, *"small favour"*, *"sharing only"*, *"if you're around"*.
-2. **Empathy** — name that you understand they're busy / this is unsolicited / you don't expect them to drop everything. *"No pressure"*, *"only if it's easy for you"*, *"totally understand if not"*.
-3. **What's-in-it-for-them** — give them a real reason they'd want to say yes. With a market survey, the WIIFT is *"you'd actually be helping me get reps in"* (true) or *"I'll do up a one-page summary of all your policies"* (concrete value). Without a WIIFT, the ask is one-sided and lands as a chore.
-4. **Cheat code: pre-empt their objection.** If you know they'll think *"this is going to take forever"* — say *"I just need 5 minutes"*. If you know they'll think *"is this a sales pitch in disguise"* — say *"no pitching, no products, promise"*. Naming the objection before they raise it kills 80% of the resistance.
+1. **Courtesy**: open with politeness and acknowledgement that you're asking for time. *"Quick one"*, *"small favour"*, *"sharing only"*, *"if you're around"*.
+2. **Empathy**: name that you understand they're busy / this is unsolicited / you don't expect them to drop everything. *"No pressure"*, *"only if it's easy for you"*, *"totally understand if not"*.
+3. **What's-in-it-for-them**: give them a real reason they'd want to say yes. With a market survey, the WIIFT is *"you'd actually be helping me get reps in"* (true) or *"I'll do up a one-page summary of all your policies"* (concrete value). Without a WIIFT, the ask is one-sided and lands as a chore.
+4. **Cheat code: pre-empt their objection.** If you know they'll think *"this is going to take forever"*, say *"I just need 5 minutes"*. If you know they'll think *"is this a sales pitch in disguise"*, say *"no pitching, no products, promise"*. Naming the objection before they raise it kills 80% of the resistance.
 
-Profile-tune the speed: D and DC profiles want the favour ask short and to the point — courtesy + ask + WIIFT, in 2-3 sentences. S and I profiles want a softer build — small talk first, *then* the ask. Don't lead with a favour to a D ("get to the point") or skip the warmth with an S ("transactional").
+Profile-tune the speed: D and DC profiles want the favour ask short and to the point: courtesy + ask + WIIFT, in 2-3 sentences. S and I profiles want a softer build: small talk first, *then* the ask. Don't lead with a favour to a D ("get to the point") or skip the warmth with an S ("transactional").
 
 This pattern shows up again in cold-call openers (Day 43), the FACT method for referrals (Day 28 of next-60), and any time you ask a client for an introduction. Learn it once, use it forever.
 
@@ -141,7 +141,7 @@ This pattern shows up again in cold-call openers (Day 43), the FACT method for r
 
 Every script below is a starting point, not a script to read off. Two rules:
 
-1. **Read each one out loud.** If it doesn't sound like something *you* would actually say to a friend, rewrite the wording until it does. Keep the structure and the disclaimers ("no pitch", "no agenda", "no need to reply") — those are doing real work — but the rest should land in your voice.
+1. **Read each one out loud.** If it doesn't sound like something *you* would actually say to a friend, rewrite the wording until it does. Keep the structure and the disclaimers ("no pitch", "no agenda", "no need to reply"). Those are doing real work, but the rest should land in your voice.
 2. **Match the relationship.** A best friend gets a more casual version. An ex-colleague you respect gets a slightly more formal version. The script doesn't dictate the register; the relationship does.
 
 The mistake to avoid: copying these verbatim and sending them as-is. The friend will read the message, sense it was scripted, and the warmth dies in the first line.
@@ -154,9 +154,9 @@ Don't pitch. Ask for help.
 
 **Why it works:**
 - It's true. You are learning, and you do need the reps.
-- It flips the frame — they're helping you, not the other way round.
+- It flips the frame: they're helping you, not the other way round.
 - "No pitching, no products" is the line that drops their guard. Most people brace for a sales pitch the moment you say "financial". Take that off the table early.
-- 8 out of 10 warm contacts will say yes — saying yes to *"help me out for 5 minutes"* is much easier than saying yes to *"let me sell you something"*.
+- 8 out of 10 warm contacts will say yes. Saying yes to *"help me out for 5 minutes"* is much easier than saying yes to *"let me sell you something"*.
 
 **The seeking-help angle** (use if a straight survey feels too formal):
 
@@ -180,7 +180,7 @@ The honest reason is the strongest reason: you'd rather it be you than a strange
 
 > "Hey [name] - sharing only, I've recently joined AIA as a Financial Consultant. I know most of my friends already have someone, which is great. But if there's ever a financial question you'd rather ask someone you trust over someone random, it would be my privilege and pleasure to service any of your financial needs. No pitch, no agenda - just let me know whenever something comes to mind."
 
-**The "right person, right time" angle** (distant warm — old classmates, ex-colleagues, drifted friends):
+**The "right person, right time" angle** (distant warm: old classmates, ex-colleagues, drifted friends):
 
 > "Hey [name] - long time! Sharing only, I've recently started as a Financial Consultant with AIA. Not chasing anything from you today. The honest reason I'm messaging: most people only end up sorting their CPF or first plan when life shifts - a job change, a baby, a parent's diagnosis, a house. When that day comes for you, I'd rather you message me than start with a stranger. Either way, would love to catch up properly - it's been too long. Free for a coffee sometime?"
 
@@ -188,7 +188,7 @@ The honest reason is the strongest reason: you'd rather it be you than a strange
 
 > "Hey [name] - I've recently joined AIA as a Financial Consultant. Since this kind of thing comes up for everyone at some point, I'd rather you have someone you actually know and trust handling it than whoever happens to be in front of you at the moment. If you ever want a second opinion on anything money-related - even just a quick CPF question - drop me a note anytime. Would also be glad to grab coffee and catch up if you're around."
 
-**The "quietly here" angle** (very distant warm — haven't spoken in years):
+**The "quietly here" angle** (very distant warm, haven't spoken in years):
 
 > "Hey [name] - long time, hope you're well! Just sharing, I've recently moved into financial consulting. Not messaging to sell you anything - honestly, half the people I tell already have things sorted, which is great. Mainly wanted to reconnect properly though - it's been way too long. If you're around in the next few weeks, would love to grab a coffee and catch up."
 
@@ -260,7 +260,7 @@ The friend isn't yours to take. But if their existing agent has already left the
 
 ### The transition line you must memorise
 
-When a warm contact asks *"so what do you do now?"* — the moment everyone fumbles:
+When a warm contact asks *"so what do you do now?"*, the moment everyone fumbles:
 
 > "I help people make sense of their money - protection, savings, retirement, the full picture. Most of my work is sitting down with someone, understanding what they already have, and showing them what's actually working and what's leaking money. It would be my privilege to do that for you one day - no pressure, just a second opinion on your situation."
 
@@ -282,7 +282,7 @@ Cold prospects don't agree to meetings. They agree to meetings **with people who
 
 **Step 3 - The DM that doesn't sound like a pitch.**
 
-> "Hey [name] — saw your post on [topic] last week. I work with a few people in a similar spot and noticed [specific observation]. Not pitching anything — just thought [specific article / calculator / CPF quirk] might be useful for you. Want me to send it over?"
+> "Hey [name], saw your post on [topic] last week. I work with a few people in a similar spot and noticed [specific observation]. Not pitching anything, just thought [specific article / calculator / CPF quirk] might be useful for you. Want me to send it over?"
 
 **Why this works:** you're offering value, not asking for time. Reply rate is 5-10x higher than a cold "I'm an FC, can we meet?"
 
@@ -290,7 +290,7 @@ Cold prospects don't agree to meetings. They agree to meetings **with people who
 
 Once they've replied and engaged with the resource:
 
-> "Glad it was useful. If ever you want a proper walk-through of how it applies to your own situation — 30 mins, no pitch, just a chat — happy to do that. No rush, just keep me in mind."
+> "Glad it was useful. If ever you want a proper walk-through of how it applies to your own situation (30 mins, no pitch, just a chat), happy to do that. No rush, just keep me in mind."
 
 Many say yes in that moment. Those who say "not now" go into your **nurture list** (Section 8).
 

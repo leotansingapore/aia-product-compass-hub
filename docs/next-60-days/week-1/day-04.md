@@ -3,7 +3,7 @@ week: 1
 day: 4
 title: "Your story: first real draft"
 big_idea: "Rough beats polished and honest beats rehearsed. The story only works if you were actually there."
-kpi_link: "Week 1 KPI — 90-day scorecard signed; intent statement v1 recorded"
+kpi_link: "Week 1 KPI: 90-day scorecard signed; intent statement v1 recorded"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-01-15-your-story]]"
   - "[[../_source-holos-decks/your-story]]"
@@ -149,7 +149,7 @@ Your story faces outward. Your vision board and pledge sheet are for you, for wh
 
 ## Related
 
-- Previous: [[day-03|Day 3 — Your 90-Day Scorecard]]
-- Next: [[day-05|Day 5 — Tonality & Salesmanship]]
-- Week 1 overview: [[README|Week 1 — Reset & Activate]]
-- Callback: [[day-01|Day 1 — The 4-part story frame]]
+- Previous: [[day-03|Day 3: Your 90-Day Scorecard]]
+- Next: [[day-05|Day 5: Tonality & Salesmanship]]
+- Week 1 overview: [[README|Week 1: Reset & Activate]]
+- Callback: [[day-01|Day 1: The 4-part story frame]]

@@ -28,7 +28,7 @@ We're glad you're here.
 
 ## What you're really signing up for
 
-Most people hear "financial advisor" and picture the random caller from a roadshow. That stereotype exists because parts of the industry behave that way — not your problem to defend, your problem to outgrow.
+Most people hear "financial advisor" and picture the random caller from a roadshow. That stereotype exists because parts of the industry behave that way. Not your problem to defend, your problem to outgrow.
 
 The people who actually stay in this career build **four high-income skills** schools never teach:
 
@@ -39,7 +39,7 @@ The people who actually stay in this career build **four high-income skills** sc
 | **Money** | Every financial decision you'll make for 60+ years |
 | **Sales** | Any time you need someone to say yes to anything |
 
-In an age where AI is making memorised knowledge cheaper every month, those four get rarer and more valuable. Six months in you'll feel it — the people skills you build sitting across from real strangers about real money compound much harder than the same six months at a corporate inbox.
+In an age where AI is making memorised knowledge cheaper every month, those four get rarer and more valuable. Six months in you'll feel it: the people skills you build sitting across from real strangers about real money compound much harder than the same six months at a corporate inbox.
 
 ---
 
@@ -56,7 +56,7 @@ The 60 days break into three phases. Each one earns the next.
 
 You won't meet a real prospect until Week 8. That's intentional. We fix the operator before we hand over the machine.
 
-You won't take this journey alone — mentors, peers, and people who've already walked the same 60 days are beside you. The sequence is deliberate. Stay with it.
+You won't take this journey alone: mentors, peers, and people who've already walked the same 60 days are beside you. The sequence is deliberate. Stay with it.
 
 ---
 
@@ -154,16 +154,16 @@ Before you pitch anyone on anything, you reconnect. Four steps. Zero selling.
 
 ## One last thing
 
-You picked the path that compounds — on your skills, your income, your relationships, and the lives of the people you'll be sitting across from. It isn't the easy path. It's the one where Year 5 looks nothing like Year 1, in a direction worth showing up for.
+You picked the path that compounds: on your skills, your income, your relationships, and the lives of the people you'll be sitting across from. It isn't the easy path. It's the one where Year 5 looks nothing like Year 1, in a direction worth showing up for.
 
 The people who graduated from this same 60-day program before you are now:
 
 - Running practices that hit MDRT and beyond
 - Handling Year-5 and Year-10 clients they first closed as rookies
-- Paying off HDBs, buying homes, raising families — because the career delivered
+- Paying off HDBs, buying homes, raising families, because the career delivered
 - Teaching the cohort coming up behind them
 
-You're not starting from zero. You're starting with 60 days of structure, a team that's already done it, and the people who said yes when most found an excuse — already in the room with you.
+You're not starting from zero. You're starting with 60 days of structure, a team that's already done it, and the people who said yes when most found an excuse, already in the room with you.
 
 
 ## Quick quiz

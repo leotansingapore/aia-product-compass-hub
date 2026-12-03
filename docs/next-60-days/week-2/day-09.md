@@ -3,7 +3,7 @@ week: 2
 day: 9
 title: "Positioning: the objective advisor"
 big_idea: "Branding is how people think of you before they meet you. Positioning is how they think of you after."
-kpi_link: "Week 2 KPI — intent statement v2 delivered to 3 real people"
+kpi_link: "Week 2 KPI: intent statement v2 delivered to 3 real people"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-05-27-positioning]]"
 duration_minutes: 20
@@ -193,7 +193,7 @@ If none of the three works, end the meeting politely and keep the door open. Som
 
 ## Related
 
-- Previous: [[day-08|Day 8 — Intent Statement: Your Pattern Interrupt]]
-- Next: [[day-10|Day 10 — Personal Branding P1: Profile as Compound Asset]]
-- Week 2 overview: [[README|Week 2 — Your Voice I: Intent & Positioning]]
-- Callback: [[../week-1/day-05|Day 5 — Tonality & Salesmanship]] (Reason tonality = the detachment voice)
+- Previous: [[day-08|Day 8: Intent Statement: Your Pattern Interrupt]]
+- Next: [[day-10|Day 10: Personal Branding P1: Profile as Compound Asset]]
+- Week 2 overview: [[README|Week 2: Your Voice I: Intent & Positioning]]
+- Callback: [[../week-1/day-05|Day 5: Tonality & Salesmanship]] (Reason tonality = the detachment voice)

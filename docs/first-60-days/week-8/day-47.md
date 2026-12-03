@@ -80,7 +80,7 @@ Before asking any question, run it through three gates:
 
 If all three pass, ask it. If any fails, rewrite before asking. **This checklist is the right-question test** - apply it at every phase of SPIN (Situation, Problem, Implication, Need-Payoff), in the Q step of objection handling on Day 44, and on the closing question of any 6P story on Day 45.
 
-> **Right questions without cushioning is interrogation.** Before any probing question — especially the Implication and Need-Payoff questions that bring weight to the surface, and the Q step in objection handling — open with one of the cushion lines from the [voice canon §3](../../_voice-canon-scripts.md). *"That's totally fair — and quick one before I respond..."* / *"Honestly, I appreciate you sharing that — quick one..."* The question lands; the cushion gets you the right to ask it. Skip the cushion and even a perfect right-question makes the prospect feel argued *with*. Next 60 Days Day 40 covers the cushioning move in full.
+> **Right questions without cushioning is interrogation.** Before any probing question (especially the Implication and Need-Payoff questions that bring weight to the surface, and the Q step in objection handling), open with one of the cushion lines from the [voice canon §3](../../_voice-canon-scripts.md). *"That's totally fair, and quick one before I respond..."* / *"Honestly, I appreciate you sharing that, quick one..."* The question lands; the cushion gets you the right to ask it. Skip the cushion and even a perfect right-question makes the prospect feel argued *with*. Next 60 Days Day 40 covers the cushioning move in full.
 
 ## 2. Needs vs wants - the crucial distinction
 
@@ -263,23 +263,23 @@ If you remember only this:
 5. **Soften trial closes with *may / might / possibility*.** Real yeses come from low-pressure asks, not high-pressure ones.
 6. **Before any question: does it lead to my objective, is it specific, is it logically indisputable?** Three gates. Rewrite if any fails.
 
-## 6b. The 6-step combat sequence — Right Questions in production
+## 6b. The 6-step combat sequence: Right Questions in production
 
-The principle of asking the right questions is what you've been learning. The **6-step combat sequence** is the operational route map — the order to run the moves in when you're sitting across from a real prospect. SPIN is one slice of this; the wider sequence is:
+The principle of asking the right questions is what you've been learning. The **6-step combat sequence** is the operational route map: the order to run the moves in when you're sitting across from a real prospect. SPIN is one slice of this; the wider sequence is:
 
-![The 6-step combat sequence — Right Questions in production: 1 - Read DISC, (profile layer); 2 - Surface hidden concerns, (curious questions); 3 - Mind closed or open?, (Type 1 vs Type 2); 4 - No-need vs create-need, (SPIN: Situation, Problem); 5 - Right questions to hot buttons, (SPIN: Implication, ](/first-60-days/images/day-47-m1.webp)
+![The 6-step combat sequence, Right Questions in production: 1 - Read DISC, (profile layer); 2 - Surface hidden concerns, (curious questions); 3 - Mind closed or open?, (Type 1 vs Type 2); 4 - No-need vs create-need, (SPIN: Situation, Problem); 5 - Right questions to hot buttons, (SPIN: Implication, ](/first-60-days/images/day-47-m1.webp)
 
-**Step 1 — Read DISC.** First 60 seconds. Are they D (decisive, fast, results-led), I (warm, story-led, sociable), S (steady, harmony-led, slow to commit), or C (cautious, detail-led, evidence-driven)? Every move below adapts by profile.
+**Step 1: Read DISC.** First 60 seconds. Are they D (decisive, fast, results-led), I (warm, story-led, sociable), S (steady, harmony-led, slow to commit), or C (cautious, detail-led, evidence-driven)? Every move below adapts by profile.
 
-**Step 2 — Surface hidden concerns with curious questions.** Most prospects walk in with one or two unspoken concerns about you, your firm, or the industry. Don't address what they say first — address what they're not saying. *"Before we dive in, anything specific you wanted to flag — about me, the firm, or the conversation we're about to have?"*
+**Step 2: Surface hidden concerns with curious questions.** Most prospects walk in with one or two unspoken concerns about you, your firm, or the industry. Don't address what they say first. Address what they're not saying. *"Before we dive in, anything specific you wanted to flag, about me, the firm, or the conversation we're about to have?"*
 
-**Step 3 — Mind closed or open? (Type 1 vs Type 2 paradigm-shift).** Are they dismissing the concept (*"don't believe in insurance"*) or open to the concept but unsure on the specifics? Type 1 needs curious-question *before* any reframe; Type 2 takes SPIN cleanly. (Day 44 covers this in full.)
+**Step 3: Mind closed or open? (Type 1 vs Type 2 paradigm-shift).** Are they dismissing the concept (*"don't believe in insurance"*) or open to the concept but unsure on the specifics? Type 1 needs curious-question *before* any reframe; Type 2 takes SPIN cleanly. (Day 44 covers this in full.)
 
-**Step 4 — No-need vs create-need.** SPIN's Situation to Problem move. If the prospect doesn't yet feel a gap, you have to surface one with Problem questions before any Implication question can land. Skipping ahead is what makes new FCs sound like they're pitching.
+**Step 4: No-need vs create-need.** SPIN's Situation to Problem move. If the prospect doesn't yet feel a gap, you have to surface one with Problem questions before any Implication question can land. Skipping ahead is what makes new FCs sound like they're pitching.
 
-**Step 5 — Right questions to hot buttons.** SPIN's Implication to Need-Payoff move. Once a problem is on the table, the Implication question quantifies the cost (*"if that happened tomorrow, what would it mean for the family?"*). Need-Payoff confirms the fix is wanted (*"if I could show you a way to handle that for a manageable monthly amount, would you want to look at it?"*).
+**Step 5: Right questions to hot buttons.** SPIN's Implication to Need-Payoff move. Once a problem is on the table, the Implication question quantifies the cost (*"if that happened tomorrow, what would it mean for the family?"*). Need-Payoff confirms the fix is wanted (*"if I could show you a way to handle that for a manageable monthly amount, would you want to look at it?"*).
 
-**Step 6 — Hit & close.** Trial close (*"may / might / possibility"*) → real close (binary with the better option pre-framed). The Hit is the close question; the prep above is everything that earns the right to ask it.
+**Step 6: Hit & close.** Trial close (*"may / might / possibility"*) → real close (binary with the better option pre-framed). The Hit is the close question; the prep above is everything that earns the right to ask it.
 
 **Why this matters:** new FCs reach for the close (Step 6) without doing Steps 1-5. The close fails, they blame the script. The script was fine; the prep wasn't there. The 6-step sequence is the prep, run live, in 30-45 minutes.
 

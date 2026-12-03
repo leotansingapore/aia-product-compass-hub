@@ -121,6 +121,6 @@ If you pass the exams and contract, but later decide it's not for you, you keep 
 
 ## Related
 
-- Previous: [[day-12|Day 12 — "I Don't Have Time / I Need a Big Office / I Need IFA Range"]]
-- Next: [[day-14|Day 14 — Your Decision + Your Timeline With Us]]
-- Week 2 overview: [[README|Week 2 — The Fit Test]]
+- Previous: [[day-12|Day 12: "I Don't Have Time / I Need a Big Office / I Need IFA Range"]]
+- Next: [[day-14|Day 14: Your Decision + Your Timeline With Us]]
+- Week 2 overview: [[README|Week 2: The Fit Test]]

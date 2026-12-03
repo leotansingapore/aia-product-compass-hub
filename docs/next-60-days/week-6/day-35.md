@@ -3,7 +3,7 @@ week: 6
 day: 35
 title: "C profile: conscientious, analytical, cautious"
 big_idea: "With a C, skip the story and bring numbers you can defend line by line. Every claim has to survive a close look."
-kpi_link: "Week 6 KPI — 4-profile self-assessment + 4 recorded roleplays"
+kpi_link: "Week 6 KPI: 4-profile self-assessment + 4 recorded roleplays"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-07-22-disc-personality-profiling]]"
   - "[[../_source-holos-decks/disc-personality-profiling]]"
@@ -235,6 +235,6 @@ Don't use an assumptive close with a C, where you go straight to the paperwork a
 
 ## Related
 
-- Previous: [[day-34|Day 34 — S Profile]]
-- Next: [[day-36|Day 36 — Practice: 4 DISC Roleplays]]
-- Week 6 overview: [[README|Week 6 — Reading People I: DISC]]
+- Previous: [[day-34|Day 34: S Profile]]
+- Next: [[day-36|Day 36: Practice: 4 DISC Roleplays]]
+- Week 6 overview: [[README|Week 6: Reading People I: DISC]]

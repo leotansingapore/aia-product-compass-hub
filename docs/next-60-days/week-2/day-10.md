@@ -3,7 +3,7 @@ week: 2
 day: 10
 title: "Personal branding P1: your profile as a compound asset"
 big_idea: "Your profile is working 24/7 whether you are or not. Make it earn the trust before you have to."
-kpi_link: "Week 2 KPI — intent statement v2 delivered to 3 real people"
+kpi_link: "Week 2 KPI: intent statement v2 delivered to 3 real people"
 primary_sources:
   - "[[../_source-holos-decks/personal-branding]]"
   - "[[../_source-articles/instagram-selling-secrets-eric-feng]]"
@@ -215,6 +215,6 @@ New FCs often spend Week 2 polishing their profile and ignore levers 1, 2 and 3,
 
 ## Related
 
-- Previous: [[day-09|Day 9 — Positioning: The Objective Advisor]]
-- Next: [[day-11|Day 11 — Personal Branding P2: Content + Stories]]
-- Week 2 overview: [[README|Week 2 — Your Voice I: Intent & Positioning]]
+- Previous: [[day-09|Day 9: Positioning: The Objective Advisor]]
+- Next: [[day-11|Day 11: Personal Branding P2: Content + Stories]]
+- Week 2 overview: [[README|Week 2: Your Voice I: Intent & Positioning]]

@@ -3,7 +3,7 @@ week: 7
 day: 37
 title: "Hot buttons I: what actually drives buying"
 big_idea: "People decide with emotion and justify with logic. Find the hot button first, then translate the plan into it."
-kpi_link: "Week 7 KPI — 3 pitches delivered — 3 different DISC types, 3 different hot buttons"
+kpi_link: "Week 7 KPI: 3 pitches delivered, 3 different DISC types, 3 different hot buttons"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-01-22-hot-buttons]]"
   - "[[../_source-holos-decks/hot-buttons]]"
@@ -181,6 +181,6 @@ New FCs often hear the hot button, nod, and have forgotten it by minute 50. With
 
 ## Related
 
-- Previous: [[../week-6/day-36|Day 36 — Practice: 4 DISC Roleplays]]
-- Next: [[day-38|Day 38 — Hot Buttons II: Mapping Value to Emotion]]
-- Week 7 overview: [[README|Week 7 — Hot Buttons + Pitch Mechanics]]
+- Previous: [[../week-6/day-36|Day 36: Practice: 4 DISC Roleplays]]
+- Next: [[day-38|Day 38: Hot Buttons II: Mapping Value to Emotion]]
+- Week 7 overview: [[README|Week 7: Hot Buttons + Pitch Mechanics]]

@@ -48,8 +48,8 @@ The same four quadrants, laid out on the two axes that define them - active vs. 
 
 | | Active income (trade time) | Passive income (money works) |
 |---|---|---|
-| **Works for others** | **E - Employee** — trades hours for a paycheque | **I - Investor** — capital does the work |
-| **Owns a system** | **S - Self-employed** — owns a job; you are the product | **B - Business owner** — system runs without you |
+| **Works for others** | **E - Employee**: trades hours for a paycheque | **I - Investor**: capital does the work |
+| **Owns a system** | **S - Self-employed**: owns a job; you are the product | **B - Business owner**: system runs without you |
 
 ## 2. Where this career lives
 

@@ -59,12 +59,12 @@ The clients who finish well do this rhythm for decades without breaking it. The 
 
 Here's the part most people miss: the entire conversion engine assumes you can keep working. The day Human Capital stops - accident, critical illness, premature death - the engine stops. Whatever Financial Capital is already in the box has to carry the family for the rest of their lives.
 
-That's why protection isn't an upsell — it's the **floor**. The day Human Capital stops (accident, CI, premature death) the engine stops. Whatever is in Financial Capital today is now the entire balance sheet for the family for the rest of their lives. The savings get spent. The investments get liquidated. The property gets sold to pay bills. One uncovered week can undo ten years of conversion.
+That's why protection isn't an upsell. It's the **floor**. The day Human Capital stops (accident, CI, premature death) the engine stops. Whatever is in Financial Capital today is now the entire balance sheet for the family for the rest of their lives. The savings get spent. The investments get liquidated. The property gets sold to pay bills. One uncovered week can undo ten years of conversion.
 
 Two analogies that land instantly with clients:
 
-- **Ship and lifeboat.** Wealth is the ship. Health is the lifeboat. You don't need both on calm days — the lifeboat is there for the day the ship can't carry you.
-- **Seatbelt.** You don't wear it because you expect a crash. You wear it because you can't buy one *after* the crash. Insurance is the only product where the moment you need it, it's no longer for sale — or it's repriced beyond reach with exclusions for whatever just happened.
+- **Ship and lifeboat.** Wealth is the ship. Health is the lifeboat. You don't need both on calm days. The lifeboat is there for the day the ship can't carry you.
+- **Seatbelt.** You don't wear it because you expect a crash. You wear it because you can't buy one *after* the crash. Insurance is the only product where the moment you need it, it's no longer for sale, or it's repriced beyond reach with exclusions for whatever just happened.
 
 ### The "health or wealth" question
 
@@ -99,7 +99,7 @@ The first five pillars defend the Human-Capital to Financial-Capital conversion.
 
 ## 5. The discovery-led introduction
 
-Use this in a first meeting once rapport is established. Goal: install the *concept*, not close a sale. You're walking the prospect through the Total Wealth slide and letting *their own answers* surface the gap — not pitching.
+Use this in a first meeting once rapport is established. Goal: install the *concept*, not close a sale. You're walking the prospect through the Total Wealth slide and letting *their own answers* surface the gap, not pitching.
 
 ### Step 1 - Show the two boxes (30 sec)
 Open the Total Wealth slide showing the two boxes side by side: **Financial Capital** and **Human Capital**.

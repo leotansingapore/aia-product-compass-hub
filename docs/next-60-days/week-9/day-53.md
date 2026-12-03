@@ -3,7 +3,7 @@ week: 9
 day: 53
 title: "Top 10 objections and scripts"
 big_idea: "A short list of objections makes up most of what you'll hear in Year 1. Learn them, learn the responses, then say them in your own voice."
-kpi_link: "Week 9 KPI — 5 objection drills recorded; first case closed"
+kpi_link: "Week 9 KPI: 5 objection drills recorded; first case closed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-11-22-3-magic-questions-on-objection-handling]]"
   - "[[../_source-articles/texting-eq-warm-client]]"
@@ -245,6 +245,6 @@ When to reach for each:
 
 ## Related
 
-- Previous: [[day-52|Day 52 — The 3 Magic Questions]]
-- Next: [[day-54|Day 54 — Practice: 5 Objection Drills]]
-- Week 9 overview: [[README|Week 9 — The Close]]
+- Previous: [[day-52|Day 52: The 3 Magic Questions]]
+- Next: [[day-54|Day 54: Practice: 5 Objection Drills]]
+- Week 9 overview: [[README|Week 9: The Close]]

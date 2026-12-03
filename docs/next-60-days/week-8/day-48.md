@@ -3,7 +3,7 @@ week: 8
 day: 48
 title: "Practice: 1 live pitch on camera, self-reviewed"
 big_idea: "One live pitch, fully integrated, on tape. Everything from Weeks 1 to 8 goes into one recording."
-kpi_link: "Week 8 KPI — 1 live pitch delivered; recorded + self-reviewed"
+kpi_link: "Week 8 KPI: 1 live pitch delivered; recorded + self-reviewed"
 practice_submission: loom
 primary_sources:
   - "[[day-43]]"
@@ -209,6 +209,6 @@ If the recording is poor (bad audio, cut off), re-record before you submit.
 
 ## Related
 
-- Previous: [[day-47|Day 47 — Analyzing Products + Crafting the Pitch]]
-- Next: Week 9 opens after the recording, self-review and submission: [[../week-9/day-49|Day 49 — Closing I: The Trial Close]]
-- Week 8 overview: [[README|Week 8 — The Pitch]]
+- Previous: [[day-47|Day 47: Analyzing Products + Crafting the Pitch]]
+- Next: Week 9 opens after the recording, self-review and submission: [[../week-9/day-49|Day 49: Closing I: The Trial Close]]
+- Week 8 overview: [[README|Week 8: The Pitch]]

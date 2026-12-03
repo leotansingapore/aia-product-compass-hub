@@ -157,7 +157,7 @@ That comparison is the trap. The honest comparison is Year 5 vs Year 5. By then:
 - Your peers are maybe 10-20% up on their starting salary.
 - A consistent FC is often 2-4x their starting year, with significant passive income on top.
 
-**The lesson:** evaluate this career on a 5-year horizon, not a 1-year one. Most FCs who quit in Year 1 didn't fail at the work — they failed at picking the right window to judge it by.
+**The lesson:** evaluate this career on a 5-year horizon, not a 1-year one. Most FCs who quit in Year 1 didn't fail at the work. They failed at picking the right window to judge it by.
 
 ### The honest comparison: not Year 1, but Year 5
 

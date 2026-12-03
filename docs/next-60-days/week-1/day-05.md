@@ -3,7 +3,7 @@ week: 1
 day: 5
 title: "Tonality and salesmanship: how you say it"
 big_idea: "Sales is the transfer of emotions, and tonality is how the emotion gets across."
-kpi_link: "Week 1 KPI — 90-day scorecard signed; intent statement v1 recorded"
+kpi_link: "Week 1 KPI: 90-day scorecard signed; intent statement v1 recorded"
 primary_sources:
   - "[[../_source-holos-decks/tonality-salesmanship]]"
   - "[[../_source-articles/sapt-workbook-moneybees]]"
@@ -212,6 +212,6 @@ When a close is weak, most new FCs memorise the script again. What helps is read
 
 ## Related
 
-- Previous: [[day-04|Day 4 — Your Story (First Draft)]]
-- Next: [[day-06|Day 6 — Practice: Record Your 90-Second Intro]]
-- Week 1 overview: [[README|Week 1 — Reset & Activate]]
+- Previous: [[day-04|Day 4: Your Story (First Draft)]]
+- Next: [[day-06|Day 6: Practice: Record Your 90-Second Intro]]
+- Week 1 overview: [[README|Week 1: Reset & Activate]]

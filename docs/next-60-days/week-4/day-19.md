@@ -3,7 +3,7 @@ week: 4
 day: 19
 title: "Prospecting mindset: the master map"
 big_idea: "A full calendar with cases pending comes from prospecting, and without it there's no business. This is the week you stop polishing the pitch and start filling the calendar."
-kpi_link: "Week 4 KPI — 30 outreaches; 5 appointments booked"
+kpi_link: "Week 4 KPI: 30 outreaches; 5 appointments booked"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-02-19-prospecting]]"
   - "[[../_source-articles/warm-prospecting-methodology]]"
@@ -293,7 +293,7 @@ Use this when the math feels abstract. [Day 2](/learning-track/next-60-days/day/
 
 ## Related
 
-- Previous: [[../week-3/day-18|Day 18 — Practice: 3 Posts + 5 DMs Opened]]
-- Next: [[day-20|Day 20 — Reaching Out Without Feeling Salesy]]
-- Week 4 overview: [[README|Week 4 — Prospecting at Volume]]
-- Callback: [[../week-1/day-03|Day 3 — Your 90-Day Scorecard]] (ABC/123 tagging)
+- Previous: [[../week-3/day-18|Day 18: Practice: 3 Posts + 5 DMs Opened]]
+- Next: [[day-20|Day 20: Reaching Out Without Feeling Salesy]]
+- Week 4 overview: [[README|Week 4: Prospecting at Volume]]
+- Callback: [[../week-1/day-03|Day 3: Your 90-Day Scorecard]] (ABC/123 tagging)

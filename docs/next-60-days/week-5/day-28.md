@@ -3,7 +3,7 @@ week: 5
 day: 28
 title: "The scripts day: FACT Method, 10-Name ask and coaching the client"
 big_idea: "Today is all scripts, word for word. Learn two, make them sound like you, and deliver both live before Sunday."
-kpi_link: "Week 5 KPI — 10 referral asks made; 3 referrals received"
+kpi_link: "Week 5 KPI: 10 referral asks made; 3 referrals received"
 primary_sources:
   - "[[../_source-holos-decks/referral-asking]]"
   - "[[../_source-articles/social-proof-scripts-and-sales-cycle]]"
@@ -262,6 +262,6 @@ Use this when the meeting is wrapping up and you want a gentle referral seed, pa
 
 ## Related
 
-- Previous: [[day-27|Day 27 — Quality of the Ask: Context > Script]]
-- Next: [[day-29|Day 29 — The Flywheel + CAR Diagnostic]]
-- Week 5 overview: [[README|Week 5 — Referrals From Day One]]
+- Previous: [[day-27|Day 27: Quality of the Ask: Context > Script]]
+- Next: [[day-29|Day 29: The Flywheel + CAR Diagnostic]]
+- Week 5 overview: [[README|Week 5: Referrals From Day One]]

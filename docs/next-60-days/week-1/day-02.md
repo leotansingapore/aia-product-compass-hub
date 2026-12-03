@@ -3,7 +3,7 @@ week: 1
 day: 2
 title: "The activity math: appointments x close rate x case size"
 big_idea: "Your FYC is three numbers multiplied. Two of them improve with reps. One of them you control today."
-kpi_link: "Week 1 KPI — 90-day scorecard signed; intent statement v1 recorded"
+kpi_link: "Week 1 KPI: 90-day scorecard signed; intent statement v1 recorded"
 see_also:
   - "[[../../first-60-days/week-4/day-19]]"
   - "[[../../first-60-days/week-5/day-27]]"
@@ -182,7 +182,7 @@ AIA sets how commission reaches your account, and you should understand it by th
 
 ## Related
 
-- Previous: [[day-01|Day 1 — Day 1 of Your Real Career]]
-- Next: [[day-03|Day 3 — Your 90-Day Scorecard + Revenue Math]]
-- Week 1 overview: [[README|Week 1 — Reset & Activate]]
-- Cross-reference: [[../../first-60-days/week-4/day-19|First 60 Days D19 — Prospecting: The Lifeblood]], [[../../first-60-days/week-5/day-27|First 60 Days D27 — Activity Scorecard]]
+- Previous: [[day-01|Day 1: Day 1 of Your Real Career]]
+- Next: [[day-03|Day 3: Your 90-Day Scorecard + Revenue Math]]
+- Week 1 overview: [[README|Week 1: Reset & Activate]]
+- Cross-reference: [[../../first-60-days/week-4/day-19|First 60 Days D19, Prospecting: The Lifeblood]], [[../../first-60-days/week-5/day-27|First 60 Days D27: Activity Scorecard]]

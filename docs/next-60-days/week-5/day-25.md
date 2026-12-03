@@ -3,7 +3,7 @@ week: 5
 day: 25
 title: "Why new FCs under-ask for referrals, and what it costs"
 big_idea: "Staying quiet about referrals feels polite. In practice it costs you the head start your Year 2 pipeline needed."
-kpi_link: "Week 5 KPI — 10 referral asks made; 3 referrals received"
+kpi_link: "Week 5 KPI: 10 referral asks made; 3 referrals received"
 primary_sources:
   - "[[../_source-holos-decks/referral-asking]]"
   - "[[../_source-articles/prospecting-training-workbook-moneybees]]"
@@ -200,6 +200,6 @@ In practice:
 
 ## Related
 
-- Previous: [[../week-4/day-24|Day 24 — Practice: 30 Outreaches, 5 Appointments]]
-- Next: [[day-26|Day 26 — The Referral Asking Framework]]
-- Week 5 overview: [[README|Week 5 — Referrals From Day One]]
+- Previous: [[../week-4/day-24|Day 24: Practice: 30 Outreaches, 5 Appointments]]
+- Next: [[day-26|Day 26: The Referral Asking Framework]]
+- Week 5 overview: [[README|Week 5: Referrals From Day One]]

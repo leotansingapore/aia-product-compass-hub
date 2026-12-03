@@ -3,7 +3,7 @@ week: 2
 day: 7
 title: "The intent statement: framework"
 big_idea: "The first minute of a meeting shapes how the prospect hears the rest of it. An intent statement lets you plan that minute instead of leaving it to chance."
-kpi_link: "Week 2 KPI — intent statement v2 delivered to 3 real people"
+kpi_link: "Week 2 KPI: intent statement v2 delivered to 3 real people"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-03-11-intent-statement]]"
   - "[[../_source-articles/prospecting-training-workbook-moneybees]]"
@@ -162,6 +162,6 @@ Teasers work on the same rule. Name something surprising, let them get curious, 
 
 ## Related
 
-- Previous: [[../week-1/day-06|Day 6 — Practice: Your 90-Second Intro]]
-- Next: [[day-08|Day 8 — The Intent Statement: Your Pattern Interrupt]]
-- Week 2 overview: [[README|Week 2 — Your Voice I: Intent & Positioning]]
+- Previous: [[../week-1/day-06|Day 6: Practice: Your 90-Second Intro]]
+- Next: [[day-08|Day 8: The Intent Statement: Your Pattern Interrupt]]
+- Week 2 overview: [[README|Week 2: Your Voice I: Intent & Positioning]]

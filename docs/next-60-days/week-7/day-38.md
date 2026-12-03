@@ -3,7 +3,7 @@ week: 7
 day: 38
 title: "Hot buttons II: mapping value to emotion"
 big_idea: "You can only use a hot button the prospect has actually told you about. Today is about the questions that bring them out."
-kpi_link: "Week 7 KPI — 3 pitches delivered — 3 different DISC types, 3 different hot buttons"
+kpi_link: "Week 7 KPI: 3 pitches delivered, 3 different DISC types, 3 different hot buttons"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-01-22-hot-buttons]]"
   - "[[../_source-holos-decks/hot-buttons]]"
@@ -197,6 +197,6 @@ Only press on a hot button where the product deals with a real concern. If someo
 
 ## Related
 
-- Previous: [[day-37|Day 37 — Hot Buttons I]]
-- Next: [[day-39|Day 39 — Hot Buttons III: Pain-Before-Gain Framing]]
-- Week 7 overview: [[README|Week 7 — Hot Buttons + Pitch Mechanics]]
+- Previous: [[day-37|Day 37: Hot Buttons I]]
+- Next: [[day-39|Day 39: Hot Buttons III: Pain-Before-Gain Framing]]
+- Week 7 overview: [[README|Week 7: Hot Buttons + Pitch Mechanics]]

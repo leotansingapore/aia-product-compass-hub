@@ -104,7 +104,7 @@ That closes Week 1. Week 2 looks at the agency, and at you.
 
 ## Related
 
-- Previous: [[day-06|Day 6 — Stickiness and Scalability]]
-- Next week: [[../week-2/README|Week 2 — The Fit Test]]
-- Next day: [[../week-2/day-08|Day 8 — Why the Agency Matters More Than Most People Realise]]
-- Week 1 overview: [[README|Week 1 — The Opportunity]]
+- Previous: [[day-06|Day 6: Stickiness and Scalability]]
+- Next week: [[../week-2/README|Week 2: The Fit Test]]
+- Next day: [[../week-2/day-08|Day 8: Why the Agency Matters More Than Most People Realise]]
+- Week 1 overview: [[README|Week 1: The Opportunity]]

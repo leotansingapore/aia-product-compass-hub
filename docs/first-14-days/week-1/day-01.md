@@ -127,6 +127,6 @@ Each day is one short read. Week 1 looks at the business model itself. Week 2 lo
 
 ## Related
 
-- Next: [[day-02|Day 2 — The Franchise Without the $200K Fee]]
-- Week 1 overview: [[README|Week 1 — The Opportunity]]
-- [[../INDEX|Your First 14 Days — Index]]
+- Next: [[day-02|Day 2: The Franchise Without the $200K Fee]]
+- Week 1 overview: [[README|Week 1: The Opportunity]]
+- [[../INDEX|Your First 14 Days: Index]]

@@ -3,7 +3,7 @@ week: 6
 day: 36
 title: "Practice: roleplay all 4 profiles on camera"
 big_idea: "Knowing the profiles in your head is easy. Changing your delivery live, within 3 minutes, is the hard part, and this week you show you can."
-kpi_link: "Week 6 KPI — 4-profile self-assessment + 4 recorded roleplays"
+kpi_link: "Week 6 KPI: 4-profile self-assessment + 4 recorded roleplays"
 practice_submission: loom
 primary_sources:
   - "[[day-31]]"
@@ -199,6 +199,6 @@ If Sunday 6pm arrives and you're short, get 4 real videos done before you polish
 
 ## Related
 
-- Previous: [[day-35|Day 35 — C Profile]]
-- Next: Week 7 unlocks after roleplays + self-assessment — [[../week-7/day-37|Day 37 — Hot Buttons I]]
-- Week 6 overview: [[README|Week 6 — Reading People: DISC Complete]]
+- Previous: [[day-35|Day 35: C Profile]]
+- Next: Week 7 unlocks after roleplays + self-assessment: [[../week-7/day-37|Day 37: Hot Buttons I]]
+- Week 6 overview: [[README|Week 6: Reading People: DISC Complete]]

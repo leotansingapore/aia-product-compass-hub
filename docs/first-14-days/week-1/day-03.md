@@ -73,6 +73,6 @@ Tomorrow we look at why even the worst case here still leaves you ahead.
 
 ## Related
 
-- Previous: [[day-02|Day 2 — The Franchise Without the $200K Fee]]
-- Next: [[day-04|Day 4 — The Risk-Reversal Card]]
-- Week 1 overview: [[README|Week 1 — The Opportunity]]
+- Previous: [[day-02|Day 2: The Franchise Without the $200K Fee]]
+- Next: [[day-04|Day 4: The Risk-Reversal Card]]
+- Week 1 overview: [[README|Week 1: The Opportunity]]

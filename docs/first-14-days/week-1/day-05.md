@@ -101,6 +101,6 @@ In this business, you win by playing the long game. It all starts with choosing 
 
 ## Related
 
-- Previous: [[day-04|Day 4 — The Risk-Reversal Card]]
-- Next: [[day-06|Day 6 — Stickiness and Scalability]]
-- Week 1 overview: [[README|Week 1 — The Opportunity]]
+- Previous: [[day-04|Day 4: The Risk-Reversal Card]]
+- Next: [[day-06|Day 6: Stickiness and Scalability]]
+- Week 1 overview: [[README|Week 1: The Opportunity]]

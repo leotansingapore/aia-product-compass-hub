@@ -22,22 +22,22 @@ Week 3 opens once your 3 deliveries are logged, your Day 12 Loom reflection is i
 
 ## The 6 days
 
-- [ ] [[day-07|Day 7 — The Intent Statement (Framework)]]
+- [ ] [[day-07|Day 7: The Intent Statement (Framework)]]
   *The 4 ingredients: hook, clear impression, pattern interrupt, buy-in. The Lady's Skirt rule. Four traps to avoid.*
 
-- [ ] [[day-08|Day 8 — The Intent Statement: Your Pattern Interrupt]]
+- [ ] [[day-08|Day 8: The Intent Statement: Your Pattern Interrupt]]
   *Three pattern-interrupt archetypes, a "what do you do?" answer for 5 prospect profiles, and the swap test.*
 
-- [ ] [[day-09|Day 9 — Positioning: The Objective Advisor]]
+- [ ] [[day-09|Day 9: Positioning: The Objective Advisor]]
   *How branding differs from positioning. The three moves that matter most early on: framing, calling the elephant, detachment from outcome.*
 
-- [ ] [[day-10|Day 10 — Personal Branding P1: Profile as Compound Asset]]
+- [ ] [[day-10|Day 10: Personal Branding P1: Profile as Compound Asset]]
   *KLR (Known, Loved, Respected). The 6 profile elements. The Why / What / How bio. Authority or Social positioning.*
 
-- [ ] [[day-11|Day 11 — Personal Branding P2: Content + Stories Rhythm]]
+- [ ] [[day-11|Day 11: Personal Branding P2: Content + Stories Rhythm]]
   *Feed, stories and inbox. The RSP method. A weekly stories calendar built on PPVV and the 5 story types.*
 
-- [ ] [[day-12|Day 12 — Practice: Deliver Intent Statement to 3 Prospects]]
+- [ ] [[day-12|Day 12: Practice: Deliver Intent Statement to 3 Prospects]]
   *Three real deliveries, a 9-line log, a Loom reflection and a booked mentor review.*
 
 ---
@@ -80,6 +80,6 @@ Week 3 KPI: 3 posts shipped, 5 DMs opened.
 
 ## Related
 
-- Previous week: [[../week-1/README|Week 1 — Reset & Activate]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-1/README|Week 1: Reset & Activate]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]

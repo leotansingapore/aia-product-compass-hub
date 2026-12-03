@@ -22,22 +22,22 @@ Week 9 opens once the recording, the self-review, the Day 48 Loom reflection and
 
 ## The 6 days
 
-- [ ] [[day-43|Day 43 — Asking the Right Questions I: The Power Question]]
+- [ ] [[day-43|Day 43: Asking the Right Questions I: The Power Question]]
   *The 6 golden rules for questions, the 3-point checklist, and turning your usual statements into questions.*
 
-- [ ] [[day-44|Day 44 — Asking the Right Questions II: Silence as a Tool]]
+- [ ] [[day-44|Day 44: Asking the Right Questions II: Silence as a Tool]]
   *How to hold the pause after a question, tell thinking from checked-out silence, and chain questions into a discovery funnel.*
 
-- [ ] [[day-45|Day 45 — Sales Angles: Wealth, Risk, Legacy, Lifestyle]]
+- [ ] [[day-45|Day 45: Sales Angles: Wealth, Risk, Legacy, Lifestyle]]
   *The 4 angles, the language and the AIA plans that fit each one, and how to pair a primary angle with a secondary.*
 
-- [ ] [[day-46|Day 46 — Choosing the Right Angle for This Prospect]]
+- [ ] [[day-46|Day 46: Choosing the Right Angle for This Prospect]]
   *Fact-find signals for each angle, a life-stage and DISC matrix, and how to change angle mid-pitch without losing the meeting.*
 
-- [ ] [[day-47|Day 47 — Analyzing Products + Crafting the Pitch]]
+- [ ] [[day-47|Day 47: Analyzing Products + Crafting the Pitch]]
   *A 4-step method for studying any plan, turning features into personal benefits, and the phrases to drop from your pitch.*
 
-- [ ] [[day-48|Day 48 — Practice: 1 Live Pitch on Camera, Self-Reviewed]]
+- [ ] [[day-48|Day 48: Practice: 1 Live Pitch on Camera, Self-Reviewed]]
   *One continuous 8 to 15 minute pitch, scored on 8 dimensions, then a Loom and a mentor review.*
 
 ---
@@ -75,6 +75,6 @@ Week 9 KPI: 5 objection drills recorded; first case closed.
 
 ## Related
 
-- Previous week: [[../week-7/README|Week 7 — DISC II + Hot Buttons]]
-- [[../INDEX|Your Next 60 Days — Index]]
+- Previous week: [[../week-7/README|Week 7: DISC II + Hot Buttons]]
+- [[../INDEX|Your Next 60 Days: Index]]
 - [[../STRUCTURE|Module Structure]]

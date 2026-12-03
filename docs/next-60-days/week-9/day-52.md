@@ -3,7 +3,7 @@ week: 9
 day: 52
 title: "The 3 magic questions on objections"
 big_idea: "Most objections aren't what they sound like. Three questions find the real concern before you spend your answer on the wrong one."
-kpi_link: "Week 9 KPI — 5 objection drills recorded; first case closed"
+kpi_link: "Week 9 KPI: 5 objection drills recorded; first case closed"
 primary_sources:
   - "[[../_source-holos-transcripts/2024-11-22-3-magic-questions-on-objection-handling]]"
 duration_minutes: 20
@@ -223,6 +223,6 @@ After 20 meetings you'll start to see patterns. "Too expensive" from your kind o
 
 ## Related
 
-- Previous: [[day-51|Day 51 — Closing III: Emotional vs Logical]]
-- Next: [[day-53|Day 53 — Top 10 Objections + Scripts]]
-- Week 9 overview: [[README|Week 9 — The Close]]
+- Previous: [[day-51|Day 51: Closing III: Emotional vs Logical]]
+- Next: [[day-53|Day 53: Top 10 Objections + Scripts]]
+- Week 9 overview: [[README|Week 9: The Close]]

@@ -103,6 +103,6 @@ For a new advisor, training, systems and support make a bigger difference than h
 
 ## Related
 
-- Previous: [[day-11|Day 11 — "I Have No Experience / I'm Too Introverted"]]
-- Next: [[day-13|Day 13 — The FLEXI Scheme + 15 Rapid-Fire FAQs]]
-- Week 2 overview: [[README|Week 2 — The Fit Test]]
+- Previous: [[day-11|Day 11: "I Have No Experience / I'm Too Introverted"]]
+- Next: [[day-13|Day 13: The FLEXI Scheme + 15 Rapid-Fire FAQs]]
+- Week 2 overview: [[README|Week 2: The Fit Test]]

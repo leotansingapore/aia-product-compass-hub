@@ -3,7 +3,7 @@ week: 1
 day: 6
 title: "Practice: record your 90-second intro"
 big_idea: "This is the first practice that goes on tape, and the recording is your commitment."
-kpi_link: "Week 1 KPI — 90-day scorecard signed; intent statement v1 recorded"
+kpi_link: "Week 1 KPI: 90-day scorecard signed; intent statement v1 recorded"
 practice_submission: loom
 primary_sources:
   - "[[day-01]]"
@@ -161,6 +161,6 @@ If any of the three is still missing at 9pm on Saturday, use Sunday to finish it
 
 ## Related
 
-- Previous: [[day-05|Day 5 — Tonality & Salesmanship]]
-- Next: Week 2 unlocks after Loom + scorecard submitted — [[../week-2/day-07|Day 7 — The Intent Statement (Framework)]]
-- Week 1 overview: [[README|Week 1 — Reset & Activate]]
+- Previous: [[day-05|Day 5: Tonality & Salesmanship]]
+- Next: Week 2 unlocks after Loom + scorecard submitted: [[../week-2/day-07|Day 7: The Intent Statement (Framework)]]
+- Week 1 overview: [[README|Week 1: Reset & Activate]]

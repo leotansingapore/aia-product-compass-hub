@@ -65,10 +65,10 @@ AIA's systems are genuinely ahead of most of the industry. Learn where each tool
 
 
 ### AIA iSmart (mobile app)
-Your *phone* tool. Push collateral and campaign links to a prospect in 30 seconds without opening a laptop. Use it when you're out and the conversation suddenly turns serious — *"hey, can you send me more on that?"* — and you don't want the moment to die while you fumble for a PDF.
+Your *phone* tool. Push collateral and campaign links to a prospect in 30 seconds without opening a laptop. Use it when you're out and the conversation suddenly turns serious, *"hey, can you send me more on that?"*, and you don't want the moment to die while you fumble for a PDF.
 
 ### AIA iPos (iPad point-of-sale)
-Your *iPad* tool for the actual appointment. Think of it like the iPad menu at a modern restaurant — product details, illustrations, application forms, e-signature, all in one place — instead of the pen-and-paper days when the client would sign, you'd go back to the office, key it in later, and lose two days. Straight-through submission means the application goes in before you stand up.
+Your *iPad* tool for the actual appointment. Think of it like the iPad menu at a modern restaurant (product details, illustrations, application forms, e-signature, all in one place) instead of the pen-and-paper days when the client would sign, you'd go back to the office, key it in later, and lose two days. Straight-through submission means the application goes in before you stand up.
 
 **Field rule:** iPos open and ready *before* you sit down at every appointment. iSmart on your phone every time you leave home. Every memo, campaign and product update reaches you through these two.
 

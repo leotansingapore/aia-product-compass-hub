@@ -125,9 +125,9 @@ function isInsurerHeading(heading: string): boolean {
 }
 
 function parseProductLine(line: string): Product | null {
-  // Match: `- **Name** — description.` or `- **Name** ... — description.`
-  // Also tolerate alternative dashes and parenthetical fragments in the name.
-  const m = line.match(/^[-*]\s+\*\*([^*]+)\*\*\s*(?:\(([^)]+)\))?\s*(?:[—\-–]\s*(.+))?$/);
+  // Match: `- **Name**: description.` or `- **Name** (...): description.`
+  // Also tolerate the older em/en dash and hyphen separators and parenthetical fragments.
+  const m = line.match(/^[-*]\s+\*\*([^*]+)\*\*\s*(?:\(([^)]+)\))?\s*(?:[—\-–:]\s*(.+))?$/);
   if (!m) return null;
   const name = m[1].trim();
   const paren = m[2]?.trim();
@@ -872,7 +872,7 @@ export default function CompetitorProductsReference() {
               <ExternalLink className="h-3 w-3 text-muted-foreground group-hover:text-foreground transition-colors" />
             </p>
             <p className="text-xs text-muted-foreground mt-0.5 leading-snug">
-              AI second-opinion on a competitor's policy PDF — fine print, coverage gaps, risk projection.
+              AI second-opinion on a competitor's policy PDF: fine print, coverage gaps, risk projection.
             </p>
           </div>
         </a>
@@ -901,7 +901,7 @@ export default function CompetitorProductsReference() {
           <div className="flex-1 min-w-0">
             <p className="text-sm font-medium">Assignment: Family Policy Summary</p>
             <p className="text-xs text-muted-foreground mt-0.5 leading-snug">
-              Practise the workflow — use this inventory + the Builder to map a family member's portfolio.
+              Practise the workflow: use this inventory + the Builder to map a family member's portfolio.
             </p>
           </div>
         </Link>

@@ -173,25 +173,25 @@ Activities × Skills × Knowledge tells you *what to build in yourself*. It does
 
 > 200 outreaches × 5% set × 30% show × 30% close × $5K LTV = $5K/week ≈ **$20K/month**
 
-That's not a stretch number — it's pipeline math working at honest ratios. The point of running this calculation is **diagnostic, not motivational**: when the income disappoints, exactly one of those five numbers is the culprit, and the fix for each is different.
+That's not a stretch number. It's pipeline math working at honest ratios. The point of running this calculation is **diagnostic, not motivational**: when the income disappoints, exactly one of those five numbers is the culprit, and the fix for each is different.
 
-**Pairs with §6:** the worked example in §6 diagnoses you on Activities × Skills × Knowledge. This formula tells you *where to spend the next week's Activities*. Set-rate low? Rewrite the opener. Show-rate low? Tighten reminders. Close-rate low? Role-play the close. LTV low? You're transactional — fix service.
+**Pairs with §6:** the worked example in §6 diagnoses you on Activities × Skills × Knowledge. This formula tells you *where to spend the next week's Activities*. Set-rate low? Rewrite the opener. Show-rate low? Tighten reminders. Close-rate low? Role-play the close. LTV low? You're transactional. Fix service.
 
 **The most controllable lever is QO.** Set rates and close rates improve maybe 10–20% with good script work. Quantity is the one you can double overnight by adding an hour. So: when in doubt, fix QO first, then climb up the funnel.
 
-## 8. Skills, Traits, Beliefs — the three layers of every bottleneck
+## 8. Skills, Traits, Beliefs: the three layers of every bottleneck
 
 Once the funnel diagnostic above tells you *where* the leak is, this is *what kind* of fix it needs:
 
 | Layer | What it is | Symptom | Intervention |
 |---|---|---|---|
-| **Skills** | The technical ability — fact-find questions, objection handling, framing the close | "I know what to do but I fumble it under pressure" | More reps, role-plays, recorded meetings, mentor feedback |
-| **Traits** | Consistency, discipline, resilience, willingness to ask | "I know what to do, and I do it… for a week, then drift" | Systems that force consistency — calendar blocks, scorecards, accountability partners |
-| **Beliefs** | What you secretly think is true about cold-calling, social media, your worth, rejection | "I avoid the activity that would fix this" | Reframe + evidence — find one person whose belief was different and whose results were different |
+| **Skills** | The technical ability: fact-find questions, objection handling, framing the close | "I know what to do but I fumble it under pressure" | More reps, role-plays, recorded meetings, mentor feedback |
+| **Traits** | Consistency, discipline, resilience, willingness to ask | "I know what to do, and I do it… for a week, then drift" | Systems that force consistency: calendar blocks, scorecards, accountability partners |
+| **Beliefs** | What you secretly think is true about cold-calling, social media, your worth, rejection | "I avoid the activity that would fix this" | Reframe + evidence: find one person whose belief was different and whose results were different |
 
 The reason most FCs spin for months without fixing the bottleneck: **they assume it's a skill problem when it's actually a belief problem.** "I should do more calls" is a skill prescription. But the FC who *avoids* the phone has a belief problem (*"cold calling doesn't work for someone like me"*) that no amount of skill training reaches.
 
-> **The brutal-honesty question:** if you knew the right fix and still didn't do it last week — is it a skill, a trait, or a belief that's stopping you? The honest answer determines whether next week's intervention is reps, systems, or reframing.
+> **The brutal-honesty question:** if you knew the right fix and still didn't do it last week, is it a skill, a trait, or a belief that's stopping you? The honest answer determines whether next week's intervention is reps, systems, or reframing.
 
 ## 9. What your scorecard buys you (remuneration math)
 
@@ -199,20 +199,20 @@ A scorecard means nothing without knowing what the activities actually pay. Here
 
 ### Income components
 
-- **FYC (First Year Commission)** — the headline number. Paid as a % of annualised premium, varies by product (see below).
-- **EPS (Entrepreneur Partnership Scheme)** — an allowance matched 1:1 to your FYC. Choose $3K/mo EPS → you must produce $3K/mo FYC to receive it.
-- **Bonuses** — ~42% of FYC at common production tiers (varies by quarter / persistency).
-- **Persistency / recurring** — small % of original FYC paid for years 2 through retirement of the policy.
+- **FYC (First Year Commission)**: the headline number. Paid as a % of annualised premium, varies by product (see below).
+- **EPS (Entrepreneur Partnership Scheme)**: an allowance matched 1:1 to your FYC. Choose $3K/mo EPS → you must produce $3K/mo FYC to receive it.
+- **Bonuses**: ~42% of FYC at common production tiers (varies by quarter / persistency).
+- **Persistency / recurring**: small % of original FYC paid for years 2 through retirement of the policy.
 
-### Commission rates (current — sanity-check against the latest AIA schedule before quoting):
+### Commission rates (current, sanity-check against the latest AIA schedule before quoting):
 
 | Product | Year 1 | Year 2 | Year 3 | Years 4–5 | Year 6+ |
 |---|---:|---:|---:|---:|---:|
 | **APA (ILP)** | 35% | 15% | 8% | 5% | 1.5% (perpetual) |
 | **GPP (Whole-Life)** | 40% | 20% | 5% | — | 1.5% (perpetual) |
-| **Solitaire PA** | **30% perpetual — every year, never decreases (stacks year-on-year, so Y2 includes Y1 + new business)** | | | | |
+| **Solitaire PA** | **30% perpetual, every year, never decreases (stacks year-on-year, so Y2 includes Y1 + new business)** | | | | |
 
-### Year-1 conservative model — $3K/month FYC
+### Year-1 conservative model: $3K/month FYC
 
 | Component | Amount |
 |---|---:|
@@ -226,7 +226,7 @@ A scorecard means nothing without knowing what the activities actually pay. Here
 
 To hit $3K/month FYC at average premium $250/mo per close, the math is: ~$3K ÷ ($250 × 40% YR1 rate × 12 months annualised) ≈ **2–3 closes per month**. At a Year-1 close ratio of ~1 in 5 meetings, that's **10–15 meetings/month** → **~30–60 outreaches/month** (depending on outreach quality).
 
-That's your scorecard's lower bound. Anything below it is below the EPS minimum — meaning you keep your activity but lose the matched allowance. Track to that line, not to a vague "I want to do well" target.
+That's your scorecard's lower bound. Anything below it is below the EPS minimum, meaning you keep your activity but lose the matched allowance. Track to that line, not to a vague "I want to do well" target.
 
 ---
 

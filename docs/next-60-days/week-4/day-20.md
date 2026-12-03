@@ -3,7 +3,7 @@ week: 4
 day: 20
 title: "Reaching out without feeling salesy"
 big_idea: "Staying quiet with friends feels polite, but it costs both of you, and an honest message is the way out of it."
-kpi_link: "Week 4 KPI — 30 outreaches; 5 appointments booked"
+kpi_link: "Week 4 KPI: 30 outreaches; 5 appointments booked"
 primary_sources:
   - "[[../_source-articles/reaching-out-without-feeling-salesy]]"
   - "[[../_source-articles/winning-warm-market-value-first]]"
@@ -277,7 +277,7 @@ Use this when the contact manages their own money or already has a financial adv
 
 ## Related
 
-- Previous: [[day-19|Day 19 — Prospecting Mindset: The Master Map]]
-- Next: [[day-21|Day 21 — Market Survey: The Warm-Market Framework]]
-- Week 4 overview: [[README|Week 4 — Prospecting at Volume]]
-- Callback: [[../week-3/day-16|Day 16 — DM Funnel Reply Scripts]] (texting rules for the 6-step message)
+- Previous: [[day-19|Day 19: Prospecting Mindset: The Master Map]]
+- Next: [[day-21|Day 21: Market Survey: The Warm-Market Framework]]
+- Week 4 overview: [[README|Week 4: Prospecting at Volume]]
+- Callback: [[../week-3/day-16|Day 16: DM Funnel Reply Scripts]] (texting rules for the 6-step message)
