@@ -152,7 +152,7 @@ export function MobileBottomNav() {
 
   return (
     <>
-      <nav className="fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-md border-t border-border z-50 safe-area-pb">
+      <nav className="fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-md border-t border-border z-40 safe-area-pb">
         <div className="flex items-stretch justify-around">
           {visiblePrimary.map((item) => {
             // Sales tab is active on the hub or any Sales Playbooks sub-route.
