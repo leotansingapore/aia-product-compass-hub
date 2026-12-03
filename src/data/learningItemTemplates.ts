@@ -43,7 +43,7 @@ export const LEARNING_ITEM_TEMPLATES: LearningItemTemplate[] = [
   {
     key: "blank",
     label: "Blank item",
-    hint: "Title only — fill in the rest inline.",
+    hint: "Title only. Fill in the rest inline.",
     category: "General",
     title: "New item",
   },

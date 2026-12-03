@@ -144,7 +144,7 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
     void navigator.clipboard.writeText(`"${obj.title}"`).catch(() => {});
     toast({
       title: "Prospect line copied",
-      description: `Use any roleplay scenario, drop "${obj.title}" as their opener and respond using ${FRAMEWORK_NAMES[obj.framework].split(" — ")[0]}.`,
+      description: `Use any roleplay scenario, drop "${obj.title}" as their opener and respond using ${FRAMEWORK_NAMES[obj.framework].split(/: | — /)[0]}.`,
     });
     navigate("/roleplay");
   };
@@ -169,7 +169,7 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
               isMastered ? "text-emerald-500" : "text-muted-foreground/60 hover:text-emerald-500"
             }`}
             aria-label={isMastered ? "Mark as not mastered" : "Mark as mastered"}
-            title={isMastered ? "Mastered — click to unmark" : "Click when you've nailed this one"}
+            title={isMastered ? "Mastered. Click to unmark" : "Click when you've nailed this one"}
           >
             {isMastered ? (
               <CheckCircle2 className="h-5 w-5" />
@@ -251,7 +251,7 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
             {drillMode && !revealed && (
               <div className="rounded-lg border-2 border-dashed border-primary/40 bg-primary/[0.02] p-4 sm:p-5 space-y-2">
                 <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-primary">
-                  Your turn — say it out loud
+                  Your turn: say it out loud
                 </div>
                 <p className="text-sm text-foreground/80">
                   Prospect just said: <span className="font-semibold italic">"{obj.title}"</span>
@@ -270,7 +270,7 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
               <>
                 <div className="rounded-lg bg-muted/40 border border-border/40 p-3">
                   <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground mb-1">
-                    Approach — {FRAMEWORK_NAMES[obj.framework]}
+                    Approach: {FRAMEWORK_NAMES[obj.framework]}
                   </div>
                   <p className="text-sm leading-relaxed text-foreground/85">{obj.approach}</p>
                 </div>
@@ -466,7 +466,7 @@ export function CuratedObjectionsLibrary({
     setRandomTargetId(pick.id);
     setRandomNonce((n) => n + 1);
     toast({
-      title: unmastered.length > 0 ? "Drill incoming" : "All mastered — sharpening anyway",
+      title: unmastered.length > 0 ? "Drill incoming" : "All mastered, sharpening anyway",
       description: `Prospect: "${pick.title}". Drill mode is on. Say your response out loud, then Reveal.`,
     });
   }, [mastered, toast, onQueryChange]);
@@ -633,7 +633,7 @@ export function CuratedObjectionsLibrary({
                       : otherMatchCount > 0
                         ? // Don't tell them the search failed while the button
                           // directly above reports N word-for-word scripts.
-                          `Nothing in this library — but there ${otherMatchCount === 1 ? "is 1 full script" : `are ${otherMatchCount} full scripts`} below.`
+                          `Nothing in this library, but there ${otherMatchCount === 1 ? "is 1 full script" : `are ${otherMatchCount} full scripts`} below.`
                         : `Try the words the prospect used, or clear the search to see all ${total}.`}
                   </p>
                   <Button

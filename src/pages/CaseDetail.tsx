@@ -50,7 +50,7 @@ const NARRATIVE_REMARK_PLUGINS = [remarkGfm];
 // Strip the "Play X — " prefix from a play label so it reads naturally in
 // a sentence.
 function playInSentence(play: string): string {
-  return play.replace(/^Play\s+[A-C]\s+[—–-]\s+/i, "").trim().toLowerCase();
+  return play.replace(/^Play\s+[A-C](?::|\s+[—–-])\s+/i, "").trim().toLowerCase();
 }
 
 // Strip the "(Play X receipt)" / "(receipt)" suffix and leading "The" so the
@@ -158,7 +158,7 @@ export default function CaseDetailPage() {
 
   if (!entry) {
     return (
-      <PageLayout title="Case not found — Case Vault" description="">
+      <PageLayout title="Case not found | Case Vault" description="">
         <BrandedPageHeader
           tone="dark"
           showOnMobile
@@ -189,7 +189,7 @@ export default function CaseDetailPage() {
 
   const titleNoun = prospectFromTitle(entry.title);
   const playPhrase = playInSentence(entry.play);
-  const tldr = `A ${entry.prospect.toLowerCase()} — ${titleNoun}. The move: ${playPhrase}, structured as ${entry.anchor}. The numbers landed at ${entry.headline}.`;
+  const tldr = `A ${entry.prospect.toLowerCase()}, ${titleNoun}. The move: ${playPhrase}, structured as ${entry.anchor}. The numbers landed at ${entry.headline}.`;
 
   // Real-appointment cases have no standalone long-form page (their narrative
   // is already rendered in full on this page), so there is nothing to link to.
@@ -197,7 +197,7 @@ export default function CaseDetailPage() {
 
   return (
     <PageLayout
-      title={`Case ${entry.code}: ${entry.title} — Case Vault`}
+      title={`Case ${entry.code}: ${entry.title} | Case Vault`}
       description={entry.headline}
     >
       <BrandedPageHeader
@@ -292,7 +292,7 @@ export default function CaseDetailPage() {
             </div>
             <img
               src={`/case-vault/concepts/${entry.id}.webp`}
-              alt={`${entry.title} — before / after concept whiteboard`}
+              alt={`${entry.title}: before / after concept whiteboard`}
               loading="lazy"
               onError={(e) => {
                 e.currentTarget.parentElement?.style.setProperty("display", "none");
@@ -307,7 +307,7 @@ export default function CaseDetailPage() {
               <div className="flex items-center gap-2 px-4 md:px-5 py-3 border-b bg-muted/30">
                 <BookOpen className="h-4 w-4 text-primary shrink-0" />
                 <div className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
-                  The case study — for the FC walking into one like this
+                  The case study: for the FC walking into one like this
                 </div>
               </div>
               <article className="px-4 md:px-6 py-5 md:py-6 max-w-none case-narrative">
@@ -329,7 +329,7 @@ export default function CaseDetailPage() {
               </div>
               <img
                 src={entry.screenshot}
-                alt={`${entry.title} — field receipt`}
+                alt={`${entry.title}: field receipt`}
                 loading="lazy"
                 className="w-full rounded-xl border bg-muted/20"
               />
@@ -346,7 +346,7 @@ export default function CaseDetailPage() {
             <section>
               <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-2 flex items-center gap-1.5">
                 <ImageIcon className="h-3.5 w-3.5" />
-                Drawings used in this close — click to drill the concept card
+                Drawings used in this close. Click to drill the concept card
               </div>
               <div className="flex flex-wrap gap-2">
                 {entry.drawings.map((d) => (

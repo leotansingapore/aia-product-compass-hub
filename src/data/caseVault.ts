@@ -22,10 +22,10 @@ export type CaseProduct =
   | "PLP";
 
 export type CasePlay =
-  | "Play A — Whole-life / endowment restructure"
-  | "Play B — ILP fee + structure attack"
-  | "Play B — Hybrid ILP restructure"
-  | "Play C — BTIR fresh start"
+  | "Play A: Whole-life / endowment restructure"
+  | "Play B: ILP fee + structure attack"
+  | "Play B: Hybrid ILP restructure"
+  | "Play C: BTIR fresh start"
   | "Consolidation"
   | "Net-yield attack"
   | "DIY supplement"
@@ -97,7 +97,7 @@ export const CASES: CaseEntry[] = [
     product: "APA",
     title: "The Pru Active Life prospect (Play A receipt)",
     prospect: "35-yo whole-life holder",
-    play: "Play A — Whole-life / endowment restructure",
+    play: "Play A: Whole-life / endowment restructure",
     anchor: "$321/mo APA × 30 yrs vs Pru × 30 yrs",
     headline: "Pru: $124K @70 → APA: $338K @65",
     tags: ["restructure", "whole-life", "play-a", "pruvantage", "duration-matched"],
@@ -115,10 +115,10 @@ export const CASES: CaseEntry[] = [
     product: "APA",
     title: "The FWD Invest First prospect (Play B / fee attack receipt)",
     prospect: "25-yo ILP holder",
-    play: "Play B — ILP fee + structure attack",
+    play: "Play B: ILP fee + structure attack",
     anchor: "$600/mo APA × 25 yrs vs FWD × 25 yrs",
     headline:
-      "APA $1.19M vs FWD $1.31M @65 — close on absolute. Win on structure + tier-bump to $1K/mo.",
+      "APA $1.19M vs FWD $1.31M @65. Close on absolute. Win on structure + tier-bump to $1K/mo.",
     tags: ["restructure", "ilp", "play-b", "fwd", "fee-attack", "duration-matched"],
     drawings: [
       "AIA APA vs S&P 500 / DIY — structural list",
@@ -153,7 +153,7 @@ export const CASES: CaseEntry[] = [
     product: "APA",
     title: "The pre-retiree cash-value redirect (Play A pre-retiree variant)",
     prospect: "50-yo, paid-up whole-life",
-    play: "Play A — Whole-life / endowment restructure",
+    play: "Play A: Whole-life / endowment restructure",
     anchor: "$400/mo APA × 15 yrs + $50K cash-value redirect",
     headline:
       "$106K monthly slot + ~$150K lump-sum at 65 = ~$256K vs old whole-life $120K @70",
@@ -173,7 +173,7 @@ export const CASES: CaseEntry[] = [
     product: "APA",
     title: "The mid-career peak earner (Welcome tier 1 receipt)",
     prospect: "45-yo, peak earnings",
-    play: "Play C — BTIR fresh start",
+    play: "Play C: BTIR fresh start",
     anchor: "$1,200/mo APA × 20 yrs continuous",
     headline: "Welcome tier 1 stack ($12K+/yr = 53% Y1-3 bonus) + $550K @65",
     tags: ["btir", "mid-career", "welcome-bonus-tier-1"],
@@ -194,7 +194,7 @@ export const CASES: CaseEntry[] = [
     prospect: "30-yo with $80K in Endowus/StashAway",
     play: "DIY supplement",
     anchor: "$1,000/mo APA × 35 yrs continuous",
-    headline: "$1.60M @65 alongside existing DIY (S&P 500 stays — APA is the foundation layer)",
+    headline: "$1.60M @65 alongside existing DIY (S&P 500 stays, APA is the foundation layer)",
     tags: ["diy", "supplement", "endowus", "stashaway", "young-adult"],
     drawings: [
       "AIA APA vs S&P 500 / DIY — structural list",
@@ -211,9 +211,9 @@ export const CASES: CaseEntry[] = [
     product: "APA",
     title: "The same-money FWD comparison (cross-shop close receipt)",
     prospect: "25-yo deciding FWD vs APA",
-    play: "Play B — ILP fee + structure attack",
+    play: "Play B: ILP fee + structure attack",
     anchor: "APA $1,500 × 10 yrs IIP vs FWD $600 × 25 yrs (same $180K total premium)",
-    headline: "APA $1.69M vs FWD $1.31M @65 — front-load shape wins",
+    headline: "APA $1.69M vs FWD $1.31M @65: front-load shape wins",
     tags: ["fwd", "front-load", "iip", "same-money"],
     drawings: [
       "Premium holiday after the IIP",
@@ -262,7 +262,7 @@ export const CASES: CaseEntry[] = [
     product: "APA",
     title: "The Manulife Ready Income poor-retirement receipt",
     prospect: "DBS-banker-sold Manulife Ready Income",
-    play: "Play A — Whole-life / endowment restructure",
+    play: "Play A: Whole-life / endowment restructure",
     anchor: "$350/mo APA × 10-yr IIP",
     headline:
       "Manulife $42K @65 + $1.2K/yr income vs APA $267K @65 + ~$2.6K/mo dividend potential",
@@ -282,7 +282,7 @@ export const CASES: CaseEntry[] = [
     product: "APA",
     title: "The GE Flexi-cash endowment attack",
     prospect: "30-yo sold GE Flexi-cash endowment",
-    play: "Play A — Whole-life / endowment restructure",
+    play: "Play A: Whole-life / endowment restructure",
     anchor: "$500/mo APA × 25 yrs vs GE endowment",
     headline: "GE $200K @55 (break-even Y20, <3% return) vs APA $701K @65 at same money",
     tags: ["ge", "flexi-cash", "endowment", "break-even"],
@@ -295,10 +295,10 @@ export const CASES: CaseEntry[] = [
     product: "APA",
     title: "The PRUVantage Wealth II prospect (Play B / fee attack receipt)",
     prospect: "25-yo offered PRUVantage Wealth II, 100% PRULink US Dividend Wealth Fund",
-    play: "Play B — ILP fee + structure attack",
-    anchor: "$50K/yr × 10 yrs (10-pay) APA vs PRUVantage Wealth II — same $500K total",
+    play: "Play B: ILP fee + structure attack",
+    anchor: "$50K/yr × 10 yrs (10-pay) APA vs PRUVantage Wealth II, same $500K total",
     headline:
-      "PRU $4.76M @65 / 8% vs APA $5.19M @65 — APA +$423K (+9%). At 4%: PRU $1.23M vs APA $1.42M (+15%). Gap widens to +$1.67M by 85.",
+      "PRU $4.76M @65 / 8% vs APA $5.19M @65: APA +$423K (+9%). At 4%: PRU $1.23M vs APA $1.42M (+15%). Gap widens to +$1.67M by 85.",
     tags: ["restructure", "ilp", "play-b", "prudential", "pruvantage-wealth", "fee-attack", "10-pay", "duration-matched"],
     drawings: [
       "The supplementary charge curve",
@@ -318,9 +318,9 @@ export const CASES: CaseEntry[] = [
     prospect:
       "Working adult walking in to increase investments by +$50/mo, has $200K-300K sitting in the bank",
     play: "Retirement income",
-    anchor: "Goals Mapper liquidity-fear reframe — two scenarios side by side",
+    anchor: "Goals Mapper liquidity-fear reframe: two scenarios side by side",
     headline:
-      "$50/mo intent → $9,600/yr close (16× the ask). Goals Mapper showed cash runs out at 60 (no investment) vs cash lasts till 85 (with $800/mo invest) — same retirement, dramatically different sustainability.",
+      "$50/mo intent → $9,600/yr close (16× the ask). Goals Mapper showed cash runs out at 60 (no investment) vs cash lasts till 85 (with $800/mo invest). Same retirement, dramatically different sustainability.",
     tags: ["goals-mapper", "breakthrough", "liquidity-fear", "16x-upsell"],
     drawings: [
       "The retirement-gap calculation",
@@ -337,10 +337,10 @@ export const CASES: CaseEntry[] = [
     product: "PWV",
     title: "The Citibank PIW SGD-redirect",
     prospect: "50-yo with Citibank PIW $300K, USD-denominated",
-    play: "Play A — Whole-life / endowment restructure",
+    play: "Play A: Whole-life / endowment restructure",
     anchor: "PWV / SWB / PGLP / RS comparison",
     headline:
-      "Citibank PIW ~3% real return (after FX) vs PWV 3.9-6%+ SGD-domiciled — single-PI close",
+      "Citibank PIW ~3% real return (after FX) vs PWV 3.9-6%+ SGD-domiciled, single-PI close",
     tags: ["citibank", "piw", "usd-fx", "pre-retiree", "sgd-endowment"],
     drawings: [
       "The retirement healthcare funding angle",
@@ -372,7 +372,7 @@ export const CASES: CaseEntry[] = [
     code: "N",
     product: "PWV",
     title: "The Manulife multi-policy DBS-banker portfolio",
-    prospect: "56-yo IT manager — 4 Manulife savings + 1 ILP from DBS bankers",
+    prospect: "56-yo IT manager, 4 Manulife savings + 1 ILP from DBS bankers",
     play: "Consolidation",
     anchor: "PWV consolidation",
     headline: "Overbought 6 plans across 4 bankers, none servicing; consolidation proposal",
@@ -411,7 +411,7 @@ export const CASES: CaseEntry[] = [
     code: "CY",
     product: "PWV",
     title: "The Cynthia breakthrough (2× $36K PWV + 2× $500K PRE + family referrals)",
-    prospect: "Couple — Cynthia's first close after 3 months of zero results",
+    prospect: "Couple, Cynthia's first close after 3 months of zero results",
     play: "Retirement income",
     anchor: "2 PWVs + 2 PRE wholes; son + daughter referrals into APA",
     headline:
@@ -569,7 +569,7 @@ export const CASES: CaseEntry[] = [
     play: "Coverage upgrade",
     anchor: "NSF discount disappears post-NS",
     headline:
-      "Cheap during NS, but no multi-claim CI, no recurring benefits — needs supplementation post-NS",
+      "Cheap during NS, but no multi-claim CI, no recurring benefits. Needs supplementation post-NS",
     tags: ["nsf", "mindef", "singlife", "post-ns"],
     drawings: ["The 4-quadrant coverage grid", "GPP vs UCC comparison"],
     sourcePath: sourcePath("GPP", "case-g3--the-mindef-singlife-enlistee"),
@@ -619,7 +619,7 @@ export const CASES: CaseEntry[] = [
     play: "Coverage upgrade",
     anchor: "Parents' plan upgrade for hospitalisation gap",
     headline:
-      "$1.3K/yr private B rider for parents — covers what MediShield doesn't",
+      "$1.3K/yr private B rider for parents, covers what MediShield doesn't",
     tags: ["parents", "multi-generational", "medishield-gap"],
     drawings: ["Hospital plan with / without rider", "Plan A vs B vs C ward comparison"],
     sourcePath: sourcePath(
@@ -666,7 +666,7 @@ export const CASES: CaseEntry[] = [
     play: "Coverage upgrade",
     anchor: "Multi-generational accident cover",
     headline:
-      "$740+/yr accident plan for both parents — covers fall-related injuries MediShield doesn't",
+      "$740+/yr accident plan for both parents, covers fall-related injuries MediShield doesn't",
     tags: ["parents", "multi-generational", "accident"],
     drawings: ["Accident vs hospital coverage scope"],
     sourcePath: sourcePath(
@@ -725,7 +725,7 @@ export const CASES: CaseEntry[] = [
     play: "Legacy floor",
     anchor: "PLP as legacy stack",
     headline:
-      "When NOT to decouple — when PLP genuinely serves the legacy / inheritance / lifelong cover need",
+      "When NOT to decouple: when PLP genuinely serves the legacy / inheritance / lifelong cover need",
     tags: ["sme", "legacy", "lifelong", "estate-planning"],
     drawings: ["The Term vs Life comparison"],
     sourcePath: sourcePath(

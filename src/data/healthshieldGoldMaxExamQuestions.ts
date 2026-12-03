@@ -64,7 +64,7 @@ export const healthshieldGoldMaxExamQuestions: ExamQuestion[] = [
       "Every claim triggers an additional S$2,000 deductible",
       "First claim is free; second claim within 36 months adds S$2,000; resets after 36 months",
       "The first two claims are penalty-free; the third adds S$1,000",
-      "There is no individual claim-triggered deductible or premium loading. The brochure advertises 'No change in premium after a claim' — premiums move with age and portfolio re-pricing only"
+      "There is no individual claim-triggered deductible or premium loading. The brochure advertises 'No change in premium after a claim': premiums move with age and portfolio re-pricing only"
     ],
     correct: 3,
     explanation: "Neither the brochure nor the 71-page product summary contains a 'Waiver Pass', '36-month reset', or 'second-claim deductible'. AIA's stated positioning is no premium change after a claim. Cite: Brochure p.1, p.2.",
@@ -88,12 +88,12 @@ export const healthshieldGoldMaxExamQuestions: ExamQuestion[] = [
     question: "What coverage does AIA Cancer Care Pro provide, and how is the premium quoted?",
     options: [
       "A flat S$100,000 lump sum on cancer diagnosis for S$120/year",
-      "Cancer drug treatments up to 16x MSHL per month (vs 5x MSHL on the base plan); premium is age- and gender-banded and paid 100% in cash — quote the actual figure from IPOS",
+      "Cancer drug treatments up to 16x MSHL per month (vs 5x MSHL on the base plan); premium is age- and gender-banded and paid 100% in cash. Quote the actual figure from IPOS",
       "Unlimited cancer treatment coverage for a flat S$72/year",
       "A 50% co-insurance waiver for oncology treatments for a flat S$48/year"
     ],
     correct: 1,
-    explanation: "The brochure terminology is Cancer Care Pro (not 'Cancer Booster'). The base plan covers cancer drug treatments at up to 5x MSHL per month; Cancer Care Pro lifts this to up to 16x MSHL per month. Premium is age- and gender-banded — there is no flat S$36/year price in the canonical sources. Cite: Brochure p.4, p.11, p.17; Product Summary p.842+.",
+    explanation: "The brochure terminology is Cancer Care Pro (not 'Cancer Booster'). The base plan covers cancer drug treatments at up to 5x MSHL per month; Cancer Care Pro lifts this to up to 16x MSHL per month. Premium is age- and gender-banded. There is no flat S$36/year price in the canonical sources. Cite: Brochure p.4, p.11, p.17; Product Summary p.842+.",
     category: 'product-facts'
   },
 
@@ -465,7 +465,7 @@ export const healthshieldGoldMaxExamQuestions: ExamQuestion[] = [
     options: [
       "Pro A has a higher cap than Pro B and Pro B Lite",
       "Pro B Lite has no cap at all",
-      "All three tiers (Pro A / Pro B / Pro B Lite) carry the same 5% co-insurance and the same S$6,000 per policy year cap — the tiers differ on ward class and base plan, not on the cap",
+      "All three tiers (Pro A / Pro B / Pro B Lite) carry the same 5% co-insurance and the same S$6,000 per policy year cap. The tiers differ on ward class and base plan, not on the cap",
       "The cap doubles for prospects above age 65"
     ],
     correct: 2,

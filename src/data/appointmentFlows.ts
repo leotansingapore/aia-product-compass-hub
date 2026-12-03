@@ -65,7 +65,7 @@ export const APPOINTMENT_FLOWS: AppointmentFlow[] = [
   {
     id: "young-coverage-starter",
     number: 1,
-    title: "Young Adult — Coverage starter",
+    title: "Young Adult: Coverage starter",
     audienceSignal:
       "20s–early 30s, single OR newly married, no/thin existing policies, anchored on protection.",
     anchorFrame:
@@ -184,11 +184,11 @@ Real case: a client held only single-payout accelerators across his portfolio. W
   {
     id: "young-investment-starter",
     number: 2,
-    title: "Young Adult — Investment starter",
+    title: "Young Adult: Investment starter",
     audienceSignal:
       "20s–early 30s, professional, surplus cashflow, asking about wealth / retirement / 'where to start investing'.",
     anchorFrame:
-      "You have one asset — time. Let's show you what 10 years of compounding actually does.",
+      "You have one asset: time. Let's show you what 10 years of compounding actually does.",
     discoveryQuestions: [
       "Monthly free cashflow (after rent/CPF/expenses)",
       "Retirement target year + dream lifestyle number",
@@ -311,7 +311,7 @@ A client on a $500/month plan from another insurer at higher fees. Side by side,
   {
     id: "existing-policy-restructure",
     number: 3,
-    title: "Existing Policyholder — Restructure / Review",
+    title: "Existing Policyholder: Restructure / Review",
     audienceSignal:
       "Has 1+ existing policies; came for review; mentions GE / Pru / Manulife / Income / old AIA portfolio.",
     anchorFrame:
@@ -496,11 +496,11 @@ Whichever is the gap - one product, not three.
   {
     id: "pre-retiree-income-floor",
     number: 4,
-    title: "Pre-Retiree — Retirement income floor",
+    title: "Pre-Retiree: Retirement income floor",
     audienceSignal:
       "45+, asking about retirement; 'is CPF Life enough?'; spouse retiring soon; lump sum sitting idle.",
     anchorFrame:
-      "Let me show you the CPF Life cliff first — then you decide if you want a floor under it.",
+      "Let me show you the CPF Life cliff first, then you decide if you want a floor under it.",
     discoveryQuestions: [
       "Target retirement age + monthly income need",
       "CPF balance (OA, SA, RA) + FRS / ERS status",

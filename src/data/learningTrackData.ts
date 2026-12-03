@@ -76,7 +76,7 @@ export const learningTrack: TrackPhase[] = [
   // ═══════════════════════════════════════════════════════════════════
   {
     id: "phase-1",
-    title: "Phase 1 — Foundation & Compliance",
+    title: "Phase 1: Foundation & Compliance",
     description: "Set up your tools, understand regulations, and prepare for the field.",
     items: [
       {
@@ -95,8 +95,8 @@ export const learningTrack: TrackPhase[] = [
         ],
         defaultContent: [
           link("p1-1-a", "Browse Product Categories", "/categories"),
-          link("p1-1-b", "MDRT — Building Your Practice", "https://www.mdrt.org/build-your-business"),
-          text("p1-1-c", "Tip: Block out 2 hours each morning for prospecting in your calendar before filling in client meetings. Protect this time — it's the engine of your business."),
+          link("p1-1-b", "MDRT: Building Your Practice", "https://www.mdrt.org/build-your-business"),
+          text("p1-1-c", "Tip: Block out 2 hours each morning for prospecting in your calendar before filling in client meetings. Protect this time. It's the engine of your business."),
         ],
       },
       {
@@ -152,7 +152,7 @@ export const learningTrack: TrackPhase[] = [
   // ═══════════════════════════════════════════════════════════════════
   {
     id: "phase-2",
-    title: "Phase 2 — Sales Skills & Presentations",
+    title: "Phase 2: Sales Skills & Presentations",
     description: "Develop core sales competencies and master key presentations.",
     items: [
       {
@@ -171,16 +171,16 @@ export const learningTrack: TrackPhase[] = [
           "Pass the Total Wealth Concept assessment",
         ],
         defaultContent: [
-          link("p2-2-a", "Concept Cards — Product Knowledge", "/concept-cards"),
+          link("p2-2-a", "Concept Cards: Product Knowledge", "/concept-cards"),
           link("p2-2-b", "Browse All Product Categories", "/"),
           link("p2-2-c", "Pitch Analysis Tool", "/roleplay/pitch-analysis"),
-          text("p2-2-d", "The Total Wealth Concept covers the full financial planning pyramid:\n1. Protection — insurance foundation\n2. Savings — emergency fund (3-6 months)\n3. Investment — wealth accumulation\n4. Distribution — retirement & estate\n\nAlways address the bottom layers first before recommending wealth products."),
+          text("p2-2-d", "The Total Wealth Concept covers the full financial planning pyramid:\n1. Protection: insurance foundation\n2. Savings: emergency fund (3-6 months)\n3. Investment: wealth accumulation\n4. Distribution: retirement & estate\n\nAlways address the bottom layers first before recommending wealth products."),
         ],
       },
       {
         id: "p2-5",
         title: "AIA Pro Achiever (APA) Product Pitch",
-        description: "Learn how to pitch AIA Pro Achiever — a goal-driven Investment-Linked Policy (ILP) for growth-focused clients seeking flexibility and long-term accumulation.",
+        description: "Learn how to pitch AIA Pro Achiever, a goal-driven Investment-Linked Policy (ILP) for growth-focused clients seeking flexibility and long-term accumulation.",
         objectives: [
           "Understand APA's key features: regular premium ILP, curated fund access, top-up and policy loan options",
           "Articulate the value of bonus allocation tiers and how charges vary by premium band",
@@ -193,12 +193,12 @@ export const learningTrack: TrackPhase[] = [
           "Complete a graded roleplay submission pitching APA",
         ],
         defaultContent: [
-          link("p2-5-a", "Pro Achiever — Product Page", "/category/investment-products"),
+          link("p2-5-a", "Pro Achiever: Product Page", "/category/investment-products"),
           link("p2-5-b", "Investment Products Category", "/category/investment-products"),
-          link("p2-5-c", "AI Roleplay — Practice Your Pitch", "/roleplay"),
-          link("p2-5-d", "Concept Cards — ILP Flashcards", "/concept-cards"),
+          link("p2-5-c", "AI Roleplay: Practice Your Pitch", "/roleplay"),
+          link("p2-5-d", "Concept Cards: ILP Flashcards", "/concept-cards"),
           link("p2-5-e", "Pitch Analysis Tool", "/roleplay/pitch-analysis"),
-          text("p2-5-f", "**Key selling points for APA:**\n• Goal-driven ILP — ideal for clients with specific milestones (children's education, retirement, wealth accumulation)\n• Curated fund selection with top-up flexibility\n• Policy loan feature for liquidity without surrendering\n• Bonus allocation tiers reward higher premiums\n\n**Handling the 'high fees' objection:**\nExplain dollar-cost averaging — regular premiums smooth out market volatility over time. Emphasise the value of curated fund access and professional fund management vs. DIY investing.\n\n**Advisor tip:** Always use goal-based illustrations. Don't sell the product — sell the outcome. \"In 15 years, this could fund your child's university education.\""),
+          text("p2-5-f", "**Key selling points for APA:**\n• Goal-driven ILP: ideal for clients with specific milestones (children's education, retirement, wealth accumulation)\n• Curated fund selection with top-up flexibility\n• Policy loan feature for liquidity without surrendering\n• Bonus allocation tiers reward higher premiums\n\n**Handling the 'high fees' objection:**\nExplain dollar-cost averaging: regular premiums smooth out market volatility over time. Emphasise the value of curated fund access and professional fund management vs. DIY investing.\n\n**Advisor tip:** Always use goal-based illustrations. Don't sell the product. Sell the outcome. \"In 15 years, this could fund your child's university education.\""),
         ],
       },
     ],
@@ -209,12 +209,12 @@ export const learningTrack: TrackPhase[] = [
   // ═══════════════════════════════════════════════════════════════════
   {
     id: "phase-3",
-    title: "Phase 3 — Prospecting & Market Outreach",
+    title: "Phase 3: Prospecting & Market Outreach",
     description: "Build your prospect list and conduct market surveys.",
     items: [
       {
         id: "p3-1",
-        title: "Project 1000 — Warm Market",
+        title: "Project 1000: Warm Market",
         description: "Complete Project 1000 with the Intern's warm market. Identify and list 1000 contacts to approach - mine every WhatsApp group chat you're in.",
         objectives: [
           "Identify your personal warm market of 1000+ people",
@@ -227,8 +227,8 @@ export const learningTrack: TrackPhase[] = [
           "Begin approaching contacts systematically",
         ],
         defaultContent: [
-          link("p3-1-a", "Concept Cards — Product Knowledge Flashcards", "/concept-cards"),
-          text("p3-1-b", "The 3 warm market tiers:\n• Hot market — family, close friends (highest trust, easiest to approach)\n• Warm market — colleagues, acquaintances, ex-classmates\n• Luke-warm market — friends of friends, social media connections\n\nStart with hot, then work outward. The goal is 100 names before you make your first call."),
+          link("p3-1-a", "Concept Cards: Product Knowledge Flashcards", "/concept-cards"),
+          text("p3-1-b", "The 3 warm market tiers:\n• Hot market: family, close friends (highest trust, easiest to approach)\n• Warm market: colleagues, acquaintances, ex-classmates\n• Luke-warm market: friends of friends, social media connections\n\nStart with hot, then work outward. The goal is 100 names before you make your first call."),
         ],
       },
       {
@@ -246,8 +246,8 @@ export const learningTrack: TrackPhase[] = [
           "Identify top prospects from survey results",
         ],
         defaultContent: [
-          link("p3-2-a", "AI Roleplay Training — Practice with AI Clients", "/roleplay"),
-          text("p3-2-b", "Market Survey script framework:\n1. Open: \"Hey [name], I'm doing a quick survey for my training — takes 2 min, mind helping?\"\n2. Questions: Current insurance coverage? Biggest financial concern? Saving for anything specific?\n3. Close: \"Thanks! Based on what you shared, I might have some insights — would you be open to a 15-min chat sometime?\""),
+          link("p3-2-a", "AI Roleplay Training: Practice with AI Clients", "/roleplay"),
+          text("p3-2-b", "Market Survey script framework:\n1. Open: \"Hey [name], I'm doing a quick survey for my training, takes 2 min, mind helping?\"\n2. Questions: Current insurance coverage? Biggest financial concern? Saving for anything specific?\n3. Close: \"Thanks! Based on what you shared, I might have some insights. Would you be open to a 15-min chat sometime?\""),
         ],
       },
     ],
@@ -258,12 +258,12 @@ export const learningTrack: TrackPhase[] = [
   // ═══════════════════════════════════════════════════════════════════
   {
     id: "phase-4",
-    title: "Phase 4 — Field Work & Observations",
+    title: "Phase 4: Field Work & Observations",
     description: "Shadow senior advisors and apply your skills in real client situations.",
     items: [
       {
         id: "p4-1",
-        title: "Joint Field Work — 10 Appointments",
+        title: "Joint Field Work: 10 Appointments",
         description: "Shadow 10 Joint Field Work (JFW) appointments with senior team members and submit a learning log for each.",
         objectives: [
           "Observe 10 real client appointments with senior FCs",
@@ -276,7 +276,7 @@ export const learningTrack: TrackPhase[] = [
           "Submit learning log after each session",
         ],
         defaultContent: [
-          text("p4-1-a", "Observation framework — ask yourself after each session:\n1. How did the advisor build rapport in the first 5 minutes?\n2. What questions did they ask? In what order?\n3. How did they handle objections or resistance?\n4. What body language did you notice (both advisor and client)?\n5. How did they transition from fact-finding to presenting a solution?\n6. How did they ask for the close?\n7. What would YOU do differently?\n\nWrite your observations immediately after the meeting — don't wait."),
+          text("p4-1-a", "Observation framework. Ask yourself after each session:\n1. How did the advisor build rapport in the first 5 minutes?\n2. What questions did they ask? In what order?\n3. How did they handle objections or resistance?\n4. What body language did you notice (both advisor and client)?\n5. How did they transition from fact-finding to presenting a solution?\n6. How did they ask for the close?\n7. What would YOU do differently?\n\nWrite your observations immediately after the meeting. Don't wait."),
         ],
       },
       {
@@ -307,7 +307,7 @@ export const learningTrack: TrackPhase[] = [
   // ═══════════════════════════════════════════════════════════════════
   {
     id: "phase-5",
-    title: "Phase 5 — Learning & Team Contributions",
+    title: "Phase 5: Learning & Team Contributions",
     description: "Deepen product knowledge and contribute to the team through knowledge sharing.",
     items: [
       {
@@ -329,7 +329,7 @@ export const learningTrack: TrackPhase[] = [
           link("p5-2-c", "Whole Life Products", "/category/whole-life-products"),
           link("p5-2-d", "Investment Products", "/category/investment-products"),
           link("p5-2-e", "Endowment Products", "/category/endowment-products"),
-          link("p5-2-f", "Concept Cards — Study Flashcards", "/concept-cards"),
+          link("p5-2-f", "Concept Cards: Study Flashcards", "/concept-cards"),
         ],
       },
       {
@@ -348,8 +348,8 @@ export const learningTrack: TrackPhase[] = [
           "Lead a brief Q&A discussion after the presentation",
         ],
         defaultContent: [
-          link("p6-4-a", "MDRT — Round the Table Magazine", "https://www.mdrt.org/round-the-table-magazine"),
-          text("p6-4-b", "Presentation structure:\n1. Why this article — what caught your attention, why it's relevant\n2. Key insights — 3-5 main takeaways (analyse, don't just summarize)\n3. How we can apply this — practical applications for the team\n4. Discussion — pose 1-2 questions to spark team conversation"),
+          link("p6-4-a", "MDRT: Round the Table Magazine", "https://www.mdrt.org/round-the-table-magazine"),
+          text("p6-4-b", "Presentation structure:\n1. Why this article: what caught your attention, why it's relevant\n2. Key insights: 3-5 main takeaways (analyse, don't just summarize)\n3. How we can apply this: practical applications for the team\n4. Discussion: pose 1-2 questions to spark team conversation"),
         ],
       },
       {
@@ -386,7 +386,7 @@ export const assignmentChecklist: AssignmentSection[] = [
       { id: "asgn-21", title: "Regulations, Expectations & Compliance" },
       { id: "asgn-22", title: "Simulated Cold-Calling Sessions (x2)" },
       { id: "asgn-23", title: "Personal Marketing Kit" },
-      { id: "asgn-24", title: "Group Coaching — 13 Weeks" },
+      { id: "asgn-24", title: "Group Coaching: 13 Weeks" },
       { id: "asgn-7", title: "Concept of Financial Planning Presentation (CST, SOL, etc)" },
       { id: "asgn-8", title: "Joint Field Observation on Opening, Closing, and Servicing Appointments of a Senior FC / Leader" },
       { id: "asgn-11", title: "Completion of Policy Summary of one Family Member, Relative or Close Friend" },

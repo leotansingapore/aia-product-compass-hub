@@ -22,7 +22,7 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
       "A universal life policy with a fixed crediting rate"
     ],
     correct: 1,
-    explanation: "Pro Achiever is a regular premium ILP — it combines life insurance protection with investment in sub-funds. Unlike endowments, returns are not guaranteed and depend on fund performance. It is AIA's best-selling investment plan as of August 2024.",
+    explanation: "Pro Achiever is a regular premium ILP: it combines life insurance protection with investment in sub-funds. Unlike endowments, returns are not guaranteed and depend on fund performance. It is AIA's best-selling investment plan as of August 2024.",
     category: 'product-facts'
   },
   {
@@ -94,7 +94,7 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
       "A feature exclusive to joint policies held by couples"
     ],
     correct: 1,
-    explanation: "Commingling means you can mix different fund types in one Pro Achiever policy — e.g. 50% AIA Elite Balanced, 20% à la carte fund, 30% Elite Conservative. This was not possible in Pro Achiever 2.0, where clients had to choose just one risk profile. AIA can offer this because of the large assets under management.",
+    explanation: "Commingling means you can mix different fund types in one Pro Achiever policy, e.g. 50% AIA Elite Balanced, 20% à la carte fund, 30% Elite Conservative. This was not possible in Pro Achiever 2.0, where clients had to choose just one risk profile. AIA can offer this because of the large assets under management.",
     category: 'product-facts'
   },
   {
@@ -157,7 +157,7 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
     options: [
       "Show them the total amount they will receive at maturity",
       "Compare the total return to a lump sum deposit at the bank",
-      "Break the return down into a monthly income figure — e.g. '$315k over 45 years = $54/month passive income on $200/month invested'",
+      "Break the return down into a monthly income figure, e.g. '$315k over 45 years = $54/month passive income on $200/month invested'",
       "Show a table comparing ILP vs term plan charges"
     ],
     correct: 2,
@@ -185,19 +185,19 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
       "Singapore stocks, US stocks, Asian stocks, and emerging markets"
     ],
     correct: 1,
-    explanation: "The 4-layer approach: Layer 1 — it's not just one stock, but many stocks. Layer 2 — not just many stocks, but across many industries (e.g. all bank stocks collapsed in the US banking crisis). Layer 3 — not just stocks, but multiple asset classes (stocks, bonds, gold, commodities). Layer 4 — not just domestic, but geographically diversified globally. This pre-empts DIY investing objections.",
+    explanation: "The 4-layer approach: Layer 1: it's not just one stock, but many stocks. Layer 2: not just many stocks, but across many industries (e.g. all bank stocks collapsed in the US banking crisis). Layer 3: not just stocks, but multiple asset classes (stocks, bonds, gold, commodities). Layer 4: not just domestic, but geographically diversified globally. This pre-empts DIY investing objections.",
     category: 'sales-angles'
   },
   {
     question: "What is the key sales positioning of APA vs ETFs, according to training?",
     options: [
       "APA has better returns than ETFs on average",
-      "ETFs are just a tool; APA combines the tool with a professional service — like a chef vs. just buying ingredients",
+      "ETFs are just a tool; APA combines the tool with a professional service, like a chef vs. just buying ingredients",
       "ETFs charge higher fees than APA",
       "APA funds are government-guaranteed while ETFs are not"
     ],
     correct: 1,
-    explanation: "From 'APA vs. ETFs': ETFs are investment tools without added value. APA combines the tool with a consultative service — selecting, monitoring, and adjusting investments for you. The analogy: an ETF is like buying raw ingredients; APA is like hiring a chef who prepares the meal, monitors quality, and adjusts based on your taste. You're selling the service, not just the product.",
+    explanation: "From 'APA vs. ETFs': ETFs are investment tools without added value. APA combines the tool with a consultative service: selecting, monitoring, and adjusting investments for you. The analogy: an ETF is like buying raw ingredients; APA is like hiring a chef who prepares the meal, monitors quality, and adjusts based on your taste. You're selling the service, not just the product.",
     category: 'sales-angles'
   },
   {
@@ -205,11 +205,11 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
     options: [
       "DIY investing is illegal without a financial advisor",
       "DIY investors pay more tax than those with insurance-linked investments",
-      "Most DIY investors fall into a cycle of buying high out of FOMO and selling low out of fear — leading to consistent underperformance and emotional stress",
+      "Most DIY investors fall into a cycle of buying high out of FOMO and selling low out of fear, leading to consistent underperformance and emotional stress",
       "DIY investing requires a minimum capital of $50,000"
     ],
     correct: 2,
-    explanation: "From 'APA vs DIY': The emotional cycle traps most DIY investors — buy high (FOMO when market rises) → sell low (panic when market drops) → regret when market rebounds → buy high again. APA's dollar-cost averaging approach removes emotion, enforces discipline, and avoids this destructive cycle. The key message: 'APA invests consistently every month regardless of market conditions.'",
+    explanation: "From 'APA vs DIY': The emotional cycle traps most DIY investors: buy high (FOMO when market rises) → sell low (panic when market drops) → regret when market rebounds → buy high again. APA's dollar-cost averaging approach removes emotion, enforces discipline, and avoids this destructive cycle. The key message: 'APA invests consistently every month regardless of market conditions.'",
     category: 'sales-angles'
   },
   {
@@ -228,7 +228,7 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
     question: "What is the recommended way to introduce Pro Achiever's welcome bonus during a client appointment?",
     options: [
       "Lead with the product brochure and list all technical features first",
-      "Tell the client 'if you invest a bit more, you can get a higher welcome bonus' — use this to anchor a higher premium amount",
+      "Tell the client 'if you invest a bit more, you can get a higher welcome bonus', use this to anchor a higher premium amount",
       "Only mention the welcome bonus at the end as a closing incentive",
       "Never mention bonuses as they can be misleading"
     ],
@@ -245,26 +245,26 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
       "AIA only recommends 20 years for clients above 40"
     ],
     correct: 1,
-    explanation: "Commissions are identical regardless of investment period. The 20-year lock-in exposes the client to surrender charges if they need to withdraw early. The 10-year option gives the client greater flexibility — after 10 years, they can withdraw, top up, or continue without being locked into a longer commitment. Recommending 10 years is the client-centric approach.",
+    explanation: "Commissions are identical regardless of investment period. The 20-year lock-in exposes the client to surrender charges if they need to withdraw early. The 10-year option gives the client greater flexibility: after 10 years, they can withdraw, top up, or continue without being locked into a longer commitment. Recommending 10 years is the client-centric approach.",
     category: 'sales-angles'
   },
   {
     question: "What is the 'Retirement Income Concept' sales approach used for Pro Achiever?",
     options: [
       "Selling Pro Achiever as a replacement for CPF Life",
-      "Using Pro Achiever's projected fund value to create a retirement income stream — showing how regular withdrawals from the matured fund can supplement retirement expenses for 20–30 years",
+      "Using Pro Achiever's projected fund value to create a retirement income stream, showing how regular withdrawals from the matured fund can supplement retirement expenses for 20–30 years",
       "Positioning Pro Achiever as a short-term emergency fund",
       "Recommending Pro Achiever only for clients with existing retirement plans"
     ],
     correct: 1,
-    explanation: "The Retirement Income Concept (Phase 1–3) shows clients how to use Pro Achiever's accumulated fund at maturity as a retirement income source — making systematic withdrawals to supplement living expenses for decades. This reframes APA from a savings plan into a long-term income vehicle, making it highly relevant for young adults planning for retirement.",
+    explanation: "The Retirement Income Concept (Phase 1–3) shows clients how to use Pro Achiever's accumulated fund at maturity as a retirement income source, making systematic withdrawals to supplement living expenses for decades. This reframes APA from a savings plan into a long-term income vehicle, making it highly relevant for young adults planning for retirement.",
     category: 'sales-angles'
   },
   {
     question: "What is a key advantage of APA's fee structure compared to hiring your own private investment consultant?",
     options: [
       "APA charges zero fees while private consultants charge $10,000+",
-      "APA's fees are spread over ~1 million policyholders — so even though the fund managers are well-paid, the cost per individual is very low",
+      "APA's fees are spread over ~1 million policyholders, so even though the fund managers are well-paid, the cost per individual is very low",
       "APA has no fund management fees; only mortality charges apply",
       "Private investment consultants are always more expensive than APA by law"
     ],
@@ -279,7 +279,7 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
   // ══════════════════════════════════════════
 
   {
-    question: "A client says: 'I'd rather just invest in the S&P 500 — it's consistently returned 10% per year.' What is the best response?",
+    question: "A client says: 'I'd rather just invest in the S&P 500. It's consistently returned 10% per year.' What is the best response?",
     options: [
       "Agree that S&P 500 is better and suggest combining both",
       "Tell them the S&P 500 is too risky and they will lose everything",
@@ -287,7 +287,7 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
       "Tell them S&P 500 returns are not guaranteed either, so APA is safer"
     ],
     correct: 2,
-    explanation: "From 'Countering S&P500': Don't dismiss the S&P 500 — acknowledge it. Then position APA's advantages: (1) Geographic diversification beyond US, (2) The welcome bonus (5–75%) which the S&P 500 has no equivalent of, (3) Built-in life protection, (4) Dollar-cost averaging discipline so they don't have to time the market, (5) The S&P 500 is US-only — APA diversifies globally.",
+    explanation: "From 'Countering S&P500': Don't dismiss the S&P 500. Acknowledge it. Then position APA's advantages: (1) Geographic diversification beyond US, (2) The welcome bonus (5–75%) which the S&P 500 has no equivalent of, (3) Built-in life protection, (4) Dollar-cost averaging discipline so they don't have to time the market, (5) The S&P 500 is US-only. APA diversifies globally.",
     category: 'objection-handling'
   },
   {
@@ -311,11 +311,11 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
       "Suggest they buy a fixed deposit instead if they are risk-averse"
     ],
     correct: 1,
-    explanation: "From 'Attacking and Defending APA': Validate the concern first. Then educate: the friend likely suffered from poor timing (bought high, sold low during panic) or single-stock concentration. APA counters this with: (1) Professional fund management, (2) Dollar-cost averaging — invest consistently regardless of market, (3) Diversification across 1000+ stocks, industries, asset classes, and geographies.",
+    explanation: "From 'Attacking and Defending APA': Validate the concern first. Then educate: the friend likely suffered from poor timing (bought high, sold low during panic) or single-stock concentration. APA counters this with: (1) Professional fund management, (2) Dollar-cost averaging: invest consistently regardless of market, (3) Diversification across 1000+ stocks, industries, asset classes, and geographies.",
     category: 'objection-handling'
   },
   {
-    question: "A client says: 'I can just buy ETFs myself — lower fees and more control.' What is the APA counter-argument?",
+    question: "A client says: 'I can just buy ETFs myself: lower fees and more control.' What is the APA counter-argument?",
     options: [
       "ETFs are illegal for retail investors in Singapore",
       "ETFs are just a tool with no advisory service; APA provides the tool plus professional management, monitoring, rebalancing, and a built-in welcome bonus that no ETF can match",
@@ -330,24 +330,24 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
     question: "A client says: 'What if I need the money before 10 years?' What is the correct response?",
     options: [
       "Tell them they will lose all their money if they withdraw early",
-      "Explain that they can make partial withdrawals from policy year 3 (with a charge during the IIP), and that within the first 10 years, Premium Holiday is available if they face financial difficulty — though charges apply if used in the early years",
+      "Explain that they can make partial withdrawals from policy year 3 (with a charge during the IIP), and that within the first 10 years, Premium Holiday is available if they face financial difficulty, though charges apply if used in the early years",
       "Advise them to put only money they don't need into APA",
       "Tell them the policy can be surrendered at any time for full value"
     ],
     correct: 1,
-    explanation: "From 'Pro Achiever Overview' and training: Partial withdrawals are allowed from policy year 3; during the IIP (Initial Investment Period) a partial withdrawal charge applies, and after it there is none. There is no separate 10-year lock-in. Within the IIP, Premium Holiday lets the client pause payments if facing financial difficulty (charges may apply). After 5 years of payments, Premium Pass gives a charge-free pause of up to 36 cumulative months across IIP-dependent passes. The key message: worst case is a pause — not a total loss.",
+    explanation: "From 'Pro Achiever Overview' and training: Partial withdrawals are allowed from policy year 3; during the IIP (Initial Investment Period) a partial withdrawal charge applies, and after it there is none. There is no separate 10-year lock-in. Within the IIP, Premium Holiday lets the client pause payments if facing financial difficulty (charges may apply). After 5 years of payments, Premium Pass gives a charge-free pause of up to 36 cumulative months across IIP-dependent passes. The key message: worst case is a pause, not a total loss.",
     category: 'objection-handling'
   },
   {
-    question: "A client says: 'I already have savings in my CPF — why do I need this?' What is your response?",
+    question: "A client says: 'I already have savings in my CPF. Why do I need this?' What is your response?",
     options: [
       "Tell them CPF is enough and they don't need Pro Achiever",
-      "Explain that CPF is capped and locked away until retirement — APA supplements CPF by building an accessible investment fund for mid-life goals, with a bonus on top that CPF doesn't offer",
+      "Explain that CPF is capped and locked away until retirement. APA supplements CPF by building an accessible investment fund for mid-life goals, with a bonus on top that CPF doesn't offer",
       "Tell them CPF interest rates are too low to rely on",
       "Suggest they transfer all CPF into an APA policy"
     ],
     correct: 1,
-    explanation: "CPF is restricted, capped, and inaccessible until retirement age. APA complements CPF by: (1) Providing an accessible investment fund that grows over time, (2) Giving a welcome bonus (CPF gives no bonus), (3) Allowing goal-based withdrawals before retirement (education, property, business), (4) Providing life protection alongside accumulation. APA is not a CPF replacement — it fills the gaps CPF can't cover.",
+    explanation: "CPF is restricted, capped, and inaccessible until retirement age. APA complements CPF by: (1) Providing an accessible investment fund that grows over time, (2) Giving a welcome bonus (CPF gives no bonus), (3) Allowing goal-based withdrawals before retirement (education, property, business), (4) Providing life protection alongside accumulation. APA is not a CPF replacement. It fills the gaps CPF can't cover.",
     category: 'objection-handling'
   },
   {
@@ -371,7 +371,7 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
       "Send them the benefit illustration by email and follow up in two weeks"
     ],
     correct: 2,
-    explanation: "From closing training: 'I'll think about it' is a hidden objection — something specific is unresolved. Don't accept it at face value. Ask: 'Of course — just so I can prepare better for our next chat, which part would you like to think through more? The commitment, the returns, or something else?' This surfaces the real concern. Then always lock in a specific next meeting time before ending.",
+    explanation: "From closing training: 'I'll think about it' is a hidden objection: something specific is unresolved. Don't accept it at face value. Ask: 'Of course, just so I can prepare better for our next chat, which part would you like to think through more? The commitment, the returns, or something else?' This surfaces the real concern. Then always lock in a specific next meeting time before ending.",
     category: 'objection-handling'
   },
 
@@ -381,10 +381,10 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
   // ══════════════════════════════════════════
 
   {
-    question: "You're in a roleplay as a prospect who says: 'I'm only 23 — I don't think I need to invest yet. I'll start when I'm 30.' What is the most effective advisor response?",
+    question: "You're in a roleplay as a prospect who says: 'I'm only 23. I don't think I need to invest yet. I'll start when I'm 30.' What is the most effective advisor response?",
     options: [
       "Agree and tell them to come back in 7 years",
-      "Show them the compound interest effect: starting at 23 vs 30 results in vastly different fund values — plus the welcome bonus is locked in at the start, so waiting means losing those extra years of compounding on a bonus they can never reclaim",
+      "Show them the compound interest effect: starting at 23 vs 30 results in vastly different fund values, plus the welcome bonus is locked in at the start, so waiting means losing those extra years of compounding on a bonus they can never reclaim",
       "Tell them they're being irresponsible with their money",
       "Offer to lower the premium to make it feel less like a commitment"
     ],
@@ -395,20 +395,20 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
   {
     question: "You're roleplaying a closing call. The client says: 'Can I start with $200/month?' How do you respond to anchor a higher premium?",
     options: [
-      "Accept $200/month — any amount is fine",
+      "Accept $200/month: any amount is fine",
       "Tell them the minimum is $400/month so they have to pay more",
-      "Show them that a slightly higher premium (e.g. $400/month) unlocks a significantly higher welcome bonus tier — use the illustration to show the actual dollar difference in year 1",
+      "Show them that a slightly higher premium (e.g. $400/month) unlocks a significantly higher welcome bonus tier, use the illustration to show the actual dollar difference in year 1",
       "Tell them $200/month is too low and they need to save more first"
     ],
     correct: 2,
-    explanation: "From 'Pro Achiever Overview' and closing training: Use the welcome bonus tiers as an anchoring tool. Show the client the benefit illustration at $200/month vs $400/month — the difference in welcome bonus can be thousands of dollars. The question becomes: 'For an extra $200/month, you get $X more in year 1. Does that make sense?' This makes increasing the premium feel like a rational decision, not a sales push.",
+    explanation: "From 'Pro Achiever Overview' and closing training: Use the welcome bonus tiers as an anchoring tool. Show the client the benefit illustration at $200/month vs $400/month: the difference in welcome bonus can be thousands of dollars. The question becomes: 'For an extra $200/month, you get $X more in year 1. Does that make sense?' This makes increasing the premium feel like a rational decision, not a sales push.",
     category: 'roleplay'
   },
   {
-    question: "In a roleplay, a prospect says: 'I invest in stocks myself — I don't need someone to manage my money.' What is the best advisor opening move?",
+    question: "In a roleplay, a prospect says: 'I invest in stocks myself. I don't need someone to manage my money.' What is the best advisor opening move?",
     options: [
       "Immediately list all the charges in competitor brokerage accounts",
-      "Use the book 'The Psychology of Money' or similar reference to educate them on diversification — position yourself as sharing wisdom, not selling",
+      "Use the book 'The Psychology of Money' or similar reference to educate them on diversification, position yourself as sharing wisdom, not selling",
       "Tell them DIY investing is for gamblers",
       "Ask them which stocks they own and criticise their portfolio"
     ],
@@ -420,19 +420,19 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
     question: "In a roleplay, you've shown the benefit illustration and the client asks: 'Are these returns guaranteed?' What do you say?",
     options: [
       "Yes, the returns shown are guaranteed by AIA",
-      "No — but honestly explain that ILP returns are not guaranteed as they depend on fund performance; then pivot to the advantages: professional management, diversification, and the welcome/special bonuses which are contractually creditable",
+      "No, but honestly explain that ILP returns are not guaranteed as they depend on fund performance; then pivot to the advantages: professional management, diversification, and the welcome/special bonuses which are contractually creditable",
       "Tell them to ignore the illustration and focus on the minimum guaranteed amount",
       "Change the subject to the life protection component instead"
     ],
     correct: 1,
-    explanation: "Honesty builds trust. The projected returns in the benefit illustration are NOT guaranteed — they are based on assumed fund performance. Acknowledge this directly, then pivot: (1) The welcome bonus is real and credited across years 1-3 [Product Summary p.2 Section 3.3], (2) The special bonus (5% from the 10th annual premium, 8% from the 21st) is real, (3) Professional fund management and diversification maximise the probability of strong long-term returns. Risk is managed, not eliminated.",
+    explanation: "Honesty builds trust. The projected returns in the benefit illustration are NOT guaranteed: they are based on assumed fund performance. Acknowledge this directly, then pivot: (1) The welcome bonus is real and credited across years 1-3 [Product Summary p.2 Section 3.3], (2) The special bonus (5% from the 10th annual premium, 8% from the 21st) is real, (3) Professional fund management and diversification maximise the probability of strong long-term returns. Risk is managed, not eliminated.",
     category: 'roleplay'
   },
   {
     question: "In a roleplay closing demo, the prospect says: 'Let me see the numbers first.' What do you do?",
     options: [
       "Email them the benefit illustration and follow up next week",
-      "Run the benefit illustration with them live in the meeting — show the welcome bonus in year 1, the special bonus from year 10, and linearize the projected returns into a monthly income figure they can relate to",
+      "Run the benefit illustration with them live in the meeting: show the welcome bonus in year 1, the special bonus from year 10, and linearize the projected returns into a monthly income figure they can relate to",
       "Tell them you don't have the numbers handy and reschedule",
       "Show them a competitor comparison chart instead"
     ],
@@ -441,10 +441,10 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
     category: 'roleplay'
   },
   {
-    question: "In a roleplay, a self-employed client says: 'I like the plan but I'm worried about cash flow — business can be unpredictable.' How do you reassure them?",
+    question: "In a roleplay, a self-employed client says: 'I like the plan but I'm worried about cash flow. Business can be unpredictable.' How do you reassure them?",
     options: [
       "Tell them to wait until their business is stable",
-      "Highlight Premium Pass (charge-free 12-month pause after 5 years of premiums paid) and Premium Holiday — explain they can pause without surrendering the policy, and that the worst case is a pause, not a loss",
+      "Highlight Premium Pass (charge-free 12-month pause after 5 years of premiums paid) and Premium Holiday, explain they can pause without surrendering the policy, and that the worst case is a pause, not a loss",
       "Offer to lower the premium to $100/month",
       "Tell them the policy can be surrendered at any time with no penalties"
     ],
@@ -453,15 +453,15 @@ export const proAchieverExamQuestions: ExamQuestion[] = [
     category: 'roleplay'
   },
   {
-    question: "In a roleplay with a young couple, they say: 'We're planning to have kids soon — should we buy Pro Achiever for ourselves or for the child?' What do you advise?",
+    question: "In a roleplay with a young couple, they say: 'We're planning to have kids soon. Should we buy Pro Achiever for ourselves or for the child?' What do you advise?",
     options: [
-      "Always buy for the child — they will benefit more",
-      "Always buy for the parents first — they need protection and accumulation before the child's plan",
+      "Always buy for the child: they will benefit more",
+      "Always buy for the parents first: they need protection and accumulation before the child's plan",
       "Advise buying for the parents first since they need coverage now; later, use the Legacy Planning feature to transfer the plan to a child, or start a new policy for the child when they arrive",
       "Tell them to wait until the child is born to decide"
     ],
     correct: 2,
-    explanation: "From training: parents' financial protection comes first — they need life coverage and wealth accumulation in case something happens to them. Once the parents' plan is in place, Pro Achiever's Legacy Planning feature allows the policy to be transferred to a spouse or child for continued coverage. A separate child policy can also be started when the child is born, using the parent's APA as education funding.",
+    explanation: "From training: parents' financial protection comes first: they need life coverage and wealth accumulation in case something happens to them. Once the parents' plan is in place, Pro Achiever's Legacy Planning feature allows the policy to be transferred to a spouse or child for continued coverage. A separate child policy can also be started when the child is born, using the parent's APA as education funding.",
     category: 'roleplay'
   },
 

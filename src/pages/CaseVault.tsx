@@ -104,7 +104,7 @@ function CaseCard({ entry }: { entry: CaseEntry }) {
         {/* Tags */}
         <div className="flex flex-wrap gap-1 pt-1">
           <Badge variant="outline" className="text-[10px] px-1.5 py-0">
-            {entry.play.split("—")[0].trim()}
+            {entry.play.split(/[—:]/)[0].trim()}
           </Badge>
           {entry.tags.slice(0, 2).map((t) => (
             <Badge key={t} variant="outline" className="text-[10px] px-1.5 py-0">
@@ -176,8 +176,8 @@ export default function CaseVaultPage() {
 
   return (
     <PageLayout
-      title="Case Vault — FINternship"
-      description={`${ALL_CASES.length} real-prospect case studies across ${Object.keys(CASE_PRODUCTS).length} AIA products — receipts, anchors, and the drawings that closed them.`}
+      title="Case Vault | FINternship"
+      description={`${ALL_CASES.length} real-prospect case studies across ${Object.keys(CASE_PRODUCTS).length} AIA products: receipts, anchors, and the drawings that closed them.`}
     >
       <BrandedPageHeader
         tone="dark"

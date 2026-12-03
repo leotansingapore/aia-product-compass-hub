@@ -36,12 +36,12 @@ export const ultimateCriticalCoverExamQuestions: ExamQuestion[] = [
     question: "A prospect is comparing UCC to Prudential PRUActive Protect II on critical illnesses covered. What is the correct factual comparison?",
     options: [
       "PRUActive Protect II covers 100 severe-stage CIs vs UCC's 73",
-      "PRUActive Protect II covers 64 CIs at severe stage vs UCC's 73 across 150 condition-stages (per Prudential's published brochure). Multi-claim on PRUActive Protect II also requires the optional Protect Plus rider — UCC's multi-claim is built in. Always verify current pricing in iPOS",
+      "PRUActive Protect II covers 64 CIs at severe stage vs UCC's 73 across 150 condition-stages (per Prudential's published brochure). Multi-claim on PRUActive Protect II also requires the optional Protect Plus rider. UCC's multi-claim is built in. Always verify current pricing in iPOS",
       "Both cover the same number of illnesses",
       "PRUActive Protect covers 60 CIs vs UCC's 73"
     ],
     correct: 1,
-    explanation: "Per the published PRUActive Protect II brochure (prudential.com.sg): 64 critical illnesses covered at severe stage. UCC covers 73 underlying CIs across 150 condition-stage entries. PRUActive Protect II's multi-claim requires the optional Protect Plus rider (up to 500%); UCC's is built in. Competitor pricing is time-bound — always verify in iPOS.",
+    explanation: "Per the published PRUActive Protect II brochure (prudential.com.sg): 64 critical illnesses covered at severe stage. UCC covers 73 underlying CIs across 150 condition-stage entries. PRUActive Protect II's multi-claim requires the optional Protect Plus rider (up to 500%); UCC's is built in. Competitor pricing is time-bound. Always verify in iPOS.",
     category: 'product-facts'
   },
 
@@ -287,7 +287,7 @@ export const ultimateCriticalCoverExamQuestions: ExamQuestion[] = [
     question: "A client already has Beyond Critical Cover (BCC). Both UCC and BCC are AIA products. How should you position UCC relative to their existing AIA coverage?",
     options: [
       "Recommend cancelling BCC since UCC is strictly superior",
-      "UCC and BCC are both AIA products and can be held together. UCC adds breadth (73 CIs across 150 condition-stage entries) and unlimited Major-stage claims; BCC retains its built-in relapse coverage and age-85 premium refund (per BCC's AIA PDF) — creating layered AIA protection",
+      "UCC and BCC are both AIA products and can be held together. UCC adds breadth (73 CIs across 150 condition-stage entries) and unlimited Major-stage claims; BCC retains its built-in relapse coverage and age-85 premium refund (per BCC's AIA PDF), creating layered AIA protection",
       "Advise the client that BCC and UCC cannot be held simultaneously",
       "Suggest replacing BCC with UCC to avoid paying two premiums"
     ],
@@ -344,7 +344,7 @@ export const ultimateCriticalCoverExamQuestions: ExamQuestion[] = [
     options: [
       "Agree and recommend BCC instead since the premium refund is objectively better",
       "UCC will also offer a premium refund in a future product update",
-      "Both UCC and BCC are AIA products with different design priorities. UCC trades the age-85 refund for lower premiums and unlimited Major-stage claims (vs BCC's 200% cap, per BCC PDF). Premium savings can be invested for potentially greater returns than the refund. Or — hold both AIA products together for layered protection.",
+      "Both UCC and BCC are AIA products with different design priorities. UCC trades the age-85 refund for lower premiums and unlimited Major-stage claims (vs BCC's 200% cap, per BCC PDF). Premium savings can be invested for potentially greater returns than the refund. Or, hold both AIA products together for layered protection.",
       "The premium refund from BCC is taxable, making it less valuable than it appears"
     ],
     correct: 2,

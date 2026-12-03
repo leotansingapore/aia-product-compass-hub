@@ -365,7 +365,7 @@ export const ultimateCriticalCoverStudyBank: StudyQuestion[] = [
       "GE matches UCC's max sum assured"
     ],
     correct: 0,
-    explanation: "Per GE's published terms for GREAT Critical Cover: Complete: sum assured range is $50K – $350K (lower than competitors), and the death benefit is only $25K — minimal legacy value. Source: greateasternlife.com.",
+    explanation: "Per GE's published terms for GREAT Critical Cover: Complete: sum assured range is $50K – $350K (lower than competitors), and the death benefit is only $25K, minimal legacy value. Source: greateasternlife.com.",
     category: 'product-facts'
   },
 
@@ -929,7 +929,7 @@ export const ultimateCriticalCoverStudyBank: StudyQuestion[] = [
       "Clients who want the highest possible first-year commission"
     ],
     correct: 0,
-    explanation: "UCC is AIA's flagship multi-claim CI plan, better suited for clients who value flexibility in coverage term and the unlimited Major-stage claims feature. UCC and BCC can also be held together — they are complementary AIA products.",
+    explanation: "UCC is AIA's flagship multi-claim CI plan, better suited for clients who value flexibility in coverage term and the unlimited Major-stage claims feature. UCC and BCC can also be held together. They are complementary AIA products.",
     category: 'sales-angles'
   },
 
@@ -1126,7 +1126,7 @@ export const ultimateCriticalCoverStudyBank: StudyQuestion[] = [
       "UCC is simply a worse product than BCC in this regard.",
       "Premium refunds are a gimmick that you should not consider.",
       "Both UCC and BCC are AIA products designed for different priorities. UCC trades the age-85 refund for lower premiums and unlimited Major-stage claims. Clients can invest the premium savings, or hold both UCC and BCC together for layered AIA protection.",
-      "You must choose between them — they cannot be held together."
+      "You must choose between them. They cannot be held together."
     ],
     correct: 2,
     explanation: "Position the difference as an internal AIA product trade-off: UCC sacrifices the age-85 refund for lower premiums and unlimited Major-stage claims. The two AIA products can also be held together for layered protection.",
@@ -1361,7 +1361,7 @@ export const ultimateCriticalCoverStudyBank: StudyQuestion[] = [
   {
     question: "A client says: 'BCC seems better because it includes relapse coverage and a premium refund.' Both UCC and BCC are AIA products. How do you differentiate UCC compliantly?",
     options: [
-      "Both are AIA products with different design priorities. Lead with UCC's canonical structure: 73 CIs across 150 condition-stage entries, unlimited Major-stage claims with 12-month restoration after the latest diagnosed CI, the optional Enhancer for 5 named relapse conditions, and the Catastrophic CI Benefit (one-time 100% top-up that does not reduce base cover). For BCC's exact figures and refund mechanics, cite BCC's own AIA product PDFs. Or — recommend holding both for layered AIA protection.",
+      "Both are AIA products with different design priorities. Lead with UCC's canonical structure: 73 CIs across 150 condition-stage entries, unlimited Major-stage claims with 12-month restoration after the latest diagnosed CI, the optional Enhancer for 5 named relapse conditions, and the Catastrophic CI Benefit (one-time 100% top-up that does not reduce base cover). For BCC's exact figures and refund mechanics, cite BCC's own AIA product PDFs. Or, recommend holding both for layered AIA protection.",
       "You are right, BCC is the better product overall.",
       "UCC and BCC are exactly the same product.",
       "BCC is being discontinued, so you should choose UCC."
@@ -1646,7 +1646,7 @@ export const ultimateCriticalCoverStudyBank: StudyQuestion[] = [
     question: "You are presenting UCC to a client who already has BCC. Both are AIA products. How do you position the difference?",
     options: [
       "Cancel your BCC and replace it with UCC.",
-      "Your AIA BCC gives you built-in relapse coverage and a 100% premium refund at age 85 (per BCC's PDF), which is great. UCC complements it by covering 73 CIs across 150 condition-stage entries with unlimited Major-stage claims. Holding both AIA products together creates layered protection — different design priorities, same insurer.",
+      "Your AIA BCC gives you built-in relapse coverage and a 100% premium refund at age 85 (per BCC's PDF), which is great. UCC complements it by covering 73 CIs across 150 condition-stage entries with unlimited Major-stage claims. Holding both AIA products together creates layered protection: different design priorities, same insurer.",
       "BCC and UCC are the same product. You do not need both.",
       "BCC is being discontinued, so you need UCC as a replacement."
     ],

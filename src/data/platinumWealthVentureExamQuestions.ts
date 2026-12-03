@@ -64,7 +64,7 @@ export const platinumWealthVentureExamQuestions: ExamQuestion[] = [
       "60% annual rate divided by 12 per month",
       "30% annual rate divided by 12 per month",
       "50% annual rate divided by 12 per month",
-      "0% — no charge after paying 2 premiums"
+      "0%: no charge after paying 2 premiums"
     ],
     correct: 1,
     explanation: "PS Section 5.4 (p.5) Premium Holiday Charge Annual Rate: 1st premium = 60%, 2nd = 30%, 3rd = 20%, 4th = 20%; the charge applies only while the policy is on Premium Holiday before the 5 years of regular premiums are paid. After 2 annual premiums paid, the applicable annual rate is 30% (charged monthly as 30%/12 of annualised regular premium).",
@@ -236,7 +236,7 @@ export const platinumWealthVentureExamQuestions: ExamQuestion[] = [
     options: [
       "Offer to waive the minimum premium requirement",
       "Suggest they wait until their income doubles before starting",
-      "Cite PS Section 6.1 (p.6) — minimum is S$18,000/year (S$1,500/month) — and reframe a flagship S$42,000/year structure as S$3,500/month to compare to their discretionary spending and to longer-term commitments",
+      "Cite PS Section 6.1 (p.6): minimum is S$18,000/year (S$1,500/month), and reframe a flagship S$42,000/year structure as S$3,500/month to compare to their discretionary spending and to longer-term commitments",
       "Recommend Pro Achiever instead since PWV is only for wealthy clients"
     ],
     correct: 2,
@@ -355,7 +355,7 @@ export const platinumWealthVentureExamQuestions: ExamQuestion[] = [
   {
     question: "A prospect objects: 'Insurance companies earn too much commission from products like this.' How do you counter per the canonical Product Summary?",
     options: [
-      "PWV has 100% allocation on regular premiums per PS Section 4.1 — full contribution goes into invested units from Day 1, and the Supplementary Charge applies separately for the first 7 policy years",
+      "PWV has 100% allocation on regular premiums per PS Section 4.1: full contribution goes into invested units from Day 1, and the Supplementary Charge applies separately for the first 7 policy years",
       "Deny that any commission is earned on PWV policies",
       "Change the subject to the product benefits without addressing the concern",
       "Agree that commissions are high and offer to reduce yours"
@@ -396,7 +396,7 @@ export const platinumWealthVentureExamQuestions: ExamQuestion[] = [
     options: [
       "Tell them the 3.6% charge is waived if they choose Elite Funds",
       "Admit that ETFs are always better value with no counter-argument",
-      "The 3.60% supplementary charge runs for the first 7 policy years (PS Section 5.2), and PWV bundles death benefit, three bonus layers, GIO, and Secondary Insured — none of which ETFs provide",
+      "The 3.60% supplementary charge runs for the first 7 policy years (PS Section 5.2), and PWV bundles death benefit, three bonus layers, GIO, and Secondary Insured, none of which ETFs provide",
       "Say ETFs are too volatile for any serious wealth accumulation"
     ],
     correct: 2,

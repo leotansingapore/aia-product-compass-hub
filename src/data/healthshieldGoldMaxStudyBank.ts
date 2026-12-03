@@ -105,7 +105,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "S$10,000"
     ],
     correct: 2,
-    explanation: "The April 2026 brochure lists three rider variants only — AIA Max VitalHealth Pro A, Pro B, and Pro B Lite — all carrying the same 5% co-insurance capped at S$6,000 per policy year. There is no separate Value variant. Cite: Brochure p.3, p.16, p.18.",
+    explanation: "The April 2026 brochure lists three rider variants only: AIA Max VitalHealth Pro A, Pro B, and Pro B Lite, all carrying the same 5% co-insurance capped at S$6,000 per policy year. There is no separate Value variant. Cite: Brochure p.3, p.16, p.18.",
     category: 'product-facts'
   },
 
@@ -161,7 +161,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "over 967"
     ],
     correct: 1,
-    explanation: "The April 2026 brochure quotes over 600 AIA Quality Healthcare Partner (AQHP) specialists. The SMA IP Providers Survey 2022 (published August 2023) cites over 500 private specialists. The full AIA panel — across all specialties, not just private specialists — totals 962 doctors as of 2026-05-14 (https://healthcare.aia.com.sg/aiaplus/oaop). Always use the current brochure figure (over 600 AQHP specialists) when quoting AQHP. Older training videos reference different historical numbers. Cite: Brochure p.5; SMA Survey 2022 https://www.8world.com/singapore/ip-providers-ranking-2161476 ; AIA panel page https://healthcare.aia.com.sg/aiaplus/oaop",
+    explanation: "The April 2026 brochure quotes over 600 AIA Quality Healthcare Partner (AQHP) specialists. The SMA IP Providers Survey 2022 (published August 2023) cites over 500 private specialists. The full AIA panel (across all specialties, not just private specialists) totals 962 doctors as of 2026-05-14 (https://healthcare.aia.com.sg/aiaplus/oaop). Always use the current brochure figure (over 600 AQHP specialists) when quoting AQHP. Older training videos reference different historical numbers. Cite: Brochure p.5; SMA Survey 2022 https://www.8world.com/singapore/ip-providers-ranking-2161476 ; AIA panel page https://healthcare.aia.com.sg/aiaplus/oaop",
     category: 'product-facts'
   },
 
@@ -217,7 +217,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Proration remains at 85%"
     ],
     correct: 1,
-    explanation: "Using an AQHP panel doctor or obtaining pre-authorization removes proration entirely — claims are settled at full eligible amounts.",
+    explanation: "Using an AQHP panel doctor or obtaining pre-authorization removes proration entirely: claims are settled at full eligible amounts.",
     category: 'product-facts'
   },
 
@@ -393,7 +393,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
   {
     question: "How is the AIA Cancer Care Pro rider premium quoted?",
     options: [
-      "Age- and gender-banded, paid 100% in cash — quote the actual premium from IPOS at the prospect's age",
+      "Age- and gender-banded, paid 100% in cash. Quote the actual premium from IPOS at the prospect's age",
       "A flat S$36 per year for all ages",
       "A flat S$72 per year for all ages",
       "Free of charge for the first 5 years"
@@ -413,7 +413,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "S$500,000"
     ],
     correct: 2,
-    explanation: "CTGTP (e.g. Kymriah, Yescarta) is a current contractual benefit on HealthShield Gold Max — up to S$250,000 per indication per lifetime. As of April 2026 it is in force, not a future enhancement. Cite: Brochure p.12.",
+    explanation: "CTGTP (e.g. Kymriah, Yescarta) is a current contractual benefit on HealthShield Gold Max, up to S$250,000 per indication per lifetime. As of April 2026 it is in force, not a future enhancement. Cite: Brochure p.12.",
     category: 'product-facts'
   },
 
@@ -483,7 +483,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "$200,000"
     ],
     correct: 3,
-    explanation: "MediShield Life has an annual claim limit of S$200,000 and is designed to cover B2/C ward stays in public hospitals (per MOH 2024 enhancements). The HSGM brochure does not publish MSHL's standalone annual limit — cite MOH for this figure, not the AIA brochure.",
+    explanation: "MediShield Life has an annual claim limit of S$200,000 and is designed to cover B2/C ward stays in public hospitals (per MOH 2024 enhancements). The HSGM brochure does not publish MSHL's standalone annual limit. Cite MOH for this figure, not the AIA brochure.",
     category: 'product-facts'
   },
 
@@ -521,7 +521,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "Premiums increase 5% per claim",
       "Only large claims trigger increases",
-      "No change in premium after a claim — premiums move with age and portfolio re-pricing, not individual claim history",
+      "No change in premium after a claim: premiums move with age and portfolio re-pricing, not individual claim history",
       "Premiums double after the third claim"
     ],
     correct: 2,
@@ -534,7 +534,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "If a HealthShield Gold Max policyholder makes a second claim within 36 months, what additional penalty applies under the April 2026 product?",
     options: [
       "Co-insurance doubles to 20%",
-      "None — the April 2026 brochure does not contain any 'second claim within 36 months' or 'additional S$2,000 deductible' mechanism. AIA's stated policy is no change in premium after a claim",
+      "None: the April 2026 brochure does not contain any 'second claim within 36 months' or 'additional S$2,000 deductible' mechanism. AIA's stated policy is no change in premium after a claim",
       "The claim is rejected",
       "Proration drops to 70%"
     ],
@@ -623,7 +623,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Capped at government-set rates"
     ],
     correct: 0,
-    explanation: "Plan A covers private hospital charges on an as-charged basis, meaning there are no sub-limits on individual items — the full bill is covered up to the annual limit.",
+    explanation: "Plan A covers private hospital charges on an as-charged basis, meaning there are no sub-limits on individual items: the full bill is covered up to the annual limit.",
     category: 'product-facts'
   },
 
@@ -697,7 +697,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "$200/month for comprehensive coverage"
     ],
     correct: 2,
-    explanation: "Public ward plans (Plan B, A-class ward, with rider) cost about $25/month, while private hospital coverage (Plan A) runs $80-$90/month — comparable to daily small expenses.",
+    explanation: "Public ward plans (Plan B, A-class ward, with rider) cost about $25/month, while private hospital coverage (Plan A) runs $80-$90/month, comparable to daily small expenses.",
     category: 'sales-angles'
   },
 
@@ -722,7 +722,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Premiums are tax-deductible",
       "They can skip coverage until older",
       "MediShield Life is sufficient for now",
-      "Lock in insurability while healthy — conditions developed later may be excluded"
+      "Lock in insurability while healthy: conditions developed later may be excluded"
     ],
     correct: 3,
     explanation: "The core message for young adults is that insurability is a time-sensitive asset. Pre-existing conditions acquired later may be permanently excluded.",
@@ -753,7 +753,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Waiting adds a 2-year exclusion period"
     ],
     correct: 2,
-    explanation: "Field advisors use the '5% more expensive every year' framing to create urgency — each year of delay means higher entry premiums.",
+    explanation: "Field advisors use the '5% more expensive every year' framing to create urgency: each year of delay means higher entry premiums.",
     category: 'sales-angles'
   },
 
@@ -762,7 +762,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "How should you position the AQHP panel as a competitive advantage?",
     options: [
       "AQHP doctors charge lower fees",
-      "Over 600 AIA Quality Healthcare Partner specialists — using one (or obtaining pre-authorisation) removes pro-ration so clients get full coverage and quality assurance",
+      "Over 600 AIA Quality Healthcare Partner specialists: using one (or obtaining pre-authorisation) removes pro-ration so clients get full coverage and quality assurance",
       "AQHP doctors guarantee faster recovery",
       "AQHP is the only option for claims"
     ],
@@ -823,7 +823,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Agent commission, claim settlement time, customer reviews, branch count"
     ],
     correct: 1,
-    explanation: "The four AIA value-stack comparison points: annual limits (Plan A up to S$2M at an AIA Partner Facility), lifetime limits (unlimited), AQHP panel (over 600 specialists), and pre/post-hospitalisation (Plan A 13 months — longest in market). Cite: Brochure p.5, p.10, p.12.",
+    explanation: "The four AIA value-stack comparison points: annual limits (Plan A up to S$2M at an AIA Partner Facility), lifetime limits (unlimited), AQHP panel (over 600 specialists), and pre/post-hospitalisation (Plan A 13 months, longest in market). Cite: Brochure p.5, p.10, p.12.",
     category: 'sales-angles'
   },
 
@@ -831,13 +831,13 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
   {
     question: "How should pre-authorization be positioned as a benefit during sales conversations?",
     options: [
-      "Cashless hospitalization — AIA pays the hospital directly so clients avoid large upfront bills",
+      "Cashless hospitalization: AIA pays the hospital directly so clients avoid large upfront bills",
       "It guarantees approval of all claims",
       "It reduces the deductible by half",
       "It eliminates co-insurance entirely"
     ],
     correct: 0,
-    explanation: "Pre-authorization means cashless admission — AIA settles directly with the hospital, removing the stress of paying large bills upfront and waiting for reimbursement.",
+    explanation: "Pre-authorization means cashless admission: AIA settles directly with the hospital, removing the stress of paying large bills upfront and waiting for reimbursement.",
     category: 'sales-angles'
   },
 
@@ -848,10 +848,10 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "The rider adds dental coverage",
       "The rider provides outpatient GP visits",
       "The rider includes maternity benefits",
-      "AIA Max VitalHealth Pro reduces co-insurance to 5% with an S$6,000 cap per policy year — families know their maximum exposure"
+      "AIA Max VitalHealth Pro reduces co-insurance to 5% with an S$6,000 cap per policy year: families know their maximum exposure"
     ],
     correct: 3,
-    explanation: "For families, the rider's predictability is key — 5% co-insurance capped at S$6,000 per policy year (subject to AIA preferred provider, pre-authorisation, or A&E referral) means they always know their maximum out-of-pocket. Cite: Brochure p.3, p.16.",
+    explanation: "For families, the rider's predictability is key: 5% co-insurance capped at S$6,000 per policy year (subject to AIA preferred provider, pre-authorisation, or A&E referral) means they always know their maximum out-of-pocket. Cite: Brochure p.3, p.16.",
     category: 'sales-angles'
   },
 
@@ -861,7 +861,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "MediShield Life premiums will increase faster than ISP premiums",
       "MediShield Life is being phased out by the government",
-      "MediShield Life caps at B2/C wards — one serious illness in a private hospital could cost tens of thousands out of pocket",
+      "MediShield Life caps at B2/C wards. One serious illness in a private hospital could cost tens of thousands out of pocket",
       "MediShield Life does not cover outpatient treatments"
     ],
     correct: 2,
@@ -874,7 +874,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "When pitching to a self-employed prospect, what financial angle works best?",
     options: [
       "Corporate plans are unavailable to them",
-      "No employer coverage means they bear 100% of medical costs — an ISP is their safety net against catastrophic bills",
+      "No employer coverage means they bear 100% of medical costs. An ISP is their safety net against catastrophic bills",
       "Self-employed people get special premium discounts",
       "They can claim premiums as business expenses"
     ],
@@ -904,10 +904,10 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "It is mandatory for all plans",
       "It replaces the need for critical illness coverage",
       "It is only needed for people with family cancer history",
-      "It boosts cancer drug treatment coverage to up to 16x MSHL per month (vs 5x MSHL on the base plan). Quote the actual age- and gender-banded premium from IPOS — premium is paid 100% in cash"
+      "It boosts cancer drug treatment coverage to up to 16x MSHL per month (vs 5x MSHL on the base plan). Quote the actual age- and gender-banded premium from IPOS. Premium is paid 100% in cash"
     ],
     correct: 3,
-    explanation: "The structural value lever is the move from 5x to 16x MSHL/month for cancer drug treatments. Premium is age/gender-banded and paid in cash — there is no flat 'S$36/year' price in the canonical sources. Cite: Brochure p.4, p.11, p.17; Product Summary p.842+.",
+    explanation: "The structural value lever is the move from 5x to 16x MSHL/month for cancer drug treatments. Premium is age/gender-banded and paid in cash. There is no flat 'S$36/year' price in the canonical sources. Cite: Brochure p.4, p.11, p.17; Product Summary p.842+.",
     category: 'sales-angles'
   },
 
@@ -917,7 +917,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "Explain the full regulatory framework behind CTGTP",
       "Skip it as most prospects won't need it",
-      "Position it as future-proofing — gene therapies are the frontier of medicine and can cost $500K+ per treatment",
+      "Position it as future-proofing: gene therapies are the frontier of medicine and can cost $500K+ per treatment",
       "Mention it only if the prospect asks about it"
     ],
     correct: 2,
@@ -977,7 +977,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Switch to a lower plan every 5 years"
     ],
     correct: 2,
-    explanation: "The dividend portfolio strategy turns premiums from a sunk cost into an investment outcome — at 6% yield, a modest portfolio can fully cover escalating premiums.",
+    explanation: "The dividend portfolio strategy turns premiums from a sunk cost into an investment outcome: at 6% yield, a modest portfolio can fully cover escalating premiums.",
     category: 'sales-angles'
   },
 
@@ -1016,7 +1016,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "It only matters for very wealthy clients",
       "Capped limits are sufficient for most people",
       "Focus on annual limits instead",
-      "With rising medical costs, one chronic condition over 20+ years can run into millions — unlimited means true lifetime protection"
+      "With rising medical costs, one chronic condition over 20+ years can run into millions. Unlimited means true lifetime protection"
     ],
     correct: 3,
     explanation: "Chronic conditions like cancer or kidney disease can accumulate millions in treatment costs over decades. An unlimited lifetime limit ensures the policy never runs dry. The other flagship private-hospital IPs are unlimited too (MOH comparison, Jun 2026), so do not claim a competitor caps it.",
@@ -1029,11 +1029,11 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "AIA is a bigger company so costs more",
       "The competitor is cutting corners on coverage",
-      "You're comparing the annual and lifetime limits, AQHP panel, and pre/post coverage — AIA's coverage justifies the premium difference",
+      "You're comparing the annual and lifetime limits, AQHP panel, and pre/post coverage. AIA's coverage justifies the premium difference",
       "AIA premiums are actually the lowest in the market"
     ],
     correct: 2,
-    explanation: "Redirect from price to value — up to $2M a year at an AIA Partner Facility, unlimited lifetime, 600+ AQHP specialists (Brochure p.5), and 13-month pre/post coverage justify any premium difference.",
+    explanation: "Redirect from price to value: up to $2M a year at an AIA Partner Facility, unlimited lifetime, 600+ AQHP specialists (Brochure p.5), and 13-month pre/post coverage justify any premium difference.",
     category: 'sales-angles'
   },
 
@@ -1055,7 +1055,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
   {
     question: "What closing technique works best after a comprehensive plan comparison?",
     options: [
-      "Ask which plan feels right given their budget and peace of mind, then recommend the one that matches — don't oversell",
+      "Ask which plan feels right given their budget and peace of mind, then recommend the one that matches. Don't oversell",
       "Always recommend Plan A regardless of budget",
       "Let them go home and decide on their own",
       "Push the cheapest plan to close quickly"
@@ -1071,12 +1071,12 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
 
   // Q76 — correct: 3
   {
-    question: "A prospect says: 'It's too expensive — I can't afford $90/month.' What is the best response?",
+    question: "A prospect says: 'It's too expensive. I can't afford $90/month.' What is the best response?",
     options: [
       "Offer to pay the first month for them",
       "Agree that it is expensive and move on",
       "Tell them to wait until they earn more",
-      "Break it down: $90/month is $3/day — less than breakfast. Then show Plan B at $25/month as an alternative that still upgrades from MediShield Life"
+      "Break it down: $90/month is $3/day, less than breakfast. Then show Plan B at $25/month as an alternative that still upgrades from MediShield Life"
     ],
     correct: 3,
     explanation: "Reframe to daily cost ($3/day), then offer Plan B as a stepping stone. This validates their concern while keeping them in the conversation.",
@@ -1093,13 +1093,13 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Show them competitor plans instead"
     ],
     correct: 1,
-    explanation: "Quantify the gap — MediShield Life's B2/C coverage leaves massive exposure in private hospitals. Real surgery cost examples make the gap tangible.",
+    explanation: "Quantify the gap: MediShield Life's B2/C coverage leaves massive exposure in private hospitals. Real surgery cost examples make the gap tangible.",
     category: 'objection-handling'
   },
 
   // Q78 — correct: 0
   {
-    question: "A prospect says: 'Premiums keep increasing every year — what's the point?' What is the best approach?",
+    question: "A prospect says: 'Premiums keep increasing every year. What's the point?' What is the best approach?",
     options: [
       "Acknowledge the increase, explain it tracks medical inflation, then present the dividend portfolio strategy at 6% yield to make premiums self-funding over time",
       "Promise that premiums won't increase",
@@ -1113,7 +1113,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
 
   // Q79 — correct: 2
   {
-    question: "A prospect says: 'I don't need a private ward — public hospital is fine.' How do you handle this?",
+    question: "A prospect says: 'I don't need a private ward. Public hospital is fine.' How do you handle this?",
     options: [
       "Insist that private wards are always better",
       "Tell them public hospitals are unreliable",
@@ -1121,7 +1121,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Show them Plan A pricing anyway"
     ],
     correct: 2,
-    explanation: "Validate their trust in public healthcare, then reframe — upgrading within public hospitals (B1/A wards) gives privacy and shorter waits without private hospital costs.",
+    explanation: "Validate their trust in public healthcare, then reframe: upgrading within public hospitals (B1/A wards) gives privacy and shorter waits without private hospital costs.",
     category: 'objection-handling'
   },
 
@@ -1135,13 +1135,13 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Explain the 5-year moratorium: after 5 years without symptoms or treatment, pre-existing conditions can be covered. Also, MediShield Life already covers pre-existing conditions as a base"
     ],
     correct: 3,
-    explanation: "The moratorium mechanism gives hope — pre-existing conditions aren't permanent exclusions. Plus, MediShield Life's base covers them from day one.",
+    explanation: "The moratorium mechanism gives hope: pre-existing conditions aren't permanent exclusions. Plus, MediShield Life's base covers them from day one.",
     category: 'objection-handling'
   },
 
   // Q81 — correct: 1
   {
-    question: "A prospect says: 'I'll decide later — no rush.' How should you create urgency?",
+    question: "A prospect says: 'I'll decide later, no rush.' How should you create urgency?",
     options: [
       "Tell them the promotion ends tomorrow",
       "Explain that every year of delay costs approximately 5% more in premiums, and their current good health is their most valuable asset for underwriting",
@@ -1155,7 +1155,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
 
   // Q82 — correct: 0
   {
-    question: "A prospect says: 'I can self-insure — I have enough savings.' What is the best counter?",
+    question: "A prospect says: 'I can self-insure. I have enough savings.' What is the best counter?",
     options: [
       "Ask if they've factored in $171K-$412K in lifetime hospital costs, plus the risk of a single catastrophic event wiping out years of savings that could otherwise grow through investments",
       "Agree that self-insurance is a valid strategy",
@@ -1163,7 +1163,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Show them the cheapest plan available"
     ],
     correct: 0,
-    explanation: "Quantify the lifetime cost ($171K-$412K) and frame the opportunity cost — money spent on medical bills can't compound in investments. Insurance preserves wealth.",
+    explanation: "Quantify the lifetime cost ($171K-$412K) and frame the opportunity cost: money spent on medical bills can't compound in investments. Insurance preserves wealth.",
     category: 'objection-handling'
   },
 
@@ -1173,7 +1173,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "Tell them corporate coverage is always insufficient",
       "Agree and close the meeting",
-      "Ask what happens when they change jobs, get retrenched, or retire — corporate coverage ends immediately, and buying at an older age means higher premiums and possible exclusions",
+      "Ask what happens when they change jobs, get retrenched, or retire: corporate coverage ends immediately, and buying at an older age means higher premiums and possible exclusions",
       "Suggest they wait until they leave the company"
     ],
     correct: 2,
@@ -1183,7 +1183,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
 
   // Q84 — correct: 3
   {
-    question: "A prospect says: 'I don't trust insurance companies — they always reject claims.' How should you address this?",
+    question: "A prospect says: 'I don't trust insurance companies. They always reject claims.' How should you address this?",
     options: [
       "Promise that AIA never rejects claims",
       "Criticize other insurance companies",
@@ -1197,7 +1197,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
 
   // Q85 — correct: 1
   {
-    question: "A prospect says: 'The co-insurance and deductible are confusing — I don't understand what I'll pay.' How do you simplify?",
+    question: "A prospect says: 'The co-insurance and deductible are confusing. I don't understand what I'll pay.' How do you simplify?",
     options: [
       "Tell them to ignore the details and trust the coverage",
       "Use a real example: '$30,000 bill → minus $3,500 deductible → $26,500 covered at 95% with VitalHealth → you pay $3,500 + $1,325 = $4,825 total'",
@@ -1211,15 +1211,15 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
 
   // Q86 — correct: 0
   {
-    question: "A prospect says: 'I'm young and healthy — I don't need this yet.' What is the strongest counter?",
+    question: "A prospect says: 'I'm young and healthy. I don't need this yet.' What is the strongest counter?",
     options: [
-      "That's exactly when you should get it — premiums are lowest now, and any condition you develop later becomes a pre-existing condition that may be excluded or loaded",
+      "That's exactly when you should get it: premiums are lowest now, and any condition you develop later becomes a pre-existing condition that may be excluded or loaded",
       "You're right, wait until you're older",
       "Young people get injured too",
       "Show them cancer statistics for young adults"
     ],
     correct: 0,
-    explanation: "Youth + health = lowest premiums and no exclusions. Frame current health as a depreciating asset — once conditions develop, the window for full coverage narrows.",
+    explanation: "Youth + health = lowest premiums and no exclusions. Frame current health as a depreciating asset: once conditions develop, the window for full coverage narrows.",
     category: 'objection-handling'
   },
 
@@ -1229,7 +1229,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "Discourage comparison and push for immediate close",
       "Say competitors are unreliable",
-      "Encourage the comparison and provide a side-by-side: AIA's annual limit (up to S$2M at an AIA Partner Facility), unlimited lifetime, over 600 AQHP specialists, and 13-month pre/post vs their specific limits — let the numbers speak",
+      "Encourage the comparison and provide a side-by-side: AIA's annual limit (up to S$2M at an AIA Partner Facility), unlimited lifetime, over 600 AQHP specialists, and 13-month pre/post vs their specific limits. Let the numbers speak",
       "Offer a deeper discount to prevent comparison"
     ],
     correct: 2,
@@ -1247,7 +1247,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Reframe: insurance protects your wealth, not just your health. The premiums buy freedom from a single $100K+ bill that could derail retirement plans"
     ],
     correct: 3,
-    explanation: "Shift from 'will I claim?' to 'what would one major claim cost without coverage?' — framing premiums as wealth protection, not a bet on getting sick.",
+    explanation: "Shift from 'will I claim?' to 'what would one major claim cost without coverage?', framing premiums as wealth protection, not a bet on getting sick.",
     category: 'objection-handling'
   },
 
@@ -1256,7 +1256,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "A prospect says: 'My parents never had insurance and they were fine.' How do you respond?",
     options: [
       "Tell them their parents were irresponsible",
-      "Explain that medical costs have changed dramatically — a heart bypass today costs $50K-$80K vs $10K a generation ago, and survival rates mean longer treatment periods",
+      "Explain that medical costs have changed dramatically: a heart bypass today costs $50K-$80K vs $10K a generation ago, and survival rates mean longer treatment periods",
       "Agree that older generations managed without insurance",
       "Show them a premium comparison chart"
     ],
@@ -1267,9 +1267,9 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
 
   // Q90 — correct: 0
   {
-    question: "A prospect says: 'I'll just go to JB (Johor Bahru) for medical treatment — it's much cheaper.' How should you respond?",
+    question: "A prospect says: 'I'll just go to JB (Johor Bahru) for medical treatment. It's much cheaper.' How should you respond?",
     options: [
-      "Acknowledge that some treatments are cheaper overseas, but explain that emergencies don't wait — a heart attack or stroke requires immediate local treatment, and ISP ensures you're covered without hesitation",
+      "Acknowledge that some treatments are cheaper overseas, but explain that emergencies don't wait: a heart attack or stroke requires immediate local treatment, and ISP ensures you're covered without hesitation",
       "Tell them overseas treatment is never covered",
       "Agree that JB is a better option",
       "Say AIA only covers Singapore hospitals"
@@ -1286,7 +1286,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Downgrade to MediShield Life only",
       "Cancel the rider first, then the base plan",
       "Switch to a completely different insurer",
-      "Run an actual IPOS quote at the prospect's age/gender, maximise MediSave AWL on the base plan, and only consider stepping down from Pro A to Pro B / Pro B Lite if the cash gap remains material — the S$6,000 co-insurance cap is the same across all tiers"
+      "Run an actual IPOS quote at the prospect's age/gender, maximise MediSave AWL on the base plan, and only consider stepping down from Pro A to Pro B / Pro B Lite if the cash gap remains material: the S$6,000 co-insurance cap is the same across all tiers"
     ],
     correct: 3,
     explanation: "The April 2026 product has no Value variant. The cost-saving sequence is: real IPOS quote, MediSave AWL on base, then evaluate stepping the base plan and rider tier together. The S$6,000 cap is identical across Pro A / Pro B / Pro B Lite. Cite: Brochure p.16-19.",
@@ -1299,11 +1299,11 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "Tell them co-insurance is unavoidable for all insurers",
       "Recommend they skip insurance entirely",
-      "Explain that AIA Max VitalHealth Pro reduces it to 5% with an S$6,000 per policy year cap — so on a $100K bill, the co-payment is $4,825 (5% of the $96,500 after the deductible) instead of $9,650, and it never goes above $6,000 a policy year",
+      "Explain that AIA Max VitalHealth Pro reduces it to 5% with an S$6,000 per policy year cap, so on a $100K bill, the co-payment is $4,825 (5% of the $96,500 after the deductible) instead of $9,650, and it never goes above $6,000 a policy year",
       "Say the co-insurance rarely applies in practice"
     ],
     correct: 2,
-    explanation: "AIA Max VitalHealth Pro transforms the co-insurance concern — from a potentially large 10% share to a predictable 5% capped at S$6,000 per policy year (subject to AIA preferred provider, pre-authorisation, or A&E referral). Cite: Brochure p.3, p.16.",
+    explanation: "AIA Max VitalHealth Pro transforms the co-insurance concern: from a potentially large 10% share to a predictable 5% capped at S$6,000 per policy year (subject to AIA preferred provider, pre-authorisation, or A&E referral). Cite: Brochure p.3, p.16.",
     category: 'objection-handling'
   },
 
@@ -1342,7 +1342,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Deny that this ever happens",
       "Blame the friend for choosing wrong",
       "Say proration is standard across all insurers",
-      "Explain the 85% was likely proration for not using an AQHP doctor or getting pre-authorization — with either, claims are paid at 100% of eligible amounts"
+      "Explain the 85% was likely proration for not using an AQHP doctor or getting pre-authorization. With either, claims are paid at 100% of eligible amounts"
     ],
     correct: 3,
     explanation: "This is almost certainly a proration issue. Educating about AQHP and pre-authorization turns a complaint into a selling point for AIA's structured panel system.",
@@ -1355,7 +1355,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "MediSave can cover any hospital bill",
       "MediSave has no withdrawal limits",
-      "MediSave has withdrawal limits ($450-$900/day depending on ward) that cover only a fraction of actual hospital bills — a 5-day private hospital stay can cost $30K+ while MediSave covers perhaps $4,500",
+      "MediSave has withdrawal limits ($450-$900/day depending on ward) that cover only a fraction of actual hospital bills: a 5-day private hospital stay can cost $30K+ while MediSave covers perhaps $4,500",
       "MediSave is only for retirement"
     ],
     correct: 2,
@@ -1368,46 +1368,46 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "A prospect says: 'Insurance agents just want commission.' How should you handle this professionally?",
     options: [
       "Deny that you earn commission",
-      "Acknowledge it directly: 'Yes, I earn from this — but my income depends on renewals, which only happen if you're satisfied. My incentive is to find you the right plan, not the most expensive one'",
+      "Acknowledge it directly: 'Yes, I earn from this, but my income depends on renewals, which only happen if you're satisfied. My incentive is to find you the right plan, not the most expensive one'",
       "Change the subject immediately",
       "Offer to reduce your commission"
     ],
     correct: 1,
-    explanation: "Transparency builds trust. Explaining that long-term income depends on client satisfaction aligns your interests with theirs — the right plan, not the priciest plan.",
+    explanation: "Transparency builds trust. Explaining that long-term income depends on client satisfaction aligns your interests with theirs: the right plan, not the priciest plan.",
     category: 'objection-handling'
   },
 
   // Q98 — correct: 0
   {
-    question: "A prospect says: 'I want to wait until the next premium review — maybe rates will go down.' How do you respond?",
+    question: "A prospect says: 'I want to wait until the next premium review. Maybe rates will go down.' How do you respond?",
     options: [
-      "Medical inflation means premiums trend upward, not down. Waiting a year means entering at an older age band with higher rates — you cannot go back to today's premium once you're a year older",
+      "Medical inflation means premiums trend upward, not down. Waiting a year means entering at an older age band with higher rates. You cannot go back to today's premium once you're a year older",
       "Premiums might actually decrease next year",
       "AIA guarantees premium stability",
       "Switching insurers resets your premiums"
     ],
     correct: 0,
-    explanation: "Premiums are age-banded and linked to medical inflation — they only go up. Each birthday moves the prospect to a higher band permanently. Waiting has no upside.",
+    explanation: "Premiums are age-banded and linked to medical inflation: they only go up. Each birthday moves the prospect to a higher band permanently. Waiting has no upside.",
     category: 'objection-handling'
   },
 
   // Q99 — correct: 3
   {
-    question: "A prospect says: 'My spouse handles all financial matters — I need to check with them.' How should you proceed?",
+    question: "A prospect says: 'My spouse handles all financial matters. I need to check with them.' How should you proceed?",
     options: [
       "Insist they can decide on their own",
       "Give them brochures and hope they return",
       "Call the spouse immediately",
-      "Offer to arrange a joint meeting with both — explain that health planning decisions benefit from both partners understanding the coverage and costs together"
+      "Offer to arrange a joint meeting with both. Explain that health planning decisions benefit from both partners understanding the coverage and costs together"
     ],
     correct: 3,
-    explanation: "Respect the dynamic while staying proactive. A joint meeting is better than sending brochures — you control the narrative and can address both partners' concerns.",
+    explanation: "Respect the dynamic while staying proactive. A joint meeting is better than sending brochures: you control the narrative and can address both partners' concerns.",
     category: 'objection-handling'
   },
 
   // Q100 — correct: 2
   {
-    question: "A prospect says: 'The $3,500 deductible is too high — I'm paying premium AND a deductible?' How do you handle this?",
+    question: "A prospect says: 'The $3,500 deductible is too high. I'm paying premium AND a deductible?' How do you handle this?",
     options: [
       "Tell them to choose a plan without a deductible",
       "Explain that deductibles are optional",
@@ -1471,7 +1471,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "AIA premiums are always higher",
       "They will lose all accumulated benefits",
-      "The 40-day restriction period when switching means they have a coverage gap — any condition developing during this window may not be covered by the new insurer",
+      "The 40-day restriction period when switching means they have a coverage gap: any condition developing during this window may not be covered by the new insurer",
       "Switching is never recommended"
     ],
     correct: 2,
@@ -1484,12 +1484,12 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "Scenario: A self-employed hawker earning $3,000/month says insurance is for rich people. How do you respond?",
     options: [
       "Tell them they can't afford NOT to have insurance",
-      "Show that Plan B Lite costs about $25/month and is payable partly with MediSave — less than one day's earnings, but protects against a single hospitalization that could shut down their business",
+      "Show that Plan B Lite costs about $25/month and is payable partly with MediSave, less than one day's earnings, but protects against a single hospitalization that could shut down their business",
       "Recommend Plan A for comprehensive coverage",
       "Agree that it might not be for everyone"
     ],
     correct: 1,
-    explanation: "Match the plan to their budget (Plan B Lite at $25/month), use MediSave to reduce cash outlay, and connect to their specific risk — business closure during hospitalization.",
+    explanation: "Match the plan to their budget (Plan B Lite at $25/month), use MediSave to reduce cash outlay, and connect to their specific risk: business closure during hospitalization.",
     category: 'roleplay'
   },
 
@@ -1497,7 +1497,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
   {
     question: "Scenario: A 35-year-old woman planning to start a family asks about maternity coverage. What should you clarify?",
     options: [
-      "HealthShield Gold Max covers pregnancy complications (not normal delivery) with a 10-month waiting period — advise her to start the policy before conception for the waiting period to pass",
+      "HealthShield Gold Max covers pregnancy complications (not normal delivery) with a 10-month waiting period. Advise her to start the policy before conception for the waiting period to pass",
       "Full maternity coverage is included from day one",
       "Maternity is never covered by any ISP",
       "She needs a separate maternity rider"
@@ -1527,7 +1527,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "Pro A has a higher co-insurance cap than Pro B",
       "Pro A excludes cancer coverage",
-      "Both Pro A and Pro B carry the same 5% co-insurance and the same S$6,000 per policy year cap — they differ on the underlying base plan (Plan A = private hospital, Plan B = up to A-class public ward), not on the co-insurance cap",
+      "Both Pro A and Pro B carry the same 5% co-insurance and the same S$6,000 per policy year cap. They differ on the underlying base plan (Plan A = private hospital, Plan B = up to A-class public ward), not on the co-insurance cap",
       "Pro A has a longer waiting period than Pro B"
     ],
     correct: 2,
@@ -1540,12 +1540,12 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "Scenario: During a meeting, a prospect pulls out a competitor brochure showing lower premiums. What do you do?",
     options: [
       "Dismiss the competitor brochure",
-      "Welcome the comparison, then walk through the four key differentiators: annual limit, lifetime limit, AQHP panel size, and pre/post coverage — showing that lower premiums come with lower coverage",
+      "Welcome the comparison, then walk through the four key differentiators: annual limit, lifetime limit, AQHP panel size, and pre/post coverage, showing that lower premiums come with lower coverage",
       "Match the competitor's price",
       "End the meeting and follow up later"
     ],
     correct: 1,
-    explanation: "Never dismiss a comparison — embrace it. Walk through the numbers side by side. Lower premiums almost always mean lower limits, fewer panel doctors, or shorter coverage periods.",
+    explanation: "Never dismiss a comparison. Embrace it. Walk through the numbers side by side. Lower premiums almost always mean lower limits, fewer panel doctors, or shorter coverage periods.",
     category: 'roleplay'
   },
 
@@ -1570,10 +1570,10 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Tell them ETFs are risky investments",
       "Agree that ETFs are a better use of money",
       "Show them guaranteed insurance returns",
-      "Explain that insurance and investments serve different purposes — one hospitalization event could force them to liquidate ETF holdings at a loss. Insurance protects the portfolio, not replaces it"
+      "Explain that insurance and investments serve different purposes: one hospitalization event could force them to liquidate ETF holdings at a loss. Insurance protects the portfolio, not replaces it"
     ],
     correct: 3,
-    explanation: "Don't compete with investments — complement them. The risk of forced liquidation during a downturn to pay medical bills is the key argument for having both.",
+    explanation: "Don't compete with investments. Complement them. The risk of forced liquidation during a downturn to pay medical bills is the key argument for having both.",
     category: 'roleplay'
   },
 
@@ -1583,7 +1583,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "Side with the prospect against the spouse",
       "Recommend the cheapest option to avoid conflict",
-      "Quote the actual IPOS premium at the prospect's age/gender, show MediSave AWL offset on the base plan (rider stays cash), then break the residual cash outlay into a daily cost — and offer the two-option close: 'private or public?' with the rider assumed in",
+      "Quote the actual IPOS premium at the prospect's age/gender, show MediSave AWL offset on the base plan (rider stays cash), then break the residual cash outlay into a daily cost, and offer the two-option close: 'private or public?' with the rider assumed in",
       "Tell the spouse they're wrong"
     ],
     correct: 2,
@@ -1609,7 +1609,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
   {
     question: "Scenario: A prospect asks if they can use pre-authorisation with their preferred private surgeon who is not on the AQHP panel. What do you tell them?",
     options: [
-      "Yes — pre-authorisation is available with any private specialist (not only AQHP panel doctors). With pre-authorisation, pro-ration is removed and the S$6,000 co-insurance cap is unlocked",
+      "Yes, pre-authorisation is available with any private specialist (not only AQHP panel doctors). With pre-authorisation, pro-ration is removed and the S$6,000 co-insurance cap is unlocked",
       "No, pre-authorisation is only for AQHP doctors",
       "They must switch to an AQHP doctor",
       "Pre-authorisation is not available for surgery"
@@ -1626,7 +1626,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "Asthma is permanently excluded from all ISPs",
       "Wait until the child outgrows asthma",
       "Apply to a different insurer that doesn't ask about asthma",
-      "Apply now — asthma may be excluded initially, but the 5-year moratorium means it can be covered by age 10 if well-controlled. Delaying means the child enters at a higher age band"
+      "Apply now: asthma may be excluded initially, but the 5-year moratorium means it can be covered by age 10 if well-controlled. Delaying means the child enters at a higher age band"
     ],
     correct: 3,
     explanation: "Apply now for two reasons: the moratorium clock starts ticking (covered by age 10), and entering at age 5 locks in the lowest premiums. Waiting has no advantage.",
@@ -1639,11 +1639,11 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "Agree they don't need additional coverage",
       "Tell them they're wasting their money",
-      "Reframe: 'You can afford it now — but a $200K cancer treatment depletes savings you'd rather keep invested. Plan A at $90/month protects your portfolio and lifestyle, not just your health'",
+      "Reframe: 'You can afford it now, but a $200K cancer treatment depletes savings you'd rather keep invested. Plan A at $90/month protects your portfolio and lifestyle, not just your health'",
       "Recommend the Standard plan only"
     ],
     correct: 2,
-    explanation: "For high-income prospects, the argument isn't affordability — it's wealth preservation. Insurance protects their investment portfolio from being raided by medical bills.",
+    explanation: "For high-income prospects, the argument isn't affordability, it's wealth preservation. Insurance protects their investment portfolio from being raided by medical bills.",
     category: 'roleplay'
   },
 
@@ -1652,7 +1652,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "Scenario: A prospect asks what happens if they need organ transplant surgery. What coverage details should you share?",
     options: [
       "Organ transplants are excluded from all ISPs",
-      "HealthShield Gold Max covers the major organ transplant as charged, a living donor transplant up to $60,000 per transplant on Plan A, and post-transplant immunosuppressants as charged — explain both the surgery and ongoing medication coverage",
+      "HealthShield Gold Max covers the major organ transplant as charged, a living donor transplant up to $60,000 per transplant on Plan A, and post-transplant immunosuppressants as charged. Explain both the surgery and ongoing medication coverage",
       "Only kidney transplants are covered",
       "Coverage is limited to $10,000 per transplant"
     ],
@@ -1665,13 +1665,13 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
   {
     question: "Scenario: A prospect with two policies (life insurance and health insurance from different insurers) asks if they should consolidate with AIA. What should you consider?",
     options: [
-      "Focus on the health insurance switch — highlight AIA's superior limits and AQHP, but warn about the 40-day restriction period. Recommend maintaining the existing life policy unless there's a compelling reason to switch",
+      "Focus on the health insurance switch: highlight AIA's superior limits and AQHP, but warn about the 40-day restriction period. Recommend maintaining the existing life policy unless there's a compelling reason to switch",
       "Always recommend consolidating everything with AIA",
       "Tell them to keep all existing policies unchanged",
       "Life and health insurance are the same thing"
     ],
     correct: 0,
-    explanation: "Be strategic — health insurance may benefit from AIA's advantages, but life insurance switches carry different risks. The 40-day restriction period must be flagged transparently.",
+    explanation: "Be strategic: health insurance may benefit from AIA's advantages, but life insurance switches carry different risks. The 40-day restriction period must be flagged transparently.",
     category: 'roleplay'
   },
 
@@ -1682,7 +1682,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "One policy for both of them",
       "Only the higher earner needs coverage",
       "Wait until they have children",
-      "Individual policies for each — recommend Plan B with VitalHealth as a balanced starting point ($25/month each), with the option to upgrade to Plan A later. Emphasize locking in insurability before any pregnancies or conditions"
+      "Individual policies for each: recommend Plan B with VitalHealth as a balanced starting point ($25/month each), with the option to upgrade to Plan A later. Emphasize locking in insurability before any pregnancies or conditions"
     ],
     correct: 3,
     explanation: "Individual policies (not joint), balanced plan recommendation (Plan B), and the insurability lock-in angle for a couple likely to start a family soon.",
@@ -1695,7 +1695,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "They get a 50% premium discount",
       "Whole life and health insurance can't be with the same insurer",
-      "Having both with AIA simplifies claims coordination — one insurer handles everything. Additionally, their existing relationship may smooth underwriting, and they can manage all policies through one AIA app",
+      "Having both with AIA simplifies claims coordination: one insurer handles everything. Additionally, their existing relationship may smooth underwriting, and they can manage all policies through one AIA app",
       "There is no benefit to consolidating"
     ],
     correct: 2,
@@ -1769,11 +1769,11 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     options: [
       "'With rider or without rider?'",
       "'Plan A, B, or B Lite?'",
-      "'Would you prefer private or public?' — with rider assumed in",
+      "'Would you prefer private or public?', with rider assumed in",
       "'Buy today, yes or no?'"
     ],
     correct: 2,
-    explanation: "The trained two-option close is 'private or public?' — the rider is assumed into both options so the prospect chooses ward strategy, not whether to take the rider. Cite: Day-5 curriculum.",
+    explanation: "The trained two-option close is 'private or public?': the rider is assumed into both options so the prospect chooses ward strategy, not whether to take the rider. Cite: Day-5 curriculum.",
     category: 'closing'
   },
 
@@ -1787,7 +1787,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "over 967"
     ],
     correct: 2,
-    explanation: "The April 2026 brochure cites over 600 AIA Quality Healthcare Partner (AQHP) specialists. Older training material may quote different historical numbers — always use the current brochure figure. Cite: Brochure p.5.",
+    explanation: "The April 2026 brochure cites over 600 AIA Quality Healthcare Partner (AQHP) specialists. Older training material may quote different historical numbers. Always use the current brochure figure. Cite: Brochure p.5.",
     category: 'product-facts'
   },
 
@@ -1810,7 +1810,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "What is AIA's stated policy on premium increases after a claim?",
     options: [
       "Premiums increase 5% per claim",
-      "No change in premium after a claim — premiums move with age and portfolio re-pricing, not individual claim history",
+      "No change in premium after a claim: premiums move with age and portfolio re-pricing, not individual claim history",
       "Only large claims trigger increases",
       "Premiums double after the third claim"
     ],
@@ -1824,12 +1824,12 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
     question: "The MAS switching disclosure must be:",
     options: [
       "Paraphrased to fit the prospect's language",
-      "Read or recited verbatim — word-for-word as printed on Brochure p.22",
+      "Read or recited verbatim, word-for-word as printed on Brochure p.22",
       "Skipped if the prospect has no existing IP",
       "Written but not spoken"
     ],
     correct: 1,
-    explanation: "The MAS switching disclosure is one of the four mandatory disclosures and must be delivered verbatim — word-for-word — as printed on Brochure p.22. It cannot be paraphrased, condensed, or skipped. Cite: Brochure p.22, Day-5 curriculum.",
+    explanation: "The MAS switching disclosure is one of the four mandatory disclosures and must be delivered verbatim, word-for-word, as printed on Brochure p.22. It cannot be paraphrased, condensed, or skipped. Cite: Brochure p.22, Day-5 curriculum.",
     category: 'compliance'
   },
 
@@ -1843,7 +1843,7 @@ export const healthshieldGoldMaxStudyBank: StudyQuestion[] = [
       "100%"
     ],
     correct: 3,
-    explanation: "HSG Max A applies a 100% pro-ration factor across all ward types — pro-ration is removed entirely on Plan A. Plan B and Plan B Lite carry tier-specific pro-ration factors by ward and treatment type. Cite: Brochure p.12.",
+    explanation: "HSG Max A applies a 100% pro-ration factor across all ward types: pro-ration is removed entirely on Plan A. Plan B and Plan B Lite carry tier-specific pro-ration factors by ward and treatment type. Cite: Brochure p.12.",
     category: 'product-facts'
   }
 ];

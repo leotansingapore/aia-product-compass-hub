@@ -424,10 +424,10 @@ export const proAchieverStudyBank: StudyQuestion[] = [
       "A standalone Critical Illness lump-sum rider",
       "Only the ATR rider is available",
       "No CI-related rider is available",
-      "Critical Protector Waiver of Premium (II) and Early Critical Protector Waiver of Premium (II) — these waive future premiums on diagnosis; they do not pay a CI lump sum"
+      "Critical Protector Waiver of Premium (II) and Early Critical Protector Waiver of Premium (II): these waive future premiums on diagnosis; they do not pay a CI lump sum"
     ],
     correct: 3,
-    explanation: "Brochure p.6 lists Critical Protector Waiver of Premium (II) and Early Critical Protector Waiver of Premium (II) — these waive premiums on CI diagnosis but do not pay a CI lump sum. There is no standalone CI lump-sum rider on APA 3.0; the distinction matters for compliance.",
+    explanation: "Brochure p.6 lists Critical Protector Waiver of Premium (II) and Early Critical Protector Waiver of Premium (II): these waive premiums on CI diagnosis but do not pay a CI lump sum. There is no standalone CI lump-sum rider on APA 3.0; the distinction matters for compliance.",
     category: 'product-facts'
   },
 
@@ -655,7 +655,7 @@ export const proAchieverStudyBank: StudyQuestion[] = [
       "The capital guarantee on death (higher of 100% net premiums in or policy value, less applicable fees and charges)"
     ],
     correct: 3,
-    explanation: "For risk-averse prospects, the death benefit capital guarantee is the higher of (a) total regular premiums + top-ups + premium-reduction top-ups less withdrawals, or (b) the policy value, less applicable fees and charges (Product Summary p.1-2 Section 3.1; Brochure p.9 footnote 8) — i.e. 100% of net premiums in, NOT 101%.",
+    explanation: "For risk-averse prospects, the death benefit capital guarantee is the higher of (a) total regular premiums + top-ups + premium-reduction top-ups less withdrawals, or (b) the policy value, less applicable fees and charges (Product Summary p.1-2 Section 3.1; Brochure p.9 footnote 8), i.e. 100% of net premiums in, NOT 101%.",
     category: 'sales-angles'
   },
 
@@ -683,7 +683,7 @@ export const proAchieverStudyBank: StudyQuestion[] = [
       "Recommend they switch to a fixed deposit instead"
     ],
     correct: 1,
-    explanation: "Regular premium payments naturally implement dollar cost averaging — buying more units when markets dip and fewer when markets peak, smoothing out volatility.",
+    explanation: "Regular premium payments naturally implement dollar cost averaging, buying more units when markets dip and fewer when markets peak, smoothing out volatility.",
     category: 'sales-angles'
   },
 
@@ -795,7 +795,7 @@ export const proAchieverStudyBank: StudyQuestion[] = [
       "Tell them competitors offer worse products at higher prices"
     ],
     correct: 1,
-    explanation: "The 14-day free-look period removes commitment anxiety — they can proceed knowing they have 14 days to cancel with a full refund if they change their mind.",
+    explanation: "The 14-day free-look period removes commitment anxiety: they can proceed knowing they have 14 days to cancel with a full refund if they change their mind.",
     category: 'sales-angles'
   },
 
@@ -921,7 +921,7 @@ export const proAchieverStudyBank: StudyQuestion[] = [
       "Recommend stopping CPF contributions to afford the premiums"
     ],
     correct: 2,
-    explanation: "Pro Achiever complements CPF by offering investment flexibility, death benefit protection, and special bonuses — addressing gaps that CPF alone cannot fill.",
+    explanation: "Pro Achiever complements CPF by offering investment flexibility, death benefit protection, and special bonuses, addressing gaps that CPF alone cannot fill.",
     category: 'sales-angles'
   },
 
@@ -1009,7 +1009,7 @@ export const proAchieverStudyBank: StudyQuestion[] = [
       "Position Pro Achiever as an investment plan with bonus protection, not just insurance"
     ],
     correct: 3,
-    explanation: "Reframe Pro Achiever as primarily an investment vehicle with bonus structure, protection, and capital guarantee — complementing, not replacing, existing coverage.",
+    explanation: "Reframe Pro Achiever as primarily an investment vehicle with bonus structure, protection, and capital guarantee, complementing, not replacing, existing coverage.",
     category: 'objection-handling'
   },
 
@@ -1265,7 +1265,7 @@ export const proAchieverStudyBank: StudyQuestion[] = [
       "'It comes from the performance fees earned by the fund manager.'"
     ],
     correct: 2,
-    explanation: "The special bonus is an additional credit from AIA — 5% of annualized premium from year 10 and 8% from year 21 — not taken from the client's existing funds.",
+    explanation: "The special bonus is an additional credit from AIA: 5% of annualized premium from year 10 and 8% from year 21, not taken from the client's existing funds.",
     category: 'roleplay'
   },
 

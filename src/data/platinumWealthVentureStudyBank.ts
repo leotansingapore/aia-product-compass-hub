@@ -63,7 +63,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "90% after administration fees"
     ],
     correct: 1,
-    explanation: "100% of regular premiums are allocated to purchase units from Day 1. There is no premium charge on regular premiums — only top-ups incur a 3% charge.",
+    explanation: "100% of regular premiums are allocated to purchase units from Day 1. There is no premium charge on regular premiums. Only top-ups incur a 3% charge.",
     category: 'product-facts'
   },
 
@@ -203,7 +203,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "101% of total premiums paid, similar to Pro Achiever"
     ],
     correct: 2,
-    explanation: "The death benefit is the higher of: (a) total regular + top-up premiums minus withdrawals, or (b) the policy value — less applicable charges.",
+    explanation: "The death benefit is the higher of: (a) total regular + top-up premiums minus withdrawals, or (b) the policy value, less applicable charges.",
     category: 'product-facts'
   },
 
@@ -267,7 +267,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "What is the premium charge on top-up premiums in PWV?",
     options: [
-      "0% — top-ups are fully allocated like regular premiums",
+      "0%: top-ups are fully allocated like regular premiums",
       "1% of each top-up amount",
       "5% of each top-up amount",
       "3% of each top-up amount"
@@ -354,7 +354,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "S$10,000 must remain after the withdrawal",
       "S$5,000 must remain after the withdrawal",
       "S$1,000 must remain after the withdrawal",
-      "There is no minimum — the full amount can be withdrawn"
+      "There is no minimum: the full amount can be withdrawn"
     ],
     correct: 0,
     explanation: "After any partial withdrawal, a minimum policy value of S$10,000 must be maintained. The minimum withdrawal amount is S$1,000.",
@@ -483,7 +483,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Either cash via PayNow (NRIC/FIN) or reinvested as additional units"
     ],
     correct: 3,
-    explanation: "Dividends can be received in cash via PayNow (minimum S$50 for cash payout — below S$50 is auto-reinvested) or reinvested as additional fund units.",
+    explanation: "Dividends can be received in cash via PayNow (minimum S$50 for cash payout, below S$50 is auto-reinvested) or reinvested as additional fund units.",
     category: 'product-facts'
   },
 
@@ -534,7 +534,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     question: "What is the Premium Holiday charge annual rate if premiums are missed after paying only 1 annual premium per the canonical Product Summary?",
     options: [
       "60% annual rate of annualised regular premium (charged monthly as 60%/12)",
-      "No charge — Premium Holiday is free from Year 1",
+      "No charge: Premium Holiday is free from Year 1",
       "20% annual rate of annualised regular premium",
       "100% annual rate of annualised regular premium"
     ],
@@ -563,7 +563,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "The death benefit is paid in full to the nominated beneficiary",
       "Half the death benefit is paid and half continues for the Secondary Insured",
-      "The death benefit is NOT paid — the policy continues with the Secondary Insured",
+      "The death benefit is NOT paid: the policy continues with the Secondary Insured",
       "The death benefit is held in escrow until the Secondary Insured reaches age 21"
     ],
     correct: 2,
@@ -585,7 +585,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "As identical to a 5-year fixed deposit with guaranteed returns"
     ],
     correct: 0,
-    explanation: "The 5-year limited premium is a key USP — position it as a short, defined commitment that lets the investment grow without ongoing premium obligations.",
+    explanation: "The 5-year limited premium is a key USP. Position it as a short, defined commitment that lets the investment grow without ongoing premium obligations.",
     category: 'sales-angles'
   },
 
@@ -596,7 +596,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Compare it to savings accounts where interest is also applied to full balance",
       "Explain that 100% allocation is standard for all ILPs in Singapore",
       "Tell clients that other products charge hidden fees that PWV avoids entirely",
-      "Emphasize that every dollar of their regular premium goes to work immediately — no premium charge"
+      "Emphasize that every dollar of their regular premium goes to work immediately, no premium charge"
     ],
     correct: 3,
     explanation: "PS Section 4.1 (p.3): 100% of regular premium is used to purchase units at bid price from Day 1, with no premium charge applied to regular premiums. Top-ups still attract a 3% premium charge.",
@@ -608,12 +608,12 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     question: "How should you present the Secondary Insured feature to a client focused on legacy planning?",
     options: [
       "As a way to avoid paying estate duty on the policy proceeds",
-      "As intergenerational wealth transfer — the policy continues for their spouse or child without triggering a new policy",
+      "As intergenerational wealth transfer: the policy continues for their spouse or child without triggering a new policy",
       "As a cheaper alternative to setting up a family trust",
       "As mandatory for all policies with beneficiaries under 21"
     ],
     correct: 1,
-    explanation: "The Secondary Insured feature enables seamless intergenerational wealth transfer — the policy continues without termination, maintaining the investment and bonus structure.",
+    explanation: "The Secondary Insured feature enables seamless intergenerational wealth transfer: the policy continues without termination, maintaining the investment and bonus structure.",
     category: 'sales-angles'
   },
 
@@ -623,7 +623,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "PWV guarantees higher returns than any private bank fund offering",
       "PWV has lower management fees than all private bank options",
-      "PWV provides death benefit protection, triple bonus structure, and GIO — none of which unit trusts offer",
+      "PWV provides death benefit protection, triple bonus structure, and GIO, none of which unit trusts offer",
       "PWV funds consistently outperform private bank fund selections"
     ],
     correct: 2,
@@ -635,7 +635,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "How should you position the triple bonus structure (Welcome + Investment + Performance)?",
     options: [
-      "As three layers of rewards that compound over time — upfront, in Years 8 to 11, and annually from Year 8",
+      "As three layers of rewards that compound over time: upfront, in Years 8 to 11, and annually from Year 8",
       "As guaranteed returns that make PWV a risk-free investment",
       "As replacements for the supplementary charges paid in the first 7 years",
       "As bonuses that are only meaningful for policies above S$50,000/year"
@@ -669,7 +669,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Tell them PWV and Pro Achiever are the same product with different names"
     ],
     correct: 1,
-    explanation: "PWV complements Pro Achiever — different premium term (5 vs 10-20 years), different bonus structure, and different target use case (wealth accumulation vs long-term planning).",
+    explanation: "PWV complements Pro Achiever: different premium term (5 vs 10-20 years), different bonus structure, and different target use case (wealth accumulation vs long-term planning).",
     category: 'sales-angles'
   },
 
@@ -679,11 +679,11 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "Explain that GIO means they get full critical illness coverage regardless of health",
       "Say GIO guarantees the best premium rates regardless of health status",
-      "Highlight that no medical underwriting is required — they qualify automatically regardless of health",
+      "Highlight that no medical underwriting is required: they qualify automatically regardless of health",
       "GIO means the policy cannot be terminated for any reason"
     ],
     correct: 2,
-    explanation: "GIO means no medical checks — clients with pre-existing conditions can still get the policy without health-based exclusions or loadings.",
+    explanation: "GIO means no medical checks: clients with pre-existing conditions can still get the policy without health-based exclusions or loadings.",
     category: 'sales-angles'
   },
 
@@ -753,7 +753,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "As a tool that guarantees positive returns through rebalancing"
     ],
     correct: 0,
-    explanation: "Automatic Re-Balancing maintains the client's preferred fund allocation without them having to manually switch funds — appealing to busy professionals.",
+    explanation: "Automatic Re-Balancing maintains the client's preferred fund allocation without them having to manually switch funds, appealing to busy professionals.",
     category: 'sales-angles'
   },
 
@@ -767,7 +767,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "As flexible quarterly income via PayNow that complements their other retirement sources"
     ],
     correct: 3,
-    explanation: "Position dividends as complementary quarterly income via PayNow (NRIC/FIN), not as a sole retirement plan — it supplements CPF, rental income, etc.",
+    explanation: "Position dividends as complementary quarterly income via PayNow (NRIC/FIN), not as a sole retirement plan. It supplements CPF, rental income, etc.",
     category: 'sales-angles'
   },
 
@@ -781,7 +781,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Suggest they use CPF Education Scheme instead of PWV"
     ],
     correct: 1,
-    explanation: "A newborn's parents finish paying in 5 years, the investment grows, and by Year 8 (child age 8) there's full liquidity — well before university at 18.",
+    explanation: "A newborn's parents finish paying in 5 years, the investment grows, and by Year 8 (child age 8) there's full liquidity, well before university at 18.",
     category: 'sales-angles'
   },
 
@@ -789,7 +789,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "How do you present PWV's exclusive AIA Elite Funds to a sophisticated investor?",
     options: [
-      "As the only funds available — there are no other options",
+      "As the only funds available: there are no other options",
       "As guaranteed outperformers compared to retail fund options",
       "As curated institutional-grade funds across three risk profiles, exclusive to AIA's Platinum range",
       "As passive index funds with the lowest fees in the market"
@@ -803,7 +803,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "A client says they prefer shorter commitments. What is PWV's strongest selling point?",
     options: [
-      "PWV requires only 5 years of premiums — one of the shortest commitment periods for any ILP",
+      "PWV requires only 5 years of premiums, one of the shortest commitment periods for any ILP",
       "PWV can be surrendered at any time with no penalties",
       "PWV premiums can be paused after the first year",
       "PWV has a 3-year premium option for even shorter commitments"
@@ -876,7 +876,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "The ability to vary premium amounts each year based on income",
       "The option to skip premiums with no penalty",
       "The low minimum premium of S$500/month",
-      "The defined 5-year premium period — they can plan for a fixed commitment duration"
+      "The defined 5-year premium period: they can plan for a fixed commitment duration"
     ],
     correct: 3,
     explanation: "While PWV doesn't allow premium variation, the defined 5-year term lets self-employed clients plan and budget for a specific duration rather than an open-ended commitment.",
@@ -888,7 +888,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     question: "How should you present the difference between PWV Version 2.0 and 3.0 to a new prospect?",
     options: [
       "Version 3.0 has higher bonuses and lower charges across the board",
-      "Focus on Version 3.0's current terms without dwelling on version differences — present what's available now",
+      "Focus on Version 3.0's current terms without dwelling on version differences: present what's available now",
       "Explain that Version 2.0 was much better and they missed out",
       "Tell them Version 4.0 is coming soon and they should wait"
     ],
@@ -903,7 +903,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "Recommend they cancel existing policies to fund PWV",
       "Tell them PWV replaces the need for all their other policies",
-      "Position PWV as a wealth accumulation vehicle, not insurance — it complements their existing protection portfolio",
+      "Position PWV as a wealth accumulation vehicle, not insurance. It complements their existing protection portfolio",
       "Explain that having multiple policies is wasteful and they should consolidate into PWV"
     ],
     correct: 2,
@@ -935,11 +935,11 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "Agree and suggest a cheaper product like Pro Achiever instead",
       "Tell them the minimum is negotiable if they sign up today",
-      "Reframe PWV as a wealth accumulation ILP, not insurance — and remind them the canonical PS minimum is S$18,000/year (S$1,500/month) per PS Section 6.1",
+      "Reframe PWV as a wealth accumulation ILP, not insurance, and remind them the canonical PS minimum is S$18,000/year (S$1,500/month) per PS Section 6.1",
       "Say that all high-net-worth products require S$18,000/year"
     ],
     correct: 2,
-    explanation: "Reframe the conversation: PWV is primarily a wealth-building ILP with bonus structure and death benefit. PS Section 6.1 (p.6) sets the minimum regular premium at S$18,000 annual / S$1,500 monthly — entry-level is more accessible than many prospects assume.",
+    explanation: "Reframe the conversation: PWV is primarily a wealth-building ILP with bonus structure and death benefit. PS Section 6.1 (p.6) sets the minimum regular premium at S$18,000 annual / S$1,500 monthly. Entry-level is more accessible than many prospects assume.",
     category: 'objection-handling'
   },
 
@@ -981,13 +981,13 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Suggest they buy a different product instead of PWV"
     ],
     correct: 1,
-    explanation: "PWV is purpose-built for wealth accumulation. Critical illness and disability coverage should come from dedicated protection policies — recommend complementary solutions.",
+    explanation: "PWV is purpose-built for wealth accumulation. Critical illness and disability coverage should come from dedicated protection policies. Recommend complementary solutions.",
     category: 'objection-handling'
   },
 
   // Q70 — correct: 2
   {
-    question: "A prospect says: 'I don't trust ILPs — my friend lost money.' How do you address this for PWV?",
+    question: "A prospect says: 'I don't trust ILPs. My friend lost money.' How do you address this for PWV?",
     options: [
       "Blame their friend for choosing wrong funds",
       "Guarantee that PWV cannot lose money due to the death benefit",
@@ -1047,11 +1047,11 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "Tell them private bankers charge higher fees and deliver worse results",
       "Suggest they fire their private banker and use PWV exclusively",
-      "Position PWV as complementary — it adds death benefit protection and guaranteed issuance that private banks don't provide",
+      "Position PWV as complementary: it adds death benefit protection and guaranteed issuance that private banks don't provide",
       "Say PWV funds are managed by the same people as private bank funds"
     ],
     correct: 2,
-    explanation: "PWV complements private banking: it adds death benefit protection, bonus structure, GIO, and Secondary Insured — features private banks cannot replicate.",
+    explanation: "PWV complements private banking: it adds death benefit protection, bonus structure, GIO, and Secondary Insured, features private banks cannot replicate.",
     category: 'objection-handling'
   },
 
@@ -1059,7 +1059,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "A client objects: 'The welcome bonus is lower now than in Version 1.0.' How do you handle this?",
     options: [
-      "Focus on the current value proposition — the triple bonus structure still provides significant value over the policy lifetime",
+      "Focus on the current value proposition: the triple bonus structure still provides significant value over the policy lifetime",
       "Agree and promise that the next version will restore the higher bonuses",
       "Tell them the Version 1.0 bonuses were a promotional gimmick",
       "Offer to match the Version 1.0 bonus rates as a special exception"
@@ -1115,7 +1115,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "A client objects: 'Insurance companies earn too much commission from products like this.' How do you respond per the canonical Product Summary?",
     options: [
-      "Be transparent: PWV has 100% allocation on regular premiums per PS Section 4.1 — full contribution goes to invested units; the Supplementary Charge applies separately for the first 7 policy years",
+      "Be transparent: PWV has 100% allocation on regular premiums per PS Section 4.1: full contribution goes to invested units; the Supplementary Charge applies separately for the first 7 policy years",
       "Deny that any commission is earned on PWV",
       "Change the subject to the product benefits immediately",
       "Agree that commissions are high and offer to reduce yours"
@@ -1127,7 +1127,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
 
   // Q80 — correct: 3
   {
-    question: "A prospect says: 'I'll wait for the next version — maybe it will be better.' What do you say?",
+    question: "A prospect says: 'I'll wait for the next version. Maybe it will be better.' What do you say?",
     options: [
       "Confirm that a new version is coming soon with better features",
       "Tell them this is the final version and no updates are planned",
@@ -1159,7 +1159,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "Agree and recommend they buy a whole life plan instead",
       "Tell them PWV's death benefit is equivalent to whole life coverage",
-      "Position PWV's simplicity as a feature — it excels at wealth accumulation, and they should pair it with dedicated protection products",
+      "Position PWV's simplicity as a feature: it excels at wealth accumulation, and they should pair it with dedicated protection products",
       "Say comprehensive protection is unnecessary for high-net-worth individuals"
     ],
     correct: 2,
@@ -1171,7 +1171,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "A client says: 'The Premium Holiday charges are harsh if I miss premiums.' How do you handle this?",
     options: [
-      "Acknowledge the charges, then emphasize it's only 5 years of premiums — plan for the full commitment before starting",
+      "Acknowledge the charges, then emphasize it's only 5 years of premiums. Plan for the full commitment before starting",
       "Promise that AIA will waive Premium Holiday charges for first-time offenders",
       "Say Premium Holiday charges don't actually apply in practice",
       "Suggest they set up automatic payments and forget about it"
@@ -1223,7 +1223,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "'AIA refunds exactly the premiums you paid with no adjustments.'"
     ],
     correct: 2,
-    explanation: "The death benefit pays the higher of: total premiums paid minus withdrawals, or the current fund value — providing downside protection for beneficiaries.",
+    explanation: "The death benefit pays the higher of: total premiums paid minus withdrawals, or the current fund value, providing downside protection for beneficiaries.",
     category: 'roleplay'
   },
 
@@ -1265,7 +1265,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "'Your money is guaranteed by the Singapore government deposit insurance scheme.'"
     ],
     correct: 1,
-    explanation: "Be transparent: fund values are not guaranteed and can reach zero. But the death benefit provides a floor — beneficiaries get the higher of premiums paid or fund value.",
+    explanation: "Be transparent: fund values are not guaranteed and can reach zero. But the death benefit provides a floor: beneficiaries get the higher of premiums paid or fund value.",
     category: 'roleplay'
   },
 
@@ -1287,7 +1287,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "A roleplay client asks: 'How do I get the Investment Bonus?' What do you tell them per the canonical Product Summary?",
     options: [
-      "'Keep the policy in force and not on Premium Holiday — 2.5% of annualised regular premium is credited at the beginning of policy years 8, 9, 10 and 11 (10% cumulative).'",
+      "'Keep the policy in force and not on Premium Holiday: 2.5% of annualised regular premium is credited at the beginning of policy years 8, 9, 10 and 11 (10% cumulative).'",
       "'You need to apply separately for the Investment Bonus after Year 7.'",
       "'The Investment Bonus is paid monthly from Year 5 onwards at 7% p.a.'",
       "'You receive it immediately upon policy inception as part of the welcome bonus.'"
@@ -1299,11 +1299,11 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
 
   // Q92 — correct: 3
   {
-    question: "In a roleplay, a client asks: 'What if I die accidentally in Year 1 — what does my family get?' Correct answer?",
+    question: "In a roleplay, a client asks: 'What if I die accidentally in Year 1, what does my family get?' Correct answer?",
     options: [
       "'Only the fund value at the time of death.'",
       "'Only the premiums paid so far, with no additional benefit.'",
-      "'The standard death benefit only — accidental death doesn't add anything extra.'",
+      "'The standard death benefit only. Accidental death doesn't add anything extra.'",
       "'The death benefit PLUS an additional 100% of total regular premiums paid as an accidental death benefit.'"
     ],
     correct: 3,
@@ -1385,7 +1385,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "During roleplay, a client asks: 'Can I receive my dividends in cash?' What do you explain?",
     options: [
-      "'Cash dividends are not available — all dividends must be reinvested.'",
+      "'Cash dividends are not available: all dividends must be reinvested.'",
       "'Cash dividends require a minimum of S$500 per distribution.'",
       "'Yes, dividends of S$50 or more can be paid via PayNow to your NRIC/FIN. Below S$50 is auto-reinvested.'",
       "'Cash dividends are paid by cheque mailed quarterly to your registered address.'"
@@ -1401,7 +1401,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "'At maturity, you receive the policy value less any applicable fees and charges. The policy then terminates.'",
       "'At maturity, you receive 101% of all premiums paid regardless of fund performance.'",
-      "'There is no maturity benefit — PWV runs indefinitely until you surrender.'",
+      "'There is no maturity benefit: PWV runs indefinitely until you surrender.'",
       "'At maturity, you receive double the welcome bonus as a final payout.'"
     ],
     correct: 0,
@@ -1416,7 +1416,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "'PWV guarantees higher returns than any savings account in Singapore.'",
       "'Savings accounts will stop offering high yields soon, so lock in with PWV now.'",
       "'PWV is exactly the same as a savings account but with more features.'",
-      "'PWV offers death benefit protection, triple bonuses, exclusive fund access, and Secondary Insured — savings accounts only offer interest.'"
+      "'PWV offers death benefit protection, triple bonuses, exclusive fund access, and Secondary Insured. Savings accounts only offer interest.'"
     ],
     correct: 3,
     explanation: "Savings accounts offer liquidity and interest but nothing else. PWV bundles death benefit, three bonus layers, exclusive Elite Funds, and intergenerational transfer via Secondary Insured.",
@@ -1452,7 +1452,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Guarantee that PWV dividends will always exceed their hospital plan premiums"
     ],
     correct: 2,
-    explanation: "At 6% yield on a properly sized PWV portfolio, quarterly dividends can cover annual hospital premiums without depleting the capital — and the capital is preserved for inheritance.",
+    explanation: "At 6% yield on a properly sized PWV portfolio, quarterly dividends can cover annual hospital premiums without depleting the capital, and the capital is preserved for inheritance.",
     category: 'sales-angles'
   },
 
@@ -1516,7 +1516,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "Why is the 'pain avoidance' framing more effective than 'gain seeking' when presenting PWV's healthcare angle?",
     options: [
-      "Because pre-retirees don't care about making money — they only care about not losing it",
+      "Because pre-retirees don't care about making money: they only care about not losing it",
       "Because showing clients they'll lose $412,000 to insurance premiums without a plan creates stronger urgency than showing potential gains",
       "Because MAS regulations require advisors to focus on risks rather than benefits",
       "Because pain avoidance is the only ethically acceptable sales approach"
@@ -1550,7 +1550,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Send a detailed summary, offer to answer questions via chat, and set a specific follow-up date"
     ],
     correct: 3,
-    explanation: "Patience builds trust with pre-retirees. Send materials, stay available via group chat, and set a concrete follow-up date. Don't push — they've been sold to for decades.",
+    explanation: "Patience builds trust with pre-retirees. Send materials, stay available via group chat, and set a concrete follow-up date. Don't push: they've been sold to for decades.",
     category: 'objection-handling'
   },
 
@@ -1559,7 +1559,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     question: "How should you handle the objection: 'My current DBS private bank fund is already managing my wealth'?",
     options: [
       "Tell the client that private banks always underperform insurance-linked funds",
-      "Ask to review the fund's actual returns — often suboptimal (3-4%) — and show how PWV's dividend strategy targets 6% with death benefit",
+      "Ask to review the fund's actual returns, often suboptimal (3-4%), and show how PWV's dividend strategy targets 6% with death benefit",
       "Agree and suggest the client keep everything with DBS",
       "Say private banks will stop offering wealth management to individual clients soon"
     ],
@@ -1586,7 +1586,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "In a real meeting, how do you present PWV's dividend flexibility to a retiree?",
     options: [
-      "Explain they can choose quarterly: take dividends as cash via PayNow for living expenses, or reinvest to grow capital — adjustable anytime",
+      "Explain they can choose quarterly: take dividends as cash via PayNow for living expenses, or reinvest to grow capital, adjustable anytime",
       "Tell them dividends must be reinvested for the first 10 years with no exceptions",
       "Say dividends are automatically paid out and cannot be reinvested",
       "Explain that dividend frequency is fixed at annual payouts only"
@@ -1606,7 +1606,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Position PWV as part of holistic planning: the Secondary Insured feature enables intergenerational transfer, while the death benefit provides for nominees"
     ],
     correct: 3,
-    explanation: "Estate planning is a powerful door-opener for pre-retirees. PWV's Secondary Insured feature and death benefit naturally connect to their legacy planning goals — will, LPA, AMD.",
+    explanation: "Estate planning is a powerful door-opener for pre-retirees. PWV's Secondary Insured feature and death benefit naturally connect to their legacy planning goals: will, LPA, AMD.",
     category: 'sales-angles'
   },
 
@@ -1615,7 +1615,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     question: "A client's existing whole life policy shows a return of only 1.21% over 20 years. How do you use this in a PWV pitch?",
     options: [
       "Ignore their existing policy performance and focus only on PWV features",
-      "Show the stark comparison: 1.21% from their old policy vs 6% target from PWV dividends — and ask if their money could work harder",
+      "Show the stark comparison: 1.21% from their old policy vs 6% target from PWV dividends, and ask if their money could work harder",
       "Guarantee that PWV will always return more than 1.21%",
       "Tell them their old policy was a scam and the advisor who sold it was dishonest"
     ],
@@ -1630,7 +1630,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     options: [
       "Identify only the husband's personality type since he makes the financial decisions",
       "Use the same presentation style for both regardless of their personalities",
-      "Identify both partners' DISC profiles — adapt your approach to each, as one may be analytical (C) while the other is relationship-driven (I/S)",
+      "Identify both partners' DISC profiles. Adapt your approach to each, as one may be analytical (C) while the other is relationship-driven (I/S)",
       "Only focus on the partner who seems more receptive and ignore the other"
     ],
     correct: 2,
@@ -1659,7 +1659,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "Recommend they withdraw all SRS funds immediately to invest in PWV",
       "Tell them SRS is irrelevant to their retirement planning",
       "Suggest they ignore SRS and focus only on cash investments",
-      "Explain that SRS funds can be strategically allocated — keep combined monthly income under $1,150 to avoid tax, and sequence withdrawals across policies"
+      "Explain that SRS funds can be strategically allocated: keep combined monthly income under $1,150 to avoid tax, and sequence withdrawals across policies"
     ],
     correct: 3,
     explanation: "SRS tax optimization is crucial for pre-retirees: keep combined SRS monthly income below $1,150 to stay tax-free. Sequence PWV dividend withdrawals and SRS withdrawals to avoid stacking into taxable thresholds.",
@@ -1668,10 +1668,10 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
 
   // Q118 — correct: 1
   {
-    question: "A pre-retiree asks: 'What if I move overseas — will my PWV dividends still work?' What is the correct answer?",
+    question: "A pre-retiree asks: 'What if I move overseas, will my PWV dividends still work?' What is the correct answer?",
     options: [
       "They must surrender the policy immediately if they leave Singapore",
-      "PWV dividends can be paid to their Singapore bank account via PayNow regardless of where they live — recommend retaining a SGD account",
+      "PWV dividends can be paid to their Singapore bank account via PayNow regardless of where they live. Recommend retaining a SGD account",
       "Dividends are automatically stopped if the policyholder's address changes to overseas",
       "They need to convert to a different product designed for overseas residents"
     ],
@@ -1698,13 +1698,13 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
   {
     question: "Why should you frame PWV as 'building retirement income' rather than 'buying insurance' to pre-retirees?",
     options: [
-      "Because pre-retirees want income streams, not more insurance products — framing PWV as income resonates with their actual retirement goal",
+      "Because pre-retirees want income streams, not more insurance products, framing PWV as income resonates with their actual retirement goal",
       "Because calling it insurance is illegal under MAS regulations",
       "Because PWV is not technically an insurance product",
       "Because the word 'insurance' makes the product sound more expensive"
     ],
     correct: 0,
-    explanation: "Key principle from field experience: pre-retirees are tired of being sold insurance for decades. They want income. Frame everything as 'building your retirement income stream' — PWV is the vehicle, income is the goal.",
+    explanation: "Key principle from field experience: pre-retirees are tired of being sold insurance for decades. They want income. Frame everything as 'building your retirement income stream': PWV is the vehicle, income is the goal.",
     category: 'sales-angles'
   },
 
@@ -1720,7 +1720,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "3.60% p.a. of Regular Premium Policy Value, monthly, for the first 10 policy years",
       "3.60% p.a. of Regular Premium Policy Value, monthly, for the first 7 policy years, deducted even during Premium Holiday",
       "3.90% p.a. for 10 years",
-      "0% — there is no supplementary charge on PWV"
+      "0%: there is no supplementary charge on PWV"
     ],
     correct: 1,
     explanation: "PS Section 5.2 (p.4): Supplementary Charge is 3.60% p.a. of Regular Premium Policy Value, deducted monthly for the first 7 policy years, including during Premium Holiday. The charge is zero from Year 8.",
@@ -1830,7 +1830,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
     question: "A pre-retiree's Pro Achiever has paid $67K over 7 years and is now worth $74K. What is the right next move per the Day 4 5-step restructure sequence?",
     options: [
       "Surrender immediately and redeploy 100% into PWV",
-      "Hold — never recommend surrender",
+      "Hold: never recommend surrender",
       "Quantify true yield (~1.4% IRR), document the surrender-vs-hold trade-off in writing, and only recommend surrender if the math is clearly better after fees",
       "Top up Pro Achiever to recover the loss before considering PWV"
     ],
@@ -1849,7 +1849,7 @@ export const platinumWealthVentureStudyBank: StudyQuestion[] = [
       "iPOS + first dividend"
     ],
     correct: 2,
-    explanation: "Day 5 Part 2 'Case is closed' definition: closure requires the full 11-criterion set — iPOS submission, signed FHR, payment, witnessed beneficiary nominations, dividend preference set, GIRO active, policy issued, free-look elapsed, first quarterly dividend received, 6-month review, plus spouse or referral surfaced. Closure is not equal to iPOS submit.",
+    explanation: "Day 5 Part 2 'Case is closed' definition: closure requires the full 11-criterion set: iPOS submission, signed FHR, payment, witnessed beneficiary nominations, dividend preference set, GIRO active, policy issued, free-look elapsed, first quarterly dividend received, 6-month review, plus spouse or referral surfaced. Closure is not equal to iPOS submit.",
     category: 'closing'
   }
 ];
