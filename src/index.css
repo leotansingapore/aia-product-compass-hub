@@ -659,7 +659,8 @@
   }
 
   .page-transition {
-    animation: page-fade-in 0.2s cubic-bezier(0.4, 0, 0.2, 1) both;
+    /* backwards, not both: a kept end transform would make <main> the containing block for every position:fixed child */
+    animation: page-fade-in 0.2s cubic-bezier(0.4, 0, 0.2, 1) backwards;
   }
 
   /* ===== Completion celebration animations ===== */
