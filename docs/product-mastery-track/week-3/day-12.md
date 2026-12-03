@@ -1,21 +1,21 @@
 ---
 week: 3
 day: 12
-title: "Guaranteed Protect Plus — Run the Meeting — Fact-Find + 6-Phase Pitch Flow"
+title: "Guaranteed Protect Plus: Run the Meeting: Fact-Find + 6-Phase Pitch Flow"
 primary_source: guaranteed-protect-plus-product-summary
 primary_slides: "n/a"
 duration_minutes: 60
 tags: [product-mastery-track, week-3, guaranteed-protect-plus]
 ---
-# Day 2 — Run the Meeting: Fact-Find + 6-Phase Pitch Flow
+# Day 2: Run the Meeting: Fact-Find + 6-Phase Pitch Flow
 
-> **Today's frame:** Before you draw the rocket-ship, you need three pieces of intelligence — the coverage gap, the budget reality, and the cash-value pain point. Then run the source's explicit 6-phase flow (Open → Illustrator → Pitch → iPOS+ → Layer Early CI → Package) for the close. Skip the fact-find and you'll argue against term later instead of qualifying for whole life upfront.
+> **Today's frame:** Before you draw the rocket-ship, you need three pieces of intelligence: the coverage gap, the budget reality, and the cash-value pain point. Then run the source's explicit 6-phase flow (Open → Illustrator → Pitch → iPOS+ → Layer Early CI → Package) for the close. Skip the fact-find and you'll argue against term later instead of qualifying for whole life upfront.
 
 ---
 
-# Part 1 — The Fact-Find: What to Ask Before Pitching GPP
+# Part 1: The Fact-Find: What to Ask Before Pitching GPP
 
-> **The one idea for Part 1:** Three things, in order — the gap, the budget, the cash-value pain. The first two come from the Total Wealth / CST sequence. The third is the question that filters term clients from whole-life clients before you even start pitching.
+> **The one idea for Part 1:** Three things, in order: the gap, the budget, the cash-value pain. The first two come from the Total Wealth / CST sequence. The third is the question that filters term clients from whole-life clients before you even start pitching.
 
 By the end of Part 1 you should be able to: surface a CI shortfall against the 5x-annual-income benchmark in under 3 minutes, anchor a 10%-of-income protection budget without flinching, and ask the cash-value pain-point question in your own voice.
 
@@ -25,15 +25,15 @@ By the end of Part 1 you should be able to: surface a CI shortfall against the 5
 
 1. **Surface the gap.** Use Goals Mapper or CST calculators to expose the CI / death shortfall against AIA's 5x-income benchmark.
 2. **Anchor the budget.** 10% of annual income is the protection-budget benchmark for the *full* Total Wealth stack (CI / death / hospitalisation / accident).
-3. **Triage with the cash-value question.** This is the most important step — and the most-skipped. The answer tells you whether GPP is the right product or whether the prospect is genuinely term-only.
+3. **Triage with the cash-value question.** This is the most important step, and the most-skipped. The answer tells you whether GPP is the right product or whether the prospect is genuinely term-only.
 
-If you finish a fact-find without surfacing all three, you'll lose the close at Phase 3 — guaranteed.
+If you finish a fact-find without surfacing all three, you'll lose the close at Phase 3. Guaranteed.
 
 ---
 
 ## The Total Wealth four-bucket setup
 
-Open the conversation by naming the four protection buckets the prospect needs to address. GPP only addresses two of them (CI + death) — say so:
+Open the conversation by naming the four protection buckets the prospect needs to address. GPP only addresses two of them (CI + death). Say so:
 
 > *"For long-term planning, allocate about 10% of income. With that 10%, I can help you plan for life, CI, death, hospitalisation, and accident coverage."*
 
@@ -65,11 +65,11 @@ The verbatim diagnostic for the answer:
 
 > *"Then a person would say: quite a waste, ah. Wah, I pay this $5 a month, $10 a month, I don't get anything back. That seems like a waste to me."*
 
-When you hear that — the *"quite a waste"* response — the prospect has just told you GPP is the right product.
+When you hear that (the *"quite a waste"* response), the prospect has just told you GPP is the right product.
 
 > *"Immediately I'll know that this guy is very concerned about the cash value."*
 
-If instead they say *"I don't care, I just want maximum cover for the lowest premium until 65"* — they're a term client. Don't pitch GPP. Pitch term and respect the close. They'll refer you to whole-life prospects later.
+If instead they say *"I don't care, I just want maximum cover for the lowest premium until 65"*, they're a term client. Don't pitch GPP. Pitch term and respect the close. They'll refer you to whole-life prospects later.
 
 ---
 
@@ -80,15 +80,15 @@ If instead they say *"I don't care, I just want maximum cover for the lowest pre
 - ✅ Annual income (the 5x and 10% anchors)
 - ✅ Existing CI cover (the gap)
 - ✅ Cash-value pain answered (triage)
-- ✅ Family situation (dependants, mortgage, kids — booster years)
+- ✅ Family situation (dependants, mortgage, kids: booster years)
 - ✅ Budget comfort with 10% of income (~$500/month at $60k)
-- ✅ Pay-term preference indicated (15 / 20 / 25 yr — usually 25)
+- ✅ Pay-term preference indicated (15 / 20 / 25 yr, usually 25)
 
 If any of these is missing, the close at Phase 6 will fumble. Go back and ask.
 
 ---
 
-# Part 2 — The 1-1 Pitch Flow (Phase 1–6): How to Actually Run the Meeting
+# Part 2: The 1-1 Pitch Flow (Phase 1–6): How to Actually Run the Meeting
 
 > **The one idea for Part 2:** The source describes an explicit 6-phase flow that maps cleanly onto a single 25-minute meeting. Each phase ends with a specific micro-commitment. By Phase 5 the prospect has cleared the four hoops; Phase 6 is the formal binary close (with-Early-CI or without). Run the phases out of order at your peril.
 
@@ -115,7 +115,7 @@ Open    →   Illustrator →  Pitch cash value → iPOS+ quote  →  Layer Earl
 
 ---
 
-## Phase 1 — Open (5 min)
+## Phase 1: Open (5 min)
 
 This is your Day 2 Part 1 fact-find compressed into the meeting:
 
@@ -133,7 +133,7 @@ The bridge into Phase 2:
 
 ---
 
-## Phase 2 — Illustrator (3 min)
+## Phase 2: Illustrator (3 min)
 
 Set the illustrator defaults. Don't volunteer the rocket-ship analogy unless the prospect probes:
 
@@ -145,15 +145,15 @@ Set the illustrator defaults. Don't volunteer the rocket-ship analogy unless the
 | Drop-off | 65 |
 | Smoker status | Non-smoker (confirm) |
 
-If they ask about the multiplier or want a comparison — that's when the rocket-ship + travel-class diagram comes out (Day 1 Part 2).
+If they ask about the multiplier or want a comparison, that's when the rocket-ship + travel-class diagram comes out (Day 1 Part 2).
 
 **Phase 2 micro-commit target:** multiplier picked. Default 3x.
 
 ---
 
-## Phase 3 — Pitch cash value (5 min)
+## Phase 3: Pitch cash value (5 min)
 
-This is where most FCs fumble — they lead with coverage. **Lead with cash value.** Coverage is table stakes; cash value is the conversion.
+This is where most FCs fumble: they lead with coverage. **Lead with cash value.** Coverage is table stakes; cash value is the conversion.
 
 The verbatim:
 
@@ -170,38 +170,38 @@ The script:
 
 > *"You buy this plan today, then maybe 25, 30, 40 years later, you call and say 'do I still have that plan?' And you'll find maybe $100k+ sitting inside, waiting for your retirement."*
 
-The warranty analogy — for prospects who push back on premium:
+The warranty analogy, for prospects who push back on premium:
 
 > *"Think of it like a warranty on a $300,000 home. The warranty premium is small relative to the asset it protects."*
 
-**Phase 3 micro-commit target:** *"OK, I see the value"* — verbalised back to you.
+**Phase 3 micro-commit target:** *"OK, I see the value"*, verbalised back to you.
 
 ---
 
-## Phase 4 — iPOS+ quotation (5 min)
+## Phase 4: iPOS+ quotation (5 min)
 
 Generate the actual quote at FHR (Financial Health Review). Walk through it focused on three columns:
 
-1. **Surrender value column** — show how it grows even after pay term ends
-2. **Post-pay-term cash growth** — frame as "set and forget, money keeps working"
-3. **Partial vs full surrender** — you almost never use this; it's there for completeness
+1. **Surrender value column**: show how it grows even after pay term ends
+2. **Post-pay-term cash growth**: frame as "set and forget, money keeps working"
+3. **Partial vs full surrender**: you almost never use this; it's there for completeness
 
-Keep it tight. Don't read every row of a 30-year table — anchor on year 25 (end of pay), year 35 (post-pay growth), year 40 (retirement).
+Keep it tight. Don't read every row of a 30-year table. Anchor on year 25 (end of pay), year 35 (post-pay growth), year 40 (retirement).
 
-**Phase 4 micro-commit target:** *"Numbers look fair"* — no objection on the cash value column.
+**Phase 4 micro-commit target:** *"Numbers look fair"*, no objection on the cash value column.
 
 ---
 
-## Phase 5 — Layer Early CI (the Apple Store move, 4 min)
+## Phase 5: Layer Early CI (the Apple Store move, 4 min)
 
 This is the source's most explicit teaching. Quote:
 
-> *"When you buy a MacBook from the Apple Store, they don't tell you straight away — oh, you've got to get AppleCare, the keyboard, the MagSafe, the Apple Pencil. They tell you the price first, then they layer."*
+> *"When you buy a MacBook from the Apple Store, they don't tell you straight away: oh, you've got to get AppleCare, the keyboard, the MagSafe, the Apple Pencil. They tell you the price first, then they layer."*
 
 Same move with GPP:
 
 1. Phase 4 closed on the Major-CI-only price (~$2,800/yr)
-2. NOW you layer Early CI — with the half-half split
+2. NOW you layer Early CI, with the half-half split
 
 The half-half split:
 
@@ -217,7 +217,7 @@ The transparency move:
 
 > *"I just want to be very transparent with you and show you the critical illnesses that are covered."*
 
-Walk them through 2–3 conditions live (e.g. *carcinoma in situ* via live search). Don't read the whole list — pick conditions that resonate (e.g. cancer types if family history was mentioned in fact-find).
+Walk them through 2–3 conditions live (e.g. *carcinoma in situ* via live search). Don't read the whole list. Pick conditions that resonate (e.g. cancer types if family history was mentioned in fact-find).
 
 The binary close (this is Phase 5's conversion):
 
@@ -227,7 +227,7 @@ The binary close (this is Phase 5's conversion):
 
 ---
 
-## Phase 6 — Package + close (3 min)
+## Phase 6: Package + close (3 min)
 
 Two moves:
 
@@ -235,15 +235,15 @@ Two moves:
 
 The source's explicit packaging strategy:
 
-> *"I do not sell the Early CI part — I just purely sell the Major CI part. And then I package the rest on a UCC for the Early CI part. The life plan gives the coverage for the Major CI part, the death part, and the savings part. For subsequent claims, recurring claims, and Early CI claims, that's where the UCC would actually come in."*
+> *"I do not sell the Early CI part. I just purely sell the Major CI part. And then I package the rest on a UCC for the Early CI part. The life plan gives the coverage for the Major CI part, the death part, and the savings part. For subsequent claims, recurring claims, and Early CI claims, that's where the UCC would actually come in."*
 
-(Day 4 Part 2 covers the full UCC packaging — for Phase 6 today, just plant the seed.)
+(Day 4 Part 2 covers the full UCC packaging. For Phase 6 today, just plant the seed.)
 
 ### 2. Reinforce the four buckets
 
 Close with the value-stack reassurance:
 
-> *"Death disability settled, CI settled, early CI settled, savings settled — basically all four areas are now adequately covered."*
+> *"Death disability settled, CI settled, early CI settled, savings settled. Basically all four areas are now adequately covered."*
 
 > *"Constantly reinforcing, reassuring the customer that you're doing a good thing."*
 
@@ -262,7 +262,7 @@ The source frames the close as a sequence of 4 progressive yeses. Never collapse
 | 3 | "3x multiplier vs 2x" | Phase 2 + 4 |
 | 4 | "I need Early CI added" | Phase 5 |
 
-Phase 6 close is then trivial — they've already cleared the four hoops.
+Phase 6 close is then trivial: they've already cleared the four hoops.
 
 ---
 
@@ -312,7 +312,7 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 - C) Hospitalisation rider
 - D) Accident plan SA
 
-**Why:** LIA / industry guideline says CI cover should equal 5 years of annual income — e.g. $60k income → $300k CI shortfall to close.
+**Why:** LIA / industry guideline says CI cover should equal 5 years of annual income, e.g. $60k income → $300k CI shortfall to close.
 
 4. **The protection-budget anchor for the full Total Wealth stack is what fraction of annual income?**
 - A) 5%
@@ -324,17 +324,17 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 
 5. **The "cash-value pain-point" question is the single most important triage. What answer signals GPP is the right product?**
 - A) "I don't care about cash back, I just want the cheapest premium"
-- B) "Quite a waste, ah — I pay and get nothing back" ✓
+- B) "Quite a waste, ah. I pay and get nothing back" ✓
 - C) "I'd rather invest the difference"
 - D) "I already have CI cover"
 
-**Why:** The "quite a waste" response means cash value is the conversion lever — pitch GPP. The other answers are term clients; respect the close.
+**Why:** The "quite a waste" response means cash value is the conversion lever: pitch GPP. The other answers are term clients; respect the close.
 
 6. **In the now-vs-+10-years contrast at Phase 3, what is the rough premium delta when a 25-year-old waits to age 35 (same $300k / 3x / 25-yr)?**
 - A) ~$200/yr more
 - B) ~$800/yr more
 - C) ~$1,360/yr more (~$32k more total, less coverage) ✓
-- D) Same premium — just less time covered
+- D) Same premium, just less time covered
 
 **Why:** Source numbers: ~$2,800/yr at 25 vs ~$4,160/yr at 35 = ~$1,360/yr more, ~$32,000 more total over 25 years, with less coverage years.
 
@@ -348,19 +348,19 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 
 8. **A prospect at end of Phase 4 says "the numbers look fair but I'm not sure about Early CI yet." What's the right move?**
 - A) Skip Phase 5 and go straight to signing
-- B) Run the Apple Store layering — show 73 vs 150 conditions, walk through 2–3 conditions live, then offer the binary "with or without Early CI?" ✓
+- B) Run the Apple Store layering: show 73 vs 150 conditions, walk through 2–3 conditions live, then offer the binary "with or without Early CI?" ✓
 - C) Drop the multiplier to 5x to make it cheaper
 - D) Reschedule the appointment
 
-**Why:** The Apple Store move is "price first, layer second" — present Major CI only at Phase 4, then layer Early CI transparently with the half-half differential at Phase 5.
+**Why:** The Apple Store move is "price first, layer second": present Major CI only at Phase 4, then layer Early CI transparently with the half-half differential at Phase 5.
 
-9. **The 4 progressive hoops in the close — match the order:**
+9. **The 4 progressive hoops in the close. Match the order:**
 - A) Need CI cover → 3x multiplier → Buy now → With Early CI
 - B) Need CI cover → Buy now → 3x multiplier → With Early CI ✓
 - C) Buy now → Need CI cover → With Early CI → 3x multiplier
 - D) 3x multiplier → Buy now → Need CI cover → With Early CI
 
-**Why:** Hoop 1 (Phase 1 — need CI), hoop 2 (Phase 3 — buy now), hoop 3 (Phase 2/4 — 3x), hoop 4 (Phase 5 — with Early CI). Never collapse them into one decision.
+**Why:** Hoop 1 (Phase 1: need CI), hoop 2 (Phase 3: buy now), hoop 3 (Phase 2/4: 3x), hoop 4 (Phase 5: with Early CI). Never collapse them into one decision.
 
 10. **Scenario: it is minute 24 of a 25-minute appointment and you are still in Phase 4 walking the surrender-value column. What is the right move?**
 - A) Push through all 6 phases now and close in this session

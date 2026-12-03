@@ -1,21 +1,21 @@
 ---
 week: 2
 day: 10
-title: "Pro Lifetime Protector — Compliance + Close — ILP Disclosures, Budget-Choice Close, Retention"
+title: "Pro Lifetime Protector: Compliance + Close: ILP Disclosures, Budget-Choice Close, Retention"
 primary_source: pro-lifetime-protector-product-summary
 primary_slides: "n/a"
 duration_minutes: 50
 tags: [product-mastery-track, week-2, pro-lifetime-protector]
 ---
-# Day 5 — Compliance + Close: ILP Disclosures, Budget-Choice Close, Retention
+# Day 5: Compliance + Close: ILP Disclosures, Budget-Choice Close, Retention
 
-> **Today's frame:** Three sentences verbatim every meeting (the ILP disclosures). Then close on two budget options. Match the portfolio to the prospect's risk profile (never above). Defend retention at delivery — a competing FC six months later can show the prospect the Year-1 charges still visible and convince them they bought a bad plan. The defense begins at delivery, not at the next review.
+> **Today's frame:** Three sentences verbatim every meeting (the ILP disclosures). Then close on two budget options. Match the portfolio to the prospect's risk profile (never above). Defend retention at delivery: a competing FC six months later can show the prospect the Year-1 charges still visible and convince them they bought a bad plan. The defense begins at delivery, not at the next review.
 
 ---
 
-# Part 1 — ILP Compliance + Risk Disclosures
+# Part 1: ILP Compliance + Risk Disclosures
 
-> **The one idea for Part 1:** PLP is an ILP — three pillar disclosures verbatim every meeting. Premiums not guaranteed. Policy values not guaranteed. Past performance not indicative. The 14-day free-look + 75/50/0% surrender schedule + 5-year reinstatement + suicide-year-1 limit complete the compliance picture.
+> **The one idea for Part 1:** PLP is an ILP: three pillar disclosures verbatim every meeting. Premiums not guaranteed. Policy values not guaranteed. Past performance not indicative. The 14-day free-look + 75/50/0% surrender schedule + 5-year reinstatement + suicide-year-1 limit complete the compliance picture.
 
 By the end of Part 1 you should be able to deliver the 3 ILP pillars (non-guaranteed returns, surrender charges, fees subject to change) as objection reframes, and use the 14-day free-look as a closing tool for "I want to think about it" rather than as a defensive disclosure.
 
@@ -23,15 +23,15 @@ By the end of Part 1 you should be able to deliver the 3 ILP pillars (non-guaran
 
 ## The 3 ILP pillar disclosures (verbatim, every meeting)
 
-### Pillar 1 — Premiums and policy values are NOT guaranteed
+### Pillar 1: Premiums and policy values are NOT guaranteed
 
 > *"Investments in this plan are subject to investment risks including the possible loss of the principal amount invested. The performance of the ILP sub-fund(s) is not guaranteed and the value of the units in the ILP sub-fund(s) and the income accruing to the units, if any, may fall or rise. Past performance is not necessarily indicative of the future performance of the ILP sub-fund(s)."* [Brochure p.9, PS p.11]
 
 The plain-English version:
 
-> *"Premiums are NOT guaranteed. Policy values are NOT guaranteed. Fund prices can go up and down — there is a possibility of loss."* [Video 2]
+> *"Premiums are NOT guaranteed. Policy values are NOT guaranteed. Fund prices can go up and down. There is a possibility of loss."* [Video 2]
 
-### Pillar 2 — 14-day free-look period
+### Pillar 2: 14-day free-look period
 
 > *"After purchasing a life insurance policy, you have a 14-day free-look period starting from the day you receive your policy documents to review the documents carefully. During this time, if you choose to cancel your policy, the insurer will refund you the premiums paid without interest, after adjustments for any change in market value of the underlying assets and any medical fees."* [PS p.8]
 
@@ -42,7 +42,7 @@ Trigger windows:
 
 [PS p.8]
 
-### Pillar 3 — Long-term commitment + early surrender penalty
+### Pillar 3: Long-term commitment + early surrender penalty
 
 > *"As buying a life insurance policy is a long-term commitment, an early termination of the policy usually involves high costs and the surrender value, if any, that is payable to you may be zero or less than the total premiums paid."* [Brochure p.9, PS p.11-12]
 
@@ -73,7 +73,7 @@ Surrender schedule:
 
 > *"Reinstatement: within 5 years from lapse date, subject to T&Cs; no back-payment of premiums required."* [PS p.8]
 
-This is a useful safety net — if the prospect lapses due to financial stress, they have 5 years to reinstate without paying back-premiums.
+This is a useful safety net: if the prospect lapses due to financial stress, they have 5 years to reinstate without paying back-premiums.
 
 ### General exclusions
 
@@ -101,11 +101,11 @@ This is a useful safety net — if the prospect lapses due to financial stress, 
 
 ## Use disclosures as objection-handling, not as a defensive recitation
 
-Each "disclosure" the FC will deliver — non-guaranteed returns, early surrender charges, fees subject to change, the 14-day free-look — is an objection the prospect is already thinking. Frame each one as an anticipated objection and reframe it on your terms. Don't deliver them as a back-to-back compliance block before signature; that plants doubt at the worst possible moment.
+Each "disclosure" the FC will deliver (non-guaranteed returns, early surrender charges, fees subject to change, the 14-day free-look) is an objection the prospect is already thinking. Frame each one as an anticipated objection and reframe it on your terms. Don't deliver them as a back-to-back compliance block before signature; that plants doubt at the worst possible moment.
 
 For PLP specifically:
 - "Returns not guaranteed" → reframe with the AIA par-fund track record + the alternative (guaranteed loss to inflation in fixed deposits)
-- "Surrender charges in Y1-Y2" → reframe as "AIA only earns money if you break the rules" — 100% allocated, charges only bite if you exit early; just stay the course
+- "Surrender charges in Y1-Y2" → reframe as "AIA only earns money if you break the rules": 100% allocated, charges only bite if you exit early; just stay the course
 - "Fees can change with 1 month's notice" → reframe with AIA's track record of not arbitrarily moving charges + this is industry-standard ILP language
 - "14-day free-look" → use as a closing tool for "I want to think about it", not as a defensive disclosure
 
@@ -117,9 +117,9 @@ For Vitality-enrolled prospects, this is a separate disclosure to deliver.
 
 ---
 
-# Part 2 — Budget-Choice Close, Portfolio Matching, Retention Defense
+# Part 2: Budget-Choice Close, Portfolio Matching, Retention Defense
 
-> **The one idea for Part 2:** Two budget options, never one. Portfolio matched to risk profile (never above). 30-day check-in discipline to defend retention against competing-FC predation. The testimonial chain at delivery — when the prospect is happiest with the decision — is the highest-leverage referral moment in PLP's lifecycle.
+> **The one idea for Part 2:** Two budget options, never one. Portfolio matched to risk profile (never above). 30-day check-in discipline to defend retention against competing-FC predation. The testimonial chain at delivery, when the prospect is happiest with the decision, is the highest-leverage referral moment in PLP's lifecycle.
 
 By the end of Part 2 you should be able to deliver the budget-choice close cleanly, match the prospect to the right Mercer-guided portfolio, set up Vitality enrolment (when applicable), and book the 30-day check-in.
 
@@ -129,15 +129,15 @@ By the end of Part 2 you should be able to deliver the budget-choice close clean
 
 The verbatim:
 
-> *"Would you prefer starting at $2,400/year or $3,600/year? Your budget — which one would you prefer? Now of course afterwards you go into the iPOS."* [Video 11]
+> *"Would you prefer starting at $2,400/year or $3,600/year? Your budget, which one would you prefer? Now of course afterwards you go into the iPOS."* [Video 11]
 
-Two options. Both move forward. Don't give one option ever — that's a yes/no close.
+Two options. Both move forward. Don't give one option ever. That's a yes/no close.
 
 ## Portfolio matching (the discipline)
 
 The rule:
 
-> *"Match the portfolio to the client's risk profile — you can go lower or similar, not higher. If the client is cautious, propose Pro Cautious. If balanced, Pro Balanced. If adventurous, you can propose up to Pro Balanced."* [Video 2]
+> *"Match the portfolio to the client's risk profile: you can go lower or similar, not higher. If the client is cautious, propose Pro Cautious. If balanced, Pro Balanced. If adventurous, you can propose up to Pro Balanced."* [Video 2]
 
 | Prospect risk profile | Recommended portfolio |
 |---|---|
@@ -151,13 +151,13 @@ The portfolio mechanics:
 
 > *"Three portfolio options: Pro Adventurous, Pro Balanced, Pro Cautious. Reviewed annually based on Mercer's professional research."* [Brochure p.4]
 
-Annual rebalancing is automatic — the prospect doesn't need to manage allocation themselves.
+Annual rebalancing is automatic: the prospect doesn't need to manage allocation themselves.
 
 ## The disclosure script (Video 2 verbatim)
 
 > *"Please inform your customers that premiums are not guaranteed, the policy values are not guaranteed, the prices of the funds can go up and down, so there is a possibility of loss. There are risks of investments to take note of and past performance is not an indication of future performance. Please take note to inform your customer about the 14-day free-look period."* [Video 2]
 
-This is the AIA-internal compliance reminder — deliver it externally too, in plain English.
+This is the AIA-internal compliance reminder. Deliver it externally too, in plain English.
 
 ## AIA Vitality at the close (when applicable)
 
@@ -169,7 +169,7 @@ This is the AIA-internal compliance reminder — deliver it externally too, in p
 | Range | Min 0%, max 150% of Base |
 | Adjustment lock | Later of 75th birthday or 15th policy anniversary [PS p.15-16] |
 
-For health-conscious prospects, this is meaningful — set up at delivery.
+For health-conscious prospects, this is meaningful. Set up at delivery.
 
 ## The iPOS / illustrator presentation flow
 
@@ -188,11 +188,11 @@ PLP has the highest retention risk in the AIA stack. Why: a competing FC 6 month
 
 The defense begins at delivery:
 
-### Move 1 — The "laptop" pre-emption
+### Move 1: The "laptop" pre-emption
 
 At delivery, restate the premium charge schedule and the Year-5+ allocation ramp. Make sure the prospect understands the front-loading is a feature, not a bug.
 
-### Move 2 — The 30-day check-in (calendared)
+### Move 2: The 30-day check-in (calendared)
 
 Book the check-in BEFORE the prospect leaves the room. Send the calendar invite. The script:
 
@@ -200,17 +200,17 @@ Book the check-in BEFORE the prospect leaves the room. Send the calendar invite.
 
 This pre-empts the "I checked my account and it looks low" moment that drives free-look cancellations.
 
-### Move 3 — The testimonial chain at delivery
+### Move 3: The testimonial chain at delivery
 
 The verbatim:
 
 > *"The reason people buy from me is they like and trust me. See this chain? Each person referred the next. That's how I've built my practice."* [Video 14]
 
-Show the chain literally — names of past clients (with their permission), the chain of referrals from each. This is social proof at the moment of maximum trust.
+Show the chain literally: names of past clients (with their permission), the chain of referrals from each. This is social proof at the moment of maximum trust.
 
-### Move 4 — The 12-month review
+### Move 4: The 12-month review
 
-Standard annual review — but for PLP specifically, the agenda includes:
+Standard annual review, but for PLP specifically, the agenda includes:
 - Premium charge transition (Year 5+ → 100% allocation)
 - Vitality status check + PowerUp Dollar adjustment
 - Milestone Increase eligibility (if life event occurred)
@@ -246,13 +246,13 @@ That's the target.
 
 ---
 
-# Case Study Vault — PLP Field Receipts
+# Case Study Vault: PLP Field Receipts
 
-PLP and whole-life restructure case studies. Pattern: prospects bought from parents' family agent years ago, got a too-small bundled life plan, never reviewed it. Most are perfect candidates for the **decoupling** play — terminate the bundled coverage, separate it into term + standalone CI + pure investment.
+PLP and whole-life restructure case studies. Pattern: prospects bought from parents' family agent years ago, got a too-small bundled life plan, never reviewed it. Most are perfect candidates for the **decoupling** play: terminate the bundled coverage, separate it into term + standalone CI + pure investment.
 
-> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md) — BTIR comparison (Drawing 5), Term vs Life comparison (Drawing 6), and the whole-life cash-value redirect diagram (Tier 3 restructure).
+> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md): BTIR comparison (Drawing 5), Term vs Life comparison (Drawing 6), and the whole-life cash-value redirect diagram (Tier 3 restructure).
 
-> Also cross-reference [Pro Achiever Day 5 Case A](../pro-achiever/day-05.md#case-a--the-pru-active-life-prospect-play-a-receipt) — the canonical Pruvantage / Pru Active Life restructure case which directly applies to PLP cross-shop scenarios.
+> Also cross-reference [Pro Achiever Day 5 Case A](/case-vault/apa-a), the canonical Pruvantage / Pru Active Life restructure case which directly applies to PLP cross-shop scenarios.
 
 ### Case Index
 
@@ -260,11 +260,11 @@ PLP and whole-life restructure case studies. Pattern: prospects bought from pare
 |---|---|---|---|
 | **P1** | Young adult, $200/mo whole-life from parents' agent | Decoupling restructure | $200/mo bundled → $1.6K/yr term + UCC + $800/yr APA redirect = +$100K at retirement |
 | **P2** | Pre-retiree with $96K NTUC Living Policy | Restructure for cash flow | Surrender $96K cash value → $500/mo passive income via dividend mode + term keeps cover intact |
-| **P3** | SME owner with legacy floor need | PLP as legacy stack (when it's the right answer) | When NOT to decouple — when PLP genuinely serves the legacy / inheritance / lifelong cover need |
+| **P3** | SME owner with legacy floor need | PLP as legacy stack (when it's the right answer) | When NOT to decouple: when PLP genuinely serves the legacy / inheritance / lifelong cover need |
 
 ---
 
-## Case P1 — The young adult $200/mo bundled whole-life restructure
+## Case P1: The young adult $200/mo bundled whole-life restructure
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=plp-p1) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -281,7 +281,7 @@ Bundled whole-life plans have three structural failures:
 
 1. **Cover erodes on claim.** Pay premiums for 30 years, claim CI once, see the death cover reduced by the claim amount and the cash value forfeited. The plan partially terminates the moment you use it.
 2. **Single-claim only.** No multi-claim CI depth. Recovery from cancer at 45 doesn't entitle you to cover for a heart attack at 60.
-3. **Cash value drag.** The "investment" side projects at 2-3% — lower than CPF OA's guaranteed 2.5%. The bundled structure forces the investment to be conservative because it has to fund the cover.
+3. **Cash value drag.** The "investment" side projects at 2-3%, lower than CPF OA's guaranteed 2.5%. The bundled structure forces the investment to be conservative because it has to fund the cover.
 
 ### The restructure setup
 
@@ -300,20 +300,20 @@ Same approximate monthly outflow. Multi-claim CI. Death cover doesn't erode. Cas
 
 > *"Your parents' family agent set this plan up for you when you were 18. $200 a month, $200K of death cover, $200K of CI, $100K Early CI. At the time, it was reasonable.*
 >
-> *But here's what the plan does structurally. Once you claim for CI, the death cover gets reduced by the same amount. Claim the Early CI, the death cover shrinks. Claim full CI, the cash value goes to zero. The plan partially terminates the moment you actually use it. And it only pays once — no multi-claim depth.*
+> *But here's what the plan does structurally. Once you claim for CI, the death cover gets reduced by the same amount. Claim the Early CI, the death cover shrinks. Claim full CI, the cash value goes to zero. The plan partially terminates the moment you actually use it. And it only pays once, no multi-claim depth.*
 >
-> *Same $200 a month, decoupled: $60-90/month for $500K-$1M term cover, plus $130/month for $300K recurring multi-claim Early CI via UCC. That's $190-220/mo. Or — if you can squeeze it — keep the $200/mo total and redirect what's left into APA. Either way, you have: better death cover, multi-claim CI that pays repeatedly, and the investment side compounding at 8% instead of 2-3%.*
+> *Same $200 a month, decoupled: $60-90/month for $500K-$1M term cover, plus $130/month for $300K recurring multi-claim Early CI via UCC. That's $190-220/mo. Or, if you can squeeze it, keep the $200/mo total and redirect what's left into APA. Either way, you have: better death cover, multi-claim CI that pays repeatedly, and the investment side compounding at 8% instead of 2-3%.*
 >
 > *Yes, you lose the surrender value from the existing whole-life. Run the math. If you've been paying for 5-10 years, the surrender penalty is probably small. The upgrade is structurally clear-cut."*
 
 ---
 
-## Case P2 — The pre-retiree NTUC Living Policy cash unlock
+## Case P2: The pre-retiree NTUC Living Policy cash unlock
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=plp-p2) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
-> - Pre-retiree with **NTUC Living Policy** — $93/mo premium, $96K accumulated cash value, modest death + CI coverage bundled
+> - Pre-retiree with **NTUC Living Policy**: $93/mo premium, $96K accumulated cash value, modest death + CI coverage bundled
 > - Restructure: **surrender the Living Policy ($96K cash unlocked)**, add a small term policy to preserve death/CI cover, redirect the $96K into APA / PWV for dividend mode
 > - Result: **$500/mo of passive dividend income** unlocked from previously dormant cash value, plus term cover intact
 > - **Attack: most pre-retirees have a legacy life policy from their 30s that's no longer doing useful work. Unlock the cash value, redirect into income.**
@@ -329,7 +329,7 @@ The NTUC Living Policy is paying premiums of $93/mo to maintain a structure that
 
 | Component | Old structure | New structure |
 |---|---|---|
-| NTUC Living Policy | $93/mo premium, $96K cash value, ~$50-100K bundled cover | **Surrendered** — $96K cash released |
+| NTUC Living Policy | $93/mo premium, $96K cash value, ~$50-100K bundled cover | **Surrendered**: $96K cash released |
 | Death / CI cover replacement | Bundled in Living Policy | Small term policy: ~$30-40/mo for equivalent or larger coverage |
 | Cash flow | -$93/mo (premium going out) | -$30-40/mo (term premium only) |
 | $96K cash | Trapped, earning 2-3% | **Redirected into APA / PWV dividend mode** at 6% yield = **$5,760/yr = $480/mo of dividends** |
@@ -342,11 +342,11 @@ Net change for the prospect:
 
 ### The structural attack script
 
-> *"Your NTUC Living Policy is paying $93 a month. It's been doing that for 25+ years. Pull up the in-force illustration — you've got about $96K of cash value sitting in there, earning roughly 2-3% effective. The cover side is modest, bundled with the cash, and at your current age the cover need has dropped significantly anyway.*
+> *"Your NTUC Living Policy is paying $93 a month. It's been doing that for 25+ years. Pull up the in-force illustration. You've got about $96K of cash value sitting in there, earning roughly 2-3% effective. The cover side is modest, bundled with the cash, and at your current age the cover need has dropped significantly anyway.*
 >
-> *Restructure: surrender the Living Policy. That unlocks $96K in cash. Replace the death/CI cover with a small term policy at $30-40/mo — same or better cover, decoupled from the cash.*
+> *Restructure: surrender the Living Policy. That unlocks $96K in cash. Replace the death/CI cover with a small term policy at $30-40/mo, same or better cover, decoupled from the cash.*
 >
-> *Then redirect the $96K into a dividend-mode product at 6% yield. That generates about $480 a month of passive income — for life. Plus you save $50-60/mo on the freed premium. Net effect: you gain ~$540/mo of cash flow, your cover is preserved, and the $96K stays intact for inheritance instead of slowly being drawn down by ongoing premiums on a plan that's not doing real work anymore."*
+> *Then redirect the $96K into a dividend-mode product at 6% yield. That generates about $480 a month of passive income, for life. Plus you save $50-60/mo on the freed premium. Net effect: you gain ~$540/mo of cash flow, your cover is preserved, and the $96K stays intact for inheritance instead of slowly being drawn down by ongoing premiums on a plan that's not doing real work anymore."*
 
 ### The honesty check
 
@@ -354,14 +354,14 @@ Always run the surrender penalty math before recommending this move. Most life p
 
 ---
 
-## Case P3 — When PLP is genuinely the right answer (legacy floor)
+## Case P3: When PLP is genuinely the right answer (legacy floor)
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=plp-p3) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - **Not every case is a decoupling case.** PLP genuinely serves a real structural need for specific prospect profiles.
-> - SME owner, $300K+ income, two kids, has the BTIR pieces already in place — needs a **legacy floor** that pays a guaranteed lump sum regardless of investment outcomes
-> - PLP works as: **the bottom of the wealth pyramid** — lifelong cover, cash value, premium discontinuance optionality, and a guaranteed bequest
+> - SME owner, $300K+ income, two kids, has the BTIR pieces already in place, needs a **legacy floor** that pays a guaranteed lump sum regardless of investment outcomes
+> - PLP works as: **the bottom of the wealth pyramid** (lifelong cover, cash value, premium discontinuance optionality, and a guaranteed bequest)
 > - **Counter-attack frame: PLP is correct when the prospect wants stability + legacy + lifelong cover with limited-pay, not when they're looking for the best risk-adjusted return.**
 
 ### When PLP is structurally correct
@@ -370,9 +370,9 @@ The prospect profile where PLP is the right answer:
 - **Has dependants** (spouse, children, ageing parents)
 - **High income, surplus cash flow** ($200K+/yr household)
 - **Already has term cover** for working-years income replacement
-- **Wants lifelong cover** beyond 65 — for legacy / inheritance certainty
-- **Values guaranteed cash value** — accepts lower effective return for capital stability
-- **Wants limited-pay structure** — pay for 10-25 years, then cover continues for life without further premium
+- **Wants lifelong cover** beyond 65, for legacy / inheritance certainty
+- **Values guaranteed cash value**: accepts lower effective return for capital stability
+- **Wants limited-pay structure**: pay for 10-25 years, then cover continues for life without further premium
 
 For this profile, decoupling into pure term + APA actually loses something the prospect wants: the guaranteed lifelong cover with capital floor. Term ends at 65-75; APA's death benefit floor is 100% of premium paid (not a fixed sum assured); the prospect's legacy isn't tied to a contractually defined lump sum.
 
@@ -388,17 +388,17 @@ For this profile, decoupling into pure term + APA actually loses something the p
 
 ### When NOT to recommend PLP
 
-- Young prospect (under 35) with no dependants and no surplus cash — PLP premiums are heavy at $300-500/mo for meaningful cover, and the cover need is term-shaped, not lifelong-shaped
-- Prospect with limited budget who can only afford one product — term + investment is better risk-adjusted return
+- Young prospect (under 35) with no dependants and no surplus cash: PLP premiums are heavy at $300-500/mo for meaningful cover, and the cover need is term-shaped, not lifelong-shaped
+- Prospect with limited budget who can only afford one product: term + investment is better risk-adjusted return
 - Investment-savvy prospect who wants growth-optimised returns and accepts no cover floor
 
 ### The structural defence script (when prospect challenges PLP)
 
-> *"PLP isn't trying to deliver the best investment return — that's APA's job. PLP is doing a different job: it's the lifelong cover floor with a guaranteed lump sum at the end. If you're looking for the best risk-adjusted return, decoupled term + APA wins. If you're looking for lifelong cover, limited premium pay, and a contractually defined legacy that doesn't depend on market outcomes, PLP is the structurally correct answer.*
+> *"PLP isn't trying to deliver the best investment return. That's APA's job. PLP is doing a different job: it's the lifelong cover floor with a guaranteed lump sum at the end. If you're looking for the best risk-adjusted return, decoupled term + APA wins. If you're looking for lifelong cover, limited premium pay, and a contractually defined legacy that doesn't depend on market outcomes, PLP is the structurally correct answer.*
 >
 > *The structural difference: APA gives you a death benefit floor of 100% of premiums paid. PLP gives you a contractually defined sum assured for life. For prospects who want their family to inherit a fixed dollar amount no matter what the market does, PLP is the answer. For prospects who want growth-optimised retirement with full liquidity, decoupled wins.*
 >
-> *Different jobs. Different tools. Most high-income families with dependants want both — PLP at the foundation of the pyramid (legacy floor), APA at the next tier (growth pot). Not either-or."*
+> *Different jobs. Different tools. Most high-income families with dependants want both: PLP at the foundation of the pyramid (legacy floor), APA at the next tier (growth pot). Not either-or."*
 
 ---
 
@@ -417,7 +417,7 @@ For this profile, decoupling into pure term + APA actually loses something the p
 - C) The first GIRO debit date
 - D) The 30th day of the policy
 
-**Why:** Free-look starts when the prospect receives the policy documents — with deemed-receipt rules for electronic, postal, and hand-delivered cases [PS p.8].
+**Why:** Free-look starts when the prospect receives the policy documents, with deemed-receipt rules for electronic, postal, and hand-delivered cases [PS p.8].
 
 3. **The reinstatement window after lapse is:**
 - A) 1 year
@@ -438,10 +438,10 @@ For this profile, decoupling into pure term + APA actually loses something the p
 5. **The portfolio matching rule is:**
 - A) Always recommend Pro Adventurous for highest returns
 - B) Always recommend Pro Cautious to be safe
-- C) Match the portfolio to the prospect's risk profile — you can go lower or similar, never higher ✓
+- C) Match the portfolio to the prospect's risk profile: you can go lower or similar, never higher ✓
 - D) Let the prospect choose without input
 
-**Why:** Match risk profile — never propose above. RNF-tested and trust-critical [Video 2, Day 5 Part 2].
+**Why:** Match risk profile, never propose above. RNF-tested and trust-critical [Video 2, Day 5 Part 2].
 
 6. **The AIA Vitality PowerUp Dollar Base is:**
 - A) 1% of Insured Amount
@@ -465,15 +465,15 @@ For this profile, decoupling into pure term + APA actually loses something the p
 - C) Offer five tiers and let the prospect pick
 - D) Don't mention price; close on Insured Amount only
 
-**Why:** Two budget options is the rule — both move forward; never give a yes/no close [Video 11, Day 5 Part 2].
+**Why:** Two budget options is the rule: both move forward; never give a yes/no close [Video 11, Day 5 Part 2].
 
 9. **The retention defense (the highest-leverage move) starts when?**
 - A) At the 12-month annual review
-- B) At delivery — the laptop pre-emption + booked 30-day check-in + testimonial chain — defending against competing-FC predation that points at Year-1 charges ✓
+- B) At delivery: the laptop pre-emption + booked 30-day check-in + testimonial chain, defending against competing-FC predation that points at Year-1 charges ✓
 - C) Only after a free-look cancellation
-- D) Never — clients churn naturally
+- D) Never: clients churn naturally
 
-**Why:** The defense begins at delivery — laptop pre-emption, calendared 30-day check-in, testimonial chain, plus the 12-month review [Day 5 Part 2].
+**Why:** The defense begins at delivery: laptop pre-emption, calendared 30-day check-in, testimonial chain, plus the 12-month review [Day 5 Part 2].
 
 10. **Scenario: A PLP case has been submitted via iPOS and FHR signed. By Day 5's discipline, when is the case actually "closed"?**
 - A) When iPOS is submitted
@@ -481,7 +481,7 @@ For this profile, decoupling into pure term + APA actually loses something the p
 - C) When all 8 steps are done: iPOS submitted, FHR signed, contract issued, free-look passed, first GIRO debit confirmed, 30-day check-in completed, Vitality enrolled (if applicable), at least 1 referral captured ✓
 - D) When the first premium is paid
 
-**Why:** The case-is-closed definition has 8 steps — stopping at iPOS submission is closing only half a case [Day 5 Part 2].
+**Why:** The case-is-closed definition has 8 steps. Stopping at iPOS submission is closing only half a case [Day 5 Part 2].
 
 ## Related
 

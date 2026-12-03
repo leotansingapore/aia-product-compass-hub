@@ -1,21 +1,21 @@
 ---
 week: 2
 day: 8
-title: "Pro Lifetime Protector — The Math + The Q&A — Premium Charges, LCC, Top 5 Questions"
+title: "Pro Lifetime Protector: The Math + The Q&A: Premium Charges, LCC, Top 5 Questions"
 primary_source: pro-lifetime-protector-product-summary
 primary_slides: "n/a"
 duration_minutes: 60
 tags: [product-mastery-track, week-2, pro-lifetime-protector]
 ---
-# Day 3 — The Math + The Q&A: Premium Charges, LCC, Top 5 Client Questions
+# Day 3: The Math + The Q&A: Premium Charges, LCC, Top 5 Client Questions
 
-> **Today's frame:** This is the agent-only chapter — the 88-page Product Summary distilled to ~15 numbers an FC must own. The "laptop" analogy explains the front-loaded charges; the Sum-at-Risk formula drives Max's killer feature; the LCC 300% cap + 12-month Power Reset is the multi-claim engine.
+> **Today's frame:** This is the agent-only chapter: the 88-page Product Summary distilled to ~15 numbers an FC must own. The "laptop" analogy explains the front-loaded charges; the Sum-at-Risk formula drives Max's killer feature; the LCC 300% cap + 12-month Power Reset is the multi-claim engine.
 
 ---
 
-# Part 1 — The Numbers: Premium Charges, Sum-at-Risk, Riders, Surrender
+# Part 1: The Numbers: Premium Charges, Sum-at-Risk, Riders, Surrender
 
-> **The one idea for Part 1:** Memorise three numeric concepts cold — the premium charge schedule (80/55/50/8/0%), the Sum-at-Risk formula (drives Max's insurance-free-over-time mechanic), and the LCC rider mechanics (300% cap, Power Reset, waiting periods). Every objection in Day 4 collapses to one of these.
+> **The one idea for Part 1:** Memorise three numeric concepts cold: the premium charge schedule (80/55/50/8/0%), the Sum-at-Risk formula (drives Max's insurance-free-over-time mechanic), and the LCC rider mechanics (300% cap, Power Reset, waiting periods). Every objection in Day 4 collapses to one of these.
 
 By the end of Part 1 you should be able to: state the premium charge schedule from memory, write the Sum-at-Risk formula on a whiteboard, recite the LCC 300% cap with the survival/waiting periods, and walk through the surrender schedule.
 
@@ -23,7 +23,7 @@ By the end of Part 1 you should be able to: state the premium charge schedule fr
 
 ## The premium charge schedule (the foundation)
 
-Memorise the sequence cold — it appears in every objection:
+Memorise the sequence cold. It appears in every objection:
 
 | Policy Year | Premium Charge | Allocation to Investment |
 |---|---|---|
@@ -38,7 +38,7 @@ Memorise the sequence cold — it appears in every objection:
 
 The "laptop" analogy that explains this:
 
-> *"First year there's a very high charge of 80%, so $8,000 of $10,000 will be paid to insurance. Second year 55%, third year 50%, fourth year 8%, and fifth year onwards it's all paid to the plan. Think of it like buying a laptop — upfront there will be a lot of costs, but beyond that the charges drop to zero."* [Video 1]
+> *"First year there's a very high charge of 80%, so $8,000 of $10,000 will be paid to insurance. Second year 55%, third year 50%, fourth year 8%, and fifth year onwards it's all paid to the plan. Think of it like buying a laptop: upfront there will be a lot of costs, but beyond that the charges drop to zero."* [Video 1]
 
 The bonus framing:
 
@@ -50,7 +50,7 @@ The bonus framing:
 
 ## Top-up premium charge: flat 5%
 
-Different from regular premium — top-ups are a flat 5% charge per top-up [PS p.3]. Use top-ups to inject lump sums opportunistically.
+Different from regular premium: top-ups are a flat 5% charge per top-up [PS p.3]. Use top-ups to inject lump sums opportunistically.
 
 ## Sum-at-Risk math (drives Max's killer feature)
 
@@ -68,7 +68,7 @@ What this means in plain language:
 - Buy at age 30 with S$200,000 Insured Amount
 - Pay regular premium for 20 years
 - Policy value compounds and crosses S$200,000 around year 30-40 (depends on returns)
-- From that point onward — **insurance is free** (on the Max plan)
+- From that point onward, **insurance is free** (on the Max plan)
 
 The verbatim:
 
@@ -113,7 +113,7 @@ Sum-assured discounts:
 
 [Product Summary p.4]
 
-Withdrawals are only allowed after end of Year 2. Don't surrender — pause via Premium Holiday instead.
+Withdrawals are only allowed after end of Year 2. Don't surrender. Pause via Premium Holiday instead.
 
 ## The 10-Year No-Lapse Privilege
 
@@ -123,15 +123,15 @@ This is the safety net for years 1-10. After year 10, the policy continues based
 
 ## Rider mechanics (3 main riders)
 
-### TDA (Total Disability and Accidental — accelerates basic, ends at 70)
+### TDA (Total Disability and Accidental: accelerates basic, ends at 70)
 
 Accelerates the basic death benefit. Pays out on TPD before age 70. [PS p.18-19]
 
-### TCA (Total Critical Acceleration — accelerates basic for 73 major CIs, ends at 100)
+### TCA (Total Critical Acceleration: accelerates basic for 73 major CIs, ends at 100)
 
 Accelerates the basic death benefit on diagnosis of any of 73 major-stage CIs. Critical illness per-life limit S$3,000,000 aggregated across AIA. Ends at age 100. [PS p.21-24, p.22]
 
-### LCC (Lifetime Critical Cover — additional, NOT accelerating)
+### LCC (Lifetime Critical Cover: additional, NOT accelerating)
 
 The flagship rider. Adds an ADDITIONAL benefit (does not accelerate basic). Covers 150 multi-stage CIs + 15 special conditions. Terminates at 300% payout. Ends at age 100. [PS p.25-30]
 
@@ -156,7 +156,7 @@ The verbatim:
 |---|---|
 | Payout per relapse | 100% of LCC Prevailing Insured Amount |
 | Waiting between claims | 2 years from last diagnosed same condition |
-| Conditions covered | 5 — Re-diagnosed Major Cancer, Recurred Heart Attack, Recurred Stroke, Repeated Major Organ/Bone Marrow Transplant, Repeated Heart Valve Surgery [PS p.32] |
+| Conditions covered | 5: Re-diagnosed Major Cancer, Recurred Heart Attack, Recurred Stroke, Repeated Major Organ/Bone Marrow Transplant, Repeated Heart Valve Surgery [PS p.32] |
 
 ## Other limits
 
@@ -195,7 +195,7 @@ Base PowerUp Dollar = **10% of Insured Amount** [PS p.15]. Min 0%, max 150% of B
 
 Three Mercer-guided portfolios: **Pro Adventurous / Pro Balanced / Pro Cautious**.
 
-## The numbers cheat sheet (memorise — most important file in the track)
+## The numbers cheat sheet (memorise, most important file in the track)
 
 | # | Item | Value |
 |---|---|---|
@@ -217,7 +217,7 @@ Three Mercer-guided portfolios: **Pro Adventurous / Pro Balanced / Pro Cautious*
 
 ---
 
-# Part 2 — Top 5 Client Questions: Crisp, Scripted Answers
+# Part 2: Top 5 Client Questions: Crisp, Scripted Answers
 
 > **The one idea for Part 2:** The five questions clients actually ask are not the same as the technical issues an FC worries about. They are friction points: "where's my money", "will it get more expensive", "what if I can't pay", "what if it crashes", "can I take it out". One-breath sentences, each tied to a specific page in the Product Summary so the FC can show, not just say.
 
@@ -225,23 +225,23 @@ By the end of Part 2 you should be able to deliver each answer in under 30 secon
 
 ---
 
-## Q1 — "Why does my account look so low after I put in $10K?"
+## Q1: "Why does my account look so low after I put in $10K?"
 
 The honest answer: front-loaded premium charge schedule.
 
-> *"There are charges in the first year, second year, third year, fourth year for all these up-front fees — that means not the full amount is being invested. Think of it like you buy a laptop — upfront there are a lot of costs, but beyond that the charges tend to get lower and eventually drop to zero. From the 5th year onwards, 100% of your premium goes to investment."* [Video 1, Brochure p.3]
+> *"There are charges in the first year, second year, third year, fourth year for all these up-front fees. That means not the full amount is being invested. Think of it like you buy a laptop: upfront there are a lot of costs, but beyond that the charges tend to get lower and eventually drop to zero. From the 5th year onwards, 100% of your premium goes to investment."* [Video 1, Brochure p.3]
 
 The reframe:
 
-> *"Year 1 is the worst-looking year. By Year 5 you'll see the trajectory — 100% of your premium going straight in. By Year 10, with the 2% bonus, you're getting 102% allocated. The plan rewards patience."*
+> *"Year 1 is the worst-looking year. By Year 5 you'll see the trajectory: 100% of your premium going straight in. By Year 10, with the 2% bonus, you're getting 102% allocated. The plan rewards patience."*
 
 [Source: PS p.3]
 
-## Q2 — "Will my insurance cost go up as I age?"
+## Q2: "Will my insurance cost go up as I age?"
 
-On Max — no. On Plus — yes (sum-at-risk constant).
+On Max, no. On Plus, yes (sum-at-risk constant).
 
-> *"If you're on the Max plan, your insurance cost actually goes down — your sum at risk goes down, and in fact goes to zero. Once your policy value crosses your insured amount, no more insurance charges are deducted."* [Video 2, Video 6]
+> *"If you're on the Max plan, your insurance cost actually goes down. Your sum at risk goes down, and in fact goes to zero. Once your policy value crosses your insured amount, no more insurance charges are deducted."* [Video 2, Video 6]
 
 The mechanic:
 
@@ -256,11 +256,11 @@ The bonus message:
 
 [Sources: Video 2, Video 6, PS p.4]
 
-## Q3 — "What if I can't afford the premium one year?"
+## Q3: "What if I can't afford the premium one year?"
 
 Premium Holiday is built in. After Year 2, no holiday charge.
 
-> *"You can pause the plan with the premium holiday feature — after the first two years, there's no charge for pausing. Coverage continues even while you're paused. The plan won't lapse during the first 10 years as long as your premiums have been paid and you haven't withdrawn."* [Video 1, Video 2, PS p.7]
+> *"You can pause the plan with the premium holiday feature. After the first two years, there's no charge for pausing. Coverage continues even while you're paused. The plan won't lapse during the first 10 years as long as your premiums have been paid and you haven't withdrawn."* [Video 1, Video 2, PS p.7]
 
 The discipline:
 - Years 1-2: Premium Holiday = S$50/month charge
@@ -269,21 +269,21 @@ The discipline:
 
 [Sources: PS p.4, p.7, Brochure footnote 8]
 
-## Q4 — "What happens if the investments crash?"
+## Q4: "What happens if the investments crash?"
 
 The 10-year No-Lapse Privilege is the safety net.
 
 > *"Within the first 10 years, your policy will not lapse even if the policy value drops to zero, as long as all regular premiums are paid and you haven't withdrawn anything. That's the No-Lapse Privilege."* [PS p.7, Brochure footnote 8]
 
-After year 10, the policy depends on policy value alone — but by then, you've had 10 years of compounding plus the 2% bonus, so the value should be substantial.
+After year 10, the policy depends on policy value alone, but by then, you've had 10 years of compounding plus the 2% bonus, so the value should be substantial.
 
 The framing:
 
 > *"It's not a Year-1 plan. It's a Year-30 plan. The structure protects against short-term market crashes; the long-term mechanics protect against long-term inflation."*
 
-## Q5 — "Can I take money out?"
+## Q5: "Can I take money out?"
 
-Yes — after end of Year 2, no charge for partial withdrawals.
+Yes. After end of Year 2, no charge for partial withdrawals.
 
 > *"After the second policy year, you can withdraw any time. Minimum withdrawal is $1,000 and you need to keep at least $1,000 in the policy. No charge for partial withdrawals after Year 2."* [PS p.6, Brochure p.3]
 
@@ -293,9 +293,9 @@ The trade-off to disclose:
 
 [Sources: PS p.6, Brochure p.3]
 
-## Bonus question — "What about Vitality?"
+## Bonus question: "What about Vitality?"
 
-> *"AIA Vitality membership is S$8/month. Your PowerUp Dollar — 10% of your Insured Amount — adjusts annually by your Vitality status. Bronze means it shrinks 10% a year. Platinum means it grows 5% a year. Min 0%, max 150% of Base. The adjustment locks at the later of your 75th birthday or 15th policy anniversary."*
+> *"AIA Vitality membership is S$8/month. Your PowerUp Dollar, 10% of your Insured Amount, adjusts annually by your Vitality status. Bronze means it shrinks 10% a year. Platinum means it grows 5% a year. Min 0%, max 150% of Base. The adjustment locks at the later of your 75th birthday or 15th policy anniversary."*
 
 [Source: PS p.15-16, Video 2]
 
@@ -303,16 +303,16 @@ For health-conscious prospects, this is meaningful additional cover at no extra 
 
 ## The handover-to-Day-4 transition
 
-If a prospect asks Q1–Q5 — they're curious. Today's answers handle them.
+If a prospect asks Q1–Q5, they're curious. Today's answers handle them.
 
 But if they push:
-- *"PLP is more expensive than GPP — why pay more?"*
+- *"PLP is more expensive than GPP. Why pay more?"*
 - *"I don't need lifelong coverage"*
 - *"Buy term and invest the rest"*
 - *"Inflation will erode the cover"*
 - *"Competitor whole-life is cheaper"*
 
-— those are objections. Day 4 Part 1 has the 5 conviction stories.
+Those are objections. Day 4 Part 1 has the 5 conviction stories.
 
 ---
 
@@ -331,7 +331,7 @@ But if they push:
 - C) 80% / 55% / 50% / 8% / 0% from Year 5+ ✓
 - D) 25% / 25% / 25% / 25% / 25%
 
-**Why:** Year 1 80%, Y2 55%, Y3 50%, Y4 8%, Y5+ 0% — 100% of premium goes to investment from Year 5 onwards [PS p.3].
+**Why:** Year 1 80%, Y2 55%, Y3 50%, Y4 8%, Y5+ 0%. 100% of premium goes to investment from Year 5 onwards [PS p.3].
 
 3. **The LCC rider's lifetime cap on Medical Condition Benefits is:**
 - A) 100% of Insured Amount
@@ -355,7 +355,7 @@ But if they push:
 - C) 5% ✓
 - D) 8%
 
-**Why:** Top-ups carry a flat 5% premium charge per top-up — different from the regular premium schedule [PS p.3].
+**Why:** Top-ups carry a flat 5% premium charge per top-up, different from the regular premium schedule [PS p.3].
 
 6. **The surrender charge schedule for PLP is:**
 - A) 100% Y1 / 100% Y2 / 50% Y3+
@@ -363,7 +363,7 @@ But if they push:
 - C) 50% Y1 / 25% Y2 / 0% Y3+
 - D) 25% Y1 / 25% Y2 / 25% Y3+
 
-**Why:** Year 1 75%, Year 2 50%, Year 3+ 0% — pause via Premium Holiday rather than surrender [PS p.4].
+**Why:** Year 1 75%, Year 2 50%, Year 3+ 0%. Pause via Premium Holiday rather than surrender [PS p.4].
 
 7. **The LCC Special Condition payout is:**
 - A) 50% of IA, max S$50K, up to 5 claims
@@ -375,7 +375,7 @@ But if they push:
 
 8. **A client asks: "What if I can't afford to pay the premium for one year?" The correct PLP-specific answer is:**
 - A) The policy lapses immediately
-- B) Premium Holiday is built in — S$50/month charge in Years 1-2, then S$0 charge from Year 3+; the No-Lapse Privilege protects against insufficient policy value during the first 10 years ✓
+- B) Premium Holiday is built in: S$50/month charge in Years 1-2, then S$0 charge from Year 3+; the No-Lapse Privilege protects against insufficient policy value during the first 10 years ✓
 - C) The client must surrender at the prevailing surrender value
 - D) AIA pauses but charges 25% interest on missed premiums
 

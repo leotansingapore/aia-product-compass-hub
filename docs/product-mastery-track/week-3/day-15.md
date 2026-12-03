@@ -1,53 +1,53 @@
 ---
 week: 3
 day: 15
-title: "Guaranteed Protect Plus — Compliance + Close — Disclosures, Four-Hoops Close, Paperwork, Delivery"
+title: "Guaranteed Protect Plus: Compliance + Close: Disclosures, Four-Hoops Close, Paperwork, Delivery"
 primary_source: guaranteed-protect-plus-product-summary
 primary_slides: "n/a"
 duration_minutes: 50
 tags: [product-mastery-track, week-3, guaranteed-protect-plus]
 ---
-# Day 5 — Disclosures, Four-Hoops Close, Paperwork, Delivery
+# Day 5: Disclosures, Four-Hoops Close, Paperwork, Delivery
 
-# Part 1 — Risk Disclosures as Objection-Handling
+# Part 1: Risk Disclosures as Objection-Handling
 
-The three disclosures aren't there to scare the prospect — they're there to surface the three objections you already know are coming, and handle them on your terms. Treat each one as an objection you can reframe.
+The three disclosures aren't there to scare the prospect. They're there to surface the three objections you already know are coming, and handle them on your terms. Treat each one as an objection you can reframe.
 
 ---
 
 ## The disclosures, reframed as objections
 
-### Disclosure 1 — "Bonuses aren't guaranteed"
+### Disclosure 1: "Bonuses aren't guaranteed"
 
-Anticipated objection: *"The illustration shows bonuses — but they're not guaranteed, right?"*
+Anticipated objection: *"The illustration shows bonuses, but they're not guaranteed, right?"*
 
 The reframe:
 
-> *"Right, the bonuses aren't guaranteed — they're tied to AIA's participating fund performance. Two things on that. One — the BI shows you two columns: the guaranteed column is locked, no matter what. So even worst-case, the guaranteed column is yours. Two — historically AIA's par fund has tracked very close to the illustrated rate. The illustrated total is the projection, the guaranteed column is the floor. Either way you walk away ahead vs pure term that pays nothing if you don't claim."*
+> *"Right, the bonuses aren't guaranteed. They're tied to AIA's participating fund performance. Two things on that. One, the BI shows you two columns: the guaranteed column is locked, no matter what. So even worst-case, the guaranteed column is yours. Two, historically AIA's par fund has tracked very close to the illustrated rate. The illustrated total is the projection, the guaranteed column is the floor. Either way you walk away ahead vs pure term that pays nothing if you don't claim."*
 
-### Disclosure 2 — "Cash values lower than premiums paid in early years"
+### Disclosure 2: "Cash values lower than premiums paid in early years"
 
 Anticipated objection: *"Why is my cash value less than what I've paid in?"*
 
 The reframe:
 
-> *"In the first 5 to 10 years, yes, the cash value sits below total premiums paid — that's the cost of distribution and the risk component being front-loaded. By the end of the pay term, it catches up. By age 65, you're at parity or above. By 100, you're well above. The early-year dip is the structural price for the lifetime cover + cash refund at maturity. If you stayed in term, you'd be paying for cover you don't get to keep — same money, nothing back. With GPP that money compounds back to you."*
+> *"In the first 5 to 10 years, yes, the cash value sits below total premiums paid. That's the cost of distribution and the risk component being front-loaded. By the end of the pay term, it catches up. By age 65, you're at parity or above. By 100, you're well above. The early-year dip is the structural price for the lifetime cover + cash refund at maturity. If you stayed in term, you'd be paying for cover you don't get to keep: same money, nothing back. With GPP that money compounds back to you."*
 
-### Disclosure 3 — "Accelerated CI reduces death benefit"
+### Disclosure 3: "Accelerated CI reduces death benefit"
 
-Anticipated objection — and often a real surprise: *"Wait, if I claim CI, the death cover comes down?"*
+Anticipated objection, and often a real surprise: *"Wait, if I claim CI, the death cover comes down?"*
 
 The reframe:
 
-> *"Yes — accelerated CI means the CI claim draws from your death benefit, not on top of it. So if death cover is $500K and you claim $100K for early-stage cancer, the remaining death benefit is $400K. That's the trade-off — accelerated CI keeps the premium meaningfully lower than a fully-stacked structure. If you want CI fully on top of death, that's a different product and a higher premium. For most prospects, accelerated is the right balance of cover-per-dollar."*
+> *"Yes, accelerated CI means the CI claim draws from your death benefit, not on top of it. So if death cover is $500K and you claim $100K for early-stage cancer, the remaining death benefit is $400K. That's the trade-off: accelerated CI keeps the premium meaningfully lower than a fully-stacked structure. If you want CI fully on top of death, that's a different product and a higher premium. For most prospects, accelerated is the right balance of cover-per-dollar."*
 
-### Disclosure 4 — "Premium Pass Option is a loan, not a waiver"
+### Disclosure 4: "Premium Pass Option is a loan, not a waiver"
 
 Anticipated objection: *"If I lose my job, can I just pause without consequence?"*
 
 The reframe:
 
-> *"You can pause — it's a 12-month interest-free loan, not a free waiver. The premiums are still owed; you just have 12 months to repay interest-free. After that, interest accrues. The Pause exists as a safety net for unemployment, not as a casual feature. Most clients never use it. The framing for the prospect — it's there if life happens, it's not a way to skip premiums."*
+> *"You can pause. It's a 12-month interest-free loan, not a free waiver. The premiums are still owed; you just have 12 months to repay interest-free. After that, interest accrues. The Pause exists as a safety net for unemployment, not as a casual feature. Most clients never use it. The framing for the prospect: it's there if life happens, it's not a way to skip premiums."*
 
 ---
 
@@ -57,8 +57,8 @@ State these proactively. Don't make the prospect ask.
 
 ### Standard exclusions
 
-- **Suicide** — not covered in the first policy year. Covered after year 1.
-- **Pre-existing conditions** — anything pre-existing or any surgery before policy start is hard-excluded.
+- **Suicide**: not covered in the first policy year. Covered after year 1.
+- **Pre-existing conditions**: anything pre-existing or any surgery before policy start is hard-excluded.
 - **War and warlike operations**
 - **Deliberate self-endangerment** (illegal activity, intoxication, professional sports per policy)
 
@@ -80,13 +80,13 @@ The verbatim:
 - 6-month prior employment required
 - 2-month deferment when unemployed
 - 12-month pause + 12-month interest-free repayment then interest accrues
-- **Self-employed persons and independent contractors cannot exercise the Premium Pass Option** — it requires involuntary retrenchment from full-time employment (Product Summary s.4(f))
+- **Self-employed persons and independent contractors cannot exercise the Premium Pass Option**: it requires involuntary retrenchment from full-time employment (Product Summary s.4(f))
 
 ---
 
 ## The 14-day free-look (state at delivery)
 
-> *"After AIA issues the policy, you have 14 days from receipt to free-look it. If you change your mind in that window, AIA refunds the premium paid. Some adjustments may apply if the participating fund value has moved, but you don't get to keep any profit — refund is capped at premiums paid."*
+> *"After AIA issues the policy, you have 14 days from receipt to free-look it. If you change your mind in that window, AIA refunds the premium paid. Some adjustments may apply if the participating fund value has moved, but you don't get to keep any profit: refund is capped at premiums paid."*
 
 State this proactively at Phase 7 delivery. Don't wait for them to ask.
 
@@ -110,21 +110,21 @@ If a prospect wants more than $3M CI cover via AIA, you can't write it. Refer to
 Three objections that surface most often, and the reframes:
 
 ### "My time horizon is under 10 years"
-Reframe it: GPP is the long-term protection bucket. The lifetime cover sits on top of a 15/20/25-year pay term, but the protection runs to age 100 regardless. The 10-year minimum holding logic is about cash-value optics in the BI — but the cover is doing its job from day 1. If they need *cash* in under 10 years that's a different conversation; the cover argument doesn't care about that horizon.
+Reframe it: GPP is the long-term protection bucket. The lifetime cover sits on top of a 15/20/25-year pay term, but the protection runs to age 100 regardless. The 10-year minimum holding logic is about cash-value optics in the BI, but the cover is doing its job from day 1. If they need *cash* in under 10 years that's a different conversation; the cover argument doesn't care about that horizon.
 
 ### "I can't afford the minimum"
-Reframe it: GPP at the minimum is still cheaper than equivalent CI cover via a standalone CI policy + term combination over a 25-year window. We're not asking them to budget for a luxury — we're matching the floor of cover they already need to a structure that doesn't expire worthless. If genuinely can't, then reduce the multiplier or scale back the SA rather than walking.
+Reframe it: GPP at the minimum is still cheaper than equivalent CI cover via a standalone CI policy + term combination over a 25-year window. We're not asking them to budget for a luxury. We're matching the floor of cover they already need to a structure that doesn't expire worthless. If genuinely can't, then reduce the multiplier or scale back the SA rather than walking.
 
 ### "Term gives me more cover per dollar"
-Reframe it: True, term wins on cost-per-dollar today. But the moment health changes, term gets harder to renew and pure term expires with nothing back. GPP gets you a lower-but-permanent cover floor plus the cash refund — the trade-off is structural, not "wrong vs right." Some clients run both (term layer + GPP floor), which is often the cleanest answer for higher-cover prospects.
+Reframe it: True, term wins on cost-per-dollar today. But the moment health changes, term gets harder to renew and pure term expires with nothing back. GPP gets you a lower-but-permanent cover floor plus the cash refund. The trade-off is structural, not "wrong vs right." Some clients run both (term layer + GPP floor), which is often the cleanest answer for higher-cover prospects.
 
 ---
 
 ---
 
-# Part 2 — The Four-Hoops Layered Close, Paperwork, Delivery
+# Part 2: The Four-Hoops Layered Close, Paperwork, Delivery
 
-> **The one idea for Part 2:** By Phase 6 the prospect has cleared 4 hoops — they've agreed they need CI cover, that they need to buy now, that 3x is the right multiplier, and that Early CI is worth adding. The "close" is just the binary that confirms hoop 4. Then paperwork (FHR sign-off, BI walkthrough, Vitality enrolment) and the next-conversation setup (spouse, child, hospitalisation).
+> **The one idea for Part 2:** By Phase 6 the prospect has cleared 4 hoops: they've agreed they need CI cover, that they need to buy now, that 3x is the right multiplier, and that Early CI is worth adding. The "close" is just the binary that confirms hoop 4. Then paperwork (FHR sign-off, BI walkthrough, Vitality enrolment) and the next-conversation setup (spouse, child, hospitalisation).
 
 By the end of Part 2 you should be able to: deliver the four-hoops binary close in under 4 minutes, run the iPOS+ paperwork without dragging, set up the next conversation cleanly, and recognise when to slow the close vs when to push through.
 
@@ -141,7 +141,7 @@ The source's most important closing principle: **never collapse the four decisio
 | 3 | "3x multiplier vs 2x" (or your recommended multiplier) | Phase 2 + 4 (illustrator + iPOS+) |
 | 4 | "I need Early CI added" | Phase 5 (Apple Store layering + binary) |
 
-Phase 6 close is then trivial — the prospect has already said yes to four things in a row. The signature is the formal acknowledgement of decisions already made.
+Phase 6 close is then trivial: the prospect has already said yes to four things in a row. The signature is the formal acknowledgement of decisions already made.
 
 ---
 
@@ -157,7 +157,7 @@ The reinforcement immediately after:
 
 > *"You're doing a good thing. Getting early coverage is cheaper now for you."*
 
-This is the post-decision validation — important because the prospect just made a real money commitment, and the brain immediately starts doubting. Reassure.
+This is the post-decision validation, important because the prospect just made a real money commitment, and the brain immediately starts doubting. Reassure.
 
 ---
 
@@ -192,11 +192,11 @@ The standard close numbers (memorise):
 
 ---
 
-## Phase 6 — Reinforce the four buckets at signing
+## Phase 6: Reinforce the four buckets at signing
 
 The verbatim value-stack reassurance:
 
-> *"Death disability settled, CI settled, early CI settled, savings settled — basically all four areas are now adequately covered."*
+> *"Death disability settled, CI settled, early CI settled, savings settled. Basically all four areas are now adequately covered."*
 
 > *"Constantly reinforcing, reassuring the customer that you're doing a good thing."*
 
@@ -204,11 +204,11 @@ This is the post-close emotional anchor. The prospect just spent thousands of do
 
 ---
 
-## Phase 7 — Implementation (3 minutes)
+## Phase 7: Implementation (3 minutes)
 
-The execution sprint. No talking — only doing.
+The execution sprint. No talking, only doing.
 
-### Step 1 — Visual confirm on screen
+### Step 1: Visual confirm on screen
 
 Open the iPOS+ application screen. Verify on-screen details with the prospect:
 
@@ -216,25 +216,25 @@ Open the iPOS+ application screen. Verify on-screen details with the prospect:
 - Bank account for GIRO
 - Beneficiary nomination
 
-### Step 2 — Bank + cadence
+### Step 2: Bank + cadence
 
 Most clients monthly. Confirm.
 
-### Step 3 — FHR sign-off
+### Step 3: FHR sign-off
 
 Walk through the Financial Health Review. Get signature.
 
-### Step 4 — BI walkthrough + free-look reminder
+### Step 4: BI walkthrough + free-look reminder
 
-> *"You'll get the full Benefit Illustration in your email. The 14-day free-look starts when you receive the policy contract. If anything in the BI doesn't match what we discussed, call me first — we can usually resolve it without using the free-look."*
+> *"You'll get the full Benefit Illustration in your email. The 14-day free-look starts when you receive the policy contract. If anything in the BI doesn't match what we discussed, call me first. We can usually resolve it without using the free-look."*
 
-### Step 5 — Vitality enrolment (if applicable)
+### Step 5: Vitality enrolment (if applicable)
 
 If the prospect has Vitality Platinum status, the Power-Up Dollar bonus boost grows (up to 37.5% of basic cover on 5x). If not, encourage enrolment as a separate step:
 
-> *"Optional but worth it — Vitality Platinum keeps your first-year bonus boost from declining over time. Enrolment takes 10 minutes through the AIA app. Want me to walk you through it?"*
+> *"Optional but worth it: Vitality Platinum keeps your first-year bonus boost from declining over time. Enrolment takes 10 minutes through the AIA app. Want me to walk you through it?"*
 
-### Step 6 — Calendar the next conversation
+### Step 6: Calendar the next conversation
 
 This is the most-skipped step. **Don't skip.** Use specific anchors:
 
@@ -251,23 +251,23 @@ Set the calendar entry **in front of the prospect.** They see you do it. Trust s
 
 ## The post-close 90-day architecture
 
-Same discipline as the APA track — the 90 days post-issue are the highest-trust window of the relationship.
+Same discipline as the APA track: the 90 days post-issue are the highest-trust window of the relationship.
 
-### Day 7–14 — Free-look check-in
+### Day 7–14: Free-look check-in
 
-> *"Hey [name], the policy contract should be with you by now. Just checking — anything you want to ask before the 14-day free-look window closes?"*
+> *"Hey [name], the policy contract should be with you by now. Just checking, anything you want to ask before the 14-day free-look window closes?"*
 
-### Day 30 — GIRO confirmation
+### Day 30: GIRO confirmation
 
 > *"Hey [name], just confirming the first GIRO debit went through. All good on your end?"*
 
-### Day 60–90 — Cross-sell + referral ask
+### Day 60–90: Cross-sell + referral ask
 
-> *"Hey [name] — quick check-in. Plan's humming, GIRO debiting, no issues. Two things on my end:*
+> *"Hey [name], quick check-in. Plan's humming, GIRO debiting, no issues. Two things on my end:*
 >
-> *One — should we book that 30-minute follow-up for UCC (the Early CI multi-claim layer we discussed)?*
+> *One: should we book that 30-minute follow-up for UCC (the Early CI multi-claim layer we discussed)?*
 >
-> *Two — I run my business through introductions. Is there one or two people in your circle who you think would benefit from the same conversation we had?"*
+> *Two: I run my business through introductions. Is there one or two people in your circle who you think would benefit from the same conversation we had?"*
 
 ---
 
@@ -317,11 +317,11 @@ That's the target the entire 5-day track is calibrated to.
 
 ---
 
-# Case Study Vault — GPP Field Receipts
+# Case Study Vault: GPP Field Receipts
 
 Term protection case studies from real closes. Common patterns: prospect believes a "life plan" gives better coverage than term, prospect bought from MINDEF / IFA / banker without knowing what they actually have, prospect is paying too much for too little cover.
 
-> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md) — Term vs Life comparison (Drawing 6), BTIR comparison (Drawing 5), and the 4-quadrant coverage grid (Drawing 3).
+> **Universal toolkit:** the [APA Drawings Playbook](../pro-achiever/drawings-playbook.md): Term vs Life comparison (Drawing 6), BTIR comparison (Drawing 5), and the 4-quadrant coverage grid (Drawing 3).
 
 ### Case Index
 
@@ -333,14 +333,14 @@ Term protection case studies from real closes. Common patterns: prospect believe
 
 ---
 
-## Case G1 — The 25-yo first-time $1M term buyer
+## Case G1: The 25-yo first-time $1M term buyer
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=gpp-g1) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - 25-yo working adult, new income, needs to lock in cover while young and healthy
 > - Quoted **$1M Death / TPD term till 65 at $70/mo** (~$840/yr)
-> - Compared with whole-life equivalent for same $1M cover: ~$3,000+/yr — 3.5× the premium
+> - Compared with whole-life equivalent for same $1M cover: ~$3,000+/yr, 3.5× the premium
 > - **Attack: at 25 there is no reason to pay 3.5× for a "limited-pay lifelong" plan when the actual cover need (income replacement during working years) is exactly what term solves.**
 
 ### The structural argument
@@ -353,21 +353,21 @@ Term protection case studies from real closes. Common patterns: prospect believe
 For a 25-yo, the structural argument:
 - The cover need is **during working years**, when they have dependants / mortgage / income replacement obligations. After 65, the cover need diminishes (kids independent, mortgage paid).
 - Buying lifelong cover means paying for cover they may not need after 65, at 3.5× the cost.
-- The **$180/mo difference** ($250 − $70), if invested at 8% for 40 years, compounds to **~$560K** — vastly more than the whole-life's cash value at 65.
+- The **$180/mo difference** ($250 − $70), if invested at 8% for 40 years, compounds to **~$560K**, vastly more than the whole-life's cash value at 65.
 
 ### The structural attack script
 
-> *"At 25, the question isn't 'should I get lifelong cover or term?' — it's 'what does my cover actually need to do?' Your cover needs to replace your income during the years you have dependants, a mortgage, kids in school. That's roughly the next 40 years until retirement.*
+> *"At 25, the question isn't 'should I get lifelong cover or term?' It's 'what does my cover actually need to do?' Your cover needs to replace your income during the years you have dependants, a mortgage, kids in school. That's roughly the next 40 years until retirement.*
 >
-> *$1M term till 65: $70 a month. $1M of cover for the entire window when you need it most. After 65, your cover need has dropped — your kids are independent, mortgage is paid down.*
+> *$1M term till 65: $70 a month. $1M of cover for the entire window when you need it most. After 65, your cover need has dropped: your kids are independent, mortgage is paid down.*
 >
-> *Whole-life equivalent for the same $1M would be $250+ a month — and you'd be paying that premium for life. Yes, you get cash value at the end. But that $180 a month difference, invested at 8% over 40 years, compounds to about $560K. That's vastly more than any whole-life cash value at 65, and it's fully liquid.*
+> *Whole-life equivalent for the same $1M would be $250+ a month, and you'd be paying that premium for life. Yes, you get cash value at the end. But that $180 a month difference, invested at 8% over 40 years, compounds to about $560K. That's vastly more than any whole-life cash value at 65, and it's fully liquid.*
 >
-> *Term + invest the rest. The cover need is solved by the term. The 'lifelong cash value' is solved by the investment — more efficiently."*
+> *Term + invest the rest. The cover need is solved by the term. The 'lifelong cash value' is solved by the investment, more efficiently."*
 
 ---
 
-## Case G2 — The Singlife Elite Term price comparison
+## Case G2: The Singlife Elite Term price comparison
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=gpp-g2) · 🎨 [Drill the drawings used](/concept-cards)
 
@@ -390,9 +390,9 @@ For a 25-yo, the structural argument:
 
 ### The closer line
 
-> *"On price, Singlife Elite Term and AIA's equivalent setup are within $5 of each other — basically the same. So the question becomes: when you actually need to claim, which company processes faster? Which agent is still going to be here in 10 years? Which ecosystem of services do you actually use?*
+> *"On price, Singlife Elite Term and AIA's equivalent setup are within $5 of each other, basically the same. So the question becomes: when you actually need to claim, which company processes faster? Which agent is still going to be here in 10 years? Which ecosystem of services do you actually use?*
 >
-> *Singlife outsources most claims processing. AIA has in-house claims, same building, single point of accountability. Singlife agents are typically IFAs who rotate firms every 2-3 years. I'm a tied AIA agent — my compensation is structured for the 30-year servicing relationship.*
+> *Singlife outsources most claims processing. AIA has in-house claims, same building, single point of accountability. Singlife agents are typically IFAs who rotate firms every 2-3 years. I'm a tied AIA agent. My compensation is structured for the 30-year servicing relationship.*
 >
 > *And on the value-add side, AIA bundles Vitality (premium discounts for staying healthy), TeleDoc (medical concierge), AIA Altitude (rewards), and priority hospital access. Singlife doesn't have that ecosystem.*
 >
@@ -400,30 +400,30 @@ For a 25-yo, the structural argument:
 
 ---
 
-## Case G3 — The MINDEF Singlife enlistee
+## Case G3: The MINDEF Singlife enlistee
 
 > <!-- case-vault-crosslink --> 📂 [Open in Case Vault](/case-vault?case=gpp-g3) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
 > - NSF / NSman client, currently subscribed to **3 MINDEF Singlife plans** (Term / Accident / CI) because premiums are heavily subsidised during NS
-> - Coverage: ~$100-150K death / TPD, ~$50K CI, ~$50K accident — at very low monthly premiums (~$30-50/mo total)
+> - Coverage: ~$100-150K death / TPD, ~$50K CI, ~$50K accident, at very low monthly premiums (~$30-50/mo total)
 > - **The structural blind spot:** MINDEF premiums are subsidised during NS only. Post-NS, premiums rise sharply, and the structure doesn't support multi-claim CI or recurring benefits.
 > - **Attack: keep the MINDEF plans during NS for affordability, but layer GPP + UCC on top to build the proper long-term cover structure (multi-claim CI, longer-term Death/TPD, locked-in at young-age pricing).**
 
 ### The structural problem
 
-MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS / NSman tier. They're good for what they are — cheap, basic cover during low-income years. But they're structurally inadequate as a long-term cover plan because:
+MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS / NSman tier. They're good for what they are: cheap, basic cover during low-income years. But they're structurally inadequate as a long-term cover plan because:
 
-1. **Post-NS pricing rises sharply** — what costs $20/mo as an NSman costs $80-120/mo as a working adult.
-2. **No multi-claim CI depth** — single-claim CI, after the first event the cover ends.
-3. **No Early CI / recurring features** — covers Major CI only, not the Stage 0 / carcinoma in situ tier that catches most modern diagnoses.
-4. **Cover continuity tied to NS service status** — when NS obligations end, the structure can lapse or convert to a much more expensive private plan.
+1. **Post-NS pricing rises sharply**: what costs $20/mo as an NSman costs $80-120/mo as a working adult.
+2. **No multi-claim CI depth**: single-claim CI, after the first event the cover ends.
+3. **No Early CI / recurring features**: covers Major CI only, not the Stage 0 / carcinoma in situ tier that catches most modern diagnoses.
+4. **Cover continuity tied to NS service status**: when NS obligations end, the structure can lapse or convert to a much more expensive private plan.
 
 ### The structural recommendation
 
 **Don't terminate MINDEF plans.** They're cheap, and during NS years they're a useful safety net.
 
-**Layer AIA GPP + UCC on top** while the prospect is still in their 20s — premiums are locked at age-25 pricing, multi-claim CI is in place, and the cover survives the NS-to-civilian transition without restructure.
+**Layer AIA GPP + UCC on top** while the prospect is still in their 20s: premiums are locked at age-25 pricing, multi-claim CI is in place, and the cover survives the NS-to-civilian transition without restructure.
 
 | Setup | Monthly | Cover |
 |---|---|---|
@@ -434,18 +434,18 @@ MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS
 
 ### The structural attack script
 
-> *"MINDEF Singlife plans are a great deal during NS — cheap premiums, basic cover. Keep them. But here's the structural blind spot: when NS ends, your premiums rise. And MINDEF plans only cover Major CI single-claim — they don't cover Early CI or recurring claims.*
+> *"MINDEF Singlife plans are a great deal during NS: cheap premiums, basic cover. Keep them. But here's the structural blind spot: when NS ends, your premiums rise. And MINDEF plans only cover Major CI single-claim. They don't cover Early CI or recurring claims.*
 >
 > *Most serious illnesses today get caught at Stage 0 or Stage 1, which is Early CI territory, not Major CI. MINDEF wouldn't pay out for those. And if you have one event in your 40s and a different illness in your 50s, MINDEF's single-claim structure means the second event doesn't pay.*
 >
-> *Layer AIA GPP + UCC on top while you're still 25. Premiums are locked at age-25 pricing — $70/mo for $1M Death/TPD, $155/mo for $300K recurring Early CI. The MINDEF plans handle the immediate years. The AIA plans build the structurally complete cover for the rest of your life."*
+> *Layer AIA GPP + UCC on top while you're still 25. Premiums are locked at age-25 pricing: $70/mo for $1M Death/TPD, $155/mo for $300K recurring Early CI. The MINDEF plans handle the immediate years. The AIA plans build the structurally complete cover for the rest of your life."*
 
 ---
 
 ## Quiz
 1. **Why does Day 5 reframe each disclosure as an objection-handler rather than just stating it?**
 - A) Regulation requires it
-- B) The prospect is already thinking these objections — surfacing and reframing them on your terms builds more conviction than waiting for the prospect to raise them defensively ✓
+- B) The prospect is already thinking these objections. Surfacing and reframing them on your terms builds more conviction than waiting for the prospect to raise them defensively ✓
 - C) AIA pays a bonus for verbal disclosure
 - D) Disclosures aren't required at all
 
@@ -461,11 +461,11 @@ MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS
 
 3. **A prospect probes: "term gives me more cover per dollar than GPP. Why GPP?" Best reframe?**
 - A) Tell them term is wrong and GPP is always better
-- B) Acknowledge term wins on cost-per-dollar today, then reframe the structural trade-off: term expires worthless and gets harder to renew as health changes; GPP gives a lower-but-permanent cover floor plus cash refund at maturity. Often the cleanest answer is to run both — term layer + GPP floor ✓
+- B) Acknowledge term wins on cost-per-dollar today, then reframe the structural trade-off: term expires worthless and gets harder to renew as health changes; GPP gives a lower-but-permanent cover floor plus cash refund at maturity. Often the cleanest answer is to run both: term layer + GPP floor ✓
 - C) Recommend pure term and walk away
 - D) Suggest they wait until they're older
 
-**Why:** Reframe the trade-off honestly — it's structural, not "wrong vs right." For higher-cover prospects, running term + GPP together is often the answer rather than picking one.
+**Why:** Reframe the trade-off honestly: it's structural, not "wrong vs right." For higher-cover prospects, running term + GPP together is often the answer rather than picking one.
 
 4. **What are the four hoops a prospect must clear before the Phase 6 binary close?**
 - A) FHR / NRIC / GIRO / signature
@@ -473,7 +473,7 @@ MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS
 - C) Cash value / death benefit / surrender / maturity
 - D) Term / whole life / endowment / ILP
 
-**Why:** Day 5 Part 2 maps the four progressive micro-yes hoops across Phases 1, 3, 2/4, and 5 — the close is just confirming hoop 4.
+**Why:** Day 5 Part 2 maps the four progressive micro-yes hoops across Phases 1, 3, 2/4, and 5: the close is just confirming hoop 4.
 
 5. **Per the Product Summary, how long is the free-look period after policy delivery?**
 - A) 7 days
@@ -513,15 +513,15 @@ MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS
 - C) Free-look / GIRO / Vitality / FHR
 - D) Suicide / pre-existing / waiting period / war exclusion
 
-**Why:** Each one — bonuses, early-year cash value gap, accelerated CI, Premium Pass Option — is an objection the prospect is already thinking, and each one has a reframe that converts the objection into conviction.
+**Why:** Each one (bonuses, early-year cash value gap, accelerated CI, Premium Pass Option) is an objection the prospect is already thinking, and each one has a reframe that converts the objection into conviction.
 
 10. **Scenario: A 28-year-old prospect says they "might need the money back within 5 years if anything comes up." Per Day 5, the right move is:**
 - A) Decline the case and walk away
-- B) Reframe — GPP is the long-term protection bucket. The cover runs from day 1 regardless of pay term. The 10-year horizon logic is about cash-value optics in the BI, not about whether the cover is doing its job. If they truly need cash inside 5 years, that's a separate emergency-fund conversation; the cover argument still stands ✓
+- B) Reframe: GPP is the long-term protection bucket. The cover runs from day 1 regardless of pay term. The 10-year horizon logic is about cash-value optics in the BI, not about whether the cover is doing its job. If they truly need cash inside 5 years, that's a separate emergency-fund conversation; the cover argument still stands ✓
 - C) Push the 15-year pay term to compress the timeline
 - D) Promise a free-look extension
 
-**Why:** Most "wrong fit" objections come from misframed expectations. Reframe the time-horizon worry — the cover works from day 1, the 10-year framing is about cash-value optics — before walking away from the case.
+**Why:** Most "wrong fit" objections come from misframed expectations. Reframe the time-horizon worry (the cover works from day 1, the 10-year framing is about cash-value optics) before walking away from the case.
 
 ## Related
 

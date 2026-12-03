@@ -1,21 +1,21 @@
 ---
 week: 3
 day: 13
-title: "Guaranteed Protect Plus — The Math + The Q&A — Numbers, Charges, Top 5 Client Questions"
+title: "Guaranteed Protect Plus: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions"
 primary_source: guaranteed-protect-plus-product-summary
 primary_slides: "n/a"
 duration_minutes: 55
 tags: [product-mastery-track, week-3, guaranteed-protect-plus]
 ---
-# Day 3 — The Math + The Q&A: Numbers, Charges, Top 5 Client Questions
+# Day 3: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions
 
-> **Today's frame:** Internalise three pieces of math (multiplier mechanics, accelerated CI, cash-value vs alternatives), and the 5 questions every prospect asks. That's enough to handle 80% of the appointment without slides — and to defend the plan against the sharp prospect who runs their own arithmetic.
+> **Today's frame:** Internalise three pieces of math (multiplier mechanics, accelerated CI, cash-value vs alternatives), and the 5 questions every prospect asks. That's enough to handle 80% of the appointment without slides, and to defend the plan against the sharp prospect who runs their own arithmetic.
 
 ---
 
-# Part 1 — The Numbers: Premiums, Riders, Accelerated CI Mechanics, Illustration Discipline
+# Part 1: The Numbers: Premiums, Riders, Accelerated CI Mechanics, Illustration Discipline
 
-> **The one idea for Part 1:** GPP's headline numbers (~2% IRR, $48k → $192k cash) genuinely beat a bank / FD with cover attached. But the catch most FCs miss: a CI claim *reduces* the death benefit by the claim amount. This is accelerated CI. Disclose it upfront — burying it costs cases later.
+> **The one idea for Part 1:** GPP's headline numbers (~2% IRR, $48k → $192k cash) genuinely beat a bank / FD with cover attached. But the catch most FCs miss: a CI claim *reduces* the death benefit by the claim amount. This is accelerated CI. Disclose it upfront. Burying it costs cases later.
 
 By the end of Part 1 you should be able to: state every key number from memory, walk through accelerated-CI mechanics in 30 seconds, defend the cash-value math against bank / FD comparisons, and present the Income Drawdown Facility (IDF) when a prospect asks about post-pay-term cashflow.
 
@@ -23,7 +23,7 @@ By the end of Part 1 you should be able to: state every key number from memory, 
 
 ## The structural inversion (this is the heart)
 
-Most FCs lose GPP cases because they treat the cash value as the headline. It's the *anchor*, not the headline. The headline is the protection — and the cash value is the bonus that makes the protection feel free.
+Most FCs lose GPP cases because they treat the cash value as the headline. It's the *anchor*, not the headline. The headline is the protection, and the cash value is the bonus that makes the protection feel free.
 
 Lead with this when a prospect probes the math:
 
@@ -33,7 +33,7 @@ Then the post-pay-term reassurance:
 
 > *"Even though you stopped paying right after 25 years, your cash value is actually escalating over time."*
 
-That second sentence handles the "what happens after I stop paying" objection — answered before they ask.
+That second sentence handles the "what happens after I stop paying" objection, answered before they ask.
 
 ---
 
@@ -73,7 +73,7 @@ The verbatim:
 
 ---
 
-## Accelerated CI — the disclosure that protects you
+## Accelerated CI: the disclosure that protects you
 
 This is the single most important mechanic to disclose proactively:
 
@@ -81,7 +81,7 @@ This is the single most important mechanic to disclose proactively:
 
 The script:
 
-> *"One thing I want to be very clear on — if you make a CI claim, the death benefit gets reduced by the claim amount. So if your death cover is $500k and you claim $100k for early-stage cancer, your remaining death benefit is $400k. That's how accelerated CI works. It's not stacked on top — it's drawn down from."*
+> *"One thing I want to be very clear on: if you make a CI claim, the death benefit gets reduced by the claim amount. So if your death cover is $500k and you claim $100k for early-stage cancer, your remaining death benefit is $400k. That's how accelerated CI works. It's not stacked on top. It's drawn down from."*
 
 Saying this *out loud during the pitch* (not at the close) is the trust move. Burying it in BI fine print is how FCs lose audits.
 
@@ -168,7 +168,7 @@ The disclosure: bonuses are **non-guaranteed.** They depend on participating fun
 ## Illustration discipline (3 rules)
 
 1. **Untick Early CI first.** Show Major CI only at Phase 4. Layer Early CI in at Phase 5 (Apple Store move).
-2. **Show only the multiplier you're proposing.** Don't display the 2x/3x/5x comparison table unless the prospect specifically asks — it creates analysis paralysis.
+2. **Show only the multiplier you're proposing.** Don't display the 2x/3x/5x comparison table unless the prospect specifically asks. It creates analysis paralysis.
 3. **Lead with the surrender value column.** Not the death benefit column. The cash growth is the conversion lever.
 
 ---
@@ -197,9 +197,9 @@ Print this, laminate it, keep it in your folio.
 
 ---
 
-# Part 2 — Top 5 Client Questions: Crisp, Scripted Answers
+# Part 2: Top 5 Client Questions: Crisp, Scripted Answers
 
-> **The one idea for Part 2:** Every GPP prospect asks the same five questions. Memorise the crisp answer to each — fact + analogy + micro-commit. The answers are all in the source. Recognise which Day 4 objection is hiding behind a Day 3 question.
+> **The one idea for Part 2:** Every GPP prospect asks the same five questions. Memorise the crisp answer to each: fact + analogy + micro-commit. The answers are all in the source. Recognise which Day 4 objection is hiding behind a Day 3 question.
 
 By the end of Part 2 you should be able to: deliver each of the 5 answers in under 30 seconds, end each with a question that hands the conversation back, and recognise which Day 4 objection arc is hiding behind each question.
 
@@ -215,29 +215,29 @@ By the end of Part 2 you should be able to: deliver each of the 5 answers in und
 
 ---
 
-## Question 1 — "Why am I paying and getting nothing back?"
+## Question 1: "Why am I paying and getting nothing back?"
 
 The answer:
 
-> *"You're not. The whole point of this plan is that you DO get money back. By age 65, even if you make no claim, you'll have your premiums refunded plus accumulated bonuses. The plan's yield is around 2% p.a. — better than a bank, AND you've had cover the entire time.*
+> *"You're not. The whole point of this plan is that you DO get money back. By age 65, even if you make no claim, you'll have your premiums refunded plus accumulated bonuses. The plan's yield is around 2% p.a., better than a bank, AND you've had cover the entire time.*
 >
-> *Think of it as killing two birds with one stone — coverage AND a savings vehicle. Your bank gives you neither cover nor meaningful interest. Make sense?"*
+> *Think of it as killing two birds with one stone: coverage AND a savings vehicle. Your bank gives you neither cover nor meaningful interest. Make sense?"*
 
 The closing question is the micro-commit.
 
 The verbatim from source:
 
-> *"Worst case is that you don't get cancer, don't pass away, don't get any illness — you will still get the money back."*
+> *"Worst case is that you don't get cancer, don't pass away, don't get any illness. You will still get the money back."*
 
 > *"If you put it in your bank, you don't get coverage and you also don't get any interest. Over here, you get both the coverage and the returns."*
 
 ---
 
-## Question 2 — "What happens at 65 when the booster drops off?"
+## Question 2: "What happens at 65 when the booster drops off?"
 
 The answer:
 
-> *"The base — what we call the Accumulator — keeps running. It's lifelong. Plus the non-guaranteed bonuses that have accumulated. So if your $300k cover today is $100k base + $200k booster, then at 65 you still have your $100k base plus bonuses — usually adding up to around $120k of cover.*
+> *"The base, what we call the Accumulator, keeps running. It's lifelong. Plus the non-guaranteed bonuses that have accumulated. So if your $300k cover today is $100k base + $200k booster, then at 65 you still have your $100k base plus bonuses, usually adding up to around $120k of cover.*
 >
 > *And by 65, your obligations are different. Kids grown, mortgage paid, retirement built. You need less cover. The booster falls off when you don't need the high cover anymore. Make sense?"*
 
@@ -245,17 +245,17 @@ The verbatim:
 
 > *"Think of it like a reducing term rider. At the start your booster is quite a lot, but over time the coverage of the booster will start to go down."*
 
-(Note: the source phrasing is slightly imprecise — the booster doesn't *gradually* reduce in modern GPP variants; it drops at 65. Use the cleaner "drops at 65" framing in your delivery.)
+(Note: the source phrasing is slightly imprecise. The booster doesn't *gradually* reduce in modern GPP variants; it drops at 65. Use the cleaner "drops at 65" framing in your delivery.)
 
 ---
 
-## Question 3 — "Can I withdraw my money if I need it?"
+## Question 3: "Can I withdraw my money if I need it?"
 
 The answer:
 
-> *"Yes — but only after the booster expires (so post-65 if you picked drop-off 65). Before that, the cash value is locked into the cover.*
+> *"Yes, but only after the booster expires (so post-65 if you picked drop-off 65). Before that, the cash value is locked into the cover.*
 >
-> *Withdrawal is proportional. If you take out 50% of the accumulator, your cover drops by 50%. So we usually use the Income Drawdown Facility — a structured way to take 5% or 10% per year over 10 years. Better than ad-hoc withdrawals.*
+> *Withdrawal is proportional. If you take out 50% of the accumulator, your cover drops by 50%. So we usually use the Income Drawdown Facility, a structured way to take 5% or 10% per year over 10 years. Better than ad-hoc withdrawals.*
 >
 > *For pre-65 emergencies, this isn't the right plan. That's what your emergency fund is for. You have one, right?"*
 
@@ -267,13 +267,13 @@ The verbatim:
 
 ---
 
-## Question 4 — "If I claim CI, do I still get the death payout?"
+## Question 4: "If I claim CI, do I still get the death payout?"
 
 This is the **accelerated CI** question. Answer it the same way you handled the Day 3 Part 1 disclosure:
 
-> *"Yes — but the death cover is reduced by the claim amount. So if your death cover is $500k and your CI cover is $150k and you claim the full $150k for cancer, your remaining death cover is $350k.*
+> *"Yes, but the death cover is reduced by the claim amount. So if your death cover is $500k and your CI cover is $150k and you claim the full $150k for cancer, your remaining death cover is $350k.*
 >
-> *That's how accelerated CI works — it's drawn down from the death benefit, not stacked on top. It keeps the premium affordable. If you want CI fully stacked on top of death cover, that's a different (more expensive) product structure.*
+> *That's how accelerated CI works: it's drawn down from the death benefit, not stacked on top. It keeps the premium affordable. If you want CI fully stacked on top of death cover, that's a different (more expensive) product structure.*
 >
 > *Does that distinction make sense? Want me to walk through the numbers?"*
 
@@ -283,19 +283,19 @@ The verbatim:
 
 ---
 
-## Question 5 — "What if I lose my job and can't pay?"
+## Question 5: "What if I lose my job and can't pay?"
 
 The answer:
 
 > *"There's a feature called Premium Pass Option. After you've paid premiums for at least 3 years, if you lose your job, you can pause payments for up to 12 months.*
 >
-> *But — important — it's not free money. It's an interest-free loan for the first 12 months. After that, you have 12 months to pay it back interest-free. Beyond that, interest accrues.*
+> *But, important, it's not free money. It's an interest-free loan for the first 12 months. After that, you have 12 months to pay it back interest-free. Beyond that, interest accrues.*
 >
 > *Most clients never use it. But it's there. Your salary's stable for the next few years, right?"*
 
 The verbatim:
 
-> *"There will be a 12-month period where you don't have to pay, but take note this is not free money — you still have to pay back."*
+> *"There will be a 12-month period where you don't have to pay, but take note this is not free money. You still have to pay back."*
 
 The numbers cheat sheet:
 
@@ -312,17 +312,17 @@ The numbers cheat sheet:
 
 ## The handover-to-day-4 transition
 
-If a prospect asks Question 1, 2, 3, 4, or 5 — they're curious. Today's answers handle them.
+If a prospect asks Question 1, 2, 3, 4, or 5, they're curious. Today's answers handle them.
 
 But if they ask:
 
 - *"GPP is too expensive vs Term"*
-- *"Whole life is overkill — just want pure protection"*
+- *"Whole life is overkill, just want pure protection"*
 - *"I already have CI cover"*
 - *"Why pay for cover I might never use?"*
 - *"I'd rather buy term and invest the difference"*
 
-— those are **objections**, not questions. They need the conviction stories from Day 4 Part 1. Recognise the difference: a question opens a door; an objection slams one shut.
+Those are **objections**, not questions. They need the conviction stories from Day 4 Part 1. Recognise the difference: a question opens a door; an objection slams one shut.
 
 ---
 
@@ -334,7 +334,7 @@ But if they ask:
 
 ### "What about pre-existing conditions?"
 
-> *"Hard exclusion. Anything pre-existing or any surgery before the policy starts is not covered. That's why I'd recommend buying when you're young and healthy — every year of delay risks something showing up that locks you out."*
+> *"Hard exclusion. Anything pre-existing or any surgery before the policy starts is not covered. That's why I'd recommend buying when you're young and healthy. Every year of delay risks something showing up that locks you out."*
 
 The verbatim:
 
@@ -346,7 +346,7 @@ The verbatim:
 
 ### "What about Vitality?"
 
-> *"Vitality Platinum optional enrolment maintains the Power-Up Dollar bonus declining schedule — without it, the first-year boost (e.g. +15% on 3x) reduces yearly. With Vitality Platinum, the boost grows (up to 37.5% of basic cover on 5x). Worth setting up; we'll cover it at delivery."*
+> *"Vitality Platinum optional enrolment maintains the Power-Up Dollar bonus declining schedule. Without it, the first-year boost (e.g. +15% on 3x) reduces yearly. With Vitality Platinum, the boost grows (up to 37.5% of basic cover on 5x). Worth setting up; we'll cover it at delivery."*
 
 ---
 
@@ -369,7 +369,7 @@ The verbatim:
 
 3. **What is the cash-value reframe used to defend GPP against bank/FD comparisons?**
 - A) "Higher returns than any equity index"
-- B) "Killing two birds with one stone — coverage AND returns" ✓
+- B) "Killing two birds with one stone: coverage AND returns" ✓
 - C) "Better than CPF Special Account"
 - D) "Tax-free withdrawals at any age"
 
@@ -415,7 +415,7 @@ The verbatim:
 
 **Why:** Day 3 Part 2 prescribes the pattern: fact (10s) + analogy (10s) + closing question that builds micro-commit (10s).
 
-9. **A prospect asks "Can I withdraw my money if I need it?" — what is the correct answer per Day 3?**
+9. **A prospect asks "Can I withdraw my money if I need it?" What is the correct answer per Day 3?**
 - A) Yes, anytime, with no impact on cover
 - B) Yes after the booster expires; withdrawal is proportional and reduces cover; structured via Income Drawdown Facility ✓
 - C) No, GPP has no surrender value
