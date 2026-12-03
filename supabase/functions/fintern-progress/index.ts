@@ -36,6 +36,12 @@ Deno.serve((req) => {
         const { error } = await db.from('user_access_tiers').update({ tier_level: 'papers_taker' }).eq('user_id', userId).eq('tier_level', 'explorer');
         return { error: error?.message ?? null };
       },
+      cmfasAttempts: async (userId) => {
+        // shortcut: the newest 1000 sittings only (the API's row cap); page it if anyone ever gets near that.
+        const { data, error } = await db.from('cmfas_attempts').select('module, total, mode, taken_at')
+          .eq('user_id', userId).order('taken_at', { ascending: false }).limit(1000);
+        return { rows: (data ?? []) as { module: string; total: number; mode: string | null; taken_at: string }[], error: error?.message ?? null };
+      },
     }),
   });
 });

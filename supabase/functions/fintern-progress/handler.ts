@@ -8,6 +8,9 @@
 // Leo, 2026-10-21: also when they first opened the Academy (a check-in that
 // evening), and once Day 14 is done The MoneyBees opens First 60 Days for them
 // (`open_first_60: true`): explorer becomes papers_taker, never anything else.
+//
+// Leo, 2026-12-03: also their CMFAS Prep practice per paper (same login), so
+// The MoneyBees can tell them to book a paper once they are halfway through it.
 
 import { sameSecret } from '../create-fintern-account/handler.ts'
 
@@ -23,6 +26,20 @@ export interface Reader {
   tier(userId: string): Promise<{ tier: string | null; error: string | null }>
   /** explorer to papers_taker, touching no other tier. */
   openFirst60(userId: string): Promise<{ error: string | null }>
+  /** Their CMFAS Prep sittings (cmfas_attempts): paper, questions in it, mode, when. */
+  cmfasAttempts(userId: string): Promise<{ rows: { module: string; total: number; mode: string | null; taken_at: string }[]; error: string | null }>
+}
+
+/** Questions answered and the last sitting per paper. A retest of their mistakes repeats questions, so it is not counted. */
+export function cmfasPractice(rows: { module: string; total: number; mode: string | null; taken_at: string }[]) {
+  const out: Record<string, { answered: number; last_at: string }> = {}
+  for (const r of rows) {
+    if (r.mode === 'mistakes') continue
+    const m = (out[r.module] ??= { answered: 0, last_at: r.taken_at })
+    m.answered += Number(r.total) || 0
+    if (r.taken_at > m.last_at) m.last_at = r.taken_at
+  }
+  return out
 }
 
 /** The tiers First 60 Days opens for (src/lib/tiers.ts, pre-rnf-track). */
@@ -53,10 +70,12 @@ export async function handle(req: Request, deps: { secret: string; reader: () =>
     const opened = await reader.openFirst60(prof.id)
     if (opened.error) return json({ error: opened.error }, 500)
   }
-  const [seen, tier] = await Promise.all([reader.firstSeen(prof.id), reader.tier(prof.id)])
+  const [seen, tier, cmfas] = await Promise.all([reader.firstSeen(prof.id), reader.tier(prof.id), reader.cmfasAttempts(prof.id)])
   if (seen.error || tier.error) return json({ error: seen.error ?? tier.error }, 500)
   return json({
     found: true, days_done: days.length, last_done_at: last, finished,
     first_login_at: seen.at, first_60_open: FIRST_60_TIERS.includes(tier.tier ?? ''),
+    // A failed CMFAS read leaves it out rather than failing the Academy check-ins.
+    ...(cmfas.error ? {} : { cmfas: cmfasPractice(cmfas.rows) }),
   })
 }
