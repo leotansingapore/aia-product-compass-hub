@@ -252,7 +252,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "week": 5,
     "dayInWeek": 3,
     "title": "Your Personal Activity Scorecard - Weekly Ratios & FYC x 4",
-    "duration": 20,
+    "duration": 25,
     "hasReflection": false,
     "hasQuiz": true
   },
@@ -360,7 +360,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "week": 7,
     "dayInWeek": 3,
     "title": "Building the Prospect List - Project 1000",
-    "duration": 25,
+    "duration": 30,
     "hasReflection": false,
     "hasQuiz": true
   },
@@ -369,7 +369,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "week": 7,
     "dayInWeek": 4,
     "title": "Digital Influence - Setting Up Your Presence",
-    "duration": 20,
+    "duration": 25,
     "hasReflection": false,
     "hasQuiz": true
   },
@@ -431,7 +431,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 47,
     "week": 8,
     "dayInWeek": 5,
-    "title": "ARQ — Asking the Right Questions (SPIN as the Grammar)",
+    "title": "Asking the Right Questions (SPIN as the Grammar)",
     "duration": 25,
     "hasReflection": false,
     "hasQuiz": true

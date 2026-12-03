@@ -17,8 +17,8 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 1,
     "week": 1,
     "dayInWeek": 1,
-    "title": "Pro Achiever 3.0 — APA Foundations — What It Is + The Signature Pitch Concept",
-    "duration": 55,
+    "title": "Pro Achiever 3.0: APA Foundations: Client Pain Points + Product Knowledge",
+    "duration": 45,
     "hasReflection": false,
     "hasQuiz": true
   },
@@ -26,8 +26,8 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 2,
     "week": 1,
     "dayInWeek": 2,
-    "title": "Pro Achiever 3.0 — Run the Meeting — Fact-Find + 7-Phase Pitch Flow",
-    "duration": 55,
+    "title": "Pro Achiever 3.0: The Appointment Flow: Phase 0 → Phase 5B",
+    "duration": 60,
     "hasReflection": false,
     "hasQuiz": true
   },
@@ -35,7 +35,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 3,
     "week": 1,
     "dayInWeek": 3,
-    "title": "Pro Achiever 3.0 — The Math + The Q&A — Numbers, Charges, Top 5 Client Questions",
+    "title": "Pro Achiever 3.0: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -44,7 +44,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 4,
     "week": 1,
     "dayInWeek": 4,
-    "title": "Pro Achiever 3.0 — Defence + Expansion — Top 5 Objections + Cross-sell",
+    "title": "Pro Achiever 3.0: Defence: Top 5 Cross-Shop Objections + Risk Disclosure Reframes",
     "duration": 65,
     "hasReflection": false,
     "hasQuiz": true
@@ -53,7 +53,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 5,
     "week": 1,
     "dayInWeek": 5,
-    "title": "Pro Achiever 3.0 — Compliance + Close — Disclosures, Paperwork, Post-Close Referral Architecture",
+    "title": "Pro Achiever 3.0: Competitor Analysis + Restructure Plays: Attack, Defend, Convert",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -62,7 +62,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 6,
     "week": 2,
     "dayInWeek": 1,
-    "title": "Pro Lifetime Protector — PLP Foundations — Two-in-One Plan + Lifeboat-on-the-Ship",
+    "title": "Pro Lifetime Protector: PLP Foundations: Two-in-One Plan + Lifeboat-on-the-Ship",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -71,7 +71,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 7,
     "week": 2,
     "dayInWeek": 2,
-    "title": "Pro Lifetime Protector — Run the Meeting — Fact-Find + 5-Step Pitch Flow",
+    "title": "Pro Lifetime Protector: Run the Meeting: Fact-Find + 5-Step Pitch Flow",
     "duration": 60,
     "hasReflection": false,
     "hasQuiz": true
@@ -80,7 +80,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 8,
     "week": 2,
     "dayInWeek": 3,
-    "title": "Pro Lifetime Protector — The Math + The Q&A — Premium Charges, LCC, Top 5 Questions",
+    "title": "Pro Lifetime Protector: The Math + The Q&A: Premium Charges, LCC, Top 5 Questions",
     "duration": 60,
     "hasReflection": false,
     "hasQuiz": true
@@ -89,7 +89,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 9,
     "week": 2,
     "dayInWeek": 4,
-    "title": "Pro Lifetime Protector — Defence + Expansion — PLP-vs-GPP/APA/Term + Cross-sell",
+    "title": "Pro Lifetime Protector: Defence + Expansion: PLP-vs-GPP/APA/Term + Cross-sell",
     "duration": 65,
     "hasReflection": false,
     "hasQuiz": true
@@ -98,7 +98,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 10,
     "week": 2,
     "dayInWeek": 5,
-    "title": "Pro Lifetime Protector — Compliance + Close — ILP Disclosures, Budget-Choice Close, Retention",
+    "title": "Pro Lifetime Protector: Compliance + Close: ILP Disclosures, Budget-Choice Close, Retention",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -107,7 +107,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 11,
     "week": 3,
     "dayInWeek": 1,
-    "title": "Guaranteed Protect Plus — GPP Foundations — What It Is + The Rocket-Ship Diagram",
+    "title": "Guaranteed Protect Plus: GPP Foundations: What It Is + The Rocket-Ship Diagram",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -116,7 +116,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 12,
     "week": 3,
     "dayInWeek": 2,
-    "title": "Guaranteed Protect Plus — Run the Meeting — Fact-Find + 6-Phase Pitch Flow",
+    "title": "Guaranteed Protect Plus: Run the Meeting: Fact-Find + 6-Phase Pitch Flow",
     "duration": 60,
     "hasReflection": false,
     "hasQuiz": true
@@ -125,7 +125,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 13,
     "week": 3,
     "dayInWeek": 3,
-    "title": "Guaranteed Protect Plus — The Math + The Q&A — Numbers, Charges, Top 5 Client Questions",
+    "title": "Guaranteed Protect Plus: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -134,7 +134,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 14,
     "week": 3,
     "dayInWeek": 4,
-    "title": "Guaranteed Protect Plus — Defence + Expansion — Top 5 Objections + Cross-sell",
+    "title": "Guaranteed Protect Plus: Defence + Expansion: Top 5 Objections + Cross-sell",
     "duration": 65,
     "hasReflection": false,
     "hasQuiz": true
@@ -143,7 +143,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 15,
     "week": 3,
     "dayInWeek": 5,
-    "title": "Guaranteed Protect Plus — Compliance + Close — Disclosures, Four-Hoops Close, Paperwork, Delivery",
+    "title": "Guaranteed Protect Plus: Compliance + Close: Disclosures, Four-Hoops Close, Paperwork, Delivery",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -152,7 +152,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 16,
     "week": 4,
     "dayInWeek": 1,
-    "title": "Ultimate Critical Cover — UCC Foundations — Pure-CI Distinction + Multi-Claim Staircase",
+    "title": "Ultimate Critical Cover: UCC Foundations: Pure-CI Distinction + Multi-Claim Staircase",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -161,7 +161,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 17,
     "week": 4,
     "dayInWeek": 2,
-    "title": "Ultimate Critical Cover — Run the Meeting — 5 Power Questions + 5-Phase Pitch Flow",
+    "title": "Ultimate Critical Cover: Run the Meeting: 5 Power Questions + 5-Phase Pitch Flow",
     "duration": 60,
     "hasReflection": false,
     "hasQuiz": true
@@ -170,7 +170,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 18,
     "week": 4,
     "dayInWeek": 3,
-    "title": "Ultimate Critical Cover — The Math + The Q&A — Caps, Enhancer Mechanics, Top 5 Questions",
+    "title": "Ultimate Critical Cover: The Math + The Q&A: Caps, Enhancer Mechanics, Top 5 Questions",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -179,7 +179,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 19,
     "week": 4,
     "dayInWeek": 4,
-    "title": "Ultimate Critical Cover — Defence + Expansion — 5 Objections + GPP+UCC Canonical Pair",
+    "title": "Ultimate Critical Cover: Defence + Expansion: 5 Objections + GPP+UCC Canonical Pair",
     "duration": 65,
     "hasReflection": false,
     "hasQuiz": true
@@ -188,7 +188,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 20,
     "week": 4,
     "dayInWeek": 5,
-    "title": "Ultimate Critical Cover — Compliance + Close — 6 Compliance Pillars + Term-Then-Rider Close",
+    "title": "Ultimate Critical Cover: Compliance + Close: 6 Compliance Pillars + Term-Then-Rider Close",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -197,7 +197,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 21,
     "week": 5,
     "dayInWeek": 1,
-    "title": "HealthShield Gold Max — HSGM Foundations — What It Is + First-Line-of-Defence + Travel Package",
+    "title": "HealthShield Gold Max: HSGM Foundations: What It Is + First-Line-of-Defence + Travel Package",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -206,7 +206,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 22,
     "week": 5,
     "dayInWeek": 2,
-    "title": "HealthShield Gold Max — Run the Meeting — Fact-Find + 8-Phase Pitch Flow",
+    "title": "HealthShield Gold Max: Run the Meeting: Fact-Find + 8-Phase Pitch Flow",
     "duration": 60,
     "hasReflection": false,
     "hasQuiz": true
@@ -215,7 +215,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 23,
     "week": 5,
     "dayInWeek": 3,
-    "title": "HealthShield Gold Max — The Math + The Q&A — Numbers, Charges, Top 5 Client Questions",
+    "title": "HealthShield Gold Max: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -224,7 +224,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 24,
     "week": 5,
     "dayInWeek": 4,
-    "title": "HealthShield Gold Max — Defence + Expansion — Top 5 Objections + Cross-sell",
+    "title": "HealthShield Gold Max: Defence + Expansion: Top 5 Objections + Cross-sell",
     "duration": 65,
     "hasReflection": false,
     "hasQuiz": true
@@ -233,7 +233,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 25,
     "week": 5,
     "dayInWeek": 5,
-    "title": "HealthShield Gold Max — Compliance + Close — Disclosures, Two-Option Close, Paperwork, Delivery",
+    "title": "HealthShield Gold Max: Compliance + Close: Disclosures, Two-Option Close, Paperwork, Delivery",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -242,7 +242,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 26,
     "week": 6,
     "dayInWeek": 1,
-    "title": "Solitaire PA — Solitaire PA Foundations — Universal-Fit + Partial-Disability Gap",
+    "title": "Solitaire PA: Solitaire PA Foundations: Universal-Fit + Partial-Disability Gap",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -251,7 +251,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 27,
     "week": 6,
     "dayInWeek": 2,
-    "title": "Solitaire PA — Run the Meeting — Fact-Find + 7-Phase Pitch Flow",
+    "title": "Solitaire PA: Run the Meeting: Fact-Find + 7-Phase Pitch Flow",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -260,7 +260,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 28,
     "week": 6,
     "dayInWeek": 3,
-    "title": "Solitaire PA — The Math + The Q&A — 4 Plans × 8 Benefits + Top 5 Questions",
+    "title": "Solitaire PA: The Math + The Q&A: 4 Plans × 8 Benefits + Top 5 Questions",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -269,7 +269,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 29,
     "week": 6,
     "dayInWeek": 4,
-    "title": "Solitaire PA — Defence + Expansion — Top 5 Objections + Total Wealth Bucket 4",
+    "title": "Solitaire PA: Defence + Expansion: Top 5 Objections + Total Wealth Bucket 4",
     "duration": 55,
     "hasReflection": false,
     "hasQuiz": true
@@ -278,7 +278,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 30,
     "week": 6,
     "dayInWeek": 5,
-    "title": "Solitaire PA — Compliance + Close — Disclosures, Direct Close, Self-Claim Handoff",
+    "title": "Solitaire PA: Compliance + Close: Disclosures, Direct Close, Self-Claim Handoff",
     "duration": 50,
     "hasReflection": false,
     "hasQuiz": true
@@ -287,7 +287,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 31,
     "week": 7,
     "dayInWeek": 1,
-    "title": "Platinum Wealth Venture — PWV Foundations — 5-Min Intro + THE Drawing Concept",
+    "title": "Platinum Wealth Venture: PWV Foundations: 5-Min Intro + THE Drawing Concept",
     "duration": 70,
     "hasReflection": false,
     "hasQuiz": true
@@ -296,7 +296,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 32,
     "week": 7,
     "dayInWeek": 2,
-    "title": "Platinum Wealth Venture — Run the Meeting — 16-Point Discovery + 7-Phase Pitch Flow",
+    "title": "Platinum Wealth Venture: Run the Meeting: 16-Point Discovery + 7-Phase Pitch Flow",
     "duration": 65,
     "hasReflection": false,
     "hasQuiz": true
@@ -305,7 +305,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 33,
     "week": 7,
     "dayInWeek": 3,
-    "title": "Platinum Wealth Venture — The Math + The Q&A — Healthcare Cost Angle, Color-Coded Review, Top 5 Questions",
+    "title": "Platinum Wealth Venture: The Math + The Q&A: Healthcare Cost Angle, Color-Coded Review, Top 5 Questions",
     "duration": 60,
     "hasReflection": false,
     "hasQuiz": true
@@ -314,7 +314,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 34,
     "week": 7,
     "dayInWeek": 4,
-    "title": "Platinum Wealth Venture — Defence + Expansion — Top 5 Objections + APA→PWV Restructure",
+    "title": "Platinum Wealth Venture: Defence + Expansion: Top 5 Objections + APA→PWV Restructure",
     "duration": 65,
     "hasReflection": false,
     "hasQuiz": true
@@ -323,7 +323,7 @@ export const DAY_SUMMARIES: DaySummary[] = [
     "dayNumber": 35,
     "week": 7,
     "dayInWeek": 5,
-    "title": "Platinum Wealth Venture — Compliance + Close — ILP Disclosures + Gentle Close + 12-Item Execution Checklist",
+    "title": "Platinum Wealth Venture: Compliance + Close: ILP Disclosures + Gentle Close + 12-Item Execution Checklist",
     "duration": 65,
     "hasReflection": false,
     "hasQuiz": true

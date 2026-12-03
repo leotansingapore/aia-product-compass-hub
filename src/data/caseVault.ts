@@ -346,7 +346,7 @@ export const CASES: CaseEntry[] = [
       "The retirement healthcare funding angle",
       "Source-of-funds vs needs (LHS / RHS ledger)",
     ],
-    sourcePath: sourcePath("PWV", "case-l--the-citibank-piw-sgd-redirect"),
+    sourcePath: sourcePath("PWV", "case-l-the-citibank-piw-sgd-redirect"),
   },
   {
     id: "pwv-m",
@@ -364,7 +364,7 @@ export const CASES: CaseEntry[] = [
     ],
     sourcePath: sourcePath(
       "PWV",
-      "case-m--the-pre-retiree-oa-redirect-retirement-healthcare-funding"
+      "case-m-the-pre-retiree-oa-redirect-retirement-healthcare-funding"
     ),
   },
   {
@@ -383,7 +383,7 @@ export const CASES: CaseEntry[] = [
     ],
     sourcePath: sourcePath(
       "PWV",
-      "case-n--the-manulife-multi-policy-dbs-banker-portfolio"
+      "case-n-the-manulife-multi-policy-dbs-banker-portfolio"
     ),
   },
   {
@@ -403,7 +403,7 @@ export const CASES: CaseEntry[] = [
     ],
     sourcePath: sourcePath(
       "PWV",
-      "case-o--the-pre-retiree-72kmo-retirement-target"
+      "case-o-the-pre-retiree-72kmo-retirement-target"
     ),
   },
   {
@@ -439,7 +439,7 @@ export const CASES: CaseEntry[] = [
     drawings: ["The 4-quadrant coverage grid", "The before / after restructure"],
     sourcePath: sourcePath(
       "UCC",
-      'case-u1--the-company-insurance-exposure-full-suite-close'
+      'case-u1-the-company-insurance-exposure-full-suite-close'
     ),
   },
   {
@@ -459,7 +459,7 @@ export const CASES: CaseEntry[] = [
     ],
     sourcePath: sourcePath(
       "UCC",
-      "case-u2--the-young-adults-200mo-whole-life-restructure"
+      "case-u2-the-young-adults-200mo-whole-life-restructure"
     ),
   },
   {
@@ -479,7 +479,7 @@ export const CASES: CaseEntry[] = [
     ],
     sourcePath: sourcePath(
       "UCC",
-      "case-u3--the-gpp-only-upsell-to-add-early-ci"
+      "case-u3-the-gpp-only-upsell-to-add-early-ci"
     ),
   },
   {
@@ -499,7 +499,7 @@ export const CASES: CaseEntry[] = [
     ],
     sourcePath: sourcePath(
       "UCC",
-      "case-u4--the-pre-retiree-ci-restructure-to-standalone-multi-claim"
+      "case-u4-the-pre-retiree-ci-restructure-to-standalone-multi-claim"
     ),
   },
   {
@@ -540,7 +540,7 @@ export const CASES: CaseEntry[] = [
     drawings: ["The Term vs Life comparison", "The 4-quadrant coverage grid"],
     sourcePath: sourcePath(
       "GPP",
-      "case-g1--the-25-yo-first-time-1m-term-buyer"
+      "case-g1-the-25-yo-first-time-1m-term-buyer"
     ),
   },
   {
@@ -557,7 +557,7 @@ export const CASES: CaseEntry[] = [
     drawings: ["GPP vs UCC comparison", "The Term vs Life comparison"],
     sourcePath: sourcePath(
       "GPP",
-      "case-g2--the-singlife-elite-term-price-comparison"
+      "case-g2-the-singlife-elite-term-price-comparison"
     ),
   },
   {
@@ -572,7 +572,7 @@ export const CASES: CaseEntry[] = [
       "Cheap during NS, but no multi-claim CI, no recurring benefits. Needs supplementation post-NS",
     tags: ["nsf", "mindef", "singlife", "post-ns"],
     drawings: ["The 4-quadrant coverage grid", "GPP vs UCC comparison"],
-    sourcePath: sourcePath("GPP", "case-g3--the-mindef-singlife-enlistee"),
+    sourcePath: sourcePath("GPP", "case-g3-the-mindef-singlife-enlistee"),
   },
 
   // ─── HSGM — 3 cases ────────────────────────────────────────────────────
@@ -590,7 +590,7 @@ export const CASES: CaseEntry[] = [
     drawings: ["Hospital plan with / without rider", "Plan A vs B vs C ward comparison"],
     sourcePath: sourcePath(
       "HSGM",
-      "case-h1--the-hsg-b-lite--no-rider-upgrade"
+      "case-h1-the-hsg-b-lite--no-rider-upgrade"
     ),
   },
   {
@@ -607,7 +607,7 @@ export const CASES: CaseEntry[] = [
     drawings: ["Hospital plan with / without rider"],
     sourcePath: sourcePath(
       "HSGM",
-      "case-h2--the-ge-p-optimum-private-hospital-cross-shop"
+      "case-h2-the-ge-p-optimum-private-hospital-cross-shop"
     ),
   },
   {
@@ -624,7 +624,7 @@ export const CASES: CaseEntry[] = [
     drawings: ["Hospital plan with / without rider", "Plan A vs B vs C ward comparison"],
     sourcePath: sourcePath(
       "HSGM",
-      "case-h3--the-parents-plan-upgrade-for-multi-generational-coverage"
+      "case-h3-the-parents-plan-upgrade-for-multi-generational-coverage"
     ),
   },
 
@@ -641,7 +641,7 @@ export const CASES: CaseEntry[] = [
       "$200/mo Singlife death/TPD/CI cancelled → $36/mo SPA + HSGM (basic medical)",
     tags: ["young-adult", "singlife", "wrong-coverage", "redirect"],
     drawings: ["The 4-quadrant coverage grid", "Accident vs hospital coverage scope"],
-    sourcePath: sourcePath("SPA", "case-s1--the-young-singlife-client-redirect"),
+    sourcePath: sourcePath("SPA", "case-s1-the-young-singlife-client-redirect"),
   },
   {
     id: "spa-s2",
@@ -655,7 +655,7 @@ export const CASES: CaseEntry[] = [
       "$12/mo more → 2.5× cover for death/disability/dismemberment + more reimbursement",
     tags: ["spa", "upsell", "plan-tiers"],
     drawings: ["Accident vs hospital coverage scope"],
-    sourcePath: sourcePath("SPA", "case-s2--the-plan-1-vs-plan-2-upsell"),
+    sourcePath: sourcePath("SPA", "case-s2-the-plan-1-vs-plan-2-upsell"),
   },
   {
     id: "spa-s3",
@@ -671,7 +671,7 @@ export const CASES: CaseEntry[] = [
     drawings: ["Accident vs hospital coverage scope"],
     sourcePath: sourcePath(
       "SPA",
-      "case-s3--parents-accident-coverage-multi-generational"
+      "case-s3-parents-accident-coverage-multi-generational"
     ),
   },
 
@@ -693,7 +693,7 @@ export const CASES: CaseEntry[] = [
     ],
     sourcePath: sourcePath(
       "PLP",
-      "case-p1--the-young-adult-200mo-bundled-whole-life-restructure"
+      "case-p1-the-young-adult-200mo-bundled-whole-life-restructure"
     ),
   },
   {
@@ -713,7 +713,7 @@ export const CASES: CaseEntry[] = [
     ],
     sourcePath: sourcePath(
       "PLP",
-      "case-p2--the-pre-retiree-ntuc-living-policy-cash-unlock"
+      "case-p2-the-pre-retiree-ntuc-living-policy-cash-unlock"
     ),
   },
   {
@@ -730,7 +730,7 @@ export const CASES: CaseEntry[] = [
     drawings: ["The Term vs Life comparison"],
     sourcePath: sourcePath(
       "PLP",
-      "case-p3--when-plp-is-genuinely-the-right-answer-legacy-floor"
+      "case-p3-when-plp-is-genuinely-the-right-answer-legacy-floor"
     ),
   },
 ];
