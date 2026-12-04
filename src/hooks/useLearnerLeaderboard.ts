@@ -65,7 +65,10 @@ async function fetchLeaderboard(
     throw new Error(`get_learner_leaderboard: ${msg}`);
   }
 
-  const rows: LeaderboardRow[] = ((data ?? []) as RpcRow[]).map((r, idx) => {
+  // Learners with 0 points stay off the board (Leo 2026-12-04); every consumer
+  // (page, podium, rank card) then ranks and counts only people who scored.
+  const scored = ((data ?? []) as RpcRow[]).filter((r) => toNum(r.total_points) > 0);
+  const rows: LeaderboardRow[] = scored.map((r, idx) => {
     const breakdown: PointBreakdown = {
       first14Days: toNum(r.first_14_days),
       first60Days: toNum(r.first_60_days),

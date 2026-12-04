@@ -46,9 +46,9 @@ describe("leaderboard after a First 14 Days completion", () => {
       <QueryClientProvider client={qc}>{children}</QueryClientProvider>
     );
 
-    // Hub: the rank card loads 0 pts.
+    // Hub: with 0 pts the learner is not on the board yet.
     const board = renderHook(() => useLearnerLeaderboard(USER, "explorer"), { wrapper });
-    await waitFor(() => expect(board.result.current.data?.[0].totalPoints).toBe(0));
+    await waitFor(() => expect(board.result.current.data).toEqual([]));
     board.unmount(); // learner opens Day 1
 
     const progress = renderHook(() => useFirst14DaysProgress(), { wrapper });
