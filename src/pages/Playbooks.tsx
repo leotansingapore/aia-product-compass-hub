@@ -267,7 +267,8 @@ export default function Playbooks() {
               />
             </div>
           )}
-          {user && (
+          {/* The empty My Playbooks state carries its own create button. */}
+          {user && !(tab === "mine" && myPlaybooks.length === 0) && (
             <Button onClick={() => { setTitle(""); setDescription(""); setCreateOpen(true); }} className="gap-2 shrink-0">
               <Plus className="h-4 w-4" /> New Playbook
             </Button>
