@@ -176,4 +176,4 @@ The recordings matter more than the videos. *"Watching 10,000 hours of someone d
 
 - Live module: [/product/finternship-online](/product/finternship-online) - Supabase product, 24 sections (Weeks 0-21 + sync-ups + cold-market sessions)
 - Key Looms / YouTube: Week 0 `3dbda27b81f24a089e766702348c3076`, Week 9 `a7a20fab3fa64755a2d93dde338e35f5`, plus YouTube originals for Weeks 1-3 and 11-12
-- Pairs with: [/product/appointment-setting](/product/appointment-setting) (Phase 0 mechanics), [/product/warm-market-flow](/product/warm-market-flow) (warm prospecting), [/product/concept-drawings](/product/concept-drawings) (Week 3 fundamentals drawn on paper), [/product/financial-presenter-walkthrough](/product/financial-presenter-walkthrough) (Week 11 product pitching tool)
+- Pairs with: [Appointment Setting cheat sheet](/cheat-sheets/core-training/appointment-setting) (Phase 0 mechanics), [/product/warm-market-flow](/product/warm-market-flow) (warm prospecting), [/product/concept-drawings](/product/concept-drawings) (Week 3 fundamentals drawn on paper), [/product/financial-presenter-walkthrough](/product/financial-presenter-walkthrough) (Week 11 product pitching tool)
