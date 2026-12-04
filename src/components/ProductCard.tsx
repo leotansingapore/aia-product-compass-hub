@@ -331,6 +331,7 @@ export const ProductCard = memo(function ProductCard({
             </div>
           )}
 
+          {(highlights.length > 0 || tags.length > 0) && (
           <div className="flex flex-1 flex-col border-t border-border/60 pt-3">
             {highlights.length > 0 ? (
               <div className="space-y-2">
@@ -366,6 +367,7 @@ export const ProductCard = memo(function ProductCard({
               </div>
             ) : null}
           </div>
+          )}
 
           <Button
             type="button"
