@@ -1,6 +1,6 @@
 import { Suspense, lazy } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { ChevronRight, ClipboardList, Loader2, Sparkles } from "lucide-react";
+import { ChevronRight, Loader2, Sparkles } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 // Lazy each child so loading /next-60-days doesn't pull the (much heavier)
@@ -27,24 +27,9 @@ export default function PostRnfTrack() {
 
   return (
     <div className="space-y-4" data-testid="post-rnf-page">
-      {/* Landing view only: on assignment and AIA pages the cards repeat the tab below and push the content down. */}
+      {/* Landing view only, so it does not push assignment and AIA content down. Assignments has its own tab below. */}
       {view === "next60" && (
       <div className="max-w-3xl mx-auto space-y-2.5">
-        <Link
-          to="/learning-track/post-rnf/assignments"
-          className="group relative flex items-center gap-4 rounded-2xl border border-primary/20 bg-gradient-to-r from-primary/10 via-primary/5 to-transparent p-4 sm:p-5 transition-all hover:border-primary/40 hover:shadow-md"
-        >
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/15 text-primary">
-            <ClipboardList className="h-6 w-6" />
-          </div>
-          <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Required</p>
-            <h3 className="text-base font-bold font-serif leading-snug">Assignments</h3>
-            <p className="text-xs text-muted-foreground line-clamp-1">Weekly deliverables that turn the lessons into real reps with real prospects.</p>
-          </div>
-          <ChevronRight className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
-        </Link>
-
         <Link
           to="/learning-track/product-mastery"
           className="group relative flex items-center gap-4 rounded-2xl border border-primary/20 bg-gradient-to-r from-primary/10 via-primary/5 to-transparent p-4 sm:p-5 transition-all hover:border-primary/40 hover:shadow-md"

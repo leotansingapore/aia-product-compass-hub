@@ -41,7 +41,7 @@ test.describe("Learning Track — recruit flow", () => {
 
     await page.goto("/learning-track/post-rnf");
     await expect(page.getByTestId("post-rnf-page")).toBeVisible({ timeout: 15_000 });
-    await expect(page.getByRole("heading", { name: "Assignments" }).first()).toBeVisible();
+    await expect(page.getByRole("tab", { name: "Assignments" })).toBeVisible();
   });
 
   test("loads resource hub", async ({ page }) => {
