@@ -1,9 +1,12 @@
 // deno test supabase/functions/fintern-progress/handler.test.ts
 import { assertEquals } from "https://deno.land/std@0.190.0/testing/asserts.ts";
-import { handle, type Reader } from "./handler.ts";
+import { handle, type F60Row, type Reader } from "./handler.ts";
 
 type Attempt = { module: string; total: number; mode: string | null; taken_at: string };
-type Fake = { seen?: string | null; tier?: string; opened?: string[]; attempts?: Attempt[]; cmfasError?: string };
+type Fake = {
+  seen?: string | null; tier?: string; opened?: string[]; attempts?: Attempt[]; cmfasError?: string;
+  f60?: F60Row[]; open14?: { day_number: number; quiz_attempts: number }[]; subs?: { item_id: string; submitted_at: string }[]; f60Error?: string; subsError?: string;
+};
 function fakeReader(rows: { day_number: number; quiz_passed_at: string }[] | null, asked: string[] = [], f: Fake = {}): Reader {
   let tier = f.tier ?? 'explorer';
   return {
@@ -13,6 +16,9 @@ function fakeReader(rows: { day_number: number; quiz_passed_at: string }[] | nul
     tier: async () => ({ tier, error: null }),
     openFirst60: async (id) => { f.opened?.push(id); if (tier === 'explorer') tier = 'papers_taker'; return { error: null }; },
     cmfasAttempts: async () => ({ rows: f.attempts ?? [], error: f.cmfasError ?? null }),
+    first60: async () => ({ rows: f.f60 ?? [], error: f.f60Error ?? null }),
+    openQuizzes14: async () => ({ rows: f.open14 ?? [], error: null }),
+    submissions: async () => ({ rows: f.subs ?? [], error: f.subsError ?? null }),
   };
 }
 const post = (body: unknown, secret?: string) => new Request('https://x/fintern-progress', {
@@ -42,7 +48,8 @@ Deno.test('days done, the latest, and Day 14 as finished', async () => {
     { day_number: 1, quiz_passed_at: '2026-10-15T02:00:00Z' },
     { day_number: 2, quiz_passed_at: '2026-10-17T02:00:00Z' },
   ], asked);
-  assertEquals(await r.json(), { found: true, days_done: 2, last_done_at: '2026-10-17T02:00:00Z', finished: false, first_login_at: null, first_60_open: false, cmfas: {} });
+  assertEquals(await r.json(), { found: true, days_done: 2, last_done_at: '2026-10-17T02:00:00Z', finished: false, first_login_at: null, first_60_open: false, cmfas: {},
+    first_60: { days_done: 0, last_done_at: null, finished: false }, assignments: {}, quiz_retries: [] });
   assertEquals(asked, ['a@b.co']);
   const all = Array.from({ length: 14 }, (_, i) => ({ day_number: i + 1, quiz_passed_at: `2026-10-${String(10 + i).padStart(2, '0')}T02:00:00Z` }));
   assertEquals((await (await run(post({ email: 'a@b.co' }, 's3cret'), all)).json()).finished, true);
@@ -97,4 +104,35 @@ Deno.test('a failed CMFAS read leaves cmfas out and still answers the Academy pa
   assertEquals(r.status, 200);
   const j = await r.json();
   assertEquals([j.finished, 'cmfas' in j], [true, false]);
+});
+
+const f60 = (day_number: number, quiz_passed_at: string | null, quiz_attempts = 1, reflection_submitted_at: string | null = null): F60Row =>
+  ({ day_number, quiz_passed_at, quiz_attempts, reflection_submitted_at });
+Deno.test('First 60 Days: passed quizzes count, Day 60 by its reflection alone, the latest done (Leo, 2026-12-04)', async () => {
+  const j = await (await run(post({ email: 'a@b.co' }, 's3cret'), [], [], { f60: [
+    f60(1, '2026-11-01T02:00:00Z'), f60(2, '2026-11-03T02:00:00Z'), f60(3, null, 4), f60(60, null, 0, '2026-11-05T02:00:00Z'),
+  ] })).json();
+  assertEquals(j.first_60, { days_done: 3, last_done_at: '2026-11-05T02:00:00Z', finished: true });
+  const k = await (await run(post({ email: 'a@b.co' }, 's3cret'), [], [], { f60: [f60(59, '2026-11-04T02:00:00Z'), f60(60, null, 0)] })).json();
+  assertEquals(k.first_60, { days_done: 1, last_done_at: '2026-11-04T02:00:00Z', finished: false });
+});
+Deno.test('quizzes tried and not passed, in both tracks', async () => {
+  const j = await (await run(post({ email: 'a@b.co' }, 's3cret'), [], [], {
+    open14: [{ day_number: 5, quiz_attempts: 3 }], f60: [f60(1, '2026-11-01T02:00:00Z', 2), f60(2, null, 4), f60(3, null, 0)],
+  })).json();
+  assertEquals(j.quiz_retries, [{ track: 14, day: 5, attempts: 3 }, { track: 60, day: 2, attempts: 4 }]);
+});
+Deno.test('assignments: the earliest hand-in of each', async () => {
+  const j = await (await run(post({ email: 'a@b.co' }, 's3cret'), [], [], { subs: [
+    { item_id: 'assignment-03-field-observation', submitted_at: '2026-11-09T02:00:00Z' },
+    { item_id: 'assignment-07-100-whys', submitted_at: '2026-11-02T02:00:00Z' },
+    { item_id: 'assignment-03-field-observation', submitted_at: '2026-11-04T02:00:00Z' },
+  ] })).json();
+  assertEquals(j.assignments, { 'assignment-03-field-observation': '2026-11-04T02:00:00Z', 'assignment-07-100-whys': '2026-11-02T02:00:00Z' });
+});
+Deno.test('a failed First 60 or hand-in read leaves that field out and still answers', async () => {
+  const r = await run(post({ email: 'a@b.co' }, 's3cret'), [{ day_number: 1, quiz_passed_at: '2026-10-15T02:00:00Z' }], [], { f60Error: 'boom', subsError: 'boom' });
+  assertEquals(r.status, 200);
+  const j = await r.json();
+  assertEquals([j.days_done, 'first_60' in j, 'assignments' in j], [1, false, false]);
 });
