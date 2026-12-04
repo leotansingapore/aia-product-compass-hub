@@ -4,6 +4,7 @@ import { Bot, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useIsMobile } from "@/hooks/use-mobile";
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 
 // Defer the ~615-line chat (and its OpenAI/markdown deps) until the user
 // actually opens the floating panel. Keeps the FAB itself near-zero cost on
@@ -76,6 +77,8 @@ interface FloatingAIChatProps {
 export function FloatingAIChat({ productId, productName }: FloatingAIChatProps) {
   const [isOpen, setIsOpen] = useState(false);
   const isMobile = useIsMobile();
+  // This page has its own product chat, so the global dock (same product Q&A) steps aside.
+  useHideAssistantWhile(true);
   // Track whether we've already started a prefetch this session so the
   // handlers below don't fire the import() a dozen times on hover-jitter.
   const prefetchedRef = useRef(false);

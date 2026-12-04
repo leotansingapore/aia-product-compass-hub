@@ -1021,7 +1021,7 @@ export function ProductModuleCourseLayout({
             type="button"
             onClick={() => setNotesPanelOpen((v) => !v)}
             className={cn(
-              "fixed bottom-6 right-6 z-40 flex items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-medium shadow-lg transition-all hover:shadow-xl",
+              "fixed bottom-6 right-24 z-40 flex items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-medium shadow-lg transition-all hover:shadow-xl",
               notesPanelOpen
                 ? "border-primary/40 bg-primary text-primary-foreground"
                 : "border-border bg-background text-foreground hover:border-primary/40 hover:text-primary",

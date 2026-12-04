@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import ReactMarkdown from "react-markdown";
 import { toast } from "sonner";
 import { signedInFunctionHeaders } from "@/lib/aiChatStream";
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 
 type ChatMode = "scripts" | "objections";
 type Msg = { role: "user" | "assistant"; content: string; image?: string };
@@ -140,6 +141,8 @@ interface ScriptsChatWidgetProps {
 export function ScriptsChatWidget({ initialMode = "scripts" }: ScriptsChatWidgetProps) {
   const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<ChatMode>(initialMode);
+  // The global dock's scripts and objections modes duplicate this coach, so it steps aside.
+  useHideAssistantWhile(true);
   const [messages, setMessages] = useState<Msg[]>([]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);

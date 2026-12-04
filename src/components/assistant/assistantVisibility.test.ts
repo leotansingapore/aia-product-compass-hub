@@ -4,11 +4,14 @@ import { MemoryRouter } from "react-router-dom";
 import { act, render, renderHook } from "@testing-library/react";
 import { isAssistantHiddenRoute, useAssistantHiddenByTask, useHideAssistantWhile } from "./assistantVisibility";
 import { ProtectedAdminPage } from "@/components/ProtectedAdminPage";
+import { FloatingAIChat } from "@/components/product-detail/FloatingAIChat";
+import { ScriptsChatWidget } from "@/components/scripts/ScriptsChatWidget";
 
 vi.mock("@/hooks/usePermissions", () => ({
   usePermissions: () => ({ isMasterAdmin: () => true, hasRole: () => true, loading: false }),
 }));
 vi.mock("@/hooks/useSimplifiedAuth", () => ({ useSimplifiedAuth: () => ({ user: { id: "u1" } }) }));
+vi.mock("@/hooks/use-mobile", () => ({ useIsMobile: () => false }));
 
 describe("floating AI button visibility", () => {
   it("hides while any quiz is running and comes back when the last one ends", () => {
@@ -33,6 +36,19 @@ describe("floating AI button visibility", () => {
     expect(dock.result.current).toBe(true);
     page.unmount();
     expect(dock.result.current).toBe(false);
+  });
+
+  it("steps aside while a page shows its own AI button, so two never stack in one corner", () => {
+    const dock = renderHook(() => useAssistantHiddenByTask());
+    for (const own of [
+      createElement(FloatingAIChat, { productId: "p1", productName: "Pro Achiever" }),
+      createElement(ScriptsChatWidget, null),
+    ]) {
+      const page = render(own);
+      expect(dock.result.current).toBe(true);
+      page.unmount();
+      expect(dock.result.current).toBe(false);
+    }
   });
 
   it("stays off admin routes and on learner routes", () => {

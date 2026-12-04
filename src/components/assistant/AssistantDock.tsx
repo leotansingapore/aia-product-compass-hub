@@ -329,8 +329,9 @@ export function AssistantDock() {
         // Mobile always clears MobileBottomNav. On desktop the dock now owns
         // the bottom-right corner the Feedback button used to hold — except on
         // /cmfas, where CMFASHubChatFAB already sits at sm:bottom-8 and the two
-        // would overlap, so the dock stacks above it there.
-        onCmfas ? "bottom-24 md:bottom-24" : "bottom-24 md:bottom-6",
+        // would overlap, so the dock stacks above it there, clear of the tutor's
+        // ring on phones (tutor at bottom-24) and its "AI tutor" caption on desktop.
+        onCmfas ? "bottom-44 md:bottom-36" : "bottom-24 md:bottom-6",
       )}
     >
       {open ? <X className="h-6 w-6" /> : <Bot className="h-6 w-6" />}
@@ -347,7 +348,7 @@ export function AssistantDock() {
         // The panel sits directly above its launcher, so it follows the same
         // /cmfas offset rule — otherwise it would cover its own close button.
         onCmfas
-          ? "sm:inset-x-auto sm:top-auto sm:right-6 sm:bottom-40 sm:h-[560px] sm:w-[400px]"
+          ? "bottom-60 sm:inset-x-auto sm:top-auto sm:right-6 sm:bottom-60 md:bottom-52 sm:h-[min(560px,calc(100dvh-16rem))] sm:w-[400px]"
           : "sm:inset-x-auto sm:top-auto sm:right-6 sm:bottom-24 sm:h-[560px] sm:w-[400px]",
       )}
     >

@@ -5,7 +5,7 @@ let running = 0;
 const listeners = new Set<() => void>();
 const emit = () => listeners.forEach((l) => l());
 
-/** Hide the floating AI button while `active`: a quiz or simulation in progress. */
+/** Hide the floating AI button while `active`: a quiz or simulation in progress, or a page showing its own AI button. */
 export function useHideAssistantWhile(active: boolean) {
   useEffect(() => {
     if (!active) return;
