@@ -42,17 +42,12 @@ interface LessonRichMarkdownProps {
   /** When true, append `autoplay=1` to video embed URLs. Parent decides
    * based on its own play state. */
   shouldAutoplay?: boolean;
-  /** Override the "same video" hint text — the two parents word it
-   * differently ("lecture notes continue below" vs "notes continue
-   * below"). */
-  sameVideoHintText?: string;
 }
 
 export function LessonRichMarkdown({
   content,
   dedupHeroUrl,
   shouldAutoplay,
-  sameVideoHintText = "Same as the lesson video above. Notes continue below.",
 }: LessonRichMarkdownProps) {
   return (
     <ReactMarkdown
@@ -94,11 +89,8 @@ export function LessonRichMarkdown({
           const embedInfo = detectVideoEmbed(href ?? "");
           if (embedInfo.isVideo && embedInfo.embedUrl) {
             if (dedupHeroUrl && areSameVideoEmbedSource(href ?? "", dedupHeroUrl)) {
-              return (
-                <span className="my-2 block rounded-md border border-border/60 bg-muted/30 px-3 py-2 text-sm text-muted-foreground">
-                  {sameVideoHintText}
-                </span>
-              );
+              // The hero player above already shows this video; a second embed or a note saying so is noise.
+              return null;
             }
             const autoplayUrl = shouldAutoplay
               ? `${embedInfo.embedUrl}${embedInfo.embedUrl.includes("?") ? "&" : "?"}autoplay=1`

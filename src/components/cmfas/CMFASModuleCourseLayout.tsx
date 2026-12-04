@@ -340,11 +340,8 @@ export function CMFASModuleCourseLayout({
                         currentVideo?.url &&
                         areSameVideoEmbedSource(href ?? "", currentVideo.url)
                       ) {
-                        return (
-                          <span className="my-2 block rounded-md border border-border/60 bg-muted/30 px-3 py-2 text-sm text-muted-foreground">
-                            Same as the lesson video above. Notes continue below.
-                          </span>
-                        );
+                        // The lesson player above already shows this video.
+                        return null;
                       }
                       const autoplayUrl = shouldAutoplay
                         ? `${embedInfo.embedUrl}${embedInfo.embedUrl.includes("?") ? "&" : "?"}autoplay=1`
