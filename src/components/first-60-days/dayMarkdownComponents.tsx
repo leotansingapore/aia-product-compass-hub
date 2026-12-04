@@ -39,6 +39,7 @@ export function resolveRelativeDocLink(
   // and protocols fall through to the normal handlers.
   if (!url || /^(https?:|mailto:|tel:|#|\/)/i.test(url)) return null;
   const path = url.split("#")[0].split("?")[0];
+  if (/(?:^|\/)_drawings-playbook(?:\.md)?$/.test(path)) return { to: "/drawings-playbook" };
   if (!NON_SHIPPED_DOC.test(path)) {
     const folder = path.match(/(first-14-days|first-60-days|next-60-days|product-mastery-track)\//)?.[1];
     const track = folder ? TRACK_ROUTE[folder] : currentTrack(pathname);

@@ -21,7 +21,12 @@ describe("resolveRelativeDocLink", () => {
   it("drops links with no web route and ignores absolute ones", () => {
     expect(r("../cheat-sheets/index.md", "/learning-track/next-60-days/day/3")).toEqual({ plain: true });
     expect(r("../_source-supplementary/x.md", "/learning-track/first-60-days/day/3")).toEqual({ plain: true });
+    expect(r("./_source-supplementary/appointment-setting-product/README.md", "/cheat-sheets/core-training/appointment-setting")).toEqual({ plain: true });
     expect(r("/case-vault", "/learning-track/first-60-days/day/3")).toBeNull();
     expect(r("https://example.com/day-3.md", "/learning-track/first-60-days/day/3")).toBeNull();
+  });
+
+  it("sends the drawings playbook doc to its page", () => {
+    expect(r("../../product-mastery-track/_drawings-playbook.md", "/cheat-sheets/core-training/concept-drawings")).toEqual({ to: "/drawings-playbook" });
   });
 });

@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { markdownComponents } from "@/lib/markdown-config";
+import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
 import {
   getSheet,
   SECTION_FEATURE,
@@ -19,6 +20,9 @@ import {
 import { RequireTier } from "@/components/RequireTier";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { TIER_META } from "@/lib/tiers";
+
+// Lesson link handling: repo-relative doc links go to their page or stay plain text, never a 404.
+const cheatSheetComponents = { ...markdownComponents, a: dayMarkdownComponents.a };
 
 function stripCheatSheetSuffix(title: string): string {
   return title
@@ -158,7 +162,7 @@ function CheatSheetPage() {
         <ReactMarkdown
           remarkPlugins={[remarkGfm]}
           rehypePlugins={[rehypeSlug]}
-          components={markdownComponents}
+          components={cheatSheetComponents}
         >
           {body}
         </ReactMarkdown>
