@@ -162,5 +162,5 @@ The *"show you how I'd reach out before I do anything"* removes the social risk.
 
 - Live module: [/product/debrief-flow](/product/debrief-flow) - Supabase product (post_rnf tier)
 - Custom GPT: [Debrief Flow chatbot](https://chatgpt.com/share/69002523-55c0-8000-9457-459f1587b866)
-- Companion source: [docs/next-60-days/_source-articles/_reference/transcripts/general-flow-transcripts.md](../../next-60-days/_source-articles/_reference/transcripts/general-flow-transcripts.md) - Phase 4 debrief walkthrough
+- Companion source: [General flow transcripts](../../next-60-days/_source-articles/_reference/transcripts/general-flow-transcripts.md) - Phase 4 debrief walkthrough
 - Pairs with: [/product/financial-presenter-walkthrough](/product/financial-presenter-walkthrough) (Phase 2 tool used inside the debrief), [/product/concept-drawings](/product/concept-drawings) (drawings re-used for re-anchor in block 1)

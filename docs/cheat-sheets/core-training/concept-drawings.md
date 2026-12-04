@@ -156,5 +156,5 @@ The inheritance risk point is the one that lands: *"If something happens to you,
 
 - Live module: [/product/concept-drawings](/product/concept-drawings) - Supabase product, 3 sections (APA, PWV, CPF Life)
 - Loom walkthroughs: APA `81a6bdd666ba4ea4bd7fbe76842ac3a2`, PWV `3d5d94ee2d414fb1a513b114d8658ebc`, CPF Life `71db72fab7fb4523a71a51fca54c46d0`
-- Companion playbook: [docs/product-mastery-track/_drawings-playbook.md](../../product-mastery-track/_drawings-playbook.md) - per-product drawing scripts
+- Companion playbook: [Drawings Playbook](../../product-mastery-track/_drawings-playbook.md) - per-product drawing scripts
 - Pairs with: [/product/financial-presenter-walkthrough](/product/financial-presenter-walkthrough) - the tool that comes *after* the drawing

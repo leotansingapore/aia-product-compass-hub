@@ -129,4 +129,4 @@ Miss a day → bites you in 30 days. Miss a week → next quarter's cheque. Miss
 
 ## Sources
 
-Full essays in [_source-supplementary/appointment-setting-product/](./_source-supplementary/appointment-setting-product/README.md) · funnel math (§7) · KPI ratios (§14) · cold-call structure (§20) · DNC workflow (§26) · touchpoints (§27) · 5 social questions (§24) · 30-day rule (§9) · rejection stance (§11).
+Full essays in [the appointment-setting essays](./_source-supplementary/appointment-setting-product/README.md) · funnel math (§7) · KPI ratios (§14) · cold-call structure (§20) · DNC workflow (§26) · touchpoints (§27) · 5 social questions (§24) · 30-day rule (§9) · rejection stance (§11).

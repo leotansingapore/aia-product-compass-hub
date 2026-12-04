@@ -187,4 +187,4 @@ Use this on ANY ILP / endowment / hybrid plan when the fees objection lands.
 - Live module: [/product/financial-presenter-walkthrough](/product/financial-presenter-walkthrough) - 4 sections (Overview, ProAchiever, PWV, Mortgage Calculator)
 - Loom walkthroughs: Overview `75c92e8c756a4529a591961637af0e97`, ProAchiever `1cd3d74ee54d432b97d3e62733f5477f`, PWV `bd03675769e5400d9731ba116c719b31`, Mortgage `15bc060cad8245758a8f92c5b2db04d5`
 - Pairs with: [/product/concept-drawings](/product/concept-drawings) (the paper version that opens every flow), [/product/debrief-flow](/product/debrief-flow) (the Phase 4 meeting where the presenter is re-opened with the proposal)
-- Per-product drawings: [docs/product-mastery-track/_drawings-playbook.md](../../product-mastery-track/_drawings-playbook.md)
+- Per-product drawings: [Drawings Playbook](../../product-mastery-track/_drawings-playbook.md)

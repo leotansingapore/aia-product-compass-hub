@@ -215,6 +215,6 @@ For older or "I've forgotten what I have" prospects. SG Findex pulls policy data
 ## Sources
 
 - Live module: [/product/warm-market-flow](/product/warm-market-flow) - Supabase product, 5 sections (Module 1-4 + Gabriel's sharing)
-- Video transcripts (7 videos): [/Users/leo/Documents/Obsidian Vault/Content/first-60-days/_source-supplementary/warm-market-flow-video-course/](../../first-60-days/_source-supplementary/warm-market-flow-video-course/) - Warm Market Flow + Canned Sales Track + Modules 1-4 + Gabriel's sharing
+- Video transcripts (7 videos): [Warm Market Flow video course transcripts](../../first-60-days/_source-supplementary/warm-market-flow-video-course/) - Warm Market Flow + Canned Sales Track + Modules 1-4 + Gabriel's sharing
 - Loom anchors: Module 4 + Gabriel `5da160479784439e8a27b85b9046af31`, TWC intro `defd2115fa4a46bb98c9a75113b12343`, Module 1 `EtAo1of4h8U`, Module 3 `8rZJ3uZSwqw`
 - Pairs with: [/product/appointment-setting](/product/appointment-setting) (the cold-call equivalent), [/product/concept-drawings](/product/concept-drawings) (drawings used inside CST), [/product/debrief-flow](/product/debrief-flow) (the second meeting after warm close), [/product/financial-presenter-walkthrough](/product/financial-presenter-walkthrough) (Phase 2 tool inside the warm appointment)
