@@ -204,7 +204,6 @@ export default function CaseDetailPage() {
         tone="dark"
         showOnMobile
         title={`Case ${entry.code}`}
-        subtitle={entry.title}
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Case Vault", href: "/case-vault" },
@@ -224,21 +223,16 @@ export default function CaseDetailPage() {
             <ArrowLeft className="h-4 w-4" />
             Back
           </Button>
-          <div className="flex items-center gap-2">
-            <Badge className="bg-primary/10 text-primary border-primary/20 font-mono">
-              Case {entry.code}
-            </Badge>
-            <Badge variant="outline">
-              {CASE_PRODUCTS[entry.product].label}
-            </Badge>
-          </div>
+          <Badge variant="outline">
+            {CASE_PRODUCTS[entry.product].label}
+          </Badge>
         </div>
 
         {/* Title block */}
         <div className="mb-6">
-          <h1 className="text-2xl md:text-3xl font-bold leading-tight tracking-tight mb-2">
+          <h2 className="text-2xl md:text-3xl font-bold leading-tight tracking-tight mb-2">
             {entry.title}
-          </h1>
+          </h2>
           <p className="text-sm text-muted-foreground">
             {entry.prospect} · {entry.play}
           </p>
