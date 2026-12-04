@@ -449,12 +449,12 @@ export const markdownComponents: Components = {
     </tr>
   ),
   th: ({ children }: any) => (
-    <th className="px-3 py-2 text-left align-top text-[11px] font-semibold uppercase tracking-wider text-foreground whitespace-normal sm:px-4">
+    <th className="px-3 py-2 text-left align-top text-[11px] font-semibold uppercase tracking-wider text-foreground whitespace-normal break-normal sm:px-4">
       {children}
     </th>
   ),
   td: ({ children }: any) => (
-    <td className="px-3 py-2 text-sm align-top text-foreground sm:px-4">
+    <td className="px-3 py-2 text-sm align-top text-foreground break-normal sm:px-4">
       {children}
     </td>
   ),

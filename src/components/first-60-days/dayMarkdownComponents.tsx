@@ -180,11 +180,11 @@ export const dayMarkdownComponents: Components = {
   // Tighter horizontal padding on phones reclaims width for wrapping text;
   // restores the comfortable base padding from the sm breakpoint up.
   th: ({ children }: any) => (
-    <th className="px-2.5 py-2 text-left align-top text-[11px] font-semibold uppercase tracking-wider text-foreground sm:px-4">
+    <th className="px-2.5 py-2 text-left align-top text-[11px] font-semibold uppercase tracking-wider text-foreground break-normal sm:px-4">
       {children}
     </th>
   ),
   td: ({ children }: any) => (
-    <td className="px-2.5 py-2 align-top text-sm text-foreground sm:px-4">{children}</td>
+    <td className="px-2.5 py-2 align-top text-sm text-foreground break-normal sm:px-4">{children}</td>
   ),
 };
