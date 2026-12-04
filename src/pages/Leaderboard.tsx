@@ -264,9 +264,6 @@ function LeaderboardTable({
                   <div className="text-sm font-bold tabular-nums">
                     {formatPoints(row.totalPoints)} pts
                   </div>
-                  <div className="text-[11px] text-muted-foreground tabular-nums">
-                    {row.daysActive} {row.daysActive === 1 ? "day" : "days"} active
-                  </div>
                 </div>
                 {isOpen ? (
                   <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground" />
@@ -343,9 +340,6 @@ function YourRankBanner({ rows, tier }: { rows: LeaderboardRow[]; tier: TierLeve
           <div className="text-sm font-semibold">
             #{me.rank}: {formatPoints(me.totalPoints)} pts
           </div>
-        </div>
-        <div className="text-right text-xs text-muted-foreground">
-          {me.daysActive} {me.daysActive === 1 ? "day" : "days"} active
         </div>
       </CardContent>
     </Card>
