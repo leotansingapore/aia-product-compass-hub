@@ -4662,7 +4662,8 @@ export default function ScriptsDatabase() {
             chips themselves earn their place — one tap beats open-dropdown,
             scroll, tap — so they stay, and the explanation goes. */}
         {!loading && !scriptsError && activeCategory === "all" && activeAudience === "all" && !searchQuery && !showFavouritesOnly && (
-          <div className="mb-3 flex flex-wrap items-center gap-1.5">
+          // One sideways-scrolling row on phones; wrapped, it stacked four rows above the first script.
+          <div className="mb-3 flex items-center gap-1.5 overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible">
             <span className="text-[11px] text-muted-foreground mr-0.5 shrink-0">Jump to:</span>
             {(["nsf", "young-adult", "working-adult", "pre-retiree", "parent", "warm-market", "cold-lead"] as const)
               .filter(aud => filteredScripts.some(s => s.target_audience === aud))
@@ -4670,7 +4671,7 @@ export default function ScriptsDatabase() {
                 <button
                   key={aud}
                   onClick={() => setActiveAudience(aud)}
-                  className="text-[11px] px-2.5 py-1 rounded-full border border-primary/30 bg-background hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors font-medium"
+                  className="shrink-0 whitespace-nowrap text-[11px] px-2.5 py-1 rounded-full border border-primary/30 bg-background hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors font-medium"
                 >
                   {audienceLabels[aud] ?? aud}
                 </button>
@@ -4683,7 +4684,7 @@ export default function ScriptsDatabase() {
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className="text-[11px] px-2.5 py-1 rounded-full border border-border bg-background hover:bg-accent transition-colors font-medium text-muted-foreground"
+                className="shrink-0 whitespace-nowrap text-[11px] px-2.5 py-1 rounded-full border border-border bg-background hover:bg-accent transition-colors font-medium text-muted-foreground"
               >
                 {label}
               </button>
