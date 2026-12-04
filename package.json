@@ -90,7 +90,7 @@
     "github-slugger": "^2.0.0",
     "html-to-image": "^1.11.13",
     "input-otp": "^1.2.4",
-    "jspdf": "^3.0.4",
+    "jspdf": "^4.2.1",
     "lowlight": "^3.3.0",
     "lucide-react": "^0.462.0",
     "marked": "^17.0.3",
