@@ -4,10 +4,10 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeSlug from "rehype-slug";
 import { ArrowLeft, Printer, Sparkles } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { markdownComponents } from "@/lib/markdown-config";
+import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
 import {
   getSheet,
@@ -147,20 +147,11 @@ function CheatSheetPage() {
             <span className="text-foreground">{entry.weeklyKpi}</span>
           </div>
         )}
-        {entry.tags.length > 0 && (
-          <div className="mt-3 flex flex-wrap gap-1.5 print:hidden">
-            {entry.tags.map((tag) => (
-              <Badge key={tag} variant="secondary" className="text-[10px] font-normal">
-                {tag}
-              </Badge>
-            ))}
-          </div>
-        )}
       </div>
 
       <article className="prose prose-sm max-w-none dark:prose-invert prose-headings:scroll-mt-20 prose-table:text-sm">
         <ReactMarkdown
-          remarkPlugins={[remarkGfm]}
+          remarkPlugins={[remarkGfm, remarkDropLeadingH1]}
           rehypePlugins={[rehypeSlug]}
           components={cheatSheetComponents}
         >

@@ -1,5 +1,5 @@
 ---
-title: "Product Mastery - Week 4: Ultimate Critical Cover - Cheat Sheet"
+title: "Product Mastery - Week 4: Ultimate Critical Cover (UCC) - Cheat Sheet"
 course: product-mastery
 type: cheatsheet
 week: 4

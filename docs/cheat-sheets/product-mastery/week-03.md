@@ -1,5 +1,5 @@
 ---
-title: "Product Mastery - Week 3: Guaranteed Protect Plus - Cheat Sheet"
+title: "Product Mastery - Week 3: Guaranteed Protect Plus (GPP) - Cheat Sheet"
 course: product-mastery
 type: cheatsheet
 week: 3

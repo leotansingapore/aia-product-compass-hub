@@ -1,5 +1,5 @@
 ---
-title: "Product Mastery - Week 5: HealthShield Gold Max - Cheat Sheet"
+title: "Product Mastery - Week 5: HealthShield Gold Max (HSGM) - Cheat Sheet"
 course: product-mastery
 type: cheatsheet
 week: 5

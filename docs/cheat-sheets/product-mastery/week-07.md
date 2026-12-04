@@ -1,5 +1,5 @@
 ---
-title: "Product Mastery - Week 7: Platinum Wealth Venture - Cheat Sheet"
+title: "Product Mastery - Week 7: Platinum Wealth Venture (PWV) 3.0 - Cheat Sheet"
 course: product-mastery
 type: cheatsheet
 week: 7

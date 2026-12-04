@@ -1,5 +1,5 @@
 ---
-title: "Product Mastery - Week 2: Pro Lifetime Protector - Cheat Sheet"
+title: "Product Mastery - Week 2: Pro Lifetime Protector (PLP) - Cheat Sheet"
 course: product-mastery
 type: cheatsheet
 week: 2

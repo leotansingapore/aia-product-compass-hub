@@ -1,5 +1,5 @@
 ---
-title: "Product Mastery - Week 1: Pro Achiever 3.0 - Cheat Sheet"
+title: "Product Mastery - Week 1: Pro Achiever 3.0 (APA) - Cheat Sheet"
 course: product-mastery
 type: cheatsheet
 week: 1
