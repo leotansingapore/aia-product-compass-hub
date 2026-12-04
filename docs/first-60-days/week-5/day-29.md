@@ -167,69 +167,69 @@ You don't guilt them. You give them the number. Let them decide.
 
 ## Quick quiz
 
-1. **The Rule of 72 formula:**
- - A) Years to double = Rate x 72
- - B) Years to double = 72 / interest rate (correct)
- - C) 72 / number of years = rate needed
- - D) Double the principal = 72% compounding
+1. **A couple, both 32, have $30,000 they won't touch until 68. You have no calculator with you. At a projected 4% a year, roughly what could it grow to?**
+ - A) About $73,000, adding 4% of the $30,000 each year for 36 years
+ - B) About $60,000, since money at 4% doubles once in that time
+ - C) About $120,000, since it doubles every 18 years, twice over (correct)
+ - D) About $240,000, since money at 4% doubles about every 9 years
 
- **Why:** The Rule of 72 divides 72 by the annual interest rate to get the approximate years to double - so at 6%, money doubles in 12 years. Multiplying instead of dividing (A) produces a number in the hundreds, which has no useful meaning. Rearranging to find the rate needed (C) is a valid rearrangement of the formula but is not what the rule is; the rule is specifically years-to-double. D is not a mathematical statement.
+ **Why:** At 4%, 72 divided by 4 gives 18 years to double, and 36 years is two doublings, so $30,000 becomes about $120,000. A is simple interest, which pays only on the original sum and ignores interest earning interest. D halves the doubling time, which is what 8% would give.
 
-2. **The difference between simple and compound interest is:**
- - A) Simple is lower; compound is higher
- - B) Compound calculates interest on principal + accumulated interest; simple only on principal (correct)
- - C) Simple is for loans; compound is for investments
- - D) Simple is calculated monthly; compound yearly
+2. **A client, 28, started $300 a month in a long-term plan 14 months ago. At her review she says the balance is barely more than what she's paid in, and she wants to stop. What's the most useful thing to say?**
+ - A) That the early years always look flat, and most growth comes later (correct)
+ - B) That she could switch to a higher-return fund so it grows faster now
+ - C) That she could cut to $150 a month so the plan feels less painful
+ - D) That she could stop now and restart later, when she can put in more
 
- **Why:** The structural difference is the base on which interest is calculated - compound uses the growing total (principal plus accumulated interest), while simple always uses just the original principal. That compound typically produces a higher total (A) is a consequence, not the definition. Both simple and compound interest appear in loans and investments (C). Frequency of calculation is a separate concept - both types can be calculated monthly or yearly (D).
+ **Why:** Compounding looks boring early on because there isn't much interest yet for new interest to build on. This is exactly where most people quit, and a young client's review is there to keep her on course. B chases returns to fix a feeling, and D throws away the compounding she has already built.
 
-3. **Why does starting early matter so much?**
- - A) Younger people have more income
- - B) Early contributions compound for longer, producing disproportionate growth (correct)
- - C) Insurance premiums are lower when young
- - D) Young people can take more risk
+3. **A client, 40, wants to stop a plan to pay for his daughter's wedding. Your teammate tells him: "Stopping now costs you about $200,000 by 65. Honestly, I'd be disappointed in you." What's wrong with this?**
+ - A) He gave a dollar figure at all, which makes any advice sound pushy
+ - B) He added his own disappointment, which turns the number into guilt (correct)
+ - C) He should have rounded the figure down so it sounds less alarming
+ - D) He should have kept quiet, since it's the client's money and his call
 
- **Why:** The Alice vs Bob example shows that 10 years of early contributions (age 25-35) outperforms 30 years starting later (35-65) because those early dollars have 40 years to compound - the math is non-linear with time. Young people do not necessarily have more income (A); Alice contributes only until 35. Lower premiums when young (C) is a separate insurance pricing point, not the compounding argument. Risk tolerance (D) affects asset allocation but is not why time in matters disproportionately.
+ **Why:** The number is the useful part, because it lets the client decide with full information. The disappointment adds pressure to a decision that is meant to stay his. D sounds respectful, but staying quiet leaves him deciding without knowing what stopping costs.
 
-4. **At 6% per year, roughly how many years does money take to double?**
- - A) 6 years
- - B) 10 years
- - C) 12 years (correct)
- - D) 18 years
+4. **A friend, 24, says she'll wait until she can afford $1,000 a month, maybe in five years, because $250 a month now "won't make a real difference." What do you tell her?**
+ - A) Waiting is fine, since five years won't matter much over a 40-year horizon
+ - B) Waiting is fine if she keeps the $250 in a savings account meanwhile
+ - C) Waiting is better, since fees eat most of the growth on small amounts
+ - D) Start the $250 now, and step it up when she can afford more later (correct)
 
- **Why:** 72 / 6 = 12 years. Six years (A) would require a 12% return (72/6=12 years confuses the inputs). Ten years (B) implies a 7.2% return. Eighteen years (D) corresponds to a 4% return. Memorising the table in the lesson - 6% doubles in 12 years - is one of the most used mental shortcuts in client meetings.
+ **Why:** The dollars she puts in at 24 have the longest time to compound, so $250 started now adds to whatever she puts in later. Those first years can't be bought back once they're gone. A sounds reasonable, but it gives up the very years that compound the most.
 
-5. **A 25-year-old contributes $500/month until 35, then stops. A 35-year-old starts at 35 and contributes $500/month until 65. Assuming the same return, who ends up with more at 65?**
- - A) The 35-year-old (more total years contributing)
- - B) The 25-year-old (earlier years compound longer) (correct)
- - C) They tie
- - D) Depends on the rate
+5. **Two friends each put $20,000 into the same fund at 25. One leaves it alone. The other takes out the interest every year and spends it. By 40 there's a gap between them. What happens to that gap from 40 to 65?**
+ - A) It stays about the same, since both put in the same $20,000 to start
+ - B) It keeps growing, but at the same steady pace it did from 25 to 40
+ - C) It grows much faster than it did from 25 to 40, year after year (correct)
+ - D) It narrows, since the fund's ups and downs even out over time
 
- **Why:** Alice ends with ~$500K versus Bob's ~$470K despite contributing $60K versus Bob's $180K - the 10 early years compound for 40 years, outweighing 30 years of later contributions. More total contributions (A) does not overcome the compounding-time asymmetry. They do not tie (C) - Alice finishes ahead. At reasonably positive rates the result holds (D); the rate affects magnitude, but the early-start premium is consistent across typical return assumptions.
+ **Why:** The friend who spends the interest is in effect earning simple interest, the same amount every year. The other's interest keeps earning interest, so the gap grows faster than linear as the years add up. B is tempting, but a steady pace is how simple interest behaves.
 
-6. **When a client wants to pause a long-term plan, the most useful framing is:**
- - A) Tell them they'll regret it
- - B) Calculate the cost of lost compounding and present the number without guilt (correct)
- - C) Remind them of their contract obligations
- - D) Warn them about market timing
+6. **Two clients put the same monthly amount into funds that track the same US index. One fund loses 30% of each dividend to withholding tax, the other 15%. What happens to the difference between them over 30 years?**
+ - A) It stays small, since dividends are only one part of the total return
+ - B) It widens each year, since the taxed dividends never get to compound (correct)
+ - C) It disappears, since both funds track exactly the same index
+ - D) It only shows up when the clients sell, as the tax is due on exit
 
- **Why:** The lesson's framing is to give the client the number - the dollar cost of stopping - so they make the decision with full information, not under pressure. Predicting regret (A) is emotional and paternalistic; it puts you in the role of judge rather than advisor. Contract obligations (C) is a compliance point, not a financial planning conversation. Market timing (D) is relevant to DCA (Day 30), not to the compounding-interruption conversation.
+ **Why:** Every dividend lost to tax is money that never gets reinvested, so it stops earning from that day on. Over decades that loss compounds against the client, which is why a small-looking gap ends up a big one. A looks at a single year when the cost builds over all thirty.
 
-7. **The biggest enemy of compounding is:**
- - A) Low interest rates
- - B) Interrupting the plan - stopping, withdrawing, or restarting (correct)
- - C) Inflation
- - D) Taxes
+7. **A prospect, 33, wants to retire at 69 and says he'll need $4,000 a month, based on what things cost today. Assume 2% inflation. What does the Rule of 72 tell you?**
+ - A) He'll need about $8,000 a month, since prices double in 36 years (correct)
+ - B) He'll need about $6,900, adding 2% of $4,000 for each of 36 years
+ - C) He'll need about $16,000 a month, since prices double every 18 years
+ - D) He'll need about $4,000, as long as his savings return more than 2%
 
- **Why:** Compounding requires continuity - interrupting a plan resets the base and loses the accumulated growth that would have compounded forward. Low rates (A) slow compounding but don't destroy it; even at 3% a continuous plan beats a stopped one. Inflation (C) erodes real returns but does not break the mechanical compounding chain. Taxes (D) reduce net return but are not flagged in the lesson as the primary threat; the psychological trap of quitting in Years 1-2 is.
+ **Why:** At 2%, 72 divided by 2 gives 36 years for prices to double, and 33 to 69 is exactly 36 years. So his $4,000 lifestyle will cost about $8,000 a month by then, and that's the figure to plan around. B adds the same amount each year, which misses that inflation compounds too.
 
-8. **Compounding is described as "the 8th wonder of the world" because:**
- - A) It's rare
- - B) Its output looks magical but it's just mechanical - small inputs over long time grow non-linearly (correct)
- - C) Einstein said so
- - D) Banks use it as marketing
+8. **A prospect, 30, says, "Saving $200 a month won't make a difference." You have three minutes. What's the best way to show him?**
+ - A) Walk him through the compound interest formula one step at a time
+ - B) Show him the first five years, so the numbers stay modest and believable
+ - C) Agree that $200 is small and suggest he waits until he can do more
+ - D) Show what $200 a month grows to by 65, next to what he'll have put in (correct)
 
- **Why:** Compounding produces results that feel disproportionate to the inputs - $10K at 9% for 40 years becomes $314K - because the growth is non-linear, not because anything magical is happening. It is not rare (A); any savings or investment account uses it. The Einstein attribution (C) supports the quote used to open the lesson but is not the reason compounding is remarkable; the math stands independent of who said it. Banks do use it in marketing (D), but that is incidental, not why the concept is described the way it is.
+ **Why:** Most people have never seen what regular saving produces over decades, and the gap between what he puts in and what it becomes is what makes compounding land. B shows the boring years, which is exactly why people under-feel it. C agrees with him when the numbers say the opposite.
 
 ---
 

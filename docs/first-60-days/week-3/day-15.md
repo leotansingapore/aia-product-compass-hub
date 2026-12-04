@@ -124,61 +124,61 @@ Clients who can state their goal in SMART form are 10x more likely to follow the
 
 ## Quick quiz
 
-1. **The most important factor in wealth building for a 25-year-old client:**
- - A) Picking the best fund
- - B) Time, through compounding (correct)
- - C) Aggressive risk tolerance
- - D) Property ownership
+1. **A prospect, 38, has his salary, his CPF and a fully paid HDB flat he lives in. He says he already has the three streams you talked about. What's the honest read?**
+ - A) He's right, so you can move on and look at his protection gaps instead
+ - B) He has two, since the flat he lives in doesn't pay him a cent of income (correct)
+ - C) He has one, since his CPF can't be touched until he reaches retirement
+ - D) He has three, though the flat counts for less since he can't sell it soon
 
- **Why:** The 25-year-old example in this lesson shows that time does the heavy lifting - at 6% p.a., a 25-year-old needs only $500/month, while a 45-year-old needs $2,500+/month to reach the same target, purely because of the compounding runway. A matters but is secondary; a modest 6% return over 40 years still produces $760,000 from compounding alone. C is a misconception - the math works at moderate rates, and excessive risk can destroy the compounding effect. D may be part of a wealth strategy but is not the most important single factor for a 25-year-old starting out.
+ **Why:** A stream is a source of income. Salary and CPF count, but a home he lives in pays him nothing, so it would only count if it earned rent. C treats CPF as locked money, when it's the default stream that compounds for him every month.
 
-2. **When should a client shift from accumulation to preservation?**
- - A) At age 55 sharp
- - B) When they hit $1M in assets
- - C) Gradually, as retirement approaches - typically 50s onwards (correct)
- - D) When they receive their first CPF payout
+2. **A prospect, 57, plans to retire at 62. Almost all his savings sit in a tech fund that's up 35% this year, and he wants to leave it there because it's working. What do you advise?**
+ - A) Leave it until 62, then move it all into bonds on the day he retires
+ - B) Move it all into bonds now, so the 35% gain is locked in before a fall
+ - C) Start shifting part of it toward steadier income, one step at a time (correct)
+ - D) Add to it while it's rising, since he still has five years to recover
 
- **Why:** The transition is described as a gradual rebalancing - not a hard switch - typically beginning in the 50s as the retirement runway shortens and volatility tolerance drops. A imposes a fixed age that ignores individual circumstances; the content explicitly says there is no hard switch. B uses an asset threshold that has no basis in the content and ignores time horizon entirely. D misidentifies a CPF event as the trigger; CPF payouts begin at around age 65, by which point the shift should already have happened.
+ **Why:** At 57 he's moving into preservation, and a big drop now could push his retirement back years. The shift is a gradual rebalancing, so he shouldn't sit at 100% in equities or jump to 100% bonds. A is the costly mistake of staying in accumulation too long, then making a hard switch at the end.
 
-3. **A single-stream income is risky because:**
- - A) It has higher tax
- - B) If the one stream stops, everything collapses (correct)
- - C) It can't be invested
- - D) It limits commission income
+3. **A friend from poly, 26, earns $3,600 a month. She says $300 a month is too small to matter, so she'll start investing properly at 35 when she earns more. What's your best reply?**
+ - A) Her $300 has the longest runway, so waiting means paying much more later (correct)
+ - B) She's right that it's small, so she should bank it until she can invest more
+ - C) Waiting is fine, since nine years makes little difference over a career
+ - D) She should push it to $1,000 a month now, since the amount matters most
 
- **Why:** The content states it plainly: "if a single-stream client loses their income, everything collapses." A client with three or more streams can absorb the loss of one; a client with only a salary has no fallback. A is false - income tax is not affected by whether income comes from one or multiple sources. C is incorrect; single-stream income (e.g., a salary) can absolutely be invested. D applies specifically to FCs and is not the general reason stated in the lesson.
+ **Why:** Time does the heavy lifting. Starting at 26, compounding does most of the work even on a small amount, while starting at 35 means a shorter runway and a bigger monthly sum for the same target. D misses that the years the money gets to grow matter more than the size of each deposit.
 
-4. **A 25-year-old client wants $4,000/month (today's dollars) in retirement at 65. After adjusting for 2% inflation over 40 years, roughly how much will they need per month at retirement?**
- - A) $4,200/month
- - B) $6,000/month
- - C) $8,830/month (correct)
- - D) $12,000/month
+4. **You show a prospect, 30, that his retirement needs about $2.5 million. He laughs and says there's no way, so why bother planning. What's your next step?**
+ - A) Lower his retirement income target until the total looks reachable to him
+ - B) Show the bank-savings figure, so he sees how much harder he must save
+ - C) Agree it's a stretch, and offer to start with protection while he thinks
+ - D) Show what a steady monthly investment does, since compounding carries most of it (correct)
 
- **Why:** $4,000 compounded at 2% inflation for 40 years equals roughly $8,830/month - this is the worked example given in the lesson. A applies almost no inflation adjustment; a 2% difference over 40 years is far more than $200/month. B underestimates the power of compounding inflation over a 40-year horizon. D overstates it - $12,000 would require a higher inflation rate than the 2% stated.
+ **Why:** Most clients stop at the total and panic, and the next step is where compounding rescues the plan. Invested at a steady return over decades, a much smaller monthly sum gets there, because growth does most of the work. A shrinks his goal to fix a number he hasn't understood yet.
 
-5. **A 45-year-old client says they'll start investing "in 3 years." What's the most accurate way to quantify the cost of that delay?**
- - A) Tell them compounding doesn't really kick in until after 30 years anyway
- - B) Use a retirement calculator to show the gap between "start now" and "start in 3 years" - typically 20-30% of total retirement capital (correct)
- - C) Remind them that markets are unpredictable, so timing isn't critical
- - D) Reassure them that CPF will cover most of the gap
+5. **For a prospect, 30, who wants $3,000 a month in today's money for 20 years from age 65, your teammate's plan targets $3,000 x 12 x 20 = $720,000. What's the flaw?**
+ - A) The $3,000 is today's money, and inflation will make it cost a lot more by 65 (correct)
+ - B) It should aim for a round $1 million, since that's the usual retirement figure
+ - C) It's missing the bank-savings figure that shows her how big the gap really is
+ - D) It's fine for now, since the plan can be adjusted for inflation when she's 60
 
- **Why:** The lesson gives this instruction directly: use iResource's retirement calculator to show the gap between "start now" and "start in 3 years" - often 20-30% of final retirement capital. The previous version of this question said "a couple of years" / "delaying 2 years," which doesn't match the lesson's 3-year worked example. A is false; compounding is exponential and every additional year adds to the base that compounds from that point. C actively discourages urgency, the opposite of what the lesson teaches. D overstates CPF's adequacy - most Singaporeans under-save, and the lesson says so explicitly.
+ **Why:** Step one is to inflate today's spending to what it will cost at retirement. Over 35 years at 2% a year, $3,000 roughly doubles, so the target is about half what she needs. D leaves the fix until she has the least time to close the gap.
 
-6. **Which of the following is a SMART retirement goal?**
- - A) "I want to be financially comfortable when I stop working"
- - B) "I want enough passive income in my 60s"
- - C) "$6,000/month passive income in today's dollars, starting at age 62, adjusted for 2% inflation" (correct)
- - D) "I want to retire early with a million dollars"
+6. **A prospect, 34, says he'll start investing once his car loan is cleared in three years. He isn't short of cash, he just wants the loan gone first. What do you do?**
+ - A) Tell him he'll never catch up if he waits, so he needs to start this month
+ - B) Agree, and diarise a call in three years so he never feels pushed by you
+ - C) Show him what the three-year wait costs at retirement, then plan around his choice (correct)
+ - D) Tell him to stretch the car loan out longer, so there's cash to invest now
 
- **Why:** C meets every SMART criterion: specific ($6,000/month), measurable (the plan can project it), achievable (based on starting today), relevant (matches a real lifestyle number), and time-bound (age 62, inflation-adjusted). A and B are vague - "comfortable" and "enough" are not measurable. D names a lump sum but has no income figure, no timeline, and no inflation adjustment, so it cannot be planned against precisely.
+ **Why:** The cost of later is measurable, so you show him the gap between starting now and starting in three years on a calculator. Then he decides, and you build the plan around whatever he picks. A is pressure, and B hides a cost he deserves to see.
 
-7. **At a modest 6% annual return, a 25-year-old saving $500/month over 40 years accumulates roughly $1M. The key insight this illustrates is:**
- - A) Picking the right fund matters most
- - B) Over $760,000 comes from compounding - not from the client's own contributions (correct)
- - C) High-risk investments are necessary for retirement
- - D) CPF contributions alone are sufficient for most Singaporeans
+7. **A client, 48, earns $4,200 a month and has $20,000 saved. With your teammate's help she wrote her goal as "$7,000 a month in today's money from age 55, adjusted for 2% inflation." What's the best next move?**
+ - A) Keep it as it is, since a stretch target pushes clients to save harder
+ - B) Rework it with her from what her income can fund, starting today (correct)
+ - C) Drop the inflation part, so the monthly figure looks less scary to her
+ - D) Change it to "a comfortable retirement," so she doesn't feel judged
 
- **Why:** The worked example shows the client personally contributes $240,000 ($500 x 480 months) while the remaining $760,000-plus comes from compounding - meaning more than three-quarters of the final figure is the result of time, not personal sacrifice. A overstates fund selection; the example uses a modest 6% rate, not a best-in-class fund. C is wrong - 6% is a moderate, not aggressive, return assumption. D contradicts the lesson, which states most Singaporeans under-save and cannot rely on CPF alone.
+ **Why:** The goal is specific and time-bound, but it fails the achievable test: on her income, $7,000 a month in seven years is out of reach. A SMART goal starts from what she can fund today, so she'll actually follow the plan. D swaps it for a vague goal, which gives a vague outcome.
 
 ---
 

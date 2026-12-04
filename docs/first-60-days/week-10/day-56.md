@@ -595,93 +595,93 @@ This is the "fully loaded" baseline. Year 1 might cover 2-3 layers. Over time, l
 
 ## Quick quiz
 
-1. **The standard Death / TPD coverage rule of thumb is:**
-   - A) 5x annual income
-   - B) 10x annual income (correct)
-   - C) 20x annual income
-   - D) $1M
+1. **A prospect, 36, earns $7,000 a month, owes $350,000 on his HDB loan, and his wife stays home with their two kids. Using the death-cover guideline, which sum fits him?**
+ - A) About $840,000, which is ten times what he earns in a year
+ - B) About $1.19 million, ten times his yearly income plus the loan (correct)
+ - C) About $420,000, five times his yearly income, the same as CI cover
+ - D) About $350,000, which is enough to clear the HDB loan in one go
 
- **Why:** 10x annual income is the benchmark for Death/TPD because it gives dependants enough capital to replace the breadwinner's income stream for roughly a decade while they adjust their finances. 5x (A) is the target for Major CI coverage, not death cover. 20x (C) would over-insure most clients and is prohibitively expensive. A flat $1M (D) ignores income entirely - $1M is too little for a high earner and potentially excessive for someone earning $40K/year.
+ **Why:** The guideline is 10x gross annual income plus major liabilities, because the aim is that his family's life stays the same: the flat isn't sold and his wife has about ten years of his income. A is ten times his $84,000 a year, but the loan would then eat into that money. D keeps the flat and leaves the family nothing to live on.
 
-2. **Why is Disability Income often overlooked?**
-   - A) It's expensive
-   - B) Clients assume CI covers this - but CI is a lump sum, not continuing income (correct)
-   - C) It's hard to qualify for
-   - D) It's not available in Singapore
+2. **A client bought GPP at 31 on a 4x multiplier for $400,000 of cover, with the drop-off at 65. At 68 he tells his wife the policy will pay her $400,000. What sum would it pay if he died that year?**
+ - A) $400,000, since GPP covers him for the whole of his life
+ - B) Nothing, since the cover stopped at the drop-off age of 65
+ - C) $200,000, since the sum assured halves after the drop-off age
+ - D) The $100,000 base sum, since the multiplier ended at 65 (correct)
 
- **Why:** CI pays a one-off lump sum when a critical illness is diagnosed, which may be spent quickly on treatment or debt clearance; it does not replace the steady monthly income a disabled person needs for years. Most clients conflate the two products and assume they are covered. Disability Income is not particularly expensive compared to CI riders (A). It is available in Singapore (D). Qualification (C) is no harder than other protection products.
+ **Why:** The multiplier only boosts cover until the drop-off age, and after that the sum goes back to the base, here $400,000 divided by 4. He's still covered for life, so B is wrong, but only at the base sum. A is the misexplanation that leaves a family counting on money that won't come, which is why you explain the drop-off at the sale.
 
-3. **The biggest risk of relying on company hospital coverage is:**
-   - A) Low coverage limits
-   - B) Coverage ends with employment, and reapplying at older age may mean higher premiums or exclusions (correct)
-   - C) Poor claims service
-   - D) Restricted hospital choice
+3. **A prospect, 33, needs lifelong cover for his family. Comparing quotes, he says: "Your GPP shows a lower yield at 65 than the bank's endowment. Why would I pick yours?" What's the honest reply?**
+ - A) Agree it's not built for returns; it's lifelong cover with cash value on top (correct)
+ - B) Say GPP's bonuses could beat the bank's projection if the par fund does well
+ - C) Show that GPP's cash value at 65 still beats what a fixed deposit would pay
+ - D) Switch him to the endowment, since he has shown he cares most about the yield
 
- **Why:** Company hospital plans are tied to the employment contract - they lapse the moment the client resigns, is retrenched, or retires. Reapplying for personal coverage years later means the client is older, potentially has pre-existing conditions recorded, and faces higher premiums or specific exclusions. Low limits (A) and hospital choice (D) are real inconveniences but are secondary to the portability problem. Claims service (C) varies by insurer, not by group versus individual plan type.
+ **Why:** GPP is a protection product with savings, and its yield sits around fixed-deposit level, below an endowment. Pitch it as savings and you lose to whoever quotes a higher number. B and C keep the contest on returns, which GPP doesn't win. D drops the lifelong cover he actually needs.
 
-4. **What is the killer feature that makes UCC (Ultimate Critical Cover) the standalone CI workhorse for a multi-claim need?**
-   - A) Higher payout per claim than any single-claim CI plan
-   - B) The unlimited reset benefit - unlimited major-stage claims for different CIs at 100% sum each, after a 1-year waiting period between claims (correct)
-   - C) It pays a lump sum on death like whole-life plans
-   - D) It is the cheapest CI plan in the AIA portfolio
+4. **A prospect, 34, needs about $1 million of death cover until his kids finish school, and his budget is $120 a month. He says he dislikes term because he gets nothing back if he outlives it. What do you do?**
+ - A) Put the $120 into whole life, since he has told you what he would prefer
+ - B) Tell him most families end up claiming, so term is rarely wasted
+ - C) Lay out what $120 buys in term and in whole life, then let him decide (correct)
+ - D) Tell him term is the only sensible choice and argue it through
 
- **Why:** UCC's unlimited reset is what addresses the *"I had a heart attack, now I'm scared of cancer too"* scenario that single-claim CI plans leave open. A $100K UCC policy can pay $100K on each different major-stage condition with no claim limit (early and intermediate claims cap at $500K total), with a 1-year waiting period between claims. Higher per-claim payouts (A) aren't UCC's differentiator. UCC pays only **5% of sum on death** - it is not a death-benefit product (C). Pricing (D) is competitive but not the defining feature - the reset is.
+ **Why:** Term is cheap because it's pure protection, and on $120 a month it's the only way to get near $1 million. The honest move is to show him the cost difference and leave the call to him. A follows his preference but leaves his family far short of what they need. D may be right on the math, but arguing turns the meeting into a debate he'll want to win.
 
-5. **A freelance graphic designer with no employer sick leave asks what insurance is most often overlooked for people like her. What do you recommend addressing?**
-   - A) Term insurance - cheapest coverage for her age
-   - B) Disability Income - replaces monthly income if she cannot work, which has no employer fallback (correct)
-   - C) Hospital rider - reduces out-of-pocket claims cost
-   - D) Universal Life - high leverage for legacy planning
+5. **A client has $900,000 of term cover for death with a $300,000 accelerated CI rider. He claims the CI benefit after a stroke, recovers, and dies four years later with the policy in force. What does the death claim pay?**
+ - A) $600,000, since the CI claim came out of the death benefit (correct)
+ - B) $900,000, since the CI payout was a separate benefit on top
+ - C) Nothing, since the policy ended once he made a claim
+ - D) $300,000, since only the CI amount stays in force
 
- **Why:** Disability Income is the stealth-priority product most FCs forget, and it is critical for the self-employed because there is no employer sick pay or group disability scheme to fall back on. A freelancer who cannot work for 6 months due to illness or injury faces total income loss - exactly what Disability Income is designed to cover. Term (A) addresses death cover, not income during disability. Hospital rider (C) reduces out-of-pocket medical bills but does not replace lost income. Universal Life (D) is a legacy tool for HNW clients, not a priority for a freelancer's income protection.
+ **Why:** An accelerated CI rider pays early out of the death benefit, so a $300,000 CI claim leaves $600,000 for death. B is the common mix-up, and a family that expected $900,000 finds the gap at the worst time. That's why you say it plainly when you propose the rider.
 
-6. **Using the "layered protection" model, which layer should typically be established first for a 32-year-old breadwinner with two young children?**
-   - A) Layer 5 - accident and multi-pay CI riders
-   - B) Layer 4 - Disability Income plan
-   - C) Layer 1 - Term insurance for maximum coverage during the highest-need years (correct)
-   - D) Layer 3 - Integrated Shield Plan upgrade
+6. **A prospect, 41, already has GPP with a CI rider. Her father had a heart attack and, a few years later, cancer, and she asks what happens if that happens to her. What fits her worry best?**
+ - A) Raise the CI rider's sum, so her one claim pays out more money
+ - B) Add an early CI rider, so she is paid at an earlier stage of illness
+ - C) Swap GPP for UCC, since UCC covers more conditions than her rider
+ - D) Add UCC beside her GPP, since it can pay again for another illness (correct)
 
- **Why:** Layer 1 (Term) is the foundation precisely because it delivers the largest death/TPD coverage at the lowest cost - the right starting point for a young breadwinner whose family needs maximum income-replacement protection and who likely has limited premium budget. Specialised riders (A) at Layer 5 add refinement to an already-built base, not the base itself. Disability Income (B) and the hospital upgrade (D) are important but are built on top of the fundamental life-cover floor, not before it.
+ **Why:** A single-claim CI rider pays once, so after her first claim a second illness gets nothing. UCC's reset lets it pay again for a different major illness after a waiting period, which is the worry she named. A pays more on the first claim and nothing on the second. C throws away her lifelong cover, and UCC is built to sit beside it.
 
-7. **A client says: "I already have CI coverage from my whole life plan - do I really need the Early CI rider too?" What is the accurate response?**
-   - A) No - if Major CI is covered, Early CI is redundant
-   - B) Yes - Early CI pays at diagnosis of pre-major stages (carcinoma in situ, stage 0-1 cancers) when treatment costs are already incurring but a Major CI rider would not yet pay out (correct)
-   - C) It depends on the insurer - some whole life plans include early-stage coverage by default
-   - D) Early CI is mainly for clients over 50
+7. **Your teammate's proposal for a prospect, 35, sole earner with a young family and a big mortgage, is UCC $400,000 to 65 as the whole plan, "since multi-claim CI covers the most". What's wrong with it?**
+ - A) UCC should run to 75, since the reset benefit needs more years to work
+ - B) UCC pays little on death, so his family would have almost no death cover (correct)
+ - C) UCC covers cancer only, so heart attack and stroke are left uncovered
+ - D) Multi-claim CI only makes sense for clients who've already had a CI
 
- **Why:** Major CI riders only trigger at advanced or late-stage illness diagnosis - by that point the client has often already incurred substantial early-stage treatment costs with no payout. The Early Critical Protector rider on GPP fills exactly that gap. A is wrong because the two riders cover different stages of the same illnesses. C misrepresents standard whole-life design - basic CI riders almost never include early-stage coverage without an explicit rider. D is wrong - Early CI is most valuable for clients in their 30s and 40s when the probability of early-stage detection is highest. (Note: Early Critical Protector is a *rider on GPP*, not the older standalone Enhanced Critical Protector plan, which is no longer part of the core product map.)
+ **Why:** UCC pays only 5% of the sum on a non-accidental death, so a sole earner with a mortgage would leave his family about $20,000. UCC is meant to sit beside death cover such as SFT or GPP as the multi-claim CI layer. D gets the reset backwards: it's there for a second illness that hasn't happened yet.
 
-8. **The signature gap that makes Solitaire PA a universal-fit product (every prospect needs it, regardless of profile) is:**
-   - A) It pays a death benefit larger than whole-life plans
-   - B) It covers the partial-disability and outpatient gap that hospital plans, life plans, and CI plans all leave open - e.g. losing a finger (5%), an A&E visit with X-ray, or partial dismemberment (correct)
-   - C) It guarantees lifetime renewability with no premium increases
-   - D) It pays out on diagnosis of any cancer
+8. **A client, 38, has a hospital plan and a whole life plan with TPD cover. He loses a finger in a kitchen accident, is treated at A&E and sent home the same day. Which cover would have paid for this?**
+ - A) His hospital plan, since he was treated at a hospital's A&E
+ - B) His whole life plan's TPD cover, since the injury is permanent
+ - C) A personal accident plan, which pays outpatient care and partial loss (correct)
+ - D) None of them, since minor injuries are meant to be paid out of pocket
 
- **Why:** Hospital plans require admission to trigger; life and CI plans require *total* permanent disability or *major* illness; employer GPA dies with employment. Solitaire PA fills two gaps that nothing else closes: outpatient bills on non-hospitalising accidents (KK A&E + X-ray + physio = $400-$1,500), and partial dismemberment under the Schedule of Indemnity (lose a finger = 5%, an eye = 100%, anything between TPD and full-able-bodied). Death benefit (A) is not Solitaire PA's strength - it is a PA plan, not life cover. Lifetime renewability (C) is **not** a Solitaire PA feature - it is yearly-renewable, not guaranteed, with 50% reduction at 75 and termination at 80. It pays on accidental cancer-related events but is not a cancer plan (D).
+ **Why:** The hospital plan needs an admission, and TPD only pays on total permanent disability, so a lost finger and a same-day A&E visit fall between them. A PA plan pays outpatient accident treatment and partial loss under its Schedule of Indemnity. B sounds right because the injury is permanent, but it's nowhere near total.
 
-9. **The full HSGM Max A + VitalHealth Pro A + Cancer Care Pro rider package raises the Cancer Drug List (CDL) coverage to roughly:**
-   - A) 5x the CDL limit (~$10K/month)
-   - B) 10x the CDL limit (~$20K/month)
-   - C) 21x the CDL limit (~$42K/month) (correct)
-   - D) Unlimited - no CDL cap
+9. **A client has HealthShield Gold Max A with VitalHealth Pro A and a $3,500 deductible. She's admitted to a private hospital through an AIA Preferred Provider and the bill is $40,000. About how much does she pay herself?**
+ - A) About $1,825, since the rider covers the deductible and leaves 5%
+ - B) About $2,000, which works out to 5% of the full hospital bill
+ - C) About $9,500, since a private hospital stay hits the yearly cap
+ - D) About $5,325, which is the deductible plus 5% of the rest (correct)
 
- **Why:** MediShield Life pays 1x the CDL limit. HealthShield Max A's base plan pays up to 5x (this includes MediShield Life's 1x). The Cancer Care Pro rider adds another 16x on top, less 10% co-insurance, bringing the full package to 21x (~$42K/month). Late-stage cancer drug regimes can run $20-$40K/month for years, and the 1x MediShield baseline leaves catastrophic gaps - the CDL multiplier is HSGM's killer feature. 5x (A) is the base HSGM layer alone. 10x (B) is what Cancer Care Pro adds for cancer drug services, not the headline CDL multiplier. CDL coverage is capped (D) - and the non-CDL cover under Cancer Care Pro is capped too, at $200K/year with 10% co-insurance.
+ **Why:** She pays the $3,500 deductible first, because VitalHealth Pro A doesn't cover it. Then 5% of the remaining $36,500 is $1,825, well under the $6,000 cap, so she pays about $5,325. A is the misreading that surprises clients at claim time, which is why you walk through the deductible before she signs.
 
-10. **The GPP "$1,600 more for $275K more cash value" closing technique is best described as:**
-    - A) Showing 3x and 2x multipliers side-by-side cold and letting the client pick
-    - B) Always presenting 3x first, then layering 2x as the upgrade with the marginal-cost framing - same concept moves the close rate dramatically (correct)
-    - C) Discounting the premium when the client hesitates on 2x
-    - D) A standard AIA company offer that ends every quarter
+10. **A prospect, 28, single with no dependants, works at a bank with a generous group hospital plan and has a tight budget. What do you recommend for his hospital cover?**
+ - A) Skip a hospital plan for now and put his budget into term life cover
+ - B) Get a personal Integrated Shield plan now, since group cover ends with the job (correct)
+ - C) Wait until he changes jobs, then buy a personal plan at that point
+ - D) Rely on MediShield Life plus the group plan, since together they're enough
 
- **Why:** The technique is **anchor on 3x first**, then layer 2x as a marginal upgrade: *"For just $1,600 more per year - $32K extra over 20 years - your cash value at 70 jumps from $149K to $424K. That's $275K more cash value for $32K more premium. And the sum drop at 65 is much less severe."* The framing of "X more for Y more" converts dramatically more than presenting both options cold (A). It is not a discount conversation (C) and not a time-limited offer (D) - it is a structural way to make the upgrade feel obvious by surfacing the marginal cost-per-dollar-of-cash-value, which collapses the closer you get to the higher multiplier.
+ **Why:** Group hospital cover ends the day he leaves, and if he picks up a condition by then, a personal plan may cost more or exclude it. A portable plan bought while he's 28 and healthy doesn't depend on his job. C is what most clients plan to do, and it's the trap: he'd apply older, with whatever his health is by then.
 
-11. **Which of the following plans is NOT part of the core insurance product map you should be presenting to a typical first-60-days client?**
-    - A) Guaranteed Protect Plus (GPP)
-    - B) Pro Lifetime Protector (PLP)
-    - C) Life Dividends - 10-pay life with coupons (correct)
-    - D) Ultimate Critical Cover (UCC)
+11. **A private-hire driver, 45, his family's only earner, has a CI plan. He hurts his back badly, has no critical illness diagnosis, and can't drive for a year and a half. What would have replaced his income?**
+ - A) His CI plan, since a serious back injury stops him from working
+ - B) Disability Income, which pays monthly while he can't do his work (correct)
+ - C) A hospital plan rider, since it caps what he pays on his medical bills
+ - D) Term insurance, since it covers total and permanent disability
 
- **Why:** The core insurance map for a typical client is **GPP (cornerstone whole-life par), PLP (ILP whole-life), SFT (term), UCC (multi-claim CI), Solitaire PA (PA), HSGM (Integrated Shield)**. Life Dividends is a 10-pay life-with-coupons product reserved for niche use cases - it doesn't belong in a standard recommendation conversation. The same applies to FaceTerm (a term variant) and the older standalone Enhanced Critical Protector plan - both excluded from the core map for new clients. GPP, PLP, and UCC (A, B, D) are all core. Knowing what to leave out matters as much as knowing what to recommend - over-presenting confuses the prospect and dilutes the cornerstone.
+ **Why:** CI pays a lump sum on a listed diagnosis, and he has none, so it pays nothing here. Disability Income pays monthly while he can't do his work, which matters most for the self-employed with no sick leave or employer cover. D sounds close, but TPD needs a total, permanent disability, and he'll be back on the road.
 
 ---
 

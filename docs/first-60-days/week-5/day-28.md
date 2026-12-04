@@ -550,69 +550,69 @@ Use TVM to **project scenarios** and **compare options.** Don't use it to promis
 
 ## Quick quiz
 
-1. **What are the five TVM variables?**
- - A) n, i, PV, PMT, FV (correct)
- - B) PV, FV, inflation, rate, term
- - C) Principal, Interest, Payment, Return, Term
- - D) Now, Interest, Present, Payment, Forecast
+1. **A client, 29, will pay $250 a month into a plan for 20 years at a projected 5% a year. Your teammate enters n = 20, i = 5, PMT = -250, PV = 0, BGN, and solves for FV. What's wrong with his setup?**
+ - A) n should be 240 and i about 0.42%, because the payment is monthly (correct)
+ - B) PMT should be +250, because the money still belongs to the client
+ - C) The mode should be END, because this is a savings plan and not a loan
+ - D) PV should be -250, because the client makes the first payment today
 
- **Why:** The five TVM variables are n (periods), i (interest rate per period), PV (present value), PMT (periodic payment), and FV (future value) - you solve for one when you know the other four. B substitutes inflation and term for the actual variables n and PMT. C and D use names that don't map to calculator keys.
+ **Why:** When the payment is monthly, the periods and the rate must be monthly too, so 20 years becomes 240 months and 5% becomes about 0.42% a month. As entered, the calculator treats $250 as a yearly payment and gives a figure far too small. B gets the sign rule backwards, since money going out of the client is negative.
 
-2. **Sign convention: money flowing OUT of you is:**
- - A) Positive
- - B) Negative (correct)
- - C) Doesn't matter
- - D) Zero
+2. **A couple want to fund their son's degree in 15 years. It costs $60,000 today. Your teammate works out their monthly savings using FV = $60,000. If they follow his number, what happens?**
+ - A) They'll have more than enough, since returns usually outpace school fees
+ - B) They'll be on target, since the projected rate already covers inflation
+ - C) They'll reach about $60K, well short of what the degree costs by then (correct)
+ - D) They'll only fall short if markets do worse than the projected rate
 
- **Why:** Out = negative, in = positive. Reversing this causes a "no solution" error or a nonsensical result. Mixing signs is the #1 cause of TVM errors.
+ **Why:** The $60,000 is today's price and education costs rise every year, so the target has to be inflated to its 15-year figure before you solve for the monthly amount. B sounds right, but the projected rate describes how their savings grow and says nothing about how fast the fees grow.
 
-3. **What mode do most insurance policies use?**
- - A) END (payments at end of period)
- - B) BGN (payments at beginning of period) (correct)
- - C) No mode needed
- - D) Simple interest mode
+3. **A retiree, 67, keeps $200,000 in fixed deposits at 1.5% a year. She says, "At least I'm not losing money." Assume 2% inflation on her living costs. What's true?**
+ - A) She's right, since her balance grows every year and the capital is safe
+ - B) Her money buys about 0.5% less each year, so she's slowly losing ground (correct)
+ - C) She's losing about 1.5% a year, since inflation cancels out all the interest
+ - D) She's fine for now, and only starts losing once inflation passes 3%
 
- **Why:** Insurance premiums are typically paid at the start of each period, so BGN mode is the industry default.
+ **Why:** Real return is roughly the nominal rate minus inflation, so 1.5% less 2% is about minus 0.5% a year. Her balance grows, but what it buys shrinks, and that's what losing purchasing power means. A judges by the number on the statement, and C takes the whole 2% off her capital when the interest already offsets most of it.
 
-4. **Present Value answers the question:**
- - A) What will this money be worth in the future?
- - B) How much do I need today to reach a future target? (correct)
- - C) What's the historical return?
- - D) What's the inflation-adjusted return?
+4. **A prospect, 31, wants $40,000 in 2 years for his wedding and renovation. Which return do you use to show him the monthly amount?**
+ - A) About 7%, since that's close to what equities return over the long run
+ - B) About 5%, as a middle figure between cash and an equity portfolio
+ - C) About 7% only, since a lower monthly figure is easier for him to accept
+ - D) About 2%, staying conservative because he needs the money soon (correct)
 
- **Why:** PV is the *backward* direction of TVM - you know the future target and solve for today's-dollar requirement. FV is the forward direction.
+ **Why:** Under 3 years, markets can swing too much for a growth rate to be honest, so you stay around 1-3%. A long-run equity figure assumes years to ride out the dips, and he has two. C picks the rate that makes the sale easier, which is exactly the aggressive quoting that leaves a client short.
 
-5. **A lump sum and a regular premium with the same rate and target differ because:**
- - A) Regular premiums are taxed differently
- - B) The lump sum compounds for longer on the full amount (correct)
- - C) Regular premiums are always cheaper
- - D) Lump sums are riskier
+5. **A prospect, 27, earns $3,800 a month and has $18,000 in savings, which is his whole emergency buffer. A $15,000 lump sum today would reach his goal with less total outlay than $150 a month. What do you suggest?**
+ - A) The lump sum, since it costs him thousands less over the years
+ - B) The monthly plan, since the lump sum would empty his buffer (correct)
+ - C) The lump sum, and he can rebuild the buffer from salary within a year
+ - D) The monthly plan, since regular premiums earn a higher return
 
- **Why:** With a lump sum the entire capital sits compounding from day one; regular premiums are still being accumulated, so earlier contributions have more time but average capital is much lower. Tax (A) isn't the driver. Total regular outlay can be 10x the lump sum at the same rate (C is wrong). Risk depends on the vehicle (D is wrong).
+ **Why:** A lump sum suits someone with spare capital they won't touch for decades, and his $18,000 is his safety net. Your job is the option that fits his life, even when the other one looks better on paper. C sounds workable, but an emergency in that year would force him to dip into money that's meant to stay invested.
 
-6. **For a 3-year goal, which rate assumption is most reasonable?**
- - A) 8% (aggressive equity)
- - B) 1-3% (cash/bonds) (correct)
- - C) 6% (balanced)
- - D) Inflation-matching
+6. **A couple can save $2,000 a month. Your numbers show their four goals need about $3,400 a month between them. What do you do next?**
+ - A) Show them the gap and ask what they'd change: time, targets or income (correct)
+ - B) Raise the return assumption on each goal until the total comes to $2,000
+ - C) Drop the goals that look least urgent to you, then plan for the rest
+ - D) Keep all four goals as they are and ask them to stretch to $3,400
 
- **Why:** Short horizons under 3 years leave no time to recover from market swings, so 1-3% conservative assumptions apply. 8% (A) is wildly optimistic. 6% (C) carries meaningful equity risk in a 3-year window.
+ **Why:** The math turns a feelings conversation into a decision conversation, and the decision belongs to them. Laying out the gap lets them choose between longer timelines, smaller targets or more income. B makes the gap vanish on paper by assuming returns they may never get.
 
-7. **A client has four financial goals totalling $5,540/month but only $3,000/month in savings capacity. The best advisor response is to:**
- - A) Tell the client to invest more aggressively to close the gap with higher returns
- - B) Ignore the lower-priority goals and focus on retirement only
- - C) Use the math to surface the trade-off and discuss extending timelines, reducing targets, or increasing income (correct)
- - D) Recommend a lump-sum investment to replace all regular savings
+7. **A client looks at an illustration and asks, "So I'll get $90,000 at 60?" The figure uses a projected rate that isn't guaranteed. What's the best reply?**
+ - A) "Yes, as long as you keep paying the premiums every year until then."
+ - B) "Probably more, since markets tend to beat the rate in these projections."
+ - C) "It's a projection at an assumed rate. Let me show you a lower case too." (correct)
+ - D) "Nobody can say, so it's best not to put much weight on the figure."
 
- **Why:** When the math reveals a gap, the advisor's job is to make the trade-offs explicit and let the client choose. The four levers are extending timelines, reducing targets, finding more income, or adjusting the rate assumption.
+ **Why:** TVM projects scenarios at an assumed rate, and nothing in it guarantees the illustrated rate on any product. Showing a lower-rate case next to it lets the client see the range before deciding. A turns a projection into a promise, and B goes further by promising more than the illustration does.
 
-8. **A client watches you run a TVM calculation in under 90 seconds during the meeting. The primary advisor benefit is:**
- - A) It satisfies MAS fact-finding requirements
- - B) It allows you to upsell a higher-premium product
- - C) It demonstrates real-time competence and builds instant credibility (correct)
- - D) It eliminates the need for a formal financial needs analysis
+8. **A friend, 26, says he'll start saving for retirement at 30 when he earns more, and just put in a bit more then to make up for it. What does TVM say about his plan?**
+ - A) It's fine, as long as he puts the same total in by the time he retires
+ - B) It makes little difference, since inflation is low right now anyway
+ - C) It only matters if his plan's return ends up beating inflation
+ - D) Every year he waits, the monthly amount for the same goal goes up (correct)
 
- **Why:** Live calculation transforms vague worry into a concrete answerable question. Clients who see the math in real time trust the advisor's competence. Fact-finding (A) requires formal documentation; live calc is a credibility signal not a replacement (D).
+ **Why:** A dollar saved at 26 has four more years to compound than one saved at 30, so later dollars do less work and he needs more of them. The cost keeps rising with each year he delays, so "a bit more" understates it. A treats money as if it had no time dimension, which is the one thing TVM rules out.
 
 ---
 

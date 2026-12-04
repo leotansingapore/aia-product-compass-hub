@@ -124,61 +124,66 @@ Impact is slow to arrive and uneven in distribution. You may work for 18 months 
 
 ## Quick quiz
 
-1. **When does the earning curve in this career typically cross a corporate peer's?**
- - A) Month 6
- - B) End of Year 1
- - C) Year 2-3 (correct)
- - D) Year 5
+1. **You and a teammate both qualify for a Year 1 income allowance that covers your bills. He plans to take the first few months easy, since money isn't tight. What's most likely by Year 2?**
+ - A) His income catches up anyway, since most careers cross over around Year 2
+ - B) The allowance is gone and he has no client base built up to replace it (correct)
+ - C) Renewals from the few cases he did write will be enough to carry him
+ - D) The agency extends his allowance, since he's still new and finding his feet
 
- **Why:** The earning-pattern chart shows Year 1 income below the corporate peer, a crossover around Year 2-3, and a widening gap from Year 3 onward as skill and renewal commissions compound. Month 6 (A) is still deep in the slow ramp. End of Year 1 (B) is too early - most FCs are still building their client base. Year 5 (D) would mean five years of under-earning before any advantage, which contradicts the chart.
+ **Why:** An income guarantee is a bridge that runs out, and what it buys is time to build skill and clients. Spend that time idle and nothing is there when it ends. A assumes the crossover happens by itself, when it comes from the skill and client base built in Year 1.
 
-2. **Day 8 closes with the line: "Be the advisor your clients talk about at funerals." What's the actual lesson behind it?**
- - A) Funeral preplanning is a high-impact product line to lead with
- - B) Impact is the part of the career no one talks about - slow to arrive, but it's why FCs are still in the chair 20 years in (correct)
- - C) Estate planning is the highest-margin segment, so prioritise affluent clients
- - D) Maintain a record of which clients pass away each year for accurate client-base metrics
 
- **Why:** The "Impact" section reads the line literally - an FC's work surfaces at a family's gravest moments (CI claims that keep a child in school, savings plans that prevent a forced home sale, hospital plans that absorb an ICU bill). Those moments are what bring FCs back to the office decade after decade. The earnings chart explains why you stay *financially*; impact explains why you stay *emotionally*. A and C misread the line as product or segment advice - neither belongs to this section. D reduces an emotional anchor of the career to a bookkeeping task.
+2. **A mid-career switcher, 34, compares his Month 10 commission with the $6,500 a month he earned as an engineer and decides this career doesn't pay. What's wrong with how he's judging it?**
+ - A) He should compare with a fresh graduate's pay, since he's starting a new career
+ - B) Nothing; if he's not near his old pay by Month 10, the curve won't bend for him
+ - C) He's judging the curve at its slowest point, before skill and renewals compound (correct)
+ - D) He's forgetting that one big case could lift his income past his old salary fast
 
-3. **Which of these is NOT infrastructure?**
- - A) Sunday 30-min review of the week
- - B) CRM note within 24 hours of every meeting
- - C) Working more hours than last week (correct)
- - D) Weekly 1-1 with mentor, with agenda
+ **Why:** Year 1 is the slow ramp, where an FC earns less than a salaried peer, and judging the career there is how most people end up quitting. The case for it rests on Year 3 onward, when skill compounding and renewals start to stack. D leans on one lucky case, when the curve is built by compounding over years.
 
- **Why:** Infrastructure is a system that multiplies effort - CRM discipline, review cadences, mentor access are all named examples in today's table. Working more hours is raw effort, not a system. As the lesson states, you can work 60 hours a week with poor infrastructure and stay broke. More hours without better systems just amplifies existing inefficiency.
 
-4. **A new FC in Month 8 is discouraged because her income is lower than her former salary. Based on today's earning-pattern lesson, what is the most accurate reframe?**
- - A) She should consider switching to a salaried role while the market is tough
- - B) Month 8 is still in the slow part of the curve; evaluating on Year 1 income leads most FCs to quit prematurely (correct)
- - C) Her income should already be higher than a corporate peer by Month 8
- - D) If she works twice as many hours, she will immediately cross her former salary
+3. **Two FCs each closed the same amount of new business this month. One is in Year 1, the other in Year 5. Why is the Year 5 FC's total income so much higher?**
+ - A) Commission rates step up with seniority, so the same sale pays more in Year 5
+ - B) Skill compounding, since five years of practice makes each sale pay more
+ - C) Senior FCs get the larger cases, because clients trust a longer track record
+ - D) Renewals from clients signed in earlier years arrive on top of this month's sales (correct)
 
- **Why:** The lesson explicitly states: "if you evaluate this career on Year 1 income, you will quit." Month 8 is still Year 1 - the trap the chart warns against. Switching to salaried (A) is exactly the response that cuts the compounding curve short. Crossing peers by Month 8 (C) is wrong per the chart. Doubling hours (D) conflates effort with infrastructure; raw hours don't produce an immediate income jump.
+ **Why:** With new business equal, the gap has to come from somewhere other than this month's work. Renewal commissions from earlier clients show up whatever you do this month, and by Year 5 they are more than half of a consistent FC's income. B is tempting, but skill compounding shows up as more sales per hour, and here the sales were the same.
 
-5. **Which of the five career factors does this career score lowest on during Year 1-2, but highest on by Year 3+?**
- - A) Impact
- - B) Independence
- - C) Work-life balance (correct)
- - D) Job security
 
- **Why:** The five-factor table explicitly scores work-life balance as "Low in Y1-2, high in Y3+" - the only factor with that trajectory. Impact is direct and visible from the first claim moment, not delayed. Independence is high from Day 1 per the table. Job security is described as being based on your own client base and skill, which builds over time but is not the factor with the starkest Y1-vs-Y3 contrast.
+4. **It's Sunday evening. You had 12 meetings this week and wrote notes for 5 of them. You have one free hour. What's the best use of it?**
+ - A) Make 20 more calls, so next week's numbers start ahead of this week's
+ - B) Write up the 7 missing notes, then do your weekly review and plan (correct)
+ - C) Draft three extra posts, since more content this week means more reach
+ - D) Rest, since you already put in more hours this week than the one before
 
-6. **Two FCs both work 45 hours a week. FC A has a CRM, a weekly mentor review, and a referral workflow. FC B relies on memory and works by instinct. After three years, who is more likely to outperform - and why?**
- - A) FC B, because instinct develops faster than systems
- - B) FC A, because infrastructure compounds skill and income over time (correct)
- - C) They will be equal - effort is the only variable that matters
- - D) FC B, because rigid systems slow down client relationships
+ **Why:** Infrastructure multiplies effort, and two pieces of it are sitting undone: meeting notes and the Sunday review. Without notes, next week's follow-ups run on memory. A adds raw effort on top of a broken system, which is how people work long weeks and stay broke.
 
- **Why:** The lesson is unambiguous: "you can work 35 hours a week with good infrastructure and outperform" someone working 60 hours without it. Systems compound because every referral asked, every CRM note written, and every mentor session compounds the next one. Instinct (A) is not the variable - systems are. Effort parity (C) ignores the multiplier effect. Systems don't slow relationships (D); they make follow-up more consistent, which clients experience as attentiveness.
 
-7. **The reason passive income (renewal commissions) is described as a "compounding force" is:**
- - A) Renewal rates increase every year the client ages
- - B) Each well-serviced policy adds to a client base that pays regardless of this month's new sales (correct)
- - C) The commission percentage doubles after Year 3
- - D) Clients automatically refer friends, multiplying the client base with no extra effort
+5. **A new FC shares his weekly plan: call blocks Monday to Friday, a mentor 1-1 on Thursday with an agenda, a post whenever a good idea comes to him, and a 30-minute review on Sunday. Which part breaks the infrastructure idea?**
+ - A) The call blocks, because calls are effort and effort is what the lesson says to drop
+ - B) The mentor 1-1, because a weekly session is too often to be useful this early on
+ - C) Posting when an idea comes, because content needs a weekly slot and a template (correct)
+ - D) The Sunday review, because 30 minutes is too short to plan a whole week ahead
 
- **Why:** Renewal commissions are passive because the work was done once (the sale and service) and keeps generating income every year the client maintains the policy. Each new policy adds to the client base, so the passive layer grows with every year of production. Renewal rates do not increase with age (A). Commission percentages do not double at Year 3 (C). Referrals are a separate benefit - they do not happen automatically without a referral workflow (D).
+ **Why:** Infrastructure is a system that runs whether or not you feel like it. Posting on inspiration means some weeks get three posts and most get none, while the system is one piece a week from a repeatable template. A misreads the lesson: effort still counts, and systems are what make it pay off.
+
+
+6. **A friend with a toddler is thinking of leaving her office job to become an FC, mainly so she has more time at home this year. Using the five factors, what's the most useful thing to tell her?**
+ - A) What she wants most is the factor this career is weakest on in Years 1 and 2 (correct)
+ - B) It suits her goal well, since an FC sets her own hours from the very first day
+ - C) It suits her goal well, since commission pay lets her work less whenever she needs
+ - D) Her goal is fine, but income is the factor she should be weighing above the rest
+
+ **Why:** More time at home is work-life balance, which this career scores low on in Years 1 and 2 and high from Year 3. Independence is high from Day 1, which is why B sounds right, but choosing your hours isn't the same as having fewer of them. D drops the five-factor frame for the one factor most people already over-weigh.
+
+7. **In Year 3 your income is well up on Year 2. Your hours haven't changed and your renewal income has barely moved. Which explanation fits best?**
+ - A) The passive layer is doing the work, since renewals now carry most income
+ - B) Your income allowance has been topped up as a reward for your results
+ - C) You worked more days, and the extra time brought in the extra cases
+ - D) Skill compounding: sharper prospecting and selling earn more per hour (correct)
+
+ **Why:** The lesson names two compounding forces, skill and passive income. Renewals barely moved, so it isn't the passive layer (A), and the hours are the same, so it isn't extra effort (C). That leaves skill: better prospecting and selling turn the same hours into more income.
 
 ---
 

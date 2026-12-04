@@ -186,61 +186,61 @@ The practitioners who outlast the average burn-out cycle aren't the ones with st
 
 ## Quick quiz
 
-1. **Day 17 calls some everyday goals "wishes pretending to be goals." What's the difference between a wish and a definite aim?**
- - A) A wish is smaller; a definite aim is bigger
- - B) A wish is easier; a definite aim is harder
- - C) A definite aim has a specific number, deadline, exchange, and daily action - a wish has none of these (correct)
- - D) A definite aim is for top performers; a wish is for everyone else
+1. **Your teammate pins up her goal: "$120,000 in commission income by 31 December next year, so I can move my parents into a bigger flat." What should she add before it counts as a definite aim?**
+ - A) What she'll give for it and her daily actions, like 40 dials a day (correct)
+ - B) A smaller number, so the goal feels reachable and she stays motivated
+ - C) A longer list of reasons why the bigger flat matters to her family
+ - D) Her peers' targets next to hers, so she can see where she stands
 
- **Why:** Day 17's four properties of a definite aim are explicit: a specific number, a specific deadline, a defined exchange (what you'll give to get it), and a daily action statement. A wish lacks all four. The size, difficulty, or audience for the goal is irrelevant to whether it qualifies as definite. *"I want to do well this year"* is a wish; *"$240K in commission income by 31 Dec, in exchange for X dials and Y study hours per day"* is a definite aim.
+ **Why:** A definite aim needs a number, a deadline, a defined exchange and a daily action statement. Hers has the first two, but nothing says what she'll give or what she does each day. B misreads the lesson: the test is that the goal is writable, and reachable was never part of it.
 
-2. **Day 17 says wealth is built on "obsession" rather than casual interest. Which of these is the *right* reading of that word?**
- - A) Obsession means working until you burn out
- - B) Obsession means thinking about your craft outside work hours, comparing yourself to where you want to be (not peers), and not being talked out of it by bad weeks (correct)
- - C) Obsession means abandoning hobbies, family, and rest until you succeed
- - D) Obsession is unhealthy and the day uses it as a warning, not a recommendation
+2. **A teammate in Month 4 replies to prospects until 2am, skips meals and has dropped the gym. He says this is the obsession Day 17 talks about. What do you tell him?**
+ - A) He's on track, since every top producer pushes this hard in the first year
+ - B) Obsessed people protect their sleep and health, so this looks more like panic (correct)
+ - C) He should ease back to casual interest, since obsession burns people out
+ - D) He should check his hours against the top producer's to see if they're enough
 
- **Why:** Day 17 explicitly says obsession is the opposite of unhealthy - burned-out people are panicked, not obsessed. Obsessed people *protect* the supports (sleep, family, body, relationships) that keep the obsession sustainable. The three operational signs Day 17 names are exactly B's three: thinking about the work outside the desk, comparing to a target rather than peers, treating bad weeks as data. A and C confuse obsession with burnout. D inverts the day's actual position.
+ **Why:** The lesson's version of obsession protects the supports, like sleep, family and body, because they keep the work sustainable. Running himself down is what panic looks like. C overcorrects, since the lesson says casual interest won't make anyone wealthy, so he keeps the drive and protects the supports.
 
-3. **Listen to two FCs describe an identical slow month. FC A says: "The market is tight, my upline isn't giving me leads." FC B says: "I let my pipeline get thin in Week 2 and I haven't been asking for referrals consistently." Why does Day 17 say FC B's version is the more powerful one?**
- - A) It makes FC B feel responsible, which increases motivation
- - B) It's more honest - most slowdowns really are the FC's fault
- - C) It's the only frame that gives the FC back control - every cause named is something the FC can change next week (correct)
- - D) Uplines prefer FCs who blame themselves
+3. **You closed nothing this month, and your first thought is, "Everyone's tight with money because of the rate hikes." Which rewrite of that thought gives you something to work on?**
+ - A) "Rates went up, so I'll wait for next quarter when people loosen up again"
+ - B) "I should feel worse about this month, so I'll push harder in the next one"
+ - C) "I talked price before need in four of my last six meetings" (correct)
+ - D) "It's not my fault, but I'll try my best to do better next month anyway"
 
- **Why:** The day's central trade is named directly: in exchange for accepting that almost everything is your fault, you get the only thing that actually matters - the ability to do something about it. FC A's external attributions might be partially true, but they all point to causes the FC cannot change. FC B's internal attributions all point to levers - pipeline, referral cadence, follow-up - the FC can pull next week. A is closer but misses the mechanism (it's not about feelings, it's about levers). B overstates causality (slowdowns sometimes are external) - the point is the *frame*, not the literal accuracy of attribution. D is silly.
+ **Why:** Total accountability turns each cause into something you did or could do differently, and that's what hands you a lever. C names a habit you can change in your next meeting. B is guilt, which the lesson says this isn't. A keeps the cause outside you, so there's nothing to change.
 
-4. **Which of the following is on Day 17's list of things an FC can fully control?**
- - A) Whether a specific prospect says yes
- - B) Singapore's interest rate cycle
- - C) How quickly the FC follows up after every meeting (correct)
- - D) Other FCs' production numbers in the same agency
+4. **A friend trying to lose weight weighs herself every morning, and gets upset when the number rises even after a day she ate well and trained. Using the lesson's idea, what do you suggest?**
+ - A) Weigh herself twice a day, so she has more data to judge each day by
+ - B) Cut her food harder on any day the scale goes up, to stay on track
+ - C) Compare her progress with friends on the same plan for motivation
+ - D) Track what she controls each day, meals and training, and judge on that (correct)
 
- **Why:** Day 17's "controllable" list is short and concrete: dials made, appointments set, meeting preparation, follow-up speed, study, sleep, and whether you do the hard task first. Closes, commissions, and the market are *outputs* - they follow from inputs and from variables you don't control. A and B and D are explicitly named as things outside an FC's control. The discipline of the day is to measure yourself only on the controllable list.
+ **Why:** Outcomes lag and bounce around, and the inputs are what she controls. Judging her days on meals and training is the same discipline as measuring yourself on dials and follow-ups while closes follow later. A and B still let a noisy outcome drive how she feels and what she does.
 
-5. **Day 17 says: "A week where you ran every dial you planned and went to bed on time was a successful week - even if no closes happened. A week where you closed two big cases but skipped your routine was a lucky week, not a successful one." Why?**
- - A) Closes don't matter, only effort does
- - B) Lucky weeks don't compound - disciplined weeks do, because inputs you control will produce outputs over time but the reverse is not true (correct)
- - C) Top performers don't celebrate closes
- - D) The lesson is to ignore commission income entirely
+5. **Your teammate, Month 6, has had a good run of warm-market cases. He's stopped cold dials and says he's working smarter by sticking to warm leads. His numbers still look fine. What do you tell him?**
+ - A) It's fine while his numbers hold, and he can restart dials if they dip
+ - B) This is the comfort that comes before flat production, so restart dials now (correct)
+ - C) He's earned a lighter month after half a year, so he should enjoy it
+ - D) Warm leads close better, so sticking to them is the smarter use of time
 
- **Why:** The day's logic on inputs vs outputs is explicit. Outputs (closes, commissions) follow from controllable inputs (dials, prep, follow-up, study) plus variables you don't control. A disciplined week stacks the inputs that compound into more outputs over time. A lucky week with skipped routine doesn't build the underlying engine - and luck reverts. A overstates the day (closes obviously matter - the point is they're not the *measurement*). C is unrelated. D is the strawman version that misses the input/output distinction.
+ **Why:** The peers who quit followed this pattern: comfort around Month 6, called working smarter, then flat production and a dip. Month 6 is the moment to pick the harder task on purpose. A waits for the numbers, but they lag the activity, so the pipeline is already thin by the time they dip.
 
-6. **An FC has been coasting comfortably in Month 6 - a few warm-market wins, a steady-ish pipeline, and a quietly shrinking activity log. Day 17 says this is:**
- - A) A healthy stage - every FC needs a break after the first 5 months
- - B) Working smarter, not harder
- - C) The early death of the career - comfort in a commission-and-renewal career means the engine quietly stops compounding (correct)
- - D) Fine if total income is still growing
+6. **You close three cases on Saturday. That night your teammate says you've earned the rest of the week off to celebrate. What does the lesson's math say?**
+ - A) Take the week, since rest after a big win keeps you fresh for the next one
+ - B) Celebrate now, then double your dials next week to make up the gap
+ - C) Call your next prospect, since a week off can cost more than the wins did (correct)
+ - D) Take one day, the same as the one day the lesson allows after a loss
 
- **Why:** Day 17 names this the exact pattern that precedes most quits - comfort in Month 6, rationalised as working smarter, leads to flat production for two quarters, then a dip, then exit. In a career that compounds on inputs, *getting comfortable* is the moment the compounding stops. A invents a healthy resting stage the day never names. B is the rationalisation Day 17 specifically warns against. D is the trap - total income lags inputs by months, so a dip in inputs in Month 6 doesn't show up in income until Month 9, by which point the habit is set.
+ **Why:** Three closed cases are real money, but a week with no activity can mean no closes for the next month. The lesson's rule is to spend the win on the next call. D borrows the one day for feeling bad after a loss, and wins don't get one.
 
-7. **Day 17 frames mindset as an "asset class that doesn't appear on any balance sheet." What's the practical implication for a Year-1 FC?**
- - A) Don't track financial assets - they're a distraction from mindset work
- - B) The decisions you make repeatedly (save before spend, pick up the phone, stay 30 minutes past comfort) compound into outcomes the same way money does - invest in those decisions deliberately (correct)
- - C) Mindset is innate; you either have it or you don't
- - D) Mindset only matters once your income is high enough to invest in it
+7. **Your teammate had three policies free-look in a row and has stopped calling for a week "to figure out what went wrong." Using the lesson's math, where's the real cost?**
+ - A) In the week of no calls, which can cost him a month of pipeline (correct)
+ - B) In the three free-looks, so a week to fix the cause is worth it
+ - C) Nowhere, since time spent reflecting now means fewer free-looks later
+ - D) In his standing with his upline, who will notice the free-looks
 
- **Why:** Day 17 anchors mindset as a *deliberate, accumulating asset* - a series of small repeated decisions that produce the same compound-interest curve as financial assets. The Year-1 implication is to treat mindset capital as fundable: every disciplined decision today adds to the base that compounds tomorrow. A creates a false either/or. C contradicts the day's whole frame - mindset is built, not given. D inverts cause and effect: mindset capital is what *produces* the income, not what gets bought with it.
+ **Why:** A free-look costs close to nothing, and he keeps the lessons. A week of moping stops his activity and empties the pipeline for the month ahead, so the reaction costs more than the loss did. B and C treat the pause as an investment, when the lesson's rule is one day to feel bad, then carry on.
 
 ---
 

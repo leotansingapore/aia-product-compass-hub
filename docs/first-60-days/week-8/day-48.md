@@ -306,61 +306,61 @@ This is a small move. It has an outsized impact on meeting quality.
 
 ## Quick quiz
 
-1. **Situation Questions are best minimised because:**
- - A) They're offensive
- - B) Too many make the client feel interrogated; many answers are available pre-meeting (correct)
- - C) They're illegal
- - D) They give away your strategy
+1. **Tomorrow you meet a referral. Her LinkedIn shows she's a nurse at KKH, and last month she posted about collecting her BTO keys. Your teammate suggests opening with "Where do you work? Where do you stay?" What do you do?**
+ - A) Ask the basics anyway, since hearing them fresh shows you aren't assuming
+ - B) Skip Situation questions entirely, since you already know what you need
+ - C) Skip what's public and spend the time on what her profile can't tell you (correct)
+ - D) Ask the basics but more quickly, so they take five minutes and not ten
 
- **Why:** Situation questions serve a legitimate purpose - gathering context - but overusing them makes the meeting feel like a government form and wastes time that should be spent on Problem and Implication questions. Crucially, a well-prepared FC already knows 60-70% of the basic facts from LinkedIn and referrer notes before sitting down. Situation questions are not offensive (A), illegal (C), or strategically revealing (D) - they are simply low-leverage when overused.
+ **Why:** Asking for facts she has posted publicly signals you didn't prepare, a trust leak before the meeting has started. Homework covers most of the basics, so meeting time goes on deeper questions. B overshoots, since you'll still need Situation questions for what isn't public, like her cover and savings.
 
-2. **The rule for Problem Questions:**
- - A) Lead the client toward your preferred product
- - B) Scare the client into action
- - C) Stay neutral and curious; never accusatory or leading (correct)
- - D) Summarise your recommendation
+2. **You ask a prospect what she'd want for her kids. She says, "Oh, the usual lah, good education." What's your best next question?**
+ - A) "Got it. Let me show you how an education plan could cover that for you."
+ - B) "When you say a good education, what are you picturing for each of them?" (correct)
+ - C) "Have you seen how expensive overseas university has become these days?"
+ - D) "Sure. Moving on, which insurance plans do you have in place right now?"
 
- **Why:** Problem questions are designed to surface the client's own dissatisfactions - they work only when the client feels genuinely heard, not nudged toward a predetermined answer. A leading question or accusatory tone triggers defensiveness and closes the conversation down. Leading toward a preferred product (A) and scaring the client into action (B) are manipulation tactics that violate the consultative selling philosophy. Summarising a recommendation (D) is a proposal-stage activity, not a question type.
+ **Why:** A first answer like "the usual" is generic, and a pitch built on it lands nowhere. Echoing her words and asking for specifics starts the chain toward the specific, emotional answer worth building on. C tempts because it's about cost, but it steers her toward your point when it should be drawing out hers.
 
-3. **The correct listening ratio in Situation + Problem phases is:**
- - A) 50% listen, 50% talk
- - B) 20% listen, 80% talk
- - C) 80% listen, 20% talk (correct)
- - D) 100% listen
+3. **A prospect says, "I don't like investment-linked plans." What's your best reply?**
+ - A) "How come? What is it about investment-linked plans that puts you off?" (correct)
+ - B) "Many people feel that, but the newer ones have much lower charges now."
+ - C) "No problem, we can stick to term plans and keep things simple for you."
+ - D) "Why would you say that? They've done quite well for a lot of my clients."
 
- **Why:** In the exploration phase your job is to understand the client, not to present - listening 80% of the time gives them space to reveal their real concerns, priorities, and hesitations in their own words. An equal split (A) is too FC-heavy for a discovery phase. Talking 80% (B) is the classic rookie mistake - filling silence with pitching instead of questions. Pure silence (D) is not practical; you need 20% talk to ask questions and signal you are engaged.
+ **Why:** "How come?" with her own words gets her to explain the reason behind the preference, and a strong view usually softens once someone elaborates on it. It's also gentler than a bare "why". B and D argue with her, and C agrees to keep her happy before you know what's behind it.
 
-4. **An FC asks "Where do you work?" to a prospect whose LinkedIn clearly states their employer. What has gone wrong?**
- - A) Nothing - it's a standard Situation question
- - B) The FC has signalled poor preparation, creating a trust leak before the meeting properly starts (correct)
- - C) The FC has moved to Problem questions too early
- - D) The FC has violated PDPA by researching the prospect
+4. **A prospect, 44, lists her priorities: the condo loan, the kids' uni, a travel fund. When you ask about cover, she talks through hospital and life and skips critical illness entirely. What do you do?**
+ - A) Tell her plainly that CI is the biggest gap you've seen in her plan so far
+ - B) Leave it, since she's already told you the things that matter most to her
+ - C) Share how common CI claims are at her age, so she can see why it matters
+ - D) Later, ask gently if CI is off her radar or something she'd rather skip (correct)
 
- **Why:** Asking for publicly available information signals you did not prepare, which undermines your credibility before the fact-find even begins. A trust leak at this stage is costly because the client's openness throughout the rest of the meeting is shaped by that first impression. It is not a PDPA violation (D) to view a public LinkedIn profile - that is expected pre-meeting research. It is not a Problem-question timing error (C); it is simply avoidable carelessness.
+ **Why:** What a client leaves out can tell you as much as what she says, and skipping CI could be fear or simply not knowing. A gentle, direct follow-up gets an honest answer without accusing her. A and C both tell her what her problem is, and B misses a gap she may be avoiding.
 
-5. **A client pauses for 5 seconds after being asked "If you were unable to work for 3 years, what would your family's situation look like?" The right move is:**
- - A) Rephrase the question to help them answer
- - B) Move to the next question to avoid awkwardness
- - C) Let the silence sit - the pause signals the client is feeling the weight of the question (correct)
- - D) Fill the pause with a product recommendation
+5. **Mid-meeting, a prospect says, "What keeps me up at night is my dad. He's 71 and has no savings." What do you write down?**
+ - A) "Concerned re: elderly parent," a tidy summary to file in the CRM later
+ - B) Her own words as keywords on paper: "dad 71, no savings, keeps me up" (correct)
+ - C) Nothing for now, since you'll remember it when you write up tonight
+ - D) The full sentence, typed on your laptop so you don't lose any of it
 
- **Why:** A pause after an Implication question is a signal the client is genuinely imagining the scenario and feeling its weight - that is exactly what the question is designed to do. Interrupting that moment (A, B, D) breaks the emotional process and resets the client to a defensive or analytical mode. The sentence that follows a meaningful pause is almost always the most valuable thing the client says in the entire meeting.
+ **Why:** Key concerns go down in her exact words, and short keywords on paper let you keep eye contact. A swaps her words for yours. D's laptop pulls your attention off her, and C trusts memory for hours when notes should be expanded within 30 minutes.
 
-6. **The FORM mnemonic is most useful when:**
- - A) Running through the full 10-question Situation checklist systematically
- - B) You blank mid-meeting and need a quick mental anchor to stay on track (correct)
- - C) The client is C-profile and wants structured data
- - D) Transitioning from Problem to Implication questions
+6. **Your teammate's fact-find with a couple, both 35, went smoothly through family, jobs and savings. Then he asked, "If one of you couldn't work for a year, how would you pay the mortgage?" The wife went quiet and the husband gave one-word answers. What would most likely have kept them open?**
+ - A) A line marking the shift and asking if personal questions were OK (correct)
+ - B) Saving the question for a second meeting, once they knew him better
+ - C) Asking it about a friend's family first, so it felt less personal
+ - D) Turning it into a yes-or-no question, so it was quicker to answer
 
- **Why:** FORM - Family, Occupation, Recreation, Money - is a mental fallback for when nerves spike or the conversation loses direction mid-meeting. It covers about 80% of what a Situation phase needs and is fast to recall under pressure. It is not a systematic substitute for the full 10-question set (A), it does not serve a C-profile's need for data structure (C), and it has no role in the Situation-to-Problem transition (D) - that requires a deliberate verbal signal, not a mnemonic.
+ **Why:** He jumped from facts to a personal gap with no signal, so the question felt like an ambush. Marking the shift and asking permission sets the expectation, shows respect and lowers their guard before the deeper questions. B puts off the gap the fact-find is there to find, and D trades a real answer for a quick one.
 
-7. **When transitioning from Situation to Problem questions, why is a verbal signal important?**
- - A) It gives the client time to prepare their financial documents
- - B) It signals a shift in tone so the deeper questions feel deliberate and respectful, not abrupt (correct)
- - C) It satisfies a compliance requirement for fact-finding meetings
- - D) It gives the FC time to review their notes before proceeding
+7. **Five minutes in, a prospect has already told you about her husband, their two kids and her job at a bank. Then your mind goes blank and you fall back on FORM. What next?**
+ - A) Go through all four letters in order, so nothing at all gets left out
+ - B) Drop FORM and go straight to Problem questions, since you have enough
+ - C) Re-ask about her family in more depth, since F always comes first
+ - D) Pick it up at Recreation and Money, since she's covered family and work (correct)
 
- **Why:** The transition from "what is" to "what's not quite right" is a meaningful shift in depth and personal territory - without a signal, deeper questions can feel like an ambush. A brief phrase like "thanks for sharing all that - let me ask about the parts you're a bit less sure about" frames the shift as intentional and respectful, lowering the client's defences before you go deeper. It is not a compliance requirement (C), and it is not a pause for the FC's benefit (D) - it is entirely for the client's psychological comfort.
+ **Why:** FORM is a fallback for when you blank, and you drop the parts she has already volunteered and don't re-ask just to complete the mnemonic. A and C re-ask what she just told you, which makes the meeting feel like a form. B skips her lifestyle and money picture, which you still need before you can personalise anything.
 
 ---
 

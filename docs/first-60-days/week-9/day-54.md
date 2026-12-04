@@ -267,69 +267,69 @@ There's a structured worksheet that walks through this entire mapping for two au
 
 ## Quick quiz
 
-1. **Concept selling is different from product selling because:**
-   - A) It's faster
-   - B) It sells an idea that the product solves, producing concept-owning clients (correct)
-   - C) It skips products entirely
-   - D) It uses more data
+1. **Your teammate opens with a prospect, 30: "This plan projects 3.5% a year, and the premium is $400 a month." She replies, "Okay, let me get quotes from other insurers first." What best explains it?**
+ - A) He gave her features to judge, so she does what feature buyers do and compares (correct)
+ - B) The projection was too low, and a stronger figure would have kept her interest
+ - C) She's a high-C, and high-Cs always check other quotes before they commit
+ - D) She's being polite, and a firmer close would have got her decision on the spot
 
-   **Why:** Concept selling installs a way of thinking about money - the product is introduced as the tool that delivers the concept, not as the centrepiece of the pitch. This produces clients who own the idea and can explain it to their spouse or refer it to others. Product selling focuses on features and invites comparison-shopping; it is not faster (A) in terms of close rate (15-25% vs 35-50%). Concept selling does not skip products (C) - every concept must end with a recommendation path. It does not inherently require more data (D).
+ **Why:** Leading with return and premium gives her features to weigh, and features are easy to line up against other insurers, so she goes to get quotes. A concept she understands and owns gives her a reason to stay with the advisor who explained it. B treats it as a numbers problem when the issue is what she was asked to judge.
 
-2. **The comparison in Concept 2 (bank deposit alternative) exposes:**
-   - A) Banks are bad
-   - B) The opportunity cost of idle cash in low-interest accounts (correct)
-   - C) Banks are going broke
-   - D) All savings should be in plans
+2. **A prospect, 41, has $90,000 in a savings account earning about 0.5%. She spends $4,000 a month and likes being able to get at her money any time. How do you position the bank deposit idea?**
+ - A) Move most of it into a plan, since every year in the bank loses to inflation
+ - B) Leave it all where it is, since she's said she values access over yield
+ - C) Keep her ready cash in the bank and move only money she won't need for years (correct)
+ - D) Suggest closing the account, so the plan's discipline stops her dipping in
 
-   **Why:** Concept 2 highlights that cash sitting in a bank at 0.5-1% is silently losing purchasing power to inflation, and that a systematic savings plan with a small insurance component typically delivers 3-4% projected returns plus estate-transfer benefits. The concept is not anti-bank (A, C) - the positioning explicitly says the bank account should be kept for immediate access. The conclusion is also not that all savings should move into plans (D), but that idle medium-to-long-term savings should.
+ **Why:** The concept separates short-term cash from medium-to-long-term savings, and the bank account stays for immediate access. Money she won't touch for years is what's losing ground at 0.5%, so that's the part to move. A goes after the whole balance and ignores the access she needs, and B lets her comfort hide the cost of years of idle cash.
 
-3. **When you should NOT concept-sell:**
-   - A) Client is confused
-   - B) Meeting is 20 min, client is high-C, or concept is too basic (correct)
-   - C) Client asks too many questions
-   - D) Never - always concept-sell
+3. **A prospect, 39, has read up on term and whole life, worked out she wants $600,000 of term cover to age 65, and asks you to set it up. What fits best?**
+ - A) Run the Family Asset concept first, so she owns the idea before she buys
+ - B) Go to the plan details, since she has a clear and well-informed preference (correct)
+ - C) Walk her through all three concepts, in case one of them changes her mind
+ - D) Steer her to whole life, since a concept could show her the bigger picture
 
-   **Why:** Concept selling is not appropriate when time is insufficient (concepts need 5+ minutes), when the client is a high-C personality who prefers data and structure over frames, or when the concept is so basic the client would find it patronising. A confused client (A) actually benefits from a well-delivered concept. Too many questions (C) indicate engagement, not a reason to avoid concept selling. Always concept-selling (D) ignores situations where the client already has a clear, well-informed preference.
+ **Why:** A concept exists to build understanding, and she already has it, so running one now wastes her time and can feel patronising. Give her the specifics she asked for. A sounds thorough, but it explains an idea she's already worked through on her own.
 
-4. **A client says "I want to buy a second property for rental income." Which concept frame is most relevant?**
-   - A) Life Insurance as a Family Asset - leverage is the key theme
-   - B) The Bank Deposit Alternative - idle savings are the real problem
-   - C) The Non-Property Alternative - a participating plan can deliver similar income streams with less friction (correct)
-   - D) The CPF Wealth concept - maximise existing government resources first
+4. **Your teammate shows a prospect, 40, who owns an HDB flat and is eyeing a second property, the property vs plan comparison. He ends, "Honestly, property is a headache. The plan is just better." She goes quiet. What went wrong?**
+ - A) He said the plan beats property, when the frame treats both paths as fair (correct)
+ - B) He used a comparison table, when she needed to see the plan's own figures
+ - C) He left out the coupon amounts, so the plan's income never felt real to her
+ - D) He picked the wrong frame, since an HDB owner fits the bank deposit idea
 
-   **Why:** The Non-Property Alternative is specifically designed for clients who want passive income from property but may not be ready for the complexity - it directly addresses the same goal (income streams) with a different vehicle (participating plan). Life Insurance as a Family Asset (A) addresses leverage and estate, not income streams. The Bank Deposit Alternative (B) targets idle low-interest cash. The CPF Wealth concept (D) is about a different planning angle entirely.
+ **Why:** The positioning says this isn't about one being better: property has real upside, and the best clients often do both. Calling it a headache dismisses an option she's already weighing and turns a fair comparison into a pitch. C adds detail, but the figures come in at the close and don't repair the positioning.
 
-5. **After walking through the Bank Deposit Alternative, the client understands the concept but asks for a competitor quote. What does this most likely indicate?**
-   - A) The concept landed well and they're engaged
-   - B) The concept frame did not fully install - they are still in feature-comparison mode (correct)
-   - C) They are a high-D personality who likes options
-   - D) You need to present a better yield projection
+5. **A prospect, 37, two kids, says, "Insurance is money down the drain if nothing happens." He has $60,000 in savings. Which reply uses the Family Asset concept?**
+ - A) "Fair point. Let's put that money in a savings plan that pays you back."
+ - B) "Your $60K in savings already covers that, so we'd just top up the rest."
+ - C) "Most families who lose a breadwinner end up selling their home quickly."
+ - D) "If you died in year 3, $14,400 of premiums would pay your family $800K." (correct)
 
-   **Why:** One of the stated benefits of concept selling is that it reduces competitor shopping because the client evaluates the idea, not the features. If the client is still asking for competitor quotes after a concept delivery, the frame has not fully installed - they are still comparing products rather than owning the concept. This is a signal to revisit the concept using more of their personal numbers, not to improve yield projections (D) or default to a personality explanation (C).
+ **Why:** The concept shows life cover as leverage: a small amount paid in creates a large sum for the family the moment it's needed, which savings can't match. B leans on savings alone, which can't cover years of expenses, school fees and a mortgage. C is a scare line, and A agrees with him and drops the protection his family needs.
 
-6. **What is the key difference between a concept client and a product client?**
-   - A) A concept client is wealthier and requires a more sophisticated approach
-   - B) A concept client owns the idea and can explain their plan to others; a product client compares features and shops around (correct)
-   - C) A concept client buys more products
-   - D) A product client needs a follow-up meeting; a concept client decides on the spot
+6. **Your teammate builds a concept for young parents: a one-page chart of what raising a child in Singapore costs. Prospects find it eye-opening, but nobody buys. What's the most likely gap?**
+ - A) It needs more figures, since parents trust hard data more than one chart
+ - B) It runs too short, and should be stretched past 15 minutes so it lands
+ - C) It ends without a path to a plan, so it's a lecture with no next step (correct)
+ - D) It should compare insurers' premiums, so parents can see who's cheapest
 
-   **Why:** A concept client can articulate why they have what they have - they own the frame, not just the product. That makes them referral-quality clients who bring in others who've heard the explanation. Wealth level (A) is irrelevant to concept vs product distinction. Buying more products (C) may be a downstream effect but is not the defining difference. Decision speed (D) is not a reliable differentiator - concept selling affects conviction, not necessarily meeting count.
+ **Why:** Every concept has to connect to a specific product you can recommend, or it's just a lecture. The chart raises the concern and then leaves it hanging. D turns it into a feature comparison, which invites shopping around instead of a decision with you.
 
-7. **You are preparing for a meeting with a newly married couple who are applying for a BTO. Which of the 9 planning solutions is the best starting concept?**
-   - A) "One Retirement" - put their whole portfolio together
-   - B) Investments - they need to start growing wealth early
-   - C) Home Budgeting (BTO/Property) - matches their current life moment (correct)
-   - D) Tax Savings - CPF top-ups and SRS are the highest-leverage entry point
+7. **Halfway through the bank deposit comparison, a prospect says, "Okay, I get it. My long-term money shouldn't sit in the bank. What would you put it in?" What do you do?**
+ - A) Finish the rest of the comparison rows, so the whole concept lands first
+ - B) Explain the idea once more with a new example, to be sure she's got it
+ - C) Go back to the inflation point, since that's the part that persuades most
+ - D) Move to the specific plan now, since she's shown the idea has landed (correct)
 
-   **Why:** The rule of thumb is that the right concept matches the client's current life moment - and a couple actively applying for a BTO is squarely in a home-budgeting conversation. Home Budgeting (BTO/Property) covers the good-debt concept and leveraging the housing loan, which is immediately relevant and actionable. Retirement (A) and investments (B) are important but premature given where the clients are emotionally and financially right now. Tax savings (D) may be relevant later but is not the natural entry point for this life stage.
+ **Why:** Once the client gets the concept, the clean move is to hand over to the plan that delivers it. Over-explaining after she's got it adds nothing and muddies the decision. A feels thorough, but she's just asked for the next step.
 
-8. **In the audience-mapping framework from Section 10, which kind of problem is solved by the *advisor relationship itself* rather than by a product?**
-   - A) The tangible problem (e.g., a $300k protection gap)
-   - B) The intangible problem (e.g., the anxiety that the family isn't safe) (correct)
-   - C) Both - every problem is solved by the product
-   - D) Neither - the product solves everything; the advisor is a delivery channel
+8. **A prospect, 38, already has full cover from another FC. She says, "I never know if we're okay. When markets drop, I can't sleep." What does she most need from you?**
+ - A) A second policy, to close whatever small gap her current plan has left
+ - B) A way of working with her: check-ins, and reassurance when markets fall (correct)
+ - C) A fund with better past returns, so the drops hurt her portfolio less
+ - D) A cheaper quote for the same cover, so she pays less for peace of mind
 
-   **Why:** Day 54's mapping framework draws a sharp line: tangible problems (the protection gap, the idle cash, the missing income stream) are solved by tangible solutions - the products you place. Intangible problems (anxiety, guilt, overwhelm, social comparison pressure) are solved by *you* - the way you work, the proactive check-ins, the on-call reassurance, the framework that makes them feel oriented. C and D both collapse this distinction and reduce the advisor to a product distributor - exactly the move that makes a new FC sound like every other agent in the inbox.
+ **Why:** Her worry is intangible, and intangible problems take you: the relationship, the check-ins, the reassurance during volatility. Products solve tangible gaps, and she's already covered. C answers the feeling with a product feature, which leaves the anxiety where it was.
 
 ---
 

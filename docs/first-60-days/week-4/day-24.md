@@ -210,61 +210,61 @@ Every prospect is a *probability over time*, not a yes-or-no on first meeting. T
 
 ## Quick quiz
 
-1. **Where should 60% of your productive hours be spent?**
- - A) Quadrant I (urgent + important)
- - B) Quadrant II (not urgent + important) (correct)
- - C) Quadrant III (urgent + not important)
- - D) Quadrant IV (not urgent + not important)
+1. **In the middle of your morning prospecting block, a client texts asking how to change the mailing address on her policy, and there's no deadline on it. What do you do?**
+ - A) Reply now, since it takes a minute and she'll like the quick answer
+ - B) Send her the self-service link during your late-afternoon admin block (correct)
+ - C) Call her now and make the change for her, so it's off your list today
+ - D) Leave it unanswered, since a request this small doesn't need your time
 
- **Why:** Quadrant II is where careers are built - prospecting, skill practice, fact-finding, coaching, and proposal writing all live here, and none of them will chase you if you skip them. The target allocation is 60% Q2 vs the typical new-FC reality of only 15%. Q1 (A) should shrink to around 15% as Q2 work prevents crises from forming. Q3 (C) should be batched to 15%, and Q4 (D) should be cut to around 10%.
+ **Why:** It feels urgent because it's sitting in your chat, but it does nothing for your business, so it's Q3 work. Q3 gets delegated, automated or batched into one block a day, and it doesn't get to break into a Q2 block. A feels like good service, but every quick reply during a prospecting block is time taken from the work that builds your pipeline. D goes too far, since she still needs an answer, just not this minute.
 
-2. **Quadrant I tasks typically exist because:**
- - A) They're necessary for the business
- - B) Quadrant II was neglected, so Q2 issues became crises (correct)
- - C) Clients demand them
- - D) They have higher payoff
+2. **A teammate's last two weeks were all firefighting: a policy about to lapse, a client upset about a missed review and a late case submission, with no prospecting done at all. What should he change for next week?**
+ - A) Clear every crisis fully before booking any prospecting, so nothing else slips
+ - B) Pass the crises to his manager, so his week is free for prospecting
+ - C) Add evening prospecting hours and keep his days for the crises
+ - D) Deal with the crises fast, and block reviews and prospecting in first (correct)
 
- **Why:** The lesson states directly that Q1 crises are usually Q2 tasks that got ignored - the lapsed policy that needed a proactive call weeks ago, the compliance issue that needed attention before the deadline. Some Q1 work is genuinely unavoidable, but the pattern of living in Q1 signals chronic Q2 neglect, not unavoidable business reality. Clients demanding urgent help (C) and higher payoff (D) do not explain the systemic cause of Q1 overload.
+ **Why:** Crises like these are usually Q2 work that got skipped, so a missed review or a lapsing policy is what regular check-ins would have caught. The fix is to handle Q1 quickly, then get Q2 onto the calendar before the week starts. A feels responsible, but Q1 never runs out, so prospecting keeps waiting while next month's crises build up. C eats into the rest and family time the weekly plan protects.
 
-3. **The "big rocks first" principle means:**
- - A) Do the hardest tasks first each day
- - B) Tackle the most expensive clients first
- - C) Schedule Q2 priorities on the calendar before anything else (correct)
- - D) Rank tasks by duration
+3. **At 9:15, during your prospecting block, a client calls from A&E after a fall. She wants to know whether her policy covers the treatment the doctor is suggesting. What do you do?**
+ - A) Help her now and keep it focused, then go straight back to your calls (correct)
+ - B) Tell her you'll call back once your block ends, since Q2 time is protected
+ - C) Help her, then give the rest of the morning to admin since the block is broken
+ - D) Give her the insurer's hotline number so your prospecting block stays intact
 
- **Why:** The jar analogy shows that if you put sand and water (Q3 admin and Q4 downtime) in first, the big rocks (Q2 priorities) never fit. Scheduling the big rocks - Q2 blocks - first means everything else fits around them or simply does not fit at all. Doing the hardest task first (A) is a different heuristic (Eat the Frog) and not what is described here. Expensive clients (B) and duration ranking (D) are unrelated to the quadrant framework.
+ **Why:** This is real Q1. It's urgent, and it matters to a client who needs you right now. The rule is to handle Q1 quickly and with discipline, then return to Q2 as soon as you can. B misreads "defend the blocks", a rule meant to keep out Q3 and Q4, and a client in hospital is neither. C lets the crisis expand and swallow the rest of the morning.
 
-4. **An FC spends most of her week chasing policy lapses, compliance deadlines, and urgent client complaints. According to the matrix, this pattern most likely indicates:**
- - A) She is highly productive and responsive
- - B) She neglected Q2 work earlier, causing Q2 issues to escalate into Q1 crises (correct)
- - C) Her client base is unusually demanding
- - D) She is correctly prioritising Quadrant I
+4. **A teammate with no admin help says she'll prospect whenever a free slot opens up in her week, instead of booking blocks. What's most likely by the end of the month?**
+ - A) She'll prospect about as much, since free slots turn up most weeks
+ - B) She'll prospect more, because she can choose her best moments
+ - C) Urgent requests will take the free slots and she'll barely prospect (correct)
+ - D) She'll prospect less at first, then catch up once her client base grows
 
- **Why:** The lesson explicitly names this as the Q1 trap - the quadrant feels like real work because it is urgent and pressured, but a pattern of living there means Q2 was consistently deprioritised until issues became crises. Responsiveness (A) is not the same as productivity; a high-performing FC minimises Q1 by doing Q2 work proactively. Blaming the client base (C) externalises what is an internal time-allocation problem. Correctly prioritising Q1 (D) misses the point that the goal is to reduce Q1, not to do it well.
+ **Why:** Q2 work never screams for attention, and nobody will ping her if she skips prospecting today. Q1 and Q3 requests do ping her, so they take every gap, which is why Q2 has to go on the calendar before the week begins. B sounds flexible, but a good moment for prospecting rarely shows up on its own. D waits for a client base that only prospecting can build.
 
-5. **Delivering a birthday gift to a client's office falls into which quadrant, and what is the recommended handling?**
- - A) Q1 - handle immediately
- - B) Q2 - schedule in your peak-focus block
- - C) Q3 - delegate or batch into a single admin block (correct)
- - D) Q4 - avoid entirely
+5. **Your teammate's Sunday plan: 1) add Monday's client meetings and Thursday's training, 2) fill the gaps with admin and replies, 3) fit prospecting and study into what's left, 4) keep Saturday afternoon free. Which part will most likely cost him his big rocks?**
+ - A) Putting Thursday's training on the calendar, since training isn't client work
+ - B) Leaving prospecting and study for whatever time is left after the rest (correct)
+ - C) Keeping Saturday afternoon free when the week is already this full
+ - D) Grouping admin and replies together instead of doing them as they arrive
 
- **Why:** Delivering a gift is urgent-feeling (there is a birthday) but not strategically important to the business - it does not prospect, close, or build skills, so it sits in Q3. The prescribed handling for Q3 is to delegate, automate, or batch into a late-afternoon admin block. It is not a genuine crisis (Q1), it does not belong in peak-focus time (Q2), and it should not be avoided entirely (Q4) because it still serves the client relationship.
+ **Why:** Prospecting and study are his big rocks, Q2 work that has to go in the jar first. He's pouring the sand in first. By the time he reaches prospecting the jar is full, and the big rocks don't fit. A misreads the matrix, since skills training is Q2 work too. C cuts the rest the weekly plan protects, and D is batching, which the lesson recommends.
 
-6. **A new FC has tracked his week and found the following split: Q1 30%, Q2 15%, Q3 25%, Q4 30%. Which single shift would have the highest impact on his career trajectory?**
- - A) Cutting Q1 from 30% to 15%
- - B) Eliminating Q4 entirely
- - C) Moving Q2 from 15% toward 60% by scheduling it on the calendar first (correct)
- - D) Batching Q3 more tightly
+6. **You finish a coffee with a prospect, 29, who says she likes the plan but needs to think about it. What do you do before you leave the cafe?**
+ - A) Make a mental note to check in with her in a week or two
+ - B) Message her the next morning to ask whether she's decided
+ - C) Put the next follow-up in your calendar before anything else (correct)
+ - D) Log the meeting in your CRM and look at the CRM when you have time
 
- **Why:** The entire framework is built around Q2 being the engine of career building - prospecting, skill development, and proposal work live here and will not happen unless explicitly scheduled. Going from 15% to 60% Q2 requires reclaiming roughly 45 percentage points, which directly addresses the root cause of low output. Cutting Q1 (A) is a symptom fix; Q1 shrinks naturally as Q2 work prevents crises. Eliminating Q4 (B) recovers 30% but without a plan to redirect it to Q2, that time often flows to Q3. Tightening Q3 (D) is a supporting move, not the primary lever.
+ **Why:** Every prospect who doesn't close at the first meeting gets a calendar event, set at the end of the interaction. Once your pipeline grows, memory can't hold who said "let me think", so A quietly loses her. D is half the system: the CRM holds the history, but it's the calendar that fires the reminder. B pushes for an answer before she's had time to think.
 
-7. **In the "big rocks" analogy, what do the sand and water represent in an FC's weekly calendar?**
- - A) Non-negotiable client meetings and deep work
- - B) Q3 admin tasks and Q4 downtime, which fill whatever space remains after big rocks are placed (correct)
- - C) Study time and content creation
- - D) Breaks and exercise
+7. **Two FCs each meet 40 prospects this quarter and close 6 at the first meeting. One sets calendar follow-ups for the other 34. The other follows up whenever someone comes to mind. Predict next quarter.**
+ - A) Similar results, since the prospects who were going to buy have already bought
+ - B) The second does better, since his follow-ups feel natural rather than scheduled
+ - C) The first closes fewer, since scheduled follow-ups end up annoying prospects
+ - D) The first closes more of those 34, since the calendar keeps them alive (correct)
 
- **Why:** In the analogy, big rocks are Q2 priorities, small rocks are Q1 crises, sand is Q3 admin, and water is Q4 downtime - all the smaller and more granular items that naturally fill whatever gaps remain after the big rocks are placed first. Non-negotiable client meetings and deep work (A) are the big rocks themselves, not sand and water. Study and content (C) are Q2 activities. Breaks and exercise (D) are part of Q2 (real rest and health) in the framework, not waste material.
+ **Why:** Each prospect is a probability over time, and a "not yet" today can close months later if someone keeps showing up. Calendar events hold that follow-up when memory can't, and the second FC will forget most of his 34. A treats the first meeting as a final yes or no, which is the mindset the lesson tells you to drop.
 
 ---
 

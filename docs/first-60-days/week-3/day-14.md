@@ -259,77 +259,77 @@ That sentence converts more CI plans than any product feature. It separates what
 
 ## Quick quiz
 
-1. **Total Wealth is the sum of which two things?**
- - A) Income and savings
- - B) Financial Capital and Human Capital (correct)
- - C) Net worth and CPF
- - D) Insurance coverage and investment portfolio
+1. **A prospect, 27, earns $54,000 a year and has $8,000 in savings. She says she doesn't have much wealth to plan for yet. What's the strongest reply from the Total Wealth idea?**
+ - A) Agree for now, and suggest meeting again once her savings pass $50,000
+ - B) Point out that her future earnings, around $2 million, are her biggest asset (correct)
+ - C) Tell her that's exactly why she should start investing now, so the money compounds
+ - D) Start her on a hospital plan, since it's cheap enough for someone with low savings
 
- **Why:** The Total Wealth concept defines wealth as Financial Capital (the money you already have - savings, investments, CPF, property) plus Human Capital (your future ability to earn). Most clients only see Financial Capital, but for a working-age person, Human Capital is usually the bigger half. A, C, and D each name pieces of one half but miss the framing entirely - and the framing is what makes every later product recommendation feel logical.
+ **Why:** Total Wealth counts both halves, and at 27 her Human Capital is huge: decades of salary at $54,000 a year comes to roughly $2 million. She only sees the Financial box. B surfaces the invisible half, the engine that fills that box. C is still talking about the small visible half, and D jumps to a product before she has the concept.
 
-2. **Why is protecting Human Capital the foundation, not an add-on?**
- - A) Because regulations require it
- - B) Because the Human -> Financial conversion engine assumes you can keep working - if Human Capital collapses without coverage, every other plan fails (correct)
- - C) Because protection products earn higher commissions
- - D) Because clients always ask for it first
+2. **A prospect, 36, has $250,000 in investments and says he'll self-insure: "If anything happens, I'll just use my savings." What's the main flaw in his plan?**
+ - A) Markets can fall, so the $250,000 may be worth less on the day he needs it
+ - B) It works only if his savings cover at least a year of the family's expenses
+ - C) He's right once his savings are big enough, so the plan is to grow them faster
+ - D) If his income stops, the $250,000 has to carry his family for good, and won't last (correct)
 
- **Why:** The lesson is direct: the entire conversion engine depends on the client being able to keep earning. One uncovered critical illness, accident, or premature death stops the engine - and the family has to liquidate Financial Capital to survive. That's why protection isn't a sales add-on; it's what makes the whole architecture possible. A invents a regulation that doesn't exist. C is true commercially but isn't the lesson's reason. D is false - most clients ask for investment first.
+ **Why:** The conversion engine assumes he keeps working. The day his Human Capital stops, whatever is in the Financial box becomes the family's whole balance sheet: the savings get spent and the investments get sold. A is true of markets but misses that bigger problem. B and C treat protection as optional, when the lesson calls it the floor.
 
-3. **The TWFPS organises a plan around how many pillars?**
- - A) 2 - protection and investment
- - B) 3 - protection, accumulation, distribution
- - C) 4 - death/disability, critical illness, hospital & accident, and investment & savings (correct)
- - D) 5 - adding estate planning
+3. **A prospect, 33, tells you her biggest worry is leaving her two kids with nothing if she dies. You're about to take her through the pillars. Where do you start?**
+ - A) Death/TPD, since following the worry she raised shows you were listening
+ - B) CI, since it's the most under-bought pillar and her gap is likely there
+ - C) Investment, so she sees her money grow before you talk about any cost
+ - D) Hospital, the cheapest and most claimable, then work your way up to Life (correct)
 
- **Why:** The Total Wealth Financial Planning System has four pillars: three that protect Human Capital (death/disability, critical illness, hospital & accident) plus one that grows Financial Capital (investment & savings). A and B compress them into too few categories. D adds a pillar that isn't part of the core TWFPS - estate planning matters but lives in a later layer.
+ **Why:** Hospital is the foundation every other event passes through, and its small price makes it the easy first yes. Her worry still gets answered at the Life step, once Accident and CI have built momentum. A opens with the heaviest premium and the hardest conversation, and the lesson says both kill momentum.
 
-4. **The benchmark coverage for Death / Disability is:**
- - A) 5x annual income
- - B) 10-20x annual income (correct)
- - C) Just enough to cover the mortgage
- - D) $1 million flat for everyone
+4. **A client with a hospital plan and no accident plan had three bills this year: dengue with three nights in a ward, a twisted knee seen by a GP plus four physio visits, and food poisoning treated at A&E before he went home. Which can he claim on the hospital plan?**
+ - A) All three, since each was a medical bill from a doctor or a hospital
+ - B) Only the dengue, since that's the only bill where he was admitted (correct)
+ - C) The dengue and the A&E visit, since A&E is part of the hospital
+ - D) The knee and the food poisoning, the everyday claims a plan is for
 
- **Why:** The standard TWFPS benchmark is 10-20x annual income for death/disability - roughly 10-20 years of replacement income for the people who depend on the client. A is the Critical Illness benchmark, not death/disability. C is what most under-insured clients have, which is the gap the TWFPS exists to surface. D ignores income scaling - the same flat sum is wildly under-protective for high earners and over-priced for low earners.
+ **Why:** A hospital plan is inpatient cover. It pays when he's admitted for at least 6 hours or has day surgery, so only the dengue stay counts. A&E with no admission is outpatient, like the GP and physio visits, and that's what an accident plan covers. C fails because the test is admission, wherever the treatment happened.
 
-5. **The benchmark for Critical Illness coverage is:**
- - A) Equal to the cost of one round of treatment
- - B) $200-400K, or 5x annual income (correct)
- - C) Whatever MediShield Life doesn't cover
- - D) 10x annual income
+5. **A prospect, 40, earns $80,000 a year and has a top-tier hospital plan. He says CI cover would just pay for the same thing twice. What do you tell him?**
+ - A) CI pays him directly to replace his income, so the benchmark is about $400,000 (correct)
+ - B) He's right if the hospital plan is top tier, so CI only needs to cover cancer drugs
+ - C) CI matters only if he has no savings, since savings can stand in for his salary
+ - D) CI is worth it mainly for the drug buffer, so $100,000 of cover is plenty for him
 
- **Why:** Treatment for a major illness in Singapore typically costs $200-400K, and most patients lose 12-24 months of income while recovering. The benchmark of 5x annual income covers BOTH the treatment AND the income gap. A only funds treatment - leaves the family with no income during recovery. C under-protects because MediShield Life is calibrated to subsidised wards, not full private treatment. D is the death/disability benchmark.
+ **Why:** A hospital plan pays the hospital. A CI plan pays him, so he can keep paying the mortgage through the years he can't work, and the benchmark is 5x income, which is $400,000 for him. B and D shrink CI to the drug buffer, which some FCs add on top of the income cover. C leans on savings, the Financial box that protection is there to defend.
 
-6. **In the 5-minute introduction, what's the right move at Step 6 (the door-opener)?**
- - A) Recommend a critical illness plan that hits the 5x benchmark
- - B) Ask permission to do a proper fact-find - no product yet (correct)
- - C) Send a follow-up proposal that evening
- - D) Calculate the client's Human Capital number on the spot
+6. **At the end of the Total Wealth walk-through, a prospect says, "OK, this makes sense. So what would you recommend for me?" What do you do?**
+ - A) Recommend CI at 5x her income while she's keen, since CI is the most under-bought
+ - B) Quote the 10% rule and a monthly figure for all four pillars, so she sees the cost
+ - C) Say it depends on her two boxes and her goals, and ask to go through some questions (correct)
+ - D) Send her the slides tonight so she can pick the pillar she cares about most herself
 
- **Why:** Step 6's exact line is *"I'm not going to recommend anything today... mind if I walk through a few questions to actually understand your situation?"* The pitch is for a fact-find, not a product. A is the classic new-FC trap - the concept opens a door, the recommendation waits for the fact-find. C substitutes paperwork for relationship and skips the fact-find entirely. D is over-engineering - Human Capital valuation is useful as a teaching point ("$2-4M for most 30-year-olds") but precise calculation requires inputs you don't have yet.
+ **Why:** The introduction installs the concept and earns the fact-find. The right plan depends on the size of both boxes today and where she wants them in 20 years, and you don't know either yet. A is the classic early pitch, a CI amount with no fact-find behind it. B puts a price on a plan that doesn't exist yet.
 
-7. **A client says: "I already have hospital insurance from my employer - I don't need anything else." What's the strongest reframe using the TWFPS?**
- - A) Tell them their employer plan is probably underfunded
- - B) Walk through the four pillars and ask which ones the employer plan actually covers - typically only Hospital & Accident, leaving Death/Disability, Critical Illness, and Investment uncovered (correct)
- - C) Show them a comparison of premiums between employer and personal plans
- - D) Ask what happens to their coverage when they change jobs
+7. **Asked what the plan will cost, your teammate tells a prospect earning $5,000 a month: "About 10% of your income, around $500, protects the other 90%. What's the least you'd be comfortable setting aside?" What's the weak point?**
+ - A) Giving any number at all, since cost should wait until after the fact-find
+ - B) Asking for her least, when people answer more truthfully about their maximum (correct)
+ - C) Using 10%, when the rule is a third of income for insurance and savings
+ - D) The "other 90%" line, which most prospects hear as a scare tactic
 
- **Why:** The TWFPS gives you the diagnostic frame to make the gap visible without attacking their existing plan. Walking through the four pillars surfaces that the employer plan typically only covers one pillar (Hospital & Accident, often only ward-class subsidised), leaving three other pillars exposed. A is judgmental and doesn't teach the framework. C is a price discussion, which loses the strategic frame. D is a valid follow-up but is one specific risk inside Death/Disability - the bigger move is the four-pillar audit.
+ **Why:** The 10% frame is fine, so the weak point is the closing question. People answer the maximum truthfully because it doesn't feel like a commitment, while asking for the least gets a small, safe number. C mixes up two rules: the 10% for insurance sits inside the last third, next to investments.
 
-8. **Why is the CI benchmark broken into "$100K + 3-5x annual income" rather than just one figure?**
- - A) Compliance requires it
- - B) Because the $100K specifically funds cancer drug treatments that the hospital plan typically doesn't cover, while the 3-5x income covers the recovery period when the client can't work (correct)
- - C) Because $100K is the maximum a single CI policy will pay out
- - D) Because the slide says so
+8. **After a client signs her CI plan, your teammate says: "Great, CI's done. Our accident plan has four tiers, worldwide cover, TCM and physio, and it's about $1 a day. Shall I add it?" What's wrong with this bridge?**
+ - A) It skips what CI doesn't cover and goes straight to features and price (correct)
+ - B) It raises a second pillar in the same meeting, which should wait for another day
+ - C) It mentions price, which should only come up in the first, budget meeting
+ - D) It offers accident cover, which overlaps with the CI plan she just signed
 
- **Why:** The breakdown is pedagogical - it lets the client see what each dollar funds. Cancer drug treatments (e.g. ~$10K per dose) often fall outside hospital plan coverage, so $100K is the buffer for treatment costs the hospital plan won't pick up. The 3-5x income covers the 12-24 months (sometimes years) the client can't work. The slide framing of "$200-400K or 5x income" arrives at the same total coverage but doesn't explain *why*. A invents a compliance rule. C is false - CI policies can pay much more. D is technically true but misses the teaching point.
+ **Why:** Each bridge names what the plan just signed doesn't cover, then asks to plug that gap, so the next yes comes from a gap she can see. The teammate's line sells features and price instead. B misreads the modular close, where the bridge comes right after the signature. D treats two plans that do different jobs as overlapping.
 
-9. **In the modular close, what's the right move after a client signs the CI plan in meeting two?**
- - A) Quote the full life-disability + accident + hospital bundle on the spot
- - B) Bridge to the next pillar with a one-liner like "now that CI's locked in, your hospital plan won't cover outpatient stuff - want to plug that next?" (correct)
- - C) Stop selling and wait for them to ask for more
- - D) Send a 12-page proposal that evening covering all remaining pillars
+9. **A healthy prospect, 26, likes the plan but says she'll buy it at 30, once she's earning more. What's the most honest way to answer?**
+ - A) Tell her the current promotion ends this month, so waiting will cost her the discount
+ - B) Agree, and set a reminder to call her back in four years, once she turns 30
+ - C) Explain that a later age and any new health issue both cost her, then let her decide (correct)
+ - D) Offer a much smaller plan now, so she feels less pressure to commit to anything big
 
- **Why:** The modular close works by treating each pillar as its own small yes, with a one-line bridge that names *what the previous plan doesn't cover*. The bridge format - "now that we've done X, here's what X doesn't cover. Want to plug that?" - keeps the conversation alive without overwhelming the brain. A drops the modularity and goes back to information overload. C abandons the pipeline you've already built. D is the new-FC trap of substituting paperwork for relationship.
+ **Why:** Waiting is expensive for two real reasons: each year adds to the premium, and a health issue that shows up later can bring exclusions or a decline. Saying so and letting her choose is urgency without pressure. A invents a deadline to push her. B lets the cheaper, healthier version of her slip by without her knowing what it costs.
 
 ---
 

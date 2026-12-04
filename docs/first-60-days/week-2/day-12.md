@@ -136,61 +136,67 @@ Leo walks through Days 7 to 12 in a recap call, cut into one video per day at th
 
 ## Quick quiz
 
-1. **Which level of the pyramid is the foundation?**
- - A) Short-term savings
- - B) Risk management (correct)
- - C) Wealth accumulation
- - D) Wealth legacy
+1. **A prospect, 33, earns $6,000 a month. "I'm covered," he says. "My company gives me hospitalisation and $80,000 of life cover." What's the honest read of his Level 1?**
+ - A) Weak, since $80,000 is a fraction of ten years' pay and ends with the job (correct)
+ - B) Solid for now, since his group cover handles both hospital bills and death
+ - C) Fine while he stays there, so revisit it only when he changes jobs
+ - D) Good enough, so move on and check his emergency savings next
 
- **Why:** Level 1 is Risk Management - the non-negotiable foundation. The pyramid's core rule is that no level above can be permanently built without the one below. Short-term savings is Level 2, wealth accumulation is Level 3, and wealth legacy is Level 4. One uninsured CI diagnosis can force a client to surrender their Level 3 portfolio, which is exactly what Level 1 exists to prevent.
+ **Why:** Death and TPD cover should be about ten times annual income, around $720,000 for him, so $80,000 is a small part of it. His cover also depends on staying in that job, which is why the lesson lists "my company has hospitalisation for me" as a symptom of a weak Level 1. B takes "I'm covered" at face value, and D moves to Level 2 with the foundation still open.
 
-2. **A 25-year-old client with $500/month to allocate. Their company offers hospitalisation. What's your first priority?**
- - A) Start a regular savings plan immediately
- - B) Check Level 1 gaps (Death/TPD, CI, private hospital plan) (correct)
- - C) Begin wealth preservation
- - D) Open an ILP
 
- **Why:** An employer hospital plan is a common Level 1 symptom - it creates the illusion of a solid foundation while leaving Death/TPD, CI, and private-tier hospitalisation uncovered. Today's lesson lists "my company has hospitalisation for me" as a weak-Level-1 symptom. A savings plan (A) and an ILP (D) are Level 2 and 3 respectively, and should not be recommended before Level 1 is checked. Wealth preservation (C) is Level 4 - many levels too early.
+2. **A client, 31, has solid CI and hospital cover and keeps almost no cash. "If anything happens, my insurance pays," she says. Then she's retrenched. What does the pyramid say about her reasoning?**
+ - A) She's right, since solid Level 1 cover makes Level 2 optional
+ - B) She should have invested that cash instead, since savings lose to inflation
+ - C) She needs more CI cover, since the job loss shows Level 1 is weak
+ - D) Insurance is for catastrophes, and a lost job needs cash she can reach (correct)
 
-3. **A client comes in with $40,000 - half in a bank account, half just lump-summed into last quarter's top-performing tech ETF. Which Level 3 principle is most clearly violated?**
- - A) Insufficient amount - they need at least $100,000 to invest meaningfully
- - B) Wrong vehicle - ETFs aren't suitable for retail investors
- - C) Chasing the hot fund instead of consistency, diversification, and time horizon (correct)
- - D) Tax inefficiency - the capital gains are fully taxable
+ **Why:** Level 2 exists for the temporary risks, like losing a job, copays and surprise bills, and it needs liquid cash. Her CI and hospital plans pay for illness, so nothing in them helps while she looks for work. A is the tempting reading, but insurance and savings solve different problems, and one can't stand in for the other.
 
- **Why:** Day 12's Level 3 section names the three accumulation principles - **consistency** (regular contributions), **diversification** (don't bet on one sector), and **time horizon** (start young, leave alone). A lump-sum into one quarter's hot tech ETF violates all three: no recurring contribution, single-sector concentration, and a 3-month-old position trying to time a trend. The lesson is explicit: *"ten years of consistent investing beats one well-timed bet 99% of the time."* A invents a minimum that isn't in the lesson. B is false - ETFs are perfectly retail-suitable. D conflates accumulation principle with tax, a separate concern.
 
-4. **A client is enthusiastic about starting an ILP (Level 3). During fact-finding you learn he has no CI coverage and only a basic employer hospital plan. What is the correct next step?**
- - A) Start the ILP - the client's enthusiasm means higher retention
- - B) Sell a smaller ILP and add CI as a rider to keep it simple
- - C) Redirect the conversation to Level 1 gaps before recommending any accumulation product (correct)
- - D) Defer CI coverage until the ILP matures and provides cash value
+3. **A couple has six months of expenses saved, all of it in an endowment they can't cash in early without a penalty. In one month the fridge dies and the car needs $2,500 of repairs. Where's the gap?**
+ - A) No gap, since six months of expenses are already saved on paper
+ - B) Level 2, since savings locked behind a penalty can't do that level's job (correct)
+ - C) Level 3, since an endowment is far too cautious for a couple of their age
+ - D) Level 1, since repair bills like these show they're under-insured
 
- **Why:** This is the exact scenario today's "common mistake" section describes. A CI diagnosis could force the client to surrender the ILP at a loss, breaking the relationship and triggering negative word-of-mouth. Enthusiasm does not override a structural gap (A). Bundling CI as a rider does not address the discipline of building bottom-up - and a rider on an ILP is not the same as standalone Level 1 coverage (B). Deferring CI to wait for ILP cash value (D) is exactly the sequence the pyramid forbids.
+ **Why:** Level 2 has to be liquid, ready for exactly this kind of bill, and not invested or locked up. Their money sits in an endowment, a Level 3 product, so in practice they have no emergency fund. A counts the money without asking whether they can reach it, and D mixes up inconvenience, which savings handle, with catastrophe, which insurance handles.
 
-5. **Which of the following is a symptom of a weak Level 2, NOT a weak Level 1?**
- - A) "My death coverage is only $50,000 through my employer."
- - B) "I don't have any CI plan."
- - C) "A $2,000 surprise expense last month became credit card debt." (correct)
- - D) "My hospital plan ends when I leave my company."
 
- **Why:** Level 2 is the emergency fund - 3-6 months of liquid expenses. A $2,000 surprise triggering credit card debt signals a near-zero emergency buffer, which is the Level 2 symptom listed in today's content. Inadequate death coverage (A), no CI plan (B), and employer-dependent hospital cover (D) are all Level 1 gaps - catastrophic risk exposure, not temporary-expense exposure.
+4. **Two friends each invest $400 a month for 15 years. One buys the same diversified fund every month and leaves it alone. The other keeps moving his money into whichever fund topped last year's chart. What does the lesson expect?**
+ - A) The second ends ahead, since he keeps moving toward the winners
+ - B) They end about level, since both put in the same total amount
+ - C) The first ends ahead, since steady, spread-out, long-term investing wins (correct)
+ - D) No call either way, since it depends on which sectors happen to lead each year
 
-6. **A fact-finding meeting reveals gaps at Levels 1, 2, AND 3 - no CI cover, three weeks of emergency savings, and no investment plan. What's the right move?**
- - A) Lay out a comprehensive plan addressing all three gaps in this meeting so the client sees the full picture
- - B) Start with Level 1 first; defer Levels 2 and 3 to a follow-up - most clients can't absorb more than one or two decisions per meeting (correct)
- - C) Start with the Level 3 plan since it has the longest time horizon - every month of delay costs compounding
- - D) Start with Level 2 because it's the cheapest fix - a quick win builds rapport for the harder conversations
+ **Why:** Level 3 rests on consistency, diversification and time horizon, and the first friend follows all three. Chasing last year's best fund is one of the lesson's symptoms of a weak Level 3, and it expects steady investing to beat timing nearly every time. A sounds active and smart, but it's the hot-asset chase the lesson warns against.
 
- **Why:** Day 12's Section 6 gives the rule directly: *"start at the lowest missing level. Don't try to fill all gaps at once. Most clients can't absorb more than one or two decisions per meeting."* B follows both rules. A overwhelms the client and usually produces decision paralysis - they leave the meeting agreeing to nothing. C inverts the bottom-up rule and ignores that a single CI diagnosis would force surrender of any Level 3 product before it has time to compound. D may earn quick rapport but skips the foundation - exactly the trap Day 12's "common mistake" section warns against.
 
-7. **A client has a will, updated CPF nominations, and is planning a trust structure for her business. Which pyramid level is she working on?**
- - A) Level 2 - short-term savings
- - B) Level 3 - wealth accumulation
- - C) Level 4 - wealth legacy (correct)
- - D) Level 1 - risk management
+5. **A client, 46, rewrote his will last year to split everything equally between his three children. His CPF nomination dates from 18 years ago and names only his eldest. Looking at his Level 4, what needs fixing?**
+ - A) His CPF nomination, since his CPF passes by nomination and not by will (correct)
+ - B) Nothing, since the newer will takes priority over the much older nomination
+ - C) His will, since it should be witnessed again to cover his CPF savings
+ - D) A trust, since a will alone can't split assets between three children
 
- **Why:** Level 4 components listed in today's content are exactly these: a will, CPF nominations, and trust structures for clients with complex families or business interests. Short-term savings (A) is a liquid emergency fund. Wealth accumulation (B) covers CPF contributions, endowments, ILPs, and investments. Risk management (D) covers Death/TPD, CI, hospitalisation, and disability cover.
+ **Why:** CPF passes by nomination, so his CPF goes to his eldest whatever the will says, and for most people it's the biggest asset. Updating the nomination brings it in line with the will. B is the common assumption that the latest document wins, but the will doesn't decide where his CPF goes.
+
+
+6. **Your teammate's plan for a second meeting with a family of four: term life and CI for both parents, an emergency fund top-up, an ILP for each child and a will review, with all four decisions asked for that night. Which part breaks the lesson?**
+ - A) Opening with term life and CI, since the biggest premiums may scare them off
+ - B) Including the emergency fund, since cash savings sit outside an FC's job
+ - C) Adding the children's ILPs, since kids' plans belong at Level 4
+ - D) Asking for four decisions at once, when one or two a meeting is realistic (correct)
+
+ **Why:** The order is right: Level 1 first, then savings, then accumulation and legacy. Most clients can't absorb more than one or two decisions per meeting, so the rest should wait for a follow-up. A gets it backwards, since the lowest missing level always comes first.
+
+
+7. **Last week of the month, you're $1,500 short of target. A prospect with no CI cover wants a $1,000-a-month ILP, and a CI plan that fits him would pay you much less. What do you do?**
+ - A) Write the ILP now and raise the CI plan next month, since he's keen today
+ - B) Start with the CI plan, since a diagnosis would force him to cash out the ILP (correct)
+ - C) Go with the ILP, since a bigger case means you can look after him for much longer
+ - D) Respect his wishes and sell the ILP, since it's his money and his choice
+
+ **Why:** Building bottom-up holds even when quota is tight. With no CI cover, one diagnosis could force him to surrender the ILP at a loss, and the relationship and the commission would go with it. A still sells Level 3 to a client with a clear Level 1 gap, which is the mistake the lesson describes, only with a promise attached.
 
 ---
 

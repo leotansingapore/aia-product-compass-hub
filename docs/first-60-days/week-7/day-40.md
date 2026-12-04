@@ -204,61 +204,61 @@ The 5-question frame is also the cleanest content brief you'll ever have: *"What
 
 ## Quick quiz
 
-1. **The 4 stages of the Social Media Journey are:**
- - A) Follower -> Engager -> Customer -> Promoter
- - B) Skeptical Stranger -> Curious Follower -> Trusted Choice -> Only Choice (correct)
- - C) Stranger -> Friend -> Prospect -> Client
- - D) Cold -> Warm -> Hot -> Client
+1. **A new FC sets up her Instagram on Saturday. On Monday she DMs 40 people who liked a mutual friend's post: "Hi, I'm a financial consultant. Can we do a 30-min review this week?" Two reply, both no. What went wrong?**
+ - A) Forty is too few, and the numbers would work out if she sent a few hundred
+ - B) She sent it on Instagram, when a review offer belongs on LinkedIn
+ - C) She asked strangers to act like clients before they had a reason to trust her (correct)
+ - D) She left out that the review is free, which is what gets a stranger to say yes
 
- **Why:** The four-stage journey as stated is Skeptical Stranger, Curious Follower, Trusted Choice, Only Choice - each with a distinct question the prospect is asking and a distinct job for the FC. Options A, C, and D are plausible-sounding frameworks but don't match the lesson's named stages or the specific questions attached to each stage. Using the wrong framework leads to wrong tactics at each stage.
+ **Why:** These people are Skeptical Strangers, still asking whether she's real and worth their time. A meeting ask jumps to the stage where they already trust her, and the lesson says that jump doesn't work. A sounds like good volume thinking, but sending the same skipped-journey pitch to more people just gets more no's.
 
-2. **The correct balance of Social vs Authority content is roughly:**
- - A) 100% Authority
- - B) 50/50 (correct)
- - C) 80% Social, 20% Authority
- - D) 100% Social to be likable first
+2. **A new FC wants to work with heartland parents in their late 50s and 60s who are nearing retirement. She enjoys making TikToks and plans to post there daily. Where should her core presence be?**
+ - A) Facebook, where people that age share life updates and join local groups (correct)
+ - B) TikTok, since she enjoys it and will post there far more often than elsewhere
+ - C) LinkedIn, since retirement planning is a serious professional topic
+ - D) Every platform at once, so she's easy to find wherever they look
 
- **Why:** 50/50 is the starting point - too much authority and you look like a textbook with no human behind it; too much social and you look like a lifestyle blogger, not a credible advisor. 100% authority (A) produces credibility without warmth, which doesn't convert. 80% social (C) may build likeability but won't generate inbound finance questions. 100% social (D) directly undermines the trust-building that converts followers to clients.
+ **Why:** Her ideal client decides the platform, and Facebook is the family living room where adults from 35 to 60-plus spend their time. TikTok's crowd is mostly 15 to 30, so daily posts there would reach people who aren't her clients. D sounds safe, but the lesson says not to try to be everywhere.
 
-3. **LinkedIn is analogous to which physical space?**
- - A) Dance party
- - B) Family living room
- - C) Business conference (correct)
- - D) Reality TV
+3. **An FC's last 12 posts are all CPF and insurance explainers. Each ends with "DM me 'plan'" and gets a few saves, but nobody comments or DMs. What's the most likely fix?**
+ - A) Go deeper on each topic, so the explainers look more expert than others
+ - B) Post less often, so each explainer gets more attention when it lands
+ - C) Swap the "DM me 'plan'" line for a link to book a call in her calendar
+ - D) Mix in posts about her life outside work, so people feel they know her (correct)
 
- **Why:** LinkedIn is described as a "business conference" - the platform for professionals where thought leadership, industry commentary, and career stories belong. A dance party is TikTok's analogy. A family living room is Facebook's analogy. Reality TV is Instagram's analogy. Posting the wrong content type for the platform's personality produces low engagement regardless of content quality.
+ **Why:** With only authority content she looks like a textbook, and no one connects with a textbook. Posts about hobbies, family and humour make her likable, which is what turns a reader into someone who wants to talk. A doubles down on the side she already has too much of.
 
-4. **A prospect in Stage 2 (Curious Follower) is primarily deciding:**
- - A) Whether to buy a product
- - B) Whether to give a referral
- - C) Whether the FC knows what they are talking about and is worth more attention (correct)
- - D) Whether the FC's prices are competitive
+4. **Two months into the job, a new FC drafts a LinkedIn post: "As a retirement planning expert, here's what everyone gets wrong about CPF LIFE." What should she change?**
+ - A) Add more technical terms, so readers take her expert claim more seriously
+ - B) Frame it as how she's thinking about CPF LIFE, and drop the expert claim (correct)
+ - C) Shelve authority posts until she has a few years of client results
+ - D) End it with "book a call" so readers who agree can act on it right away
 
- **Why:** At Stage 2, the prospect's core question is "Does this person know what they're talking about? Is it useful?" - they're deciding whether to keep watching, not whether to buy. Buying decisions happen at Stage 3-4. Referrals come from Stage 4 (Only Choice). Price comparisons are irrelevant at the awareness stage and signal the FC is rushing the journey.
+ **Why:** Early in the career, the lesson says to share insights as "here's how I'm thinking about this", which gives value without overclaiming. Calling herself an expert two months in is exactly the overclaim it warns about. C goes too far the other way, since authority content is half of what builds her credibility.
 
-5. **An FC whose ideal clients are 25-40 Singaporean professionals should prioritise which platform combination?**
- - A) TikTok + YouTube
- - B) Facebook + X (Twitter)
- - C) LinkedIn + Instagram (correct)
- - D) Facebook + TikTok
+5. **After a client ghosts her following three meetings, a teammate wants to vent about it in a close-friends-only Instagram story, with no names. What's your advice?**
+ - A) Go ahead, since only the few friends she picked can see a close-friends story
+ - B) Go ahead, as long as nothing in it could identify the client
+ - C) Don't post it, since a private story can still be screenshotted and shared (correct)
+ - D) Post it as a lesson for other FCs, so it reads as advice and not a rant
 
- **Why:** LinkedIn targets professionals aged 25-55 and Instagram targets young adults 20-40 - together they cover the full 25-40 professional audience. TikTok (A) skews younger (15-30) and is short-form video-dominant, not suited to professional financial content. Facebook (B, D) is primarily 35-60+ and families. The platform choice should follow the ideal client profile, not personal preference.
+ **Why:** Complaining about clients is off the list even in private posts, because screenshots exist and prospects look you up. Leaving out the name doesn't change what a prospect sees, which is an FC who talks about clients behind their backs. D is the tempting one, but a complaint dressed up as advice is still a complaint about a client.
 
-6. **The hygiene rule about political hot takes exists because:**
- - A) MAS regulations prohibit political commentary
- - B) Taking a political position can alienate roughly half your potential market instantly (correct)
- - C) LinkedIn's algorithm penalises political content
- - D) Clients only want to see finance content
+6. **Your teammate's goal for next quarter is to grow from 800 to 2,000 Instagram followers. Which number should she watch most closely instead?**
+ - A) Average likes per post, since likes show which of her content lands
+ - B) Posts per week, since being consistent is what moves followers
+ - C) How many platforms she's active on, since reach grows with each one
+ - D) How many of her DMs turn into meetings, and meetings into clients (correct)
 
- **Why:** Political positions divide audiences - an FC who takes a strong public stance immediately loses segments of their potential market who hold opposing views. This is not a MAS rule (A); it's a business judgment about market access. Algorithm penalties (C) are platform-specific and not the stated reason. The rule isn't that clients only want finance content (D) - social content is encouraged - it's specifically about divisive topics that narrow your addressable market.
+ **Why:** Followers are a leading indicator, but the lesson says the quality of conversion, from DM to meeting to close, matters far more. An FC with fewer followers and real relationships does better than one with a big, shallow audience. B keeps followers watching, but it measures her effort and says nothing about whether anyone becomes a client.
 
-7. **An FC has 10,000 Instagram followers but zero DM conversations last month. What does Day 40 say about this?**
- - A) They need more followers to generate DMs
- - B) They should switch platforms
- - C) Follower count is a vanity metric; conversion quality matters far more than raw numbers (correct)
- - D) They should post more authority content
+7. **A prospect follows an FC whose feed mixes polished client wins, CPF explainers and her weekend hikes. She tells a friend, "Her stuff is good, but she feels like a salesperson." Which gap should the FC fill first?**
+ - A) Why she chose this career, told through the moment that made her switch (correct)
+ - B) More client testimonials, each set out in a before, during and after format
+ - C) A clearer way to reach her, like a keyword to DM in her posts
+ - D) More hobby posts, so the prospect sees her personality more often
 
- **Why:** The lesson directly states that a 10,000-follower FC with shallow relationships underperforms a 500-follower FC with 30 deep client relationships - follower count is a leading indicator, but conversion quality (DM to meeting to close) is what actually produces revenue. More followers (A) without better content or CTAs would just give more reach to posts that already aren't converting. Switching platforms (B) doesn't fix the underlying conversion problem. More authority content (D) alone doesn't generate DMs if posts lack CTAs inviting interaction.
+ **Why:** The silent question here is "Why are you doing this?", and the lesson says a personal reason is what separates an advisor from a salesperson in the prospect's head. Her feed already answers the others with proof, know-how and personality. D is tempting because hobby posts feel human, but she already has them and the prospect still has doubts.
 
 ---
 

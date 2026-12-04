@@ -313,61 +313,61 @@ _Source: Academy scripts library._
 
 ## Quick quiz
 
-1. **The 3-channel digital funnel is:**
- - A) Ads -> Website -> Email
- - B) Posts -> Stories -> DMs (correct)
- - C) Cold -> Warm -> Hot
- - D) Awareness -> Consideration -> Decision
+1. **An FC posts two carousels a week and they reach plenty of new people. She posts no stories and opens her DMs every few days. Three months in, she's booked one meeting. What's the most useful change?**
+ - A) Post four carousels a week, so even more new people come across her feed
+ - B) Add daily stories and check DMs every day, with replies inside 24 hours (correct)
+ - C) Put a small ad budget behind her best carousels to widen her reach
+ - D) Make her carousels more detailed, so they get saved and shared more
 
- **Why:** The three layers are Posts (top of funnel - generate leads), Stories (middle - build trust with existing followers), and DMs (bottom - convert to meetings and sales). Most new FCs only use Posts and ignore Stories and DMs, which is why their returns are low - the three channels multiply each other. Options A, C, and D describe generic marketing frameworks, not the specific platform-layer model taught in this lesson.
+ **Why:** Posts only bring people in. Stories build trust with the ones who now follow her, and DMs are where that trust turns into meetings, so with two of the three layers missing, her reach has nowhere to go. A is the usual reflex, but more of Layer 1 on its own still gives low returns.
 
-2. **Authority content should centre on:**
- - A) Interest or Identity
- - B) Topic or Market (correct)
- - C) Hobbies or lifestyle
- - D) Personal opinions
+2. **A career switcher from teaching posts a gaming clip, an ILP explainer, a hawker food photo and a Budget post in one week. Two months on, nobody seems to remember what she does. What should she change?**
+ - A) Post across even more topics, so more kinds of people find her feed
+ - B) Drop her social posts, so her feed reads as fully professional
+ - C) Copy the style of a top FC on Instagram, since it's proven to work
+ - D) Build her feed around being an ex-teacher who helps teachers plan retirement (correct)
 
- **Why:** The lesson splits the four pillars by content type - Interest and Identity are social content pillars (humanise you), while Topic and Market are authority content pillars (establish competence and attract a specific audience). Authority content is where lead generation happens, so it needs to signal expertise in a financial topic or a client segment. Hobbies and lifestyle (C) belong to the social pillar. Personal opinions (D) are not one of the four named pillars at all.
+ **Why:** A brand with no clear pillar is the weakest kind, because random posts give people nothing to remember. Pairing her identity with a market and a topic, such as teachers and retirement, lets prospects in that group pick themselves out. C feels safe, but copying another FC's templates and tone throws away the one thing that's hers.
 
-3. **The most common DM mistake is:**
- - A) Replying too quickly
- - B) Aggressive sales immediately ("can I schedule a call?") to a stranger (correct)
- - C) Using emojis
- - D) Asking too many questions
+3. **A teammate's carousel has the headline "What I'd do with a first $3,000 bonus at 26", a photo of her own payslip with the numbers blurred, slides that say "Save early", "Beat inflation" and "Plan ahead", and a last slide saying "DM me 'BONUS'". Which part most needs work?**
+ - A) The headline, since a money figure in it will put some people off
+ - B) The photo, since a payslip picture is far too personal for a public post
+ - C) The slides, since they give general principles in place of specific moves (correct)
+ - D) The CTA, since asking for a DM in a first post will come across as too pushy
 
- **Why:** Leading with a meeting request before building any rapport is listed as an "instant block" - it skips every trust-building step and signals that you're interested in the sale, not the person. Replying quickly (A) is actually encouraged - within 24 hours is the standard, 12 hours is ideal. Emojis (C) are fine and the lesson says to match the prospect's tone. Asking questions (D) is explicitly recommended as a way to show you give personalised advice.
+ **Why:** The teaching should solve a specific question with numbers and concrete steps, and "save early, beat inflation, plan ahead" could sit under any headline. Her headline promises an answer about a $3,000 bonus, and the slides never give one. D is the tempting pick, but the CTA is mandatory, since without it the post brings in no leads.
 
-4. **Stories (Layer 2) serve a different purpose than Posts (Layer 1). What is it?**
- - A) Generate new leads who do not follow you yet
- - B) Build trust with people who already follow you (correct)
- - C) Convert warm DM conversations into booked meetings
- - D) Boost reach through the algorithm
+4. **A prospect sends you a chatty 40-second voice note asking whether she should take the ILP her bank RM keeps pushing. What's the best reply?**
+ - A) A voice note back that asks about her situation before you give a view (correct)
+ - B) Reply by voice note and tell her plainly whether that ILP is a good idea
+ - C) A typed side-by-side of ILPs, so she has the facts in writing to compare
+ - D) A quick text asking if she's free for a call later today to talk it through
 
- **Why:** Stories are the middle-of-funnel layer - daily life, behind-the-scenes, quick tips - designed to build trust with people who already follow you, deepening the relationship between discovery and decision. Generating new leads (A) is Posts' job because posts are discoverable by non-followers. Converting DM conversations (C) is the DM layer's job. Algorithm reach (D) is a secondary benefit, not the stated purpose of stories.
+ **Why:** Matching her tone means a voice note, and asking before advising shows her you don't hand out generic answers. B gets the tone right but gives a view before you know anything about her money, which is the generic advice the lesson warns about. D jumps to a call before the chat has built any trust.
 
-5. **An FC posts a well-researched CPF carousel but includes no CTA. What is the predictable outcome?**
- - A) High saves and shares, but zero direct leads generated (correct)
- - B) Reduced organic reach due to missing keywords
- - C) The post will be flagged as financial advice by the platform
- - D) Comments will replace DMs as the lead channel
+5. **An FC's first DM to every new follower reads: "Hi, thanks for the follow. Here's my website, and can I have your number for a quick chat?" What's most likely to happen?**
+ - A) Lots of numbers, since it's polite, quick and straight to the point
+ - B) Most go quiet, since she asks for trust before any chat has built it (correct)
+ - C) Good replies, as long as she adds each follower's name at the start
+ - D) Better results than open questions, since people like a clear next step
 
- **Why:** The lesson states that a CTA is mandatory - without it, content produces zero leads even if it gets strong engagement. A no-CTA educational post can earn saves and shares (which signal future reference value) but provides no mechanism for prospects to take action. Organic reach (B) is not dependent on CTAs. Platform flagging (C) is not how social platforms work for FC content. Comments replacing DMs (D) is not a documented substitution - both require a CTA to generate.
+ **Why:** The lesson's platform rules are no website link in the first message and no early ask for a number, because the conversation has to build trust first. A stranger who has only tapped follow hasn't got there. C helps a little, but a name doesn't fix asking for a phone number in message one.
 
-6. **During Week 3 of a 30-day lead-gen push, the recommended action toward warm-market contacts is:**
- - A) Ask them directly for a meeting
- - B) Send the contacts a cold DM with a product explainer
- - C) Message them saying you have started posting more and ask them to share if useful (correct)
- - D) Pause outreach and focus entirely on producing new content
+6. **After a 30-day push, a teammate's CPF carousels for fresh grads brought six DMs and two meetings. Her gaming posts got three times the likes but no DMs. How should she plan next month?**
+ - A) Lead with gaming, since those posts clearly connected with the most people
+ - B) Try a brand-new pillar, so she learns which one works best for her
+ - C) Build around CPF for fresh grads, since that's what turned into meetings (correct)
+ - D) Split posts evenly across both, so neither audience feels left out
 
- **Why:** Week 3 is the amplification phase - the specific script is: "Just started posting more - if you find any of this useful, sharing would help." This is low-pressure, provides a reason to reach out, and can generate organic reach at no cost. Asking directly for a meeting (A) is too forward at this stage of the push. Sending a product explainer (B) is the aggressive DM approach the lesson explicitly warns against. Pausing outreach entirely (D) kills the momentum the first two weeks built.
+ **Why:** The push is an experiment, and what it should give her is clarity on which pillar works, judged by the DMs and meetings it brings in. Its own steps say to double down on what's working, and her fresh-grad CPF content is that. A reads likes as success, but likes with no DMs don't bring in a single client.
 
-7. **Why does Day 42 advise against buying paid leads in the first 60 days?**
- - A) Facebook Ads are too expensive for new FCs
- - B) MAS does not allow paid digital advertising for new advisors
- - C) Converting cold paid leads is harder; the FC should master organic first and know their close rate before spending on ads (correct)
- - D) Paid leads are lower quality than organic leads in all situations
+7. **In Week 6, a new FC with $1,500 in savings is offered the agency's Facebook Ads programme at $800 a month. She has no close rate to go on yet. What should she do?**
+ - A) Sign up, since more leads coming in means more clients at the end
+ - B) Go for a smaller budget, so the risk to her savings stays low
+ - C) Skip it, since MAS doesn't let new FCs run paid ads in their first year
+ - D) Hold off and work organic leads first, until she knows her close rate (correct)
 
- **Why:** Cold paid leads convert at 10-20% versus 30-50% for warm organic leads - and without knowing your own close rate and CLV, you cannot assess whether the ad spend is cost-effective. Mastering organic lead-gen first gives you the benchmarks to run paid ads profitably. Cost alone (A) is not the stated reason - the lesson cites skill and conversion rate, not budget. There is no MAS rule banning paid ads for new advisors (B). D overstates the case - paid leads can become effective once the FC has mastered organic conversion, they are just not appropriate in the first 60 days.
+ **Why:** Cold paid leads are harder to convert than warm ones, and paid only pays off once she knows her close rate and what a client is worth to her. Until then she can't tell whether $800 a month earns itself back. A sounds like good volume thinking, but cold paid leads convert at a much lower rate than warm ones.
 
 ---
 

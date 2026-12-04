@@ -214,61 +214,61 @@ Most new FCs quit at Month 2. **They miss the compounding precisely because they
 
 ## Quick quiz
 
-1. **The minimum time commitment for a weekly content post:**
- - A) 15 min
- - B) 60-75 min across 3 days (correct)
- - C) 3 hours in one session
- - D) 10 hours across the week
+1. **A new FC posts only when an idea grabs her. She put up three posts in her first week, then nothing for five weeks. What should she change first?**
+ - A) Wait for a stronger idea to come, since a forced post will read as forced
+ - B) Post every day for a month, so posting turns into a habit quickly
+ - C) Write ten posts in one long weekend, then schedule them to go out
+ - D) Set fixed weekly slots to pick a topic, draft it and publish one post (correct)
 
- **Why:** The 3-part weekly system is Sunday ideation (30 min), Tuesday drafting (30 min), Thursday edit and publish (15 min) - totalling 60-75 minutes split across three days. 15 minutes (A) is the daily engagement block, not a content post. 3 hours in one session (C) is what happens without a system - the lesson is specifically designed to replace that marathon approach with a sustainable rhythm. 10 hours (D) is far beyond what's needed and would be unsustainable alongside a full client-facing week.
+ **Why:** Inspiration is unreliable, which is why her posting stopped, and a fixed weekly routine keeps one post going out whether or not she feels like it. The lesson says not to try to do more than one a week until that's reliable. C feels productive, but it's one more burst of energy with nothing that brings her back next month.
 
-2. **Every post should contain:**
- - A) A hard sell
- - B) A personal story
- - C) Authority + Social + a soft CTA (correct)
- - D) A promotional offer
+2. **It's Sunday and a new FC has no idea what to post. She's about to use a "5 reasons you need insurance" template from an online pack. On Wednesday, a prospect asked her if his company cover would follow him if he changed jobs. What should she post?**
+ - A) The template as it is, since it's been tested on lots of audiences
+ - B) The template with her own photo and name added at the top
+ - C) A post that answers the prospect's question about company cover (correct)
+ - D) Nothing this week, so she can post twice next week once ideas come
 
- **Why:** Every post needs authority (demonstrating competence), social (demonstrating humanity), and a soft CTA (inviting interaction) - missing the CTA means zero leads regardless of how good the content is. A hard sell (A) and promotional offers (D) are the exact approach the lesson warns against. A personal story (B) covers the social component but omits authority and the CTA, which means the post teaches but doesn't convert.
+ **Why:** The lesson's rule is to post from a real experience or a real question, and a question a prospect asked this week is the first place it says to look. A template with zero personal input is what it says never to post, because your audience can tell. B adds her face but not her thinking, so it's still the same generic post.
 
-3. **When a DM comes in, the best response is to:**
- - A) Send a calendar link immediately
- - B) Answer their question briefly and ask a genuine follow-up question (correct)
- - C) Ignore until they send a second message
- - D) Reply with a pre-written script
+3. **A prospect DMs: "Saw your hospital plan post. My company already covers me. Do I still need my own?" Which reply is most likely to turn into a real conversation?**
+ - A) Thank her, then send your calendar link so you can go through it on a call
+ - B) Say briefly that it depends, then ask if she has any cover outside work (correct)
+ - C) Send a full breakdown of why company cover falls short, to show what you know
+ - D) Tell her yes, she does need her own, and ask when she's free to meet
 
- **Why:** The DM strategy is to answer the question briefly to show value, then ask a genuine follow-up - this keeps the conversation alive and signals that you give personalised, not generic advice. Sending a calendar link immediately (A) is the "bad reply" example explicitly in the lesson; it demands a meeting before trust is built and converts at 5x lower rates. Ignoring a DM (C) kills the conversation entirely. A pre-written script (D) produces exactly the generic feel that DMs are meant to avoid.
+ **Why:** A short answer shows you're useful, and a genuine follow-up question keeps her talking about her own situation. A asks for a meeting before she has any reason to want one, which is the reply the lesson says converts far worse. C is tempting because it shows expertise, but it skips the brief answer and the question back, so the conversation stops there.
 
-4. **A prospect DMs: "My SA is only $20K at age 32 - is that bad?" The high-conversion response is to:**
- - A) Immediately send a calendar link for a 30-min consultation
- - B) Answer briefly, then ask about their overall savings and how the $20K was contributed (correct)
- - C) Tell them the SA target for their age
- - D) Send a CPF infographic and ask them to read it first
+4. **Three messages into a DM chat, a prospect writes, "Honestly I'm worried that if my dad gets sick, the bills will land on me." What's your next move?**
+ - A) Suggest a 15-min call, no charge, to ask a few questions and see what helps (correct)
+ - B) Keep answering by DM until she asks you to meet, so it stays fully on her terms
+ - C) Send your calendar link for a 30-min consultation so she can pick a slot
+ - D) Send a long guide on hospital plans for parents, and check back next week
 
- **Why:** The lesson uses this exact example - the high-conversion reply answers the question ("not necessarily - depends on your overall plan") and then asks two follow-up questions about external savings and how the SA was built. A is the "bad reply" in the lesson and represents demanding a meeting before earning it. C gives an answer without context, which is generic advice that doesn't differentiate you. D sends the prospect away to read something instead of deepening the conversation.
+ **Why:** After a few messages, once a real need is clear, the lesson says to move to a short call with no charge and no pressure. Her worry about her dad is that need, said out loud. B sounds respectful, but waiting for her to ask lets a live conversation drift.
 
-5. **The 3-part weekly content system is designed to solve which core problem?**
- - A) FC's lack product knowledge
- - B) Most new FCs only post when they feel inspired, which is unreliable (correct)
- - C) Posting too frequently burns out the audience
- - D) Content takes too long to produce without a system
+5. **An FC posts every Thursday, then logs off until the next week. After two months, her posts are stuck at the same few likes. What's the most useful change?**
+ - A) Post twice a week, so the algorithm has more of her content to show
+ - B) Switch her posts to Reels, since video tends to reach more people
+ - C) Spend 15 minutes a day leaving real comments on prospects' and clients' posts (correct)
+ - D) Boost her best posts with a small ad budget so they reach people beyond her feed
 
- **Why:** The system's explicit purpose is to replace inspiration-based posting with a reliable weekly rhythm - Sunday ideation, Tuesday draft, Thursday publish. Inspiration is described as unreliable; systems are reliable. Product knowledge (A) is not a content production problem. Posting frequency (C) is not the issue the system solves - 1 post per week is already conservative. Content taking too long (D) is a symptom of not having a system, not the root problem the system names.
+ **Why:** Posting is only half the job, and the lesson says FCs who post and disappear are the ones whose posts plateau. Thoughtful comments put her in other people's feeds, where prospects find her and referral sources get to know her. A doubles the posting but leaves the missing half missing.
 
-6. **Why does the daily 15-minute engagement block (commenting on others' posts) help lead generation?**
- - A) It earns the FC goodwill points in the algorithm
- - B) Prospects discover the FC through thoughtful comments on posts they already read (correct)
- - C) It is required by the platform to avoid account suspension
- - D) It generates more likes on the FC's own posts
+6. **Three months in, an FC's dashboard shows impressions up 40% and 200 new followers, but no DMs and no meetings. Her posts all end with "Hope this helps." What's the honest read?**
+ - A) It's working, since reach is growing and DMs follow once enough people see her
+ - B) It's too early to judge, so she should keep posting the same way until Month 6
+ - C) Her posts are too educational, so she should switch to mostly personal posts
+ - D) Her posts aren't inviting anyone to reach out, so each one needs a clear CTA (correct)
 
- **Why:** When you leave substantive comments on posts that your ideal prospects already follow, those prospects see your name and perspective in a context they trust - and may click through to your profile. This is distribution beyond your own follower base. Algorithm benefits (A) are a secondary effect, not the stated reason. Platform suspension (C) is false - engagement is optional. More likes on your own posts (D) are not the mechanism described; the engagement block is about appearing in others' feeds.
+ **Why:** Followers and impressions are vanity numbers, and the ones that count, DMs and meetings, are flat. Weeks of zero DMs mean the content isn't inviting interaction, and a post with no CTA brings in no leads. B is tempting since content is a slow build, but by Month 3 a slow build still brings the odd DM, and she has none.
 
-7. **An FC has posted consistently for 4 weeks and received zero DMs. According to Day 41, what is the most likely cause?**
- - A) The audience is too small to generate DMs yet
- - B) Posts contain no CTA inviting interaction, or the profile does not clearly state what the FC does (correct)
- - C) The content is too educational and not social enough
- - D) The posting frequency is too low
+7. **Two months in, an FC posts one Instagram carousel a week, each with a soft CTA, and her bio says who she helps. She got two DMs last month and no clients yet. She wants to quit digital and put the time into cold calls. What do you tell her?**
+ - A) Keep going, since this is roughly where it starts and the results build later (correct)
+ - B) Post three times a week from now on, so the results come in faster
+ - C) Move to TikTok, since Instagram carousels have pretty much stopped reaching people
+ - D) Stop, since two DMs in a month shows digital doesn't work for her
 
- **Why:** Day 41 states that if DMs are zero for 3 weeks, the content is not inviting interaction or the profile isn't clear about what the FC does - both are fixable immediately. A small audience (A) can still generate DMs if posts have strong CTAs and a clear profile. Content balance (C) is worth reviewing but is not the primary diagnostic flag named. Posting frequency (D) is not the problem - 1 quality post per week is the recommended floor, and 4 posts over 4 weeks meets that standard.
+ **Why:** Content is a slow build, with little to show in the first months and a first client around Month 6, and most new FCs quit at Month 2, right before it compounds. Her setup is doing what the lesson asks, and the DMs have started. B feels like the fix, but the lesson says not to do more until one post a week is reliable, and more posts won't skip the wait.
 
 ---
 

@@ -471,61 +471,61 @@ _Source: Academy scripts library._
 
 ## Quick quiz
 
-1. **The target number for Project 1000 is:**
- - A) 30
- - B) 100
- - C) 500
- - D) 1000 (correct)
+1. **Your goal is 30 clients in your first year. You've listed 150 names and plan to work only those, slowly and carefully. Using the lesson's funnel, what's the honest read?**
+ - A) Working 150 names likely gives you well under 30, so the list needs to grow (correct)
+ - B) 150 is plenty, as long as you meet only the warmest names and skip the rest
+ - C) The list is fine, but you'll need a far higher close rate than most FCs get
+ - D) 150 is the right size, since any more would be too many to track by hand
 
- **Why:** Project 1000 is a volume play - you aim for 1000 names because the funnel converts at a roughly fixed rate, so more names means more clients. 30 (A) is the market-survey floor, not the list size. 100 (B) and 500 (C) undershoot the network you can actually reach once you mine your WhatsApp group chats. The concrete 1000 target is what forces you to go wide instead of stopping when it feels like enough.
+ **Why:** The funnel's shape is roughly fixed, so 150 names worked turns into about 12 to 23 clients, short of 30. The one lever you fully control is how many names go in at the top. C hopes for a better close rate, and D repeats the old by-hand limit that group-chat mining and calendar reminders have removed.
 
-2. **For every 100 names you actively work, a typical conversion funnel is:**
- - A) 50 meetings, 25 closes
- - B) 30-40 market surveys, 20 fact-finds, 8-15 closes (correct)
- - C) 100 meetings, 50 closes
- - D) 10 meetings, 5 closes
+2. **A friend who joined with you says she'll wait until her RNF comes through before messaging anyone, "so I can actually help them when we meet." What's she most likely to lose?**
+ - A) Nothing much, since licensed FCs can offer far more in a first meeting
+ - B) The low-guard talks she can only have while she truly can't sell anything (correct)
+ - C) Practice time, since meetings after RNF are where she'll learn the most
+ - D) Her friends' interest, since most will have forgotten she joined by then
 
- **Why:** For every 100 names worked: 60-70 reached -> 30-40 market surveys -> 20 fact-finds -> 8-15 closes. Multiply that across a 1000-name list and the totals scale with it - which is the whole reason to build big. Option A and C overstate how many people agree to a meeting; option D undershoots and would make the exercise seem not worth it.
+ **Why:** Before licensing, "I can't sell you anything" is true, so people's guard stays down and they give real answers about money and family. Once she's licensed, even a casual catch-up reads as a pitch, and every contact starts from zero. A sounds sensible, but what she can offer later doesn't win back a window that only opens once.
 
-3. **Your Project 1000 list should be:**
- - A) Built once in Week 1 and worked through
- - B) A living document - added to weekly, re-prioritised monthly (correct)
- - C) Discarded after Year 1
- - D) Shared with your team
+3. **While re-sorting your list in August, you see a prospect who said "not now" in February. Since then she's posted that she's started a new job. What do you do?**
+ - A) Leave her be until she gets in touch, since she was clear it wasn't the time
+ - B) Archive her row, since six months of silence means she isn't proceeding
+ - C) Reach out with a short note on her new job, since her situation has changed (correct)
+ - D) Send her the full proposal again, since a new job means a bigger budget
 
- **Why:** Project 1000 is explicitly a living document: add 5 names weekly, re-sort monthly as warmth changes, archive closed clients, and reactivate contacts who said "not now" every quarter. Treating it as a one-time build (A) is called out as the biggest mistake new FCs make. Discarding it after Year 1 (C) throws away the compounding asset. Sharing the list with your team (D) is not part of the process described and would conflict with client confidentiality.
+ **Why:** The list is meant to change. Warmth shifts, and people who said "not now" months ago may be ready today, which is why they're reactivated every quarter. A new job is exactly the kind of shift worth getting back in touch over. A treats "not now" as final, and B files a live prospect in the pile meant for closed clients.
 
-4. **A contact aged 28, recently married, steadily employed, and open to financial advice scores as:**
- - A) Priority C - too young to have real needs
- - B) Priority B - needs reconnection first
- - C) Priority A - warm, in a prime planning life stage, likely to meet within 30 days (correct)
- - D) Priority B - finances may not be stable yet
+4. **In Week 2 a teammate has 600 names on her list and has called four. She plans to spend Saturday rebuilding the sheet with better colour codes before she calls anyone else. What's going on?**
+ - A) Good prep, since a cleaner sheet will make every call after this faster
+ - B) She has too many names, and should cut the list down before calling more
+ - C) Her opener isn't working yet, so she should fix the script before the sheet
+ - D) She's avoiding the calls, and the new sheet has become her reason to delay (correct)
 
- **Why:** The natural market profile check scores this contact green on all five factors - age in the 25-50 prime planning window, stable income, a triggering life event (marriage), open attitude to advice, and presumably warm enough to call. Priority C (A) misreads the age bracket. Priority B for reconnection (B) applies to cooler contacts, not someone you'd "happily call." Finances being unstable (D) contradicts the "steadily employed" condition in the question.
+ **Why:** Building the list is the easy part, and working it is the hard part. A few calls in, she's found a productive-looking reason not to pick up the phone, which is the trap the lesson describes. C sounds like a better fix, but going back to research scripts is the same delay in a different form.
 
-5. **The primary reason Project 1000 aims for 1000 names rather than a small handpicked list is:**
- - A) A bigger list looks more impressive to your manager
- - B) It's a volume game - the funnel converts at a roughly fixed rate, so more names means more clients (correct)
- - C) AIA requires a minimum of 1000 contacts
- - D) You must contact all 1000 in the first month
+5. **A teammate's Marketing Kit opens with four pages of fund returns and plan features, then a page on AIA, then one paragraph about her at the back. What's the main problem?**
+ - A) It's too long, and prospects will lose interest before they reach the end
+ - B) It leads with products, when what a client first decides is whether to trust her (correct)
+ - C) It should open with AIA's size and claims paid, since those build the most trust
+ - D) Fund returns belong in the proposal, so the kit should leave them out entirely
 
- **Why:** The conversion funnel has a stable shape, so the lever you control is how many names you feed in - more names, more closes. There is no AIA minimum (C), and you do not work all 1000 at once (D) - you sort by temperature and work the top tiers first while the rest sits as pipeline, kept warm by your calendar touchpoints. Impressing your manager (A) is not the point.
+ **Why:** The kit follows the sales order: sell yourself, then the company, then your services, with product as a "by the way". Products across insurers are largely similar, so the difference a prospect feels is the person across the table. C moves the company up but still leaves her at the back.
 
-6. **An FC builds a big Project 1000 list but has called only 5 people by Week 4. What does Day 39 identify as the real problem?**
- - A) The script is not good enough
- - B) The list has too many C-priority contacts
- - C) The calling itself - avoidance behaviour, not list quality (correct)
- - D) The market survey questions need updating
+6. **In a first meeting, a prospect, 30, mentions her wedding is next May, her bonus comes in March and her birthday is in July. She isn't ready to plan anything yet. What do you do that night?**
+ - A) Add a note to her row so you remember the dates when you next call her
+ - B) Message her next week to say thanks, then check in every month after that
+ - C) Put each date in your calendar as a touchpoint, with her birthday recurring (correct)
+ - D) Wait until she becomes a client before tracking dates, so you don't seem keen
 
- **Why:** Day 39 directly names the trap: the list is not the problem, the calling is. The FC is inventing reasons to delay - researching better scripts, questioning list quality, anything but picking up the phone. Script quality (A) and list composition (B) are surface justifications for avoidance. Updating survey questions (D) is another delay tactic. The Day 26 reference to the 10X Rule and Day 19 on counting rejections are the prescribed antidotes.
+ **Why:** The lesson's routine is to set the calendar the night you meet, so the dates carry the prospect for you even if she doesn't buy now. Each touch is tied to something that matters to her, and people warm up when they see you remembered. A relies on you remembering to look, which is how FCs lose touch.
 
-7. **What is the recommended weekly addition target to keep Project 1000 alive?**
- - A) 1 new name
- - B) 5 new names (correct)
- - C) 20 new names
- - D) No set target - add whenever you meet someone new
+7. **Two FCs both want referrals. One mentions in the first appointment that she hopes clients will recommend her to a friend or two. The other says nothing until the policy is signed, then asks for names. What's most likely?**
+ - A) The first gets an easier yes, since her client has expected the ask all along (correct)
+ - B) The second gets more names, since the client has just bought and feels good
+ - C) Both get the same result, since what really matters is the service quality
+ - D) The first loses the sale, since mentioning referrals that early feels pushy
 
- **Why:** The lesson specifies 5 new names per week as the target to keep the list growing steadily. 1 name per week (A) is too slow to replace closed or exhausted contacts over time. 20 per week (C) is more than most FCs can meaningfully add with proper context and notes. "No set target" (D) is the approach that lets the list go stale - a specific weekly number creates a habit, not an aspiration.
+ **Why:** Said casually in the first appointment, the line sets the expectation, so by the close a referral feels like a normal part of working with her. The second FC's ask arrives with no warning at the end, which is where it gets awkward. B sounds right because the client is happy, but nothing has prepared them for the ask.
 
 ---
 

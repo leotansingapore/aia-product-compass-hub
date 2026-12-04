@@ -389,61 +389,61 @@ That last sentence is the entire sale. You've earned the second meeting.
 
 ## Quick quiz
 
-1. **What are the 5 inputs you capture before drawing anything?**
- - A) Age, salary, savings, expenses, debts
- - B) Current age, retirement age, life expectancy, inflation rate, target monthly lifestyle (correct)
- - C) Income, CPF balance, OA, SA, MA
- - D) Net worth, monthly spending, mortgage, age, kids
+1. **You're meeting a prospect, 32, at a kopitiam. You have your laptop with the AIA presenter slides and a notepad. How do you start the retirement walkthrough?**
+ - A) Open the presenter first, so she sees the official figures from the start
+ - B) Talk her through the slides, then sketch a quick recap on the notepad
+ - C) Ask her the five planning inputs, write them down, and draw from there (correct)
+ - D) Send her the slides that night so she can read them before you meet
 
- **Why:** The 5 inputs that drive the whole walkthrough are current age, retirement age, life expectancy, inflation rate, and target monthly lifestyle. They're the constants you write across the top of the page before any line is drawn. A and D mix in inputs (debts, mortgage) that don't affect the retirement-pot math at this CST level. C is a CPF-specific subset that doesn't include lifestyle or life expectancy - both are essential.
+ **Why:** Slides first put too many fields in front of her at once, and her attention switches off. Drawing on one page, with her own numbers across the top, lets her watch her retirement story appear, and the slides confirm it afterwards. B gets the order backwards, so you've lost the room before the drawing starts.
 
-2. **In Step 2 of the Problem diagram, why do you ask the client to guess the inflated number before revealing it?**
- - A) Compliance requires client involvement at every step
- - B) The reveal of the actual number lands harder when their gut estimate was too low (correct)
- - C) It saves the FC from having to do the calculation
- - D) Guessing is required by the framework's IP
+2. **A teammate draws the inflation line for a client and writes the future monthly cost straight away, without asking her to guess first. What's the most likely effect?**
+ - A) She notes the number, but it lands as a fact instead of a surprise (correct)
+ - B) Nothing much, since the number on the page is the same either way
+ - C) She distrusts the figure, since she didn't work any of it out herself
+ - D) The meeting runs faster, so there's more time left for the solution
 
- **Why:** Most clients guess $7,000-$8,000 for the future cost of a $5,000 lifestyle 35 years out. The actual answer (~$11,800) lands as a real "wow" moment specifically because their gut was already anchored too low. Skipping the guess turns the reveal into a passive number; including the guess turns it into a felt one. A invents a compliance rule. C is the wrong reason - you still do the math; the client just owns the surprise. D is a fabricated framework rule.
+ **Why:** The reveal hits hard because the client's own gut said a lower number first. Skip the guess and she reads the figure passively, so it doesn't stay with her. B misses that the effect comes from the gap between her guess and the real figure.
 
-3. **The "no investing" outcome in Step 5 - what's the headline number for the worked example (age 30 -> 65 -> 85, $5,000 lifestyle, 2.5% inflation)?**
- - A) Save $1,700/mth and end with $0 at 85
- - B) Save $6,800/mth and end with $0 at 85 (correct)
- - C) Save $5,000/mth and grow it to $2.85M
- - D) Save $11,800/mth to be safe
+3. **A prospect, 40, wants to stop work at 60 and plans to live to 85. You've worked out his lifestyle will cost about $8,000 a month by 60. Using the lesson's simplified method, what lump sum goes on the page?**
+ - A) About $1.9 million, from $8,000 x 12 x 20 years
+ - B) About $2.4 million, from $8,000 x 12 x 25 years (correct)
+ - C) About $4.3 million, from $8,000 x 12 x 45 years
+ - D) About $200,000, from $8,000 x 25 retirement years
 
- **Why:** The Step 5 calculation is `$2,850,000 / (35 years x 12 months) = ~ $6,800/mth`. That's the no-investing reality: even saving $6,800 every month for 35 years, the capital still depletes to $0 at age 85 because no growth was applied. A is the *investing* version - that's the next diagram. C confuses the lifestyle with the savings target. D doubles the actual figure.
+ **Why:** The lump sum funds the retirement years, 60 to 85, so it's the monthly cost x 12 x 25. A uses the 20 working years left, which is the time he has to build the pot, and he spends it over the 25 after. C counts from today, and D forgets to turn the monthly figure into a yearly one.
 
-4. **What does the green horizontal line in Step 3 of the Solution diagram represent?**
- - A) The lifestyle staying flat through retirement
- - B) The capital staying preserved while dividends are paid out from it (correct)
- - C) The investment return rate
- - D) Inflation flatlining at 0%
+4. **After both diagrams, a prospect, 37, says: "I'm an aggressive investor, I already know. Just tell me which fund to start with." What do you do?**
+ - A) Recommend an equity-heavy fund, since she's told you her risk profile
+ - B) Have her fill in a risk form now, then recommend a fund on the spot
+ - C) Ask for a fact-find first, since her CPF and time horizon are unknown (correct)
+ - D) Send her the fund factsheets tonight so she can choose one on her own
 
- **Why:** The solution version splits into two paths from the retirement dot - Path A is the dashed grey line depleting to $0 (the old approach), and Path B is the green horizontal line representing the capital staying intact while dividends are drawn off it. The dividend arrows hang *down* from the line. A confuses lifestyle with capital - lifestyle still inflates. C and D aren't on the diagram at all.
+ **Why:** Her own label is one input. The right portfolio also depends on her time horizon, what's already in CPF and what her risk tolerance actually is, and the walkthrough covered none of that, so the fact-find is what earns the second meeting. A feels like serving a keen buyer, but it's a recommendation built on one self-description.
 
-5. **The compelling contrast at the end - what's the monthly outlay difference for the worked example?**
- - A) $6,800/mth (save) vs $5,000/mth (invest)
- - B) $6,800/mth (save) vs $1,700/mth (invest) (correct)
- - C) $11,800/mth vs $1,700/mth
- - D) $2.85M vs $1,700/mth
+5. **A prospect, 28, takes home $3,600. After the Solution diagram he says, "Invest $1,500 a month? No way I can do that." What fits the lesson best?**
+ - A) Show how a third of his pay could go to future-him, starting smaller and building up (correct)
+ - B) Lower his target lifestyle until the monthly figure fits what he earns today
+ - C) Agree it's too much for now and suggest picking it up once his pay goes up
+ - D) Point out the bonuses will cover a good part of it, so it costs less than it looks
 
- **Why:** The whole walkthrough culminates in this side-by-side: $6,800/mth without investing (capital depletes to $0) vs $1,700/mth with investing (capital preserved + dividend stream). That's an 80%+ reduction in monthly outlay AND a better outcome - the closing line of the CST. A inflates the investing side. C and D mix up the units (lifestyle, lump sum) with the savings rate.
+ **Why:** The 1/3 split makes the budget feel doable, and the diagram's figure is a finish line he can build toward from a smaller start. B quietly shrinks his goal to fit the number. C forgets that doing nothing is the more expensive path, and D leads with bonuses, which signals selling.
 
-6. **In the door-opener at the end, what's the right move?**
- - A) Recommend a specific ILP that targets 6.6% returns
- - B) Ask permission for a proper fact-find - no product yet (correct)
- - C) Send a follow-up email with calculator screenshots
- - D) Schedule a second meeting with a senior FC
+6. **A prospect, 36, asks, "Why not just buy an S&P 500 fund myself?" He adds that his wife has never touched their investment apps. What's your best move?**
+ - A) Walk him through all eight DIY risks so he sees the full case
+ - B) Show the lost-decade table, since it's the most striking chart
+ - C) Focus on what a DIY account means for his wife if he dies first (correct)
+ - D) Tell him DIY investors usually panic and sell at the worst time
 
- **Why:** The closing line is *"Mind if I run through a proper fact-find with you, then come back with an actual plan..."* The CST has done its job - installed the gap and the leverage. The recommendation needs the real fact-find first. A is the classic new-FC trap of pitching during the demo. C delays without earning the relationship. D outsources the conversation prematurely; the trust just established belongs to *you* in the room.
+ **Why:** You pick the one argument that matches the prospect's own concern instead of spraying all eight. His worry is his wife not knowing what to sell or when, so the handover point is the one that lands. A buries his real concern under seven others.
 
-7. **Which compliance line MUST go in front of any number you write?**
- - A) "These figures are guaranteed by AIA"
- - B) "Returns are illustrative averages, not guarantees" (correct)
- - C) "Dividends are tax-free in Singapore"
- - D) "Inflation will definitely be 2.5%"
+7. **After a walkthrough, your teammate WhatsApps the prospect: "Recap: put in $1,200 a month and your pot grows to $1.9M by 60, then pays you $10,000 a month." What's wrong with it?**
+ - A) It should lead with the welcome bonus, so she sees the value up front
+ - B) It states non-guaranteed figures as promises, with no caveat at all (correct)
+ - C) It puts numbers in a text, when they belong only on paper in person
+ - D) It gives a monthly payout, when the drawing set only a lump-sum goal
 
- **Why:** Both 6.62% (long-term return) and 6.3% (dividend yield) are illustrative historical averages - not guarantees. State this verbally *before* writing any number on the page. A is fundamentally false - non-guaranteed returns can never be presented as guaranteed. C is a tax claim that's not the focus and could mislead. D presents an assumption as a certainty.
+ **Why:** The return and yield behind those figures are illustrative averages, which is why you say so before writing any number and never promise a yield. Written as "grows to" and "pays you", they read as guarantees she can hold you to. A gets the order wrong, since bonuses come in only after the value is clear.
 
 ---
 

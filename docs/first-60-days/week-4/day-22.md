@@ -154,53 +154,53 @@ _30 minutes on Sunday protects 168 hours of the coming week._
 
 ## Quick quiz
 
-1. **"Schedule your priorities" vs "prioritise your schedule" - what's the difference?**
- - A) Just semantics; same meaning
- - B) The first puts priority items on the calendar *first*; the second reacts to whatever's already there (correct)
- - C) Scheduling is for top-down planners; prioritising is for bottom-up workers
- - D) The first is strategic; the second is tactical - both are fine
+1. **It's Sunday evening. Next week already has two team trainings and a client review that other people booked. You want 15 prospecting calls done by Wednesday. What do you do first?**
+ - A) Fit the calls into whatever gaps the trainings and the review leave
+ - B) Leave the calls unplanned and pick a time each morning when you feel ready
+ - C) Block your peak morning hours for the calls, then fit the rest around them (correct)
+ - D) Skip one of the trainings so you have a clear day to make all the calls
 
- **Why:** The Covey reframe is that most new FCs arrive Monday and work from whatever is already on the calendar - client meetings others booked, training others scheduled - with no prospecting time carved out, realising by Wednesday the pipeline is empty. Scheduling your priorities means deciding the 3 most important outcomes first, putting them in the calendar, and defending those blocks against everything else. The two approaches are not equivalent (A), and D is wrong because "both are fine" misses the point that one approach systematically produces the wrong results.
+ **Why:** Prospecting is the revenue engine, so it goes on the calendar first and everything else bends around it. A feels tidy, but it lets other people's bookings decide your week, which is how new FCs reach Wednesday with no calls made. B has no block at all, and D drops a commitment when a defended block would have done the job.
 
-2. **MVP thinking applied to an FC's career means:**
- - A) Start with the cheapest products
- - B) Ship rough things fast, iterate from real feedback (correct)
- - C) Minimum viable performance on all tasks
- - D) A staged launch plan
+2. **Your teammate's Sunday plan lists three priorities: "12 calls Mon to Wed. 2 fact-finds booked by Thursday. Brush up on product knowledge." Which part needs fixing before he blocks his calendar?**
+ - A) Twelve calls is a light target for a week, so that number should go up
+ - B) The product knowledge item, since he can't block it or check it on Friday (correct)
+ - C) The fact-finds, since booking meetings depends on prospects more than on him
+ - D) The list itself, since three items leave too much of his week unplanned
 
- **Why:** MVP (Minimum Viable Product) thinking means getting something real in front of a real user - client, prospect, audience - as quickly as possible, then refining based on their actual responses rather than imagined perfection. The lesson illustrates this with proposals sent rough vs. perfected in isolation, and LinkedIn posts published this Sunday vs. drafted for two weeks. It is not about cheapest products (A), acceptable mediocrity across the board (C), or a formal staged rollout plan (D).
+ **Why:** Each priority has to be specific and measurable so it can go on the calendar and be checked at the next review. "Brush up on product knowledge" has no amount and no deadline, so on Friday he can't say whether he did it. D sounds thorough, but the ritual keeps it to three on purpose, and everything else fits into the time that's left.
 
-3. **The hardest part of most productive work is:**
- - A) Finishing well
- - B) Deciding what to work on
- - C) The first 10 minutes of starting (correct)
- - D) Concentration during the middle
+3. **A prospect, 38, asked for your proposal by Friday. On Thursday night it's accurate, neatly formatted and on the team template. You'd like to redo the charts, which would push it to Monday. What do you do?**
+ - A) Send it tonight, since nicer charts won't change her decision but a delay might (correct)
+ - B) Redo the charts and send on Monday, since a proposal is her first look at your work
+ - C) Send it tonight, then send a cleaner version on Monday to replace it
+ - D) Message her to ask whether she'd mind waiting until Monday for a better version
 
- **Why:** The lesson cites the "resistance" insight directly - the problem is not doing the work but starting it, and once you are inside a task, flow usually carries you forward. This is why the tactical advice is to lower activation energy by scheduling something stupidly small ("dial the first number" rather than "make calls"). Finishing (A) and mid-task concentration (D) are not identified as the primary resistance point. Deciding what to work on (B) is addressed in the weekly planning ritual, not named as the daily friction point.
+ **Why:** The proposal already passes the lesson's test of factually correct, professionally formatted and on-brand, so it goes out. Asking "is this improving her outcome or soothing my anxiety?" settles the charts, and the cost of a delay here could be the client. C looks like a compromise, but she ends up with two versions and you still spend the weekend polishing.
 
-4. **An FC's Sunday plan for next week reads: "Get better at prospecting. Improve LinkedIn. Be more consistent with follow-ups." Applying today's ritual, the main problem with this list is:**
- - A) There are too few items - three is light for a full week
- - B) The items are not specific or measurable, so they can't be calendar-blocked or verified at week's end (correct)
- - C) Personal development goals shouldn't be mixed with work goals
- - D) The list should be ranked by urgency before being acted on
+4. **You want a one-page checklist to use in fact-finds. Which plan fits MVP thinking?**
+ - A) Build a full version covering every product line before using it in a meeting
+ - B) Ask three teammates to review drafts until they all agree it's ready to use
+ - C) Wait until you've studied all the products, so the checklist is complete
+ - D) Draft a rough one tonight, use it in your next three fact-finds, fix it (correct)
 
- **Why:** The ritual requires priorities to be both **specific and measurable** - the lesson's own example reads "15 outreach calls Mon-Wed, 2 proposals written by Thursday, 1 LinkedIn article posted by Friday." Vague verbs like "get better" or "be more consistent" can't be scheduled into a calendar block, can't be defended against intrusions, and produce no clear yes/no at week's end - the FC finishes the week feeling busy but unable to prove anything moved. Three is the correct number, not too few (A). Mixing personal and work priorities is fine (C) - what matters is concreteness, not category. Ranking by urgency (D) is the wrong selection criterion entirely; urgency confuses what's loudest with what's most important.
+ **Why:** MVP means getting something rough in front of a real user and letting their reactions shape the next version. Three real fact-finds will show which questions confuse clients and which ones you keep skipping. B feels careful, but it refines the checklist in a vacuum, because teammates aren't the people sitting across the table.
 
-5. **An FC rewrites their cold-call opener for the fourth time without having tested it on a real prospect. According to the MVP principle, the better action is:**
- - A) Refine one more time until it feels perfect
- - B) Have a mentor review it before using
- - C) Use the current version for 20 calls and iterate based on real responses (correct)
- - D) Draft two versions and A/B test them in theory
+5. **Your Saturday block reads "Learn the new term plan". Three Saturdays in a row you've sat down and ended up tidying your notes instead. What change fits the lesson best?**
+ - A) Make the block an hour longer, so there's time to settle in before studying
+ - B) Retitle it "Open the product guide and read page one" so starting is tiny (correct)
+ - C) Move the block to a weekday evening, when you tend to feel more motivated
+ - D) Add a second block midweek to make up for the Saturdays you've lost
 
- **Why:** MVP demands real-world feedback from real users - 20 actual calls will reveal far more about what works than any number of solo rewrites or theoretical comparisons. Refining again (A) is perfectionism compounding; the script will never feel perfect until it has been tested. A mentor review (B) is still vacuum-refinement rather than live feedback. Theoretical A/B testing (D) is contradicted by the principle that real user reactions, not imagined ones, should drive iteration.
+ **Why:** The hard part is the first ten minutes, so the fix is to lower the activation energy of starting. A block that opens with one small, concrete step gets you into the task, and momentum handles the rest. A gives resistance more room, and C and D move or multiply the same block without changing what makes it hard to begin.
 
-6. **The weekly planning ritual described includes protecting one evening per week for personal life. The primary reason given is:**
- - A) Work-life balance is a company policy
- - B) Without protected personal time, burnout hits around Month 3 (correct)
- - C) Evenings are low-productivity anyway
- - D) It keeps relationships strong for referral purposes
+6. **A teammate guards his peak hour every morning, batches his messages and never puts tasks off. He spends that peak hour redesigning his client presentation deck. Predict what happens to his pipeline.**
+ - A) It grows quickly, because protecting the peak hour is what drives results
+ - B) It grows once the deck is done, since a better deck lifts his close rate
+ - C) It grows more slowly than a teammate who spends that hour on calls (correct)
+ - D) It stalls only if he stops batching, because batching is where he saves time
 
- **Why:** The lesson explicitly references Day 18's "shadow side" of 10X - grinding without recovery leads to burnout around Month 3, which ends the career before the compounding starts. One protected evening is a structural defence against that. Work-life balance is not framed as a policy (A). Low evening productivity (C) is not the argument made. And while relationships matter for referrals, that is not the reason given here (D) - the reason is sustainability of effort over 12+ months.
+ **Why:** His tactics are strong, but they're aimed at the wrong priority, and great tactics on the wrong priority just fail faster. A deck redesign doesn't add a single prospect, so his best hour builds nothing in the pipeline. B is the tempting story, but the lesson counts deck polishing as the feeling of productivity without the substance.
 
 ---
 

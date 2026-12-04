@@ -103,61 +103,66 @@ This silent labelling sharpens your listening. Do it on every call for a month a
 
 ## Quick quiz
 
-1. **Which segment typically uses a 10x annual income rule of thumb?**
- - A) Critical Illness (Major)
- - B) Hospitalisation
- - C) Death / TPD (correct)
- - D) Savings / Investments
+1. **A prospect, 30, single, earns $5,000 a month and supports no one else. Between death cover and critical illness cover, which should weigh more for him right now?**
+ - A) Death cover at ten times his yearly income, since that rule applies to every earner
+ - B) Neither yet; with no dependents, his savings plan is the place to start
+ - C) Death cover, since it's cheapest at his age and he can always cut it back later
+ - D) CI, since an illness could leave him without pay for years and he'd carry that alone (correct)
 
- **Why:** The 10x annual income rule replaces approximately 10 years of earnings for dependents after a death or TPD event. Critical Illness uses 5x (Major CI) plus 2x (Early CI) to cover the recovery period. Hospitalisation targets maximum limits by hospital tier, not a salary multiple. Personal Accident reimburses outpatient accident expenses, also not a salary multiple. Savings and Investments are sized against the retirement income target, not a fixed income multiple.
+ **Why:** Death cover exists to replace income for dependents, and he has none yet. CI pays for the years someone spends recovering without income, and that loss would land on him whether or not anyone relies on him. A applies a rule of thumb without asking what problem it solves, and B skips protection for accumulation.
 
-2. **Which tool would you use to submit an application on the spot at a client's home?**
- - A) iSmart (mobile app for sharing campaigns)
- - B) iPos / iMO (the iPad point-of-sale) (correct)
- - C) WhatsApp
- - D) AIA+ mobile app (client-facing)
+2. **Each of these prospects has an employer hospital plan and nothing else. Whose bills last year would a Personal Accident plan have paid that the hospital plan didn't?**
+ - A) One admitted for three nights with dengue fever, then sent home to rest
+ - B) One who twisted an ankle at badminton and went to a GP and physio (correct)
+ - C) One diagnosed with early cancer who needed months off work for treatment
+ - D) One whose slipped disc needed surgery and a short stay in a ward
 
- **Why:** iPos (inside iMO) is the one-stop iPad platform for product illustrations, application forms, and straight-through submission - purpose-built for the sales appointment. iSmart is the mobile app for sharing campaign links and collateral before or between meetings, not for submitting. WhatsApp and AIA+ are client-facing channels, not submission tools.
+ **Why:** Personal Accident reimburses the outpatient bills that follow an accident. The badminton ankle never led to an admission, so the hospital plan paid nothing and a PA plan would have. A and D were admitted, which is what a hospital plan pays for, and C's months off work point to a CI gap.
 
-3. **In one phrase, AIA's mission is to help people live:**
- - A) Safer, richer, longer lives
- - B) Healthier, longer, better lives (correct)
- - C) Wealthier, safer, fuller lives
- - D) Longer, stronger, smarter lives
+3. **A friend, 33, has his employer's hospital plan and puts $500 a month into a savings plan. He says he's "quite covered already." What's the best next move?**
+ - A) Agree with him, since hospital cover and savings are what most people need
+ - B) Pull up a CI illustration, since that's the biggest hole in what he has now
+ - C) Tell him employer plans are weak and he should buy his own hospital plan
+ - D) Walk him through which of the five jobs his plans do and which are open (correct)
 
- **Why:** "Healthier, longer, better lives" is AIA's stated mission and shows up in product design (Vitality wellness features), claims philosophy, and client engagement. The other options are plausible-sounding combinations but are not AIA's actual phrasing - and in a client meeting, getting it wrong undermines credibility.
+ **Why:** Most people arrive with one or two segments, usually an employer hospital plan and some savings, so "covered" often means covered for two jobs out of five. D lets him see the gaps without turning the chat into a pitch. B jumps to a product before he has seen what's missing, and A keeps him comfortable with three jobs still undone.
 
-4. **A client says, "My mum was just diagnosed with cancer." Which segment should this raise in your mind first?**
- - A) Death / TPD - she may need to update her beneficiaries
- - B) Critical Illness - the salience event signals a gap to review (correct)
- - C) Savings / Investments - medical costs will deplete her retirement fund
- - D) Hospitalisation - this is purely a medical-bill problem
 
- **Why:** A family CI event is a classic salience trigger - the client suddenly imagines the same happening to them, making this the moment to review their own CI gap. Death/TPD (A) would be relevant if the client themselves were ill, not a parent. Savings depletion (C) is a secondary concern, not the primary signal. Hospitalisation (D) addresses inpatient medical bills but misses the 3-5 year income-replacement problem that CI is designed to solve.
 
-5. **A prospect asks, "Why AIA instead of a broker?" The most honest and accurate response is:**
- - A) AIA products are always cheaper than what a broker can source
- - B) A tied agent goes deeper on one insurer's products, which leads to better-fitted recommendations (correct)
- - C) Brokers are not regulated and cannot be trusted
- - D) AIA has the highest claims payout ratio in Singapore
+4. **You explain the tied agent versus IFA trade-off honestly to every prospect. By that trade-off, which prospect might an IFA genuinely serve better than you?**
+ - A) One who mainly wants the lowest premium on simple term cover across many insurers (correct)
+ - B) One with a complicated family set-up who needs each plan fitted closely to it
+ - C) One who wants an adviser who knows every rider and claim rule of a single range
+ - D) One who wants the backing of a large insurer with a long history in Singapore
 
- **Why:** The honest trade-off from today's content is depth vs breadth - a tied agent's product depth produces better-fitted recommendations, not necessarily cheaper ones. Claiming AIA is always cheaper (A) is demonstrably false and damages trust. Brokers are MAS-regulated (C) - saying otherwise is factually wrong. Claiming the highest claims ratio (D) is an unverified stat and the kind of claim that will embarrass you if challenged.
+ **Why:** A tied agent is stronger on depth and an IFA is stronger on breadth. When the whole job is comparing quotes on a simple product, breadth wins, and saying that out loud is part of being honest about the trade-off. B and C are cases where product depth leads to a better fit, which is where a tied agent is strongest.
 
-6. **Which scenario best illustrates the "silent labelling" habit from today's lesson?**
- - A) Memorising the coverage amounts for every AIA product before each meeting
- - B) Listening to a client mention a promotion and mentally flagging Death/TPD and Savings needs (correct)
- - C) Opening iPos the moment you arrive at a client's home
- - D) Sending a campaign link via iSmart before the meeting starts
 
- **Why:** Silent labelling means mapping what a client says to one of the five segments in real time without interrupting the conversation. A promotion raises income, which raises both the death/TPD protection gap and the savings capacity - exactly the mapping the table shows. Memorising coverage amounts (A) is product knowledge, not listening skill. Opening iPos (C) and sending iSmart links (D) are workflow steps, not segment-labelling habits.
+5. **You're in month two with no cases closed. A prospect wants a type of plan AIA doesn't sell, and AIA's nearest plan would pay you well. She hasn't asked if it's the same thing. What do you do?**
+ - A) Present the AIA plan as her answer, since she hasn't asked about any difference
+ - B) Talk her out of wanting that type of plan, so the AIA one looks like the obvious choice
+ - C) Tell her AIA doesn't have what she's after, then show what its nearest plan does (correct)
+ - D) Present the AIA plan first and mention the difference only if she raises it herself
 
-7. **You are about to meet a new client. You have iSmart on your phone but forgot to charge the iPad with iPos. What is the impact?**
- - A) None - iSmart can do everything iPos can
- - B) You can share campaign updates but cannot complete a straight-through application on the spot (correct)
- - C) You cannot show any product information without iPos
- - D) The meeting must be rescheduled; you cannot proceed without both tools
+ **Why:** If a client wants something AIA doesn't have, you say so and don't sell around it. C lets her judge the AIA plan for what it really is. A and D both let her believe she's getting what she asked for, and B bends her needs to fit your product. The $0 month is what makes A tempting, and the rule holds anyway.
 
- **Why:** iSmart handles campaign sharing and collateral delivery; iPos handles the actual point-of-sale workflow - illustration, signing, and straight-through submission. Without iPos you can still run the meeting and share information, but you lose the ability to close and submit on the spot. A is wrong because the two tools serve different workflow stages. D overstates the problem - the meeting can proceed, but the submission will need to be rescheduled.
+6. **You're at a hawker centre with a former colleague. Mid-chat he says, "Eh, can you send me something on that hospital plan thing?" What do you do?**
+ - A) Tell him you'll email him a proper PDF once you're home tonight
+ - B) Send him the material on iSmart from your phone before you leave (correct)
+ - C) Take out your iPad, open iPos and run him an illustration at the table
+ - D) Suggest meeting next week so you can show him everything properly then
+
+ **Why:** iSmart is built for this moment: you're out, the talk turns serious, and you can send collateral in under a minute before the interest fades. A and D both let the moment die. C brings out the appointment tool when he only asked for something to read.
+
+
+
+7. **A prospect, 56, mentions, "My kids are both working now, and the flat's fully paid." What should silent labelling flag?**
+ - A) Death/TPD need is likely lower now, and retirement savings is the one to probe (correct)
+ - B) Death/TPD need goes up, since he's reaching the age when health problems start
+ - C) Hospitalisation, since a paid-off flat frees up cash for a higher ward class
+ - D) Nothing yet; he's describing his situation, and hasn't named a worry to label
+
+ **Why:** Silent labelling maps each thing a client says to the segments it moves, in either direction. Fewer people relying on his income shrinks the death and TPD need, while a client nearing retirement with costs falling points to the accumulation segment. D waits for a stated worry, when the habit is to label everything you hear.
 
 ---
 

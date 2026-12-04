@@ -196,61 +196,61 @@ You earn no commission for that advice. Which is exactly why it builds trust. Th
 
 ## Quick quiz
 
-1. **Under age 35, the share of a young adult's gross salary that lands in OA each month is closest to:**
- - A) 13%
- - B) 23% (correct)
- - C) 37%
- - D) 6%
+1. **A friend, 29, whose pay was already above the CPF monthly wage ceiling, gets a $3,000 raise. He says he'll buy a condo sooner "since my OA will grow faster now." What's the honest read?**
+ - A) His OA rises by about 23% of the $3,000 raise, so roughly $690 more a month
+ - B) His OA rises, but only by the employer's share of the extra $3,000 a month
+ - C) His OA won't change, so the extra only helps if he saves it as cash himself (correct)
+ - D) His OA shrinks a little, since higher earners pay CPF at a lower rate
 
- **Why:** Total CPF is 37%. For the under-35 band, around 62% of that goes to OA (the rest to SA and MA), so 37% x 62% is about 23% of gross salary into OA. 13% (A) is closer to the SA + MA combined share. 37% (C) is the total CPF rate, not OA alone. 6% (D) is roughly the SA share.
+ **Why:** CPF is only charged on pay up to the monthly Ordinary Wage ceiling, and he was already above it. The whole raise comes home as cash, so it only speeds up the condo if he puts it aside himself. A is the tempting one: the 23% rule works on pay below the ceiling, and none of this raise is.
 
-2. **The Monthly Ordinary Wage ceiling for CPF contributions is currently:**
- - A) $6,000
- - B) $6,300
- - C) $6,800 (correct)
- - D) $8,000
+2. **A prospect, 26, earns $5,000 a month and wants a $500K BTO with an HDB loan at 30. Using the 23% rule, what's the honest read on her downpayment?**
+ - A) Her OA will cover all of it by 30, so she needn't save any cash
+ - B) Her OA will cover about half by 30, so she'll need cash for the rest (correct)
+ - C) Her OA will cover very little, since most of her CPF goes to retirement
+ - D) Her OA will cover all of it if she moves it into CPFIS funds first
 
- **Why:** As of September 2024 the ceiling is $6,800. $6,000 (A) was the ceiling up to 2022. $6,300 (B) was the 2023 figure. $8,000 (D) is the announced post-2026 ceiling.
+ **Why:** About 23% of $5,000, roughly $1,150 a month, lands in OA, so four years gives around $55,000 before interest. Against a 20% downpayment of $100,000, that's about half, and the gap needs cash savings, family help or a longer runway. C has it backwards: at her age, most of the 37% goes to OA.
 
-3. **A 26-year-old earning $4,500/month wants to buy a $550K BTO at 30. From OA alone, by age 30 he will have about:**
- - A) $25,000
- - B) $40,000
- - C) $66,000 (correct)
- - D) $110,000
+3. **A client, 34, pays 1.8% on her bank home loan, has a solid cash buffer, and asks whether to pay the monthly instalment from her OA or her cash. What do you suggest?**
+ - A) Cash, since her loan costs less than OA earns, so the OA keeps growing (correct)
+ - B) OA, since CPF money is meant for housing and that's what it's there for
+ - C) OA, since paying off debt sooner always beats letting savings grow
+ - D) Split it evenly, since that balances her CPF against her cash savings
 
- **Why:** OA contribution is $4,500 x 23% = $1,035/month. Over 5 years that is around $62,100 in contributions, growing to roughly $66K with 2.5% OA interest. The full downpayment ($110K) is option D - twice what OA alone delivers, which is the gap the FC needs to surface.
+ **Why:** Compare the loan rate with OA's 2.5% floor. Her loan costs 1.8%, less than the OA pays, so paying with cash and leaving the OA to compound usually comes out ahead. B is the common default, but it skips the rate comparison that decides the answer.
 
-4. **At age 55, what happens?**
- - A) All CPF becomes accessible
- - B) The Retirement Account is created; excess above FRS can be withdrawn (correct)
- - C) CPF LIFE starts paying out
- - D) CPF rates increase
+4. **A colleague, 27, wants to move $20K of OA into a fund through CPFIS because "it made 3% last year." What's the best response?**
+ - A) "3% beats OA's 2.5%, so the move makes sense for you."
+ - B) "Fine, as long as you pick a fund with no sales charge."
+ - C) "Move all of it, since a bigger sum earns a bigger return."
+ - D) "You'd need to beat 2.5% after fees, every year. Most don't." (correct)
 
- **Why:** The RA is created automatically and SA + OA transfer in up to the Retirement Sum; only excess above FRS can be withdrawn. (A) is wrong because most stays locked if FRS is unmet. (C) CPF LIFE begins at 65, not 55. (D) Rates fall with age, not rise.
+ **Why:** OA pays a 2.5% floor, so a fund only helps if it beats that net of fees, consistently, and most CPFIS investors don't. One good year doesn't show that. A is the tempting read, but it compares one year's return before fees with a floor OA pays every year.
 
-5. **A client worried about inflation eroding her retirement income should choose which CPF LIFE plan?**
- - A) Basic
- - B) Standard
- - C) Escalating (correct)
- - D) None - CPF LIFE has no inflation feature
+5. **A client, 50, is worried about inflation and asks you to plan her retirement around the Escalating CPF LIFE plan. What do you do now?**
+ - A) Plan on Escalating, since it's the plan built for inflation worries
+ - B) Plan on Standard for now, and look at plan choice nearer 65 (correct)
+ - C) Plan on Basic, since a lower payout leaves more for her children
+ - D) Plan on whichever plan gives her the highest payout at 65
 
- **Why:** Escalating starts lower and rises 2% per year for life - the only plan with a built-in inflation step-up. Basic prioritises bequest. Standard pays the highest initial amount but is fixed. (D) is false: Escalating exists precisely for inflation risk.
+ **Why:** The advisory rule is to assume Standard for all planning before 64 or 65, and only discuss plan choice as she nears 65, starting with a CPF Board consultation. Escalating may well suit her then, given her worry. A is tempting because it matches her concern, but at 50 the choice is 15 years away.
 
-6. **Why would an FC recommend a CPF SA top-up even though there is no commission?**
- - A) MAS regulations require it before any sale
- - B) It demonstrates that the FC's incentives align with the client, which builds long-term trust (correct)
- - C) It guarantees referrals
- - D) It is a tax loophole
+6. **A prospect, 47, says she needs $3,000 a month at 65 and asks which plan you'd suggest. What's your first move?**
+ - A) Show her a plan that pays out $3,000 a month from age 65
+ - B) Work out what CPF LIFE will pay her at 65, then size the gap (correct)
+ - C) Suggest she moves her OA into an investment plan before anything else
+ - D) Tell her CPF won't be enough, so she needs a full plan on top of it
 
- **Why:** Recommending an action that costs the FC commission proves the advice is for the client's benefit - this is the foundation of a 20-year relationship. (A) MAS does not mandate this. (C) Referrals may follow but aren't guaranteed. (D) RSTU is a legitimate tax relief, not a loophole.
+ **Why:** CPF is the floor every plan stands on, so you check what CPF LIFE will pay her before anything else, using the CPF calculator. A product then only has to cover the gap between that payout and her $3,000. A skips CPF and goes straight to a pitch, which sizes the plan wrong and is the move clients see through.
 
-7. **The annual CPF contribution cap (salary + bonus combined) is currently:**
- - A) $37,740
- - B) $81,600
- - C) $102,000 (correct)
- - D) $136,000
+7. **A high-earning client, 38, has spare cash she won't need before 55. An SA top-up suits her, but it pays you nothing. What do you do?**
+ - A) Recommend the top-up first, before you suggest any product (correct)
+ - B) Recommend a product first, and mention the top-up if cash is left
+ - C) Leave it out, since she can do the top-up herself without an FC
+ - D) Mention it only if she asks you about ways to cut her income tax
 
- **Why:** The annual cap is $102,000 (17 x $6,000, kept at $102K even after the monthly ceiling rose). $37,740 (A) is the maximum CPF per year per job (102,000 x 37%). $81,600 (B) is 12 x $6,800, the annual ordinary wage ceiling, not the total cap. $136,000 (D) is the announced future cap once the monthly ceiling reaches $8,000.
+ **Why:** The SA top-up gives her a guaranteed 4% floor, tax relief and forced saving, which fits a client who can leave the money until 55. Advice that pays you nothing shows her your advice is about her, and that's what keeps a client for 20 years. B feels like good business, but it puts your commission ahead of her best option.
 
 ---
 

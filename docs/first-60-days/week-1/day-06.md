@@ -142,61 +142,61 @@ Leo walks through Days 1 to 6 in a recap call, cut into one video per day at the
 
 ## Quick quiz
 
-1. **What's the relationship between goals and systems?**
- - A) Goals are for beginners, systems are for advanced
- - B) Goals set the destination, systems are the vehicle (correct)
- - C) Systems replace goals entirely
- - D) Goals beat systems in the long run
+1. **You can give about three and a half hours a week to practising your phone opener. Which way of spending that time builds the skill fastest?**
+ - A) One three-and-a-half-hour block every Saturday morning
+ - B) A full-day workshop once a month, with nothing in between
+ - C) Thirty minutes every day, with one small tweak each time (correct)
+ - D) Whenever you feel sharp, so every session is good quality
 
- **Why:** Day 6 uses this exact framing: the goal is the destination, the system is the vehicle. Most people obsess about the destination and never build the vehicle, which is why motivation fades in Week 3. A introduces a skill-level distinction that the content does not make. C overstates the argument - Day 6 says systems are the mechanism to reach goals, not a substitute for having them. D reverses the lesson entirely.
+ **Why:** Small daily reps compound, and each day's tweak builds on the one before. A weekly block feels more serious, but most of it fades before the next session, the way a binged course is forgotten by Friday. D waits for motivation, which is the thing a system lets you stop relying on.
 
-2. **The 4 laws for creating a good habit, in order:**
- - A) Cue, Response, Craving, Reward
- - B) Cue, Craving, Response, Reward (correct)
- - C) Craving, Cue, Reward, Response
- - D) Reward, Cue, Craving, Response
+2. **A teammate has done 30 minutes of calls every day for four weeks and tweaked his opener each week, but his booking rate hasn't moved. He wants to drop the routine and try something new. What do you tell him?**
+ - A) Switch methods, since four flat weeks show the routine isn't working
+ - B) Keep the routine, since the gains often don't show in the first month (correct)
+ - C) Double his daily calls for a week so the results finally show up
+ - D) Take a week off the routine so he comes back fresh and motivated
 
- **Why:** The 4-law habit loop in Day 6 runs in strict sequence: the cue triggers a craving, which motivates a response, which produces a reward that reinforces the cue. A skips the craving step, jumping straight to action. C and D both start in the wrong place: a habit loop must begin with a cue (the observable trigger), not a craving or reward.
+ **Why:** The compounding curve is invisible for about the first 30 days, and that's when most new FCs quit, a week or two before it bends. The job is to stay in the chair long enough for the maths to show up. C is the heroic burst the day warns against, and A throws away four weeks of reps just before they pay.
 
-3. **What does the 10-70-20 rule say about who makes it in this career?**
- - A) 10% make MDRT, 70% make COT, 20% make TOT
- - B) 10% are top performers, 70% need coaching, 20% leave within 1-2 years (correct)
- - C) Top 10% earn 70% of income; 20% earn nothing
- - D) 10% have natural talent; 70% need years to develop; 20% can be taught in weeks
+3. **A new FC writes his plan for the quarter: "Goal: 12 cases. I'll call people whenever I have free time, and push harder if I fall behind." What's the weakest part of this plan?**
+ - A) Twelve cases is too high a goal for anyone's first quarter
+ - B) He should set a yearly goal, since a quarter is too short to judge
+ - C) He should keep the goal private so there's less pressure on him
+ - D) Nothing fixed happens each day, so it all rests on motivation (correct)
 
- **Why:** Day 6 states the 10-70-20 split as industry data: top 10% self-sustain, the middle 70% are where coaching and habits make the difference, and 20% leave within 1-2 years - usually because they never installed a system. A, C, and D apply completely different interpretations to the same numbers and none of them appear in the content.
+ **Why:** A goal without a system has nothing to fall back on in Week 3, when motivation drops. "Whenever I have free time" and "push harder" both depend on feeling like it, while a blocked call time every weekday keeps producing either way. A questions the number when the missing piece is the vehicle.
 
-4. **An FC sets a goal to "make 10 calls a day" but has no system in place. By Week 3, motivation fades and call count drops. What does Day 6 say was the real failure?**
- - A) The goal was too ambitious for a new FC
- - B) She needed external accountability, not self-discipline
- - C) She built a goal without a system - no scaffolding to fall back on when motivation dropped (correct)
- - D) 10 calls per day is only sustainable for top 10% performers
+4. **You mean to log CRM notes after every meeting, but adding a note takes a login and six taps, so you leave it for later and forget. Which change is most likely to make the habit stick?**
+ - A) Promise yourself a bubble tea after every note you manage to log
+ - B) Put a note template on your phone's home screen, ready to fill in (correct)
+ - C) Remind yourself each morning why good notes matter to your clients
+ - D) Set a goal of every meeting logged by the end of this month
 
- **Why:** Day 6 names this failure pattern explicitly: "setting a goal without a system - then in Week 3, when motivation drops, there's no scaffolding to fall back on." The fix is not a different goal or external accountability - it is building the system (blocked time, script ready, list pre-loaded) so the habit runs whether motivation is present or not. A and D second-guess the goal rather than diagnosing the missing system. B introduces external accountability as the solution, which Day 6 does not recommend.
+ **Why:** The habit breaks at the response step: the note is too much work to start, so it gets left. A template one tap away makes it easy at the exact point where you give up. A adds a reward to a step you rarely reach, and D is a goal with no system under it.
 
-5. **You want to break the habit of checking your phone first thing in the morning. According to the 4-law inversion, which action targets the Cue?**
- - A) Remind yourself of time wasted each time you scroll
- - B) Set a 15-minute app lockout
- - C) Leave the phone in a different room overnight (correct)
- - D) Replace scrolling with a 5-minute journaling habit
+5. **You lose about an hour each morning to Instagram before your 9am calls. Which plan is most likely to still be working a month from now?**
+ - A) Charge your phone outside the bedroom and lock the app until 11am (correct)
+ - B) Decide each night that tomorrow you'll be stronger and skip it
+ - C) Post a no-scrolling pledge in the team chat so people hold you to it
+ - D) Allow 10 minutes of scrolling and use willpower to stop on time
 
- **Why:** To break a bad habit, Law 1 (Cue) says "make it invisible" - removing the phone from the room eliminates the cue entirely before the craving can form. A targets the Reward (making it unsatisfying). B targets the Response (making it difficult). D replaces the habit rather than inverting the cue, which is a habit-installation strategy, not a habit-breaking one.
+ **Why:** Willpower runs out by Wednesday, and environment design doesn't. A phone out of reach and an app lock hide the cue and make the habit hard to start, so the plan works on days you don't feel strong. B and D both lean on willpower, and C adds an audience without changing anything around you.
 
-6. **"I am the kind of FC who prospects every day" is an example of identity-based habit formation. Why is this more durable than "I want to make 10 calls a day"?**
- - A) Identity-based goals have clearer metrics
- - B) Skipping a day violates who you say you are, not just a number - the brain notices (correct)
- - C) Identity-based habits require less time to install
- - D) Daily numerical goals create anxiety that undermines performance
+6. **You planned 10 calls today, but a family matter came up and you have only 15 minutes free. What fits an identity-based habit best?**
+ - A) Skip today and make 20 calls tomorrow to make up for it
+ - B) Skip today, since rushed calls would hurt the quality of your work
+ - C) Make 2 calls anyway, as a vote for being an FC who prospects daily (correct)
+ - D) Cut your daily target to 5 calls so you don't feel like you failed
 
- **Why:** Day 6 explains that when you skip a day on a behaviour goal you simply failed a number, but when you skip on an identity goal you voted against who you are - the brain registers the inconsistency as a self-concept threat, which is a stronger motivational force. A is wrong: identity-based habits have less precise short-term metrics, not more. C is not claimed in the content. D may be a real psychological phenomenon but it is not the reason Day 6 gives for the durability advantage.
+ **Why:** Every small action is a vote for who you're becoming, and a skipped day is a vote against it. Two calls keep the identity alive when the full plan can't happen. A treats the day as a behaviour target to fail and repay, and D changes the target when the point was to cast the vote.
 
-7. **According to the FYC formula (Activities x Skills x Knowledge), an FC who is making plenty of calls but never studies products or practises SPIN will:**
- - A) Still perform adequately - activity volume compensates for skill gaps
- - B) Hit a ceiling quickly once prospects ask detailed product questions (correct)
- - C) Succeed in early months but plateau only after Year 2
- - D) Be coached to balance this automatically by their mentor
+7. **Three weeks in, a teammate makes 80 outreach touches a week and books a few meetings. He's done no product study or role-play, because "the calls are what matter". What's most likely to happen?**
+ - A) He'll do fine, since high activity makes up for gaps in his skills
+ - B) He'll close more than his peers, since meetings are where cases come from
+ - C) He can pick up skills and products on the job, so study can wait
+ - D) His meetings will rarely turn into cases until skills and knowledge catch up (correct)
 
- **Why:** The FYC formula is multiplicative - if Skills or Knowledge is near zero, the whole product approaches zero regardless of Activity volume. An FC who cannot answer product questions or run a SPIN conversation will lose appointments the moment conversations go past opener stage. A misreads multiplication as addition. C gives an overly generous timeline - the ceiling appears as soon as real product conversations begin. D assumes mentor intervention is automatic; Day 6 places responsibility on the FC to build all three factors.
+ **Why:** First-year commission is activities times skills times knowledge, so a factor at zero zeroes the result. His activity books the meetings, but with no skill or product knowledge they're unlikely to turn into cases. A treats the three as if they add up, which is the misreading the formula exists to stop.
 
 ---
 

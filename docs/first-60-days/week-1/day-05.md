@@ -210,77 +210,77 @@ Money will come. The question Day 5 is asking you to answer, before you write th
 
 ## Quick quiz
 
-1. **What is pre-framing?**
- - A) Telling the prospect what they'll learn before the meeting
- - B) Letting the prospect anticipate your value before you've proven it (correct)
- - C) Framing the sale before the objection comes
- - D) Setting up a proposal document
+1. **At a family dinner, an uncle says, "Insurance agents only care about their commission." You've just started as an FC. What fits today's lesson best?**
+ - A) Grant that some agents earned that, and let the way you work prove him wrong (correct)
+ - B) Walk him through the MAS rules that keep today's agents honest and accountable
+ - C) Agree it's a fair point, then change the subject so the dinner stays pleasant
+ - D) Point out that doctors earn fees on what they prescribe too, so it's unfair
 
- **Why:** Pre-framing is specifically about buying credibility runway before you have a track record - you let the prospect form a positive expectation of your future value, not evidence of past results. A describes an agenda-setting tactic (previewing a meeting), not a trust-building technique. C conflates pre-framing with objection handling. D is an admin task with no connection to the concept.
+ **Why:** The image exists because some agents earned it, and arguing the industry's case over dinner rarely moves anyone. Being the version of the industry that makes the stigma look out of date does. D turns the doctor comparison into a debating point, when its real point is that trust comes from honest judgement over a long relationship.
 
-2. **Who should NOT be on your Week 1 reconnection list?**
- - A) Old classmates you haven't spoken to in 2 years
- - B) Former colleagues
- - C) Your closest 3 friends (correct)
- - D) Cousins you see once a year
+2. **Four new FCs write down why they joined. Whose reason is most likely to keep them going in Month 4, after a rejection streak?**
+ - A) "I want to out-earn my friends in banking by the end of my third year."
+ - B) "I want to hit MDRT in my second year and prove to people that I can do it."
+ - C) "I want my cousins' families never to be caught out by one hospital bill." (correct)
+ - D) "I want out of the corporate grind, and the freedom to set my own hours."
 
- **Why:** Day 5 says closest friends are "too easy" for Week 1 - they already accept you and give you no practice at the slightly uncomfortable reconnection. The goal is the middle tier: socially valid but not yet emotionally complicated. Old classmates (A), former colleagues (B), and annual-contact cousins (D) are all explicitly named as ideal middle-tier contacts.
+ **Why:** Money, flexibility and escape get people in the door, but one slow month or the next hard problem wears them down. A reason tied to the people you serve is internal, the kind veteran FCs say kept them going. B is an external trophy, which gets you moving and stops working once it's won.
 
-3. **The moral compass test for any recommendation:**
- - A) Is the commission competitive?
- - B) Does it hit the monthly target?
- - C) Could you explain it to the client's children 10 years from now without flinching? (correct)
- - D) Is it the newest product?
+3. **A new FC drafts his why: "Why: to offer the best insurance and investment plans in Singapore. How: honest advice and long-term relationships. What: insurance, retirement and investment planning." What's the main problem?**
+ - A) The How should list his products, since methods belong under the Why
+ - B) His Why describes products, so it's really a What with nicer wording (correct)
+ - C) Nothing, since all three layers are filled in and every answer is honest
+ - D) The What is too broad and should name the one product he'll focus on
 
- **Why:** Day 5 gives this exact test verbatim and calls it "the most important thing on this page." It forces a long-horizon, client-first perspective on every sale. A and B are commission- and target-driven criteria - precisely the money-motivated behaviour Day 5 warns against. D (newest product) has no bearing on fit; it reflects product push rather than client need.
+ **Why:** The Why layer asks what change in the world you're here to make. "The best plans in Singapore" is about what he sells, so like most people he still only knows his what. C passes it because every box is filled, but the top box doesn't answer its question.
 
-4. **You're reconnecting with a cousin you see once a year. She asks why you switched careers. Using the pre-framing structure, what should your response include?**
- - A) Your commission potential and career progression path
- - B) A brief pitch about the products you now sell
- - C) Your personal why, what kind of advisor you aspire to be, and what you're doing now to earn it (correct)
- - D) Social proof from your senior colleagues' track records
+4. **A friend's colleague asks what you do, two weeks into the job. You have about a minute. Which answer pre-frames you best?**
+ - A) "I've been in finance for a while now, and I look after quite a few families around Singapore."
+ - B) "I've only just started, so I can't really help anyone yet. Maybe ask me again in a year or so."
+ - C) "I help people get more out of their savings than the banks give them, with plans that fit them."
+ - D) "I joined after a hospital bill hit a friend's family. I'm studying and shadowing a senior FC." (correct)
 
- **Why:** The pre-framing structure has three parts in Day 5: your why (one sentence), what you aspire to be (four points max), and what you are doing now to earn that. C maps directly to all three. A focuses on self-interest, not the client's perspective. B is a pitch, which Day 5 explicitly says your reconnection message is not. D uses someone else's credibility instead of your own direction, which defeats the purpose of pre-framing.
+ **Why:** Pre-framing lets the listener see the value coming before you've proved it, with a reason you joined and what you're doing about it now. D gives both, so they can root for you. A fakes experience, B goes quiet for lack of credibility, and C skips your why to lead with a product promise.
 
-5. **Why does the Day 5 framework recommend the "middle tier" of warm contacts rather than your closest friends for Week 1 outreach?**
- - A) Closest friends are more likely to give negative feedback
- - B) Middle-tier contacts are socially valid but not yet emotionally complicated - they have no preconceptions about you in sales (correct)
- - C) Closer relationships should be reserved for later when you have more experience
- - D) Middle-tier contacts have higher purchasing power on average
+5. **A prospect asks whether a rider covers a condition her mother had, and you're not sure. Which reply turns being new into a strength?**
+ - A) "Here's what I know so far. I'll check the rest with my mentor and come back to you by tomorrow." (correct)
+ - B) "Yes, it should be covered. Most riders include that kind of condition these days, so don't worry."
+ - C) "That's quite a technical one, so let me pass you over to a senior FC who handles these cases."
+ - D) "Let's not worry about the fine print just yet. The main thing right now is getting you covered."
 
- **Why:** Day 5 explains that middle-tier contacts give you the best of both worlds: enough familiarity that you are not a cold stranger (socially valid), but no strong existing opinions about whether you would be "good at sales" (not emotionally complicated). A is not mentioned as a reason - the concern about closest friends is ease, not negativity. C and D are not in the content; purchasing power is irrelevant at the reconnection stage.
+ **Why:** The honest version of claiming to know everything is "here's what I know, here's what I'm checking with my mentor". A keeps her trust and shows you'll do the work. B is a guess she may rely on, and C hands away the time and attention that is your edge as a new FC.
 
-6. **An FC is new and worried they lack credibility. According to Day 5, the correct move is:**
- - A) Wait until CMFAS is passed before speaking to any prospects
- - B) Lean on the agency's brand name until personal credibility is built
- - C) Own the newness and convert it into a reason to work with you - you'll give more attention than a cruising senior (correct)
- - D) Avoid mentioning how long you've been in the role
+6. **You're building your list of 10 people to reconnect with this week. Which person belongs on it?**
+ - A) Your best friend since primary school, who'll say yes to coffee for sure
+ - B) A poly classmate you used to sit with but haven't spoken to in three years (correct)
+ - C) A stranger from a property seminar mailing list you signed up to
+ - D) Your parents' wealthiest friend, since he has the most to plan for
 
- **Why:** Day 5's underdog advantage section says hiding your newness is the wrong move - owning it and converting it (you'll be one of my first clients, you'll get my full attention) is how a new FC competes. Waiting (A) leaves money and relationship-building on the table. Leaning on brand (B) sidesteps the personal credibility question rather than answering it. D is actively dishonest, and dishonesty is the opposite of the moral compass the same day teaches.
+ **Why:** The list is the middle tier, people who know you but don't yet have opinions about whether you'd be good at sales. Your best friend is too easy, and strangers are later work. D picks people by their money, which turns a reconnection list into a sales list.
 
-7. **Which of the following would make a "why" statement most likely to hold up under pressure in Month 4?**
- - A) "I want to build financial freedom for myself through commissions."
- - B) "My manager believes I have the right personality for this."
- - C) "I watched a close family member suffer a financial setback that insurance could have prevented." (correct)
- - D) "I want to prove that I can succeed in a hard career."
+7. **A teammate in Week 3 says, "Honestly, I'd rather not approach anyone I know. I'll build my book from cold calls instead." If he sticks to that plan, what's most likely to happen?**
+ - A) He'll do well, since strangers carry no awkward history with him
+ - B) He'll build a cleaner book, with no friendships ever put at risk
+ - C) He'll struggle on cold calls too, since the same doubt goes with him (correct)
+ - D) He'll return to friends later with more experience, and do better
 
- **Why:** Day 5 says purpose must be load-bearing - it needs to answer a question bigger than "did I hit my number this week?" A personal loss that now drives protective work for others (C) is deeply anchored and will survive rejection streaks. A (self-interest in commissions) fades when commissions are thin. B (external validation from a manager) is borrowed motivation with no roots. D (proving something) is ego-driven and collapses the moment the external audience stops watching.
+ **Why:** Steering away from people he knows usually means he isn't yet convinced the work is valuable. Cold calling is rejection at scale with no relational cushion, so that missing conviction shows up faster there, and most people without it fold by week two. A and B treat avoiding friends as a free choice, when the doubt behind it follows him to every call.
 
-8. **A prospect tells you, "Isn't being a financial advisor just glorified sales?" Based on Day 5, what's the strongest reframe?**
- - A) "Top advisors earn more than most professionals - it's a respected career."
- - B) "It's like being a family doctor for finances - long-term advocacy and education for households who'd otherwise be on their own." (correct)
- - C) "AIA is a trusted brand, so the role carries weight."
- - D) "I won't push products - I'll only recommend what fits."
+8. **Two hospital plans both meet a client's needs. One pays you twice the commission and costs her $40 a month more for extras she said she doesn't want. What do you recommend?**
+ - A) The pricier plan, since she can afford it and the extras won't hurt her
+ - B) The pricier plan, since the extra commission funds better service for her
+ - C) The pricier plan now, then drop the extras at her first annual review
+ - D) The plan without the extras, and tell her plainly why you chose it (correct)
 
- **Why:** Day 5 anchors the career's meaning in the doctor analogy: education the school system never delivered, advocacy at the moments that matter most, and long-term partnership. B captures all three. A defends the *income*, not the *meaning* - and pay defenses tend to reinforce the stigma rather than dissolve it. C borrows credibility from the agency instead of articulating what the role actually is. D promises good behaviour but doesn't reframe what the work is for.
+ **Why:** The test is whether you could explain the recommendation to her children ten years from now without flinching. Charging her for extras she said she doesn't want fails it, however affordable they are. B dresses the commission up as service, and C admits the extras were wrong but bills her for them anyway.
 
-9. **You're drafting your "why" using the Why -> How -> What structure. Which of these belongs in the *Why* layer?**
- - A) "I provide insurance and investment-linked plans."
- - B) "I work through honest education and long-term client relationships."
- - C) "Most Singaporeans are financially under-equipped - I want to close that gap, one household at a time." (correct)
- - D) "I aim to qualify for MDRT within three years."
+9. **After your fact-find, a prospect, 45, agrees she needs more critical illness cover, and the plan fits her budget. Then she says, "Makes sense, I'll think about it," and goes quiet. What do you do?**
+ - A) Leave it with her, since any push at all would disrespect the decision she's made
+ - B) Ask whether she'd like to get the application done now, while it's fresh (correct)
+ - C) Tell her this price is only good until Friday, so she should sign today
+ - D) Send her the brochure tonight and wait until she gets back to you
 
- **Why:** The *Why* layer answers the question *what change in the world am I here to make?* - it is the deepest, slowest-changing layer. C names a real-world condition and the change being made. A is the *What* (the products delivered). B is the *How* (the principles and methods used). D is a personal goal - a useful target, but not a reason to do the work in the first place; if it became the why, it would expire the moment MDRT was hit.
+ **Why:** Sales is helping someone act on a decision that is important and good for them, and this plan passes the second half. A prospect who agrees and never buys is one you've failed, so helping her act is part of the job. A feels respectful but leaves her uncovered, and C pushes past her interest with pressure.
 
 ---
 

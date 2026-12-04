@@ -278,69 +278,69 @@ A 5-tab illustrator that takes an age, a monthly contribution (or a target lump 
 
 ## Quick quiz
 
-1. **The core difference between investing and speculation:**
- - A) Amount invested
- - B) Time horizon and intent - ownership/compounding vs short-term timing (correct)
- - C) Type of asset
- - D) Tax treatment
+1. **Two friends each buy shares in the same SGX bank. One acts on a Telegram tip and plans to sell after a 10% jump. The other buys monthly for the dividends and plans to hold for 20 years. What's the right read?**
+ - A) Both are investing, since a big bank is a solid company to own
+ - B) The first is speculating and the second investing, by intent (correct)
+ - C) Both are speculating, since individual shares are always high risk
+ - D) Wait a year, since whoever makes more was the one investing
 
- **Why:** Investing is defined by long time horizons, fundamental research, and ownership for compounding; speculation is defined by short-term price timing regardless of underlying value. The same asset (e.g., an equity) can be either, depending on why and how long you hold it. Amount (A) and tax treatment (D) are irrelevant to the definition. Type of asset (C) can overlap - you can speculate on bonds and invest in equities.
+ **Why:** Intent and horizon decide it. One is trying to catch a short-term price move, the other is owning a business for income and compounding over decades, even though the shares are the same. A is the common mistake, since a good company makes the tip-buyer feel like an investor.
 
-2. **An investment promising guaranteed high returns with short time horizon:**
- - A) Is rare but exists
- - B) Exists for accredited investors only
- - C) Doesn't exist - trade-offs between safety, return, and liquidity are unavoidable (correct)
- - D) Requires deep market expertise to find
+2. **A prospect, 31, says her investments are a new $90K car, a $12K luxury watch and $10K in an STI ETF, and she wants to "add to the portfolio." What's the honest read?**
+ - A) All three count, since each one can be sold for some money later
+ - B) The car counts too, since she needs it to get to work and earn
+ - C) None of them count, since only property is a real investment
+ - D) Only the ETF counts, since the car and watch don't grow in value (correct)
 
- **Why:** The trade-off triangle between safety, return, and liquidity is a fundamental constraint - you can get two of the three, never all three simultaneously. Any product claiming otherwise is either a scam or misrepresenting one of the three dimensions. It does not become available to accredited investors (B) - the laws of finance apply equally at all wealth levels. Expertise (D) cannot manufacture risk-free high returns; it can only improve probability of good risk-adjusted returns.
+ **Why:** The test is whether the thing produces income or rises in value over time, on average. The ETF does. The car depreciates, and the watch is a consumption good unless she's a serious collector with an exit plan. B is the "investment in mobility" line, and it fails the same test.
 
-3. **The default recommendation for a moderate-risk retail investor is often:**
- - A) Individual stocks
- - B) Direct property
- - C) Diversified ETFs or balanced funds (correct)
- - D) Unit trusts only
+3. **A client, 33, has $60K set aside for the long term and wants to put $20K of it into a coin a friend tipped. What do you suggest?**
+ - A) Keep the long-term pot apart, and cap the fun money at about $3K (correct)
+ - B) Go ahead with the $20K, since it's her money and she knows the risk
+ - C) Steer the $20K into your highest-return fund to give her the upside
+ - D) Refuse to advise her further until she drops the coin idea for good
 
- **Why:** Diversified ETFs or balanced funds give moderate-risk retail investors broad market exposure, low fees, and single-company risk absorption - the right tool for the profile. Individual stocks (A) carry concentrated company risk that mismatches a moderate risk profile. Direct property (B) is illiquid, capital-intensive, and operationally complex - not a default for retail investors. Unit trusts (D) are one valid option but their higher fees and active manager risk make them not universally preferred over passive ETFs.
+ **Why:** The move is to separate her two pots: the long-term pot compounds, and speculation sits in a fun-money pot capped at about 5%, which is $3K here. C feels like a fair compromise, but it's still chasing returns, and it skips the conversation about what speculation is.
 
-4. **A client says "I made 40% in crypto last year - I want to put my whole retirement fund into it." As their advisor, you should:**
- - A) Comply - the client's risk tolerance overrides all other considerations
- - B) Recommend the highest-returning fund in your product range as a compromise
- - C) Explain the distinction between speculation and investing, separate the "fun money" pot, and cap speculative exposure at a small percentage (correct)
- - D) Decline to advise further until the client has passed a financial literacy test
+4. **A client, 30, needs her $40K for a flat downpayment in 12 months and can't afford to lose any of it. She's annoyed that fixed deposits pay so little. What fits her best?**
+ - A) A diversified ETF, since it's easy to sell and should beat a deposit
+ - B) A fixed deposit, since with safety and access fixed, return gives way (correct)
+ - C) Some blue-chip stocks, since their dividends would lift her return
+ - D) A long government bond, since government debt is about as safe as it gets
 
- **Why:** Your role is to educate and advise, not simply comply - especially when a client is confusing speculation with investing. Compliance (A) abdicates the advisory duty; the client is not qualified to override a retirement-critical decision without understanding the risk. Recommending a high-return product (B) is just a different form of speculation-chasing that still skips the education step. Declining to advise (D) is unhelpful and not required by any regulatory standard.
+ **Why:** She needs safety, since she can't lose any, and liquidity, since the money goes out in a year. With those two fixed, return is the one that gives, which is why a fixed deposit pays little. A is the tempting one: an ETF is liquid, but its safety is only medium, and a drop in the wrong year comes out of her downpayment.
 
-5. **Which combination of attributes is impossible to find in a single investment product?**
- - A) High safety and low liquidity
- - B) High return and low safety
- - C) Guaranteed high returns, very short time horizon, and full liquidity (correct)
- - D) Low return and high safety
+5. **A retiree, 63, buys a 25-year government bond paying a fixed 3%, and plans to hold it to maturity and live on the coupons. Which risk matters most for his plan?**
+ - A) Default risk, since any issuer can fail to pay what it owes
+ - B) Interest rate risk, since the bond's price moves as rates change
+ - C) Inflation risk, since a fixed coupon buys a bit less each year (correct)
+ - D) Fund manager risk, since someone has to choose which bonds to hold
 
- **Why:** C combines all three desirable properties at once - guaranteed high return (safety + return), short horizon (liquidity in time), and full liquidity. The trade-off framework says you can only have two of the three. High safety and low liquidity (A) is achievable - government bonds are an example. High return and low safety (B) describes equities or private equity. Low return and high safety (D) describes cash and fixed deposits.
+ **Why:** He'll hold to maturity, get his principal back and live on the coupons, so price swings from rate changes don't touch his income. Over 25 years, though, inflation keeps eating what a fixed 3% coupon buys. B is a real risk for someone who might sell early, and he doesn't plan to.
 
-6. **A conservative client is placed into an aggressive 100%-equity portfolio because the projected returns look better. What is the most likely negative outcome?**
- - A) The client earns too much and triggers additional tax
- - B) The client panics on the first market drop, sells at the bottom, and permanently distrusts the advisor and the industry (correct)
- - C) MAS issues a compliance warning against the advisor
- - D) The portfolio underperforms a balanced fund over 20 years
+6. **A prospect, 29, says: "I'll put everything in VOO for ten years. Best index there is, easy money." What's the most useful reply?**
+ - A) Agree, since it's been the best-performing major index for years
+ - B) Tell her the S&P 500 is a poor index and she should stay away
+ - C) Tell her an Irish-domiciled version removes all the extra costs
+ - D) Say it's a fine index, but for a Singaporean it has hidden costs (correct)
 
- **Why:** The day explicitly names this as the failure pattern: a mismatch between risk profile and portfolio leads to panic selling at the worst moment, locking in losses and destroying the relationship. Earning too much and triggering tax (A) is not a realistic risk for equity portfolios in Singapore's tax environment. A MAS compliance issue (C) is possible but the more immediate and human consequence is the client outcome described in B. Underperformance (D) is possible but secondary - the bigger harm is behavioural, not statistical.
+ **Why:** VOO is US-domiciled, so she faces 30% withholding on dividends, USD/SGD currency risk, US estate tax above $60K, and everything riding on one market. None of that makes the index bad, but the holding is more complicated than she thinks. C is tempting, but Irish domicile cuts the dividend tax to 15%, and the currency and concentration risks stay.
 
-7. **The key difference between a Wealth Focus ILP and a Protection Focus ILP is:**
- - A) Only Wealth Focus ILPs allow CPF OA/SA as the funding source
- - B) Wealth Focus ILPs direct most of the premium into funds with minimal insurance; Protection Focus ILPs prioritise coverage, with insurance costs reducing fund growth (correct)
- - C) Protection Focus ILPs carry no market risk because returns are guaranteed
- - D) Wealth Focus ILPs cannot be surrendered before maturity
+7. **A client's risk questionnaire comes back Conservative, but she says, "Put me in the growth fund, I want better returns." What do you do?**
+ - A) Talk through why she's comfortable going higher, and document it (correct)
+ - B) Do as she asks, since it's her money and her decision in the end
+ - C) Refuse outright, since you can never go above the assessed profile
+ - D) Put her in growth, but leave the profile out so it doesn't worry her
 
- **Why:** The structural difference is in how the premium is split between insurance charges and fund investment - Wealth Focus minimises the insurance component so more money compounds, while Protection Focus makes insurance coverage the primary objective. Both types of ILP can potentially use CPF OA funding through CPFIS (A is false). Protection Focus ILPs still invest in funds and carry full market risk (C is false). Both ILP types can generally be surrendered, subject to surrender charges (D is false).
+ **Why:** The rule is never to go above the assessed profile without a documented conversation about why she's comfortable with more risk. That matters because a mismatch is how clients panic on the first drop, sell at the bottom and stop trusting you. C sounds safe, but the lesson allows going higher once that conversation has happened and is on record.
 
-8. **In the Long-Term Investment Illustrator, the Financial Goal tab is best for answering which question?**
- - A) "What inflation-adjusted figure do I need for my child's overseas university in 14 years?"
- - B) "If I save $500/month from 30 to 65 at 6%, what do I end up with?"
- - C) "I want $1M at 65 and I'm 35 today - what monthly contribution does that take?" (correct)
- - D) "How much does the competitor's plan cost me in fees over 30 years?"
+8. **A prospect, 32, wants to see her $600 a month grow to 65 and asks you to use 12% "since that's what the S&P did last decade." What do you do in the illustrator?**
+ - A) Use 12%, since it's her money and her own assumption to make
+ - B) Use 12%, and tell her not to count on getting the final figure
+ - C) Run a defensible 5-6% beside her 12%, so she sees the gap (correct)
+ - D) Email her a screenshot at 6% after the meeting to think over
 
- **Why:** The Financial Goal tab back-solves the required monthly contribution given a target amount, age, retirement age, and return rate - exactly the question in C. (A) is the Education Planning tab. (B) is the Premium tab (target unknown, contribution known). (D) is the Competitor Illustrator tab.
+ **Why:** The chart is only as honest as its assumptions, so anchor the return at a number you can defend and run it beside hers. The gap becomes the conversation. B still puts the 12% chart in front of her, and that's the figure she'll remember.
 
 ---
 

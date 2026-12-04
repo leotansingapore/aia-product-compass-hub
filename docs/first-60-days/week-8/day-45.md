@@ -234,61 +234,61 @@ The best storyteller FCs sound like friends telling you about someone you both k
 
 ## Quick quiz
 
-1. **The 6P storytelling method is:**
- - A) Prospect, Problem, Pain, Promise, Proof, Purpose (correct)
- - B) Person, Place, Problem, Plan, Proposal, Payoff
- - C) Prospect, Product, Pitch, Price, Proof, Purchase
- - D) Problem, Pain, Product, Plan, Price, Promise
+1. **Your teammate tells a story to a prospect, 31, who runs a home bakery. Which line breaks the 6P method?**
+ - A) "A client of mine, 33, runs a catering business out of her HDB flat."
+ - B) "She broke her wrist last year and couldn't cook for two months. Orders went elsewhere."
+ - C) "So I'd put you on a $120-a-month disability income plan with three riders added." (correct)
+ - D) "If you couldn't use your hands for two months, what would happen to your orders?"
 
- **Why:** The 6P framework is Prospect, Problem, Pain, Promise, Proof, Purpose - in that exact order because each step sets up the next. Prospect grounds the listener in a relatable person; Problem names the gap; Pain gives it emotional weight; Promise shows a solution exists; Proof validates it with a testimonial; Purpose delivers the universal lesson. Options B, C, and D all substitute product or pitch elements that shift the story from a client's journey into a sales presentation.
+ **Why:** The Promise step shows that a fix exists without turning into a pitch, and a premium with riders is a product spec, which a story shouldn't carry. Once the story becomes a sales line, she stops seeing herself in it. A is a relatable Prospect, B is the Pain, and D is the closing question that hands the story to her.
 
-2. **When should you NOT use storytelling?**
- - A) When introducing an emotional concept
- - B) When the client is a C-profile (analytical, wants data) (correct)
- - C) When closing
- - D) When handling objections
+2. **A prospect, an engineer, asks you to show line by line how a whole life premium compares with buying term and investing the rest. You have a strong client story that fits. What do you do?**
+ - A) Open with the story, so the numbers land with more emotional weight
+ - B) Run the numbers with him on the calculator and leave the story out (correct)
+ - C) Do the numbers, then close with the story so he has something to remember
+ - D) Swap the comparison for the story, since decisions are mostly emotional
 
- **Why:** C-profile clients are skeptical of anything that sounds like a pitch and prefer data, illustrations, and comparisons - a story will feel manipulative to them rather than educational. Storytelling is well suited for emotional concepts (A), closing moments when a client is on the fence (C), and objections that repeat despite facts (D), where a narrative is harder to argue against than a statistic. Matching the tool to the audience is the discipline.
+ **Why:** He's asked for a calculation and told you he wants data, and stories are for emotional points, so TVM work and a data-minded prospect get clear numbers. To him a story can read as a pitch in disguise. C tempts because it seems to give him both, but it still drops a story into a moment he asked to keep technical.
 
-3. **Stories are more memorable than facts because:**
- - A) They're longer
- - B) They activate sensory, motor, and emotional brain regions, not just language (correct)
- - C) They're funnier
- - D) They come from personal experience
+3. **You tell a prospect a 6P story about a client who let her personal accident cover lapse. She says, "Wah, poor thing," then asks about your weekend. What did you most likely leave out?**
+ - A) A closing question that turns the story onto her own cover (correct)
+ - B) More detail in the Pain step, so the loss felt heavier to her
+ - C) The premium figure, so she could see the fix was affordable
+ - D) A second, happier story so the first didn't feel so heavy
 
- **Why:** When a listener hears a story, their brain fires in language, sensory, motor, and emotional regions simultaneously - creating a richer memory trace than facts alone, which only activate language processing. This is why clients remember the Marcus story long after they have forgotten the product name. Length (A) is a weak explanation and long stories are often less memorable; humour (C) and personal origin (D) may help in specific cases but are not the neurological reason for higher recall.
+ **Why:** Without a closing question she stays a spectator, sorry for the client and no closer to her own gap. A question about what would happen if it were her makes her map the story onto her own life. B tempts because Pain carries the emotion, but she already felt it. Nothing asked her to apply it.
 
-4. **An FC is meeting a prospect who has already dismissed CI insurance twice before. The best move is:**
- - A) Present the product features again with updated numbers
- - B) Use storytelling - a client story is harder to argue with than a repeated fact (correct)
- - C) Skip CI and focus on a product the prospect hasn't rejected
- - D) Ask the prospect to explain their objection in detail
+4. **You're two weeks in with no clients of your own. You want a story for a prospect who keeps putting off CI cover. What's the right source?**
+ - A) Build one from realistic figures, since the lesson behind it is true anyway
+ - B) Wait until you have clients of your own, so every story you tell is yours
+ - C) Call it "a friend's client" so the details don't need to be exact
+ - D) Ask your mentor for a real client story you can tell, and credit them (correct)
 
- **Why:** Prospects argue with facts and numbers, but they find it much harder to dismiss a story about someone just like them facing real consequences. Repeating product features (A) has already failed twice and will likely fail a third time. Skipping CI (C) avoids the coverage gap rather than addressing it. Asking the prospect to explain their objection (D) can surface useful insight but does not overcome the emotional barrier the way a well-chosen story does.
+ **Why:** Your mentor's clients are a fair source, so you don't need your own book to tell a true story. A is fabrication even with real-looking numbers, and clients can sense fiction; once that trust breaks, the career model goes with it. B gives up a tool you could use honestly today, and C is fabrication with cover.
 
-5. **In the 6P framework, the "Pain" element is:**
- - A) The product limitation the client should know about
- - B) The emotional consequence of the problem, not just the technical fact (correct)
- - C) The premium cost the client will pay
- - D) The risk rating of the product
+5. **Your teammate's meetings are tight: clear coverage tables, accurate numbers, no stories. Most prospects end with "Let me think about it." What's the most likely cause?**
+ - A) His numbers aren't strong enough yet, so he needs more comparisons
+ - B) Only the analytical side is engaged, and that side defers the decision (correct)
+ - C) Nothing, since "let me think about it" is a normal step before a yes
+ - D) His tables are too long, and one page would get him a decision
 
- **Why:** Pain is where the story moves from a dry case study into something emotionally felt - it is the human cost: savings drained, plans disrupted, a family caught off-guard. Without Pain, the story stays analytical and the emotional brain does not engage. Product limitations (A), premium costs (C), and risk ratings (D) are compliance and product-stage information that belong in a fact-find or proposal, not in the emotional arc of a 6P story.
+ **Why:** Facts reach the analytical brain, whose answer is "let me think about this and get back to you." Decisions are mostly emotional, so a story where a gap matters is what moves a prospect to a real yes or no. A adds more of what's already stalling. C mistakes a stall for progress, when even a clear no would move things on.
 
-6. **Which of the following violates the emotional discipline rules for storytelling?**
- - A) Adapting the same story skeleton to match the client in front of you
- - B) Using a real anonymised client case
- - C) Fabricating details to make the story more dramatic (correct)
- - D) Keeping the story to under 90 seconds
+6. **Your teammate's story library is all clients who got sick and were caught short. Next he meets a prospect, 27, who just collected her BTO keys and says she'll start saving once the reno is paid off. What should he do?**
+ - A) Tell his strongest crisis story, since fear gets people moving fastest
+ - B) Skip stories and show her a savings projection, since numbers are clearer
+ - C) Tell a story about a client who started small early and saw it pay off (correct)
+ - D) Tell a crisis story with a softer Pain step, so it feels less frightening
 
- **Why:** Fabrication is explicitly forbidden - clients can sense fiction, and a story that is later contradicted or exposed destroys the trust the entire career model depends on. Adapting the skeleton to the client (A) is encouraged; using real anonymised cases (B) is the recommended source; and keeping stories under 90 seconds (D) is good compression discipline. Only fabrication crosses the ethical line.
+ **Why:** She's putting off starting, and a positive arc about starting small answers that without scaring her. Stories built to scare wear down trust over time, which is why a library needs more than one register. B drops the story where it helps most, on an idea she's waving away, and D is still selling fear.
 
-7. **After a well-told 6P story, the ideal client response is:**
- - A) "Can you email me the policy document?"
- - B) "I'll think about it."
- - C) "So what would that look like for me?" - transitioning into their own planning (correct)
- - D) "That's a sad story - I hope they're okay."
+7. **Your teammate tells every prospect the same story, word for word, about a business owner, 52. His next meeting is with a junior architect, 28. What should he change first?**
+ - A) Keep the skeleton but pick or adapt a client whose life looks like hers (correct)
+ - B) Nothing, since a story told the same way each time is a well-practised one
+ - C) Add more figures to the Proof, since she'll trust numbers over feelings
+ - D) Make the Pain step more vivid, so the age gap matters less to her
 
- **Why:** A well-structured 6P story is designed to prime the client to ask how the situation applies to their own life - that question is the natural transition from the story into your fact-find or recommendation. Asking for a policy document (A) skips fact-finding. "I'll think about it" (B) means the story stayed abstract and did not personalise enough. Sympathising with the story character (D) shows the client was listening but remained a spectator rather than inserting themselves into the scenario.
+ **Why:** The Prospect step works only if the listener sees herself in the person, and a 52-year-old business owner gives a 28-year-old little to recognise. A story told the same way to everyone also starts to feel formulaic. B confuses rehearsal with fit, and D turns up the emotion without fixing who the story is about.
 
 ---
 

@@ -154,61 +154,61 @@ None of these moments feel heroic on the day. Stack enough of them across a care
 
 ## Quick quiz
 
-1. **Day 9 introduces the term *pseudo-asset*. Which of these is NOT a pseudo-asset?**
- - A) The family car
- - B) A primary home with an outstanding mortgage
- - C) Cash savings in a high-interest savings account (correct)
- - D) A $50,000 luxury watch held for personal use
+1. **Prospect one: a couple earning $16,000 a month combined, with $4,000 in the bank, a car loan, and a credit card balance rolled over most months. Prospect two: a single earner on $5,200 a month with six months of expenses saved and $900 a month going into an ETF plan. Which reading fits the lesson?**
+ - A) The couple are better off, since their household income is three times higher
+ - B) Both are middle class, since neither has passive income covering expenses yet
+ - C) The couple's pattern is the weaker one, since borrowing closes their monthly gap (correct)
+ - D) You can't read either household until you know both net worths to the dollar
 
- **Why:** Cash savings put money into your pocket each month (interest), so they pass the cash-flow test - they're real assets, even if the yield is low. Pseudo-assets are items that *look* like wealth but produce monthly outflows: a car (fuel, insurance, parking, depreciation), a primary home with a mortgage (mortgage payment, property tax, maintenance), and a luxury watch (no income, depreciates 70-80% of stated value on resale).
+ **Why:** The classes are read from what happens between pay cheques, not from salary. The couple close their gap with borrowing, which is the pattern of the poor, while the single earner is building real assets on a third of the income. A is the income-bracket thinking the lesson sets aside, and B misses that one household is moving toward wealth and the other isn't.
 
-2. **What's the primary trap for the middle class?**
- - A) Too low an income
- - B) Acquiring liabilities they believe are assets (correct)
- - C) Paying too much tax
- - D) Living in expensive cities
+2. **A client drives private-hire on weekends in the car she bought last year. After fuel, the loan and upkeep, the car costs her about $150 a month more than it earns. How does the lesson's test classify it?**
+ - A) An asset, since a car that earns private-hire income counts as an asset
+ - B) A liability, since it still takes more out of her pocket than it brings in (correct)
+ - C) An asset at its full purchase price, since it's the biggest thing she owns
+ - D) Neither, since a car used for both work and family can't really be classed
 
- **Why:** Day 9's core point is exactly this: the middle-class trap is acquiring things that *look* like assets (car, condo, watch) but take money out of the pocket every month. The trap is not income level (A): the middle class often earns comfortably. It's the misclassification. Tax (C) and city costs (D) are real pressures but not the structural behavioural trap.
+ **Why:** The test only asks which way the money flows. A car that earns private-hire income can be an asset, but this one still takes $150 a month out of her pocket, so it's a liability. A matches the car to a line in the table without running the numbers.
 
-3. **The defining feature of being wealthy, by this framework:**
- - A) Earning above $500K/year
- - B) Owning property
- - C) Having financial security that's independent of your job (correct)
- - D) Being in the top 1% of net worth
+3. **A prospect, 38, puts his net worth at about $1.46M. His list: condo $1.3M (mortgage of $1M left), car $90,000 (loan of $60,000 left), watches bought for $40,000, CPF and savings $35,000. Most of the gap between his figure and his honest net worth comes from which item?**
+ - A) The condo, listed at full value though $1M of it is still owed to the bank (correct)
+ - B) The car, listed at full value though most of it is still owed on the loan
+ - C) The watches, listed at what he paid though their resale value is far lower
+ - D) The CPF and savings, since money earning low interest barely counts at all
 
- **Why:** The framework defines wealth by cash-flow behaviour, not salary or net worth. The wealthy person's passive income covers expenses - meaning they could quit tomorrow without financial consequence. High income (A) doesn't equal wealth if it all gets spent. Property (B) is only an asset if it produces more income than it costs. Top 1% net worth (D) is an outcome, not the behavioural definition.
+ **Why:** On an honest balance sheet a mortgaged home counts as equity only, so the condo is worth about $300,000 to him. That one line overstates his figure by $1M. The car and the watches are inflated too, by $60,000 and roughly $30,000, which is far less. D gets it backwards, since CPF and savings are real assets.
 
-4. **Two FCs both earn $180K/year. FC A drives a Tesla on a loan, has a $1.1M condo with a $900K mortgage, and a watch collection. FC B has a paid-off HDB, a used car, and most savings in CPF plus diversified investments. Same income, same time in the industry - who has the higher real net worth, and roughly by how much?**
- - A) FC A - the condo and watches signal greater wealth accumulation
- - B) FC B - by roughly 4x (correct)
- - C) Roughly equal - different lifestyles, same wealth
- - D) FC A - the Tesla and ILP indicate higher cash flow
+4. **A client, 31, has $8,000 on credit cards at high interest, is about to trade up his car, and wants to start a $500-a-month investment plan to "get ahead". What do you raise first?**
+ - A) Start the investment plan now, since the earlier he starts the more it compounds
+ - B) Clear the credit card first, then go ahead with the car once the card is paid
+ - C) Put the $500 into insurance first, since protection comes before everything else
+ - D) Pause the car upgrade first, so no new outflow is added while he fixes the rest (correct)
 
- **Why:** The Person A vs Person B example shows exactly this pattern. A nets out at $300-350K (condo equity ~$200K, near-zero net on the car, depreciated watches at ~$15-20K resale, modest CPF + ILP). B nets out at ~$1.3M (paid-off HDB $800K + CPF $200K + investments $250K + retirement plan $80K). Same income; **roughly 4x the real net worth**. A and D mistake visible status signals for accumulated wealth - the exact "looking rich" trap. C ignores the math entirely.
+ **Why:** The upgrade path starts with stopping new pseudo-assets, because every later step is fighting fresh outflows until that stops. Clearing the card is step two, and B puts it first and then adds the car straight back. A jumps to step three with $8,000 of high-interest debt still running.
 
-5. **Applied to a Year-3 FC's own balance sheet, which of the following counts as a real asset under Day 9's cash-flow test?**
- - A) The leased car the FC uses to visit clients
- - B) The recurring renewal commissions on policies the FC has placed in prior years (correct)
- - C) The phone and laptop the FC uses for prospecting
- - D) The condo the FC bought with a 75% mortgage two years ago
+5. **A teammate's client, 35, earns $9,000 a month, has no debt and $60,000 in a savings account, and upgrades her phone, bags and holiday budget every time she gets a raise. What does she need from you first?**
+ - A) A plan to move the whole $60,000 into investments this month
+ - B) Advice on courses that raise her income, since that builds wealth
+ - C) The asset-versus-liability line, then a slice of each raise into real assets (correct)
+ - D) A will and estate plan, since she has no debt and is ready to pass wealth on
 
- **Why:** Today's classification table explicitly lists *recurring renewal commissions (for FCs)* as an asset - they pay you whether you show up this month or not, money flowing in from work already done. A is a vehicle the FC pays for monthly (lease, fuel, insurance, parking) - pure liability. C are tools that depreciate; useful business expenses, not assets. D is the textbook *looks like an asset, behaves like a liability* trap. The biggest application of today's lesson to an FC's own life is recognising that the renewal layer they're building IS the real asset of the career.
+ **Why:** She has the middle-class pattern: a comfortable income, savings in the bank losing to inflation, and a lifestyle that rises with every raise. What she needs first is the line between assets and liabilities, then the habit of moving a slice of each raise into real assets. B is what the poor need, and D belongs to someone whose passive income already covers their life.
 
-6. **A fact-finding meeting reveals a client has gaps at all four corners - pseudo-assets, no emergency fund, no investment plan, and high credit-card balance. What's the right first move from Day 9's five-action upgrade path?**
- - A) Close the biggest liability first - usually high-interest credit-card debt
- - B) Shift monthly savings into a regular investment plan
- - C) Stop adding more pseudo-assets - pause the next car/watch/credit-card holiday (correct)
- - D) Recommend insurance to protect their existing assets
+6. **A prospect, 33, shows you the watch he just bought. You've worked out that his emergency fund covers about six weeks of expenses. What fits the lesson's approach?**
+ - A) Tell him plainly the watch was a poor choice, so the point really lands with him
+ - B) Say nothing about it, since his spending is his business and you could lose him
+ - C) Suggest he sell the watch this week and move the money into his emergency fund
+ - D) Gently share the looking-rich versus being-rich idea, then show his real numbers (correct)
 
- **Why:** The upgrade path is sequenced deliberately. Step 1 is *stop the bleeding* - until new pseudo-assets stop being added, every other action is fighting against fresh inflows of debt and depreciating items. Closing the biggest liability (A) is step 2 and matters, but adding new debt while paying down old debt is a treadmill. Investment plan (B) is step 3; protection (D) is step 4. None of them work durably if step 1 is skipped.
+ **Why:** The pattern comes from marketing, social pressure and missing education, so the lesson asks you to walk a client through it without shaming them. D gives him the frame and lets his own balance sheet make the case. A shames him, and B leaves him with six weeks of cover and no one who drew the line for him.
 
-7. **According to Day 9's five-action framework, what's the *behavioural* shift that protects all the other four actions?**
- - A) Track expenses to the dollar in a budget app
- - B) Earn more so the gap closes faster
- - C) Stop measuring progress by lifestyle visible to others - measure by net worth in your own ledger (correct)
- - D) Have quarterly accountability meetings with the FC
+7. **A client, 27, earns $3,200 a month and falls behind on bills most months. She asks about the $600-a-month savings plan a colleague bought. What fits the lesson?**
+ - A) Be honest that it doesn't fit yet, and look at closing her monthly gap first (correct)
+ - B) Sign her up at a smaller amount, so at least she starts saving something
+ - C) Sell her the $600 plan, since forced saving is the surest way to change habits
+ - D) Tell her to come back once she earns more, since there's little to do for now
 
- **Why:** This is the fifth - and most behaviourally protective - action. Without it, every cash-flow change gets quietly undone by the next visible-status purchase. *Looking rich* is the gravitational pull that produced the gap in the first place; the antidote isn't a budgeting tool, an income increase, or external accountability - it's a deliberate change in **what counts as winning**. A and D are useful operational habits but don't address the social-signalling driver. B is the most common trap: earning more without changing the measurement frame produces a more expensive lifestyle, not more wealth.
+ **Why:** She closes each month by falling behind, which is the pattern of the poor, and a new monthly payment would widen that gap. Being honest about what a client doesn't need is part of the job. B feels like a kind middle ground, but it still adds an outflow before the gap is closed, and D walks away from someone you're meant to walk alongside.
 
 ---
 

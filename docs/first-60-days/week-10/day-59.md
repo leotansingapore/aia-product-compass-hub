@@ -285,61 +285,61 @@ A new client who feels cared-for in the first 90 days becomes a 20-year client. 
 
 ## Quick quiz
 
-1. **The most important part of a proposal is:**
-   - A) Detailed product specs
-   - B) Restating the client's goals in their own language (correct)
-   - C) Compliance disclaimers
-   - D) Advisor biography
+1. **Your teammate shares her draft proposal for a couple, both 33, with a toddler. Which part goes against the idea that a proposal is a translation?**
+ - A) The goals page quotes them: "We never want to be a burden on our kids."
+ - B) The current-situation page names their CI gap plainly, with the dollar amount
+ - C) The plan page lists each product's features, with no line tying it to their goals (correct)
+ - D) The next-steps page offers the full plan or a phased start, and lets them pick
 
- **Why:** Page 1 of the proposal restates the client's own goals in their own words - this is the signal that you listened, not that you prepared a generic product deck. When a client sees themselves on the opening page, the rest of the document lands in a completely different way. Product specs (A) belong in the appendix illustrations, not the opening. Compliance disclaimers (C) are mandatory but are not what drives trust or the close. The advisor biography (D) adds nothing to a client who is already meeting with you.
+ **Why:** A proposal turns what the clients told you into a plan, so each part of the plan should say which of their goals or gaps it closes. A features list with no link back reads like the generic product deck the lesson warns against. B can feel blunt, but the lesson wants gaps named clearly, with no sugar-coating.
 
-2. **The Silent Close works because:**
-   - A) It makes clients uncomfortable
-   - B) The first to speak is usually the most eager - let the client speak first (correct)
-   - C) It saves the advisor from talking
-   - D) It's culturally polite
+2. **You ask for the close. A prospect, 36, says, "It's a lot of money." Earlier she agreed the plan fits, said she trusts you and talked about her dad's stroke. Twice she's asked, "What if I lose my job and can't keep paying?" What do you do?**
+ - A) Bring up her dad's stroke again, so the cost of doing nothing feels real and near
+ - B) Re-run the illustrations, so she's certain the plan fits her goals
+ - C) Lower the stakes of starting, with the free-look period and a smaller start (correct)
+ - D) Answer the cost head-on by breaking the premium down into a daily amount
 
- **Why:** "He who breaks silence first is the most eager to make a deal" - if the FC speaks first, they are signalling they need the yes more than the client needs the plan, which invites objections, discounts, and delay. Letting the client speak first reveals their actual position: a yes, a specific concern, or a real objection you can address. Making the client uncomfortable (A) is a side effect the technique sometimes has, but it is not the mechanism. Saving the FC from talking (C) and cultural politeness (D) are irrelevant to why the technique works.
+ **Why:** Her questions show the downside of acting feels big, so the action threshold is the number that's off, and free-look framing plus a small start rebuild exactly that. A works on pain she already feels, and B works on a product she's already sure of. D rebuts the stated objection directly, which the lesson says not to do.
 
-3. **When a client says "let me think about it" - the best response is:**
-   - A) "OK, I'll call you next week"
-   - B) "Take your time, here's more info"
-   - C) "Of course. What specifically would you like to think about?" (correct)
-   - D) "Why? Is something unclear?"
+3. **You've walked a prospect, 45, through his proposal. He's given short answers, asked no questions and sat with his arms crossed throughout. You want to close. What do you do?**
+ - A) Ask whether he'd like the 1st or 15th as his debit date, to move him along
+ - B) Ask what's on his mind about the plan before you try to close (correct)
+ - C) Go through the illustrations again in more detail, in case he missed the logic
+ - D) Sum up the plan as one decision and ask, "Shall we proceed?"
 
- **Why:** "Let me think about it" is almost always a mask over a specific, addressable concern - price, spousal approval, timing, or uncertainty about one feature. Asking what specifically surfaces the real objection so you can handle it now rather than losing momentum. Conceding the delay (A) and adding more information (B) both let the real objection remain buried, which typically means the client never comes back. Option D is technically fine but sounds defensive; option C is warmer and opens the same door.
+ **Why:** An assumption close only works when his words and body language are clearly positive, and his aren't, so using one here feels manipulative. Asking first surfaces what's really holding him back, so you know what to work on. C answers with more logic, when hesitation at this stage is usually emotional.
 
-4. **A client has reviewed the full proposal, nodded along, but has not verbally committed. You say: "Your preferred monthly debit date - 1st or 15th?" Which closing technique are you using?**
-   - A) Columbo Close - reopening the conversation before they leave
-   - B) Summary Close - packaging multiple decisions into one yes
-   - C) Assumption Close - assuming forward motion when all signals are positive (correct)
-   - D) Silent Close - waiting for the client to speak first
+4. **You ask, "Shall we proceed?" and the client goes quiet. You stay silent. After about 20 seconds he says, "The CI part makes sense. I'm less sure about the savings plan." What do you do next?**
+ - A) Deal with the savings plan, perhaps by starting with the CI cover now (correct)
+ - B) Offer a cheaper version of the whole plan before he talks himself out of it
+ - C) Go back through the whole proposal from page one so he sees it all again
+ - D) Tell him the savings plan is the best part and he'd regret skipping it
 
- **Why:** The Assumption Close skips the yes/no question entirely by treating the decision as already made and asking a downstream detail - if the client answers "15th," they have implicitly committed. All signals here are positive (proposal reviewed, nodding along) so the technique is appropriate. Columbo (A) is used at the end of a meeting to pre-commit the client to a future yes, before a proposal exists. The Summary Close (B) packages multiple benefits into one verbal yes. The Silent Close (D) is about withholding speech after asking for the close, which is different from assuming forward motion.
+ **Why:** Letting him speak first is how you hear what he actually thinks, and he's told you which part is holding him back. Handle that, and a phased start is one of the two options the lesson says to offer anyway. B answers a fear he never voiced and gives him more to weigh. D argues with his objection when he's halfway to a yes.
 
-5. **You present a plan and ask "Shall we proceed?" The client is silent for 10 seconds. A new FC's instinct is to fill the silence with more options. Why is this a mistake?**
-   - A) It is rude to speak while the client is processing
-   - B) Adding choices during silence rewards hesitation, increases decision fatigue, and signals you are eager to concede (correct)
-   - C) It violates MAS guidelines on unsolicited advice
-   - D) Clients interpret additional options as a sign the original plan was flawed
+5. **A prospect, 41, agreed last week that the plan fits. Now, at signing, she says, "I just don't know if I'm rushing this." What do you do?**
+ - A) Show her a comparison of three insurers' premiums, so she sees it's good value
+ - B) Ask for her NRIC to start the forms, so the moment doesn't slip away
+ - C) Walk her through the guaranteed and non-guaranteed figures once more
+ - D) Tell her the plan can change if life does, and offer a week with a check-in (correct)
 
- **Why:** Breaking the silence with more options creates three compounding problems: it teaches the client that hesitation produces concessions, it adds new decisions on top of the one they are already processing, and it broadcasts that the FC is more eager to close than the client is to decide - all of which make a yes less likely. A is true as an observation but misses the strategic reason. C is not a MAS rule. D may happen sometimes but is a symptom, not the mechanism - the core problem is decision fatigue and the eagerness signal.
+ **Why:** By now the logic is in place, so her doubt is emotional and more figures won't settle it. Reassurance, a slower pace and a booked check-in respect that while keeping the decision moving. A and C both answer a feeling with numbers. B assumes a yes she's just told you she isn't sure of.
 
-6. **Your proposal runs to 14 pages with full illustrations included in the main document. What hygiene rule does this violate?**
-   - A) Proposals must be submitted in Word format, not PDF
-   - B) Proposals over 4-6 pages cause clients to skim, forget key points, and generate more objections - illustrations should be an appendix (correct)
-   - C) 14 pages is acceptable; the issue is the font size must be at least 12pt
-   - D) Client names must appear on every page of a proposal above this length
+6. **A client, 34, has just said yes to her plan. Here's what you plan to do next. Which step should change?**
+ - A) Start the paperwork right there, while you're both still at the table
+ - B) Ask who else might want a plan the moment she says yes, before the forms (correct)
+ - C) Book her first annual review together before you leave the meeting today
+ - D) Send her a personal thank-you message, not a template, within a day
 
- **Why:** The proposal hygiene rules cap the main document at 4-6 pages so the client reads it fully and the key messages land clearly. Illustrations should be moved to an appendix - they are reference documents, not the persuasive narrative. A longer document causes clients to skim, lose the thread, and surface objections about details they would not have focused on in a tighter document. PDF format (A) is actually required, not prohibited. Font and page-count rules (C) and per-page name placement (D) are not real constraints stated in the training material.
+ **Why:** The lesson places the referral ask once, at the end of the paperwork meeting or in the thank-you message, and keeps it out of the close itself. B asks before her yes is even on paper. A can feel pushy, but momentum is fragile, so the paperwork happens straight away.
 
-7. **A client signs and you have the paperwork ready. She says: "Actually, can I bring this home and sign tonight?" What is the risk, and what is the correct response?**
-   - A) No risk - clients always follow through when they have committed verbally
-   - B) Post-meeting momentum is fragile; handle paperwork immediately where possible, or ask what would make her comfortable completing it now (correct)
-   - C) Agree and schedule a courier - never pressure a client after the close
-   - D) Remind her about the 14-day free-look period and reschedule for next week
+7. **After two meetings, a prospect, 50, has talked it over with his wife. He says calmly, "It's a no for us. Thanks for your time." You're one case short of this month's target. What do you do?**
+ - A) Ask what would change his mind, and try one more angle while he's here
+ - B) Offer to cut the plan to the smallest premium so he can at least start
+ - C) Thank him and move him off your list, so your time goes to warmer leads
+ - D) Thank him, offer a light check-in each quarter, and leave the door open (correct)
 
- **Why:** Momentum is fragile the moment a client leaves the room - a conversation with a spouse, a Google search, or a night of second-guessing can all reverse a verbal yes. The post-close discipline rule is to handle paperwork immediately. The right response is not pressure but a gentle inquiry: "What would make you comfortable completing it now?" which surfaces any remaining concern without being pushy. Verbal commitments do not always convert (A) - that belief costs FCs closed cases. Scheduling a courier (C) defers unnecessarily and adds a day of cooling-off for no benefit. Rescheduling entirely (D) with a free-look reminder is counterproductive when the client is ready today.
+ **Why:** This is a real no, and the relationship matters more than one month's commission. A light, useful touch keeps you in his life, and some of today's no's become a yes within 6 to 18 months. A and B argue further to hit your target. C feels efficient, but dropping him throws away that later yes.
 
 ---
 

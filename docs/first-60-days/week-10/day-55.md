@@ -233,61 +233,61 @@ Every mature client has **multiple policies across categories:**
 
 ## Quick quiz
 
-1. **The 7 product categories are:**
-   - A) Life, health, investment, retirement
-   - B) Investment-Linked, Whole Life, Endowment, Term, Universal Life, Disability, Accident & Health (correct)
-   - C) Mass-market, HNW, investment, protection
-   - D) Savings, coverage, investment, claims
+1. **A teammate spent a week memorising feature sheets for 30 plans. In his first meeting, a prospect says she wants her 20-year home loan covered and has little spare cash, and he freezes trying to recall plan details. What would have served him best?**
+ - A) A printed list of every plan's premiums to check during the meeting
+ - B) Asking her to come back next week once he has studied more plans
+ - C) Knowing a time-bound need on a tight budget points to Term first (correct)
+ - D) Naming the plan he remembered best, then checking the details after the meeting
 
- **Why:** AIA's product catalogue groups every plan into these 7 categories, each mapping to a distinct client need - growth, lifelong cover, savings goals, time-bound protection, high-leverage legacy, income replacement, and medical costs. Options A, C, and D describe client segments or outcomes, not product categories, and none of them capture the full set of plan types an FC must be able to navigate.
+ **Why:** The rule is category first, plan second, because plan names change and the need-to-category map doesn't. Her need has an end date and a budget limit, which points to Term, and the exact plan can wait until after the meeting. A sounds thorough, but it keeps him stuck at plan level when the decision in front of him was the category.
 
-2. **When would you recommend Term over Whole Life?**
-   - A) Never
-   - B) When the client needs time-bound coverage (e.g., 25-year mortgage) and is premium-sensitive (correct)
-   - C) Only for young clients
-   - D) For HNW clients
+2. **After a CFR, your teammate preps the next meeting. She mapped the prospect's needs to two categories, ran iPos illustrations for two plans, and will open with those illustrations. She'll explain the concept only if he asks. Which part breaks the workflow?**
+ - A) Mapping his needs to two categories when one would be simpler
+ - B) Running illustrations for two plans when he will only buy one
+ - C) Doing the CFR before deciding which categories to look at
+ - D) Opening on plan numbers and leaving the concept until later (correct)
 
- **Why:** Term's core advantage is high coverage at low premium for a fixed period - exactly right when the need has a known end date (mortgage paid off, kids financially independent) and budget is tight. "Never" (A) ignores Term's legitimate role as a core protection tool. Age alone (C) is not the decision driver - time horizon and budget are. HNW clients (D) are actually the primary candidates for Universal Life, not Term.
+ **Why:** The order is category, then concept, then plan, then illustration. Opening with plan numbers invites him to compare plans on features and price before he has bought into the idea behind them. A and B are both part of the workflow, which maps needs to 2-3 categories and illustrates two plans so the proposal can show both options.
 
-3. **A mature client portfolio typically contains:**
-   - A) 1 all-in-one policy
-   - B) 2 policies - one Life, one Savings
-   - C) 4-7 policies across 3-5 categories (correct)
-   - D) 20+ policies
+3. **A couple, both 34, want a fund ready for their newborn's university in 18 years. They have steady salaries, no lump sum, and say they don't want to lose sleep over the market and want to know the floor of what they'll get. Which category fits?**
+ - A) A wealth-focused ILP, since 18 years is long enough to ride out market swings
+ - B) An endowment, since a fixed date and a guaranteed floor matter most to them (correct)
+ - C) Coupon-paying whole life, so the yearly coupons can build up toward the fees
+ - D) A single-premium ILP, so the money goes in at once and has longest to grow
 
- **Why:** No single plan covers all five coverage pillars - death, CI, hospital, disability, and savings - so a well-structured client accumulates policies across multiple categories over time. The "one all-in-one" instinct (A) is what new FCs fall into; it doesn't exist in practice. Two policies (B) is a common starting point for Year-1 clients, not a mature portfolio. Twenty or more (D) is over-insurance and financially inefficient.
+ **Why:** A goal with a known date, steady monthly cash flow and a wish to avoid volatility is the endowment's job, with guaranteed plus non-guaranteed returns toward that date. A is tempting because the horizon passes the ILP test, but an ILP also needs a client who accepts market-linked, non-guaranteed returns, and they've told you they don't. D needs a lump sum up front, and they've said they have none.
 
-4. **A client says: "I have $80K in savings and want to grow it long-term but also want some protection." Which category fits best?**
-   - A) Term - cheapest protection option
-   - B) Single Premium ILP - lump-sum goes into funds with an insurance wrapper (correct)
-   - C) Disability income - replaces income if they can't work
-   - D) Endowment - best for capital preservation goals
+4. **A prospect, 30, two young kids, has $400 a month for protection and needs a large sum of cover while the kids are small. He asks for whole life because he likes "getting something back". What's the honest guidance?**
+ - A) Put the full $400 into whole life, since he values cash value and wants lifelong cover
+ - B) Show him whole life on this budget leaves the family short, and use term for the bulk (correct)
+ - C) Suggest an endowment, so he gets money back and some life cover attached to it
+ - D) Suggest Universal Life, since it gives the most death cover per premium dollar
 
- **Why:** A Single Premium ILP accepts a lump-sum, invests it in chosen funds for long-term growth, and wraps it in an insurance benefit - matching all three elements of the client's request. Term (A) provides protection only and has no investment component. Disability Income (C) replaces earned income during inability to work, which is unrelated to deploying lump-sum savings. Endowment (D) is right for capital preservation with guaranteed floors, not for a client seeking long-term market-linked growth.
+ **Why:** His real need is a big sum while the kids are young, and on a tight budget term buys several times the cover whole life does for the same dollar. A gives him the cash value he likes but leaves his family under-covered if he dies next year. D fails because Universal Life is built for high-net-worth legacy planning, and a young, premium-sensitive client should start simpler.
 
-5. **A client needs coverage only until her mortgage is paid off in 20 years and has a tight budget. Which category is most appropriate?**
-   - A) Whole Life - permanent coverage with cash value
-   - B) Universal Life - high leverage for estate planning
-   - C) Term - time-bound, pure protection at lowest premium (correct)
-   - D) Endowment - structured savings with insurance element
+5. **A business owner, 50, with a large investment portfolio wants to leave a big sum to his kids without tying up much capital. He also says he wants everything in Singapore dollars and has walked away from products he found complicated. Where do you start?**
+ - A) Whole life for the legacy goal, since Universal Life clashes with what he said (correct)
+ - B) Universal Life, since he is high net worth and wants a big sum on little capital
+ - C) A single-premium ILP, so his capital grows in funds and passes on to the kids
+ - D) Term to age 75, since it gives the biggest payout for the smallest premium
 
- **Why:** Term is purpose-built for time-bound needs: it provides the highest death/TPD coverage per dollar during exactly the window the client needs it, then ends - matching her 20-year mortgage exposure perfectly. Whole Life (A) costs 5-10x more for the same coverage and extends past the need. Universal Life (B) is designed for HNW legacy planning, not budget-constrained mortgage protection. Endowment (D) is primarily a savings vehicle; its protection element is incidental and the premium is higher than Term for the same coverage amount.
+ **Why:** Universal Life fits high-net-worth legacy planning on paper, but its fund pool is usually in US dollars, and it isn't for clients uncomfortable with USD exposure or complex policies. Whole life covers his legacy goal with lifelong cover. B is tempting because he asked for a big sum on little capital, but it ignores the two things he told you would make him walk away. D ends at 75, and a legacy needs cover that lasts.
 
-6. **Why does the recommended FC workflow start with category before selecting a specific plan?**
-   - A) iPos requires a category to be selected before opening illustrations
-   - B) Starting with a specific plan creates product-comparison clients who focus on features and price (correct)
-   - C) AIA compliance rules prohibit recommending named products in a first meeting
-   - D) Categories are easier to remember than plan names
+6. **A prospect, 38, married with a toddler, asks for "one plan that protects my family, pays my hospital bills and grows my money, so I only have one premium". What's your answer?**
+ - A) An ILP with protection can do all three once you add the right riders to it
+ - B) Whole life with a CI rider covers all three, so start her on that
+ - C) No single plan does all three; agree which need comes first and build (correct)
+ - D) Find the plan with the most features so she gets close to all three
 
- **Why:** When a client hears a plan name first, the conversation shifts to comparing that plan against competitors - price, features, fund performance - rather than whether the underlying need is solved. Starting with the concept and category anchors the conversation in the client's goal. A is a practical quirk of the system, not the reason for the rule. C is false - there is no such MAS prohibition. D is true but trivial; convenience of memory is not the reason for the sequencing principle.
+ **Why:** Each category does one job well, which is why mature clients hold several policies across categories, built up over years. Picking her first need lets her start with one or two policies now and add the rest as life moves on. A is the new FC's instinct, but an ILP's insurance charges eat into its growth, and hospital bills belong to Accident & Health.
 
-7. **Which product type is most appropriate for a high-net-worth client who wants a $1M death benefit but wants to deploy only $150K of capital?**
-   - A) Whole Life - builds cash value steadily
-   - B) Endowment - guaranteed floor returns
-   - C) Universal Life - 3-10x leverage on premium deployed (correct)
-   - D) Protection-focused ILP - mixes coverage and growth
+7. **A prospect, 35, who has never invested before, says: "Why would I use an ILP when I can buy an S&P 500 ETF on a robo-advisor?" Which reply follows the lesson's reasoning?**
+ - A) Show him that AIA's funds have beaten the S&P 500 over recent years
+ - B) Agree the ETF is cheaper and suggest he comes back when he wants cover
+ - C) Warn him that robo-advisor apps are risky and could shut down any time
+ - D) Walk through what sits around the return: tax, currency, estate, execution (correct)
 
- **Why:** Universal Life is the leverage vehicle - a $150K single premium can secure a $1M or greater death benefit through its 3-10x multiplier, which is precisely the HNW legacy-planning use case. Whole Life (A) builds cash value but does not offer this leverage ratio; achieving $1M death benefit with Whole Life would require far more premium deployed. Endowment (B) is a savings plan - its death benefit is modest and not designed for leverage. Protection-focused ILP (D) mixes coverage and investment growth but at nowhere near the leverage ratio Universal Life provides.
+ **Why:** The honest answer is about the structure. A DIY holding carries withholding tax, currency risk, US estate tax, concentration and a family left with an app nobody knows how to run, whatever the market does. A turns it into a fund-performance contest you can't promise to win. C runs down another provider with a claim you can't back up.
 
 ---
 

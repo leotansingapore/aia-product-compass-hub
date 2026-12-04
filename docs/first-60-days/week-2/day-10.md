@@ -121,61 +121,66 @@ No one in this meeting said "insurance." And yet the client just bought an insur
 
 ## Quick quiz
 
-1. **The formula for financial freedom is:**
- - A) Net worth > $1M
- - B) Passive income > Monthly expenses (correct)
- - C) Income > Expenses x 12 x 20
- - D) CPF + savings = Retirement target
+1. **By the lesson's definition, which of these people is financially free?**
+ - A) A lawyer, 45, on $25,000 a month, with $3M in assets, nearly all of it in her home
+ - B) A business owner with $800,000 in the bank earning $2,000 a month, spending $6,500
+ - C) A manager, 50, with a paid-off HDB flat who still needs his salary to cover the bills
+ - D) A retiree whose rent and CPF payouts bring in $4,800 a month against $4,200 spent (correct)
 
- **Why:** Today's opening section defines freedom with exactly one formula: passive income exceeds monthly expenses. That is the moment you can quit any job without financial consequence. Net worth (A) is a snapshot, not a cash-flow measure - a $1M property with a $900K mortgage is not freedom. The lump-sum multiple formula (C) conflates accumulation math with the freedom definition. CPF plus savings (D) is a component of the plan, not the definition of the goal.
+ **Why:** Freedom is passive income above monthly expenses, and only D clears that bar, with $4,800 coming in without work against $4,200 going out. A has a high income and big assets, but the salary stops if she does and her home pays her nothing. B has a large balance, yet $2,000 of interest is far below $6,500 of spending.
 
-2. **What's the foundation level of the Financial Freedom Pyramid?**
- - A) Short-term savings
- - B) Wealth accumulation
- - C) Risk management (correct)
- - D) Wealth preservation
 
- **Why:** The pyramid's first rule is that you cannot permanently build a level above without the level below, and Level 1 is Risk Management. Short-term savings is Level 2, wealth accumulation is Level 3, and wealth preservation is Level 4 (renamed "Wealth Legacy" at the top). An investment portfolio wiped out by an uninsured illness is worse than no portfolio - that is why protection is the floor.
+2. **A couple's passive income is $2,500 a month and they spend $7,000. They agree to trim $1,000 a month of lifestyle spending and invest it. What does that do to the gap the freedom formula measures?**
+ - A) Nothing yet, since the formula only moves when their passive income goes up
+ - B) It closes $1,000 now, and the invested money starts growing passive income too (correct)
+ - C) It closes $1,000, which is small next to what a decent pay rise would do for them
+ - D) It widens the gap, since cutting spending means less money is going to protection
 
-3. **The better way to motivate a retirement client:**
- - A) Show them a $2.7M lump-sum target
- - B) Frame it as a monthly income stream that starts when their salary stops (correct)
- - C) Compare them to their peers
- - D) Run a Monte Carlo simulation
+ **Why:** Freedom is the gap between passive income and expenses, so it can close from either side. Cutting spending shrinks the target straight away, and investing the savings works on the other side as well. A treats growing income as the only lever, and C measures progress by salary, which the formula doesn't include at all.
 
- **Why:** Today's "Don't sell products, sell an income stream" rule makes this explicit. A monthly income figure ("$4,500 a month, for life, starting at 65") is concrete and liveable; $2.7M is abstract and scary. Peer comparison (C) triggers defensiveness. A Monte Carlo simulation (D) is an analytical tool, not a motivational frame for a first retirement conversation.
 
-4. **A 40-year-old client has a strong investment portfolio (Level 3) but no CI or death coverage. According to the pyramid, what should your first recommendation be?**
- - A) Add a wealth preservation vehicle to protect the portfolio
- - B) Compliment the portfolio and suggest a top-up plan
- - C) Address the Level 1 gap - CI and death coverage - before any further accumulation (correct)
- - D) Open a retirement income plan to complement the investments
+3. **A prospect, 29, has a company hospital plan but no CI or life cover and no emergency savings. She wants to put $800 a month into a robo-adviser because her friends are. Which comes first, by the pyramid?**
+ - A) Start investing the $800 now, since time in the market matters most at 29
+ - B) Build three to six months of savings first, then start the investments
+ - C) Sort out her protection, since one diagnosis could undo what she builds (correct)
+ - D) Split the $800 between savings and investing so both levels grow together
 
- **Why:** The pyramid's non-negotiable rule is bottom-up: you cannot permanently build a level without the one below. A CI diagnosis can force a client to liquidate their Level 3 portfolio at the worst moment - precisely the scenario the pyramid prevents. Wealth preservation (A) is Level 4, even further above the gap. Complimenting the portfolio (B) and adding a retirement plan (D) both pile more onto an unstable foundation.
+ **Why:** The pyramid is built from Level 1 up, and an investment portfolio wiped out by an uninsured illness is worse than none. B is tempting because savings is the very next level, but it still sits on a foundation with a CI gap in it. A and D build Level 3 before either level below it is in place.
 
-5. **Mr Tan's CPF LIFE will pay $2,500/month at 65. His projected expenses are $9,000/month. What monthly gap must his insurance-based accumulation plans fill?**
- - A) $2,500/month
- - B) $6,500/month (correct)
- - C) $9,000/month
- - D) $11,500/month
 
- **Why:** The gap is simply projected expenses minus CPF payout: $9,000 - $2,500 = $6,500/month. $2,500 (A) is CPF LIFE itself, not the gap. $9,000 (C) ignores CPF entirely. $11,500 (D) adds the two figures instead of subtracting - a common arithmetic error worth guarding against in client presentations.
+4. **A couple in their 40s, with a big house and two cars, want to talk about passing wealth to their kids. They hold one month of expenses in cash and neither has CI cover. What does the pyramid predict if one of them is diagnosed next year?**
+ - A) The legacy plan stalls, since what they'd pass on goes to the illness and lost pay (correct)
+ - B) Their wealth carries them, since a household at their level can absorb one illness
+ - C) Their investments grow enough over the year to cover the cost of the illness
+ - D) Little changes, since legacy planning sits apart from the levels below it
 
-6. **Why is "passive income > monthly expenses" a more useful goal than "save $2 million"?**
- - A) It is easier to achieve in a shorter time frame
- - B) It focuses the client on building income streams, not chasing an abstract number (correct)
- - C) CPF automatically provides this without additional planning
- - D) It removes the need for any insurance coverage at retirement
+ **Why:** Legacy needs every level below it, and this couple are living at the top with Levels 1 and 2 missing. One diagnosis would force them to spend what they meant to pass on, which is the illusion the pyramid warns about. B reads their level from their lifestyle, when the job is to find the level they're actually on.
 
- **Why:** The income-stream framing makes the goal concrete and actionable - the client can see how CPF, a savings plan, and rental income each contribute to closing the monthly gap. The lump sum is mathematically equivalent but psychologically intimidating and static. A passive income goal is not easier to reach (A) - it is the same destination described differently. CPF alone rarely covers full expenses (C). Insurance coverage remains necessary regardless of how the goal is framed (D).
 
-7. **A $200K-a-year doctor working 70-hour weeks with no savings is described as "less free" than a $70K teacher with a paid-off house and retirement savings. What concept does this illustrate?**
- - A) Income is irrelevant to financial planning
- - B) Property ownership is the primary driver of freedom
- - C) Optionality - freedom comes from passive income covering expenses, not from income level alone (correct)
- - D) High earners are always poor planners
+5. **A client, 40, will need about $7,200 a month from 65. CPF LIFE is projected at $2,400 a month and a matured endowment will pay her $1,300 a month. How do you present what's left?**
+ - A) As a lump sum of about $2.2M that she needs to save before she retires
+ - B) As a $4,800-a-month gap, since an endowment payout isn't really income
+ - C) As a $3,500-a-month income gap that you'll build a stream to fill (correct)
+ - D) As the full $7,200 a month, leaving CPF out since its payouts can change
 
- **Why:** Today's section on "why freedom beats more money" explains that beyond basic needs, additional income buys optionality, not happiness. The teacher has a paid-off house and retirement savings generating passive coverage; the doctor's high income is fully consumed by expenses and work dependency. Income is not irrelevant (A) - it creates capital to invest. Property (B) is one contributor but not the primary driver. High earners are not always poor planners (D) - this is an illustrative contrast, not a universal rule.
+ **Why:** The gap is what she needs less what's already coming: $7,200 minus $2,400 minus $1,300 leaves $3,500 a month. Showing it as a monthly stream keeps the goal concrete, while a lump sum like A tends to scare clients off. B and D each drop a stream she really has.
+
+
+6. **You're presenting $360,000 of CI cover to a prospect who earns $6,000 a month. Which line carries the "sell an income stream" rule over best?**
+ - A) "It's a $360,000 plan, so the payout is a big one if you ever need to claim."
+ - B) "If illness stops you working, it replaces your $6,000 a month for about five years." (correct)
+ - C) "It covers a long list of illnesses, so you're protected for most things."
+ - D) "The premium works out to less than a cup of kopi a day, so it's easy to fit in."
+
+ **Why:** The rule is to describe what a plan does for the client's month, because a big number on its own means little to them. B turns $360,000 into the salary it would replace while they recover, which they can picture. A leads with the product's size, the same mistake as pitching a $1 million saving plan. D talks price and says nothing about what the plan does.
+
+7. **A prospect, 41, earns $18,000 a month, spends nearly all of it, and says he'll be fine because he earns well. What's the gap in his thinking?**
+ - A) He's right, since a high earner can always save hard later and catch up
+ - B) He needs to earn more still, since his spending will keep rising with age
+ - C) His real problem is tax, since high earners lose too much of their pay
+ - D) His income lasts only while he works, so he has no freedom to stop or say no (correct)
+
+ **Why:** Beyond basic needs, more money buys optionality, and optionality comes from passive income covering expenses. He has a big salary and almost no passive income, so his freedom ends the day the salary stops, like the doctor working long weeks with no savings. A puts the problem off, and B pulls the one lever the lesson says the middle class already over-use.
 
 ---
 

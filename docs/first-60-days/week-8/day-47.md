@@ -321,61 +321,61 @@ The "hard sell" approach produces faster first-year results but burns out the ad
 
 ## Quick quiz
 
-1. **The "implied need" stage means:**
- - A) The client has explicitly stated they want to buy
- - B) The client has vague dissatisfaction but hasn't named a problem (correct)
- - C) The client has named the problem and wants action
- - D) The client has decided to buy
+1. **Your teammate tells a prospect, "You really need to plan for retirement, CPF alone won't be enough." She says, "Ya, I know," and changes the subject. What would have worked better?**
+ - A) Showing her the CPF shortfall figures, so the statement had proof behind it
+ - B) Saying it more firmly and slowly, so she could tell how much he meant it
+ - C) Asking what monthly income she'd want at 65, so she finds the gap herself (correct)
+ - D) Raising retirement at the end, once she trusts him more after the fact-find
 
- **Why:** An implied need is a Stage 1 or 2 awareness - the client senses something is not quite right but has not named or weighted it yet. Explicit need (Stages 3-4) is where the problem has been named and the client feels its urgency. Options A and D describe someone who is already at the buy decision, which is the end state SPIN is designed to reach. Option C describes the transition between implied and explicit, not the implied stage itself.
+ **Why:** A statement either gets agreement, which wastes it, or disagreement, which starts an argument, and she simply agreed and moved on. A question makes her picture her own number and land on the gap herself, and people own the conclusions they reach. A tempts, but it's still him telling her what to believe, with figures attached.
 
-2. **The role of Implication questions is to:**
- - A) Gather factual background
- - B) Make the client feel the weight/seriousness of the problem (correct)
- - C) Move the client to an emotional decision
- - D) Close the sale
+2. **In a fact-find with a prospect, 38, two kids, which question will most likely get you a hedge you can't use?**
+ - A) "If your income stopped for a year, how many months could your savings cover?"
+ - B) "When your kids turn 18, how much would you want set aside for each of them?"
+ - C) "Who in the family depends on your salary each month, and for roughly how much?"
+ - D) "Generally speaking, how do you feel about money and your finances these days?" (correct)
 
- **Why:** Implication questions are the engine of SPIN - they take a named problem and intensify it by asking the client to imagine its real-world consequences. This is where implied need becomes explicit need because the client feels the weight of the gap for the first time. Gathering factual background (A) is the role of Situation questions. Moving to an emotional decision (C) is the result, not the mechanism. Closing the sale (D) is what Need-Payoff questions set up.
+ **Why:** A right question is specific, so it forces a real answer and leaves no room to hedge. D lets her say "OK lah" and gives you nothing that leads toward your objective. A, B and C each pin her to a number or a name she has to think about.
 
-3. **A client buys when:**
- - A) The advisor is persuasive
- - B) The product is cheapest
- - C) Seriousness of problem > cost of solution (correct)
- - D) The client has budget
+3. **Your teammate's Problem question to a prospect is, "Your hospital plan is clearly not enough, right?" What's wrong with it?**
+ - A) It tells her what her problem is, so she's likely to defend her plan (correct)
+ - B) It's an Implication question, asked before any Situation questions
+ - C) Nothing, since a yes-question like this starts a useful chain of yeses
+ - D) Only the missing cushion, since the wording itself does the job fine
 
- **Why:** The buy/don't-buy decision is a scale - a client buys when the felt weight of the problem outweighs the cost and effort of the solution. This is why a prospect who says "it's too expensive" often has an underweighted problem, not a price problem. Persuasion (A) alone does not sustain a buy decision; clients who feel pushed reverse decisions. Being cheapest (B) and having budget (D) are contributing factors but are not the causal mechanism - many clients with budget and cheap options still do not buy.
+ **Why:** Problem questions uncover a gap; they don't suggest one. This one hands her a verdict she can push back on, which also fails the "logical and indisputable" gate, so she's more likely to defend her plan than open up about it. D tempts because a cushion helps before a probing question, but a cushion can't fix a question that argues with her.
 
-4. **A prospect says "the premium feels expensive." Based on the buy/don't-buy scale, the best response is to:**
- - A) Offer a cheaper plan immediately
- - B) Justify the price with competitor comparisons
- - C) Explore whether the seriousness of the problem has been fully felt - the price objection often signals an underweighted problem (correct)
- - D) Agree to revisit when their income increases
+4. **After a fact-find, a prospect, 33, says she can't afford it. You ask what makes it feel unaffordable, and she says, "Honestly, I'm not sure I'd ever need it." What do you do next?**
+ - A) Cut it to a smaller plan so the monthly number fits what she can pay
+ - B) Go back to Implication questions, since the gap doesn't feel serious yet (correct)
+ - C) Show her it costs less than her monthly Grab spend, so it feels small
+ - D) Agree to revisit it next year, once she feels more settled in her job
 
- **Why:** A price objection almost always means the problem has not been made serious enough relative to the cost - the scale is still tipping toward "cost > seriousness." The correct move is to go back and deepen the Implication questioning so the problem's weight grows. Offering a cheaper plan (A) concedes value without fixing the underlying issue. Competitor comparisons (B) are analytical and miss the emotional gap. Revisiting when income increases (D) abandons the meeting.
+ **Why:** Her answer shows a value problem, and a budget problem would sound different. On the buy scale she won't buy while the cost outweighs how serious the problem feels, so you deepen the Implication questions. A is the fix for a real budget issue, and C works on the cost side when the weight of the problem is what's missing.
 
-5. **Need-Payoff questions work because:**
- - A) They reveal hidden objections the client hasn't shared
- - B) They let the advisor summarise the product benefits clearly
- - C) The client articulates the value of solving the problem themselves - they sell themselves (correct)
- - D) They move the conversation back to facts after the emotional peak
+5. **A prospect, 26, says her company covers everything and she's never thought about it. Your teammate's next question is, "What would happen to your parents if you couldn't work for two years?" What's most likely?**
+ - A) She pauses to picture it, since implication questions land hardest of all
+ - B) She asks for a quote, since the question has made her need explicit
+ - C) She brushes it off, since she doesn't yet see a gap for it to weigh on (correct)
+ - D) She starts listing the benefits she'd want, moving to Need-Payoff herself
 
- **Why:** Need-Payoff questions flip the client from problem-focus to solution-focus by asking them to describe what life looks like with the problem solved. When a client says "yes, knowing my retirement is locked in would completely change how I feel day-to-day" - that is self-persuasion, which is far more powerful than advisor persuasion. Surfacing hidden objections (A) is a Problem-question role. Summarising benefits (B) is what the advisor does, not the client. Moving back to facts (D) would undo the emotional momentum built during Implication.
+ **Why:** She hasn't named any problem, so there's nothing yet for an Implication question to make heavier. You surface a gap with Problem questions first, such as what happens to that cover if she changes jobs. Skipping ahead is what makes new FCs sound like they're pitching, and A assumes the question works anywhere in the arc.
 
-6. **An FC jumps straight into presenting a retirement plan after 10 minutes of Situation questions. What has likely been skipped?**
- - A) The rapport phase
- - B) Problem and Implication questions - the client's need hasn't been made explicit or felt yet (correct)
- - C) The NLP mirroring techniques
- - D) The DISC identification step
+6. **You ask a prospect, "If you were out of work for a year, who would cover the HDB loan?" She goes quiet for five seconds. What do you do?**
+ - A) Rephrase it more gently, so the silence doesn't turn uncomfortable
+ - B) Give her an example figure, so she has somewhere to start from
+ - C) Move to the next question, since she seems reluctant to answer this one
+ - D) Stay quiet and let her answer, since that silence is where it forms (correct)
 
- **Why:** Situation questions only establish facts - they do not surface the client's dissatisfactions or make them feel the urgency of those gaps. Without Problem questions the need is still implied, and without Implication questions it has no emotional weight. A presentation delivered at this stage lands on a client who has not yet felt any reason to buy. Rapport (A) is a pre-SPIN step and is usually covered in the opening. NLP mirroring (C) and DISC (D) are style-adaptation tools, not SPIN phases.
+ **Why:** The silence after a loaded question is where her answer forms, and filling it throws away the moment the question was built for. A, B and C all feel kind, but each lets her off before she has pictured the scenario, so the weight never lands.
 
-7. **"You are a consultant, not a salesperson" means, in practice:**
- - A) Charge a consulting fee before recommending products
- - B) Avoid recommending specific products
- - C) Lead with questions and insight; let trust - not persuasion - drive the relationship (correct)
- - D) Focus exclusively on investment products, not insurance
+7. **Two new FCs start together. One hard-sells and has the faster first year. The other runs the full SPIN arc and feels slower. Who is likely better placed by Year 4, and why?**
+ - A) The hard-seller, since his early cases bring in referrals sooner
+ - B) The SPIN FC, since clients who decided for themselves refer others (correct)
+ - C) Neither, since what decides it is how many meetings each one books
+ - D) The hard-seller, provided he switches to SPIN once he has a client base
 
- **Why:** Consultative selling means your primary output is insight (from good questions and listening) and your primary currency is trust built over time - not a persuasive pitch delivered in one meeting. Charging fees (A) is a different business model, not what this philosophy describes. Avoiding product recommendations (B) would make you useless to the client. Focusing only on investments (D) is a product scope decision unrelated to the consultative philosophy.
+ **Why:** Consultative selling feels slower in Year 1, but trust compounds into a client base that sends referrals, so fewer new meetings are needed. The hard sell gives faster first-year results and burns out both the advisor and the client base by Year 3 or 4. A assumes pushed clients refer as readily as ones who bought on their own conclusions.
 
 ---
 

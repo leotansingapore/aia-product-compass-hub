@@ -475,85 +475,85 @@ _Source: Academy scripts library._
 
 ## Quick quiz
 
-1. **The default structure of Framework A (the workhorse for prospecting objections) is:**
- - A) Argue, persuade, push
- - B) Acknowledge, ask the right question , reframe and close on the time ask (correct)
- - C) Deflect, change topic, rebook
- - D) Apologise, send info, follow up
+1. **On a cold call, a prospect says, "Not now. My company cover stops when I leave next month, so I'll sort it out then." What's your next move?**
+ - A) Give the stock "no need" reframe, then close on Tuesday or Saturday
+ - B) Agree it can wait, and mark her down for a follow-up in two months
+ - C) Slow down and ask what she'll be left with once the company cover stops (correct)
+ - D) Use the Boomerang: busy people without a plan only compound their problems
 
- **Why:** The Acknowledge -> Question -> Reframe pattern adds an explicit right-question step (Asking the Right Question) step between acknowledge and reframe, because "Not interested" can mean three different things and each needs a different reframe. Arguing (A) creates resistance; deflecting (C) abandons the ask; apologising and sending info (D) removes your credibility. The Q step can be skipped only when the objection is unmistakably a stock reflex - the 10 standard responses on Day 44 are the skip-Q examples.
+ **Why:** Her answer has content about her actual situation, which makes it a real objection, and real ones get slower: ask more, then offer the meeting. A handles it like a reflex and skips the one detail that gives the meeting an agenda. B lets a live concern walk off to a date when she'll have sorted it without you.
 
-2. **"Not interested" is most likely:**
- - A) A real final no
- - B) A reflex objection - a social defence (correct)
- - C) A sign of deeper issues
- - D) A legal notice
+2. **A prospect cuts in: "All you financial advisors just want commission one." What's your first move?**
+ - A) "Fair, quick one before I answer. What's made you see it that way?" (correct)
+ - B) "Totally get it, and that's exactly why you should meet one who's different."
+ - C) "I understand. Actually, most advisors are paid fairly and put clients first."
+ - D) "Fair enough. Would Tuesday at 7pm or Saturday at 10am work better for you?"
 
- **Why:** "Not interested" is the most common reflex objection - the prospect is defending their afternoon, not evaluating your offer. They have no information to base a real decision on, so what they are really saying is "I don't want to engage right now." A real final no (A) contains specific content, such as an existing advisor or explicit instruction to stop contact. Signs of deeper issues (C) and legal notices (D) are not what "not interested" signals.
+ **Why:** He's dismissing the whole industry, and arguing with that kind of dismissal only digs the view in deeper. A asks what shaped it, so you learn what he's actually rejecting before you reframe. C is the counter-argument with a cushion in front. D goes to the time close as if he'd only objected to this one call.
 
-3. **When a prospect says "please don't contact me again":**
- - A) Follow up in 2 weeks to confirm
- - B) Respect the request immediately - stop all contact (correct)
- - C) Send one more message with value
- - D) Remove from your active list but re-add in 6 months
+3. **Two seconds after you say your name, a prospect says, "Too busy lah." What do you do?**
+ - A) Ask if she means busy today, not keen on advisors, or not keen on any of it
+ - B) Say you understand, and ask her when would be a better time to call back
+ - C) Use Feel-Felt-Found, saying many of your clients felt the same at the start
+ - D) Acknowledge it and go straight to a reframe that ends with two time options (correct)
 
- **Why:** An explicit "do not contact" request is a real final no, not a reflex. Continuing contact after this point violates Singapore's PDPA and, more importantly, damages your professional reputation - a client who felt harassed will tell ten friends. Following up in two weeks (A), sending one last message (C), or re-adding in six months (D) all disregard the stated boundary and compound the harm.
+ **Why:** You could have predicted that one before she said it, so it's a stock reflex, and a diagnostic question only adds friction she doesn't want. Acknowledge, reframe, and let the reframe do the diagnosing. A is the full diagnostic, which you keep for objections that are vague or catch you off guard. C is for objections with emotional weight, and on a small reflex it tips into manipulation.
 
-4. **A prospect says "Post it out." The correct response is:**
- - A) Email them the brochure and wait for a reply
- - B) Agree and follow up in two weeks
- - C) Explain that the material only works when tailored to their situation - request a meeting (correct)
- - D) Ask them to review the company website instead
+4. **A prospect says she has no money for this right now. Your teammate replies: "Actually, that's the best reason to talk. What I'd cover is mostly what you already pay for. Tuesday 7pm or Saturday 10am?" What's the main problem?**
+ - A) He should ask her what she means by no money before he reframes anything
+ - B) He opens on "actually" with no acknowledgement, so it lands as a rebuttal (correct)
+ - C) Offering two times is too pushy right after she's said she has no money
+ - D) It needs Feel-Felt-Found, since money worries carry emotional weight
 
- **Why:** The "post it out" objection is a polite dismissal - the prospect expects generic material they can ignore. The correct reframe is that any useful material needs to be personalised, which requires a short conversation. Sending the brochure (A) or agreeing and following up later (B) hands the prospect a way to say "read it, not for me" without ever meeting. Redirecting to the website (D) removes you from the equation entirely.
+ **Why:** "No money" is a stock reflex and his reframe is a sound one, but it starts with a reframe word and nothing before it. Any "actually" or "but" needs a cushion line first, even a short one, or the prospect hears an argument. A adds a question to a reflex you could see coming, and C drops the time ask the reframe exists to set up.
 
-5. **An FC receives 17 reflex objections in one session. The healthiest interpretation is:**
- - A) The pitch needs a complete rewrite
- - B) This week's list is poor quality
- - C) Normal - reflex objections reflect the prospect's energy, not a verdict on you (correct)
- - D) Time to take a break from prospecting for a few days
+5. **A prospect says her advisor is her late father's best friend, who has looked after the family since. Your teammate ran Feel-Felt-Found, then ran it again. What went wrong?**
+ - A) He should have used the Boomerang, since loyalty is the real objection here
+ - B) A tie this personal means pushing burns the door, so he should have dropped the ask (correct)
+ - C) He should have offered to check the old policies first, to show his value early
+ - D) Nothing went wrong. FFF is the default for an existing advisor, and two tries is fair
 
- **Why:** Reflex objections are a baseline feature of prospecting, not a signal about your pitch quality or list quality. The prospect's "not interested" is about their energy and attention at that moment, not an evaluation of you. Rewriting the pitch (A) or blaming the list (B) misattributes a social defence as personal feedback. Taking a multi-day break (D) compounds the emotional response instead of processing it as normal activity data.
+ **Why:** Feel-Felt-Found is the default for an existing advisor, but when the tie is this personal, pushing for a meeting burns the door. You drop the ask and use the soft exit, which keeps the door open and the relationship intact. D tempts because FFF is the usual move, yet this is the case the lesson carves out. C starts picking at the advisor's work, a short step from attacking him.
 
-6. **The 6-touch follow-up sequence is designed to:**
- - A) Pressure a prospect into a decision within 12 weeks
- - B) Stay memorable and catch prospects when life circumstances change (correct)
- - C) Replace in-person meetings with digital contact
- - D) Qualify prospects before spending time on a meeting
+6. **A prospect told you on a call, "Please take me off your list." Three weeks later she posts on Instagram that she's had a baby. What do you do?**
+ - A) Leave her be, since her request to stop covers every channel you have (correct)
+ - B) Send a short congratulations DM, since it's personal and has no sales in it
+ - C) Message her once to ask whether the new baby changes how she feels
+ - D) Wait a few months, then send her a new-parent checklist with no ask in it
 
- **Why:** Life circumstances change - a prospect who was not open at Week 0 may have had a health scare, a new baby, or a job change by Week 8 that makes them receptive. The sequence is built around staying present and useful without pressure, so you are the person they think of when the moment arrives. Pressuring a decision (A) is exactly what the value-add messages are designed to avoid. The sequence supplements meetings (C) rather than replacing them, and it is not a qualification filter (D).
+ **Why:** A request not to be contacted is a final no, and you honour it at once, on every channel, with no "just in case" messages. B feels harmless, but she asked you to stop, and someone who feels chased tells her friends. C and D are follow-ups with a softer label.
 
-7. **What makes the "obstinate objector" response unique compared to the others?**
- - A) It argues back with facts and logic
- - B) It withdraws the meeting ask entirely and reframes contact as casual and low-pressure (correct)
- - C) It offers a discount to change the prospect's mind
- - D) It asks a clarifying question to surface the real objection
+7. **A prospect you called in March said, "Not now, work's crazy until year-end." Which follow-up plan gives you the best chance she thinks of you when something changes?**
+ - A) A short text every week asking if she's had time to think it over yet
+ - B) Nothing until year-end, then one call to ask if she's ready to meet now
+ - C) An ask in every message, each with a useful article attached to soften it
+ - D) Useful things now and then, a check-in when she has news, a light ask later (correct)
 
- **Why:** All other objection responses end with "Would you be free...?" - they maintain the meeting ask. The obstinate objector response is different because it drops the ask entirely and replaces it with a casual "if I'm in your neighbourhood" framing, removing all pressure and keeping a door open without forcing it. There are no facts or arguments (A), no discounts (C), and no clarifying questions (D) - just a graceful exit that preserves the relationship for a future approach.
+ **Why:** "Not now" is usually not yet, and the follow-up sequence keeps you memorable without pressure, so you're the one she calls when life changes. Value and real check-ins come first, and the light ask comes later. A is weekly pestering. C still asks every time, so the article reads as wrapping for the pitch, and B leaves months of silence for someone else to fill.
 
-8. **The "Question" step in the Acknowledge -> Question -> Reframe pattern  exists primarily to:**
- - A) Stretch the call so the prospect can't hang up quickly
- - B) Surface which version of the objection the prospect actually means - so the reframe targets the right one (correct)
- - C) Force the prospect to defend their objection out loud so they back down
- - D) Buy the FC time to think of a comeback
+8. **Your teammate's Monday calling plan is below. Which part will most likely wear him down over the coming weeks?**
+ - A) 9:00 to 10:15, one block of about 35 dials, stopping early if his voice goes flat
+ - B) 10:15 to 10:35, clear his WhatsApp replies and CRM notes so nothing slips (correct)
+ - C) 10:35 to 11:45, a second block of dials, timed by the clock and not by a count
+ - D) 5:30 pm, close the day with a warm follow-up to a client who replied yesterday
 
- **Why:** "Not interested" can mean not interested in insurance, not interested in advisors generally, or wrong timing - three different objections needing three different reframes. Right-question is the diagnostic that prevents reframing against the wrong one (which happens roughly 30% of the time without it). Stretching the call (A) is irrelevant to conversion; making the prospect defend their no (C) converts a soft reflex into a firm position - the opposite of what you want; thinking time (D) is a side benefit, not the purpose.
+ **Why:** The gap between blocks is there for recovery, and filling it with admin "just to stay productive" hands his nervous system a different task, so the no's keep stacking up all week. That build-up is what burns FCs out by month 4. A stops a block on a warning sign and D ends the day on a win, both of which the lesson asks for.
 
-9. **A prospect says "I already have policies." The most useful first move is:**
- - A) Tell them their existing policies probably have gaps and offer a review
- - B) Ask which sub-flavour they mean - old/never reviewed, parent or employer-bought, or recently reviewed - and adapt the reframe to match (correct)
- - C) Pivot the conversation to investments since insurance is already covered
- - D) Acknowledge politely and disengage - respect the no
+9. **A client has raised four different concerns about your teammate's plan since he presented it. He answered each with numbers she accepted, yet she hasn't decided. He asks which answer was weak. What do you tell him?**
+ - A) Find the weakest of his four answers and redo that one with clearer, sharper numbers
+ - B) None was weak. Stop rebutting and rebuild her trust in the plan, him and the firm (correct)
+ - C) Switch to Feel-Felt-Found for the next one, since numbers alone aren't landing
+ - D) Ask her straight out whether she trusts him, so the real objection comes out
 
- **Why:** "I already have policies" is three different objections in one phrasing, and each opens with a different reframe (free second opinion for an old plan; parent-vs-current life stage for parent-bought; one-tweak validation for recently reviewed). Telling them their policies have gaps without knowing which sub-flavour (A) is presumptuous and burns trust. Pivoting to investments (C) abandons the family they actually need help on. Disengaging (D) treats a soft reflex as a firm no - this objection is a Boomerang opportunity, not a real refusal.
+ **Why:** Clean answers with no decision mean the objections are a smoke screen. She isn't yet sure about the plan, him or the firm, and because she can't say "I don't trust you yet" out loud, new concerns keep coming however good each answer is. That same reason sinks D, since asked straight out she's unlikely to say it. A and C keep playing whack-a-mole.
 
-10. **The "Already have an advisor" objection is best handled with:**
- - A) Direct comparison showing why you're the better choice
- - B) Feel-Felt-Found - acknowledge the loyalty, name a peer group who felt the same, reframe to "complement, don't replace" (correct)
- - C) A list of products you offer that the existing advisor probably doesn't
- - D) Asking who the existing advisor is so you can call them later
+10. **A prospect says, "I'm fully covered. My parents bought everything for me when I was a kid." She's 31. What's your reply?**
+ - A) Credit her parents, say cover bought back then may not fit her now, offer 30 minutes (correct)
+ - B) Say plans bought for kids often leave big gaps, so she needs a full review
+ - C) Move the talk to investing instead, since her insurance side is handled
+ - D) Agree that it sounds sorted, thank her for her time, and end on a warm note
 
- **Why:** "Already have an advisor" carries emotional and relationship weight - especially when the existing advisor is family. Feel-Felt-Found is the framework built for that exact load - it acknowledges the loyalty (Feel), names a peer group of clients who shared the same instinct (Felt), and reframes around adding a same-life-stage second pair of eyes rather than replacing anyone (Found). Direct comparison (A) attacks the existing advisor and burns the relationship; product listing (C) does the same; asking for the existing advisor's name (D) is unprofessional and risks being read as predatory.
+ **Why:** She's told you it's a parent-bought plan, so the reframe is that cover chosen for her back then may not be what she needs at 31: a good start, but not the finish line. A gets there without calling her plan bad. B does call it bad, and telling a prospect her policy is bad burns trust. D gives up on someone who hasn't said no to a meeting.
 
 ---
 

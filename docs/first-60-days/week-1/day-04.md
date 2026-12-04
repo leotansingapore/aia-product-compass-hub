@@ -134,77 +134,77 @@ You'll fail at some of these. That's the point.
 
 ## Quick quiz
 
-1. **The "not yet" reframe protects your:**
- - A) Ego
- - B) Identity from your current state of competence (correct)
- - C) Commission
- - D) Reputation with clients
+1. **A teammate says, "I'm just not a phone person, so from now on I'll only meet people face to face." What's the most useful reply?**
+ - A) Agree, since playing to your strengths beats forcing a weak spot
+ - B) Tell him everyone hates calls, so he should just push through and stop overthinking
+ - C) Suggest he's not a phone person yet, and pick one thing to fix on his next call (correct)
+ - D) Offer to make his calls this week while he focuses on booking meetings
 
- **Why:** Day 4 explains that "not yet" stops a temporary skill gap from hardening into a permanent identity claim - it separates who you are from what you can do right now. Ego (A) is what the fixed mindset protects; "not yet" does the opposite by forcing honest acknowledgement of where you are. Commission (C) and client reputation (D) are downstream outcomes, not what the reframe is designed to protect.
+ **Why:** "I'm not a phone person" turns a skill gap into an identity, and then he plans around it by dropping the calls that would build the skill. Adding "yet" and naming one fix gives him a problem to solve. B keeps him calling but skips the review that turns each call into a rep.
 
-2. **Which of these is a growth-mindset response to rejection?**
- - A) "That prospect wasn't serious"
- - B) "I'm not meant for this"
- - C) "Which objection did I fumble?" (correct)
- - D) "Cold calling doesn't work anymore"
+2. **Week 5, Tuesday morning. Since Friday you've had three rejections and a no-show, and you're drafting a message to your manager saying you want to quit. What should you do with it?**
+ - A) Park it until your planned review, and check your rep counts meanwhile (correct)
+ - B) Send it now, since being honest early beats wasting months of your life
+ - C) Take the rest of the week off to reset, then see how you feel about it
+ - D) Ask friends outside the industry whether they think you should stay
 
- **Why:** Growth-mindset responses contain a specific, concrete next action - "which objection did I fumble?" names the exact question that leads to an adjustment. A blames the prospect (external attribution, no learning). B is a classic identity-claim response - the tell Day 4 flags for fixed mindset. D generalises the problem to the method rather than the execution, which kills the rep without producing a lesson.
+ **Why:** A bad week's mood says nothing about Week 52, and "should I quit?" belongs at the six-month review. Dials, appointments and meetings are honest where feelings aren't. C still lets your mood make the call, only a few days later.
 
-3. **What should you track instead of mood?**
- - A) Commission earned this week
- - B) Number of positive reactions on social media
- - C) Reps - dials, appointments, meetings run (correct)
- - D) Your NPS score from clients
+3. **You close your first two cases in the same week. You're about to tell the team chat you'll triple your target this month. What's the main risk?**
+ - A) The team may feel you're showing off, which hurts the team spirit
+ - B) None, since saying a big goal out loud makes you more likely to hit it
+ - C) Your manager may raise your target for good on the strength of one week
+ - D) A good week tells you as little as a bad one, so the promise may not hold (correct)
 
- **Why:** Day 4 states explicitly: "Track reps, not mood. Dials made, appointments booked, meetings run - these are honest. Feelings lie." Reps are leading indicators under your direct control. Commission (A) is a lagging output that tells you what happened weeks ago. Social reactions (B) and NPS scores (D) depend on others' behaviour and can move without any change in your effort.
+ **Why:** One week's mood isn't data about the rest of the year, and that holds for good weeks as much as bad ones. Big promises made on a high rarely survive Week 2. B treats the promise as the plan, when the reps are what get you there.
 
-4. **You've had a terrible week - two no-shows and three rejections. A fixed-mindset FC would likely:**
- - A) Ask their mentor which part of the approach to adjust
- - B) Re-listen to the last rejected call and identify what to change
- - C) Conclude the market is bad this month and scale back activity (correct)
- - D) Track the objection patterns across the three rejections
+4. **Ten cold calls in, you notice most people hang up within the first 15 seconds. What's the best next move?**
+ - A) Rewrite the whole script, opener and objection lines, before the next call
+ - B) Change only the opener, run the next batch, and see if people stay on (correct)
+ - C) Switch to WhatsApp messages, since calls clearly don't work for your market
+ - D) Keep the same script, since rejection is part of the numbers game anyway
 
- **Why:** Attributing results to external market conditions instead of examining specific execution is the textbook fixed-mindset move - it removes agency and creates permission to reduce effort. A, B, and D are all growth-mindset responses: each involves analysing what happened and generating a specific next action, which is exactly what Day 4's comparison table shows growth mindset doing.
+ **Why:** Each call is a rep you can analyse, and the loop is to adjust one thing and run it again. Changing only the opener tells you whether the opener was the problem. A changes everything at once, so you can't tell what helped, and C avoids the obstacle that builds the skill.
 
-5. **According to the "obstacle is the way" concept, what does every rejection on a cold call actually represent?**
- - A) Evidence that the prospect was not a suitable lead
- - B) A rep that builds the exact skill you're here to develop (correct)
- - C) A sign to shift your prospecting approach
- - D) Useful data only if the rejection includes specific feedback
+5. **A client meeting got tense in the middle when she pushed back on your questions, but at the end she thanked you for being straight with her. Asking her for a referral now feels awkward. What do you do?**
+ - A) Skip it today and ask again at a calmer moment a few months on
+ - B) Text her the ask later tonight, so it's less awkward for both of you
+ - C) Ask her there and then, before the meeting wraps up for the day (correct)
+ - D) Wait until she brings up a friend who might need some help
 
- **Why:** Day 4 states directly: "Rejection is the rep. The rep is the skill." The obstacle (rejection) and the skill acquisition are the same thing - you cannot get the skill without running the obstacle. A blames the prospect and produces no learning. C treats rejection as a verdict on the method rather than input to refine it. D conditions the value of the rep on receiving explicit feedback, which most calls will never provide.
+ **Why:** Asking for a referral after a hard conversation feels exposing, which is exactly why most FCs don't, and why the few who do build a pipeline that runs warm. The discomfort is the path. A and D feel more polite, but they're the easy choice that leaves you cold-prospecting.
 
-6. **Day 4 says fixed-mindset responses can usually be spotted by one specific word. What is the tell?**
- - A) "Maybe"
- - B) "I'm" - an identity claim (correct)
- - C) "Difficult"
- - D) "Not"
+6. **Two FCs from the same intake. One skips prep for small coffee meetings because "it's only coffee". The other spends 15 minutes prepping each one. Where is each likely to be in 12 months?**
+ - A) The one who preps is closing more, and the prep has become routine (correct)
+ - B) No real difference, since 15 minutes before a coffee is too small to matter
+ - C) The one who skips prep is ahead, since she fit more meetings into her week
+ - D) The one who preps has burned out from all the extra hours of work
 
- **Why:** Section 1 names the tell directly - fixed-mindset responses usually contain the word "I'm" because they convert a temporary situation into a permanent identity statement ("I'm not cut out for sales", "I'm not a finance person"). Growth-mindset responses contain a specific concrete next action instead. "Maybe" (A) is a hedge that doesn't signal mindset either way. "Difficult" (C) describes the situation, not the response style. "Not" (D) is misleading because it shows up in both fixed and growth responses ("I'm not cut out" vs "Not yet - what do I need to read?") - it's the surrounding identity claim that matters, not the negation itself.
+ **Why:** Each daily choice feels too small to matter, and compounded over months it's the whole game. The hard road gets easier the longer you walk it, while the FC who wings it keeps losing cases to peers who prepared. B is the exact thought that makes the easy choice feel safe every day.
 
-7. **You just had your best week ever - three closes and a packed calendar. What's the right response?**
- - A) Take a few easier days to celebrate; you've earned a breather
- - B) Set a higher monthly target to capitalise on the momentum
- - C) Keep running the exact same reps at the same intensity - a great week is no reason to ease off (correct)
- - D) Pivot to working only with higher-value prospects from now on
+7. **It's Week 1, and you're picking this week's one thing that scares you professionally. Which choice fits the rule best?**
+ - A) Pitch a savings plan to your uncle at Sunday's family dinner
+ - B) Run a full fact-find on a friend over coffee to get a head start on Week 8
+ - C) Re-read your Day 2 notes, since product knowledge builds confidence
+ - D) Message an ex-boss you haven't spoken to in years, just to catch up (correct)
 
- **Why:** The biggest trap after a great week isn't celebration - it's **complacency**. The wins you're enjoying this week came from reps you ran weeks ago; the pipeline that fills next month depends on the reps you run *this* week. Easing off now creates an empty pipeline 6-8 weeks later, which the FC will then misread as "the market got harder." A is the textbook complacency move. B reframes one good week as a forecast and sets you up to disappoint yourself. D narrows the funnel based on a single week's data and quietly cuts the volume that produced the win in the first place. The discipline is to ignore the feeling and keep doing exactly what worked.
+ **Why:** The rule asks for something uncomfortable but far from catastrophic, and every Week 1 example has zero selling in it. Catching up with someone you've lost touch with stretches you without a pitch. A and B both bring selling in weeks before you're trained for it, and C is what you'd do anyway, so nothing grows.
 
-8. **"Successful people form the habit of doing what unsuccessful people don't like to do." What is this principle actually saying?**
- - A) Successful people happen to enjoy hard work more than others do
- - B) Hard work always pays off in the long run
- - C) Successful people aren't fond of the unpleasant tasks either - but their reason for doing them is stronger than their dislike (correct)
- - D) Liking your job is overrated; just push through
+8. **A teammate says, "Top FCs must enjoy cold-calling. I hate it, so this career probably isn't for me." What's the best reply?**
+ - A) If he hates calls that much, he should look for a role with no prospecting
+ - B) Most top FCs dislike it too, but their reason for calling outweighs it (correct)
+ - C) He'll come to enjoy calling once he's made a few hundred dials
+ - D) He should wait until he finds a way of prospecting he likes more
 
- **Why:** Day 4 spells this out - successful people don't *enjoy* the unpleasant tasks; they do them because the purpose behind the action outweighs the dislike. A misreads the principle as a personality trait. B claims a guarantee the principle never makes - discipline raises the odds, not certainty. D collapses the nuance into a slogan and misses the actual mechanism.
+ **Why:** The people who succeed here have the habit of doing what most people don't want to do, and they don't enjoy it either. Their reason for acting is stronger than their dislike. C promises a liking the lesson never claims, and D waits for an easy road that doesn't exist.
 
-9. **An FC who consistently picks the harder daily choice (dials over scrolling, prep over winging it) over twelve months will most likely find:**
- - A) The hard choices stay equally hard, but the results justify the strain
- - B) The hard choices start to feel easier, while peers who took the easy path face harder catch-up work (correct)
- - C) Burnout from sustained discomfort and a need to scale back
- - D) Roughly the same outcome as peers who took easier daily choices, since results depend mostly on luck
+9. **You've studied ILPs for two evenings and still can't explain how fund units are priced. Which next step fits the "not yet" reframe?**
+ - A) Tell prospects you focus on protection, since ILPs aren't your strength
+ - B) Move on to other topics and trust it'll click after you see a few cases
+ - C) Write down the exact part you can't explain and ask your mentor tomorrow (correct)
+ - D) Accept that you're more of a people person than a numbers person
 
- **Why:** Day 4 makes this explicit - the road that feels like hell at the start gets easier the longer you walk it; the road that feels like heaven at the start gets harder. Compounded daily discomfort produces compounded daily ease later, while compounded daily ease produces a compounded backlog of hard catch-up work. A misses the easing dynamic. C reframes sustainable discipline as burnout. D reduces an entire compounding mechanism to luck.
+ **Why:** "Not yet" turns "I don't understand ILPs" into a gap with a next step, and C names both. A and D turn a temporary gap into a permanent label, which is the fixed response. B leaves the gap open and hopes it closes on its own.
 
 ---
 

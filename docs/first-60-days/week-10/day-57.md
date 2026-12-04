@@ -634,61 +634,61 @@ This transparency builds trust. A client who chooses an ILP after this conversat
 
 ## Quick quiz
 
-1. **When does most of an ILP premium actually go into investment funds?**
-   - A) Year 1
-   - B) After Year 3 - the first 1-3 years have front-loaded fees (correct)
-   - C) Year 10
-   - D) Always 100%
+1. **A prospect, 31, wants to save $800 a month toward the down payment on a resale HDB flat she plans to buy in four years. Your teammate suggests an ILP "for better returns". What do you recommend?**
+ - A) An ILP in a bond fund, since lower risk suits a goal that's this close
+ - B) A wealth-focused ILP, since nearly all of its premium goes into funds
+ - C) An endowment or plain savings, since an ILP's early years go to charges (correct)
+ - D) An ILP, as long as she knows she's free to surrender it early if she must
 
- **Why:** ILP fee structures are front-loaded - in Years 1-2, insurance charges and admin fees can consume 40-85% of the premium, with only 15-50% allocated to units. By Year 3-5 the allocation approaches 100%. Year 1 (A) is actually the worst allocation period, not the best. Year 10 (C) understates how quickly allocation improves - it normalises well before then. Always 100% (D) is never true; there are always some ongoing insurance charges and admin fees throughout the policy life.
+ **Why:** ILP charges are front-loaded, so in the first few years much of her premium goes to insurance and fees, and surrendering in year four likely returns less than she paid. A short horizon rules an ILP out whatever the fund. A sounds careful, but a bond fund doesn't change the charges. D is the trap, because early surrender is exactly where she loses money.
 
-2. **Which client should NOT buy an ILP?**
-   - A) 30-year-old with 25-year horizon
-   - B) 50-year-old with 5-year horizon who needs the money (correct)
-   - C) Disciplined long-term investor
-   - D) Client who wants forced savings
+2. **Your teammate's ILP presentation explains the higher charges in the first years, shows only the 8% projection because "the 4% column looks weak", warns that surrender before year 10 likely returns less than paid, and states the death benefit. Which part will cause trouble later?**
+ - A) Warning about charges in the first years, which may scare the client off
+ - B) Showing only the 8% projection, leaving out the 4% and guaranteed values (correct)
+ - C) Warning that early surrender likely returns less than the client paid in
+ - D) Stating the death benefit, which pulls focus away from the investment side
 
- **Why:** A 5-year horizon is a textbook disqualifier for ILPs - front-loaded fees in Years 1-3 mean early surrender would almost certainly return less than premiums paid, and market exposure on a short horizon amplifies that risk. The 30-year-old with a 25-year horizon (A) fits the ideal ILP profile. Disciplined long-term investors (C) and clients who want forced savings (D) are both explicitly named as suitable ILP profiles in the day's content.
+ **Why:** The illustration has to show the guaranteed values and both projected rates, so the client plans around the low case too. A client sold on 8% who later sees much less feels misled, and that's where complaints and claw-backs come from. A and C feel like they cost the sale, but they're the honest parts that make the decision the client's own.
 
-3. **The two projected rates typically shown in an ILP illustration:**
-   - A) 2% and 6%
-   - B) 3% and 7%
-   - C) 4% and 8% (correct)
-   - D) Guaranteed only
+3. **A prospect, 30, has a 25-year horizon, but says she'd lose sleep if her savings dropped 20% and wants to know what she's guaranteed to get. What fits her?**
+ - A) An ILP in a conservative fund mix, since the bonds will soften any drop
+ - B) An ILP, since 25 years is long enough to ride out any market fall
+ - C) An ILP, showing her only the guaranteed column so she feels secure
+ - D) An endowment or CPF top-ups, since an ILP can't give her a floor (correct)
 
- **Why:** 4% and 8% are the industry-standard non-guaranteed illustrated rates used in Singapore ILP benefit illustrations - the low scenario for conservative planning and the high scenario for optimistic projection. These are not actual guarantees; they are illustration assumptions mandated by MAS for comparability. The other rate pairs (A and B) are not standard and would not match a real benefit illustration a client would receive. Showing guaranteed values only (D) would omit the non-guaranteed projections that MAS requires to be displayed alongside.
+ **Why:** A long horizon is only one test. A client who can't stomach a drop and wants a guarantee fits the risk-averse profile, and any one of the three wrong profiles rules out an ILP. A is tempting because it sounds like a fix, but even a conservative mix is fund-linked with no guaranteed return. B lets the horizon outweigh what she told you.
 
-4. **A client surrenders their ILP after 18 months because of a job loss. What outcome should you have warned them about at point of sale?**
-   - A) The policy reverts to a term plan automatically
-   - B) Early surrender within the front-loaded years means likely receiving back less than total premiums paid (correct)
-   - C) The insurer charges a flat $500 surrender fee only
-   - D) The fund value is frozen for 30 days pending final pricing
+4. **A prospect, 35, ticks "aggressive" on the risk questionnaire, then mentions he sold all his shares in the 2020 crash and has stayed out of the market since. How do you set his ILP fund mix?**
+ - A) Set a milder mix based on how he acted, and record why in his file (correct)
+ - B) Go 90% equity, as he ticked, since it's his own stated choice to make
+ - C) Put it all in the money market fund so he can't panic out again
+ - D) Go 90% equity but promise to call him whenever the markets drop
 
- **Why:** The front-loaded fee structure means that in the first 1-3 years only 15-70% of premium reaches the investment units; surrendering at 18 months means the accumulated fund value is almost certainly below total premiums paid. This is the key disclosure that must happen at point of sale so the client understands liquidity is restricted. Policies do not automatically revert to term on surrender (A). The surrender impact is structural, not a flat fee (C). A 30-day fund freeze (D) is not standard AIA policy.
+ **Why:** Match the mix to his real risk tolerance, and how he behaved in a crash says more than a box he ticked in a calm market. Recording the reason protects both of you. B follows his words, and if he panics again in a fall he sells at a loss. C overshoots, since a cash fund gives a long-term plan almost no growth.
 
-5. **A client with a 20-year ILP has watched markets drop 25% this year. She wants to switch all funds to cash. What is the correct guidance?**
-   - A) Approve immediately - capital preservation is always the priority
-   - B) Discuss the rebalancing policy: switching entirely to cash during a downturn locks in losses and removes long-term recovery potential; review her risk tolerance first (correct)
-   - C) Decline - fund switches are not permitted under AIA policy
-   - D) Advise surrendering the policy and restarting when markets recover
+5. **A retiree, 66, has $800,000 invested earning about 4% a year and plans to withdraw $56,000 a year. What's most likely to happen to her capital?**
+ - A) It stays intact, since she's only drawing what the fund earns
+ - B) It shrinks every year, and at this pace it will run out in time (correct)
+ - C) It keeps growing, since her withdrawals are below a tenth of it
+ - D) It stays flat, as long as she rebalances her funds every year
 
- **Why:** Switching entirely to cash during a 25% market drop crystallises the loss and removes the portfolio from the recovery that historically follows downturns - the opposite of sound long-term investment behaviour. The correct approach is to review her actual risk tolerance, not the one she thought she had when markets were up, and rebalance thoughtfully. Approving immediately (A) prioritises the client's emotional reaction over their 20-year financial interest. Fund switches are generally permitted in ILPs (C). Surrendering and restarting (D) would incur front-loaded fees all over again and is almost never the right advice.
+ **Why:** $56,000 is 7% of $800,000, more than the 4% she earns, so each year eats into capital and the line goes down. Capital is preserved only when the return is at least the withdrawal rate. A assumes a steady withdrawal is "just the returns" without checking the rate. Rebalancing in D manages risk but doesn't cover the shortfall.
 
-6. **Why is an ILP described as "investments wrapped in an insurance policy" rather than simply an investment account?**
-   - A) ILPs are taxed differently from direct investments under Singapore law
-   - B) The insurance wrapper provides forced savings, a death benefit, and tax-advantaged structure - but also adds insurance charges and admin fees (correct)
-   - C) ILPs are managed by AIA's fund managers rather than external fund houses
-   - D) The insurance wrapper guarantees the principal invested
+6. **Two prospects both say "I'll invest on my own." One has put $500 into an ETF every month for six years. The other has said it for three years and never started. Who is the autopilot ILP pitch right for?**
+ - A) Both of them, since an ILP adds insurance their own plans don't have
+ - B) The ETF investor, since he has shown he has money to invest each month
+ - C) The one who hasn't started, since the plan's job is to make it happen (correct)
+ - D) Neither, since anyone who wants to invest alone should be left to it
 
- **Why:** The insurance policy structure is what distinguishes an ILP from a direct unit trust - it adds a death benefit, forced-savings discipline, and a tax-advantaged wrapper, but those benefits come at a cost: insurance charges and admin fees that reduce net investment return. Tax treatment of ILPs versus direct investments in Singapore is not a material distinguishing factor for most retail clients (A). ILP funds are typically managed by third-party fund houses, not AIA itself (C). The wrapper explicitly does not guarantee principal - non-guaranteed returns are a core disclosure requirement (D).
+ **Why:** The autopilot plan earns its cost by keeping something happening when life gets busy, and that's what the second prospect lacks. The ETF investor already has the discipline and wants low-cost exposure, the profile where the wrapper's charges aren't worth it. B is tempting because he's proven he invests, but that proof is why he doesn't need the wrapper.
 
-7. **A 45-year-old client who is a sophisticated investor, already DCA-ing into ETFs monthly, asks whether an ILP adds value. What is your honest answer?**
-   - A) Yes - ILPs always outperform direct ETFs because of professional fund management
-   - B) Not likely - a cost-sensitive investor with existing discipline benefits less from the wrapper since the fees outweigh the forced-savings advantage (correct)
-   - C) Yes - the insurance wrapper eliminates market risk
-   - D) It depends entirely on the chosen fund, not the client's existing behaviour
+7. **A prospect, 27, with a 20-year goal and a habit of saving every month, says: "Reddit says ILPs are a scam." What's the best reply?**
+ - A) Say Reddit posters don't understand insurance and that AIA's plans are different
+ - B) Drop the ILP and offer an endowment so the meeting doesn't turn tense
+ - C) Show him the 8% projection to prove ILPs do make people money
+ - D) Agree it's wrong for some, show where he fits, and walk the full illustration (correct)
 
- **Why:** The ILP wrapper's main value propositions are forced savings discipline and the death benefit - both of which this client already has via his own DCA habit and separate life cover. Adding the wrapper means paying insurance charges and admin fees on top of fund management fees, which nets below what direct ETF investing would return. ILPs do not consistently outperform direct ETFs (A) - the wrapper costs reduce net return. The insurance wrapper carries full market risk (C); it does not eliminate it. Fund selection matters, but it is secondary to whether the client fits the product profile (D) - the wrong client with a great fund is still the wrong recommendation.
+ **Why:** The criticisms are fair for short-term and cost-sensitive investors, so agree with that and move the question to whether an ILP fits him. Showing the full illustration, including where it wouldn't work, lets him own the decision. A dismisses a concern he takes seriously. C answers doubt with the rosiest number, which feeds the distrust he came in with.
 
 ---
 

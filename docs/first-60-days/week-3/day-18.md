@@ -156,61 +156,61 @@ Your first 60 days is one of those 10X sprints. After that, you'll find the cade
 
 ## Quick quiz
 
-1. **What's the relationship between 10X targets and outcomes?**
- - A) 10X targets reliably produce 10X outcomes
- - B) 10X targets typically produce 2-4x outcomes (often 3x your original conservative goal) (correct)
- - C) 10X targets fail because they're unrealistic
- - D) 10X targets only work for top performers
+1. **Your teammate booked 8 appointments last month and plans for 8 again, "just working harder." You suggest aiming for 80, and she says that's impossible, so what's the point. What's your best answer?**
+ - A) Aim for 80, since with enough effort she'll get there by the month's end
+ - B) Aim for 12 instead, since a stretch she believes in is easier to keep
+ - C) The 80 isn't a forecast, it's there to force her to change how she works (correct)
+ - D) She's right, so she should keep 8 and focus on doing each one better
 
- **Why:** The worked example in the lesson shows this clearly - a new FC who aims for $300K FYC typically lands at $150-200K, which is still 2.5-3x what a $60K-targeting peer achieves. A misrepresents the rule; the point is that even partial achievement of a 10X goal outperforms full achievement of a 1X goal. C is wrong - the content shows that missing a 10X target still produces outsized results. D is a common misconception; the principle works through activity volume, not innate talent.
+ **Why:** The 10x number is a forcing function. Planning for 80 makes her ask what she'd have to do differently, which a plan for 8 never does, and landing at 30 still beats 8. A treats 80 as a forecast, when the goal doesn't need to be hit in full to be worth setting.
 
-2. **When you miss a 10X target, the correct response is:**
- - A) Lower the target next period
- - B) Give up and try a different approach
- - C) Keep the target; increase the action (correct)
- - D) Analyse what went wrong before trying again
+2. **You aimed for 12 appointments in Month 2 and got 5. Your teammate says to lower Month 3 to 8 so you can build confidence. What's the 10X response?**
+ - A) Keep 12, and work out which activity to raise, like tripling outreach (correct)
+ - B) Lower it to 8, hit it, then build back up to 12 once you've got momentum
+ - C) Keep 12, and see how Month 3 goes before you change anything you do
+ - D) Raise the target to 20 to show you're serious, with the same activity
 
- **Why:** Principle 3 states explicitly: "targets don't get achieved by lowering them" - when you miss, the response is to raise activity volume, not reduce ambition. A is the "lazy response" the content calls out by name. B abandons the target and the activity discipline together. D sounds rational but the 10X Rule treats analysis as secondary to action; the content says "failure is feedback" - adjust and move, don't stop to analyse.
+ **Why:** The rule treats the effort as the problem, never the target, so a miss means raising the action. C keeps the number but changes nothing about the work. D raises only the target, and the rule needs bigger targets and bigger actions together.
 
-3. **What can you NOT 10X?**
- - A) Your outreach volume
- - B) Your study time
- - C) A client's buying decision (correct)
- - D) Your fear threshold
+3. **You sent 60 WhatsApp openers to old classmates this week. Most got no reply, but almost every reply came from the version that mentioned a recent catch-up. What's your next move?**
+ - A) Pause outreach for a while, since so many no-replies could hurt your name
+ - B) Rewrite the opener around the one that worked, then send the next batch (correct)
+ - C) Send the same opener to 60 more people, since volume alone will fix it
+ - D) Stop and rebuild your whole approach before you send another message
 
- **Why:** The content lists client outcomes explicitly under "it doesn't work for" - you cannot 10X something you don't control, and a client's decision to buy is theirs alone. A, B, and D are all listed under what the rule does work for (activity volume, study volume, and fear thresholds respectively), so 10X'ing each of them is correct and expected.
+ **Why:** The no-replies are feedback, and they show you which opener isn't working. Adjusting and going again keeps the volume and uses what you learned. C keeps the volume but throws away the lesson, and D treats the misses as a stop sign.
 
-4. **An FC misses their FYC target in Month 3. According to the 10X Rule, the correct response is:**
- - A) Reduce the Month 4 target to something more achievable
- - B) Take a week off to recover and reset expectations
- - C) Keep the target and raise activity volume - more calls, more outreach (correct)
- - D) Consult a mentor to identify if the goal was realistic
+4. **A prospect says she needs two weeks to talk it over with her husband. Your teammate, fired up about 10X, plans to message her every day until she signs. What's wrong with his plan?**
+ - A) Daily isn't enough, since 10X effort means calling her twice a day
+ - B) Nothing, since more follow-up is what wins more cases in the end
+ - C) He should send fewer but longer messages, to get the same effect on her
+ - D) Her decision isn't an input he controls, so 10X here only pushes her (correct)
 
- **Why:** Principle 3 is unambiguous: keep the target and increase action - the example in the lesson says to raise calls from 50 to 150/week and warm outreach from 10 to 30/week. A is the lazy response called out by name in the content. B reduces activity at the exact moment more is needed. D introduces a pause for analysis before acting; the 10X Rule treats action as the primary corrective tool, not reflection.
+ **Why:** The rule works on inputs you control, and a client's buying decision isn't one. Using 10X on her is the weapon the lesson warns about, and it strains a relationship that needs time. A and B apply the rule exactly where it falls apart.
 
-5. **A new FC is afraid to post on LinkedIn. According to Principle 5, the most effective way to overcome this fear is:**
- - A) Draft posts privately for a month before publishing
- - B) Study successful FC LinkedIn profiles first
- - C) Hit post - action precedes clarity, not the other way around (correct)
- - D) Ask their mentor to review their first post before it goes live
+5. **You promised to run a budgeting workshop for your church youth group. For a month you've held off fixing a date until the slides feel ready. What does the lesson suggest?**
+ - A) Fix the date and tell the group now, then build the slides toward it (correct)
+ - B) Finish every slide first, so you only commit once you know it works
+ - C) Sit in on two other workshops first, so you can copy a format that works
+ - D) Wait until you feel confident speaking, so the first session goes well
 
- **Why:** Principle 5 states that for fear, "action precedes clarity" - the only thing that kills the fear of posting is posting, just as the only thing that kills the fear of a cold call is making the call. A, B, and D all delay action under the guise of preparation, which is exactly what Principle 5 is designed to counter; the commitment and the doing are what generate the clarity and confidence.
+ **Why:** Commit first, figure it out after. A fixed date generates the learning and the push to finish, and the plan sharpens as you move. B is the backwards order the lesson describes, where you need to know how before you'll commit.
 
-6. **The 10X Rule works for activity volume but NOT for skill acquisition speed. This means:**
- - A) New FCs should limit practice sessions to avoid burnout
- - B) Doing 10X more calls won't necessarily make you 10X better at objection handling overnight - some skills need reps over time (correct)
- - C) Skills should be learned before activity is increased
- - D) Product knowledge is more important than prospecting volume in Year 1
+6. **You have 20 old contacts to call tonight. Before each call you spend ten minutes rehearsing what they might say, and an hour in you've made two calls. What's the best move?**
+ - A) Write a full script for each contact first, so every call feels prepared
+ - B) Switch to WhatsApp messages, since calling is what feels scary
+ - C) Dial the next number now, since making the call is what kills the fear (correct)
+ - D) Stop for tonight and try again tomorrow when you feel more ready
 
- **Why:** The content places skill acquisition in the "doesn't work for" category alongside relationships - some skills require time and repetition to internalise, not just more volume in a short period. A misreads the point; limiting practice sessions is not the lesson. C reverses the intended message - the lesson encourages action before full readiness, not waiting until skills are mastered. D is a prioritisation claim not supported by the content, which treats both product knowledge and activity volume as 10X-able inputs.
+ **Why:** Fear goes when you move, and thinking about it doesn't shift it. The rehearsal is thinking, and it's eating the hour. B and D dodge the call, so the fear is still waiting tomorrow.
 
-7. **Why is it unsustainable to run at 10X effort for 12 straight months?**
- - A) Clients become fatigued by high-contact advisors
- - B) Regulators may flag unusually high submission volumes
- - C) FCs who try to sustain 10X indefinitely burn out in Year 2 - the pattern that works is 10X sprints inside a sustainable yearly cadence (correct)
- - D) 10X effort produces diminishing returns after 6 months
+7. **It's Month 10 and you've run 10X since day one. You're sleeping five hours and snapping at your family. Your teammate says Principle 3 means you never pull back. What's right?**
+ - A) Push on, since easing off now would undo ten months of habit
+ - B) Strip back for a recovery period, then plan your next 10X sprint (correct)
+ - C) Drop 10X for good, since this proves the rule doesn't work for you
+ - D) Keep the activity but lower your targets, so the pressure eases
 
- **Why:** The "shadow side" section states this directly - the FCs who build 30-year careers run 10X sprints of 60-90 days inside a sustainable year, alternating with periods of 3-5X steady state and recovery. A and B are concerns not raised in the content. D invents a diminishing-returns timeline that the lesson does not support; the issue is human energy and health, not mathematical returns.
+ **Why:** No one sustains 10x effort for years. The pattern that lasts is sprints of 60 to 90 days, steadier stretches and recovery, and FCs who run 10X for 12 months straight tend to burn out in Year 2. Principle 3 is about not lowering a target after a miss, so D breaks it and does nothing for your sleep.
 
 ---
 

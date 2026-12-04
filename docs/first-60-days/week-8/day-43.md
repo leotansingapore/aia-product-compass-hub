@@ -605,80 +605,77 @@ _Source: Academy scripts library._
 
 ## Quick quiz
 
-1. **The warm-market survey approach is positioned to the prospect as:**
- - A) A free financial review
- - B) A 5-minute market survey to help you, a new FC, with required training (correct)
- - C) An insurance pitch
- - D) A product introduction
+1. **Halfway through a market survey, a friend from your old office says, "Just tell me which plan I should buy lah." Your RNF hasn't come through yet. What do you do?**
+ - A) Name the plan you know best, since she's asked you for it directly
+ - B) Say you can't advise until you're licensed, note it, and carry on (correct)
+ - C) Skip the last two questions, since she's clearly ready to talk plans
+ - D) Suggest she asks the agent who sold her the policy she has now
 
- **Why:** The survey is framed as a request for the prospect's help with a 5-minute market survey - friends almost always say yes to "help me out" when they wouldn't say yes to a sales pitch. Framing as a free financial review (A), insurance pitch (C), or product introduction (D) reverts to the very framing the warm-market script is designed to avoid - which collapses conversion.
+ **Why:** Before your RNF clears you can't sell or recommend anything, and the survey only works because "I'm in training" is literally true. B keeps it true and turns her question into a reason for the sit-down once you're licensed. A breaks that rule on the spot, however keen she is. C throws away the structured practice, which is the whole point of the survey.
 
-2. **The minimum number of warm market surveys to complete before moving into the application/proposal phase is:**
- - A) 5
- - B) 10
- - C) 30 (correct)
- - D) 100
+2. **You've got dinner booked with a uni friend on Friday, and he's on your survey list. How do you run it?**
+ - A) Call him on Wednesday to do the survey, so the dinner stays social
+ - B) Text him the typed survey message first, so he knows what's coming
+ - C) Keep it out of dinner and send him a 2-Liner Hook the week after
+ - D) Mention it over dinner and run the three questions there and then (correct)
 
- **Why:** 30 surveys is the floor - the first 5 feel awkward, surveys 6-15 the script starts feeling natural, and 16-30 is where you actually become good at tonality, pace, rapport, and the binary close. Below 30, you don't have enough reps for confidence on the phone. 100 (D) is excellent practice but not the stated minimum.
+ **Why:** When you're already seeing someone, you drop it mid-conversation and run the questions on the spot, and the appointment ask comes naturally before you leave. A sounds polite, but it adds a separate call that the dinner makes unnecessary and brings back the sales-call feel. B and C pick a text channel for someone you're about to sit across from.
 
-3. **In a cold call, the 4-second rule says the prospect decides three things about you almost instantly. Those three are:**
- - A) Polite, clear, prepared
- - B) Sharp, enthusiastic, expert (correct)
- - C) Friendly, knowledgeable, professional
- - D) Calm, informed, organised
+3. **A friend from poly is now an auditor, the one who always double-checks the group's trip costings. Which compliment fits her best on a survey call?**
+ - A) "You've always been so easy to get along with, you know."
+ - B) "Your new place looks amazing in your photos, really well done."
+ - C) "You caught that double booking in Bangkok that all of us missed." (correct)
+ - D) "Two promotions in three years, you've really done well for yourself."
 
- **Why:** The prospect's brain judges sharp (on the ball, respects their time), enthusiastic (worth hearing), and expert (knows the field) almost instantly - mostly from tonality, not words. Miss any of the three and the prospect takes control. The other options describe positive qualities but none capture the specific 4-second signal.
+ **Why:** She reads as a C profile, and C profiles want their thinking recognised, so C names one specific time her care paid off. A is the generic filler the rules cut. B praises the thing she owns instead of her. D would suit a D profile, who wants credit for results, but it misses what she values.
 
-4. **The pinpoint-driven cold-call script works because:**
- - A) It's shorter than a generic script
- - B) It surfaces the specific problem the prospect already half-knows they have, then offers a meeting about THAT problem (correct)
- - C) It uses the AIA brand to build credibility
- - D) It pitches a product directly so the prospect knows what's on offer
+4. **A teammate has done 9 surveys, all smooth. His RNF clears in two weeks, so he wants to stop and save his friends for real meetings. What's the best reason to keep going?**
+ - A) His tonality and pace need more reps to settle, or the stiffness follows him into real calls (correct)
+ - B) Each extra survey is a warmer lead now, so more surveys turn into more cases after licensing
+ - C) Thirty sets of answers will show him which products most of his friends are still missing
+ - D) Nine smooth ones likely means his friends are being polite, and he needs a few hard ones
 
- **Why:** The pinpoint script positions the meeting around the prospect's actual problem - not the FC's product - which is why prospects show up. Generic scripts get rejected because nothing in them maps to a problem in the prospect's head. Length (A) is irrelevant. Brand credibility (C) doesn't fix a generic ask. Pitching the product directly (D) is the exact mistake the script is designed to avoid.
+ **Why:** Thirty is a floor because tonality and pace only settle with reps, and below it he carries the stiffness into his real warm-market calls once he's licensed. C treats the answers as the point, when the practice matters far more than the data. B turns a practice tool back into a sales tool.
 
-5. **The 3-7-30 follow-up rule says: a prospect who answered "maybe later" should be followed up in:**
- - A) 1 day
- - B) 3 days
- - C) 7 days (correct)
- - D) 30 days
+5. **Your teammate's cold calls keep ending within seconds. He's rewritten his opener three times. He reads it slowly and evenly so he won't sound pushy, and starts by promising to take only a minute. What should he change?**
+ - A) Rewrite the opener again, with a stronger first line about what he offers
+ - B) Keep the words and fix the delivery: a bit quicker, more lift, no promise (correct)
+ - C) Slow down even more and drop his voice, so he sounds calm and trustworthy
+ - D) Open with his full title and the firm's name, so he comes across as expert
 
- **Why:** "Maybe later" is the 7-day follow-up window - long enough to give the prospect space, short enough that the original conversation is still fresh. 3 days (B) is the no-answer / no-callback window. 30 days (D) is for a met prospect with no immediate need. 1 day (A) is too aggressive and breaks the spirit of "later."
+ **Why:** The prospect decides in about four seconds whether you're sharp, enthusiastic and expert, and that comes mostly from tonality. His words aren't the problem. A slow, flat read sounds like a cold caller, and the promise to be quick tells them he doesn't believe he deserves the call. A is a fourth rewrite of the part that carries the least signal.
 
-6. **The math of rejection says roughly how many cold-call attempts produce one sale, end-to-end?**
- - A) 10
- - B) 25
- - C) 100 (correct)
- - D) 500
+6. **A Facebook lead tells you on a cold call, "I've got about $40k in the bank. I keep meaning to invest, but I'm scared I'll lose it." You'd planned to offer a hospital plan check. What do you propose?**
+ - A) A full financial review on Zoom, so you can spot every gap in her plan at once
+ - B) A hospital plan check first, since protection should come before any investing
+ - C) A fund factsheet by email, so she can look at the returns before you two meet
+ - D) A 30-minute Zoom on how to start investing without risking more than she can stomach (correct)
 
- **Why:** Industry average is roughly 100 attempts to make 1 sale - 100 calls produce 5-10 booked appointments, of which 30-50% actually meet, of which 30-50% close. The exact ratio varies by FC and segment but 100:1 is the reliable mental anchor. 10 (A) and 25 (B) underestimate and produce false expectations. 500 (D) overestimates and is demoralising without basis.
+ **Why:** Her pinpoint is fear of loss, so that becomes the meeting's agenda, and she shows up because the meeting is about her problem. B is what you wanted to offer, and the agenda comes from her answer. A is the generic review the close leaves out, and C sends product and returns before you've earned the time.
 
-7. **The metric a new FC should track in their first 60 days is:**
- - A) Closes per month
- - B) Appointments booked per week
- - C) Calls made per day (correct)
- - D) Premium written per month
+7. **A teammate is proud that he can answer any product question on a cold call. Prospects thank him and say they'll think about it, and almost none book. What's going wrong?**
+ - A) His answers run too long, and shorter ones would keep them curious enough to book
+ - B) He sells the product on the call, so they judge it with none of their situation in it (correct)
+ - C) He answers before he's built rapport, so his expertise comes across as a hard sell
+ - D) He covers the detail well, but needs a brochure after each call to back it up
 
- **Why:** Activity is the only metric the FC fully controls. Closes (A), appointments (B), and premium (D) are downstream outcomes of activity - they cannot be optimised directly. Tracking calls made per day (target: 20/day, 100/week, 400/month) is what produces the downstream outcomes mathematically. New FCs who track outcomes get demoralised by variance; those who track activity stay in motion.
+ **Why:** A prospecting call has one job, the meeting, so you sell your time, the clarity they'll get and yourself. Answering product questions in full hands them the product with nothing of their own situation behind it, and leaves them no reason to meet. A and D polish something he shouldn't be doing on the phone at all.
 
-8. **A prospect cuts you off with "Not interested" four seconds into a cold call. The most effective immediate response is to:**
- - A) Acknowledge they wouldn't be interested in something they haven't seen yet, then ask again for a short slot to show them what it actually is (correct)
- - B) Pause and ask "what specifically aren't you interested in?" - getting them to articulate the no often reveals it's a misunderstanding
- - C) Drop the call ask, offer to text them a one-pager instead, and let them come back to you on their own time
- - D) Treat the "not interested" as a clear no, thank them, and end the call - respecting it now keeps the door open for a different FC later
+8. **End of your third week: you made 100 calls and booked 2 meetings. A batchmate made 45 calls and booked 4. What do you change next week?**
+ - A) Drop to 45 calls and spend the time saved copying your batchmate's script
+ - B) Start tracking meetings booked instead, since that's closer to a sale
+ - C) Hit 100 calls again and keep logging them, whatever the bookings say (correct)
+ - D) Pause calling for a few days and rewrite your opener until it converts
 
- **Why:** "Not interested" inside the first 4 seconds is almost always a reflex objection - a social defence triggered by the format of the call, not a considered judgement on your offer. The reframe (A) names the defence ("you haven't seen it yet") and re-asks - it earns you the next 30 seconds, which is all you need to get to the real conversation.
- - **B is plausible but backfires.** Asking "what specifically aren't you interested in?" forces the prospect to *defend* the no out loud. A soft reflex becomes a firm position. You've made the call adversarial.
- - **C feels considerate but converts at zero.** Sending a one-pager replaces a verbal commitment with a passive read - prospects who couldn't say yes to 5 minutes on the phone will not read your PDF. It's the FC's pacifier, not the prospect's path forward.
- - **D treats every reflex as a real refusal.** If you accept the first "no" at face value on every cold call, you cannot hit the activity numbers - the math (100 calls -> 1 sale) assumes you handle reflex objections, not just real ones. Day 44 covers how to tell the difference between a reflex and a real no.
+ **Why:** In your first 60 days the only number that matters is calls made, and if you keep hitting it for three months the math is on your side. One slow week of bookings doesn't change that. A gives up activity for a script, and B and D both chase this week's outcome.
 
-9. **Setting a cold or warm appointment, the correct close is:**
- - A) Open-ended: "When are you free?"
- - B) One option: "How about Tuesday 3pm?"
- - C) Two specific options: "Tuesday 3pm or Thursday 7pm work better?" (correct)
- - D) Leave it to the prospect to suggest a time
+9. **A prospect has answered your last two follow-ups with "maybe later, quite busy now," always politely. Your teammate says two maybes means stop. What do you do?**
+ - A) Keep her on the list with a next date, and keep each follow-up short and useful (correct)
+ - B) Stop here, since two maybes in a row means she's not keen and you're a bother
+ - C) Call her tonight and ask her straight out whether she's interested or not
+ - D) Send one longer message making the full case, so she can decide once and for all
 
- **Why:** Two specific options create a binary decision - the prospect chooses between Tuesday and Thursday, not between "yes" and "no." Open-ended asks (A) create decision fatigue and invite delay. A single option (B) feels like a demand and removes their sense of control. Leaving it to them (D) gives them an easy way to defer indefinitely.
+ **Why:** She's still replying, and most conversions come between the 5th and 12th touch, well after the point where most new FCs give up. "Maybe later" isn't one of the reasons to drop someone: three ignored follow-ups, a request to stop, or a third clear no. B feels respectful, but it quits right where the follow-ups usually start paying off. C and D push for a decision she's told you she isn't ready to make.
 
 ---
 

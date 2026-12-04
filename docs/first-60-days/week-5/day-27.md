@@ -232,53 +232,53 @@ That's your scorecard's lower bound. Anything below it is below the EPS minimum,
 
 ## Quick quiz
 
-1. **The production formula is:**
- - A) Activities + Skills + Knowledge = FYC
- - B) Activities x Skills x Knowledge = FYC (correct)
- - C) Activities x Time = FYC
- - D) Skills x Experience = FYC
+1. **A teammate in Month 3 closes about 1 in 2 of her meetings and knows her products well. She makes around 10 outreach touches a week, and her FYC is low. What should she work on first?**
+ - A) Another 30 minutes a day of product deep-dives so she sounds even surer
+ - B) Role-playing her close with a mentor three times a week until it's sharp
+ - C) Her outreach volume, since good skill and knowledge can't lift 10 touches (correct)
+ - D) Higher premiums per close, so she earns more from each case she lands
 
- **Why:** The formula is multiplicative - zero in any one factor produces zero output regardless of the other two, which is why it's not additive. Activities plus skills plus knowledge (A) would let a factor near zero be partially offset by the others, which doesn't reflect reality. Time (C) is not one of the three factors; it affects compounding but isn't a stand-alone input in this formula. Experience (D) is not the same as skills, which are tracked through ratios and reps, not tenure.
+ **Why:** The three factors multiply, so the weakest one drags the other two down, and for her that's activity. Her close rate and product knowledge are already strong, so more of either barely moves the result. B is the right fix for an FC who is busy but can't close, which is the opposite of her problem.
 
-2. **"FYC x 4 in first 90 days" means:**
- - A) Your first-90-day FYC should be 4x a typical new FC's
- - B) Aim to reach ~4x your first-90-day production by Year 4 (correct)
- - C) Make 4x as many calls
- - D) Close 4x as many policies
+2. **Your scorecard for the last four weeks shows outreach of 95, 90, 60 and 35. Meetings held were 5 every week, with 1 close each week. If nothing changes, what is most likely?**
+ - A) Meetings and closes drop in about a month, since outreach feeds them (correct)
+ - B) Meetings hold steady, since you now need less outreach to book each one
+ - C) Closes start rising, since you have more time to prepare for each meeting
+ - D) Nothing much changes, since closes are what your income depends on
 
- **Why:** The benchmark is forward-looking: whatever you earn in your first 90 days is the base, and the goal is to quadruple that number by Year 4 as skills and knowledge compound on a consistent activity base. It says nothing about comparing to other FCs (A). It is a revenue trajectory, not an activity count (C) or a policy volume target (D). The value of this benchmark is that it makes first-90-day effort feel consequential beyond the immediate income.
+ **Why:** Outreach is the leading indicator: the meetings you're holding now were booked from outreach you did weeks ago. A drop in outreach shows up as fewer meetings and closes about 30 days later. B reads the steady meetings as a skill gain, but they're still running on the earlier, higher outreach.
 
-3. **If your outreach is high but close rate is 1 in 10, the weakest link is:**
- - A) Activities
- - B) Skills (correct)
- - C) Knowledge
- - D) Product selection
+3. **Last month you beat your outreach target every week, and about 1 in 12 touches booked an appointment. Only 1 in 4 of those appointments actually happened, and the ones that did closed at 1 in 3. Where does next week's effort go?**
+ - A) Rewrite your opener so more of your touches turn into bookings
+ - B) Double your outreach, since quantity is the lever you control most
+ - C) Role-play your close, since closing is where the income is decided
+ - D) Confirm each booking and make the meeting's purpose clear upfront (correct)
 
- **Why:** A close rate of 1 in 10 against an "acceptable" benchmark of 1 in 5 points directly to skills - specifically closing execution - as the bottleneck. High outreach (A) is already strong, so adding more activity would just compound inefficiency. Knowledge (C) is a secondary factor; modest product-depth improvement won't fix a poor close rate. Product selection (D) is a subset of knowledge, and the worked example diagnoses the same situation as a skills gap fixed by role-play, not product study.
+ **Why:** The funnel math is there to find the one leaking number, and here it's the show-up rate, since your set rate and close rate are already good. Confirmations and a clear reason to meet are what fix people not turning up. B is tempting because outreach is the easiest lever to pull, but that's the default when you can't see the leak, and here you can.
 
-4. **Why is the formula multiplicative (x) rather than additive (+)?**
- - A) It makes the math harder
- - B) If any one factor is zero, the result is zero - so all three must be non-zero every week (correct)
- - C) Because production compounds
- - D) So managers can weight factors
+4. **A teammate, 24, runs the call script well in role-play. But in every prospecting block she ends up tidying her lead list and never calls anyone over 40. She says older people won't trust someone her age with their money. What fix fits?**
+ - A) More role-plays with older prospects until the script feels smoother
+ - B) Find a young FC who built a book with older clients, and see how (correct)
+ - C) Calendar blocks and an accountability partner to keep her dialling
+ - D) More product study so she can answer older clients' harder questions
 
- **Why:** The multiplicative structure means a zero in any single factor collapses the whole output - zero activity means zero FYC regardless of skill or knowledge. Making the math harder (A) is incidental, not the point. Production does compound over time (C), but that's a separate idea about trajectory, not why the formula uses multiplication. Weighting by managers (D) is not mentioned; the formula is a personal diagnostic tool, not a management metric.
+ **Why:** She knows what to do and avoids doing it, which points to a belief, and skill training doesn't reach a belief. The fix is evidence: someone whose belief was different and whose results were different. A treats it as a skill gap she doesn't have, and C forces the activity without touching the reason she avoids it.
 
-5. **Running a personal scorecard weekly helps you:**
- - A) Compare yourself to peers
- - B) Diagnose the weakest of the three factors and focus the next week's effort on it (correct)
- - C) Feel better on good weeks
- - D) Hit monthly targets automatically
+5. **You're in your first month and have earned almost nothing, while a teammate who started with you has already closed two family cases. What does the FYC x 4 benchmark suggest you focus on?**
+ - A) Close any case you can this month so your income catches up with his
+ - B) Lower your Year 4 aim now, since your 90-day number will be small
+ - C) Build steady weekly activity and skill across the full 90 days (correct)
+ - D) Look past the first 90 days, since Year 4 income is what counts
 
- **Why:** The scorecard turns "vague feelings" into actual evidence, specifically so you can identify which of activities, skills, or knowledge is the weakest link and direct next week's energy there. The day explicitly says competitors are not the benchmark - you compete with your own last version (A). Feeling good (C) may follow, but it is not the diagnostic purpose. The scorecard does not automatically hit targets (D); it surfaces where to focus, which is a different function.
+ **Why:** Your first 90 days show your real work rate, and that rate is the base that grows about four times as skills and knowledge compound. So month-1 income matters less than the foundation you build across all 90 days. A chases this month's number and the comparison with him, and D misses that the 90 days are what set the Year 4 trajectory.
 
-6. **An FC with strong outreach but low close rate should:**
- - A) Do 2x more outreach
- - B) Study more products
- - C) Invest in skill reps - role-play, recorded meetings, feedback from a mentor (correct)
- - D) Lower their close-rate target
+6. **You chose a $2,400 a month EPS. A typical close earns you about $1,200 FYC, and you close about 1 in 4 meetings. You have 4 meetings in the diary this month. What does your scorecard tell you?**
+ - A) You're on track, since 4 meetings could easily turn into 2 closes
+ - B) You're short: 4 meetings points to 1 close, so you need about 4 more (correct)
+ - C) You're fine either way, since EPS pays out in line with your FYC
+ - D) You're one close short, so 2 more meetings should be enough to cover it
 
- **Why:** When skills are the weakest link, the fix is deliberate skill reps - role-playing the close, recording meetings, and getting mentor feedback - not more activity. More outreach (A) on a broken close rate just produces more failed closes; the worked example explicitly calls this the wrong diagnosis. Product study (B) offers modest improvement but won't fix execution gaps at the close. Lowering the target (D) masks the problem and is the equivalent of the lazy response described in Day 26.
+ **Why:** EPS is matched 1:1, so you only receive it when your FYC reaches the EPS you chose, which here takes 2 closes. At 1 in 4, your 4 meetings point to about one close, so you need roughly 8 meetings. D is the easy slip: at your ratio, 2 more meetings add only half a close.
 
 ---
 

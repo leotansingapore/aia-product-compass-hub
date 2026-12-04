@@ -204,61 +204,61 @@ The pattern: explain *why* you need the information *before* you ask for it. The
 
 ## Quick quiz
 
-1. **The "front-load the sales, back-load the servicing" principle means:**
- - A) Sell aggressively early, ignore clients later
- - B) Get the first sale done in-meeting; service happens over 20 years after (correct)
- - C) Charge upfront fees
- - D) Complete the onboarding before the first meeting
+1. **You're 30 minutes into a first meeting and still swapping stories with the prospect about her trip to Japan. She's relaxed, and 30 minutes are left. What do you do?**
+ - A) Keep chatting, since she's warm now and that will make the close easier
+ - B) Wrap up warmly and book a second meeting to go through her finances
+ - C) Go straight to your recommendation and price so there's time to close
+ - D) Move to the agenda and your mission line, then into discovery questions (correct)
 
- **Why:** The first sale opens a 20-year relationship - the real income and value come from the decades of annual reviews, claims support, and policy updates that follow. Front-loading the close respects both the meeting's purpose and the client's emotional context, which is hottest in the room. Selling aggressively and abandoning the client (A) is the opposite of the philosophy; upfront fees (C) and pre-meeting onboarding (D) are simply unrelated concepts not discussed in this framework.
+ **Why:** Long rapport is procrastination dressed up as connection. The meeting exists to reach a decision while the feeling is fresh, so D starts the structure in order with time still left for discovery and the close. B feels polite, but "let's continue next session" is how prospects drift off and ghost. C jumps to an answer before she has a problem to solve.
 
-2. **How much time in a 60-min meeting should you spend on rapport?**
- - A) 20 minutes
- - B) 30 minutes
- - C) 5 minutes max (correct)
- - D) As much as the client wants
+2. **A teammate's plan for a first meeting with a couple, first baby on the way: chat about the baby, agenda and mission line, show the CI plan's features and premiums, ask what worries them, close. Which step breaks the structure?**
+ - A) Chatting about the baby, since it's too personal for a first meeting
+ - B) Showing the plan's features and premiums before asking what worries them (correct)
+ - C) Asking what worries them, since it may make an expecting couple anxious
+ - D) Closing at the end, since a first meeting is too early to ask for a decision
 
- **Why:** The 5-phase structure allocates only 5 minutes to rapport - anything more is explicitly called "procrastination disguised as building connection." The remaining 55 minutes are where problems are discovered, desire is created, and the close happens. Twenty (A) or 30 (B) minutes on rapport consume the time needed for Phases 3, 4, and 5, which is precisely the pattern that leads to "let's continue next session" and eventual ghosting. Ceding time control to the client (D) loses the structured flow that drives closing rates.
+ **Why:** The order is strict. Recommendations and pricing come only after you've found the problem and built desire, and his plan puts features and premiums in front of the couple before they've named a single worry. D sounds gentle, but closing in the meeting is the whole point of front-loading the sale, and the servicing comes after.
 
-3. **The correct framing in Phase 4 (Create Desire):**
- - A) Features
- - B) Benefits (correct)
- - C) Prices
- - D) Comparisons
+3. **A prospect, 36, sits down and says, "So you're here to sell me insurance, right?" What do you do in the next minute?**
+ - A) Lay out the agenda, then tell him in one sentence who you help and how (correct)
+ - B) Promise him you won't sell anything today, so he can relax and open up
+ - C) Ask about his work and family for a while until he warms up to you
+ - D) Start your discovery questions so he can see you're there to listen
 
- **Why:** Phase 4 is about helping the client feel the solution, not understand the product - benefits describe what the plan does for the client's life (e.g., "$4,500/month at 65"), while features describe technical product attributes that mean little emotionally. Presenting features (A) keeps the client in analytical mode rather than desire mode. Introducing prices (C) in Phase 4 jumps the gun before desire is established, and leading with competitor comparisons (D) is not part of the 5-phase framework.
+ **Why:** He's already assuming the worst, and a clear agenda plus a one-sentence mission statement repositions you before that idea sets. B buys calm with a promise the meeting can't keep, since the last phase asks for a decision. C stretches rapport, and D skips the agenda, so he answers your questions still thinking you're a salesperson.
 
-4. **James asks for the close, the client goes silent, and James fills the silence with more product details. What is the most likely outcome?**
- - A) The extra information reassures the client and seals the deal
- - B) James loses momentum - speaking first after the close weakens his position (correct)
- - C) The silence means the client has already decided no
- - D) The additional detail triggers a referral
+4. **Late in a meeting, you've covered three worries a prospect, 41, raised: her parents' hospital bills, her retirement, and her income if she can't work. She likes the plan but seems unsure how it all fits. Which close suits her?**
+ - A) An urgency close: premiums usually rise after a birthday, so act now
+ - B) An option close: would she prefer the $280 or the $360 a month version
+ - C) A summary close that ties each of her worries to the plan and its cost (correct)
+ - D) A small-commitment close: fill in her KYC form now so you're ready
 
- **Why:** After asking for the close, the first person to speak loses - the client's silence is evaluative, not negative, and interrupting it with more information resets the decision clock and signals that James lacks conviction. The additional detail does not reassure (A); silence after a close is not a no (C); and unsolicited product dumps do not trigger referrals (D). The prescribed discipline is to count to 10 in your head and wait.
+ **Why:** The summary close is built for this: several benefits on the table and a client who needs them tied together. Once she sees how one plan answers all three worries, the decision gets simpler. B suits someone close but stuck on deciding, and D suits someone already 80% there, while she's still unclear on the fit.
 
-5. **A prospect says they are 80% ready to proceed. Which closing technique is best suited to this situation?**
- - A) Summary close - tie all benefits together
- - B) Urgency close - manufacturing a deadline
- - C) Small commitments first - get KYC or basic details started (correct)
- - D) Option close - ask them to choose between two products
+5. **A prospect, 34, likes your plan but wants to wait until after Chinese New Year, two months away. His birthday is in three weeks. Which urgency close is fair to use?**
+ - A) Tell him the plan is popular and might be withdrawn before then
+ - B) Show him what the premium rise at his next birthday costs him (correct)
+ - C) Say your manager can only hold today's price for him until Friday
+ - D) Skip any urgency, since bringing up timing will cost you his trust
 
- **Why:** When someone is 80% there, they need a low-friction pathway to yes - small yeses (KYC, basic details) compound into the final commitment without pressure. The summary close (A) is designed for clients who need multiple benefits tied together, not for someone already near-decided. Manufacturing urgency (B) destroys trust if there is no real time pressure. The option close (D) introduces product-choice friction for a client who has not yet chosen to proceed at all.
+ **Why:** Urgency works only when it's real, and a premium that goes up at his next birthday is a real cost of waiting. A and C invent pressure, and once he finds out, the trust is gone. D sounds careful, but it keeps back a real reason he'd want to know about before he decides.
 
-6. **During Phase 3, a client reveals they have no idea how much retirement savings they need. What is the FC's correct next move?**
- - A) Move immediately to Phase 4 and present a savings plan
- - B) Pause after the answer, let the client sit with the gap, and ask a follow-up question (correct)
- - C) Provide the number for them to reduce discomfort
- - D) Skip to Phase 5 and show the illustration
+6. **You've just asked, "Shall we go ahead?" The prospect looks at the numbers and says nothing. Five seconds pass and it feels awkward. What's the best move?**
+ - A) Add one more benefit so she has a fresh reason to say yes
+ - B) Offer a cheaper version in case the price is what's stopping her
+ - C) Ask "Any questions so far?" to keep the conversation going
+ - D) Stay quiet and let her be the first one to speak, however long it takes (correct)
 
- **Why:** Phase 3 is mostly questions and listening - the silence after a revelation is when the client processes the gap and often adds the most valuable emotional detail, which becomes the fuel for Phase 4. Moving to Phase 4 immediately (A) or jumping to Phase 5 (D) skips the pain-induction that makes a solution feel necessary. Providing the number (C) relieves the discomfort the FC needs the client to feel before desire for a solution can be created.
+ **Why:** She's weighing it, and she needs the silence to do that. After you ask for the close, the first one to speak loses. A and B are nervous talking, and each new detail or offer gives her one more thing to think about. C breaks into her thinking just as she's deciding.
 
-7. **Why must a personal mission statement be delivered in Phase 2, before any discovery questions?**
- - A) It is a compliance requirement
- - B) It repositions the FC from "insurance salesperson" to trusted advisor before the prospect forms a negative assumption (correct)
- - C) It replaces the need for rapport-building
- - D) It gives the prospect time to research the FC online
+7. **A prospect, 45, brings a list of nine policies she's bought over the years. Her worry is paying for her two kids' university. How do you run the conversation?**
+ - A) Start with the university gap, then use her policies to show how to fund it (correct)
+ - B) Go through all nine policies first, so you both know what she has before goals
+ - C) Set the list aside and present a new plan that covers the whole university gap
+ - D) Take the list home to study and book a second meeting to talk about the gap
 
- **Why:** Most prospects walk in expecting a salesperson - the mission statement reframes the FC's role in 6 seconds, before the negative assumption hardens and colours every subsequent question. Delivering it after discovery questions means the prospect has already filed the FC mentally as a product-pusher. It is not a compliance requirement (A), it does not replace rapport (C) - rapport still happens in Phase 1 - and it is not intended to prompt online research (D).
+ **Why:** Build the gap first. Once she sees why it matters, her policies become ammunition: here's what you have, and here's how it can fund the gap. Leading with nine policies as a list overloads her before the point is clear, even though the content is the same. C ignores resources she already has, and D pushes the decision to a next session.
 
 ---
 

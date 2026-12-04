@@ -152,61 +152,61 @@ A client who jumps to Layer 2 without Layer 1 is investing on a foundation that 
 
 ## Quick quiz
 
-1. **Under the one-third rule, which third should be locked in first?**
- - A) Short-term (daily necessities, bills, lifestyle)
- - B) Mid-term (house, wedding, kids' education)
- - C) Long-term - risk management and retirement (correct)
- - D) Whichever is easiest that month
+1. **A prospect, 28, takes home $4,500 a month. She says she saves whatever is left at the end of the month, usually a few hundred dollars. What change do you suggest first?**
+ - A) Track every expense for three months before changing how she saves
+ - B) Cut holidays and eating out first, since that's where the money leaks
+ - C) Move about $1,500 into long-term savings on payday and live on the rest (correct)
+ - D) Put the leftover into a higher-interest account so it grows a bit faster
 
- **Why:** The entire Day 2 reframe is to flip the default order - lock in the long-term third first, then let mid and short-term fill what remains. Short-term (A) and mid-term (B) are where lifestyle inflation eats the plan; prioritising them leaves the compounding bucket empty. "Whichever is easiest" (D) is precisely the default behaviour that leaves clients with one bucket and no plan by age 40.
+ **Why:** Saving what's left makes the long-term third the last bucket, and lifestyle inflation keeps shrinking whatever is left. Funding the long-term third first puts discipline into the one bucket that compounds, and the other two fit what remains. B feels disciplined, but long-term still only gets what's left after the cut.
 
-2. **What's the standard rule of thumb for death/TPD coverage?**
- - A) 3x annual income
- - B) 5x annual income
- - C) 10x annual income (correct)
- - D) 1x net worth
+2. **A prospect, 35, married with a toddler, has $40,000 in the bank, about eight months of take-home pay. He says that's his safety net, so he doesn't need insurance. What's the most accurate reply?**
+ - A) He's covered, since eight months is above the emergency fund range
+ - B) His savings can carry a retrenchment, but not years without his income (correct)
+ - C) He should grow the fund to two years so it can cover a serious illness too
+ - D) He should invest most of the $40,000, since cash in the bank earns very little
 
- **Why:** The Day 2 coverage table specifies 10x annual income for death/TPD - enough to replace income for roughly a decade while the family adjusts. 5x (B) is the rule of thumb for major critical illness, not death. 3x (A) is too low to sustain a family past the immediate shock. Net worth (D) is not the right metric because a young earner with low net worth but high income potential would be drastically underinsured.
+ **Why:** An emergency fund is built for temporary risks like losing a job, and his handles that well. Critical illness, disability or death can take his income away for years, and the family would run through $40,000 long before that ends. C still tries to retain a risk that is too big to retain, when the answer is to transfer it.
 
-3. **Which risk should be retained (not transferred)?**
- - A) Critical illness
- - B) Permanent disability
- - C) Temporary job loss (correct)
- - D) Hospitalisation
+3. **A prospect rides a motorcycle to work. He asks what to do about three things: his $900 phone, his own hospital bills, and his income if an accident leaves him disabled. Which plan fits how each risk should be handled?**
+ - A) Retain the phone, and transfer both the hospital bills and the income risk (correct)
+ - B) Transfer all three, since covering everything is always the safest choice
+ - C) Retain the hospital bills from savings, and transfer the phone and income risk
+ - D) Retain all three for now, and save up until he can afford proper premiums
 
- **Why:** Temporary job loss is the textbook case for retention - the planning response is a 3-6 month emergency fund, which is exactly the self-insure tool. The other three (critical illness, permanent disability, hospitalisation) are permanent or catastrophic risks that would exhaust any emergency fund and destroy long-term financial plans - Day 2's rule is clear: transfer what you cannot afford to retain.
+ **Why:** Transfer what you can't afford to retain. A lost phone is a small loss a sinking fund can absorb, while a large hospital bill or years of lost income could wreck his finances. B spends premium on a risk he can carry himself, and D leaves him holding the very risks that could ruin him.
 
-4. **A 32-year-old client earns $6,000/month. He has $20,000 in savings and no insurance. He says "I'm healthy, so I don't need insurance yet." Which reframes are accurate? (Select all that apply.)**
- - A) "You're right - start investing first, then protect later."
- - B) "Your emergency fund covers temporary income loss, but it can't replace your income if you're critically ill for years." (correct)
- - C) "Insurance is compulsory under MAS rules for working adults."
- - D) "Buying now locks in today's price and today's health - wait until after a diagnosis and you may face loaded premiums, exclusions on that condition, or be declined entirely." (correct)
+4. **A prospect, 40, earns $96,000 a year and has two kids. She has $900,000 of death and TPD cover and a private hospital plan, and nothing else. Using the coverage guides, where is her biggest gap?**
+ - A) Death and TPD, which she should top up to $960,000 before anything else
+ - B) Early critical illness, where she has nothing against a guide near $190,000
+ - C) None worth raising, so the talk can move on to her investments
+ - D) Major critical illness, where she has nothing against a guide near $480,000 (correct)
 
- **Why:** Both B and D are accurate. B targets the blind spot in Section 2 - the client is confusing his $20k emergency fund (designed for temporary income loss) with a substitute for permanent-risk coverage; $20k cannot fund years of critical illness recovery or replace a family's income after death. D targets the cost-of-waiting trap from Section 5 - every year of delay raises the premium, and one diagnosis can make him uninsurable for the very condition he's worried about. A validates the wrong sequencing. C is factually false - health insurance is not legally compulsory for working adults.
+ **Why:** Ten times her income is $960,000, so her death cover is close to the guide. Five times her income for major critical illness is $480,000, and she has none, though recovery can keep her out of work for years. B is a real gap too, but at two times income it's the smaller one.
 
-5. **Under the one-third rule, where do insurance premiums belong?**
- - A) Short-term third, because they are a monthly expense
- - B) Mid-term third, because they protect near-term goals
- - C) Long-term third, because they protect the 40-year version of the client (correct)
- - D) It depends on the type of policy
+5. **A friend, 30 and healthy, plans to buy critical illness cover at 35, once the wedding is paid off. At 33 he's treated for a thyroid problem and recovers fully. What's most likely when he applies at 35?**
+ - A) Standard rates, since he had fully recovered before he applied
+ - B) A higher premium for his age, and maybe a loading or a thyroid exclusion (correct)
+ - C) Only the increase for his age, since a recovered condition can't count against him
+ - D) An automatic decline, since any past diagnosis rules out new cover for good
 
- **Why:** Day 2 explicitly states that risk management and retirement live in the long-term third because "protection and accumulation are playing the same game" - protecting the decades-long version of the client. Treating premiums as a short-term expense (A) is the framing that causes clients to cancel policies during tight months. Mid-term (B) misreads the time horizon. "Depends on policy type" (D) is a dodge - the one-third rule categorises all risk management as long-term without exception.
+ **Why:** Waiting costs him twice. The premium rises with age, and a diagnosis, even one he recovers from, lets the insurer load the premium, exclude the condition or decline him. A and C assume recovery resets his record, which is the bet he made by waiting. D overstates it, since a decline is one possible outcome among three.
 
-6. **A client asks how much critical illness coverage she needs. Her annual income is $60,000. According to the rule of thumb, what range should you recommend?**
- - A) $60,000-$120,000
- - B) $120,000-$300,000 (correct)
- - C) $300,000-$600,000
- - D) $600,000 or more
+6. **A prospect, 29, has $10,000 saved and no insurance. She wants to put $800 a month into a stocks app. Which reply explains the order the right way?**
+ - A) "Honestly, investing without cover is a rookie mistake. Let's sort that out first."
+ - B) "Sure, start with the $800. We can look at protection once the portfolio grows."
+ - C) "Good plan. Before you commit, what happens to the $800 if illness stops your pay?" (correct)
+ - D) "I'd put that $800 into a critical illness plan instead. I can show you one today."
 
- **Why:** The Day 2 table gives two CI benchmarks: early CI at 2x annual income and major CI at 5x. For $60,000 income that gives a range of $120,000 (2x) to $300,000 (5x), which is exactly option B. A ($60k-$120k) undershoots the early CI floor. C and D overshoot the major CI ceiling without clinical justification.
+ **Why:** Risk management sits under wealth accumulation, and you explain that order without shaming her or selling. C keeps her goal and asks the question that shows why the floor comes first. A has the right order but shames her, B builds on a floor that isn't there, and D turns the talk into a pitch.
 
-7. **A client has no emergency fund, no insurance, and wants to start an investment portfolio. Using the three-layer model, what is the correct sequencing advice?**
- - A) Start investing immediately - time in the market beats timing the market
- - B) Build the emergency fund and risk management layer first, then add investment layer (correct)
- - C) Split contributions equally across all three layers from Day 1
- - D) Focus on wealth preservation first since it has the longest time horizon
+7. **A prospect, 31, says: "I'd rather invest the $150 a month premium myself. In ten years I'll have enough to pay any big medical bill." What is the biggest flaw in his plan?**
+ - A) A diagnosis before the pot grows leaves him short, and maybe uninsurable after (correct)
+ - B) Markets could fall, so his pot may come in well under what he expects
+ - C) Nothing, as long as he invests the $150 every single month without fail
+ - D) He should hold the $150 in cash instead, since shares are too risky for this
 
- **Why:** The three-layer model is explicitly sequential - Layer 1 (risk management) must be funded before Layer 2 (wealth accumulation), because a single uninsured event can force liquidation of investments at the worst moment. A is a finance cliche that ignores the risk floor. C sounds balanced but leaves the client exposed precisely as their investment balance grows. D inverts the pyramid entirely - wealth preservation (Layer 3) is built last, not first.
+ **Why:** For the next ten years his pot is too small to carry a critical illness, and once he's diagnosed no return can buy back his insurability. That's a catastrophic risk, the kind you transfer. B is a real risk, but even if markets do well, his plan has no answer for an illness in year two.
 
 ---
 

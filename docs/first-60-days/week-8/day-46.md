@@ -216,61 +216,61 @@ After 100 classifications, your intuition sharpens. By Month 3, you'll read new 
 
 ## Quick quiz
 
-1. **A D-style client wants:**
- - A) Data and thorough analysis
- - B) Warm relationship-building
- - C) Fast, efficient results and control (correct)
- - D) Recognition and stories
+1. **A prospect, 29, an events planner, greets you warmly, asks how you got into this, tells you about her Bali trip, then asks, "Do you have other clients like me?" You'd planned to open with a coverage table. What now?**
+ - A) Open the coverage table, since she'll need the numbers to decide anyway
+ - B) Share how clients like her used the plan, and keep the numbers to a summary (correct)
+ - C) Steer her back to the agenda politely, since chatting time isn't planning time
+ - D) Slow right down and suggest she take a week to discuss it with her family
 
- **Why:** The D-style is motivated by results and control - they want efficiency, clear options, and a fast bottom line. Data and thorough analysis (A) is the C-style preference. Warm relationship-building (B) is the S-style priority. Recognition and stories (D) describe the i-style. Confusing these motivations is the most common DISC mismatch in client meetings.
+ **Why:** Her chattiness, interest in your story and "who else is like me" point to i-style, and an i buyer cares more about who and how than about the data. Stories about similar clients and a short summary fit how she decides. A is the classic mismatch, since spreadsheets drown an i, and C reads as cold and all-business to her.
 
-2. **A C-style client is killed by:**
- - A) Data and detail
- - B) Emotional sales tactics and missing limitations (correct)
- - C) Written materials
- - D) Long timelines
+2. **A prospect, a lecturer, read up on the plan before you met, asked what happens to the bonus if returns fall, and noted every answer. Which line in your teammate's follow-up will most likely lose her?**
+ - A) "Attached is the full illustration with the guaranteed and non-guaranteed parts."
+ - B) "The surrender charge in the early years is on page 3, since you asked about exits."
+ - C) "Honestly, my clients who signed up love it. You'll feel so much more secure too." (correct)
+ - D) "No rush on this. Let me know which parts you'd like to go through in more detail."
 
- **Why:** C-style clients are accuracy-driven and highly skeptical of anything that feels like a pitch - emotional tactics feel manipulative to them, and glossing over limitations destroys trust immediately. Data and detail (A) are what they want, not what kills the sale. Written materials (C) are actively encouraged for C-profiles. Long timelines (D) are acceptable to them because they prefer not to be rushed into decisions.
+ **Why:** Her research, precise questions and notes point to C-style, and a C buyer is put off by emotional tactics and by testimonials standing in for facts. C leans on both. A and B give her the data and limitations she's looking for, and D respects that she won't be pushed into a same-day decision.
 
-3. **DISC is best described as:**
- - A) A personality test
- - B) A tool for dialogue and communication adaptation (correct)
- - C) An IQ measure
- - D) A job-fit assessment
+3. **A prospect, 36, speaks softly, lets you do most of the talking, says she'd want to check with her husband, and has a page of written questions about exclusions. How do you run the rest of the meeting?**
+ - A) Keep it slow, answer each question fully, and give her written material to take home (correct)
+ - B) Tell a warm story about a similar family so she feels sure before she goes
+ - C) Give her two or three options and ask her to pick one before you leave today
+ - D) Match her pace at first, then move to a close once she seems comfortable
 
- **Why:** DISC measures behaviour styles, not personality, intelligence, or job suitability - it is explicitly a communication and adaptation tool. The key distinction is that DISC is descriptive and situational, not diagnostic or fixed. Calling it a personality test (A) implies it defines who someone is. IQ (C) and job-fit (D) assessments measure cognitive and competency dimensions that DISC does not address.
+ **Why:** A soft voice, listening, wanting her husband's view and detailed written questions read as an S and C blend, which wants slow, thorough and written. Material she can take home respects both sides. C and D push for a decision, which kills the sale with an S, and B's story without data does little for her C side.
 
-4. **A client walks in, shakes hands briefly and firmly, and immediately says "What do you have for me today?" This signals:**
- - A) S-style - they want to ease in with small talk first
- - B) C-style - they've pre-researched and want data
- - C) D-style - they want efficiency and a fast bottom line (correct)
- - D) i-style - they're testing whether you're engaging enough
+4. **Your natural style is high i: stories, energy, connection. Tomorrow you meet an accountant a friend calls "very precise, reads every clause." If you run your usual meeting, what's most likely?**
+ - A) He'll hear your stories as a pitch and trust you less without the data (correct)
+ - B) He'll warm up after the first story, since nearly everyone likes a good one
+ - C) He'll ask to bring his wife along, since he needs more time with family
+ - D) He'll push you to skip ahead and ask him for a decision on the spot
 
- **Why:** A firm, brief handshake and an immediate "what do you have for me?" are classic D-style signals - impatient with small talk, wants the bottom line fast. S-style (A) clients open with "how are you?" and ease into conversation. C-style (B) clients ask detailed questions but tend to be reserved, not abrupt. i-style (D) clients are warm and talkative, not curt.
+ **Why:** A precise, clause-reading prospect is likely high C, and the i-to-C mismatch is that you tell stories while they want data. Stories without data feel like a pitch to a C, so trust drops. B assumes he responds the way you do, which is the trap the mismatch table warns about.
 
-5. **You are presenting to a client who takes detailed notes, asks about policy limitations unprompted, and seems skeptical of your social-proof story. You should:**
- - A) Tell more client success stories to build emotional resonance
- - B) Shift to a data-driven pitch - illustrations, fee structure, explicit trade-offs (correct)
- - C) Slow down and focus more on the relationship
- - D) Offer to reschedule once you have more printed materials
+5. **Your teammate tagged a prospect "S" after one call. Three weeks on, she asks for the bottom line and wants to decide, but he keeps running slow, no-pressure meetings. What's his mistake?**
+ - A) He should have had her take a DISC questionnaire before labelling her
+ - B) He's treating one early read as a fixed label and not adapting to her (correct)
+ - C) Nothing, since the first read is the most reliable one you'll ever get
+ - D) He should slow down further, since S clients take a while to trust
 
- **Why:** Detailed note-taking, probing for limitations, and skepticism of social proof are three clear C-style signals. The correct adaptation is to give them exactly what they are asking for: illustrations, fee structures, and honest trade-offs. More stories (A) will increase skepticism. Relationship-focus (C) is an S-style adjustment. Rescheduling (D) wastes the meeting already in progress when the right materials can be presented now.
+ **Why:** DISC describes patterns you see and doesn't define the person, and most people are blends. You make a quick read, commit, then keep adapting as new cues show up, and hers now point to D. C confuses the first read with the last one, and D doubles down on a label her behaviour has moved past.
 
-6. **An FC with a high D style is meeting a high S client. The most likely failure mode is:**
- - A) The FC gives too many data points
- - B) The FC moves too fast and comes across as aggressive to the relationship-oriented client (correct)
- - C) The FC tells too many stories
- - D) The FC skips the product entirely
+6. **Before a Project 1000 call to an old army friend known for being blunt and impatient, how do you adjust your approach?**
+ - A) Open with a long catch-up so he doesn't feel he's being sold to
+ - B) Send him a detailed brochure first so he has the facts before you call
+ - C) Tell him a client story first, so he sees others like him have done it
+ - D) Say why you're calling in one line, then offer two times to pick from (correct)
 
- **Why:** D-style advisors are wired for speed and directness, which clashes with S-style clients who need a slow, warm, relationship-first environment. The high-D FC will feel the S client is wasting time, push for a close too soon, and come across as aggressive - which is precisely what kills sales with S-profiles. Too many data points (A) is a D/C mismatch. Too many stories (C) is an i/C mismatch. Skipping the product (D) is not a DISC-driven failure mode.
+ **Why:** Blunt and impatient points to D-style, and a D wants you to get to the point and let them choose. One clear reason and two options respects his time and gives him control. A tempts because it feels friendly, but too much rapport-building is what kills it with a D, and C is a long story without a point.
 
-7. **In the DISC observation window, which cue best distinguishes a C-style from an S-style client?**
- - A) Eye contact warmth
- - B) Whether they arrived on time
- - C) Their opening question - "What are the details?" (C) vs. "How are you?" (S) (correct)
- - D) Whether they brought a notebook
+7. **Your natural style is high S, warm and patient. Ten seconds into your small talk, a prospect says, "So what's the plan?" You find it a bit rude. What's the professional move?**
+ - A) Keep your warm pace, since being yourself is what builds real trust
+ - B) Say you like to get to know clients first, then carry on as planned
+ - C) Drop the small talk and give him the bottom line and a few options (correct)
+ - D) Hand him the full illustration to read, since he seems to want details
 
- **Why:** The opening question is the clearest differentiator - C-style clients open with precision-seeking ("What are the details?" or "What's the agenda?") while S-style clients open with relational warmth ("How are you?" or "How's your week going?"). Eye contact (A) can overlap between the two styles - both tend toward careful rather than dominant. Punctuality (B) and notebooks (D) are not reliable DISC indicators on their own.
+ **Why:** This is the S-to-D mismatch: you're warm, and he feels you aren't getting to the point. You're the professional, so you flex to his style, and for a D that means the bottom line and options to choose from. A sounds authentic but leaves the adapting to the client, and D treats him as a C when he asked for the plan.
 
 ---
 

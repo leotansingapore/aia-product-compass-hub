@@ -303,61 +303,61 @@ _Source: Academy scripts library._
 
 ## Quick quiz
 
-1. **The minimum number of market surveys typically recommended before moving to the next phase:**
- - A) 10
- - B) 30 (correct)
- - C) 50
- - D) 100
+1. **On a market survey call, an ex-colleague cuts in: "Honestly, I don't believe in insurance." What do you do first?**
+ - A) Acknowledge it, then go straight back to asking for a short appointment
+ - B) Ask what experience or view led him there, and listen before you reframe (correct)
+ - C) Explain why insurance is worth having, with an example of a real claim
+ - D) Thank him and end the call politely, since he has rejected the whole idea
 
- **Why:** 30 surveys is the stated minimum to get enough real practice and build a solid prospect list before moving to the next phase. 10 is too few to generate sufficient appointments and internalise the script. 50 and 100 are excessive for the warm-up phase and would delay progression unnecessarily. The 30-survey floor also ensures you've heard the most common objections and learned to handle them.
+ **Why:** He's rejecting the idea itself, and arguing with a concept dismissal only digs it deeper. Asking what shaped his view lets him tell you what he's actually rejecting, so you can reframe that part. A is the right move for a specific concern like being busy, but here it skips past what he said and reads as not listening.
 
-2. **When a prospect says "I'm not interested," the correct response is:**
- - A) Apologise and hang up
- - B) Send them information to change their mind
- - C) Acknowledge, reframe, and ask again for the appointment (correct)
- - D) Move on to the next person
+2. **A friend on a survey call says, "Can you just WhatsApp me the details? I'll read it when I'm free." What's your best reply?**
+ - A) Send her a summary of what you'd cover so she has something to look at
+ - B) Ask what shaped her view of financial advisers before you go any further
+ - C) Agree it's easier, say it only helps once it's fitted to her, and offer a time (correct)
+ - D) Tell her you'll message again once you're licensed, then end the call there
 
- **Why:** The objection-handling pattern is always: acknowledge, reframe, return to the appointment ask. "Not interested" is described as a reflex, not a rejection - the prospect hasn't seen the idea yet, so they can't be genuinely uninterested. Apologising and hanging up (A) surrenders the conversation immediately. Sending information (B) delays the meeting and removes your ability to tailor the conversation. Moving on (D) wastes a contact who may simply need a calm reframe.
+ **Why:** She accepts the idea and is objecting to this conversation right now, so it's a specific concern. Acknowledge it, give the reason, and return to the appointment ask: what you'd show her is only useful once it's tailored to her. A hands her a reason never to meet, and B treats a practical request as if she'd rejected the whole idea.
 
-3. **The ABCD Four Promises are used:**
- - A) At the end of the sale
- - B) In the Approach call
- - C) Before starting the Financial Health Review (correct)
- - D) After the proposal
+3. **At the end of a good meeting, a client gives you a colleague's number and says, "Just tell her I sent you." What's the best move before he leaves?**
+ - A) Thank him and call her tomorrow, with his name in your very first line
+ - B) Ask what made him think of her, and if he'd text her about you right now (correct)
+ - C) Ask him for two more names, since one referral rarely becomes a meeting
+ - D) Add her on Instagram first so she sees a few of your posts before you call
 
- **Why:** The four promises are the opening frame for the first real meeting (Financial Health Review) - they flip the tone from "being sold to" to "someone is here to help me" before data is gathered. Using them at the end of a sale (A) or after the proposal (D) is too late; the emotional frame needs to be set before questions are asked. The Approach call (B) is earlier, lighter contact - the promises are too formal for that stage.
+ **Why:** A name with no endorsement is a cold lead with extra steps, because the colleague has no idea who you are. His reason gives you something real to open with, and a text from him while you're in the room carries his trust to her before you call. A is the common move, but dropping his name on a stranger's call is not the same as him vouching for you.
 
-4. **A prospect says "What's the idea?" Your correct response is:**
- - A) Explain the full product over the phone to save time
- - B) Tell them it is about insurance and give a quote
- - C) Say you need illustrations in person and ask for an appointment (correct)
- - D) Send a brochure and follow up next week
+4. **You offer to draft a text for a client to send her friend about you. She hesitates: "Er, maybe later, let me see first." What do you do?**
+ - A) Send her the draft anyway, so it's on her phone whenever she's ready
+ - B) Ask for her friend's number instead, so you can make the intro yourself
+ - C) Remind her you grow mainly through introductions, then ask her once more
+ - D) Thank her for thinking about it, leave it there, and ask at her next review (correct)
 
- **Why:** The script specifically says: "To explain it properly, I'll need to show you some illustrations and discuss them in person." The goal of every Approach call is to book the appointment - not to explain the product. Explaining over the phone (A) eliminates the reason for the meeting. Giving a quote unsolicited (B) introduces price before value. A brochure (D) gives the prospect a reason to say no without ever meeting you.
+ **Why:** Hesitating over the text is a signal the relationship may not be strong enough to refer yet. Pushing now burns the thread, so park it with a polite thanks and ask again at the next review. C feels like following the ask-every-time rule, but asking twice in the same moment is the push that does the damage.
 
-5. **The referred market has close rates 3-5x higher than cold because:**
- - A) Referred prospects are wealthier on average
- - B) Trust is pre-transferred from the person who introduced you (correct)
- - C) FCs are more confident when calling referred leads
- - D) Referred leads have already bought from someone else
+5. **A new FC plans to work only her natural market this year and start asking for referrals "once I have enough clients to ask." What's the problem with waiting?**
+ - A) Her warm list runs out, and no referral habit is in place to replace it (correct)
+ - B) Her friends will feel used once they see she only sells to friends
+ - C) Referrals only come in the first months, while new clients feel excited
+ - D) Referred cases count for more on her targets than warm-list cases
 
- **Why:** The referred market's advantage is entirely about trust transfer - the referrer has already vouched for you, so the prospect arrives with their skepticism partially resolved. Wealth (A) is not a consistent pattern in referrals - it depends on the referrer's network. FC confidence (C) may be a secondary benefit, but it's not the cause of the higher close rate. Referred leads have not necessarily bought before (D) - they are new prospects, just warm ones.
+ **Why:** The natural market is finite, while referrals compound because each client served well can lead to two or three more. The ask is a habit you build at the end of every meeting, bought or not, so the referred market is growing before the warm list is used up. B is a worry about warm prospecting, but it says nothing about what she loses by holding back the ask.
 
-6. **An FC in Month 8 is still sourcing 90% of meetings from their natural market. The most likely root cause is:**
- - A) Their service quality is excellent
- - B) They have not been asking for referrals consistently (correct)
- - C) Their natural market is unusually large
- - D) They are not old enough to have a referred market
+6. **A teammate skips the four promises at the start of her fact-find meetings to save five minutes. What is she most likely to lose?**
+ - A) Honest answers, since prospects still feel they're about to be sold to (correct)
+ - B) A required disclosure, which leaves her exposed if a client complains later
+ - C) The urgency the promises create, which she needs to close at the first meeting
+ - D) Very little, as long as she stays friendly and asks good questions throughout
 
- **Why:** By Month 7-12, a healthy pipeline should be roughly 30% natural, 50% referred, 20% cold. Staying at 90% natural at Month 8 almost always means referral asks are not happening - the diagnostic is to count how many asks were made in the last 30 days. Good service (A) is necessary but not sufficient without actually asking. An unusually large warm market (C) delays the problem but doesn't explain the stalled transition. Age (D) is irrelevant - referred markets are built by asking, not by age.
+ **Why:** The promises flip the frame from being sold to into someone here to help, and the last one asks for full disclosure so the advice fits. Without that frame, a guarded prospect shares less, and a fact-find built on half the picture leads to weaker advice. D assumes friendliness does the same job, but the promises set the tone before the first question.
 
-7. **The "D" in the ABCD Four Promises asks the prospect for:**
- - A) Their date of birth and income
- - B) Full disclosure of personal information so the FC can make the best recommendation (correct)
- - C) A decision on whether to proceed
- - D) Details of their existing insurance policies
+7. **You draft a warm text: "Hey, the other day you said your company just changed its hospital plan. I'm doing a short market survey on how people our age think about cover. Let me know when you're free to chat." Which line needs fixing?**
+ - A) The first line, since bringing up his company's plan feels too personal
+ - B) The second line, since a survey makes the text sound too formal
+ - C) The last line, since it leaves him the work of picking a time to meet (correct)
+ - D) None of the lines, but the whole text should be cut to a single sentence
 
- **Why:** D stands for Full Disclosure - the FC explains that the more information the prospect shares, the better the recommendation can be tailored to their actual needs. Date of birth and income (A) are data points collected during fact-finding, not what the promise itself is about. Asking for a decision (C) is premature at the opening of the first meeting. Existing policies (D) are part of the fact-find, not the promise frame.
+ **Why:** A warm text should end with a question that's easy to answer, and a time is easiest to set when he only has to pick between two slots. "Let me know when you're free" makes him think, so it's easy to leave unanswered. A is the strongest part of the text: linking back to an earlier conversation keeps it from sounding random.
 
 ---
 

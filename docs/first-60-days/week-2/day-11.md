@@ -168,69 +168,76 @@ You don't need to quit anything. You just need to start shifting the mix.
 
 ## Quick quiz
 
-1. **In the cashflow quadrant, where is a self-employed doctor with their own practice?**
- - A) E
- - B) S (correct)
- - C) B
- - D) I
+1. **Your cousin teaches tuition from home and clears $8,000 a month. She says she's already "in B" because she has no boss and sets her own fees. What's the honest read?**
+ - A) S, because the income stops whenever she stops teaching (correct)
+ - B) B, because she owns her setup and answers to nobody
+ - C) E, because the parents paying her act as her employers
+ - D) I, because her teaching skill is an asset that pays monthly
 
- **Why:** S is defined as self-employed - you work for yourself, your income equals hours times rate, and income stops when you stop. A doctor in their own practice is the textbook S example: higher rate per hour than an employee, but still the sole productive unit. E requires working for someone else. B requires owning a system that others operate without you. I requires capital generating returns independently of your effort.
+ **Why:** B means a system that runs without you, and her income still depends on her teaching every class herself. That makes her S: a good rate per hour, but she is the product. B is tempting because she owns the setup, yet owning a job is still S. She has no employer, so E doesn't fit, and I needs capital at work rather than a skill.
 
-2. **Which of these are mechanisms that turn an FC from S into B over time? (Select all that apply.)**
- - A) Recruiting and mentoring a team of advisors whose production you earn override commissions on (correct)
- - B) Making more cold calls each week
- - C) A renewal income that produces recurring income regardless of daily effort (correct)
- - D) Selling the business
 
- **Why:** Both A and C are real S->B mechanisms - Day 11 names them as the two passive layers that compound together. The renewal income (C) is your past work paying you forward: every serviced policy generates income each year the client keeps it. Team overrides (A) are other people's current work paying you: when an FC you recruited and mentored sells a policy, you earn a percentage - income that arrives whether or not you sold anything personally. Most senior FCs who break the S-quadrant ceiling have built both layers deliberately. Cold calls (B) generate new active income but stay firmly in S - every dollar is one you personally produced. Selling the business (D) exits the career rather than transitioning quadrants.
+2. **Two FCs each earn $55,000 in first-year commission in Year 1. One sells plans that fit and checks in with clients every year. The other closes whatever is fastest, and a third of his policies lapse within two years. What does the lesson predict by Year 4?**
+ - A) About the same, since both started from the same first-year commission
+ - B) It hinges on recruiting, since renewals alone keep an FC stuck in S
+ - C) The first is ahead, since kept policies pay her each year without new work (correct)
+ - D) The second catches up, since replacing lapsed clients keeps his pipeline fuller
 
-3. **Non-recurring revenue means:**
- - A) Monthly income
- - B) You do the work once and get paid once (correct)
- - C) Income that can be cancelled anytime
- - D) Gig-economy pay
+ **Why:** A renewal commission is paid every year the client keeps the policy, so the first FC's well-serviced book keeps adding income that arrives regardless of that year's effort. The second keeps losing that layer, so each year he's closer to starting from zero. B misreads the lesson: renewals on their own already move an FC partway into B, and the team layer is a second lever on top.
 
- **Why:** Today's definition is precise: non-recurring revenue means you do the work and get paid once - the payment does not repeat without new work. Monthly income (A) can be either recurring or non-recurring depending on the structure. Cancellability (C) describes a different risk attribute. Gig-economy pay (D) is typically non-recurring but the definition is about the payment structure, not the delivery model.
 
-4. **A freelance graphic designer charges $5,000 per project. She works for herself and sets her own hours. Which quadrant does she occupy?**
- - A) E - she works under client contracts
- - B) S - she is self-employed and income stops when she stops (correct)
- - C) B - she owns her own business
- - D) I - design skills are an intangible asset
+3. **A Year-4 FC has steady production, a growing renewal income and a full diary. She wants her income to keep rising without adding hours. Which move adds a new layer, by the lesson?**
+ - A) Fill her weekends with appointments, since her close rate is proven
+ - B) Switch to products that pay all the commission in the first year
+ - C) Hire an assistant for admin so she can fit more client meetings in
+ - D) Start running recruit conversations and mentoring a few producers (correct)
 
- **Why:** Self-employment with personal delivery is the S definition. Her income equals her output - when she stops working, the income stops. Working under client contracts (A) does not make someone an employee; the key is who she works for and whether a system replaces her. Owning a business (C) requires a system running without her personal labour. Design skills are not capital generating passive returns (D).
+ **Why:** Team overrides are other people's current work paying her, so they grow when she recruits, trains and mentors, with no extra hours of her own selling. Year 3 onward is when the lesson has an FC running the recruit conversation herself. A and C still grow income only through her own time, and B moves her toward first-year-only commission, which the lesson counts as non-recurring.
 
-5. **An FC in Year 6 has 300 active clients, two junior associates she mentors, and a referral engine that generates 4 new leads per month without her active involvement. Which quadrant shift best describes her situation?**
- - A) Still in S - she is personally licensed and still serves clients
- - B) Transitioning from S into B - a system runs without requiring her daily effort (correct)
- - C) Fully in I - passive income now exceeds active income
- - D) In E - she is effectively employed by her clients
 
- **Why:** Today's progression table places Year 5+ FCs in a partial B position when they have associates, a content/lead-gen engine, or a referral network - all present here. She has not fully crossed into B (still personal delivery) and is certainly not in I (C), which requires capital returns exceeding active income. Retaining her licence does not keep her in S (A) if a system now generates leads without her. She is not employed by clients (D).
+4. **Week 3, no sales yet. Over kopi, an ex-colleague who's restless in her bank ops job asks a lot about your new career. What's the move that fits the lesson?**
+ - A) Hold off until you've closed a few cases and can talk from results
+ - B) Offer to introduce her to your upline, who runs the career conversation (correct)
+ - C) Pitch the career yourself and show her what overrides can pay
+ - D) Keep it social, since a career talk could cost you her as a future client
 
-6. **Why does school training make the E-to-B quadrant shift harder for most people?**
- - A) School teaches investment strategies that favour the I quadrant instead
- - B) School optimises students to follow instructions and defer to authority, reinforcing the E mindset (correct)
- - C) School discourages savings, leaving people without capital to invest
- - D) School teaches sales skills that only work in the S quadrant
+ **Why:** Recruitment starts as a referral: your part is the introduction, and your upline and the agency carry the recruiting conversation and the training. Her curiosity now is the warm-market window at its widest. A is the "get good first, then recruit" instinct the lesson calls expensive, and C has you running a conversation the lesson leaves to your upline until about Year 3.
 
- **Why:** Today's section on why most people never leave the left-hand side states this directly: "the entire education system is optimised to produce employees. You learn how to follow instructions, pass standardised tests, and defer to authority." School does not teach investment strategy at the level of quadrant I (A), nor does it explicitly discourage savings (C). School does not teach sales skills in any quadrant (D).
 
-7. **A new FC is debating whether to leave because Year 1 commissions are low. The cashflow quadrant lesson suggests the most important question to ask is:**
- - A) "Am I closing enough policies this month?"
- - B) "Is my renewal income growing in a way that will shift me from S toward B over time?" (correct)
- - C) "Should I move to an IFA model to access more products?"
- - D) "Is my hourly rate competitive with my corporate peer's salary?"
+5. **A new FC decides not to mention the career to any friends until Year 3, when he'll have a track record. What is most likely by then?**
+ - A) Several will have heard other advisors pitch, and his team starts years late (correct)
+ - B) His track record will make them say yes faster, so he loses little by waiting
+ - C) Not much changes, since friends who would join will join at any time
+ - D) The keen ones will come to him on their own once they see how well he's doing
 
- **Why:** The quadrant lesson reframes the career decision from monthly commission (S thinking) to whether the recurring-revenue engine is being built (B trajectory). A renewal income growing now will pay into the future regardless of this month's production. Closing count (A) and hourly rate (D) both measure S-quadrant performance. Moving to an IFA model (C) is a product-access question that doesn't change the quadrant logic.
+ **Why:** The warm-market window is widest now because his friends haven't yet heard a recruitment pitch, and by Year 3 they'll likely have heard several. The team layer also takes years to compound, so each year of delay is team production he never gets back. B is the credibility logic the lesson takes on directly: it sounds right, but compounding makes the wait expensive.
 
-8. **A Year-1 FC is wondering when to start thinking about recruitment. Based on Day 11, what's the strongest counsel?**
- - A) Wait until Year 3 - you can't credibly mentor anyone until your own production is stable
- - B) Refer warm-market candidates to your upline from Day 1 - your mentor and the agency system carry the deeper conversations and the training, while you build the recruiting muscle in parallel (correct)
- - C) Don't ever recruit - focus only on your own recurring income
- - D) Wait until you've passed CMFAS and hit your first MDRT before introducing anyone to the team
 
- **Why:** Recruitment is a long-horizon foundation, not a switch you flip in Year 3. The earlier you start passively referring people you'd genuinely want to work with - friends, ex-colleagues, family contacts - the larger your future team. The credibility concern (A) misreads the role: you're not solo-mentoring anyone yet, you're **sourcing** - your upline and the agency system run the recruiting conversations and the early training. C ignores team override as a real B-quadrant lever and caps your income at your own production ceiling. D conflates personal milestones with team-building - they're separate skills built in parallel, and the warm-market window is widest *now*, before friends have heard pitches from other advisors.
+6. **A friend runs an aircon servicing business, does every job himself and turns down growth because he can't trust anyone else with it. He asks how your career gets past that same wall. What's the honest answer?**
+ - A) FCs earn more per hour, so the ceiling sits higher than his does
+ - B) FCs don't need to hire anyone, so there's no S-to-B jump to make
+ - C) FCs start in B, since the agency hands them a system from day one
+ - D) Renewals move an FC into B bit by bit, without one risky leap (correct)
+
+ **Why:** The lesson says the S-to-B jump scares most self-employed people because it means hiring and giving up control in one go. In this career, renewal income builds the B layer gradually while you keep working in S. A is still S thinking, a better rate on the same hours, and C ignores that Years 1 and 2 put a new FC squarely in S.
+
+
+7. **A Week-2 FC writes his five-year plan: (1) sell plans that fit and service every client, (2) refer friends to his upline from Year 1, (3) spend each year's commission on upgrading his lifestyle, (4) review his renewal income yearly. Which step breaks his path across the quadrants?**
+ - A) Step 1, since servicing clients is S work that keeps him in S
+ - B) Step 2, since referring friends before Year 3 hurts his credibility
+ - C) Step 3, since spent commission leaves no capital to build an I layer (correct)
+ - D) Step 4, since renewals arrive on their own and need no reviewing
+
+ **Why:** I needs capital, and the lesson names lifestyle eating income as the reason most people never get there. Every dollar invested from commission is a vote for a future I, and step 3 leaves none to invest. Step 1 is what builds his renewal income, the B layer, and step 2 is the Day-1 referral habit the lesson recommends.
+
+
+8. **A Year-2 FC and a Year-8 FC with four productive associates both break a leg and can't meet clients for three months. What does the lesson predict for their income?**
+ - A) Both drop to near zero, since an FC only earns when she sells
+ - B) The Year-2 FC loses most; the Year-8 FC keeps renewals and overrides (correct)
+ - C) Both hold up well, since renewal income carries any FC through a break
+ - D) The Year-8 FC loses more, since a bigger book needs her to service it
+
+ **Why:** In Years 1 and 2 the FC is the only productive unit, so most of her income stops when she does. By Year 8, renewals on past policies and overrides on her associates' current sales keep arriving whether or not she sells that quarter. C credits a Year-2 FC with a renewal base that only starts paying in earnest from about Year 3.
 
 ---
 

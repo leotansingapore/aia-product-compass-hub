@@ -273,61 +273,61 @@ Some answer: "Actually, I'm concerned about that." That's gold - the real object
 
 ## Quick quiz
 
-1. **Implication Questions are designed to:**
-   - A) Gather factual information
-   - B) Make the client feel the consequences of NOT solving the problem (correct)
-   - C) Present product benefits
-   - D) Surface budget objections
+1. **Your Situation questions show a prospect, 33, relies only on her company's group hospital plan. She hasn't said it worries her. What do you ask next?**
+ - A) "If you left this job and fell ill, how would you pay the bill?"
+ - B) "How do you feel about relying on the company plan on its own?" (correct)
+ - C) "How would it feel to know you're covered wherever you work?"
+ - D) "Most people your age regret relying on that, don't you think?"
 
-   **Why:** Implication questions exist specifically to make the client feel the downstream weight of an unresolved problem - not to gather facts (that's Situation), not to pitch products (that comes after SPIN), and not to probe budget (that's handled in the CFR numbers section). The emotional impact of "what happens if this goes unaddressed" is what converts an implied need into an explicit, felt need.
+ **Why:** She hasn't acknowledged a gap yet, so the next step is a Problem question that lets her name it herself. A is an Implication question, and asking it before she owns the problem is scare-selling. C is Need-Payoff with no felt problem behind it, so it sounds like upsell, and D is a leading question she'll sense.
 
-2. **The most powerful thing about a Need-Payoff Question:**
-   - A) It names the product
-   - B) The client describes the benefits in their own words (correct)
-   - C) It gets agreement on price
-   - D) It tests urgency
+2. **You ask a prospect, 38, two kids: "If you couldn't work for two years, what would that do to the kids' plans?" Four seconds pass. She's looking down, brow tight, breathing slower. What do you do?**
+ - A) Ask if you're going too deep and offer to come back to it later
+ - B) Ease it with "Don't worry, that's what we're here to sort out"
+ - C) Stay quiet and let her answer in her own time, past ten seconds (correct)
+ - D) Rephrase the question more gently so it feels less heavy to answer
 
-   **Why:** When the client articulates the benefits themselves, they are buying - not being sold to. Need-Payoff questions don't name products (that's premature) or negotiate price (that's later). Urgency testing may be a side effect, but the defining power is that the client's own voice becomes the reason for acting.
+ **Why:** Moving eyes, a furrow and slower breathing are productive silence: she's forming a picture of what would happen. Speak before it lands and you get a surface answer that gives the Need-Payoff stage nothing to work with. A is the rescue for dead silence, when the eyes are glazed or on a phone. B dilutes the question with reassurance.
 
-3. **The Colombo Close is used:**
-   - A) At the very start of the meeting
-   - B) After presenting the product
-   - C) As the transition from SPIN into scheduling the next meeting + surfacing remaining objections (correct)
-   - D) During rapport building
+3. **Ten minutes into a first meeting, before the prospect has named anything that worries him, a new FC asks: "How would your family feel knowing they're protected no matter what?" What's the most likely result?**
+ - A) A polite "sure" with no weight behind it, since he hasn't felt a problem (correct)
+ - B) A strong emotional answer, since family protection matters to every parent
+ - C) He opens up about his worries, since the question invites him to talk
+ - D) He asks for a quote, since the question has shown him what a plan does
 
-   **Why:** The Colombo Close bridges a completed SPIN conversation into the next meeting - it pre-frames the follow-up, uses the client's own stated goals, names their budget comfort zone, and draws out hidden objections before you walk out. Using it at the start of a meeting (A) would be premature and manipulative. Using it after the product presentation (B) misses its main value, which is surfacing objections early enough to address them.
+ **Why:** Need-Payoff only works once the client has felt the problem. Before that it sounds like empty upsell language, so he agrees to be polite and gives you nothing to build on. B assumes the topic does the work, but the weight comes from the Problem and Implication questions he was never asked.
 
-4. **A client says "I know I should save more for retirement but haven't started." You've acknowledged the problem. What's the correct next move?**
-   - A) Jump straight to recommending a plan
-   - B) Ask a Need-Payoff question to have them describe what acting would mean
-   - C) Ask an Implication question to make them feel the consequences of not starting (correct)
-   - D) Summarise and close the meeting
+4. **A client, 36, has said she's worried about paying for her parents' hospital bills. You reply: "Sorting this out means you'd stop worrying, sleep better, and your siblings wouldn't need to chip in." What went wrong?**
+ - A) It brings her siblings into a decision that should be hers alone
+ - B) The benefits needed a cover amount attached to make them feel real
+ - C) Benefits belong before the Implication stage, so this comes too late
+ - D) You listed the benefits, when a question would let her say them (correct)
 
-   **Why:** The client has acknowledged the problem - the sequence now calls for Implication questions to deepen the felt need before moving to solution. Jumping to a recommendation (A) skips the emotional work that makes the client receptive. Need-Payoff (B) is the step after Implication, not before - the client needs to feel the consequences first, then articulate the benefits of acting.
+ **Why:** When you describe the benefits you're selling, and when the client describes them she's buying. A Need-Payoff question like "What would it mean to you if their bills were already handled?" gets her to state her own reason to act. B adds detail, but it's still your voice making the case.
 
-5. **You've just asked three Implication questions in a row. The client looks uncomfortable. What should you do?**
-   - A) Keep going - the discomfort is doing your work
-   - B) Reassure them everything will be fine
-   - C) Pivot to a Need-Payoff question to shift the emotional tone toward the solution (correct)
-   - D) Stop and present the product immediately
+5. **Your teammate ends a meeting with "So you should start this next month, right?" The client says "Yes, sure." Two days later she cancels the follow-up. What best explains it?**
+ - A) She forgot the details, and a recap message that night would have held her yes
+ - B) The push got her a yes just to end the moment, and that yes later reversed (correct)
+ - C) The question was too soft, and "Shall we sign today?" would have locked it in
+ - D) Next month was too far off, and she cooled down before the follow-up date
 
-   **Why:** Three Implication questions in a row crosses into emotional manipulation - the discomfort has done its work, and the balance must shift toward hope. A Need-Payoff question reframes the emotional tone from problem to solution. Continuing Implication questions (A) risks the client feeling cornered. Reassurance (B) dilutes the work already done. Jumping immediately to a product (D) skips the critical step where the client articulates the benefits in their own words.
+ **Why:** Words like "should" and "need to" press people into fake yeses, and a fake yes reverses later. "Is there a possibility we could look at starting something next month?" gives her room to say what she really thinks. C pushes harder, which only gets more of the same fake agreement.
 
-6. **Which of these is a correctly framed Need-Payoff question?**
-   - A) "Wouldn't it be great if your family was protected?"
-   - B) "Have you thought about how much retirement income you need?"
-   - C) "What would it mean to you to know right now that your retirement plan is fully on track?" (correct)
-   - D) "Are you aware that CPF alone won't be enough?"
+6. **You ask the Colombo Close. The prospect says, "Actually, I'm not sure about my money being tied up for so long." You were about to pack up. What do you do?**
+ - A) Note it and promise to cover it when you show the plan next week
+ - B) Treat it as a soft yes, since she hasn't said she won't go ahead
+ - C) Stay and talk it through now, since this one is her real objection (correct)
+ - D) Tell her most plans have some flexibility, then confirm next week
 
-   **Why:** A correctly framed Need-Payoff question is neutral, curious, and invites the client to articulate the value of solving the problem in their own words. Option A is a leading question - it presupposes the answer and feels manipulative. Option B is a Situation-level question gathering data, not a payoff question. Option D is an Implication-style challenge, not a benefit-elicitation question.
+ **Why:** The close is built to surface objections while you're still in the room, and her concern is the real one, so handle it before you walk out. A feels organised, but it moves the objection to the closing meeting. D answers with reassurance before you understand what worries her.
 
-7. **A client answers your Need-Payoff question with "It would be a huge relief - my wife worries about this too." What is the most important thing to do next?**
-   - A) Nod and immediately move to the product presentation
-   - B) Ask another Implication question to deepen the concern
-   - C) Wait for the full answer and let it sit - that sentence is the most valuable in the meeting (correct)
-   - D) Introduce the Colombo Close right away
+7. **During Implication, a prospect, 44, says firmly: "I don't believe in insurance. I'd rather keep my cash." What fits the lesson?**
+ - A) Ask why, then raise a view from people he respects, as a question (correct)
+ - B) Show him figures on how fast hospital bills can eat into cash
+ - C) Agree cash is safer so he stays relaxed, and move on to savings
+ - D) Tell him plainly that holding only cash is a mistake at his age
 
-   **Why:** The client's Need-Payoff answer is the emotional and motivational core of the meeting - it should be heard fully and allowed to land. Rushing to a product presentation (A) wastes the moment. Going back to another Implication question (B) reverses the emotional arc - the tone has shifted to hopeful and should stay there. The Colombo Close (D) is appropriate at the end of the full SPIN arc, not immediately after a single Need-Payoff answer.
+ **Why:** With a firm position, arguing turns the talk into you against him. Asking why first, then putting a respected third party's view to him as a question, makes him weigh his old view against people he already trusts. B and D are both you arguing, so he defends his position harder.
 
 ---
 

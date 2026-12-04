@@ -168,61 +168,61 @@ You're not starting from zero. You're starting with 60 days of structure, a team
 
 ## Quick quiz
 
-1. **Which phase are Weeks 1-5 part of?**
- - A) Fundamentals
- - B) Client game
- - C) Inner game (correct)
- - D) Graduation
+1. **You're having kopi with a friend from poly for the Reconnecting Exercise. She says she's been meaning to sort out her insurance and asks what you'd suggest. What fits the exercise best?**
+ - A) Go through her policies there and then, since she brought it up herself
+ - B) Say you'd like to look at it properly soon, and ask if she'll help you practise (correct)
+ - C) Steer the chat back to catching up, so nothing about your new job comes up
+ - D) Send her a brochure that night so she has something to read before you meet
 
- **Why:** Weeks 1-5 is the Inner game - how you think, how you spend time, the standards you hold yourself to. Fundamentals is Weeks 6-7 (financial knowledge into muscle memory). Client game is Weeks 8-10 (real prospects, fact-finds, proposals). There is no "graduation" phase in this program - Day 60 is a handover, not a finish line.
+ **Why:** The exercise has zero selling in it, and its last step is asking people to help you practise. B turns her interest into that ask, so she sees you in the new role without a pitch. A feels helpful because she raised it, but the catch-up becomes a sales meeting weeks before you're trained to run one. C throws away the opening she gave you.
 
-2. **What's the purpose of the Reconnecting Exercise?**
- - A) Close your first case
- - B) Build warm contact and let your circle see you in your new role - no selling (correct)
- - C) Collect policy summaries
- - D) Hit a target number of meetings
+2. **A teammate in Week 2 has a cousin who wants to buy a policy now, and asks why they should hold off until Week 8. What's the strongest reason?**
+ - A) Their product knowledge is still thin, and that's what clients judge them on most
+ - B) Family cases go to a senior FC, so the cousin would be handed over anyway
+ - C) The habits and standards built in the first weeks are what that meeting runs on (correct)
+ - D) Making the cousin wait a while will make them value the advice more later
 
- **Why:** Reconnecting is explicitly a *no-sell* warm-contact exercise so your circle associates your new role with presence, not pressure. Closing a case (A) comes later - you won't meet a real prospect until Week 8. Policy summaries (C) belong to existing-client servicing, not prospecting. Hitting a meeting target (D) would reintroduce the pressure the exercise is designed to remove.
+ **Why:** The program fixes the operator before it hands over the machine. How you think, spend your time and hold your standards is what shows up across the table, so a meeting held before that work is where shortcuts start. A sounds sensible, but memorised knowledge is getting cheaper every month and the people skills are what clients feel. B is a rule the program doesn't have, and D treats the wait as a sales tactic when its job is to get you ready.
 
-3. **Which value says "your teammate's win is your win; their miss is yours to notice"?**
- - A) Own the outcome
- - B) Truth before comfort
- - C) Better than yesterday
- - D) Lift the team (correct)
+3. **A prospect, 31, earns $5,000 a month, has $15,000 in savings and no insurance. He wants to put $1,000 a month into an investment plan he saw advertised. What do you raise first?**
+ - A) Whether $1,000 a month is the right amount, given what he's saving for
+ - B) Which of the funds in the ad have done best over the last five years
+ - C) Whether he'd rather start with a smaller amount to see how it feels
+ - D) What happens to his savings and that plan if he can't work for a year (correct)
 
- **Why:** "Lift the team" is the team-ownership value - their wins are yours, their misses are yours to notice. Own the outcome (A) is about individual accountability for what's on your plate. Truth before comfort (B) is about honest feedback over polite silence. Better than yesterday (C) is about personal compounding. All four matter, but only one explicitly makes teammates' outcomes your problem.
+ **Why:** The team protects the floor before chasing a ceiling. With no cover, one bad year would force him to stop the plan or spend the $15,000, and he'd be back at zero. A is a fair question for the next step, once the floor is in place. B and C both skip the floor and go straight to the investment.
 
-4. **A new teammate asks whether they should share a closing script that's been working well for them. According to team philosophy, what should they do?**
- - A) Keep it private until they've hit MDRT - then share
- - B) Share it immediately, because zero hoarding is the standard (correct)
- - C) Share only with the mentor, not the whole team
- - D) Wait for the manager to decide if it's appropriate
+4. **A client wants a large savings plan. After hearing her goals, you think a smaller, cheaper plan fits her better, and it pays you less. What do you do?**
+ - A) Tell her plainly what you'd recommend and why, then let her decide (correct)
+ - B) Sell her the large plan, since she asked for it and it's her money
+ - C) Sell the large plan now and suggest cutting it back at her first review
+ - D) Ask your manager to pick the plan so the call isn't only on you
 
- **Why:** "When the team wins, I win twice" - zero hoarding is explicit in the team philosophy. Hoarding until MDRT (A) protects ego, not outcomes. Sharing only with a mentor (C) is still hoarding with extra steps. Asking the manager for permission (D) outsources a decision the value already makes for you.
+ **Why:** The team tells clients the real answer even when it loses the sale. She's hiring you for your judgment, so she should hear it before she signs. B sounds respectful, but it hides what you think. C gets the bigger sale first and saves the honest answer for later, when it costs her money, and D hands away a decision that is yours to own.
 
-5. **The three-pillar philosophy puts "Protect first" at the foundation. Why does protection come before wealth accumulation?**
- - A) Insurance policies pay higher commissions than investment products
- - B) Clients are more emotionally ready to discuss protection
- - C) A single bad event can wipe out years of savings without a protection floor (correct)
- - D) MAS regulations require coverage before investments
+5. **You and a teammate are close on this month's activity board. You've found a WhatsApp opener that gets twice the replies of the usual one. What does the team's way of working say to do?**
+ - A) Share it once the month closes, so the race on the board stays fair
+ - B) Keep it to yourself for now, since the board rewards your own effort
+ - C) Post it in the team chat today, with a note on why you think it works (correct)
+ - D) Share it only if your teammate asks you how you've been getting replies
 
- **Why:** Protection is the floor - one uncovered event (CI, TPD, hospital) can force the client to liquidate investments at the worst moment, wiping out compounding. A is wrong and also the exact framing the industry should push against. B is empirically untrue - most clients find protection the least exciting topic. D is not a MAS rule; sequencing is a planning principle, not a regulation.
+ **Why:** The team shares what's working the moment it works, and you compete with who you were last month, so your teammate isn't the opponent. Waiting until the month closes (A) feels fair, but it holds back replies the whole team could be getting now. B and D are the same hoarding with a reason attached.
 
-6. **Your client is excited about growing their wealth and wants to skip directly to investments. According to the Day 1 philosophy, your best response is:**
- - A) Agree - client satisfaction comes first
- - B) Explain why protection must be funded first before chasing returns (correct)
- - C) Split the conversation: do investments now, revisit protection later
- - D) Defer to what their existing bank advisor recommended
+6. **Three weeks in, you've booked fewer catch-ups than two people who started with you. Which response fits "Better than yesterday"?**
+ - A) Track your weekly count against theirs and keep going until you've closed the gap
+ - B) Compare this week's count with last week's and pick one thing to improve (correct)
+ - C) Ask to move to a group that's going at a pace closer to your own
+ - D) Stop counting catch-ups until Week 8, when the real prospects start
 
- **Why:** Your job is to advise, not to agree. B respects both the client's goal and the sequencing that protects it. A mistakes customer service for advice. C sounds balanced but leaves the client exposed precisely when their investment money is building up. D abdicates the role you're being paid to play.
+ **Why:** The value keeps score against your own last version, and small reps only compound when you track them. B does both. A sounds driven, but it measures you against other people, which the value and the team's way of working both rule out. D drops the score just when the habits are forming.
 
-7. **"The close is the starting line, not the finish line." What does this mean for how you treat a client after a policy is issued?**
- - A) The FC's role ends once the policy is active
- - B) Follow-ups are optional but appreciated
- - C) Long-term presence across years and life events is the actual job (correct)
- - D) The client should self-manage from this point forward
+7. **A client you signed in your first year calls you years later. She's just been told she needs surgery and isn't sure what her policies cover. You have two new-prospect meetings that afternoon. What do you do?**
+ - A) Keep both meetings and send her the insurer's claims hotline number
+ - B) Tell her you'll go through all of it at her annual review next month
+ - C) Use the call to suggest topping up her cover while it's on her mind
+ - D) Call her back within the hour, even if it means moving one meeting (correct)
 
- **Why:** The first sale opens a 20-year relationship - annual reviews, claims help, life-event updates. That back-loaded service is where the real career (and real compensation) lives. A and D misread the role as transactional. B treats servicing as a nice-to-have; the whole pyramid model only works if you stay in the room.
+ **Why:** The team stays in the room for the first hospital bill, in Year 5 and in Year 15, because the close was the starting line. A gets her a phone number when she needs the person she hired. B makes her wait for a date that suits you. C turns her worry into a pitch.
 
 ---
 

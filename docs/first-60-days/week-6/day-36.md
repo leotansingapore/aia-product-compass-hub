@@ -105,29 +105,29 @@ If all four are ticked, you're ready to use TVM in a real prospect meeting. **Do
 
 ## Quick quiz
 
-1. **The proficiency bar for a TVM-ready FC is:**
- - A) Knowing all the formulas by heart
- - B) Solving 10 problems in 10 minutes AND running a live calc in under 90 sec (correct)
- - C) Owning a Casio FC-100V
- - D) Memorising the calculator manual
+1. **A prospect asks what $500 a month for 20 years at 6% grows to. You enter n = 240, i = 6, PMT = -500, BGN, and the screen shows a figure in the billions. What went wrong?**
+ - A) The mode should be END, and that alone explains the huge figure
+ - B) i should be 0.5 a month, and a ballpark check catches it early (correct)
+ - C) The PMT sign is wrong, so the calculator flipped the whole result
+ - D) n should be 20, and the figure is fine to quote with a caveat
 
- **Why:** The actual bar is performance under live conditions - speed AND smoothness in front of a real human. Knowing formulas (A) and owning specific hardware (C) are inputs to that performance, not the bar itself. The manual (D) is reference material, not a credential.
+ **Why:** With a monthly PMT and n in months, i has to be a monthly rate too, so 6% a year goes in as 0.5. That's the period mismatch, and the mitigation is writing "/12" next to i as you enter it. The ballpark habit from Problem 10 is what stops an absurd number reaching the client: $120,000 paid in can't become billions, and neither A nor C explains a figure that far off.
 
-2. **Why does the live-meeting speed test specify 90 seconds?**
- - A) MAS regulation
- - B) Below ~90 seconds, the client doesn't visibly disengage; above it, you start losing them (correct)
- - C) That's the average time of a TVM calculation
- - D) To match the speed of competing FCs
+2. **A prospect, 40, says: "I want what $4,000 a month buys today, from 65. How much do I need to save?" What's your first step on the calculator?**
+ - A) Solve for her monthly saving with $4,000 a month as the target
+ - B) Size the plan on $4,000 first, then add 2% at the end as a buffer
+ - C) Inflate the $4,000 to what it'll cost at 65, then size the plan (correct)
+ - D) Ask her to pick a return rate first, since that drives the rest
 
- **Why:** 90 seconds is the threshold where a client can still hold a thread of attention without checking their phone. It's not a regulation (A), not the average compute time (C is reverse causation), and not a competitive benchmark (D).
+ **Why:** Her goal is in today's dollars, so the inflation step runs first: work out what that lifestyle costs at 65, then solve for the saving that gets there. A is the forgetting-to-inflate error, and it would size the plan on a number far below what she'll need. B adds inflation at the wrong end and only once, which comes nowhere near 25 years of it.
 
-3. **A new FC scores 8/10 on the Day 28 practice problems but fails the live test (takes 3 minutes per question with the prospect waiting). The right next step is:**
- - A) Practise more problems in private
- - B) Practise the live test specifically - record yourself if needed (correct)
- - C) Switch to a faster calculator
- - D) Move on, these are edge cases
+3. **In your live test, all three answers were right and took about 80 seconds each. But you read them out as "PMT is negative 1,240" and kept your eyes on the screen. What's your read?**
+ - A) Passed, since the numbers were right and came in under 90 seconds
+ - B) Not passed, so go back and re-read Day 28 before testing again
+ - C) Passed, but switch to a faster calculator app before real meetings
+ - D) Not passed, so run more live reps on the delivery itself (correct)
 
- **Why:** The gap is *delivery under live conditions*, not knowledge. More private practice (A) builds knowledge they already have. The fix is more reps with the speaking-out-loud + person-watching-you constraints in place. Recording themselves makes the awkwardness visible; they fix it.
+ **Why:** The bar includes a client-friendly answer and running the calculator while looking at the person, and you missed both. Your numbers were right, so the gap is reps, not knowledge, which is why B is the wrong fix. A counts speed and accuracy, but a prospect who hears "negative 1,240" still doesn't know if she can get there.
 
 ---
 

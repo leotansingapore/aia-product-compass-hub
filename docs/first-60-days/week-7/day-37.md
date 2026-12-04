@@ -510,69 +510,69 @@ This is the lightest entry point in the warm-market half of the Approach. If a M
 
 ## Quick quiz
 
-1. **The core opener for a warm-market first meeting is:**
- - A) A direct pitch for term insurance
- - B) A product brochure walkthrough
- - C) A market-survey conversation asking for honest feedback (correct)
- - D) A price comparison against competitors
+1. **A friend from JC agreed to your market survey coffee. Twenty minutes in, she mentions her company just cut her hospital benefits. What do you do?**
+ - A) Pull up a hospital plan illustration on your phone while it's on her mind
+ - B) Keep asking about her, then at the end ask if she'd like a proper follow-up (correct)
+ - C) Leave the topic alone completely, since your message promised no pitching
+ - D) Send her a hospital plan brochure that night so she has something to read
 
- **Why:** the warm market already has opinions about you. The market-survey framing is true, removes sales pressure, and earns a real conversation. Direct pitches and brochures trigger the defensive reflex that kills warm relationships.
+ **Why:** A warm first meeting is for asking about them, sharing your why, and a soft ask at the end for a follow-up where you put numbers together. B keeps the promise in your message and still acts on what she told you. A turns the survey into a pitch the moment she lowers her guard, and D is the brochure the lesson tells you not to bring. C keeps the promise but leaves her gap with no next step.
 
-2. **When a warm contact says they "already have an agent", the real question to ask is:**
- - A) Whether the agent's commission is higher than yours
- - B) When the agent last actually checked in or did a review (correct)
- - C) Whether their existing policies can be cancelled
- - D) Which insurer the agent represents
+2. **A prospect, 28, single, has no hospital plan, no CI cover, no savings habit and nothing for retirement. At your second meeting, what do you recommend?**
+ - A) One plan that covers all four gaps, in case she doesn't meet you again
+ - B) The lowest-premium option for all four, so the total feels affordable
+ - C) A savings plan first, since starting the habit early compounds the most
+ - D) The one or two most urgent gaps now, and come back for the rest later (correct)
 
- **Why:** "having an agent" and "being serviced" are not the same thing. A large share of warm contacts are technically attached to an agent who has stopped contacting them, retired, or is their parents' agent they've never met. Surfacing the *actual* level of service - via a casual question, not a pitch - reveals whether there's a real relationship to respect or a vacuum you can step into.
+ **Why:** A first policy is the start of a relationship that can run for decades, and no one buys everything at one go. Covering the highest-priority gaps first earns you the right to return as her life changes. A feels thorough, but it oversells the first meeting out of fear there won't be a second. C picks the gap by your preference instead of by what's most urgent for her.
 
-3. **The correct sequence for a cold prospect is:**
- - A) DM -> meeting -> content
- - B) Content + credibility -> warm engagement -> value-first DM -> meeting (correct)
- - C) Cold call -> brochure -> meeting
- - D) Event -> business card -> email blast
+3. **Two FCs each get "Not now, thanks" from a prospect. One replies "Ok, no worries." The other replies "Totally fair. If anything changes, a new job or a baby, just drop me a note." A year later her dad has a stroke. What's most likely?**
+ - A) The second FC hears from her, since he gave her a reason to come back (correct)
+ - B) The first FC hears from her, since his reply put no pressure on her
+ - C) Neither hears from her, since both accepted her no without any argument
+ - D) She waits for one of them to call, since she was the one who said no
 
- **Why:** cold prospects don't agree to meetings with strangers. They agree to meetings with people who seem credible. Credibility is built via public content and thoughtful engagement *before* any ask is made. A cold DM without pre-frame gets ignored.
+ **Why:** "Ok, no worries" reads as the conversation being over, so reaching out again would feel awkward to her. The second reply names a future scenario, which gives her permission to come back when life shifts. B mistakes a closed door for a respectful one. Both replies accept the no, but only one leaves the door propped open.
 
-4. **Most first meetings that convert do so after:**
- - A) Touch 1 or 2
- - B) Touch 3 or 4
- - C) Touch 5 or later (correct)
- - D) The first phone call
+4. **Two friends both say they have an agent. One's agent reviews her plans every year and called when her baby was born. The other's agent hasn't contacted him since 2019. How do you handle them?**
+ - A) Offer both a free policy review, since a second look never hurts
+ - B) Leave both alone, since stepping in on any existing agent counts as poaching
+ - C) Leave the first one be, and stay visible to the second so he can decide (correct)
+ - D) Suggest both move their policies to you, since you'll be around for longer
 
- **Why:** industry data consistently shows over 60% of sales happen after the fifth follow-up touch. Most new FCs quit at touch 2 or 3 and attribute the loss to the prospect - when the real cause is a dropped follow-up.
+ **Why:** An agent who reviews, calls and checks in at life events is servicing the client, and that relationship isn't yours to disrupt. One who has gone silent has ended the relationship without saying so, but switching is still the client's call. B treats the two cases as the same, and D pushes a switch the lesson leaves to the client.
 
-5. **A "not now" prospect should go into:**
- - A) A deletion list
- - B) A nurture list with a monthly value touch and quarterly personal check-in (correct)
- - C) A re-pitch list every week
- - D) The same pipeline as "hot" prospects
+5. **Six weeks in, you've messaged your 20 closest friends and family. Most said yes, and now your diary is empty. What's the best next step?**
+ - A) Move to cold leads, since your warm market has now been used up
+ - B) Message the same 20 again, this time with a different opener
+ - C) Go through all your contacts for ex-colleagues, classmates and old friends (correct)
+ - D) Wait a few months for your closest 20 to have new needs, then go again
 
- **Why:** "not now" rarely means "never." A structured nurture cadence (monthly value + quarterly personal + life-event touches) keeps you top-of-mind for 6-12 months so you become the first call when circumstances change. Deleting discards future revenue. Weekly re-pitches burn the relationship.
+ **Why:** The people you message every week are the Hot ring, which is small and runs out first. The semi-warm ring of ex-colleagues, classmates and drifted friends is the largest pool, and almost no one has reconnected with them yet. A is the panic move the lesson warns about: jumping to cold before the warm pool has been worked.
 
-6. **The "open door" message (touch #7) is designed to:**
- - A) Force a decision
- - B) Close the door if they don't reply
- - C) Release pressure and reposition for a long-term nurture relationship (correct)
- - D) Automatically enroll them in an email sequence
+6. **Your plan for cold LinkedIn prospects: set up your profile on Monday, DM 30 strangers on Tuesday offering a free review, then post three times a week. Which part breaks the cold approach?**
+ - A) Setting up the profile first, since it delays the outreach by a day
+ - B) Posting three times a week, since prospects will read it as self-promotion
+ - C) Sending the DMs before you've engaged with a single thing they've posted (correct)
+ - D) Choosing LinkedIn, since cold prospects respond better on Instagram
 
- **Why:** touch #7 is the transition from active follow-up to nurture. It signals respect for the prospect's timeline, removes pressure, and keeps the door open so you remain the person they message when they're ready - which may be 6 or 12 months later.
+ **Why:** Cold prospects agree to meet people who seem credible, so the order is findable, then engaged, then a DM that offers something useful. A Tuesday DM to strangers skips the engagement step, and a free review asks for their time before you've given anything. B gets it backwards: regular posts on one topic are what make you look like a professional when they check you out.
 
-7. **The weekly baseline for a Month 1-6 FC to sustain a pipeline is roughly:**
- - A) 5 touches a week, 1 meeting
- - B) 20 touches a week, 2 meetings
- - C) 100-140 touches, 5-7 first meetings (correct)
- - D) 500 touches, 30 meetings
+7. **A nurture contact, 33, posts on LinkedIn that she's just been promoted to manager. Your monthly CPF article to her is also due this week. What do you send?**
+ - A) The CPF article as planned, since nurture only works if it stays regular
+ - B) A congratulations note that suggests reviewing her cover now her pay is up
+ - C) The CPF article with a line of congratulations added at the very end
+ - D) A short personal note on the promotion, with no product mention at all (correct)
 
- **Why:** the ratio from the Next 60 Days block is ~20 dials per appointment. Sustaining 5-7 first meetings weekly requires 100-140 touches. Lower volumes don't generate enough pipeline for Year 1 production; dramatically higher volumes aren't realistic for a single advisor.
+ **Why:** Life events are when a prospect's light flips, so a two-line note on the promotion is worth more than a generic monthly article. In nurture you are not selling, which is why B fails: it turns her good news into a pitch. A sticks to the calendar when the lesson puts life-event touches first.
 
-8. **The emotional target of a first meeting is that the prospect feels:**
- - A) Pressured to decide today
- - B) Overwhelmed by the amount of information
- - C) Heard, unpressured, and willing to meet again (correct)
- - D) Obligated because of the relationship
+8. **A teammate had 15 first meetings this month and closed none. He plans to drop all 15 and look for better prospects. What's the flaw in his thinking?**
+ - A) He's judging by first-meeting closes, when most of them come months later (correct)
+ - B) His pitch is too soft, and a sharper illustration would turn the light on
+ - C) He's meeting the wrong people and should move to higher-intent cold leads
+ - D) He should send all 15 a fresh proposal, since a new offer can restart interest
 
- **Why:** the first meeting is a relationship opener, not a close. If the prospect walks away feeling listened to and unpressured, the door stays open for Steps 2-6 of the financial planning process - where the real value (and CLV) is built.
+ **Why:** First-meeting close rate only counts people whose light was already on. Most closes come months after first contact, from people you stayed visible to, so dropping the 15 throws away his future pipeline. B and D both assume persuasion can flip the light, which the lesson says it can't; a life event does that.
 
 ---
 

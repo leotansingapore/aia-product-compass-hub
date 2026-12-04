@@ -283,61 +283,59 @@ A well-done policy review often produces:
 
 ## Quick quiz
 
-1. **The 5 things to check on every policy review:**
-   - A) Premium, sum, expiry, beneficiary, fees
-   - B) Sum Assured, riders, exclusions, beneficiary nomination, payout structure (correct)
-   - C) Insurer, year, coverage, cost, end date
-   - D) Age, health, income, dependents, assets
+1. **A prospect, 38, earns $7,000 a month and has a wife, a baby and an HDB loan. His only life cover is a $250K term plan he bought at 26, when he was single. He says, "I sorted my insurance years ago." What does the review show him?**
+ - A) He's well covered, since $250K is about three years of his current pay
+ - B) He's short by about $250K, since a family man should double what he had single
+ - C) He's short by about $590K, since the plan was sized for his single days (correct)
+ - D) He's fine for now, and should top up only once the baby starts school
 
- **Why:** These five dimensions give a complete diagnostic of whether any policy still fits the client's current life: whether the coverage amount is adequate, what optional benefits are attached, what scenarios are not covered, who receives the payout, and whether the payout format (lump sum, coupons, annuity) still matches the client's needs. Option A mixes in "fees" which is not a distinct review item. Options C and D describe useful background information but not the actual policy-level checklist items that surface gaps.
+ **Why:** The baseline is life cover of about ten times current yearly income, so $84,000 a year points to around $840K and a gap of about $590K. The plan was sized for a single 26-year-old, and since then he's added a wife, a child and a loan. A sounds reassuring, but three years of pay is far below what the baseline says his family needs.
 
-2. **The most common gap you'll find in existing client portfolios:**
-   - A) Too much life insurance
-   - B) No or insufficient CI coverage (correct)
-   - C) Too many riders
-   - D) Overly complex plans
+2. **A client, 44, the sole earner for two kids, has a $500K whole-life plan with a $500K accelerated CI rider. She says, "It covers death and CI, so I'm set." What do you do?**
+ - A) Agree she's set, since the plan pays on either event, and move on to hospital cover
+ - B) Show her a CI claim would use up her death cover, and look at adding separate cover (correct)
+ - C) Advise surrendering it now and starting three new plans, one for each job it does
+ - D) Leave it, since she's unlikely to ever need both a CI payout and a death payout
 
- **Why:** Most clients have a basic death benefit (often a whole life bought in their parents' time) but no Critical Illness coverage, and even fewer have Early CI. CI is the most commonly absent product category in real portfolios, making it the gap an FC encounters in the majority of reviews. Over-insurance (A) and too many riders (C) are almost never the presenting problem in a first review. Complexity (D) is not a coverage gap at all.
+ **Why:** The rider is accelerated, so a CI claim comes out of the death cover, and after a $500K claim her kids would get nothing if she died later. As the sole earner, that's a gap worth showing her, and the lesson's cleaner setup gives death and CI their own cover. C is tempting because the lesson likes three products for three jobs, but surrendering depends on cash-value math and can lose value she's built.
+3. **Your review of a couple's policies shows five gaps: no CI, small life cover, no disability income, no hospital rider and no savings plan. They can spare $400 a month. What do you do at the next meeting?**
+ - A) Show a plan for each gap at a smaller sum, so all five are covered in some way
+ - B) Start with the savings plan, since it gives money back and is easiest to agree to
+ - C) Pick the two cheapest fixes yourself, so they stay well within $400 a month
+ - D) Show the gaps, ask which worries them most, and propose for the top one or two (correct)
 
-3. **When should you recommend replacing an existing policy?**
-   - A) Whenever you find a newer product
-   - B) Never
-   - C) Only when there's a clear-cut case - major mis-match, under-coverage, or inferior product (correct)
-   - D) When the client is bored with their existing insurer
+ **Why:** The lesson says to pick the top one or two gaps for the first year and leave the rest for later meetings. Letting them see the gaps and choose gives you their own-voice priority, so the recommendation is theirs. A over-recommends and spreads $400 across five plans. C respects the budget, but it picks by price and in your voice.
 
- **Why:** Replacing a policy lightly causes real harm - the client loses accumulated cash value, built-up benefits, and may restart waiting periods for claims. Replacement should only be recommended when there is a clear-cut, documentable reason: the existing plan is fundamentally wrong for the current life stage, materially under-covers a need, or is an objectively inferior product. Always finding a reason to replace (A) is a churning risk and a compliance liability. Never replacing (B) ignores cases where an old policy genuinely no longer serves the client. Client boredom (D) is not a valid financial planning reason.
+4. **You're not licensed yet and you're walking a friend from poly through her policy summary. Her hospital plan is standard tier with no rider. She asks, "Is my hospital plan good enough?" Which reply stays within what you can do?**
+ - A) "It's on the low side. I'd switch to a private-tier plan with a rider soon."
+ - B) "My senior thinks another insurer's plan beats yours, so I'd look at moving."
+ - C) "It's standard tier with no rider, below my benchmark. Let's look again once I'm licensed." (correct)
+ - D) "Sorry, I can't comment on your hospital plan at all until I'm licensed."
 
-4. **During a policy review, you discover a client's whole life policy names her ex-husband as sole beneficiary. She remarried three years ago. What is the correct action?**
-   - A) Note it but defer - beneficiary changes are the client's responsibility
-   - B) Flag it immediately - outdated beneficiary nominations are one of the six common gaps and should be updated (correct)
-   - C) Recommend cancelling the old policy and buying a new one
-   - D) Contact the insurer directly to update the nomination without the client's instruction
+ **Why:** Before your licence clears you can read out what she owns and compare it with generic benchmarks, but you can't advise. C does that and sets up the later meeting. D plays safe, but it holds back the read-out you're allowed to give, which is the whole value of the practice. A and B both tell her what to do, and quoting your senior doesn't change that.
 
- **Why:** An outdated beneficiary nomination is one of the six most common gaps and carries serious consequences - if the client dies without correcting it, the payout could legally go to someone no longer in her life. Flagging it and facilitating the update is part of the FC's service responsibility. Deferring (A) puts the client at risk and fails the service standard. Cancelling the policy (C) over a beneficiary issue is disproportionate and harmful. Contacting the insurer without the client's instruction (D) is not permitted - the policyholder must authorise any nomination change.
+5. **A client, 40, has an endowment she bought 9 years ago that matures in 6 years. Its returns barely beat inflation, and she wants her money to really grow. What do you advise?**
+ - A) Keep it to maturity and add a separate plan for growth and protection (correct)
+ - B) Surrender it now and put the cash into an investment plan that grows faster
+ - C) Keep it and add nothing, since a plan nine years in is best left alone
+ - D) Make it paid-up now and use the premium saved on a new endowment
 
-5. **A client's $150K whole life policy was taken out 12 years ago when she earned $30K/year. She now earns $90K/year with two dependents. What specific gap does this reveal?**
-   - A) The policy type is wrong - she needs an endowment instead
-   - B) The sum assured is severely under-sized - target is 10x annual income ($900K), leaving a $750K life coverage gap (correct)
-   - C) No gap - whole life policies automatically increase coverage with inflation
-   - D) The riders are likely outdated but the base sum assured is sufficient
+ **Why:** Surrendering an endowment early gives up cash value it has built, so the lesson's advice is to let it run to maturity and add a proper wealth engine and protection alongside. B goes after the low returns, but surrendering locks in the loss, and replacement needs a clear-cut case. C leaves the goal she just told you about unmet.
 
- **Why:** The 10x income rule means she now needs $900K in life cover, but she only has $150K - a $750K gap. The policy was appropriately sized at $300K (10x $30K) when it was taken out, but income growth and new dependants have made it woefully inadequate. Whole life policies do not automatically increase sum assured with inflation or income changes (C) - the coverage is fixed at the original sum assured. The sum assured is the primary gap here, not just the riders (D). Product type (A) is not the issue; a whole life is still appropriate, just under-sized.
+6. **Reading a client's policy, you see it excludes injury or death from scuba diving. She dives most holidays and thinks she's "covered for everything". The review is running long. What do you do?**
+ - A) Skip it for now, since exclusions are fine print and she has the main cover
+ - B) Point it out plainly and note it in her summary so she can decide what to do (correct)
+ - C) Use it to open a pitch, since a client who feels exposed is more ready to buy
+ - D) Wait until she brings up diving herself, so it doesn't sound like scaring her
 
-6. **You give a client a one-page policy snapshot after the review. She shares it with her sister who asks for the same service. What does this illustrate about the policy review?**
-   - A) Clients are unlikely to share financial documents
-   - B) The policy snapshot builds professional credibility before any sale and naturally generates referrals (correct)
-   - C) Clients only value the review if it leads to a recommendation they accept
-   - D) The snapshot is a compliance requirement, not a relationship tool
+ **Why:** She believes she's covered, so if she's hurt on a dive she finds out at claim time and blames you for missing it. Saying it plainly and writing it down lets her decide while it still helps. D sounds tactful, but calmly naming a real exclusion isn't scare-selling, and she may never hear it. C uses the gap to push a sale, which is the scare-selling the lesson warns about.
+7. **Your teammate drafts four lines to send a client after a policy review. Which one should come out?**
+ - A) "Here's a one-page summary of every policy you hold, yours to keep."
+ - B) "Your CI gap is the one that worries me most, given your family history."
+ - C) "Shall we look at ways to close it that fit within your budget?"
+ - D) "Honestly, you could be diagnosed tomorrow and your family gets nothing." (correct)
 
- **Why:** The policy snapshot delivers visible, tangible value - a consolidated view the client has never had before - and that value creates the impulse to share it with people they care about. This is the referral mechanism at work: the review earns trust before any transaction, which is precisely what produces organic introductions. Option A is contradicted by the scenario. Option C is wrong - the snapshot creates value regardless of whether the client buys anything that day. The snapshot is a relationship and referral tool, not a compliance document (D).
-
-7. **A client has no hospital rider - just a basic Integrated Shield Plan. In practical terms, what does this mean for their next hospitalisation?**
-   - A) Claims are rejected entirely without the rider
-   - B) The client must pay a deductible and co-insurance out of pocket, which can reach $5,000 or more per claim (correct)
-   - C) The Shield Plan covers 100% with a fixed $200 admin fee
-   - D) Only outpatient treatment is affected; inpatient is fully covered
-
- **Why:** An Integrated Shield Plan without a rider leaves the client liable for the deductible (typically $1,500-$3,500) and co-insurance (typically 10%) on every claim - costs that can stack to $5,000 or more for a single admission. The rider cuts the co-insurance to 5% with a yearly cap (S$6,000 on AIA's VitalHealth Pro); riders sold from 1 Apr 2026 do not cover the deductible. Claims are not rejected without a rider (A) - the Shield Plan still covers the main hospitalisation cost. There is no flat $200 admin fee structure (C). The Shield Plan covers inpatient hospitalisation regardless of the rider; the rider reduces the client's personal share, not the coverage category (D).
+ **Why:** D is scare-selling, using fear of the gap to push a sale, which the lesson calls manipulative. The better version names the gap, gives the reason, and offers a fix within budget, which is what B and C do. A can look like giving away work for free, but the summary is how you show value before any sale.
 
 ---
 

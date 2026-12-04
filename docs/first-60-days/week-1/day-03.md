@@ -169,61 +169,61 @@ That comparison is the trap. The honest comparison is Year 5 vs Year 5. By then:
 
 ## Quick quiz
 
-1. **What is the definition of being financially free?**
- - A) Earning $10K/month
- - B) Passive income exceeds expenses (correct)
- - C) No debt
- - D) Retired
+1. **A teammate who started with you is eight months in. So far he's earned less than a poly classmate on a fixed bank salary, and he's thinking of quitting. What's the most useful thing to tell him?**
+ - A) Push hard this quarter so his income catches up with the bank salary
+ - B) Quit now if he's behind, since a gap in Year 1 only widens after that
+ - C) Weigh where each of them is likely to be by Year 5 of their careers (correct)
+ - D) Line up a salaried job on the side, so he's covered while he decides
 
- **Why:** Day 3 defines financial freedom precisely as passive income exceeding expenses - the threshold where you no longer need to sell to survive. A gross income figure (A) says nothing about what the expenses are, so a $10k earner with $12k in expenses is not free. Debt-free (C) is a net-worth metric, not an income-flow metric. Retirement (D) is a life stage, not a financial definition - an FC can be financially free at 35, or retired but not free.
+ **Why:** He's judging a commission career by its first year against someone else's fixed salary, which is the comparison that makes most new FCs quit. The fair test is Year 5 against Year 5, when a consistent FC is often well ahead with renewals on top. A accepts the wrong comparison and turns the bank salary into his target.
 
-2. **What's the most common reason new FCs quit in Year 1?**
- - A) Lack of leads
- - B) Difficulty of training
- - C) Comparing their income vs peers on fixed salaries (correct)
- - D) Product complexity
+2. **A prospect, 33, could buy a $300-a-month plan she'd have to stretch for, or a $120-a-month plan that fits her budget. Thinking only about your own renewal income over ten years, which serves you better?**
+ - A) The $300 plan, since a bigger premium pays bigger renewals every year
+ - B) The $120 plan, since renewals only keep coming while she keeps paying (correct)
+ - C) The $300 plan now, then cut it down at her first review if she struggles
+ - D) Either one, since first-year commission is what matters most in Year 1
 
- **Why:** Day 3 names the Year-1 trap explicitly: new FCs compare their early commission income against their peers' fixed salaries and make a short-term verdict. The honest comparison is Year 5 vs Year 5, when an FC who persisted is often 2-4x ahead with passive income on top. Lead availability (A) and product complexity (D) are challenges, but they are not the named cause. Training difficulty (B) is not mentioned as a quit trigger.
+ **Why:** Renewal commission is paid each year the client continues the policy. A plan she has to stretch for is the one most likely to stop, and when it stops the renewals stop too, along with any chance of her buying more or sending friends your way. A only holds if she keeps paying for all ten years.
 
-3. **What creates real job security in this career?**
- - A) A large agency
- - B) MDRT qualification
- - C) Multiple income streams including renewal commissions (correct)
- - D) A base salary component
+3. **It's your third week. Nobody has handed you a list of people to call, and your manager hasn't checked in since Monday. What does this say about the job?**
+ - A) Leads come later, once the structured part of Year 1 is over
+ - B) Your manager has dropped the ball, so raise it at the next meeting
+ - C) The quiet week is a perk, since you now set your own hours
+ - D) No one will decide what you work on each day, so you have to (correct)
 
- **Why:** Day 3 argues that real security comes from multiple income streams, specifically the recurring renewal commissions that keeps paying years after the original sale. A large agency (A) and MDRT status (B) are external markers that can be lost or that don't pay your bills when activity dips. A base salary component (D) is exactly the "security in a job" that Day 3 calls an illusion - one reorg ends it.
+ **Why:** Autonomy comes bundled with responsibility. No one assigns you leads, and if you don't decide what to work on, nothing gets done and no one pays you. C takes the freedom and skips the responsibility, and A waits for something this career never hands out.
 
-4. **A friend tells you your job is risky because there's no guaranteed salary. What is the most accurate counter-argument based on Day 3?**
- - A) "AIA provides a base allowance for the first 2 years."
- - B) "Fixed salaries are also at risk - one reorg and they're gone. Renewals compound year after year, and by Year 5 they often make up more than half of an FC's total income." (correct)
- - C) "Top FCs earn far more than salaried employees, so the risk is worth it."
- - D) "You're right, but the career fulfillment makes up for the instability."
+4. **A client, 27 and single, buys a $50-a-month accident plan, your smallest case this quarter. How much of your attention should she get over the next few years?**
+ - A) As much as a big client, since more policies and referrals tend to follow (correct)
+ - B) Less than your big clients, since a $50 plan pays very little in renewals
+ - C) A call when you're short of cases and need one more to hit your target
+ - D) None until she gets in touch, so she never feels you're selling to her
 
- **Why:** B directly applies Day 3's argument that salaried jobs carry their own hidden risk (reorg, redundancy, AI replacement) while the renewal income is a compounding asset that, for a consistent producer, can throw off more than 50% of total income by Year 5. A may be factually true but it concedes the frame that a base is what makes the job safe. C is a comparison argument, not a structural one. D concedes the instability point rather than refuting it.
+ **Why:** One client is rarely one policy. A well-served client buys more as marriage, kids and a home come along, refers family and friends, and stays for decades, so her first case may be a small part of what she's worth. B judges her by the first sale. D sounds polite, but you won't be there when those life events arrive.
 
-5. **Which of the six development capabilities listed in Day 3 is described as "what you do when no one is watching"?**
- - A) Entrepreneurial spirit
- - B) Discipline and grit
- - C) Moral compass (correct)
- - D) Ability to influence others
+5. **Three days before month-end, you need one more case to hit your target. A prospect wants two weeks to compare your plan with her husband's existing cover. What do you do?**
+ - A) Tell her the premium may go up next month, so it's safer to sign now
+ - B) Ask her to sign now, since the plan can always be adjusted at review
+ - C) Give her the two weeks and offer to go through the comparison together (correct)
+ - D) Shrink the plan so it's an easier yes for her before the month is out
 
- **Why:** Day 3 lists moral compass with the exact phrase "what you do when no one is watching." Discipline and grit (B) is about showing up on hard days - it's behavioural, not ethical. Entrepreneurial spirit (A) is about treating yourself as a business. Influence (D) is about moving people from hesitation to decision.
+ **Why:** When the fee becomes the goal over the client's welfare, that's the dark side the lesson warns about, and a service-focused FC lets her compare. That's the kind of FC clients keep for 20 years and refer to their children. A, B and D all bend her decision to fit your month.
 
-6. **An FC has been in the role for 3 years. His renewal commissions now cover half his monthly expenses. According to Day 3's definitions, which stage has he reached?**
- - A) Financially free
- - B) Financially independent
- - C) Neither - he needs full coverage before either term applies (correct)
- - D) Both terms apply once passive income exceeds 50% of expenses
+6. **Two FCs in Year 6 earned the same first-year commission last year. One has kept most of her clients for six years. The other loses clients every year and replaces them with new ones. Who gets through a three-month illness better?**
+ - A) The second, since new clients each year bring in more fresh commission
+ - B) The first, since renewals from kept clients keep paying while she can't sell (correct)
+ - C) Both the same, since their first-year commission last year was equal
+ - D) The second, since a fresh client list gives her more people to call after
 
- **Why:** Day 3 defines financially independent as passive income covering monthly expenses and financially free as passive income exceeding expenses - both require full coverage, not partial. At 50% coverage the FC still needs active sales income to survive, so neither threshold is met. D invents a 50% rule that does not exist in the framework.
+ **Why:** Security comes from a second income stream, and renewals arrive whether or not a new case was written that month. The first FC's income keeps coming while she's off. C looks only at first-year commission, which tracks effort and stops when the work stops, much like a salary after a reorg.
 
-7. **Why do FCs who stay 20+ years tend to be "the most loyal" advisors rather than "the flashiest"?**
- - A) Flashy FCs move to fund management after 10 years
- - B) Longevity depends on a service-focused attitude and strong moral compass, not deal volume (correct)
- - C) Regulators penalise high-commission-generating advisors after Year 10
- - D) Flashy marketing works in Year 1 but clients self-select away over time
+7. **You lose a case to an FC from another agency with ten years' experience. A teammate says you should study him and beat him next time. What's the more useful way to read the loss?**
+ - A) Copy his pitch as closely as you can, since it clearly works on clients
+ - B) Move on fast, since one lost case says nothing about your skills
+ - C) Point out the gaps in his plan to the client before she signs with him
+ - D) Find what you held back on, like prep you skipped or a slow follow-up (correct)
 
- **Why:** Day 3 directly states that longevity depends on a service-focused attitude and strong moral compass - the money-driven trap (the "dark side") is what ends careers early. The best long-term FCs are the ones clients refer to their children, which is a trust outcome, not a marketing outcome. A and C are not in the content. D contains a grain of truth but misses the deeper structural reason: it is the moral compass, not client self-selection, that drives staying power.
+ **Why:** Your competition is your own procrastination, ego and the knowledge you're neglecting, so the loss is worth reading for what you can fix. A makes the other FC the measure, and B throws away what the loss could teach you. C points your attention at him when the lesson points it at you.
 
 ---
 

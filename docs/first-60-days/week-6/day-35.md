@@ -187,61 +187,61 @@ Certain products handle inflation better than others. Keep this in mind:
 
 ## Quick quiz
 
-1. **The simplified formula for real return is:**
- - A) Nominal x inflation
- - B) Nominal + inflation
- - C) Nominal - inflation (correct)
- - D) Inflation / nominal
+1. **A client says this was her best year ever because her fund made 5%. Inflation this year was 4%. Two years ago the fund made 3% while inflation was 1%. Which year did more for her buying power?**
+ - A) This year, since 5% is the higher of the two returns
+ - B) Two years ago, since less of the return went to inflation (correct)
+ - C) Both the same, since each year beat inflation by some margin
+ - D) Neither, since returns under 6% can't beat inflation at all
 
- **Why:** Real return is what remains of your nominal growth after inflation has taken its share of purchasing power - a subtraction, not a multiplication, addition, or division. Multiplying (A) would produce an astronomically large number with no financial meaning. Adding (B) would give a higher number than nominal, which is logically wrong - inflation reduces, not enhances, real return. Dividing (D) produces a dimensionless ratio, not a return percentage.
+ **Why:** Real return is roughly nominal minus inflation: about 1% this year and about 2% two years ago. The earlier year grew what her money buys by twice as much, even though the headline number was lower. A is the usual trap, since statements show nominal returns and inflation never appears on them.
 
-2. **A client earning 2% in a fixed deposit with 2% inflation has a real return of:**
- - A) 2%
- - B) 0% (correct)
- - C) 4%
- - D) -2%
+2. **A prospect, 52, keeps $150K in a savings account at 0.5%. Inflation is 3%. She says, "At least I'm not losing any money." What's the best reply?**
+ - A) "True, a bank is the one place your money can't lose value."
+ - B) "Banks can fail too, so it isn't as safe as it looks to you."
+ - C) "Move it all into equities. That's the only way to beat inflation."
+ - D) "Your balance holds, but it buys about 2.5% less each year." (correct)
 
- **Why:** 2% nominal - 2% inflation = 0% real return; the client's purchasing power is perfectly flat - they are neither growing nor losing real wealth. 2% (A) is the nominal return, ignoring inflation entirely. 4% (C) would result from adding rather than subtracting. -2% (D) would occur if inflation exceeded nominal return, which is not the case here.
+ **Why:** At 0.5% with 3% inflation, her real return is about -2.5% a year. The statement never shows a loss, but what the money buys keeps shrinking, which is the silent part. A agrees with her to keep things comfortable and leaves the real risk unsaid, and C skips past her own risk tolerance.
 
-3. **For retirement planning of $3,000/month in today's dollars, 30 years out at 2% inflation, the future dollar need is approximately:**
- - A) $3,500/month
- - B) $4,500/month
- - C) $5,400/month (correct)
- - D) $8,000/month
+3. **Your teammate's plan for a client, 45, uses 2% inflation for retirement living costs, 2% for his daughter's $200K overseas degree in 10 years, and 6% for a private hospital fund. Which part is the problem?**
+ - A) Living costs at 2%, since retirement spending needs a higher rate
+ - B) The degree at 2%, since education costs rise much faster than CPI (correct)
+ - C) The hospital fund at 6%, since that rate overstates what he'll need
+ - D) None of them, since using different rates for each goal is right
 
- **Why:** $3,000 x (1.02)^30 ~ $3,000 x 1.811 ~ $5,433/month; the day's example rounds this to ~$5,400. $3,500 (A) implies only trivial inflation over 30 years. $4,500 (B) is roughly 20 years of 2% inflation - correct time period is 30, not 20. $8,000 (D) would require roughly 3.5% inflation sustained for 30 years, not 2%.
+ **Why:** Education inflates well above general CPI, so 2% leaves the degree fund far short: it plans for about $244K, while 5-8% lands somewhere between $330K and $430K. C has it backwards, since private hospital care runs at 6-10%, so 6% is already at the low end. D is half right: different rates per goal is the practice, but this one is the wrong rate.
 
-4. **A client insists "my money is safe in the bank." The most accurate reframe is:**
- - A) Banks are riskier than they appear because of counterparty risk
- - B) The nominal balance is safe, but purchasing power erodes silently at the inflation rate each year (correct)
- - C) Bank interest is taxable, making it inferior to all other assets
- - D) The government guarantee only covers the first $75K
+4. **A plan pays a fixed $2,500 a month for 25 years from 65. Your teammate's illustration shows only "$2,500 a month, guaranteed." What should he add before showing a client?**
+ - A) Nothing, since a fixed payout is the safest choice a retiree can make
+ - B) The total paid over 25 years, so the client sees the full $750,000
+ - C) What $2,500 buys in today's money, about $1,500 by year 25 at 2% (correct)
+ - D) A warning that the payout may be cut if investment returns disappoint
 
- **Why:** The bank's nominal safety is real - the number on the statement doesn't fall - but purchasing power declines invisibly at the inflation rate every year, which is the actual risk for long-term wealth. Counterparty risk (A) is theoretically true for any institution but not the primary planning concern for SDIC-covered deposits. Bank interest in Singapore is not subject to income tax (C is incorrect). The government guarantee threshold (D) is a factual detail that does not address the inflation risk the client needs to understand.
+ **Why:** A fixed payout over a long stretch loses buying power every year, and at 2% it's worth about $1,500 in today's money by the last year. The lesson says to show future dollars and today's purchasing power together, so the client can judge it. D describes a different risk, since a fixed payout doesn't move with returns.
 
-5. **Jane keeps $100,000 in a savings account earning 0.5% while inflation runs at 2%. After 30 years, the real purchasing power of her account (in today's dollars) is closest to:**
- - A) $100,000
- - B) $85,000
- - C) $65,000 (correct)
- - D) $45,000
+5. **A prospect, 30, nods when you say "inflation averages about 2% a year," but she's clearly not moved. What's most likely to land?**
+ - A) Plot the $4,000 a month she wants on the curve: about $8,000 by 65 (correct)
+ - B) Walk her through the precise formula for real return, step by step
+ - C) Show her a long table of Singapore's inflation history since 1990
+ - D) Tell her most people who ignore inflation run out of money later
 
- **Why:** The real return is 0.5% - 2% = -1.5% p.a.; $100,000 x (0.985)^30 ~ $64,000 in today's purchasing power. $100,000 (A) assumes zero inflation impact, which is incorrect. $85,000 (B) implies only about a decade of 1.5% real loss, not 30 years. $45,000 (D) would require a larger negative real return (closer to -2.5% per year) than the actual -1.5%.
+ **Why:** People don't notice slow change, so the job is to make inflation visible in numbers they care about. The lifestyle she names today roughly doubles at 2% over 35 years, and watching her own figure bend upward on a graph does what a percentage can't. D may be true, but it's a scare line with no number of hers in it.
 
-6. **When building an education savings plan, why is it wrong to use the general CPI rate of 2% as the inflation assumption?**
- - A) The CPI rate is a nominal figure and must be converted to a real rate first
- - B) Education inflation historically runs at 5-8% p.a. - using 2% will severely underestimate the future cost (correct)
- - C) CPI only covers food and housing, not education
- - D) Education costs are fixed by government regulation and do not inflate
+6. **A client, 40, scores Conservative on her risk questionnaire, has $200K sitting in the bank, and plans to retire in 25 years. What's the best plan?**
+ - A) Keep it all in the bank, since a conservative profile rules out equity
+ - B) Move most of it into equities, since inflation is the bigger risk
+ - C) Build a mix within her tolerance with enough growth to beat inflation (correct)
+ - D) Put it all in fixed deposits, since 2-3% keeps her roughly level
 
- **Why:** Education is a high-inflation category running at 5-8% p.a. - using the general 2% CPI will leave the plan 50-70% short of the actual future cost, a potentially mortgage-sized miscalculation. CPI is already an inflation rate - it does not need conversion to a real rate (A conflates concepts). CPI does cover a basket of goods including education (C is factually wrong). Education costs in Singapore are not frozen by regulation and have risen substantially (D is false).
+ **Why:** Over 25 years an all-cash portfolio guarantees a real loss, so part of it has to be in assets returning above inflation, sized to her real risk tolerance. D only keeps her about level, which isn't growing real wealth. B fixes the inflation problem by ignoring her tolerance, which the lesson's reply to cautious clients keeps in place.
 
-7. **A product illustration shows a fixed payout of $3,000/month for 30 years starting at retirement. The main inflation risk of this structure is:**
- - A) The payout may be reduced if investment returns disappoint
- - B) The fixed $3,000 will represent only about $1,650/month in real purchasing power by year 30 at 2% inflation (correct)
- - C) Fixed payouts trigger higher income tax in retirement
- - D) The insurer may convert the fixed payout to a variable one during the policy term
+7. **A client, 35, wants $3,500 a month in retirement at 60, in today's terms. Your teammate plans for exactly $3,500 a month. At 2% inflation, what's most likely to happen?**
+ - A) Nothing much, since her pay rises over 25 years will cover the gap
+ - B) She'll be about 2% short, since that's one year's worth of inflation
+ - C) She'll have more than enough, since spending drops after retirement
+ - D) She'll come up short, since that lifestyle will cost about $5,700 (correct)
 
- **Why:** $3,000 x (1/1.02)^30 ~ $1,655 in today's purchasing power - the payout is nominally stable but real value decays by roughly 45% over 30 years, which the client will feel as a gradually worsening retirement standard of living. A variable return reducing the payout (A) is a different risk - investment-linked, not inflation-linked - and fixed payouts by definition are not subject to return variability. Fixed annuity income in Singapore is not typically subject to income tax (C). An insurer converting fixed payouts to variable payouts mid-policy (D) would be a contract breach, not a standard inflation risk.
+ **Why:** At 2% over 25 years, prices rise about 1.64 times, so the lifestyle she wants will cost around $5,700 a month at 60. The plan has to target that future-dollar figure, and clients who plan on the today number run out. A is the trap: rising pay hides inflation while she's working, but it doesn't change what retirement will cost.
 
 ---
 

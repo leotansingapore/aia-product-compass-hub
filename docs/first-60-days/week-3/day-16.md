@@ -161,61 +161,61 @@ The recurring/non-recurring frame helps clients understand why:
 
 ## Quick quiz
 
-1. **Day 16 reframes the FC career around recurring income. What's the most important mindset shift for a Year-1 FC?**
- - A) Maximise first-year commission on every case to fund the early grind
- - B) Treat every well-fit client as a long-term recurring income stream - over a career, renewals will dwarf the original FYC (correct)
- - C) Focus only on big-premium cases; small policies aren't worth the time
- - D) Build a personal investment portfolio instead of relying on renewals
+1. **A friend from secondary school gives tuition. Parents book and pay her one session at a time, so in a slow month she has to fill her slots all over again. Which change makes her income recurring?**
+ - A) Raising her rate per session, so each booking she fills pays her more
+ - B) Moving parents onto a monthly term fee, paid to her by GIRO (correct)
+ - C) Taking more students in each class, so one session pays her more
+ - D) Running a big holiday crash course that fills up in a single week
 
- **Why:** Day 16 makes the trajectory explicit - by Year 3 a consistent FC's income is already ~50% passive, by Year 5 around 60%, and by Year 10 roughly **two-thirds** arrives from renewals, Career Benefit, APF, and PA-renewal layers - regardless of this month's new sales. A overweights FYC and produces the over-selling pattern that destroys the renewal layer. C is the lazy/scared mindset that caps a Year-15 income at a Year-1 size - even small policies compound for decades, plus the same client typically buys more plans and refers others. D substitutes a personal investing layer for the career layer; both can exist, but the question is about the FC business model.
+ **Why:** Recurring income comes from one decision that brings many payments. With a monthly fee by GIRO, a parent decides once and pays every month until they stop. A and C raise what each booking pays, but she still has to re-sell every slot each month.
 
-2. **What kills a renewal income fastest?**
- - A) A stock market drop
- - B) Policies cancelled, lapsed, or surrendered because of poor fit or over-selling (correct)
- - C) Advisor competition
- - D) Company mergers
+2. **A wedding photographer and an IT support firm on monthly contracts each bring in $300,000 a year. Both owners want to sell. Which business will likely fetch the higher price, and why?**
+ - A) The IT firm, since a buyer can count on its contracts after the owner goes (correct)
+ - B) The photographer, since each wedding pays far more than a month of IT support
+ - C) Neither, since a buyer pays for revenue and both bring in the same amount
+ - D) The photographer, since weddings can grow fast when the market is doing well
 
- **Why:** The content lists four killers of renewal income - over-sold clients, poor-fit products, no service, and advisor disappearance - all of which lead to policy cancellations, lapses, or surrenders, often triggering first-year commission clawbacks as well. A is a market-risk factor but not listed as a primary killer of renewals; most insurance policies are not directly tied to equity performance. C and D are external factors not mentioned in the content as primary threats to a well-maintained client base.
+ **Why:** Buyers pay a premium for predictability. The IT firm's contracts keep paying under a new owner, while a photographer's bookings tend to leave when the photographer does. C misses this. Same revenue, very different value.
 
-3. **Which mindsets protect long-term renewal income? (Select all that apply.)**
- - A) Take on every well-fit client, even those with small first-year commissions - every long-term client is a recurring income stream that compounds for decades (correct)
- - B) Sell slightly less, service a lot more - your Year-15 income depends on it (correct)
- - C) Skip clients with small premiums to focus only on bigger cases
- - D) Avoid annual reviews so clients don't reconsider their plans
+3. **A referral, 24, just started her first job and can only afford an accident plan and a small hospital rider. Your teammate says the case isn't worth an evening. What's the best counter?**
+ - A) Agree, and pass her to a newer FC so your evenings can go to bigger cases
+ - B) Take it, but push a savings plan too so the case is worth your time
+ - C) She'll add plans at each life stage and refer friends, each with renewals (correct)
+ - D) Take it, since every case counts toward this month's production target
 
- **Why:** Both A and B are explicit Day 16 mindsets. A: every client kept long-term throws off renewal income that often exceeds the original FYC many times over - being scared off by a low first-year cheque is the lazy mindset that caps a Year-15 income at a Year-1 size. The same client also typically buys more plans, refers others, and stays for decades. B: over-selling produces the lapses that destroy the renewal layer; service is what keeps the income compounding. C is the exact opposite of A. D would actively harm renewals - annual reviews (birthday calls, life-stage updates) are explicitly named as what keeps them.
+ **Why:** The first-year commission is only the first cheque. Kept for years, she adds cover at her wedding, for her kids and for her first home, refers friends, and each of those policies starts its own renewal stream. B grows a small case by overselling. That's how policies lapse later.
 
-4. **According to the AIA income model used in the income calculator, by Year 10 of consistent production, roughly what proportion of an FC's total income arrives passively (renewals + Career Benefit + APF + PA renewals) regardless of new sales that month?**
- - A) About 25%
- - B) About 40%
- - C) About 50%
- - D) About two-thirds (~66%) (correct)
+4. **A prospect, 35, takes home $4,800 a month and has almost no savings. Keen to hit every benchmark, she agrees to $1,500 a month in premiums. What's most likely to happen in the next few years?**
+ - A) She refers friends, since she's happy to be fully covered on every pillar
+ - B) Not much, since a premium she agreed to is one she'll find a way to pay
+ - C) She tops up her plans as her income rises, since the habit is already set
+ - D) Money gets tight, she lapses, and the renewals stop, likely with a clawback (correct)
 
- **Why:** The detailed AIA income breakdown shows that by Year 10, the passive layers - renewals on regular-premium policies, Career Benefit on Y2-6 production, APF starting Y7, and PA-commission renewals - account for roughly **66%** of total income. The crossover happens around **Year 3** (already ~50% passive), accelerates to ~60% by Year 5, and stabilises in the mid-60s by Year 10. A and B significantly understate the speed at which the passive layer compounds. C is closer but is the Year-3 figure, not Year-10.
+ **Why:** Over-sold clients are the first thing on the list of what kills renewals: premiums she can't sustain end in a lapse. That means no future renewal commission and often a clawback of the first-year commission. Honest fit is a premium she can still pay in a bad year, and B assumes her good intentions will survive one.
 
-5. **Two FCs both join in Year 1. FC A focuses only on cases with the largest first-year commissions and skips smaller clients. FC B serves every well-fit client, including smaller ones, and reviews each one annually. By Year 10, who is more likely to have the higher total income - and why?**
- - A) FC A - bigger cases produce bigger compounding returns
- - B) FC B - every long-term client adds renewals, Career Benefit on those policies, future plans, and referrals; the breadth of the base dwarfs FC A's narrow one (correct)
- - C) They tie - first-year commission size is the dominant factor in long-term income
- - D) FC A - fewer clients means less servicing overhead and a higher net margin
+5. **A client of two years messages that her first baby is due next month. She isn't asking to buy anything. What do you do?**
+ - A) Congratulate her and book a review, since a baby changes what she needs (correct)
+ - B) Congratulate her and wait, since raising cover unasked would feel like a pitch
+ - C) Send her an education plan quote tonight, while the news is fresh for her
+ - D) Leave it for her annual review in six months, when she'll have more time
 
- **Why:** This is the central insight of Day 16. The recurring layer compounds with every long-term client kept on the books, and by Year 10 that layer (renewals + Career Benefit + APF + PA renewals) is roughly two-thirds of total income. FC B's broader base produces more renewal streams, more Career Benefit dollars, a larger APF base, more cross-sells over the client's life events, and far more referral surface area. FC A's larger-FYC focus might win Year 1 but loses every year after. A confuses FYC size with compounding behaviour. C contradicts the entire renewal lesson. D treats client count as overhead rather than as the asset that *produces* the renewal income.
+ **Why:** Life-stage updates are what keep renewals: a new baby means a policy review. Reaching out makes her feel the relationship, and any new plan starts its own renewal stream. C jumps to a product before any review, while B lets the relationship go quiet just when it matters to her.
 
-6. **Which of the following advisor behaviours most directly threatens renewal income?**
- - A) Doing annual reviews and suggesting policy upgrades
- - B) Recommending a lower premium than the client originally asked for
- - C) Selling a client a premium they cannot sustain in a bad year, leading to a lapse (correct)
- - D) Using renewal commissions as a reason to recommend longer-tenure policies
+6. **You're at 8 cases with a 10-case contest ending this month. A client of a year offers to top up a plan "if it helps you." She doesn't need more cover. What do you do?**
+ - A) Accept, since she offered herself and saying no might offend her
+ - B) Thank her and decline, since a plan she doesn't need tends to lapse (correct)
+ - C) Accept for now, and help her cancel it once the contest has ended
+ - D) Sell her a smaller top-up instead, so she isn't paying too much more
 
- **Why:** An over-sold client who lapses a policy eliminates all future renewal income from that policy and may trigger a first-year clawback - the most direct financial harm to the renewal income. A is explicitly listed as something that keeps renewals. B is actually protective behaviour - a premium the client can sustain reduces lapse risk. D is an ethical concern but is a secondary issue compared to the direct damage an unaffordable-premium lapse causes.
+ **Why:** A poor-fit plan is one she later realises she doesn't need. She surrenders it, and its renewals go too, often along with the first-year commission. Sell slightly less and service a lot more, as the lesson puts it, and D still sells her cover she doesn't need, only less of it.
 
-7. **The subscription economy analogy (Netflix, gym memberships, mobile plans) appears in Day 16 because:**
- - A) It helps clients understand why ongoing premiums are fair
- - B) It positions insurance as a consumer product
- - C) It helps the FC internalise that their own career *is* a subscription business - clients are the subscribers, service is the product, and retention is the entire game (correct)
- - D) It makes the commission conversation less awkward
+7. **A client, 30, wants a side income. She's choosing between flipping limited-edition sneakers each month and building up a few dividend-paying funds. Using the recurring frame, how do you help her see the difference?**
+ - A) Flipping is recurring too, since she can do it every month for years
+ - B) Both are side income, so she should pick whichever she enjoys more
+ - C) The funds pay again without new work, while each flip has to be found (correct)
+ - D) The funds are safer, so she should stop flipping and put everything in them
 
- **Why:** The analogy is a mindset tool for the FC, not a sales tool for the client. Day 16 wants the new FC to see their own career through a model they already understand: subscription businesses live and die by retention, and every long-term client is a subscriber who keeps paying as long as service stays good. That mental model reshapes the FC's behaviour - more service, fewer over-sells, more annual reviews, more deliberate referrals - to keep the "subscriber base" healthy. A treats the analogy as a sales line. B trivialises the advisory relationship. D is a side effect at best, not the stated purpose.
+ **Why:** Flipping is non-recurring: one trade, one profit, then she has to find the next pair. Dividends keep arriving from a decision she made once, which is the machine that pays when she isn't working. A mixes up repeating the work with being paid again for work done once.
 
 ---
 

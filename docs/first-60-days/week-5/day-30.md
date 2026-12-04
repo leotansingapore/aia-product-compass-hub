@@ -207,61 +207,61 @@ That sentence is the conviction. Memorise it. Use it whenever a fee comparison c
 
 ## Quick quiz
 
-1. **DCA means:**
- - A) Investing a lump sum at the lowest price
- - B) Investing a fixed amount at regular intervals regardless of price (correct)
- - C) Investing more when the market is high
- - D) Reducing investment when the market falls
+1. **A client puts $400 a month into a fund through a regular savings plan. Over three months the market drops 25%, and she asks if she should pause until things settle. What's your advice?**
+ - A) Pause for now, and restart once prices climb back to where they were
+ - B) Keep the $400 going, since this month it buys more units than before (correct)
+ - C) Move the $400 into cash each month until the news improves, then switch back
+ - D) Double it to $800 now, to buy as much as she can before prices recover
 
- **Why:** DCA is defined as a fixed amount invested at fixed intervals independent of what the market is doing - the consistency is the point. A lump sum at the lowest price (A) describes perfect market timing, which is the opposite of DCA's premise. Investing more when high (C) is the emotional mistake DCA is designed to prevent. Reducing in downturns (D) is another emotional error; DCA keeps the amount constant so that falling prices automatically buy more units.
+ **Why:** Her fixed amount buys more units when prices are low, and those cheap units are what pull her average cost down. If she pauses, she sits out the cheap months and buys back in higher, which is the buy-high, sell-low pattern DCA is there to stop. D is a bet that this is the bottom, and no one can know that.
 
-2. **The main advantage of DCA vs lump sum:**
- - A) Always produces higher returns
- - B) Lower capital outlay
- - C) Protects against the risk of lump-summing at a market peak, smooths volatility (correct)
- - D) Eliminates all downside
+2. **Your teammate shows a back-test: $12,000 put in at once at the 2020 market low beat $1,000 a month over the next year by a wide margin. He says clients should go lump sum. What's wrong with his reasoning?**
+ - A) Back-tests use past prices, and past prices never repeat in the same way
+ - B) The monthly plan would have won if he had run the test for five years
+ - C) A lump sum carries higher fees, and the back-test has left those out
+ - D) He picked the low after the fact, and no one can spot it in advance (correct)
 
- **Why:** DCA's core trade-off is explicit: you give up the maximum possible return (lump-summing at the bottom) in exchange for protection against lump-summing at the top. DCA does not always beat lump sum (A) - if the market rises steadily, lump sum wins. Capital outlay is the same over time (B); DCA spreads it, it does not reduce it. DCA does not eliminate downside (D) - in a continuously falling market it still loses money, just less than lump-summing at the peak.
+ **Why:** A lump sum's result depends entirely on when it goes in. At the bottom it wins big, and the same money put in at a peak loses, so his test only shows the best case. Most clients can't predict market bottoms, which is why DCA's steadier result suits them. A sounds careful but misses the real problem, which is choosing the one perfect entry date.
 
-3. **The deepest reason DCA works:**
- - A) Math
- - B) It removes emotional decisions and automates the right behaviour (correct)
- - C) Tax benefits
- - D) Compound interest
+3. **A friend from poly, 27, plans to buy an HDB resale flat in two years. She wants to DCA $1,500 a month into an equity fund for the downpayment. What's the main problem with her plan?**
+ - A) Two years is too short for DCA to smooth swings, so cash or bonds fit better (correct)
+ - B) $1,500 a month is too much at once, so she should start at $500 and build up
+ - C) She should put it all in at once, since a lump sum suits a short goal better
+ - D) She should buy every fortnight, since buying more often smooths swings faster
 
- **Why:** The lesson distinguishes between DCA working mathematically and DCA working behaviourally - the deeper reason is that it automates buying through downturns (when emotions scream sell) and prevents overbought peaks (because the amount is fixed). The math (A) is real but secondary; studies show retail investors underperform not because of fees but because of behavioural errors. Tax benefits (C) are not mentioned. Compound interest (D) works alongside DCA but is a separate mechanism.
+ **Why:** DCA needs years for the high-price and low-price months to even out, and the lesson says it works best over 10 years or more. A drop in the second year could leave her short for the flat with no time to recover. C keeps the same short-horizon risk and adds timing risk on top.
 
-4. **DCA is least useful when:**
- - A) The investment horizon is 20+ years
- - B) The investment horizon is under 2 years (correct)
- - C) The market is volatile
- - D) The investor is young
+4. **A client has put $300 a month into one company's shares for six years, and the price has slid almost the whole time. He says, "DCA means I keep buying cheaper, so I'll come out ahead." What's the right response?**
+ - A) He's right, since each lower price buys more shares for the same $300
+ - B) He should add a lump sum now to bring his average cost down faster
+ - C) DCA can't rescue a share that keeps falling, so move to a broad index (correct)
+ - D) He should stop investing for now, since DCA doesn't work while prices fall
 
- **Why:** DCA needs time to smooth volatility - over a 2-year horizon there are too few periods for the averaging effect to reduce variance meaningfully, and short-term money should stay in cash or bonds. DCA is most effective at 20+ year horizons (A), not least. Volatility (C) is precisely the condition DCA is designed for; it forces buying at low prices during dips. Young investors (D) benefit most from DCA because they have the longest compounding runway.
+ **Why:** DCA lowers his average cost per share, but if the price never recovers he still loses money, only more slowly. The lesson's fix is to diversify and DCA into a broad index in place of one stock. D goes too far, because DCA into a broad market that dips is how a client collects cheap units for the recovery.
 
-5. **The single sentence a client should take away from a DCA conversation:**
- - A) "DCA guarantees returns."
- - B) "Time in the market beats timing the market." (correct)
- - C) "Never invest in volatile assets."
- - D) "Always invest lump sums."
+5. **A client set up a 70/30 split of equities and bonds on a DIY app four years ago and hasn't touched it. After a strong run in shares, it's now 82/18. She's happy because the balance has grown. What should you raise?**
+ - A) She's taking more risk than she signed up for, and rebalancing brings it back (correct)
+ - B) Nothing yet, since the drift came from growth and growth means it's working
+ - C) She should move the rest of her bonds into shares, since shares are winning
+ - D) She should sell all her shares now to lock in the gains before the next fall
 
- **Why:** The lesson closes with the explicit instruction to memorise: "Time in the market beats timing the market - and DCA is how ordinary people get time in the market without making emotional mistakes." DCA guarantees nothing (A); it is a risk-smoothing strategy, not a guarantee. Avoiding volatile assets (C) is the opposite of the lesson's message, which is to stay invested through volatility. Always investing lump sums (D) is not mentioned and contradicts the DCA premise.
+ **Why:** The mix drifted to 82% equities without her deciding anything, so her risk quietly went up. Rebalancing sells some of what grew and buys what lagged, which puts the risk back where she agreed and sells high and buys low along the way. B treats growth as proof the plan is fine, when the mix is no longer the one she chose.
 
-6. **A DCA plan works best when the client:**
- - A) Monitors markets daily
- - B) Automates the contribution and doesn't interrupt it (correct)
- - C) Pauses during downturns
- - D) Increases contributions when the market is high
+6. **A client's 60/40 portfolio has drifted to 66/34 after a rally. Your teammate wants to move it to 45/55 because he thinks a fall is coming, and calls this rebalancing. Is he right?**
+ - A) Yes, since cutting equities after a rally is exactly what rebalancing does
+ - B) No, since rebalancing stops at 60/40, and going further is a market call (correct)
+ - C) Yes, as long as he makes the change on the date of a scheduled review
+ - D) No, since rebalancing should wait until the fall shows up in the prices
 
- **Why:** DCA's discipline is structural, not emotional - automating the contribution removes the human decision to pause, which is the exact mistake it is designed to prevent. Monitoring markets daily (A) primes the client to make emotional decisions during volatility, undermining the strategy. Pausing during downturns (C) eliminates the cheap-unit purchases that drive DCA's outperformance. Increasing contributions when high (D) reverses the DCA advantage - it means buying fewer units at elevated prices.
+ **Why:** Rebalancing brings each part back to the target the client agreed, whatever anyone expects the market to do. Trimming back to 60/40 follows that rule, and pushing on to 45/55 is a forecast, which is market-timing under another name. A is tempting because the first step looks the same, but the client's target sets how far to go and his view has no part in it.
 
-7. **When lump-sum beats DCA, it's usually because:**
- - A) The market rose steadily over the period (correct)
- - B) The client was younger
- - C) Fees were lower
- - D) The investment horizon was shorter
+7. **A prospect, 35, buys an S&P 500 ETF each month on a DIY app. In the last dip he sold half, then bought back higher months later. He asks why he'd pay an ILP's management fee. What's your strongest answer?**
+ - A) Managed funds beat the index over time, so the fee more than pays for itself
+ - B) He's right to keep costs low, so he should stay with the ETF and skip the ILP
+ - C) He could keep the ETF and set price alerts, so he only buys after a dip
+ - D) The fee pays for the discipline he has shown he can't keep up on his own (correct)
 
- **Why:** In a steadily rising market, a lump sum buys at a lower average price than DCA contributions spread across rising prices - so lump sum wins. The comparison table in the lesson shows this clearly: Year-1 lump sum at $5 loses, but that is because the market fell later; in a market that only goes up, the early lump sum compounds the most. Age (B) and fees (C) affect returns but are not the condition under which lump sum structurally beats DCA. A shorter horizon (D) reduces DCA's averaging benefit but doesn't make lump sum beat it on its own.
+ **Why:** The lesson frames the fee as paying for rebalancing and staying invested, the discipline most DIY investors don't keep. His own sell-low, buy-high move is the evidence, so this answer fits him and promises nothing. A makes a performance promise the lesson never makes, and C turns him into a market timer.
 
 ---
 

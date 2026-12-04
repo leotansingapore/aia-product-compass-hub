@@ -207,61 +207,61 @@ Within 30 min of the meeting ending:
 
 ## Quick quiz
 
-1. **When transitioning into financial numbers, the best framing is:**
-   - A) "I need your income and expenses now."
-   - B) "In order to plan for the future, we need to know where you are today..." (correct)
-   - C) "Let's talk about money."
-   - D) "Can you bring your tax returns?"
+1. **You reach the numbers part of a review and say, a little embarrassed: "Sorry ah, this part is a bit paiseh. You don't have to answer if you don't want to." What's most likely to happen next?**
+ - A) She relaxes, since you've shown you won't push her on money
+ - B) She shares more, since the apology makes you seem more honest
+ - C) She picks up your unease and starts holding back her numbers (correct)
+ - D) Nothing much, since how you open the numbers has little effect
 
-   **Why:** The transition script works because it frames the numbers as collaborative planning ("in order to plan") rather than interrogation, signals low pressure ("simple terms," "one or two basic questions"), and is delivered matter-of-fact - not apologetic. Option A is blunt and transactional, which triggers defensiveness. Option C is vague and signals nothing about purpose. Option D immediately raises the stakes and implies a level of scrutiny most clients aren't ready for.
+ **Why:** Clients sense an FC's discomfort with the numbers and mirror it, so an apologetic opening teaches her this part is awkward. A calm, matter-of-fact "we need to know where you're starting from" makes it feel like the natural next step. A sounds kind, but making the questions sound optional and uncomfortable invites her to hide.
 
-2. **How should you handle "I don't remember the exact numbers"?**
-   - A) Press for exact numbers
-   - B) Accept rough estimates or ranges, refine later (correct)
-   - C) Reschedule the whole CFR
-   - D) Skip Section 3
+2. **A client's monthly surplus works out to about $1,600. You're ready to ask about budget. Which line fits the lesson?**
+ - A) "So how much can you afford to put in each month for all this?"
+ - B) "Of that, would $300, $500 or $800 a month feel comfortable?" (correct)
+ - C) "Most people your age put in around $1,000. Does that work?"
+ - D) "Let's plan with the full $1,600, so every goal gets covered."
 
-   **Why:** Rough estimates and ranges are sufficient for planning purposes at this stage - precision can be added later. Pressing for exact numbers (A) creates pressure that damages trust and may cause the client to shut down entirely. Rescheduling (C) wastes all the rapport built in Sections 1 and 2. Skipping Section 3 (D) means you have no financial data to base a real recommendation on.
+ **Why:** Offering ranges anchors the talk and keeps it comfortable, while "how much can you afford?" triggers defensive thinking, which is why A fails. C hands her a single figure based on other people, and D treats her whole surplus as yours to plan with.
 
-3. **The Colombo close right at the end of a CFR is designed to:**
-   - A) Close the sale immediately
-   - B) Pre-empt objections before the next meeting + pre-commit the client (correct)
-   - C) Collect payment
-   - D) Extend the meeting
+3. **Your teammate skips the numbers with friends because asking about money feels rude. He recommends the plan most people his age buy. What's the main problem?**
+ - A) His friends will expect a discount later, since he's skipped a step
+ - B) He's guessing at what fits, so the plan is unlikely to hold up (correct)
+ - C) He'll take longer to close, since friends need more meetings anyway
+ - D) Nothing much, since friends at the same age usually need the same
 
-   **Why:** The Colombo close at CFR end serves two functions: it surfaces any hidden objections while you still have 5+ days to address them in the proposal, and it pre-commits the client by asking if there's any reason they wouldn't move forward. Closing the sale immediately (A) would bypass the proposal step. Payment (C) is not relevant here. Extending the meeting (D) is not a goal - a clean handoff to the next meeting is.
+ **Why:** The numbers drive every later call: which premium fits, which gaps come first, what to protect. Without them you're guessing or recommending templates, and neither builds trust or lasts. D is the trap, since people the same age can have very different incomes, debts and cover.
 
-4. **A client shares that their hospital plan is through work with a $20K per claim limit. You ask about private hospital costs and they don't know. What's the ideal follow-up?**
-   - A) Tell them their coverage is fine and move on
-   - B) Skip the topic - insurance is for Day 53
-   - C) State the real cost range (e.g. $80-150K for major surgery) and ask "How would you feel about that gap?" - a grounded Implication question (correct)
-   - D) Ask if they'd like to upgrade their employer plan
+4. **A client, 35, has $45,000 in savings, spends about $3,000 a month, and has no cover for loss of income. Which question uses the lesson best?**
+ - A) "If your pay stopped, how long would $45,000 last at $3,000 a month? How would that feel?" (correct)
+ - B) "Have you seen what happens to people who suddenly can't work for a few years? It's scary."
+ - C) "Don't you think someone in your position really needs proper income cover by now, honestly?"
+ - D) "Would you like me to bring a disability income plan along to our next meeting, then?"
 
-   **Why:** An Implication question grounded in the client's real numbers is far more powerful than a generic scary scenario - it converts an abstract risk into a personalised, felt gap. Saying coverage is fine (A) when a clear gap exists is dishonest advice. Deferring the topic (B) misses a live Implication opportunity that has already presented itself. Asking about upgrading the employer plan (D) is a product suggestion that comes after the CFR, not during it.
+ **Why:** An Implication question built on the numbers she just gave you hits harder than a generic scary scenario. She can work out the answer herself, so the gap becomes hers. B is that generic scenario, C is a leading question, and D jumps to a product before the review is done.
 
-5. **Why does the CFR transition script say "one or two basic questions" even though you'll ask many more?**
-   - A) To be honest about the workload
-   - B) To manage expectations downward and lower the client's resistance to financial disclosure (correct)
-   - C) Because only two questions are mandatory in Section 3
-   - D) To avoid scaring a high-C client with too much detail
+5. **Five minutes into the numbers, before you've asked about her savings or cover, a chatty client says, "I can probably do $500 a month." What do you do?**
+ - A) Lock in $500 now and shape the rest of the plan around that figure
+ - B) Ask if she could stretch to $700, since early figures tend to run low
+ - C) Tell her budget comes at the end and ask her to hold that thought
+ - D) Note it, finish the other categories, then come back to budget last (correct)
 
-   **Why:** Anchoring expectations low ("one or two basic questions") reduces the perceived burden of financial disclosure before the client has mentally braced for it - once they answer the first question, momentum carries them forward. Being fully honest about the workload upfront (A) would correctly describe Section 3 but would also raise resistance unnecessarily. Only two questions being mandatory (C) is not accurate. While a high-C client may benefit from structured expectations, the technique works on all personalities.
+ **Why:** Budget is the most sensitive item, and you can only offer sensible ranges once you've seen her income, spending, debts and cover and worked out her surplus. Noting her figure respects what she offered without letting it set the plan. A builds on a number given before either of you knew the full picture, and C makes her feel corrected.
 
-6. **You finish the CFR and the client raises an objection in response to the Colombo close. What's the correct response?**
-   - A) Drop the Colombo close next time - it created a problem
-   - B) Treat it as a failure and reschedule
-   - C) Welcome it - you now have time before the next meeting to address the real objection in your proposal (correct)
-   - D) Answer it immediately and attempt to close on the spot
+6. **An FC ends a review: "Thanks for being so open. I'll put together a plan for your top three: retirement, your son's uni fund and the hospital gap. Just text me when you're free to go through it." What's the weak spot?**
+ - A) It says "plan" when "quote" would tell her a price is coming
+ - B) Reading the priorities back wastes time at the end of the meeting
+ - C) It leaves the next meeting open instead of offering two slots (correct)
+ - D) It thanks her before the Colombo close when it should come after
 
-   **Why:** An objection surfaced at CFR end is exactly what the Colombo close is designed to extract - you now have the real concern and 5+ days to address it in the proposal before the next meeting. The Colombo close didn't create a problem (A); it revealed one that was always there. An objection is useful information, not a failure (B). Attempting to close on the spot (D) without a prepared proposal skips the planning step the whole CFR process is building toward.
+ **Why:** Committing a specific next meeting, two options and her choice, keeps the momentum. "Text me when you're free" leaves it to her, and the follow-up drifts. A gets it backwards, since "a plan" is the output you name. B misses that the summary confirms you're aligned.
 
-7. **The "24-hour rule" in post-meeting discipline says:**
-   - A) Wait 24 hours before expanding your notes
-   - B) Meeting details are 90% fresh within 24 hours - expand notes and draft recommendations while it's hot (correct)
-   - C) Always schedule the follow-up meeting within 24 hours
-   - D) Send a WhatsApp recap to the client within 24 hours
+7. **You finish a review on Friday evening and plan to write up your notes on Monday afternoon. What's most likely?**
+ - A) Little changes, since the keywords on the form hold all the facts
+ - B) The plan is sharper, since a weekend away gives you a clearer view
+ - C) She forgets her priorities, so you'll need to re-run the review
+ - D) Much of what she said and felt has faded, so the plan goes generic (correct)
 
-   **Why:** Factual and emotional details from a meeting are 90% retained within 24 hours, dropping to 50% by 48 hours and to guesswork by a week - so expanding CFR notes and drafting recommendations must happen while the meeting is still hot. The rule says to work fast immediately after the meeting, not to wait (A). Scheduling the follow-up and sending a recap may be good practices, but the 24-hour rule is specifically about your own note-expansion and recommendation drafting, not client-facing actions.
+ **Why:** Meeting details fade fast after the first day, which is why notes get expanded within 30 minutes while the meeting is still hot. By Monday you're filling gaps from memory, and the emotional detail that makes a plan fit her is the first to go. A is tempting, but keywords hold facts without the feeling or context behind them.
 
 ---
 

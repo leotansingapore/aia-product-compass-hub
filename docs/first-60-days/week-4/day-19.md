@@ -328,61 +328,61 @@ _Source: Academy scripts library._
 
 ## Quick quiz
 
-1. **A sales slump this month is usually caused by:**
- - A) Bad product fit
- - B) A slump in prospecting 30-60 days ago (correct)
- - C) The market
- - D) Competitor activity
+1. **Your best month yet: three cases closed. You plan to ease off outreach for the next month to look after the new clients. What's the most likely result?**
+ - A) Little harm, since a strong month shows the pipeline is in good shape
+ - B) A lean month or two next quarter, when that outreach would have paid (correct)
+ - C) Your new clients feel neglected because your attention is split
+ - D) A drop in pay this month, since closing depends on daily outreach
 
- **Why:** Prospecting is the leading indicator and commissions are the lagging one - the full sales cycle from first touch to commission payment takes roughly 30-90 days. A slump today reflects insufficient activity from 1-3 months ago, not external factors. Bad product fit (A), the market (C), and competitor activity (D) are all lagging rationalisations that distract from the only variable a new FC truly controls: daily prospecting volume.
+ **Why:** This month's cases were built by prospecting done one to three months ago, so they say little about the pipeline ahead. Stop outreach now and the gap shows up next quarter, which is how FCs end up desperate without knowing how they got there. A is the trap: pay is the lagging number, and it looks healthy right up until the gap arrives. D gets the timing wrong.
 
-2. **What should you count to stay consistent?**
- - A) Appointments set
- - B) Commissions earned
- - C) Rejections received (correct)
- - D) Hours worked
+2. **It's Friday after a slow week: 2 appointments from 60 approaches. You catch yourself thinking "people are just tighter with money now." What's the most useful next step?**
+ - A) Turn it into a change you'll make next week, like a fresh opener by Monday (correct)
+ - B) Accept that it's true and wait for bonus season, when people spend more
+ - C) Ask your upline for warmer leads, since cold approaches aren't landing
+ - D) Cut back to fewer, better approaches until the market picks up again
 
- **Why:** You control the number of rejections, not the number of yeses - counting rejections shifts focus to an output you can actually hit daily and turns each "no" into a measurable rep that sharpens skill. Appointments set (A) and commissions earned (B) are downstream results that can swing with conversion luck and are demotivating in slow weeks. Hours worked (D) is an input that can be filled with low-value activity and tells you nothing about prospecting effort.
+ **Why:** The drill turns each outside excuse into an "I" sentence you can act on next week. The thought may even be true, but the market isn't a lever you can pull, and your opener is. C sounds proactive, yet it hands the problem to someone else. D lowers the one number that fixes everything downstream.
 
-3. **The three prospecting activities - getting leads, making calls, meeting people - should:**
- - A) Be done sequentially
- - B) Be done one per week on rotation
- - C) Run in parallel every week (correct)
- - D) Be automated wherever possible
+3. **Your teammate's weekly goal is 4 appointments. After missing it two weeks running, he's making fewer calls because each one feels like failing. What change fits the lesson best?**
+ - A) Lower his goal to 2 appointments so the target feels winnable again
+ - B) Spend a week perfecting his script before he makes more calls
+ - C) Stop tracking any numbers until his first case has closed
+ - D) Set a weekly quota of no's, since that number is in his control (correct)
 
- **Why:** The classic new-FC mistake is spending all time on meetings already booked (bucket C) while letting the lead pipeline (bucket A) dry up - leading to a calendar emergency three weeks later. Running all three buckets in parallel ensures a continuous flow from leads to conversations to meetings without boom-bust gaps. Doing them sequentially (A) or on rotation (B) guarantees the downstream steps starve while you focus upstream.
+ **Why:** He controls how many no's he collects. He doesn't control how many people say yes. A no quota makes each rejection a rep he can count, so a slow week stops feeling like failure and the calls go back up. A still ties his mood to a number the prospects decide, and B and C both cut the reps he needs to get better.
 
-4. **You closed two clients in January. According to the 30-60 day lag, those commissions most likely came from prospecting done in:**
- - A) January
- - B) The week before closing
- - C) November or December (correct)
- - D) The same month as the fact-find
+4. **You've just booked 6 fact-finds and proposals over the next two weeks. If you pause all outreach until they're done, what is most likely to happen?**
+ - A) Your close rate rises enough to make up for the lost outreach
+ - B) Your calendar runs dry a few weeks after these meetings are over (correct)
+ - C) These meetings bring in referrals that refill your pipeline for you
+ - D) Your commission for this month drops, since outreach has stopped
 
- **Why:** The sales cycle runs first touch -> discovery -> fact-find -> proposal -> close -> underwriting -> commission, totalling roughly 30-90 days end to end. A January close traces back to first prospecting touches in November or December. Prospecting in January (A) or the week before closing (B) is far too late for a same-month commission; the fact-find (D) happens mid-cycle, not at the start.
+ **Why:** The three buckets have to run in parallel because meetings use up the names that outreach creates. Put all your time into meetings and the lead pipeline empties, then the calendar is bare a few weeks later. D gets the timing wrong, since skipped outreach shows up in pay one to three months out. C hopes for something you can't count on.
 
-5. **A new FC is getting 1 close per 100 approaches. To hit $50K FYC in Year 1, the daily outreach minimum should be closest to:**
- - A) 3 per day
- - B) 5 per day
- - C) 10 per day (correct)
- - D) 20 per day
+5. **A Year-1 FC wants 3 new clients a month. If her conversion matches what the lesson treats as normal for Year 1, which weekly outreach target fits?**
+ - A) About 15 approaches a week
+ - B) About 30 approaches a week
+ - C) About 75 approaches a week (correct)
+ - D) About 300 approaches a week
 
- **Why:** The lesson states that $50K FYC may require 3,000+ opening approaches across the year, which works out to roughly 60 per week or 10 per day on a 6-day week. Three or five touches per day (A, B) are the typical new-FC output - well short of what the numbers require. Twenty per day (D) would be above the stated baseline minimum and is not cited as the target figure.
+ **Why:** Closing about 1 in 100 approaches is normal in Year 1, so 3 clients a month needs around 300 approaches a month, or roughly 70 to 75 a week. D is that monthly figure read as weekly. A and B are close to what most new FCs actually do, which is why they wonder why they aren't closing.
 
-6. **Maria frames her cold-call sessions as "how many no's can I collect today?" rather than "how many appointments will I set?" What is the primary benefit of this mindset?**
- - A) It lowers the quality bar so she makes more calls
- - B) It shifts focus to a controllable metric and reframes rejection as progress (correct)
- - C) It reduces the need to track results
- - D) It removes accountability for conversion rates
+6. **You're a month from RNF. A friend from NS asks what you've been up to. You're tempted to stay vague until you're licensed and can "do it properly". What fits the lesson?**
+ - A) Tell him you're training, can't sell yet, and ask if he'd do a money survey (correct)
+ - B) Wait until you're licensed, so your first real chat with him can be a fact-find
+ - C) Tell him about the plans you'll offer once licensed, so he can think ahead
+ - D) Leave the new job out of it for now, so you don't come across as salesy
 
- **Why:** Counting rejections is the counterintuitive move that sets top producers apart because you control the number of no's you receive, while appointments are determined by the prospect. Each rejection is a rep that sharpens opener and objection-handling skill, removing the emotional sting and keeping activity high in slow conversion weeks. It does not lower quality (A), eliminate tracking (C), or dodge accountability (D) - conversion rates are still tracked alongside rejection volume.
+ **Why:** Before you're licensed you can honestly say you can't sell anything, and that line drops the guard people keep up with agents. He tells you real things now and is ready to talk when your licence comes through. B feels more professional, but your first message after licensing reads as a pitch and you start from zero. C names products before you can advise on them.
 
-7. **Which of the following is NOT one of the three prospecting activity buckets described in today's lesson?**
- - A) Getting leads
- - B) Making calls or messages
- - C) Closing the deal (correct)
- - D) Meeting the people
+7. **Four months in, a teammate says he's run out of people to talk to. His CRM has 120 names he messaged once and dropped after a "not now." What should he do first?**
+ - A) Buy a lead list so the top of his funnel fills up again quickly
+ - B) Ask friends and family for referrals to people he doesn't know yet
+ - C) Start running paid ads so new enquiries come in on their own
+ - D) Restart those 120 conversations with a personal follow-up each (correct)
 
- **Why:** The three buckets are getting leads, making calls or messages, and meeting the people - closing is what happens inside a meeting, not a separate prospecting bucket. Closing belongs to the sales appointment framework covered in later lessons. All three of the other options (A, B, D) are explicitly named buckets in today's content.
+ **Why:** Most stuck Year-1 FCs have leads they never nurtured, which is Pillar 2, and they mistake that for having no leads at all. Those 120 people already know him, and a "not now" leaves the door open if he follows up. A, B and C all chase new names before he has re-read his CRM.
 
 ---
 

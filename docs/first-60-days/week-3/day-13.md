@@ -86,45 +86,45 @@ A Job A client with gaps in 4+ rows is one bad week away from a catastrophe they
 
 ## Quick quiz
 
-1. **What's the core insight of the Job A vs Job B comparison?**
- - A) Job B pays more
- - B) Job B has benefits that kick in across life scenarios Job A can't cover (correct)
- - C) Self-employment beats employment
- - D) AIA's career beats a corporate career
+1. **A prospect, 29, tells you he just moved to a contract role that pays $800 a month more but has no benefits. Using the Job A vs Job B idea, what do you explore with him?**
+ - A) Congratulate him, then suggest putting the extra $800 a month into an investment plan
+ - B) Tell him the move was a mistake, since a role with no benefits leaves him exposed
+ - C) Ask what his income and cover look like if he's sick, hospitalised or out of work (correct)
+ - D) Ask how much of the raise he plans to spend, so you can size a premium for him
 
- **Why:** Job B pays *less* when things are fine but delivers income across every scenario that matters - illness, death, hospitalisation, education, retirement - which is the whole point of the comparison. A is wrong because Job A pays more in the "Well" column. C and D import conclusions the story never makes; the frame is about benefit structures, not career paths.
+ **Why:** A salary only pays when you show up well, so the raise improves the first column and nothing else. C walks him through the other columns, where the new role may have left him with nothing. A stays in the Well column, the same blind spot most people have when they compare offers. B judges his choice, and D reaches for a premium before he has seen the gap.
 
-2. **The best response to "my company already gives me insurance":**
- - A) "Your company plan isn't enough"
- - B) "Corporate plans are always inadequate"
- - C) "Employer benefits are tied to the job. Let's build coverage tied to you - so it stays when the job ends." (correct)
- - D) "Let me quote you a private plan for comparison"
+2. **A client says her company already insures her. Your teammate replies: "That's great. Honestly, company plans are mostly useless. If you leave or get laid off, the cover's gone. Let's build cover that stays with you." Which part works against the lesson's frame?**
+ - A) Opening with "That's great" before raising any gap at all
+ - B) Calling her company plan "mostly useless" to show the gap (correct)
+ - C) Pointing out the cover ends if she leaves or is laid off
+ - D) Offering to build cover that stays with her, not the job
 
- **Why:** C surfaces the real gap - portability - without attacking the employer plan, which keeps the client open rather than defensive. A and B make blanket criticisms that feel pushy and are not always true. D jumps straight to a product comparison before any needs have been uncovered, skipping the trust-building step entirely.
+ **Why:** The frame works because it's true and non-pushy: her company does give her real job benefits, and the gap is that they're tied to the job. Calling them useless attacks something she values, and it isn't true, so she gets defensive. A is part of the respectful opening, and C and D are the gap and the fix the frame is built on.
 
-3. **A client says "I earn $120K and have great company benefits." What's the most important follow-up question?**
- - A) "How much does your company plan cost?"
- - B) "What happens to those benefits if you leave or get retrenched?" (correct)
- - C) "How long have you been at the company?"
- - D) "Do you have any dependants?"
+3. **A prospect, 35, earns $90,000 a year. Her only cover is a company plan: $180,000 of life cover and a hospital plan. Mapped on the life-stage test, which reading is right?**
+ - A) Life cover is a fifth of the benchmark, CI is empty, and both plans end if she leaves (correct)
+ - B) Life cover is about half of what she needs, and CI can wait since the hospital plan pays
+ - C) She's covered for now, and the gaps only open up on the day she leaves the company
+ - D) Life cover is fine at twice her income, so the gap worth raising is retirement savings
 
- **Why:** The core vulnerability of employer-linked benefits is that they disappear when the employment ends - B surfaces exactly that gap without being combative. A focuses on cost rather than coverage gap, which misses the point. C is irrelevant to the portability issue. D is useful for life-insurance sizing but doesn't address the key flaw in relying on employer benefits.
+ **Why:** The test puts life cover at 10x income, so she needs about $900,000 and has $180,000. Her CI row is empty against a 5x benchmark, and the employer plans disappear with the job. B undercounts the life gap and treats the hospital plan as CI, though the test gives them separate rows. C misses that two rows are already short today.
 
-4. **According to the life-stage test, a client with gaps in 4+ columns is:**
- - A) Unlikely to be interested in financial planning
- - B) Already well-covered by CPF
- - C) One bad week away from a catastrophe they can't fix retroactively (correct)
- - D) A good candidate for investment products only
+4. **A healthy client, 33, agrees she has gaps in five rows of the life-stage test, but wants to wait a few years until her pay is higher. What's the strongest reason, from today's lesson, not to wait?**
+ - A) Clients who agree in the meeting are much easier to sign now than in a few years
+ - B) Insurers change their plans often, so the options she has today may be gone later
+ - C) Her employer could cut benefits, so she should act before HR changes her plan
+ - D) If a bad week comes first, cover bought after it can't fix what has happened (correct)
 
- **Why:** The day's content states this directly - four or more uncovered columns means a single bad event (CI, hospitalisation, death, forced retirement) could wipe out the family without any safety net to fall back on. A gets this backwards; widespread gaps are precisely what motivates clients to act. B is wrong - CPF does not cover critical illness income, education fees, or adequate retirement for most Singaporeans. D ignores the most urgent gaps (protection) in favour of investment.
+ **Why:** With gaps in that many rows she is one bad week from a catastrophe, and the lesson's point is that it can't be fixed retroactively. The cover has to be in place before the illness or accident. A treats her agreement as a sale to lock in, which is about you. B isn't something the lesson teaches, and C points at her employer when her five gaps are there whatever HR does.
 
-5. **A client is 45, has a $2M mortgage, two kids in secondary school, and no critical illness cover. Using the Job A/B frame, which column is most urgent to address first?**
- - A) Retirement income
- - B) Kids' education fund
- - C) Critical illness coverage - it's underfunded and the financial impact would be immediate (correct)
- - D) Life insurance top-up
+5. **A prospect, 30, earns $4,500 a month. She says putting $600 a month into protection and savings feels like throwing money away. How do you answer, using the Job A vs Job B idea?**
+ - A) Agree it's a lot, and suggest $100 a month so it doesn't touch her lifestyle
+ - B) Show her the $600 pays her when her salary stops: illness, hospital, old age (correct)
+ - C) Show her the plans' projected returns, so the $600 feels like an investment
+ - D) Tell her most people her age already put aside far more than that each month
 
- **Why:** A CI diagnosis at 45 with a $2M mortgage and no cover would be financially catastrophic immediately - the family could be forced to liquidate assets or take on debt to cover treatment and lost income. Retirement (A) is a future concern that compounding can still address. Education (B) has a longer timeline and some flexibility. Life insurance (D) matters but covers death, not the more likely scenario of surviving a serious illness with no income.
+ **Why:** The lesson says the cost of Job B is the version of her who wants to spend that money now, and your job is to help her see the trade-off and choose it. $600 is about 13% of her pay, inside the 10-20% range, and B shows what it buys. A keeps her happy but drops her far below that range. C sells returns, and D uses pressure where the trade-off should do the work.
 
 ---
 

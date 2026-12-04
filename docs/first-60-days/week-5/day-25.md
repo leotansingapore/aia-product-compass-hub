@@ -110,53 +110,53 @@ A rhythm that no longer produces discomfort isn't broken. It's just done its ear
 
 ## Quick quiz
 
-1. **Why do weekly rhythms beat monthly goals?**
- - A) Rhythms don't require effort
- - B) Rhythms are the behaviour layer that holds the week together - targets without behaviours drift (correct)
- - C) Monthly goals are outdated
- - D) Rhythms replace planning entirely
+1. **You start work at 9am by clearing WhatsApp and email. Most days it's 10:30 before you touch anything that moves a prospect forward. Which change fixes this the way the daily opening intends?**
+ - A) Answer messages in short ten-minute batches so they eat less of the morning
+ - B) Set today's priorities and what you'll skip before you open any messages (correct)
+ - C) Turn off notifications for the whole day so nobody pulls you off course
+ - D) Move your top priority to the afternoon, once the messages have died down
 
- **Why:** A rhythm is a repeatable behaviour, not just a target - behaviours are what actually hold the week together even when motivation dips. A requires no effort is false; rituals take deliberate protection. Monthly goals (C) are useful but without daily and weekly behaviours they remain wishful thinking. Rhythms don't replace planning (D) - the Sunday review is planning; the rhythm is what makes the planning happen reliably.
+ **Why:** The opening comes before email and messages because whatever you open first sets the morning's agenda. Fifteen minutes on the day's priorities, the one task to do first and what you won't do today is what makes 10am feel directed. A cuts the time but still lets the inbox decide what comes first, and D hands your best hours to other people's requests.
 
-2. **What is the Sunday review for?**
- - A) Clearing the inbox
- - B) Looking back at the week, setting 3 priorities for next week, and calendar-blocking them (correct)
- - C) Writing a to-do list for Monday morning
- - D) Catching up on missed work
+2. **A teammate drops his Sunday review, saying "I'll just plan each morning anyway." What is most likely to happen over the next month?**
+ - A) His Mondays start cold, and each week fills up with whatever lands first (correct)
+ - B) Little changes, because the daily opening covers the same ground anyway
+ - C) He books more catch-ups, because his week stays open and more flexible
+ - D) He loses sight of his monthly target, which is what the review checks
 
- **Why:** The Sunday review has three explicit steps: look back at the week, set 3 priorities, and calendar-block them before anything else. Clearing the inbox (A) is a Friday wrap task, not a Sunday ritual. A to-do list (C) is a product of the review but not the full purpose - the calendar-blocking is the critical step most people skip. Catching up on missed work (D) is not the intent; the signal you did it right is that Monday feels like a continuation, not a recovery session.
+ **Why:** Sunday is where the week's 3 priorities get picked and blocked into the calendar before anything else can claim the time. The daily opening only reviews priorities that already exist, so without Sunday each morning starts from zero. B sounds tidy, but that cold start is the exact thing the review prevents. D misreads the review: it protects the week's priorities, and the lesson ranks those rituals above any monthly target.
 
-3. **What should the daily opening include?**
- - A) Checking social media
- - B) Reviewing today's 3 priorities, picking the most important task first, and deciding what NOT to do (correct)
- - C) Checking email for 30 minutes
- - D) Long planning session
+3. **It's 5:50pm on a Friday after a week with two no-shows and nothing closed. You're tempted to skip your wrap and just go home. What does the lesson point you to?**
+ - A) Skip it this week, since there's nothing from this week worth noting
+ - B) Stay late booking new catch-ups to rescue this week's numbers
+ - C) Do the 10 minutes anyway: what moved, what dropped, what you owe (correct)
+ - D) Leave it for Sunday, when you'll feel calmer about how the week went
 
- **Why:** The daily opening has three components: review the 3 priorities from Sunday, identify the single most important task first, and explicitly decide what not to do that day - the third step is the one most people skip. Social media (A) and email (C) are reactive modes that undermine the directed start the opening is designed to create. A long planning session (D) defeats the 15-minute time cap and slides into procrastination.
+ **Why:** Motivation fades on bad days and a system doesn't, so the wrap earns its keep in exactly this kind of week. Noting what dropped and why, and sending the follow-ups you owe, lets the weekend start without the week buzzing in your head. D sounds kind to yourself, but the loops stay open all weekend, which is what the wrap is there to stop.
 
-4. **The learning rhythm during the 60 days is:**
- - A) Cram everything the weekend before the final exam
- - B) 15 minutes a day + weekly read-back on Sunday + one practice rep per week (correct)
- - C) 2 hours every Sunday
- - D) Whenever you have spare time
+4. **A teammate asks you to role-play objections on Sunday at 8pm, the slot you've blocked for your weekly review. What do you do?**
+ - A) Agree, since role-play is learning time and counts toward the program
+ - B) Agree, and fit the review into the gaps on Monday morning instead
+ - C) Agree for this week only, then guard the slot from next Sunday on
+ - D) Say that's your weekly review slot and offer a time before or after (correct)
 
- **Why:** The program specifies three interlocking habits: 15 daily minutes on the current lesson (every day including weekends), a Sunday re-skim of the week's lessons, and one real-world practice rep per week. Cramming (A) produces shallow retention and was explicitly called out as what distinguishes advisors who finish strong from those who don't. Two hours every Sunday (C) ignores the daily touchpoint that builds the knowledge gradually. "Whenever you have spare time" (D) is not a rhythm - it's drift.
+ **Why:** A ritual you don't defend is only a suggestion, and "just this once" is how it starts slipping. Naming the review and offering another time keeps both the role-play and the ritual, and almost nobody pushes back. A feels virtuous because role-play is useful, but it still trades the review away, and B squeezes the review into the slot your daily opening needs.
 
-5. **A ritual you don't defend is:**
- - A) A habit
- - B) A system
- - C) Just a suggestion (correct)
- - D) Self-discipline
+5. **Month 8. For three months your Sunday reviews have read "40 dials done, study done, good week," and your income is flat. What's going wrong?**
+ - A) The review has stopped naming anything uncomfortable you now must fix (correct)
+ - B) Forty dials a week is too few, so the weekly number needs to go up
+ - C) The review is too long and should be cut down to ten minutes
+ - D) You have too many rituals now, so the review should be dropped
 
- **Why:** The day states directly: "A ritual you don't defend isn't a ritual. It's a suggestion." Habits (A) and systems (B) both imply consistent execution - but without active defence (calendar blocking, declining conflicts), rituals get crowded out and revert to occasional good intentions. Self-discipline (D) is a quality, not what an undefended ritual becomes; the point is that intention alone is not enough.
+ **Why:** A review that only confirms you did the work has finished its early job and turned into self-congratulation. The harder version asks what you're avoiding, like whether you're still calling people who could say no in a way that hurts. B treats it as a volume problem, but more dials to the same known names keeps you in the holding pattern.
 
-6. **Friday wrap's main purpose is to:**
- - A) Brag about wins
- - B) Close open loops so the weekend starts clean (correct)
- - C) Plan next week's meetings
- - D) Review KPIs
+6. **It's Week 5 and you're four lessons behind. Your plan is to skip lessons on weekdays and do all of them in a two-hour block on Saturday. What's the better move?**
+ - A) Keep the Saturday block, since the total time you spend is the same
+ - B) Skip the missed lessons and carry on from the current day only
+ - C) Go back to 15 minutes a day now, and skim the missed ones on Sunday (correct)
+ - D) Pause new lessons until you've caught up on all four of the old ones
 
- **Why:** The Friday wrap's explicit signal of success is "the weekend starts without an open loop buzzing in your head" - inbox triaged, notes filed, thank-yous sent, CRM updated. Celebrating wins (A) is not mentioned as a purpose; Monday-you notes cover forward continuity. Planning next week's meetings (C) is the Sunday review's job, not Friday's. KPI review (D) is a management concept not covered in this ritual.
+ **Why:** The advisors who finish strong studied a little every day, and one Saturday cram is the pattern the program warns against. Fifteen minutes on today's lesson keeps the daily habit going, and the Sunday read-back is already set aside for re-skimming the week. A is tempting because the minutes add up, but consistency is what the rhythm is built on.
 
 ---
 

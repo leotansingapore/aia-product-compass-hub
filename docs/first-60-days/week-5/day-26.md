@@ -139,53 +139,53 @@ This is the psychological move that separates 10X practitioners from people who 
 
 ## Quick quiz
 
-1. **Which activities deserve 10X volume?**
- - A) All of them, always
- - B) Activities where volume unambiguously produces skill + results (outreach, content, role-plays) (correct)
- - C) Client-facing work only
- - D) Whatever feels productive
+1. **You want to put a lot more volume into one area of your work this month. Which plan fits the 10X Rule as the lesson applies it?**
+ - A) Re-draft every proposal three times before it goes out to a client
+ - B) Fit in twice as many client meetings by cutting each one to 30 minutes
+ - C) Spend an extra hour a day cleaning up your contact list and CRM tags
+ - D) Go from 20 to 80 outreach touches a week, set as a daily count (correct)
 
- **Why:** Only activities where volume directly drives skill improvement and results deserve 10X intensity - outreach touches, content creation, and role-plays. 10X'ing everything (A) causes burnout and was explicitly called a trap. Client-facing meetings (C) each deserve full attention; more is better but not 10X. "Whatever feels productive" (D) is how low-leverage admin gets inflated at the expense of high-leverage outreach.
+ **Why:** The rule applies only where volume drives both skill and results, and outreach is one of those. Each meeting deserves full attention, so B trades quality for a count, and over-polishing proposals (A) is wasted effort. Admin (C) is the lowest-leverage work you have, so scaling it only makes you busier.
 
-2. **On a MAD (minimum activity day), you should:**
- - A) Skip the day entirely and rest
- - B) Try to hit normal targets anyway
- - C) Hit a pre-declared minimum (e.g., 5 outreaches) to maintain pattern (correct)
- - D) Double up tomorrow
+2. **You wake up on Thursday with a heavy cold. You could manage a few messages from home, but not your usual 20 calls. How do you handle the day?**
+ - A) Wait and see how you feel after lunch, then do calls if you're up to it
+ - B) Choose now between 5 quick messages and a full rest day, then stick to it (correct)
+ - C) Push through all 20 calls anyway, so the week's streak stays unbroken
+ - D) Take the day off and do 40 calls on Friday so the week stays on target
 
- **Why:** The MAD rule exists to protect the streak on hard days by hitting a declared floor rather than zero - the day says a MAD day (5 outreaches) is distinct from an off day (deliberate zero). Skipping entirely (A) turns a MAD day into an ambiguous drift day, which is described as deadly. Trying to hit full targets (B) on a bad day courts failure and discouragement. Doubling up tomorrow (D) is explicitly called punishment, not recovery, and usually triggers another miss.
+ **Why:** A minimum day of 5 touches and a deliberate rest day are both fine, as long as you pick one at the start. A feels sensible, but "see how I feel" is how a day you meant to work drifts to zero without you ever deciding to stop. D is the doubling-up the lesson calls punishment, which usually sets off another miss.
 
-3. **When you miss a 10X target, the correct response is:**
- - A) Lower the target
- - B) Punish yourself next day
- - C) Diagnose what blocked the effort; return to baseline; keep the target (correct)
- - D) Give up for the week
+3. **You missed Monday's outreach because you spent the morning tidying your CRM and never got to the calls. What do you do on Tuesday?**
+ - A) Do your usual 20 touches and look at why admin pushed calls out (correct)
+ - B) Do 40 touches to get back on pace for the week's outreach target
+ - C) Make Tuesday a minimum day of 5 touches so you can ease back in
+ - D) Cut this week's target by 20, since Monday's touches are gone now
 
- **Why:** Cardone's core insight is that the target is never the problem - the effort is; so the correct move is to diagnose what blocked effort (energy, calendar, avoidance) and return immediately to baseline. Lowering the target (A) is the lazy response the day explicitly names as wrong. Doubling next day (B) is punishment that usually triggers another miss. Giving up for the week (D) turns one miss into a pattern and then an identity shift.
+ **Why:** One miss is a data point, so you return to baseline the next day and fix the cause. Tidying the CRM in place of calls looks like avoidance, which is worth naming before it repeats. B feels responsible, but doubling up is punishment and usually sets off another miss. C makes a planned easy day out of a day you could work in full.
 
-4. **What makes 10X different from ordinary "work harder" advice?**
- - A) It demands 10x the effort on every task
- - B) It targets activities where volume itself creates the skill and the outcome (correct)
- - C) It applies only to cold calling
- - D) It replaces quality with quantity
+4. **You set your weekly outreach target at 60, about 4X your old 15. In Week 3 you did 35. A teammate says 60 is unrealistic and you should drop it to 40. What do you do?**
+ - A) Drop it to 40, since a target you keep missing will only wear you down
+ - B) Keep 60 and do 85 next week, so the month's total still adds up
+ - C) Keep 60 and find what blocked the effort: time, energy or a skill gap (correct)
+ - D) Keep 60 for now, but move the missing touches over to content instead
 
- **Why:** 10X is selective - it applies to the specific activities where doing more reps is inseparable from getting better at them, namely outreach, content, and role-plays. Demanding 10x on every task (A) would be exhausting and counterproductive, which is why the day distinguishes what deserves 10X from what doesn't. Cold calling (C) is one outreach channel, not the whole rule. Volume times important work compounds; volume times unimportant work is churn (D).
+ **Why:** The 10X Rule assumes the target isn't the problem and the effort is, so you diagnose what got in the way and keep the number. A 4X target is already the realistic version for a 60-day sprint. A sounds kind, but it hides whatever blocked you, and B is the same doubling-up that turns one short week into another.
 
-5. **The risk of setting an unrealistic 10X target is:**
- - A) You hit it accidentally
- - B) You miss it, feel bad, and abandon the rhythm - which destroys the compound (correct)
- - C) You outperform peers too quickly
- - D) Your manager will lower it
+5. **A teammate feels unready for client meetings and wants to raise her product study from 2 to 5 hours a day. What's your advice?**
+ - A) Go ahead, since knowing every plan cold is what will make her ready
+ - B) Keep her study near 2 hours and put the extra time into role-plays (correct)
+ - C) Go ahead for the 60 days, then check whether she feels more ready
+ - D) Split the extra hours between product study and proposal templates
 
- **Why:** The realistic target for a 60-day sprint is 3-5X of current volume, not a literal 10X - because targets that are too high get missed, generate discouragement, and kill the compound effect that the rule depends on. Hitting the target accidentally (A) is not a risk. Outperforming peers (C) is not a downside. Managers lowering targets (D) is not mentioned and is not the relevant failure mode.
+ **Why:** Product study gives less back past about 2 hours a day, while role-plays are the reps that build sales skill, and volume there pays off. Readiness for a meeting comes from practising the conversation. A sounds diligent, but it pours hours into the wrong place, and D adds proposal work that also doesn't reward extra volume.
 
-6. **A "MAD" (minimum activity day) rule exists to:**
- - A) Let you skip work when tired
- - B) Preserve the daily pattern when motivation dips, so streaks don't break (correct)
- - C) Make you feel good about doing less
- - D) Replace full targets permanently
+6. **A teammate announced "10X everything this month." Two weeks later his activity is back to where it started. What's the best fix?**
+ - A) Write current, 10X and 3-5X numbers for 3 activities and block them in (correct)
+ - B) Re-read the 10X principles every morning to keep the motivation going
+ - C) Raise all his targets again so the drop doesn't happen a second time
+ - D) Give it up and go back to his normal pace, since 10X clearly isn't for him
 
- **Why:** The MAD rule protects the streak by ensuring even a hard day ends with something done, keeping the pattern alive until a full day returns. It is not permission to skip (A) - skipping is only for declared off days (sick, holiday). Making you feel good (C) is a side effect, not the purpose; the rule is structural, not emotional. It is a floor, not a replacement for full targets (D) - the table distinguishes MAD days from full days explicitly.
+ **Why:** Slogans don't run careers, calendars do. Inspiration wears off in days, but a specific daily number with a block on the calendar makes drift visible. B leans on the motivation that already ran out, and C repeats the mistake of trying to 10X everything, which is how people burn out.
 
 ---
 

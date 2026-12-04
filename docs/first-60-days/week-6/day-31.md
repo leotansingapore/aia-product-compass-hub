@@ -72,29 +72,29 @@ If any box is unchecked, go back to **[Day 28](../week-5/day-28.md)** for the se
 
 ## Quick quiz
 
-1. **For an 18-year-old kid's $250K university in 18 years at 6%, the required monthly PMT is closest to:**
- - A) $200
- - B) $640 (correct)
- - C) $1,200
- - D) $2,500
+1. **A client pays $2,400 in premiums at the start of each year for 20 years. Your teammate works out the projected value in END mode. How will his figure compare with the right one?**
+ - A) A little low, since END treats each premium as paid at year end (correct)
+ - B) The same, since the mode only matters when there is no PMT
+ - C) A little high, since END adds an extra premium in year 20
+ - D) The same, since the mode only flips the sign of the answer
 
- **Why:** FV = $250,000, n = 216 months, i = 0.5% per month, PV = 0, BGN gives PMT around -$640/month. (See Day 28 Section 13 Problem 2.)
+ **Why:** Insurance premiums go in at the start of each period, which is why insurance runs in BGN mode. Once there's a PMT, END treats every payment as landing at the end of the year, so each one compounds for a year less and the FV comes out slightly lower. B has it backwards: mode makes no difference only when there's no PMT, as in the lump-sum warm-up check.
 
-2. **The single biggest credibility move when running TVM live with a client is:**
- - A) Showing the formulas in detail
- - B) Translating the calculator output into one client-friendly sentence (correct)
- - C) Running multiple scenarios at once
- - D) Quoting historical market returns from memory
+2. **You want the yearly return on a plan: the client pays $3,000 a year for 15 years and gets $62,000 at the end. The calculator gives an error when you solve for i. What's the most likely cause?**
+ - A) PV was left at zero when it should hold the first year's premium
+ - B) The premium and the payout were both entered as positive numbers (correct)
+ - C) BGN mode is on, and the calculator can't solve for i in that mode
+ - D) Fifteen years is too short a period for the calculator to find a rate
 
- **Why:** Day 28 Section 15 - clients don't need to see the math, they need to see the *answer*. The translation from calculator output ("PMT = -$1,518") into a usable sentence ("$1,520/month for 25 years gets you to $1M") is the credibility move.
+ **Why:** The sign convention is money out is negative and money in is positive. With both entered as positive, the cash only flows one way, so there's no rate that links the premiums to the payout and nothing for the calculator to solve. A is a common guess, but the premiums already sit in PMT, so PV stays at zero.
 
-3. **A new FC scores 6 of 10 on the practice set. The right next step is:**
- - A) Move to Day 32
- - B) Re-read Day 28 sections 1-11 and re-run the set tomorrow (correct)
- - C) Skip TVM and rely on calculators in meetings
- - D) Watch a YouTube video on Excel TVM functions
+3. **Your sister plays a prospect: "I'm 40, I want $600K at 62, and I can save $1,200 a month. Can I get there?" At 6% in BGN mode, the calculator shows FV = 658,717. What do you say?**
+ - A) "FV is 658,717, from 264 months at 0.5% a month in BGN mode."
+ - B) "Let me turn the screen round so you can check each input."
+ - C) "Yes. At $1,200 a month you'd have about $660K by 62." (correct)
+ - D) "Let me email you a full projection tonight so it's exact."
 
- **Why:** The bar is 10/10 with sub-60-second speed. Below 7 means foundational gaps, not speed gaps. Re-read and re-drill before moving on.
+ **Why:** The drill ends with handing the person a client-friendly answer, and C answers her actual question in one sentence. A is accurate, but it reads out the calculator, and she's left to work out whether that means yes. D gives up the live calculation the drill is there to build.
 
 ---
 

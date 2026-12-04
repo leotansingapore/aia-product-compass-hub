@@ -694,61 +694,61 @@ This appendix is the source script for **[Assignment 1 Part B](../assignments/as
 
 ## Quick quiz
 
-1. **The Risks Angle reframes insurance from:**
-   - A) A necessary evil -> a smart investment
-   - B) An optional cost -> the foundation everything else depends on (correct)
-   - C) Boring -> exciting
-   - D) Expensive -> cheap
+1. **A prospect, 29, single, just got a big promotion. Last month his father had a stroke, and he keeps asking what would happen if it were him. Which CST do you lead with?**
+ - A) Wealth, since a sudden pay jump means wealth comes first, then risks
+ - B) Wealth, since he's young and single with no one depending on him yet
+ - C) Risks, since his father's stroke is the worry that's on his mind now (correct)
+ - D) Both in this meeting, since the promotion and the stroke each matter
 
-   **Why:** The Risks Angle's core reframe is that insurance is not an optional cost but the structural guarantee that a single uncontrollable event won't destroy the client's entire financial plan. "Necessary evil to smart investment" (A) still frames insurance as a cost with a return, which misses the point. Making it exciting (C) or cheap (D) are surface-level pitches, not conceptual reframes. The correct shift is from discretionary expense to foundational requirement.
+ **Why:** You lead with the angle that matches the client's present life tension, and he's shown you what it is by asking about it more than once. A reads the promotion row of the table, but the stroke is the live worry, and the Wealth Angle can follow at the next meeting. D crams both angles into one meeting, which is too much.
 
-2. **When should you lead with the Risks Angle (not Wealth)?**
-   - A) Young singles with no dependents
-   - B) New parents, pre-retirees, clients after a health scare (correct)
-   - C) Every meeting
-   - D) Never - always lead with Wealth
+2. **A prospect, 32, earns $6,000 a month gross, about $4,800 after CPF, with no bonus. You're sizing his CI cover on three years of income. What figure goes on the page?**
+ - A) About $316,000: $100K plus three years of his gross salary (correct)
+ - B) About $273,000: $100K plus three years of his take-home pay
+ - C) About $216,000: three years of his gross pay, with no extra
+ - D) About $720,000: ten times his yearly gross pay, to be safe
 
-   **Why:** You lead with the angle that matches the client's present life tension. New parents, pre-retirees with wealth to preserve, and clients who have just experienced a health scare all have protection as their dominant concern - the Risks Angle speaks directly to their current emotional state. Young singles with no dependents (A) have minimal protection needs and respond better to the Wealth Angle. Neither angle is universal (C, D) - context determines the choice.
+ **Why:** Cover is sized on gross pay because the CPF part is still his money, and the $100K on top pays for home care, transport and a family member's lost income while he recovers. B uses take-home pay, which is the figure for the budget. D applies the death cover rule to a different risk.
 
-3. **The "uncontrollable event" principle says:**
-   - A) Life is random
-   - B) Structural protection exists for the risks you can't control (correct)
-   - C) Clients should worry less
-   - D) Insurance covers everything
+3. **A prospect, 26, single, no dependents, has no cover of her own and can spend about $150 a month on protection. Where does the money go first?**
+ - A) Death cover at ten times her pay, since life is the most important policy
+ - B) Personal accident first, since it's the cheapest way to get some cover
+ - C) A little of each of the four, so that no risk is left fully uncovered
+ - D) A hospital plan, then CI with what's left, then the rest as pay grows (correct)
 
-   **Why:** The principle draws a sharp distinction between controllable risks (over-leveraging, lifestyle inflation) and uncontrollable risks (cancer, accidents, genetic conditions, pandemics) - and states that structural protection is the mechanism for the latter. "Life is random" (A) is philosophically adjacent but misses the actionable point. "Worry less" (C) is the opposite of what the CST is designed to do at this moment. Insurance doesn't cover everything (D) - it covers specific uncontrollable events you cannot self-insure against.
+ **Why:** When budget is tight, you buy in order of what's most likely to be claimed and cheapest to hold, so hospitalisation comes first and the CI income gap second. Death cover is sized for the people who depend on you, and she has none yet, so A puts a thin budget where it protects least.
 
-4. **A client has just recovered from a serious health scare. Which CST should you lead with, and why?**
-   - A) Wealth Angle - focus on building back their financial plan
-   - B) Risks Angle - their present life tension is protection, not accumulation (correct)
-   - C) Either works - the order doesn't matter
-   - D) Neither - avoid insurance topics when emotions are high
+4. **A prospect, 45, single, looks after her mother, who has dementia. She's said her worry is who'd care for mum if something happened to her. Which follow-up fits?**
+ - A) "If your income stopped for three years, what would you sell first?"
+ - B) "If you were out of action for a while, who'd look after your mum?" (correct)
+ - C) "Which of these gaps would keep you working well past 60, you think?"
+ - D) Ask all three of these in turn, so you don't miss the fear that counts
 
-   **Why:** The rule is to lead with the angle that matches the client's present life tension - and someone who has just experienced a health scare is acutely aware of how exposed they are. The Risks Angle meets them exactly where they are. The Wealth Angle (A) would feel tone-deaf given the immediate concern. Order always matters (C) because the wrong angle at the wrong time falls flat or feels misaligned. Avoiding insurance precisely when the client's health experience has primed them to understand the need (D) is the opposite of good advising.
+ **Why:** She's named her fear, and it's about the person she cares for, so the Love question meets it. Stacking every trigger turns the gap reveal into scare-selling, and D leaves her feeling cornered instead of informed. A is the Security question, which suits a breadwinner worried about the family's income.
 
-5. **During the Risks CST gap reveal, you quote a client's actual numbers from the CFR. Why does this matter?**
-   - A) It is legally required for compliance
-   - B) Using their real numbers makes the gap concrete and personalised, not a generic scary statistic (correct)
-   - C) It shows you were listening, which builds rapport
-   - D) It shortens the meeting by combining data collection with the CST
+5. **A prospect, 36, agrees he has a gap, then says his wife makes the money calls. Your teammate replies, "No problem, I'll send a one-page summary you can show her." What's most likely?**
+ - A) He relays it secondhand, can't answer her questions, and the case stalls (correct)
+ - B) She likes the space to read it alone, so she agrees faster with no pressure
+ - C) Nothing much changes, since the summary carries everything you'd say anyway
+ - D) He feels trusted with the decision, so he makes the case for it at home
 
-   **Why:** A gap stated in the client's own numbers ("your $20K employer plan vs $80-150K for major surgery") is real and felt - it's not a generic statistic that the client can dismiss as unlikely to apply to them. Personalisation is what makes the Implication land. It is not a compliance requirement (A). While it does build rapport (C), that is a secondary effect, not the primary reason. The CFR and the CST are separate phases - combining them (D) is not the intent.
+ **Why:** The person deciding never sat through the CST, and he can't answer what she'll ask, so the summary hands the pitch to someone working from secondhand notes. Offering to meet them both together turns the blocker into a joint meeting where you answer her directly. C assumes the paper does the work, but her questions aren't on it.
 
-6. **A client's hospital plan through their employer has a $20K per claim limit. You point out they'd lose this coverage if they leave the job. Which of the four emotional triggers does this most directly target?**
-   - A) Love - their family would be affected
-   - B) Regret - they've seen this happen to someone else
-   - C) Security - the loss of cover could jeopardise financial stability after a job change (correct)
-   - D) Freedom - it limits their ability to retire early
+6. **A prospect, 38, earns $7,000 a month and has an Integrated Shield plan with a rider. He says, "If I get cancer, the bills are covered, so I'm fine." What's your best reply?**
+ - A) "Agreed, the bills were the big risk. Let's look at investing next."
+ - B) "Let's upgrade your hospital plan, since cancer bills can pass $500K."
+ - C) "One in four people get a critical illness. Can you take that chance?"
+ - D) "The bills, yes. But who pays your family's costs if you can't work?" (correct)
 
-   **Why:** The scenario specifically surfaces the risk of losing coverage at the moment of a job change - which threatens the client's financial security and insurability. Security is the trigger for breadwinners and anyone whose financial stability depends on continuous employment. Love (A) is triggered by scenarios where the client's absence harms dependents. Regret (B) requires a past reference point. Freedom (D) is about retirement timing, not coverage continuity.
+ **Why:** A hospital plan pays the hospital, and a long recovery can stop his income for years, which on his pay is a far bigger loss than the bill. A question lets him see that gap himself. B treats it as a bills problem when his bills are already covered, and C is a frightening statistic, which is scare-selling.
 
-7. **You've just run the Risks CST and closed a protection plan. At the next meeting, the client is ready to talk wealth building. This is an example of:**
-   - A) An upsell - treat it carefully
-   - B) The textbook CST-aware relationship arc: Risks first to secure the foundation, then Wealth to build above it (correct)
-   - C) Skipping the proper sequencing - you should have done both in one meeting
-   - D) A client who was mis-sold a protection plan they didn't need
+7. **A prospect, 34, has six months of expenses saved. Your teammate tells her, "Good, that covers you if you lose your job or fall seriously ill." What's wrong with that?**
+ - A) Six months is too little even for job loss, which needs a year of cash
+ - B) A serious illness can stop her pay for years, and savings can't catch up (correct)
+ - C) Cash loses to inflation, so the six months should be invested instead
+ - D) Nothing, since six months of savings is what both kinds of loss need
 
-   **Why:** This is the intended two-meeting sequencing: Risks CST closes protection first (securing the floor), and the Wealth CST at the next meeting builds accumulation on top of that foundation. Calling it an upsell (A) misreads the architecture - these are two distinct and necessary conversations, not an add-on sale. Doing both in one meeting (C) would be too much and is explicitly warned against. A client who has closed protection and is now asking about wealth-building has demonstrated exactly the right progression (D is wrong).  
+ **Why:** Savings handle temporary loss like a job change, which she recovers from by finding another job. A permanent loss such as a major illness can take her income for years, and most employers stop paying after about 60 days of hospitalisation leave, so only insurance handles it. C misreads the advice on holding too much cash, which applies only beyond the emergency fund.
 
 ## Related
 

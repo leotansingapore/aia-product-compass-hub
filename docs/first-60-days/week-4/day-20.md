@@ -167,61 +167,61 @@ Each block = one task type. The context-switch tax (~20 min) is paid once, not f
 
 ## Quick quiz
 
-1. **Batching similar tasks recovers time by:**
- - A) Reducing total tasks
- - B) Eliminating the context-switching tax (~20 min per switch) (correct)
- - C) Forcing focus
- - D) Making work feel easier
+1. **Your one-week time log: 5 hours of calls, 3 hours helping two clients with claims, 12 hours of product study, 6 hours of admin and 8 hours in team chat and social media. What's the most useful change?**
+ - A) Add 10 more hours next week so there's more room for calls
+ - B) Move most of the study and chat hours into prospecting and client work (correct)
+ - C) Drop the claims help, since it doesn't bring in any new cases
+ - D) Keep the same mix but do the study first, since it makes your calls go better
 
- **Why:** Every time you switch task types, your brain pays roughly a 20-minute refocus penalty - four task switches per day wastes up to 80 minutes that is otherwise invisible. Batching groups the same type of work into one continuous block so the refocus cost is paid once, not repeatedly. Batching does not reduce the total number of tasks (A), force focus through external pressure (C), or inherently make work feel easier (D) - it simply eliminates the switching penalty.
+ **Why:** Only the calls and the claims help are revenue work: 8 of the 34 hours, far short of the roughly 60% the lesson aims for, so the fix is which hours you protect. B moves time out of study and chat into the work that pays. A adds hours and keeps the mix. C cuts revenue hours, since service touchpoints count.
 
-2. **The "Will this matter in 6 months?" question is used to:**
- - A) Decide what to delete
- - B) Evaluate project scope
- - C) Decide whether to handle now vs batch to Admin Block (correct)
- - D) Set yearly goals
+2. **Your sharpest hour is 8:30 to 9:30am. Today you have a proposal to write for a 2pm meeting, 30 unread emails and a CMFAS module to finish. What goes in that hour?**
+ - A) The emails, so your head is clear before the real deep work starts
+ - B) The CMFAS module, since study needs your best focus to stick
+ - C) A bit of all three, so each one gets some of your best time
+ - D) The proposal for the 2pm meeting, and nothing else in that hour (correct)
 
- **Why:** The question is a triage tool for interruptions that arrive during a revenue block - if the answer is no, the task goes into the next Admin Block rather than breaking your focus now. It does not trigger deletion (A), which requires a different judgment, nor does it evaluate project scope (B) or help set annual goals (D). The point is to protect peak-focus time from tasks whose apparent urgency is the client's perception rather than a real deadline.
+ **Why:** The proposal is revenue work, so it gets the hour. Clearing emails first (A) feels like a warm-up, but email belongs in the Admin Block and will eat the whole hour if you let it. B is necessary but lagging, and it goes in the Learning Block. C breaks the one-task rule.
 
-3. **The best use of your 60-90 minute peak-focus hour:**
- - A) Checking email and clearing the inbox
- - B) Attending training sessions
- - C) Revenue-generating work (prospecting, proposals, client prep) (correct)
- - D) Planning the rest of the day
+3. **A new FC spends his mornings on a call, then WhatsApps, then CRM notes, then another call, then team chat. He feels busy but gets little done. Which change gets him the most time back?**
+ - A) Group his calls in one block, and messages and notes in another (correct)
+ - B) Use message templates so each WhatsApp reply takes less time to type
+ - C) Start an hour earlier so the same mix of tasks has more room
+ - D) Stop updating the CRM, since notes don't bring in any commission
 
- **Why:** The peak-focus hour is your highest-quality cognitive window, and the lesson explicitly reserves it for activities that directly or nearly-directly produce commissions - prospecting, proposal writing, client meeting prep, or content creation. Email (A), training (B), and daily planning (D) are all explicitly listed as non-revenue-generating activities that belong in other batched blocks, not in the protected peak hour.
+ **Why:** Each switch between task types costs around 20 minutes of refocus time, and his mornings switch all the time. Batching pays that cost once per block. B and C speed up or stretch the same mixed-up morning, so the switching tax stays. D drops support work that still has to be done, and it belongs in the Admin Block.
 
-4. **A client sends a non-urgent WhatsApp asking for their policy number while you are in your morning revenue block. Applying today's lesson, the right response is:**
- - A) Reply immediately so the client feels valued
- - B) Set an auto-reply and handle it later in your Admin Block (correct)
- - C) Ignore it until the next day
- - D) Step out of the block for two minutes - it is only two minutes
+4. **During your morning call block, four messages come in. Which one do you deal with straight away?**
+ - A) One client wants to know when her next premium is due, in five weeks
+ - B) Your teammate wants to know if you've read the new product memo
+ - C) A client's husband lost his job today, and she may stop her premiums (correct)
+ - D) Another client wants a copy of his policy schedule emailed over
 
- **Why:** A non-urgent client enquiry belongs in the late-afternoon Admin Block - the client gets the same result whether you reply in 30 minutes or 3 hours, and the urgency is their perception rather than a real deadline. Replying immediately (A) breaks the revenue block and pays the 20-minute context-switching tax. Ignoring until tomorrow (C) risks service quality unnecessarily. Stepping out "for two minutes" (D) nearly always costs 20+ minutes of lost focus once re-entry is counted.
+ **Why:** Ask whether it will matter in 6 months. A choice about stopping premiums will still matter years from now, so it can't sit until the afternoon. A and D feel urgent to the client, but answering three hours later inside your Admin Block gets them the same result. B is team chat, and team chat stays out of a protected block.
 
-5. **According to the time-tracking data cited, what percentage of a new FC's week is typically spent in distraction?**
- - A) 10%
- - B) 20%
- - C) 30% (correct)
- - D) 40%
+5. **You open a client's email asking to change her payment date, mark it unread, look at it again at lunch, flag it, and reply at 5pm. What should you have done the first time you opened it?**
+ - A) Left it unread so it stayed at the top of the inbox as a reminder
+ - B) Decided right then to do it now or put it into a set block (correct)
+ - C) Flagged it to come back to when there was a gap in the day
+ - D) Waited for her to follow up, since a date change isn't urgent
 
- **Why:** The lesson's breakdown for a typical new FC is 20% in revenue-generating activity, 50% in preparation and admin, and 30% in distraction - social media, messaging, and non-purposeful research. Twenty percent (B) is what a new FC spends on actual revenue work, not distraction. Ten percent (A) and 40% (D) do not appear in the cited data.
+ **Why:** Every look without action costs you again. Decide on first touch, whether that's do it, delegate it, defer it to a set block or delete it, and the re-reading stops. C sounds organised, but a flag with no block attached is a second look waiting to happen. D puts off the one decision the rule asks for.
 
-6. **Which of the following is explicitly listed as a revenue-generating activity?**
- - A) Reorganising your CRM
- - B) Attending training
- - C) Annual policy review with a client (correct)
- - D) Expense reporting
+6. **You've practised your fact-find twice with a teammate and it still feels clumsy. A friend from poly agreed to be your first real practice case this week. What do you do?**
+ - A) Push it back a month so your first real one goes smoothly
+ - B) Go ahead this week, and treat the clumsy parts as the reps you need (correct)
+ - C) Keep the date, but read every question word for word off your phone
+ - D) Meet her as planned, but make it a catch-up and leave the fact-find out
 
- **Why:** Service touchpoints - including annual reviews, claim help, and policy updates - are explicitly listed under revenue-generating activities because they directly maintain and deepen client relationships that produce renewals and referrals. CRM reorganisation (A), training attendance (B), and expense reporting (D) are all explicitly listed as non-revenue-generating activities that "feel productive" but do not directly produce commissions.
+ **Why:** Start before you feel ready. Polish is built through reps, and reps only start when you stop polishing the first attempt. A feels responsible, but another month of rehearsing is the polishing the lesson warns about. C and D keep the date and still dodge the rep.
 
-7. **The "ten-minute rule" helps overcome procrastination because:**
- - A) Most tasks can be completed in ten minutes
- - B) Short timers reduce the quality standard required
- - C) Starting is the hardest part - momentum usually carries you beyond ten minutes (correct)
- - D) It creates accountability to a manager
+7. **You've meant to call back 15 old leads for nine days. Each morning you open the list, feel unprepared, and close it again. What's the best move?**
+ - A) Rewrite your call script first so you feel ready for them
+ - B) Block a full afternoon this weekend to call all 15 of them in one go
+ - C) Set a 10-minute timer and start dialling from the top of the list (correct)
+ - D) Message them instead, so there's less chance of an awkward call
 
- **Why:** The rule works because the resistance to any task sits almost entirely at the start line, not inside the task itself - once you begin, flow carries you past the 10-minute mark 90% of the time. It is not designed for tasks that fit inside 10 minutes (A), nor does it lower quality expectations (B). It creates self-generated momentum, not external accountability to a manager (D).
+ **Why:** The resistance sits at the start line, so committing to ten minutes usually gets you moving and carries you past it. A feels like preparation, but it's the same delay with a better excuse. B pushes the start out again, and D swaps the task you're avoiding for an easier one.
 
 ---
 

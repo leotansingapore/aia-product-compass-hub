@@ -174,61 +174,61 @@ For 99% of client conversations (rates 2-12%, periods 5-40 years), the rule is a
 
 ## Quick quiz
 
-1. **At 6% p.a., money doubles in:**
- - A) 6 years
- - B) 10 years
- - C) 12 years (correct)
- - D) 15 years
+1. **A prospect, 30, asks if it matters whether her money earns 4% or 8% a year until 66, "since it's only 4% more." Using the Rule of 72, how much bigger is the 8% pot?**
+ - A) About twice as big, since the rate is twice as high
+ - B) About 1.4 times as big, since the extra 4% is spread over 36 years
+ - C) About four times as big, since it fits in two more doublings (correct)
+ - D) About the same, since both rates keep doubling her money over time
 
- **Why:** Rule of 72 gives 72 / 6 = 12 years exactly. 6 years (A) would require a 12% return. 10 years (B) corresponds to roughly 7.2%, not 6%. 15 years (D) corresponds to roughly 4.8% - a common confuse with the CPF OA rate.
+ **Why:** At 4% money doubles every 18 years, so 36 years gives two doublings, about 4 times. At 8% it doubles every 9 years, so the same 36 years gives four doublings, about 16 times, which is four times the 4% pot. A is the tempting one: twice the rate means twice as many doublings, and each extra doubling multiplies the whole pot again.
 
-2. **If education inflation is 8% p.a., a $100K degree in 13 years will cost roughly:**
- - A) $150K
- - B) $200K
- - C) $270K (correct)
- - D) $400K
+2. **A couple, both 35, spend $4,000 a month and want to retire at 59. They say, "So we need $4,000 a month in retirement." Assuming 3% inflation, what do you tell them?**
+ - A) "That should work, since spending usually drops once you stop work."
+ - B) "Prices double in about 24 years, so plan for about $8,000 a month." (correct)
+ - C) "Add 3% for inflation on top, so plan for about $4,120 a month."
+ - D) "Plan on $4,000 for now, and we'll adjust it once you've retired."
 
- **Why:** At 8%, money doubles every 9 years (72 / 8); 13 years is 1.44 doublings, giving $100K x 2^1.44 ~ $272K, confirmed by the calculator as $272,000. $150K (A) reflects only simple linear growth and badly underestimates compounding. $200K (B) is roughly one doubling, which would require 9 years, not 13. $400K (D) would require nearly two full doublings, i.e., 18 years.
+ **Why:** At 3%, prices double every 24 years (72 / 3), and 59 is 24 years away, so today's $4,000 a month will cost about $8,000. Planning on today's figure means planning for half of what they'll need. D sounds careful, but by the time they retire there's no time left to save the gap.
 
-3. **Rule of 72 is most accurate for:**
- - A) Rates below 1%
- - B) Rates above 20%
- - C) Rates between 2-12%, periods 5-40 years (correct)
- - D) Short-term calculations only
+3. **A parent, 40, says: "A local degree is about $40K now, so I'm saving $40K for my son. He starts uni in 12 years." Education costs rise about 6% a year. What's the most useful reply?**
+ - A) "Good plan. Local fees are subsidised, so $40K is a safe target."
+ - B) "Save a little extra, maybe $45K, in case the fees go up a bit."
+ - C) "Keep $40K for now, and we'll review the number when he's 17."
+ - D) "At 6%, the cost doubles in 12 years. Let's aim for about $80K." (correct)
 
- **Why:** The rule is an algebraic approximation that holds within 3-5% of the exact answer for rates in the 2-12% band across medium-to-long time horizons - exactly the range of most financial planning conversations. Below 1% (A), compounding is so slow the approximation loses meaning. Above 20% (B), the rule starts overshooting the true doubling time. Short-term periods (D) are precisely where compounding frequency and volatility make the approximation less reliable, not more.
+ **Why:** At 6%, costs double every 12 years (72 / 6), so the degree will cost about $80K when he starts. Quoting today's price is how parents end up far short. C sounds careful, but a gap found when he's 17 leaves one year to close it.
 
-4. **A client, age 35, has $50,000 in CPF SA earning 4% p.a. Without any additional contributions, the approximate balance at age 65 is:**
- - A) $100,000
- - B) $130,000
- - C) $162,000 (correct)
- - D) $250,000
+4. **A client, 45, bought $300K of life cover at 30. He says, "I'm fine, that was a big number back then." Inflation has run at about 3%. What's the best next step?**
+ - A) Suggest a review, since $300K today buys what about $195K did then (correct)
+ - B) Agree with him, since the sum assured is fixed and won't go down
+ - C) Suggest he cancel it and buy a new $300K policy at today's prices
+ - D) Leave it, since inflation only matters for savings and not for cover
 
- **Why:** At 4%, money doubles every 18 years (72 / 4); 30 years from 35 to 65 is 30 / 18 ~ 1.67 doublings, giving $50K x 2^1.67 ~ $159K; the exact calculator answer is $162,170. $100K (A) is just one doubling, which would require 18 years, not 30. $130K (B) falls short of even 1.5 doublings. $250K (D) would require nearly 2.3 doublings - closer to 41 years at 4%.
+ **Why:** At 3%, prices double every 24 years, so 15 years is about 0.6 of a doubling and prices are roughly 1.5 times higher. His $300K now buys what about $195K did when he took it out, which is why cover gets reviewed against inflation. B is true about the face value, but his family would spend real dollars, and those buy less every year.
 
-5. **A client says "I'll start investing in 5 years when I'm more settled." At 6% compounding, the cost of this 5-year delay in terms of final retirement capital is approximately:**
- - A) 5%
- - B) 10%
- - C) 25% (correct)
- - D) 50%
+5. **A prospect, 29, wants to wait four years. Your teammate says: "Waiting sounds reasonable. At 6%, it costs about a fifth of your pot. Your call. But most people who wait regret it, so let's not." Which part breaks the approach?**
+ - A) Saying waiting sounds reasonable, since it agrees with her excuse
+ - B) Giving her the number, since a figure makes prospects feel pushed
+ - C) The last line, since it takes back the choice he just handed her (correct)
+ - D) Saying "your call", since it gives her an easy way out of the plan
 
- **Why:** At 6%, money doubles in 12 years; a 5-year delay sacrifices roughly 5/12 ~ 0.42 doublings, which translates to about 25% less final capital on the same contribution plan. 5% (A) dramatically understates the compounding loss. 10% (B) is closer but still underestimates because the delay costs compounding on every future contribution, not just the first. 50% (D) would imply almost a full doubling lost, which requires a much longer delay or a higher rate.
+ **Why:** The gentle framing works because she hears the number and the decision stays hers, then you stay quiet. The last line presses her, which turns an informed choice into a guilt-trip. A feels wrong to many new FCs, but agreeing that waiting sounds reasonable is part of how the lesson avoids guilt-tripping her.
 
-6. **Your client is 40 and holds a $500K life insurance policy. Inflation is 3% p.a. In real purchasing-power terms, what will $500K buy their family in 30 years?**
- - A) Roughly $500K - nominal value is preserved
- - B) Roughly $350K
- - C) Roughly $210K (correct)
- - D) Roughly $100K
+6. **A prospect is ready to start $800 a month and asks exactly what she'll have at 60. Earlier you estimated it in your head with the Rule of 72. What now?**
+ - A) Give her the Rule of 72 figure, since it's accurate within a few percent
+ - B) Round your figure down a little, so she won't be disappointed later
+ - C) Run the exact figure on the calculator before she commits any money (correct)
+ - D) Say projections can't be given, and move on to the paperwork
 
- **Why:** At 3% inflation, prices double every 24 years (72 / 3); in 30 years prices are 2.38x higher, so $500K in future dollars buys only $500K / 2.38 ~ $210K in today's purchasing power. A is wrong because the nominal face value is unchanged but purchasing power is not. $350K (B) understates the inflation erosion over 30 years. $100K (D) overstates it - that level of erosion would require roughly 5% inflation sustained for 30 years.
+ **Why:** The rule is good enough for a projection in conversation, but the lesson says to use the calculator for any commitment. She's about to commit money, so she gets the exact figure. A is the tempting one: close is fine for a chat, and it isn't enough for the number she signs up on.
 
-7. **A 4-year Australian business degree costs $100,000 today. A client's child is 8. Using 8% education inflation, the target amount when the child turns 21 is closest to:**
- - A) $150,000
- - B) $200,000
- - C) $270,000 (correct)
- - D) $400,000
+7. **A client, 38, has $60,000 in CPF SA earning 4% and says it's "just sitting there." Left alone, what will it be worth around 65, worked out in your head?**
+ - A) About $120,000, since it doubles once by then
+ - B) About $125,000, from adding 4% of $60,000 a year
+ - C) About $240,000, since it doubles twice by then
+ - D) About $170,000, since 27 years is 1.5 doublings (correct)
 
- **Why:** This is the same calculation as question 2 - 13 years at 8% gives 1.44 doublings, arriving at approximately $272K, confirmed precisely by the calculator. $150K (A) represents near-linear growth and ignores compounding entirely. $200K (B) reflects only one full doubling at 9 years, not 13. $400K (D) requires roughly two doublings (18 years), almost 50% more time than is available.
+ **Why:** At 4%, money doubles every 18 years (72 / 4), and 27 years is 1.5 doublings, so about 2.8 times, or around $170,000. Seeing that number makes a balance she ignores feel real, and gives her a reason to top up. A stops at one doubling, which takes only 18 years, so it leaves out the last nine.
 
 ---
 
