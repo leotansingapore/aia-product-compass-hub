@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ElementType } from "react";
 import { Link } from "react-router-dom";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -12,6 +12,8 @@ import { Input } from "@/components/ui/input";
 import { Card, CardContent } from "@/components/ui/card";
 import { Pencil, Archive, ImageIcon, ExternalLink, Search, X, List } from "lucide-react";
 import { useConceptCards, type ConceptCard } from "@/hooks/useConceptCards";
+import { lessonMarkdownComponents } from "@/components/first-14-days/lessonMarkdown";
+import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 
 // Vite raw-import: bundles the markdown text directly into the page chunk.
 // The leading underscore filename keeps it out of the day-numbered glob.
@@ -282,7 +284,10 @@ export default function DrawingsPlaybookPage() {
   // and render image + "View as Concept Card" deep-link directly under the heading.
   const components: Components = useMemo(() => {
     const slugger = new GithubSlugger();
+    // The house lesson renderer gives headings, paragraphs and lists their spacing (prose-* is not installed).
+    const BaseH2 = lessonMarkdownComponents.h2 as ElementType;
     return {
+      ...lessonMarkdownComponents,
       // Wide comparison tables scroll inside their own box rather than forcing
       // the page sideways. Replaces the page-level clip that used to hide the
       // right-hand columns outright.
@@ -309,9 +314,9 @@ export default function DrawingsPlaybookPage() {
 
         return (
           <>
-            <h2 id={id} {...rest}>
+            <BaseH2 {...rest} id={id}>
               {children}
-            </h2>
+            </BaseH2>
             {card && (
               <div className="not-prose mt-2 mb-4 flex flex-col gap-3 rounded-xl border bg-card p-3 sm:p-4">
                 {imgUrl ? (
@@ -415,7 +420,7 @@ export default function DrawingsPlaybookPage() {
           >
             {markdown ? (
               <ReactMarkdown
-                remarkPlugins={[remarkGfm]}
+                remarkPlugins={[remarkGfm, remarkDropLeadingH1]}
                 rehypePlugins={[rehypeSlug]}
                 components={components}
               >
