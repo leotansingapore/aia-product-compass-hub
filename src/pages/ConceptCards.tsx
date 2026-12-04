@@ -22,7 +22,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import {
   Plus, Search, ImageIcon, Trash2, GraduationCap, RotateCcw,
-  CheckCircle, XCircle, Pencil, BookmarkCheck, Focus, CalendarClock, Flame, Lightbulb, Timer
+  CheckCircle, XCircle, Pencil, BookmarkCheck, Focus, CalendarClock, Flame, Lightbulb, Timer, Users, Package
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { toast } from 'sonner';
@@ -484,9 +484,10 @@ export default function ConceptCardsPage() {
           {/* Filters + action buttons row */}
           <div className="flex flex-wrap gap-2 min-w-0">
             <Select value={filterAudience} onValueChange={setFilterAudience}>
-              <SelectTrigger className="w-[120px] xs:w-[140px] sm:w-44 text-xs h-9 min-w-0">
-                <span className="text-muted-foreground text-xs mr-1 shrink-0 hidden xs:inline">Audience:</span>
-                <span className="text-muted-foreground text-xs mr-1 shrink-0 xs:hidden">👥</span>
+              <SelectTrigger className="w-[120px] xs:w-[140px] sm:w-44 text-xs h-9 min-w-0 justify-start [&>svg:last-child]:ml-auto">
+                {/* max-sm:!hidden: the trigger's [&>span]:line-clamp-1 overrides a plain `hidden` */}
+                <span className="text-muted-foreground text-xs mr-1 shrink-0 max-sm:!hidden">Audience:</span>
+                <Users className="h-3.5 w-3.5 mr-1 shrink-0 text-muted-foreground sm:hidden" aria-hidden />
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -494,9 +495,9 @@ export default function ConceptCardsPage() {
               </SelectContent>
             </Select>
             <Select value={filterProduct} onValueChange={setFilterProduct}>
-              <SelectTrigger className="w-[110px] xs:w-[130px] sm:w-40 text-xs h-9 min-w-0">
-                <span className="text-muted-foreground text-xs mr-1 shrink-0 hidden xs:inline">Product:</span>
-                <span className="text-muted-foreground text-xs mr-1 shrink-0 xs:hidden">📦</span>
+              <SelectTrigger className="w-[110px] xs:w-[130px] sm:w-40 text-xs h-9 min-w-0 justify-start [&>svg:last-child]:ml-auto">
+                <span className="text-muted-foreground text-xs mr-1 shrink-0 max-sm:!hidden">Product:</span>
+                <Package className="h-3.5 w-3.5 mr-1 shrink-0 text-muted-foreground sm:hidden" aria-hidden />
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>

@@ -214,8 +214,8 @@ export default function CaseVaultPage() {
 
           <div className="flex flex-wrap gap-2">
             <Select value={filterProduct} onValueChange={setFilterProduct}>
-              <SelectTrigger className="w-[150px] sm:w-44 text-xs h-9">
-                <span className="text-muted-foreground mr-1">Product:</span>
+              <SelectTrigger className="w-[150px] sm:w-56 text-xs h-9 justify-start [&>svg:last-child]:ml-auto">
+                <span className="text-muted-foreground mr-1 shrink-0 max-sm:!hidden">Product:</span>
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -228,8 +228,8 @@ export default function CaseVaultPage() {
               </SelectContent>
             </Select>
             <Select value={filterPlay} onValueChange={setFilterPlay}>
-              <SelectTrigger className="w-[170px] sm:w-56 text-xs h-9">
-                <span className="text-muted-foreground mr-1">Play:</span>
+              <SelectTrigger className="w-[170px] sm:w-56 text-xs h-9 justify-start [&>svg:last-child]:ml-auto">
+                <span className="text-muted-foreground mr-1 shrink-0 max-sm:!hidden">Play:</span>
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
