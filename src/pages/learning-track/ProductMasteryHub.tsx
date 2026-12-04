@@ -273,7 +273,7 @@ export default function ProductMasteryHub() {
                   </span>
                   <Button
                     asChild={!isLocked}
-                    variant="outline"
+                    variant={inProgress ? "default" : "outline"}
                     size="sm"
                     className="gap-1.5 text-xs"
                     disabled={isLocked}
@@ -323,6 +323,7 @@ export default function ProductMasteryHub() {
                       </Button>
                       <Button
                         asChild={!isLocked}
+                        variant="outline"
                         size="sm"
                         className="gap-1.5 text-xs"
                         disabled={isLocked}

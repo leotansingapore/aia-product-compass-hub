@@ -369,7 +369,7 @@ export const ProductCard = memo(function ProductCard({
 
           <Button
             type="button"
-            variant="default"
+            variant="outline"
             className="mt-auto h-10 w-full gap-2 text-sm font-semibold"
             onClick={handleCtaClick}
           >

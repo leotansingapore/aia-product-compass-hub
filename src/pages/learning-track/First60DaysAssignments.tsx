@@ -265,6 +265,8 @@ export default function First60DaysAssignments() {
           const sub = latestBySlug[a.frontmatter.status_key];
           const Icon = ICON_MAP[a.frontmatter.icon] ?? ClipboardList;
           const submitted = !!sub;
+          // Only the next assignment to do gets the solid button, so the list has one obvious next step.
+          const isNext = a === assignments.find((x) => !latestBySlug[x.frontmatter.status_key]);
           return (
             <Link
               key={a.slug}
@@ -316,9 +318,9 @@ export default function First60DaysAssignments() {
                 <div
                   className={cn(
                     "inline-flex w-full items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-semibold transition-colors",
-                    submitted
-                      ? "border bg-background text-foreground group-hover:bg-muted"
-                      : "bg-primary text-primary-foreground group-hover:bg-primary/90",
+                    isNext
+                      ? "bg-primary text-primary-foreground group-hover:bg-primary/90"
+                      : "border bg-background text-foreground group-hover:bg-muted",
                   )}
                 >
                   {submitted ? "Review / edit submission" : "Open assignment"}
