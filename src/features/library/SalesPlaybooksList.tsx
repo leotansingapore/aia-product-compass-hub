@@ -143,12 +143,20 @@ export function SalesPlaybooksList() {
                 aria-hidden="true"
               />
 
-              <div className="relative p-5 flex flex-col gap-3 flex-1">
-                <div className="flex items-start justify-between gap-2">
+              <div className="relative p-4 md:p-5 flex flex-col gap-3 flex-1">
+                <div className="flex items-start gap-3">
                   <div
                     className={`rounded-xl p-2.5 ${s.accent.iconBg} ${s.accent.iconColor} shrink-0`}
                   >
                     <Icon className="h-5 w-5" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="font-semibold text-base leading-snug mb-1">
+                      {s.title}
+                    </h3>
+                    <div className="text-[11px] font-medium text-muted-foreground/80 uppercase tracking-wide">
+                      {s.useFor}
+                    </div>
                   </div>
                   {unlocked ? (
                     s.badge && (
@@ -167,20 +175,13 @@ export function SalesPlaybooksList() {
                   )}
                 </div>
 
-                <div className="flex-1">
-                  <h3 className="font-semibold text-base leading-snug mb-1">
-                    {s.title}
-                  </h3>
-                  <div className="text-[11px] font-medium text-muted-foreground/80 uppercase tracking-wide mb-2">
-                    {s.useFor}
-                  </div>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    {s.description}
-                  </p>
-                </div>
+                <p className="flex-1 text-sm text-muted-foreground leading-relaxed">
+                  {s.description}
+                </p>
 
                 {unlocked ? (
-                  <div className="flex items-center gap-1 text-sm font-medium text-primary opacity-0 group-hover:opacity-100 transition-opacity">
+                  // Hover-only hint: hidden on touch screens, where it was an empty row.
+                  <div className="hidden md:flex items-center gap-1 text-sm font-medium text-primary opacity-0 group-hover:opacity-100 transition-opacity">
                     Open
                     <ArrowRight className="h-3.5 w-3.5" />
                   </div>
