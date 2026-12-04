@@ -77,7 +77,7 @@ export default function MyAccount() {
         noIndex
       >
         <BrandedPageHeader
-          title="👤 My Account"
+          title="My Account"
           breadcrumbs={[
             { label: "Home", href: "/" },
             { label: "My Account" }

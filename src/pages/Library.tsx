@@ -77,7 +77,6 @@ export default function Library() {
     >
       <BrandedPageHeader
         title="Library"
-        titlePrefix="📚 "
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Library" },

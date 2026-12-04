@@ -94,7 +94,7 @@ export default function AIAssistant() {
       >
         <div className="flex flex-col h-full">
           <BrandedPageHeader
-            title={`🤖 ${product.title} - AI Assistant`}
+            title={`${product.title} - AI Assistant`}
             breadcrumbs={breadcrumbs}
             className="flex-shrink-0"
           />

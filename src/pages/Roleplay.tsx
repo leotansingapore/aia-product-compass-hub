@@ -40,7 +40,7 @@ export default function Roleplay() {
         description={selectedScenario.description}
       >
         <BrandedPageHeader
-          title={`🎭 ${selectedScenario.title}`}
+          title={selectedScenario.title}
           subtitle={selectedScenario.description}
           breadcrumbs={[
             { label: "Home", href: "/" },
@@ -81,7 +81,7 @@ export default function Roleplay() {
       <BrandedPageHeader
         tone="dark"
         showOnMobile
-        title="🎭 AI Roleplay Training"
+        title="AI Roleplay Training"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Roleplay Training" }

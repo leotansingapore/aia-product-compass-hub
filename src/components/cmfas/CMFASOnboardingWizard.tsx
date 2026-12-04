@@ -50,7 +50,7 @@ export function CMFASOnboardingWizard({ onUpdate, initialStepId }: CMFASOnboardi
   const [currentStep, setCurrentStep] = useState(0);
 
   const [wizardData, setWizardData] = useState({
-    title: "🎯 Get Ready for CMFAS Success!",
+    title: "Get Ready for CMFAS Success!",
     subtitle: "Follow these simple steps to start your certification journey",
     steps: [
       {

@@ -26,7 +26,6 @@ export function ProductHeader({ productTitle, categoryName, description, breadcr
   return (
     <BrandedPageHeader
       title={productTitle}
-      titlePrefix="🧾 "
       subtitle={description || categoryName || 'Product Details'}
       breadcrumbs={breadcrumbs || defaultBreadcrumbs}
       actions={actions}

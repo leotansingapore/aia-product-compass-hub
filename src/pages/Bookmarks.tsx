@@ -84,7 +84,7 @@ export default function Bookmarks() {
         }}
       >
       <BrandedPageHeader
-        title="📚 My Bookmarks"
+        title="My Bookmarks"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "My Bookmarks" }

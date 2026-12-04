@@ -31,7 +31,7 @@ export function CMFASOnboardingChecklist({ onUpdate }: CMFASOnboardingChecklistP
   const [isExpanded, setIsExpanded] = useState(true);
 
   const [checklistData, setChecklistData] = useState({
-    title: "🚀 CMFAS Getting Started Checklist",
+    title: "CMFAS Getting Started Checklist",
     subtitle: "Complete these essential setup steps before you begin studying for your CMFAS exams.",
     items: [
       {
