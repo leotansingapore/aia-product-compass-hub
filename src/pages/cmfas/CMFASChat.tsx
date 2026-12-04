@@ -5,6 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { AITutorFABIcon } from "@/components/cmfas/AITutorFABIcon";
 import { CMFASChatbot } from "@/components/cmfas/CMFASChatbot";
 import { ProtectedPage } from "@/components/ProtectedPage";
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 
 const moduleNames: Record<string, string> = {
   m9: "M9 Module - Life Insurance & Investment-Linked Policies",
@@ -17,6 +18,8 @@ const moduleNames: Record<string, string> = {
 export default function CMFASChat() {
   const { moduleId } = useParams<{ moduleId?: string }>();
   const navigate = useNavigate();
+  // The page is the tutor chat; a floating assistant would cover its input.
+  useHideAssistantWhile(true);
 
   const moduleName = moduleId ? moduleNames[moduleId] : "CMFAS AI Tutor";
   const pageTitle = moduleId ? `Chat - ${moduleName}` : "CMFAS AI Tutor";

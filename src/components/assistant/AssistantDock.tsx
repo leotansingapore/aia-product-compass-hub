@@ -310,8 +310,6 @@ export function AssistantDock() {
   if (hidden) return null;
   const userName = myName || null;
 
-  const onCmfas = location.pathname.startsWith("/cmfas");
-
   const launcher = (
     <button
       type="button"
@@ -326,12 +324,9 @@ export function AssistantDock() {
         "bg-primary text-primary-foreground hover:brightness-110 focus:outline-none",
         "focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2",
         "h-14 w-14 right-4 md:right-6",
-        // Mobile always clears MobileBottomNav. On desktop the dock now owns
-        // the bottom-right corner the Feedback button used to hold — except on
-        // /cmfas, where CMFASHubChatFAB already sits at sm:bottom-8 and the two
-        // would overlap, so the dock stacks above it there, clear of the tutor's
-        // ring on phones (tutor at bottom-24) and its "AI tutor" caption on desktop.
-        onCmfas ? "bottom-44 md:bottom-36" : "bottom-24 md:bottom-6",
+        // Mobile always clears MobileBottomNav. The CMFAS tutor hides this button
+        // on its pages (useHideAssistantWhile), so the corner never holds two.
+        "bottom-24 md:bottom-6",
       )}
     >
       {open ? <X className="h-6 w-6" /> : <Bot className="h-6 w-6" />}
@@ -345,11 +340,7 @@ export function AssistantDock() {
       className={cn(
         "fixed z-40 flex flex-col overflow-hidden rounded-xl border bg-background shadow-2xl",
         "inset-x-3 bottom-40 top-16",
-        // The panel sits directly above its launcher, so it follows the same
-        // /cmfas offset rule — otherwise it would cover its own close button.
-        onCmfas
-          ? "bottom-60 sm:inset-x-auto sm:top-auto sm:right-6 sm:bottom-60 md:bottom-52 sm:h-[min(560px,calc(100dvh-16rem))] sm:w-[400px]"
-          : "sm:inset-x-auto sm:top-auto sm:right-6 sm:bottom-24 sm:h-[560px] sm:w-[400px]",
+        "sm:inset-x-auto sm:top-auto sm:right-6 sm:bottom-24 sm:h-[560px] sm:w-[400px]",
       )}
     >
       <div className="flex items-center justify-between gap-2 border-b px-3 py-2">

@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { useNavigate } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import { AITutorFABIcon } from "@/components/cmfas/AITutorFABIcon";
+import { useHideAssistantWhile } from "@/components/assistant/assistantVisibility";
 
 const CHAT_BASE = "/cmfas/chat";
 
@@ -18,6 +19,8 @@ export interface CMFASHubChatFABProps {
  */
 export function CMFASHubChatFAB({ className, moduleId }: CMFASHubChatFABProps) {
   const navigate = useNavigate();
+  // The tutor is this page's AI button; the global assistant steps aside.
+  useHideAssistantWhile(true);
   const chatPath = moduleId ? `${CHAT_BASE}/${moduleId}` : CHAT_BASE;
   const moduleLabel = moduleId ? ` (${moduleId.toUpperCase()})` : "";
 
@@ -25,7 +28,7 @@ export function CMFASHubChatFAB({ className, moduleId }: CMFASHubChatFABProps) {
     <div
       className={cn(
         "pointer-events-none fixed z-40 flex flex-col items-end gap-2",
-        // Mobile: above bottom nav; desktop: comfortable inset (AssistantDock stacks above this on /cmfas)
+        // Mobile: above bottom nav; desktop: comfortable inset
         "bottom-24 right-4 sm:bottom-8 sm:right-8",
         className
       )}
