@@ -27,6 +27,8 @@ export default function PostRnfTrack() {
 
   return (
     <div className="space-y-4" data-testid="post-rnf-page">
+      {/* Landing view only: on assignment and AIA pages the cards repeat the tab below and push the content down. */}
+      {view === "next60" && (
       <div className="max-w-3xl mx-auto space-y-2.5">
         <Link
           to="/learning-track/post-rnf/assignments"
@@ -58,6 +60,7 @@ export default function PostRnfTrack() {
           <ChevronRight className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
         </Link>
       </div>
+      )}
 
       <div className="max-w-3xl mx-auto">
         <div
