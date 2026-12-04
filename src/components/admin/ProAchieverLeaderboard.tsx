@@ -38,7 +38,8 @@ export function ProAchieverLeaderboard() {
     return stats
       .map(u => {
         const pb = u.product_breakdown.find(p => p.product_id === PRODUCT_ID);
-        if (!pb) return null;
+        // useAdminQuizScores pads every profile with zero-attempt stubs; those are not takers.
+        if (!pb || pb.attempts === 0) return null;
         return {
           user_id: u.user_id,
           name: u.display_name || u.email || u.user_id.slice(0, 8) + '…',
