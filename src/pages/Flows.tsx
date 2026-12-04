@@ -228,13 +228,20 @@ export default function FlowsPage() {
             <li>Do you have any existing policies, or is this your first proper review?</li>
             <li>What's prompting the meeting today? (Coverage gap / Investment / Retirement / Review)</li>
           </ol>
-          <div className="rounded-lg bg-muted/40 border px-3 py-2 text-xs font-mono leading-relaxed whitespace-pre">
-{`Young (20s–early 30s)  + no existing  + coverage-prompted    → Flow 1
-Young                  + no existing  + investment-prompted  → Flow 2
-Existing policies (any age)                                  → Flow 3
-45+                    + retirement-prompted                  → Flow 4
-Specific event trigger (CI / newborn / admission)            → Flow 5`}
-          </div>
+          <ul className="rounded-lg bg-muted/40 border px-3 py-1 text-xs leading-relaxed divide-y divide-border/60">
+            {[
+              ["Young (20s–early 30s) + no existing + coverage-prompted", "Flow 1"],
+              ["Young + no existing + investment-prompted", "Flow 2"],
+              ["Existing policies (any age)", "Flow 3"],
+              ["45+ + retirement-prompted", "Flow 4"],
+              ["Specific event trigger (CI / newborn / admission)", "Flow 5"],
+            ].map(([when, flow]) => (
+              <li key={flow} className="flex items-baseline justify-between gap-3 py-1.5">
+                <span>{when}</span>
+                <span className="shrink-0 font-mono text-primary">→ {flow}</span>
+              </li>
+            ))}
+          </ul>
         </section>
 
         {/* All five collapsed. Flow 1 used to be expanded on arrival, which is
