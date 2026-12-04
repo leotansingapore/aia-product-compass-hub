@@ -35,7 +35,7 @@ export default function CustomizePanel({
   const activeTheme = themeFor(values);
   return (
     <div className="rounded-2xl border bg-card p-4 sm:p-5">
-      <div className="mb-3 flex items-center gap-2">
+      <div className="mb-3 flex flex-wrap items-center gap-x-2 gap-y-0.5">
         <Palette className="h-4 w-4 text-primary" />
         <h3 className="text-sm font-semibold">Personalise</h3>
         <span className="text-xs text-muted-foreground">(name, theme &amp; colours on your PDF)</span>
@@ -153,7 +153,7 @@ export default function CustomizePanel({
       </div>
 
       {showHeadline && (
-        <label className="mt-4 flex cursor-pointer items-center gap-2.5">
+        <label className="mt-4 flex min-h-11 cursor-pointer items-center gap-2.5 sm:min-h-8">
           <input
             type="checkbox"
             checked={values[COVER_KEY] === "yes"}
@@ -175,13 +175,13 @@ export default function CustomizePanel({
           </Label>
           <div className="grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2">
             {sections.map((s) => (
-              <label key={s.id} className="flex cursor-pointer items-center gap-2 text-xs">
+              <label key={s.id} className="flex min-h-11 cursor-pointer items-center gap-2 text-xs sm:min-h-8">
                 <input
                   type="checkbox"
                   checked={values[`_omit_${s.id}`] !== "yes"}
                   disabled={readOnly}
                   onChange={(e) => onChange?.(`_omit_${s.id}`, e.target.checked ? "" : "yes")}
-                  className="h-3.5 w-3.5 shrink-0 accent-primary"
+                  className="h-4 w-4 shrink-0 accent-primary"
                 />
                 <span className="truncate">{s.label}</span>
               </label>
@@ -194,33 +194,33 @@ export default function CustomizePanel({
         <div className="mt-4 space-y-1.5">
           <Label className="text-xs font-medium">Export options</Label>
           <div className="grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2">
-            <label className="flex cursor-pointer items-center gap-2 text-xs">
+            <label className="flex min-h-11 cursor-pointer items-center gap-2 text-xs sm:min-h-8">
               <input
                 type="checkbox"
                 checked={values._footer !== "no"}
                 disabled={readOnly}
                 onChange={(e) => onChange?.("_footer", e.target.checked ? "" : "no")}
-                className="h-3.5 w-3.5 shrink-0 accent-primary"
+                className="h-4 w-4 shrink-0 accent-primary"
               />
               Name &amp; page numbers in the footer
             </label>
-            <label className="flex cursor-pointer items-center gap-2 text-xs">
+            <label className="flex min-h-11 cursor-pointer items-center gap-2 text-xs sm:min-h-8">
               <input
                 type="checkbox"
                 checked={values._cover_date !== "no"}
                 disabled={readOnly}
                 onChange={(e) => onChange?.("_cover_date", e.target.checked ? "" : "no")}
-                className="h-3.5 w-3.5 shrink-0 accent-primary"
+                className="h-4 w-4 shrink-0 accent-primary"
               />
               Date on the cover
             </label>
-            <label className="flex cursor-pointer items-center gap-2 text-xs">
+            <label className="flex min-h-11 cursor-pointer items-center gap-2 text-xs sm:min-h-8">
               <input
                 type="checkbox"
                 checked={values._hide_empty === "yes"}
                 disabled={readOnly}
                 onChange={(e) => onChange?.("_hide_empty", e.target.checked ? "yes" : "")}
-                className="h-3.5 w-3.5 shrink-0 accent-primary"
+                className="h-4 w-4 shrink-0 accent-primary"
               />
               Hide unanswered fields
             </label>
