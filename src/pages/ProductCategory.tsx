@@ -481,8 +481,10 @@ export default function ProductCategory() {
             training surface (Core Training, Core Products, Supplementary
             Products / Training) lets learners hop between CMFAS, First 60
             Days, and Product Mastery. */}
+        {/* Hidden on phones: the three cards pushed the product list ~400px down, and Exams,
+            Learning and the stage bar above already reach all three. */}
         {useLearningTrackShell && (
-          <div className="mb-3 sm:mb-6 space-y-2.5">
+          <div className="hidden sm:block mb-6 space-y-2.5">
             <Link
               to="/cmfas-exams"
               className="group relative flex items-center gap-3 sm:gap-4 rounded-2xl border border-primary/20 bg-gradient-to-r from-primary/10 via-primary/5 to-transparent p-3 sm:p-5 transition-all hover:border-primary/40 hover:shadow-md"
