@@ -6,6 +6,7 @@ import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { FEATURES } from "@/lib/tiers";
 import { migrateLocalProgress } from "@/lib/learning-track/migrateLocalProgress";
+import { isLessonPage } from "@/lib/learning-track/isLessonPage";
 import { BrandedPageHeader } from "@/components/layout/BrandedPageHeader";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { LearningTrackJourneyNav } from "@/components/learning-track/LearningTrackJourneyNav";
@@ -90,7 +91,10 @@ export default function LearningTrack() {
     <PageLayout title="Learning Track" description="Your learning journey.">
       {/* Journey path bar — always shown so Explorer-only learners still see
           a roadmap of future phases (Papers-taker, Post-RNF) as locked steps. */}
-      <LearningTrackJourneyNav />
+      {/* On a phone a lesson page opens on its own breadcrumb and progress; the bar pushed the lesson below the fold. */}
+      <div className={isLessonPage(location.pathname) ? "hidden sm:block" : undefined}>
+        <LearningTrackJourneyNav />
+      </div>
 
       <div className="mx-auto px-2 pb-10 pt-4 sm:px-4 md:px-6">
         <Outlet />
