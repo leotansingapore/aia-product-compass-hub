@@ -142,7 +142,7 @@ export function ProfileSection() {
           </CardContent>
         </Card>
       ) : (
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3 md:gap-4">
+        <div className="grid grid-cols-3 gap-2 md:gap-4">
           <StatCard icon={CheckCircle2} label="Quizzes Done" value={quizCount} color="emerald" />
           <StatCard icon={BookOpen} label="Roleplays" value={roleplayCount} color="blue" />
           <StatCard icon={Video} label="Videos" value={videoCount} color="amber" />

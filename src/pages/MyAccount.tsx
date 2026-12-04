@@ -97,15 +97,18 @@ export default function MyAccount() {
             </Button>
           )}
 
+          <ProfileSection />
+
+          {/* Secondary action: kept quiet and below the profile so it does not lead the page. */}
           <Button
             variant="outline"
-            className="w-full h-12 text-sm font-semibold gap-2 border-fuchsia-500/30 bg-gradient-to-r from-fuchsia-500/5 to-violet-500/5 hover:from-fuchsia-500/10 hover:to-violet-500/10"
+            className="h-11 gap-2"
             onClick={() => {
               clearAnimatedTourSeen(user?.id);
               setTourOpen(true);
             }}
           >
-            <Sparkles className="h-4 w-4 text-fuchsia-500" />
+            <Sparkles className="h-4 w-4 text-primary" />
             Replay Welcome Tour
           </Button>
 
@@ -117,8 +120,6 @@ export default function MyAccount() {
               />
             </Suspense>
           )}
-
-          <ProfileSection />
 
           <Separator />
 
