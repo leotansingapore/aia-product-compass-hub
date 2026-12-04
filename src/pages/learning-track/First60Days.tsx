@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { CheckCircle2, ChevronRight, ClipboardList, Film, GraduationCap, Lock, Sparkles } from "lucide-react";
+import { CheckCircle2, ChevronRight, ClipboardList, Film, GraduationCap, ImageIcon, Lock, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -238,6 +238,21 @@ export default function First60Days() {
                       )}
                     </li>
                   )}
+                  {/* One-page infographic of the week's days and assignments; open even before the week unlocks. */}
+                  <li className={cn("flex items-center gap-2 text-[13px]", !WEEKS_WITH_RECAP.has(week.weekNumber) && "pt-1.5 mt-1.5 border-t border-dashed border-border/60")}>
+                    <ImageIcon className="h-3.5 w-3.5 text-primary shrink-0" />
+                    <a
+                      href={`/first-60-days/weeks/week-${String(week.weekNumber).padStart(2, "0")}.webp`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-primary transition-colors line-clamp-1"
+                    >
+                      <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
+                        Overview
+                      </span>
+                      <span className="font-medium">Week {week.weekNumber} at a glance</span>
+                    </a>
+                  </li>
                 </ul>
                 <div className="border-t border-border/60 pt-3 flex items-center justify-between gap-3">
                   <span className="text-xs text-muted-foreground tabular-nums">
