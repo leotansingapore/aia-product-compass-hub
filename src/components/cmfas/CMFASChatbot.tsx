@@ -14,6 +14,19 @@ interface CMFASChatbotProps {
   moduleName?: string;
 }
 
+const welcomeText = (moduleName?: string) => `Hello! I'm your CMFAS exam tutor. I'm here to help you prepare for your ${moduleName || "CMFAS"} exam.
+
+You can ask me about:
+
+- Key concepts and topics
+- Exam preparation strategies
+- Regulations and compliance
+- Product knowledge
+- Practice questions
+- Study tips
+
+Ask me anything, or pick one of the quick questions to get going.`;
+
 function CMFASChatbotInner({ moduleId, moduleName }: CMFASChatbotProps) {
   const [messages, setMessages] = useState<SharedChatMessage[]>([]);
   const [isLoading, setIsLoading] = useState(false);
@@ -36,17 +49,7 @@ function CMFASChatbotInner({ moduleId, moduleName }: CMFASChatbotProps) {
     const welcomeMessage: SharedChatMessage = {
       id: "welcome-init",
       role: "assistant",
-      content: `👋 Hello! I'm your CMFAS exam tutor. I'm here to help you prepare for your ${moduleName || "CMFAS"} exam.
-
-You can ask me about:
-• Key concepts and topics
-• Exam preparation strategies
-• Regulations and compliance
-• Product knowledge
-• Practice questions
-• Study tips
-
-Feel free to ask me anything or use one of the quick starters above to get going.`,
+      content: welcomeText(moduleId ? moduleName : undefined),
       timestamp: new Date(),
     };
     setMessages([welcomeMessage]);
@@ -106,17 +109,7 @@ Feel free to ask me anything or use one of the quick starters above to get going
     const welcomeMessage: SharedChatMessage = {
       id: `welcome-${Date.now()}`,
       role: "assistant",
-      content: `👋 Hello! I'm your CMFAS exam tutor. I'm here to help you prepare for your ${moduleName || "CMFAS"} exam.
-
-You can ask me about:
-• Key concepts and topics
-• Exam preparation strategies
-• Regulations and compliance
-• Product knowledge
-• Practice questions
-• Study tips
-
-Feel free to ask me anything or use one of the quick starters above to get going.`,
+      content: welcomeText(moduleId ? moduleName : undefined),
       timestamp: new Date(),
     };
     setMessages([welcomeMessage]);

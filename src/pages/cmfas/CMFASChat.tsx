@@ -34,7 +34,8 @@ export default function CMFASChat() {
 
   return (
     <ProtectedPage pageId="cmfas-chat">
-      <div className="h-screen bg-background flex flex-col">
+      {/* Phones: fit between the sticky header and the fixed bottom nav, so the input and quick questions stay on screen. */}
+      <div className="h-[calc(100dvh_-_3.5rem_-_1px_-_var(--mobile-bottom-nav-height)_-_env(safe-area-inset-bottom))] md:h-screen bg-background flex flex-col">
         <Helmet>
           <title>{pageTitle}</title>
           <meta name="description" content={`Chat with AI tutor about ${moduleName}`} />
