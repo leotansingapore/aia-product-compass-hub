@@ -15,7 +15,7 @@ const Dashboard = lazyWithRetry(() => import("./Dashboard"));
 const Index = memo(() => {
   const { user, loading } = useSimplifiedAuth();
   const { isAdmin, loading: adminLoading } = useAdmin();
-  const { tier } = useUserTier();
+  const { tier, isLoading: tierLoading } = useUserTier();
   const navigate = useNavigate();
 
   const hasRecoveryHash =
@@ -38,7 +38,9 @@ const Index = memo(() => {
   // Wait for BOTH auth and the async admin-role fetch. Redirecting on
   // `!isAdmin` while the role is still in flight sent admins to the learner
   // track on every fresh load of `/`.
-  if (loading || adminLoading) {
+  // Learners also wait for the tier: until it loads `tier` reads "explorer",
+  // and redirecting on that sent Papers-takers to the Explorer track.
+  if (loading || adminLoading || (!isAdmin && tierLoading)) {
     return <SkeletonLoader type="dashboard" />;
   }
 

@@ -10,7 +10,11 @@ import { FEATURES } from "@/lib/tiers";
  *   - no access       → home
  */
 export default function LearningTrackIndex() {
-  const { can, isAdminBypass } = useFeatureAccess();
+  const { can, isAdminBypass, permissionsLoading } = useFeatureAccess();
+
+  // Until the tier loads, `can()` answers for Explorer, which would send a
+  // Papers-taker to the Explorer track.
+  if (permissionsLoading) return null;
 
   if (isAdminBypass || can(FEATURES.PRE_RNF_TRACK)) {
     return <Navigate to="/learning-track/pre-rnf" replace />;
