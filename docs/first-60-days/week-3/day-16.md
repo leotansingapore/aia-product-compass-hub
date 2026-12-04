@@ -153,8 +153,8 @@ The recurring/non-recurring frame helps clients understand why:
 
 - A dividend-paying investment compounds differently from a capital gain trade.
 - Rental property, at scale, can be life-changing.
-- Their CPF LIFE payout (recurring for life) is more valuable than a lump-sum payout at retirement.
-- A retirement plan that pays income for life (annuity) is more valuable than one that pays a lump sum at age 65.
+- Their CPF LIFE payout (recurring for life) keeps coming however long they live, while a lump sum at retirement can run out.
+- A retirement plan that pays income for life (annuity) protects against outliving the money, while one that pays a lump sum at age 65 is more flexible but can run out.
 
 **The client realisation:** "I've been building my career to produce a bigger salary. I should also be building a machine that produces income when I don't."
 

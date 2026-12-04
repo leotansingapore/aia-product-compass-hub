@@ -63,16 +63,16 @@ The **transition** is not a hard switch - it's a gradual rebalancing. A 55-year-
 
 Here's the concrete arithmetic that every new FC should have memorised.
 
-**Client:** 25-year-old, target retirement age 65, wants $4,000/month in retirement (today's dollars), for 20 years of retirement.
+**Client:** 25-year-old, target retirement age 65, wants $3,250/month in retirement (today's dollars), for 20 years of retirement.
 
 | Step | Calculation | Result |
 |---|:---|---:|
-| **1** - Adjust for inflation | $4,000 today at 2% p.a. over 40 years | **~$8,830/month at 65** |
-| **2** - Total capital needed | $8,830 x 12 x 20 years (ignoring returns during withdrawal) | **~$2.12M** |
-| **3a** - Save in a bank (0% real return) | $2.12M / 480 months | **$4,420/month** (impossible) |
-| **3b** - Invest at 6% p.a. | Compounding to reach ~$1M retirement capital | **~$500/month** |
+| **1** - Adjust for inflation | $3,250 today at 2% p.a. over 40 years | **~$7,180/month at 65** |
+| **2** - Total capital needed | $7,180 x 12 x 20 years (ignoring returns during withdrawal) | **~$1.72M** |
+| **3a** - Save in a bank (0% real return) | $1.72M / 480 months | **$3,590/month** (impossible) |
+| **3b** - Invest at 6% p.a. | Compounding to reach ~$1M by 65. Still earning 6% while it pays out, ~$1M covers $7,180/month for 20 years | **~$500/month** |
 
-Most clients stop at Step 2 and panic. "$2 million?! Impossible." Step 3 is where compounding rescues the plan.
+Most clients stop at Step 2 and panic. "$1.7 million?! Impossible." Step 3 is where compounding rescues the plan.
 
 | Amount | What it is | Detail |
 |---|---|---|

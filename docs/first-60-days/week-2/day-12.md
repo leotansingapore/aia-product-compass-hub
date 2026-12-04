@@ -44,8 +44,8 @@ The pyramid is built from the bottom up - Level 1 is the widest foundation, Leve
 **Purpose:** ensure that one uncontrollable event doesn't destroy everything above it.
 
 **Components:**
-- **Death / TPD cover** (~10x annual income).
-- **Critical Illness cover** (~5x for Major CI, ~2x for Early CI).
+- **Death / TPD cover** (~10x annual income. MoneySense's Basic Financial Planning Guide puts the general need at 9x and says to adjust for lifestyle and dependants).
+- **Critical Illness cover** (~5x for Major CI, ~2x for Early CI. The same guide puts CI at 4x).
 - **Hospitalisation + Rider** (the bill-payer for medical events).
 - **Personal accident cover** (for specific risks - especially if you travel/ride).
 - **Disability income cover** (for longer-term work inability).

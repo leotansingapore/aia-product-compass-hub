@@ -157,9 +157,9 @@ Imagine a $100K portfolio set up as **60% equities / 40% bonds**.
 
 | Sleeve | Year 0 | After 3 strong equity years | After rebalancing |
 |---|---|---|---|
-| Equities | $60K | $96K (75%) | $84K (60%) |
-| Bonds | $40K | $32K (25%) | $56K (40%) |
-| Total | $100K | $128K | $140K |
+| Equities | $60K | $96K (75%) | $76.8K (60%) |
+| Bonds | $40K | $32K (25%) | $51.2K (40%) |
+| Total | $100K | $128K | $128K |
 | Risk profile | On spec | DRIFTED | BACK ON SPEC |
 
 After three strong equity years, the portfolio is now **75% equities** without the client doing anything. Their risk exposure quietly increased. **Rebalancing** sells some of the over-performer (equities) and buys more of the under-performer (bonds), restoring the agreed 60/40 split. Two effects:
@@ -191,7 +191,7 @@ A **managed ILP portfolio** (PWV, Pro Achiever, PRE) does this automatically:
 When a client compares AIA's managed ILP fees against a DIY ETF stack and the fee number looks bigger, the **honest counter-argument has three parts**, in this order:
 
 1. **Rebalancing happens automatically and consistently** - most DIY investors never do this past year 2.
-2. **Fund rotation across markets and managers** - you're not stuck with one ETF that may underperform for a decade (S&P 500 was flat 2003-2013 while emerging markets ran).
+2. **Fund rotation across markets and managers** - you're not stuck with one ETF that may underperform for a decade (S&P 500 was flat 2000-2013 while emerging markets ran).
 3. **Zero personal admin** - no tax filings on US dividends, no estate-planning headaches, no manual quarterly trades, no "the portfolio drifted because I forgot."
 
 > *"You're not paying for product. You're paying for discipline you can't otherwise enforce on yourself."*

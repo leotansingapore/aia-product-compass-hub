@@ -18,7 +18,7 @@ tags: [first-60-days, week-10, skills]
 By the end of today you should be able to:
 
 1. **Structure** a proposal using the 5-part template that mirrors the client's own story back to them.
-2. **Apply** 5 closing techniques - Columbo, Option, Assumption, Silent, Summary - with the right technique for the right moment.
+2. **Apply** 6 closing techniques - Columbo, Option, Assumption, Silent, Summary, "Let me think about it" - with the right technique for the right moment.
 3. **Close** confidently without sounding pushy.
 
 ---
@@ -156,7 +156,7 @@ A professional safe-cracker doesn't say *"this safe is uncrackable"* - they go b
 
 Each of the techniques in the next section is a tool for turning one specific number in the combination. Columbo = builds #2 (trust) via the low-pressure reframe. Silent Close = builds #5 (pain) via the prospect's own reasoning. Option Close = lowers #4 (action threshold) by reducing commitment. Knowing which technique turns which number is what separates a practiced closer from a scripted one.
 
-## 5. 5 closing techniques - and when to use each
+## 5. 6 closing techniques - and when to use each
 
 ### Technique 1: Columbo Close
 **When:** end of meeting, client is about to leave, you need to reopen.
@@ -194,7 +194,7 @@ Most new FCs break silence by volunteering more information, discounts, or fallb
 
 **The discipline:** after asking "shall we proceed?" - count to 30 in your head. Do not speak first.
 
-**"He who breaks silence first is the most eager to make a deal."** Let the client speak first. Their first word tells you what you actually think.
+**"He who breaks silence first is the most eager to make a deal."** Let the client speak first. Their first word tells you what they actually think.
 
 ![Technique 4: Silent Close: Ask for the close, Shall we proceed?; Client is silent; FC breaks silence?; Rewards hesitation, More confusion . likely no; Client speaks first; Yes . specific objection, or real no; Handle what you hear, not what you fear.](/first-60-days/images/day-59-m2.webp)
 

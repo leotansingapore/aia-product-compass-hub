@@ -86,7 +86,7 @@ By the end of today you should be able to:
 
 **Best for:** most retail investors who want diversified exposure with low fees. The default recommendation for many new investors.
 
-> **A word on the S&P 500 specifically - plant this seed early.** The S&P 500 is the single most popular ETF target for Singaporean retail investors, and it has been the best-performing major index for around 15 years. That doesn't make it default-safe for a Singaporean. Four quiet costs sit on top of the market return: (1) a **30% US dividend withholding tax** on US-domiciled ETFs (VOO, SPY, VTI - Irish-domiciled like CSPX or VWRA drops this to 15%); (2) **USD/SGD currency risk** - DBS is forecasting SGD parity with USD by 2040, around 35% headwind on USD assets; (3) **40% US estate tax** above a $60K exemption for non-US persons on US-situs holdings; (4) **concentration risk** - from 2000 to 2010 the S&P 500 returned -9% while international small-cap value returned +191%. None of these make the S&P 500 a bad index. They make it a more complicated holding than most DIY prospects realise. You'll unpack the full conviction stack in [[day-52|Day 52 - Retirement Step-by-Step CST]] and [[day-57|Day 57 - Investment-Linked Plans]]; for now, file it away as "there is no such thing as a free 10-year S&P bet for a Singaporean."
+> **A word on the S&P 500 specifically - plant this seed early.** The S&P 500 is the single most popular ETF target for Singaporean retail investors, and it has been the best-performing major index for around 15 years. That doesn't make it default-safe for a Singaporean. Four quiet costs sit on top of the market return: (1) a **30% US dividend withholding tax** on US-domiciled ETFs (VOO, SPY, VTI - Irish-domiciled like CSPX or VWRA drops this to 15%); (2) **USD/SGD currency risk** - DBS Group Research (Oct 2025) forecasts SGD parity with the USD by 2040, and at parity a USD holding bought at about 1.35 would lose around 26% of its value in SGD terms; (3) **40% US estate tax** above a $60K exemption for non-US persons on US-situs holdings; (4) **concentration risk** - from 2000 to 2010 the S&P 500 returned -9% while international small-cap value returned +191%. None of these make the S&P 500 a bad index. They make it a more complicated holding than most DIY prospects realise. You'll unpack the full conviction stack in [[day-52|Day 52 - Retirement Step-by-Step CST]] and [[day-57|Day 57 - Investment-Linked Plans]]; for now, file it away as "there is no such thing as a free 10-year S&P bet for a Singaporean."
 
 ### Unit Trusts / Mutual Funds
 **What they are:** Money pooled from many investors, managed by a **fund manager** according to a specific mandate.
@@ -142,9 +142,9 @@ There is always a trade-off between **safety, return, and liquidity.** You can g
 | Safety | Return | Liquidity | Example |
 |---|---|---|---|
 | High | Low | High | Fixed deposits |
-| High | Low | Low | Government bonds |
-| Medium | Medium | High | ETFs |
-| Medium | Medium | Low | Property |
+| High | Medium | Low | Government bonds |
+| Medium | High | High | ETFs |
+| Medium | High | Low | Property |
 | Low | High | Medium | Individual stocks |
 | Low | High | Low | Private equity |
 
@@ -158,7 +158,7 @@ You'll encounter these primarily through AIA's product set:
 - Insurance policy **structure**, money inside is invested in fund options.
 - Low protection component; most of the premium goes into funds.
 - Usually has bonus units and a lock-in period.
-- **Best for:** clients who want tax-advantaged wrapping + forced savings discipline.
+- **Best for:** clients who want a policy wrapper (death benefit, nominated beneficiaries) + forced savings discipline.
 
 ### Investment-Linked Plans (Protection Focus)
 - Insurance policy focused on protection - the fund investment is secondary.
@@ -205,7 +205,7 @@ Recommending aggressive portfolios to conservative clients gives you the standar
 > Show them the early-start math (Day 29). Waiting is expensive.
 
 **"Investing is gambling."**
-> No - that's speculation. Investing over 20+ years in a diversified portfolio has never historically lost money.
+> No - that's speculation. A diversified portfolio held for 20+ years has historically ended in a gain in most markets and periods. Not a guarantee, but a very different thing from a bet.
 
 **"My friend made 40% in crypto, I want to do that."**
 > Speculation. For every friend who made 40%, ten quietly lost money and don't post about it.

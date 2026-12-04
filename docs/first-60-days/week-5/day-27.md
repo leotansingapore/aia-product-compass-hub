@@ -171,7 +171,7 @@ Activities × Skills × Knowledge tells you *what to build in yourself*. It does
 
 **Worked example:**
 
-> 200 outreaches × 5% set × 30% show × 30% close × $5K LTV = $5K/week ≈ **$20K/month**
+> 200 outreaches × 5% set × 30% show × 30% close × $5K LTV = $4.5K/week ≈ **$18K/month**
 
 That's not a stretch number. It's pipeline math working at honest ratios. The point of running this calculation is **diagnostic, not motivational**: when the income disappoints, exactly one of those five numbers is the culprit, and the fix for each is different.
 

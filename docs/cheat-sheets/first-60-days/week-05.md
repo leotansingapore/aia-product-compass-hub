@@ -130,9 +130,9 @@ Every financial conversation sits on this. Top producers run a full TVM calc in 
 
 2% -> 36 yrs . 4% -> 18 yrs . 6% -> 12 yrs . 8% -> 9 yrs . 12% -> 6 yrs
 
-**The early-start premium.** Alice contributes $500/month at 6% from 25-35 ($60K in) then stops. Bob contributes $500/month at 6% from 35-65 ($180K in). Alice ends ~$500K. Bob ends ~$470K. **Alice contributed 1/3 of Bob's amount and ends with more.** Use iResource's calculator to show clients the cost of a 3-year delay (typically 20-30% of final retirement capital).
+**The early-start premium.** Alice contributes $500/month at 7% from 25-35 ($60K in) then stops. Bob contributes $500/month at 7% from 35-65 ($180K in). Alice ends ~$702K. Bob ends ~$610K. **Alice contributed 1/3 of Bob's amount and ends with more.** Use iResource's calculator to show clients the cost of a 3-year delay (typically 20-30% of final retirement capital).
 
-**Cost-of-stopping framing** for clients pausing a long-term plan: do the math, give the number, no guilt. *"Stopping now costs you roughly $385,000 by 65. That's the car - and 20 more cars on top. Your decision."*
+**Cost-of-stopping framing** for clients pausing a long-term plan: do the math, give the number, no guilt. *"Stopping now costs you roughly $500,000 by 65. That's the car - and 20 more cars on top. Your decision."*
 
 ## DCA - time IN the market beats timing the market
 

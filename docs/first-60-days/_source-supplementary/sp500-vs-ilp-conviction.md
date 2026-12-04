@@ -75,7 +75,7 @@ Three structural pressures on USD (none a prediction, all a cluster of concerns 
 
 ### The one-liner
 
-*"Your retirement is in SGD. Your lifestyle is in SGD. Every time you pull from a USD portfolio, you're rolling the dice on the exchange rate. DBS is forecasting SGD parity with USD by 2040. That's a 35% headwind on a USD portfolio alone, before we even talk about market returns."*
+*"Your retirement is in SGD. Your lifestyle is in SGD. Every time you pull from a USD portfolio, you're rolling the dice on the exchange rate. DBS is forecasting SGD parity with USD by 2040. That would cut a USD portfolio's value in SGD by about 26%, before we even talk about market returns."*
 
 The AIA ILP structure is SGD-denominated with currency hedging in the fund architecture: the FX lottery is removed.
 

@@ -24,7 +24,7 @@ By the end of today you should be able to:
 
 ---
 
-## 1. Yesterday's lesson, today's lesson
+## 1. Day 20's lesson, today's lesson
 
 Day 20 was tactical: **how to protect your peak hour, batch tasks, and kill procrastination moment-by-moment.**
 

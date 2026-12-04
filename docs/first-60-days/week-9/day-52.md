@@ -223,7 +223,7 @@ After the two diagrams land, the natural follow-up question from the client is *
 **Say:**
 > "Most people's mistake is they spend the first third on lifestyle, the second third on commitments, and then nothing's left for the long term. They take care of today and ignore future-you. The future-you in 30 years is the one who's going to thank you - or curse you - for what you do with this third right now."
 
-> "If we just commit one third - about $1,000 a month - that's already enough for the investing target we just calculated, plus room for proper protection on top."
+> "If we just commit one third - about $1,000 a month - that's a real start on the investing target we just calculated, and we build up to the full number as your income grows."
 
 This collapses the *"I can't afford it"* objection without you having to push back.
 
@@ -246,7 +246,7 @@ Once they're sold on the *concept*, they'll ask the real question: *"Why this an
 | # | Risk in DIY | What AIA does about it | Hook number |
 |---|---|---|---|
 | 1 | **Dividend withholding tax** - US-domiciled ETFs lose **30%** of every dividend at source. Irish-domiciled funds lose 15%. Singapore-resident direct equities: 0%. | No client-level DWT on fund distributions inside the policy. | 30% -> 0% |
-| 2 | **Currency risk (USD/SGD)** - retirement is in SGD; USD-denominated ETFs expose you to FX swings. USD/SGD fell ~4% over 5 years (2020-2025). DBS forecasts **SGD parity with USD by 2040** - roughly a 35% headwind on USD assets. | Plan is SGD-denominated with currency hedging baked in. No FX lottery on retirement income. | Parity by 2040 |
+| 2 | **Currency risk (USD/SGD)** - retirement is in SGD; USD-denominated ETFs expose you to FX swings. USD/SGD fell ~4% over 5 years (2020-2025). DBS Group Research (Oct 2025) forecasts SGD parity with the USD by 2040. If that happens, a USD holding bought at about 1.35 loses around **26%** of its value in SGD terms. | Plan is SGD-denominated with currency hedging baked in. No FX lottery on retirement income. | ~26% loss at parity |
 | 3 | **US estate tax** - US-situs assets held by non-US persons face **40% estate tax** above the $60K exemption. On $2.8M that's ~$1M gone before the family sees a cent. | Nominated beneficiaries, non-US-situs policy structure means no US estate tax. Flows by nomination, not probate. | 40% -> 0% |
 | 4 | **Concentration risk** - the S&P 500 is one country, 500 companies. Every prior decade had a different winner. | Global fund architecture across BlackRock, Wellington, Baillie Gifford, Capital Group. **S&P 500 is only ~18%** of the AIA Elite Adventurous Index Fund. | S&P 500 = 18% |
 | 5 | **Lost-decade risk** - between **2000 and 2010, the S&P 500 returned -9%** while International Small Cap Value made **+191%** and Emerging Markets made **+148%**. | Multi-region, multi-asset exposure means whichever cycle wins next, the portfolio owns it by default. | -9% vs +191% |
@@ -449,5 +449,5 @@ That last sentence is the entire sale. You've earned the second meeting.
 
 ## Related
 
-- Previous: [[day-51|Day 51 - CST: The Risks Angle]]
+- Previous: [[day-51|Day 51 - Client Financial Review: Part 2]]
 - Next: [[day-53|Day 53 - CST: The Risks Angle]]

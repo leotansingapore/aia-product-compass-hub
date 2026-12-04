@@ -314,7 +314,7 @@ SPIN + DISC + Storytelling sits inside a broader stance: **Consultative Selling.
 
 A consultative-selling approach in Year 1 feels slower. By Year 5, it compounds into a client base that requires fewer new meetings because referrals flow from satisfied clients.
 
-The "hard sell" approach produces faster first-year results but burns out the advisor and the client base by Year 3-4.
+The "hard sell" approach produces faster first-year results but burns out the advisor and the client base by Year 3-4. That speed comes from rushing through more meetings, not from closing more of them: per meeting, the full SPIN arc still closes more often (section 6).
 
 **You're in this for 20 years. Choose accordingly.**
 

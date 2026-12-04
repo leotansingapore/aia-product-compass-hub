@@ -149,7 +149,7 @@ At the end of each working day, 60 seconds:
 - **Today's blocker** - was anything blocking me? (Procrastination, Paralysis, Perfectionism)
 - **Today's sustainer** - did I spend energy wisely? Rest enough? Stay aligned?
 
-Score each out of 10. Over a week, patterns emerge. Fix the lowest-scoring category.
+Score each out of 10, where 10 is best (for the blocker line, 10 means nothing got in your way). Over a week, patterns emerge. Fix the lowest-scoring category.
 
 ## 6. The lifecycle view
 

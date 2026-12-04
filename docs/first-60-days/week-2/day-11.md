@@ -44,12 +44,12 @@ Every dollar of income on earth comes from one of these four boxes. Stripped to 
 
 **The compounding truth:** most wealth is built in the right-hand column. Most paycheques come from the left.
 
-The same four quadrants, laid out on the two axes that define them - active vs. passive income (the columns), and working for others vs. owning a system (the rows):
+The same four quadrants, laid out on the two axes that define them - active vs. passive income (the columns), and whether someone else runs the business or you own it (the rows):
 
 | | Active income (trade time) | Passive income (money works) |
 |---|---|---|
-| **Works for others** | **E - Employee**: trades hours for a paycheque | **I - Investor**: capital does the work |
-| **Owns a system** | **S - Self-employed**: owns a job; you are the product | **B - Business owner**: system runs without you |
+| **Someone else runs it** | **E - Employee**: trades hours for a paycheque | **I - Investor**: capital does the work |
+| **You own it** | **S - Self-employed**: owns a job; you are the product | **B - Business owner**: system runs without you |
 
 ## 2. Where this career lives
 
@@ -60,7 +60,7 @@ The architecture of this career is actually:
 - **Year 1-2:** You're in **S**. You're the only productive unit. Every dollar earned is a dollar you personally generated.
 - **Year 3+:** Your renewal income starts throwing off income that arrives **regardless of today's effort.** You've crossed partway into **B**.
 - **Year 5+:** If you've hired associates, built a content/lead-gen engine, or built a referral partnership network - you're running a small **B** with real passive leverage.
-- **Year 7+:** Your investments (seeded by higher income) start producing **I** income.
+- **Year 7+:** Your investments (seeded by higher income) grow from a small **I** income in Year 5 into a real layer.
 
 The same person, same career, moving through the quadrants. This is rare. Most careers lock you into E forever.
 

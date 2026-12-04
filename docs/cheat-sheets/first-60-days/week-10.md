@@ -46,7 +46,7 @@ When prospect asks "why not DIY into S&P / Endowus / robo?" - eight specific ans
 | # | Risk in DIY | What AIA structure does | Hook |
 |---|---|---|---|
 | 1 | Dividend withholding tax (30% US-domiciled / 15% Irish-domiciled) | 0% at client level | 30% -> 0% |
-| 2 | USD/SGD FX risk - DBS forecasts SGD parity by 2040 | SGD-denominated, hedged | ~35% headwind |
+| 2 | USD/SGD FX risk - DBS forecasts SGD parity by 2040; a USD holding bought at ~1.35 then loses ~26% in SGD terms | SGD-denominated, hedged | ~26% loss at parity |
 | 3 | US estate tax 40% above $60K exemption (non-US person) | Nominated beneficiaries, non-US-situs | $1M gone on $2.8M |
 | 4 | Concentration - 100% one market | Global; S&P 500 = ~18% of Elite Adventurous | 18% not 100% |
 | 5 | Lost-decade risk (S&P 2000-2010: -9%; Int'l Small Cap Value: +191%) | Multi-region, multi-asset exposure | -9% vs +191% |
@@ -98,7 +98,7 @@ When prospect asks "why not DIY into S&P / Endowus / robo?" - eight specific ans
 
 When the handle doesn't turn - diagnose which number is below 9. Most common misses for new FCs: #4 (lower with free-look + small-start) and #5 (re-ask "what happens in 5 years if nothing changes?").
 
-## 5 closing techniques - which technique for which moment
+## 6 closing techniques - which technique for which moment
 
 | Technique | When | Pattern |
 |---|---|---|
@@ -107,6 +107,7 @@ When the handle doesn't turn - diagnose which number is below 9. Most common mis
 | **Assumption Close** | Body language clearly positive | "I'll need your NRIC - can I take a photo now?" Use carefully or it feels manipulative |
 | **Silent Close** | After asking the close - DO NOT TALK | Count to 30 internally. He who breaks silence first is most eager to deal. |
 | **Summary Close** | Multi-benefit plan, decision fatigue | Restate the 3 benefits + total premium as one "yes" |
+| **"Let me think about it" Close** | Client stalls without objecting | Reframe with risk-reversal: premium locked at today's age, plus the 14-day free-look. "Lock in today's rate and use those 14 days to decide." |
 
 **"Let me think about it" reframe:** *"Of course. Premium is locked at today's age (every year you wait it goes up). And there's a 14-day free-look for a full refund. Would it make sense to lock today's rate and use those 14 days to decide?"*
 

@@ -28,7 +28,7 @@ By the end of today you should be able to:
 
 ## 1. Simple vs compound - the 10K example
 
-**Principle: $10,000**
+**Principal: $10,000**
 **Interest: 4% p.a.**
 **Period: 20 years**
 
@@ -44,8 +44,8 @@ Interest is calculated on the **principal PLUS accumulated interest.**
 - Year 1: $10,000 x 1.04 = $10,400.
 - Year 2: $10,400 x 1.04 = $10,816.
 - Year 5: $10,000 x 1.04^5 ~ $12,167.
-- Year 10: $10,000 x 1.04^1^0 ~ $14,802.
-- Year 20: $10,000 x 1.04^2^0 ~ **$21,911.**
+- Year 10: $10,000 x 1.04^10 ~ $14,802.
+- Year 20: $10,000 x 1.04^20 ~ **$21,911.**
 
 ### The difference
 - Simple: $18,000.
@@ -95,30 +95,30 @@ You'll need to project compound growth in client meetings *without* a calculator
 
 ## 4. The early-start premium
 
-![The early-start premium: Alice: age 25-35, $500/mo, $60K in; Age 35-65, just compounds; Age 65, ~$500K; Bob: age 35-65, $500/mo, $180K in; Age 65, ~$470K.](/first-60-days/images/day-29-m0.webp)
+![The early-start premium: Alice: age 25-35, $500/mo, $60K in; Age 35-65, just compounds; Age 65, ~$702K; Bob: age 35-65, $500/mo, $180K in; Age 65, ~$610K.](/first-60-days/images/day-29-m0.webp)
 
 Compounding rewards time more than anything else.
 
 **Example:** Two people, both aiming for retirement at 65.
 
-**Alice:** starts saving at age **25**, invests **$500/month** at 6% p.a. Stops at **35** (10 years of contributions). Leaves it to grow until 65.
+**Alice:** starts saving at age **25**, invests **$500/month** at 7% p.a. Stops at **35** (10 years of contributions). Leaves it to grow until 65.
 
-**Bob:** starts saving at age **35**, invests **$500/month** at 6% p.a. Keeps going until **65** (30 years of contributions).
+**Bob:** starts saving at age **35**, invests **$500/month** at 7% p.a. Keeps going until **65** (30 years of contributions).
 
 **Who has more at 65?**
 
-- Alice's 10 years of contributions: $60,000 invested. Compounds for 40 more years.
+- Alice's 10 years of contributions: $60,000 invested. Compounds for 30 more years.
 - Bob's 30 years of contributions: $180,000 invested. Compounds for a shorter time each contribution.
 
-**Alice at 65:** ~$500,000.
-**Bob at 65:** ~$470,000.
+**Alice at 65:** ~$702,000.
+**Bob at 65:** ~$610,000.
 
 **Alice contributed 1/3 of what Bob did. She ends up with MORE.**
 
 This is the compounding-time asymmetry. The 10 years from age 25-35 are worth more than 30 years from 35-65 - because those early dollars have 40 years to compound.
 
 ### The client message
-> "Every year you delay starting, the catch-up cost is disproportionate. Not 10% more per year of delay. Often 30-50% more. Starting small now beats starting big later. Mathematically."
+> "Every year you delay starting, the catch-up cost is disproportionate. Wait 10 years and the monthly amount you need roughly doubles. Starting small now beats starting big later. Mathematically."
 
 ## 5. Why clients under-feel compounding
 
@@ -126,16 +126,16 @@ Compounding looks boring in the first 5 years. This is the psychological trap.
 
 | Year | $500/month at 6% |
 |---:|---:|
-| 1 | $6,200 |
+| 1 | $6,168 |
 | 5 | $34,885 |
 | 10 | $81,940 |
 | 15 | $145,409 |
 | 20 | $231,020 |
 | 25 | $346,497 |
-| 30 | $502,257 |
+| 30 | $502,258 |
 
-**Year 1 gain: $200 from interest. Feels nothing.**
-**Year 25 gain: $46K from interest in that single year. Feels significant.**
+**Year 1 gain: $168 from interest. Feels nothing.**
+**Year 25 gain: $20K from interest in that single year. Feels significant.**
 
 Most people quit plans in Year 1-2 because "nothing's happening." Then they start over at Year 5, losing the compounding they'd built up.
 
@@ -154,12 +154,12 @@ For clients who want to pause or withdraw a long-term plan, show them the compou
 Client 35, has been contributing $500/month to an ILP at 6% for 3 years. Balance: ~$20K. Wants to stop contributing to buy a car.
 
 **Calculation:**
-- If they continue 30 more years: ~$500K at age 65.
-- If they stop now (just let the $20K grow): ~$115K at age 65.
-- **Cost of stopping: ~$385,000.**
+- If they continue 30 more years: ~$620K at age 65.
+- If they stop now (just let the $20K grow): ~$118K at age 65.
+- **Cost of stopping: ~$500,000.**
 
 **Your framing:**
-> "I get it - the cost is real, and stopping feels responsible. I'm not here to tell you what to do. But here's the number, so you're making this decision with full information: stopping now costs you roughly $385,000 by age 65. That's the car - and 20 more cars on top."
+> "I get it - the cost is real, and stopping feels responsible. I'm not here to tell you what to do. But here's the number, so you're making this decision with full information: stopping now costs you roughly $500,000 by age 65. That's the car - and 20 more cars on top."
 
 You don't guilt them. You give them the number. Let them decide.
 

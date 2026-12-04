@@ -85,7 +85,7 @@ Every other technique in this lesson - the three concept frames, the 5-minute st
 | Time to "own" | 20-30 years to pay off mortgage | Fully paid in 10 years |
 | Initial capital | High deposit (20%+), stamp duty, legal fees | Low - monthly premium only |
 | Loan interest | Paying bank interest on mortgage | No loan |
-| Income stream | Rental (subject to tenants, vacancy, repairs) | Guaranteed coupons (when declared) |
+| Income stream | Rental (subject to tenants, vacancy, repairs) | Coupons (when declared) |
 | Taxation | Rental income taxable | Coupons typically not taxable |
 | Liquidity | Very illiquid (months to sell) | More liquid (surrender value) |
 | Passing on to family | Must sell or pass property (legal process) | Immediate estate upon death |
@@ -205,7 +205,7 @@ Not every meeting needs concept selling.
 
 **Skip concept selling when:**
 - The client already has a clear, well-informed preference.
-- You've only got 20 minutes (concepts need 5+ min).
+- You've only got a few minutes (concepts need 5+ min).
 - The client is high-C (Day 46) - they prefer data to frames.
 - The concept is so basic the client would find it patronising.
 
@@ -262,7 +262,7 @@ That clarity is what gets the second meeting, the introduction, and the long-ter
 
 ### The worksheet
 
-There's a structured worksheet that walks through this entire mapping for two audiences side-by-side, with pre-built profiles (busy professional, young adult, parents) you can adapt: see **[Next 60 Days Assignment 8 - Audience & Differentiation Worksheet](../../next-60-days/assignments/assignment-08.md)**. Run it before Week 8 - it sharpens every approach script you'll write later.
+There's a structured worksheet that walks through this entire mapping for two audiences side-by-side, with pre-built profiles (busy professional, young adult, parents) you can adapt: see **[Next 60 Days Assignment 8 - Audience & Differentiation Worksheet](../../next-60-days/assignments/assignment-08.md)**. Run it this week - it sharpens every approach script you'll write later.
 
 
 ## Quick quiz

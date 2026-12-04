@@ -97,9 +97,9 @@ Do the math on a single product:
 
 | Clients on one PA plan | Premium each | Recurring monthly commission |
 |---|---|---|
-| 100 | $50 | ~$1,000-1,500 |
-| 250 | $50 | ~$2,500-3,750 |
-| 500 | $50 | ~$5,000-7,500 |
+| 100 | $50 | ~$1,500 |
+| 250 | $50 | ~$3,750 |
+| 500 | $50 | ~$7,500 |
 
 That's **one product line**. The same compounding happens in parallel across:
 

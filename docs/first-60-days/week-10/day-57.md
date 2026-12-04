@@ -205,7 +205,7 @@ When the prospect says *"I'd rather DIY into S&P 500 / Endowus / Phillip / a rob
 | # | Risk in DIY | What AIA does | One-number hook |
 |---|---|---|---|
 | 1 | **Dividend withholding tax** - US-domiciled ETFs lose **30%** of dividends at source (Irish-domiciled: 15%; Singapore direct equity: 0%) | Hedging structure -> **no client-level DWT** inside the policy | 30% -> 0% |
-| 2 | **Currency risk** - retirement spent in SGD, portfolio priced in USD. DBS forecasts **SGD parity with USD by 2040** - ~35% headwind on USD assets alone | SGD-denominated with currency hedging baked into the fund architecture | Parity by 2040 |
+| 2 | **Currency risk** - retirement spent in SGD, portfolio priced in USD. DBS Group Research (Oct 2025) forecasts SGD parity with the USD by 2040. If that happens, a USD holding bought at about 1.35 loses around **26%** of its value in SGD terms | SGD-denominated with currency hedging baked into the fund architecture | ~26% loss at parity |
 | 3 | **US estate tax** - **40%** above the $60K exemption for non-US persons. On $2.8M that's **~$1M gone** before heirs see a cent | Nominated beneficiaries, non-US-situs policy structure -> no US estate tax | 40% -> 0% |
 | 4 | **Concentration risk** - S&P 500 is one market, 500 stocks | Global fund architecture. **S&P 500 is only ~18% of Elite Adventurous Index Fund** | 18% not 100% |
 | 5 | **Lost-decade risk** - 2000-2010 S&P 500 returned **-9%**; Int'l Small Cap Value returned **+191%**; Emerging Markets **+148%** | Multi-region, multi-asset exposure. Whichever cycle wins, portfolio owns it | -9% vs +191% |
@@ -236,7 +236,7 @@ When the original life assured dies, the policy does not terminate. No death ben
 
 ### The clean closing line for a sophisticated DIY prospect
 
-*"The S&P 500 itself is fine. But the way most Singaporeans buy it - through a US-domiciled ETF on a robo-advisor - stacks four taxes and two execution risks on top of the market return: 30% dividend withholding, 40% estate tax above $60K, 35% potential FX drag, and the execution problem when your family has never logged into the app. The ILP structure removes all four. That's the difference - not market return, it's everything around the market return."*
+*"The S&P 500 itself is fine. But the way most Singaporeans buy it - through a US-domiciled ETF on a robo-advisor - stacks four taxes and two execution risks on top of the market return: 30% dividend withholding, 40% estate tax above $60K, 26% potential FX drag, and the execution problem when your family has never logged into the app. The ILP structure removes all four. That's the difference - not market return, it's everything around the market return."*
 
 ## 0f. The supplementary-charge sub-pitch
 

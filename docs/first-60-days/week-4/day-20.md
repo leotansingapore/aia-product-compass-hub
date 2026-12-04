@@ -37,7 +37,7 @@ Most new FCs:
 - Spend 50% in preparation, planning, and admin.
 - Spend 30% in distraction (social media, messaging, "research").
 
-Top producers invert the first two. The 30% distraction gets compressed into specific, scheduled breaks.
+Top producers flip the first two and push revenue work to around 60% of the week. The 30% distraction gets compressed into specific, scheduled breaks.
 
 ## 2. What counts as revenue-generating activity
 
@@ -137,7 +137,7 @@ The gap is always bigger than you expected. That gap is where your Year 1 income
 ## 7. Three procrastination-killer rules
 
 ### Two-minute rule
-If something takes under 2 minutes and is in front of you, do it immediately. Replies. Calendar blocks. Small CRM updates. Don't let them pile up.
+If something takes under 2 minutes and is in front of you, do it immediately. Replies. Calendar blocks. Small CRM updates. Don't let them pile up. Use it in your Admin Block or between blocks: during the peak hour, the block wins, and anything that fails the 6-month test still waits for the next Admin Block.
 
 ### One-touch rule
 When a task arrives in your inbox/calendar/CRM, decide in that moment: **do it, delegate it, defer it to a specific block, or delete it.** Don't look at it twice without action. Clicking on an email 4 times before replying is 3 wasted clicks.

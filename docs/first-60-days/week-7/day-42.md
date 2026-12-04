@@ -105,7 +105,7 @@ For authority-focused posts (where lead-gen happens), use this structure:
 
 ### Call to Action slide / line
 - "DM me 'GUIDE' for the full CPF top-up guide."
-- "Comment 'REVIEW' to get a free plan check."
+- "Comment 'REVIEW' to get a plan check."
 - "Save this post so you don't forget."
 
 **The CTA is mandatory.** Without it, your content produces zero leads even if it gets engagement.
@@ -133,7 +133,7 @@ The DMs are where real money is made. A few subtle moves that separate good DMs 
 - Always keep the door open for the next message.
 
 ### Escalate to phone when appropriate
-- After 4-6 messages, if there's real engagement, move to a call.
+- After 2-4 messages, if there's real engagement, move to a call.
 - "This might be easier on a quick 15-min call - want to grab time this week?"
 
 ### Respect the platform
@@ -233,7 +233,7 @@ _Note: at this stage you're not licensed yet. The "appointment" you book here ru
 4. **Make them feel SAFE.** *"Sometimes I advise people not to invest at all if there's no need - we can discuss when we meet and you decide for yourself."*
 5. **Common ground that keeps the convo going.** *"Some of my clients are also doctors and I help them with investments since they work long hours."*
 6. **Actively follow up.** 90% of the time people don't reply first round. Bump them by name.
-7. **Reply quickly** - within 3-4 hours. Signals reliability.
+7. **Reply quickly** - within 24 hours, sooner if you can. Signals reliability.
 8. **Be casual.** No jargon. No "Optimisation". Use emojis and "Hahaha" if it sounds like you.
 9. **Texting works best after 2-3 touchpoints.** Warm them up first - story replies, post comments, congrats messages.
 10. **Never use the word FREE.** Use a specific 30-min ask instead.
@@ -275,15 +275,15 @@ _Source: Academy scripts library._
 
 **Day 1 (4 hours after no reply to your first message):**
 
-> "Hey [name] - just bumping this up in case it got buried "
+> "Hey [name] - just bumping this up in case it got buried"
 
 **Day 3:**
 
-> "[Name] - no rush at all, just don't want you to miss this. Whenever's good for you "
+> "[Name] - no rush at all, just don't want you to miss this. Whenever's good for you"
 
 **Day 7:**
 
-> "Hey [name] - going to stop chasing on this one  if it's still on your radar, I'm here. Otherwise no stress, will keep an eye out for anything else useful to send your way."
+> "Hey [name] - going to stop chasing on this one. If it's still on your radar, I'm here. Otherwise no stress, will keep an eye out for anything else useful to send your way."
 
 The Day 7 nudge is the open-door close - it explicitly stops the chase, which paradoxically reopens the door. Many replies come *because* you removed the pressure.
 

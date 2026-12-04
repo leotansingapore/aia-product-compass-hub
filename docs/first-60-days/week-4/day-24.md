@@ -172,7 +172,7 @@ The single most repeated piece of advice from top producers in this district isn
 
 ### Why "remembering" doesn't work at scale
 
-Once you're running a real pipeline - 30, 50, 100 active prospects - your memory cannot hold the state of every conversation. You will forget who said *"come back to me in two months"* and who said *"I need to ask my wife."* Each forgotten follow-up is roughly the value of one closed case (averaged across the pipeline) **just lost to entropy**.
+Once you're running a real pipeline - 30, 50, 100 active prospects - your memory cannot hold the state of every conversation. You will forget who said *"come back to me in two months"* and who said *"I need to ask my wife."* Each forgotten follow-up is that prospect's chance of closing **just lost to entropy**.
 
 ### The 9-month case (a real one)
 
@@ -188,7 +188,7 @@ Total in-meeting time: ~6 hours. Earnings if you amortise the closed FYC: **~$2K
 
 1. **At the end of every prospect interaction**, before you do anything else, drop a calendar event for the next follow-up. Title it *"Follow up - [name] - [topic]"*.
 2. **Default cadence** (matches Day 19's three-bucket framing):
-   - Warm prospect / strong signal: **Day 3, Day 10, Day 30**
+   - Warm prospect / strong signal: **Day 3, Day 7, Day 30**
    - Lukewarm / *"need to think"*: **Day 7, Day 21, Day 60**
    - Cold / *"not now"*: **Day 90, then annual**
 3. **Audit your calendar weekly.** Sunday night, scan the next 7 days of follow-up events. Anyone you've already lost faith in? Either delete the event (decide consciously to drop them) or commit to the message - no fence-sitting.

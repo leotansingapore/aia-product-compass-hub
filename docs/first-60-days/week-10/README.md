@@ -17,7 +17,7 @@ tags: [first-60-days, week-10]
 | 56 | [[day-56\|AIA Solutions: Protection & Living Benefits]] | Term, CI riders, A&H, Disability Income, minimum portfolio |
 | 57 | [[day-57\|Investment-Linked Plans: Core Mechanics]] | Premium allocation, 3 right + 3 wrong profiles, honest disclosure |
 | 58 | [[day-58\|Policy Summary - Riders, Exclusions, Structure]] | The 5 checks, common gaps, the "policy snapshot" deliverable |
-| 59 | [[day-59\|Proposal Writing + Closing Techniques]] | 5-part template, 5 closing techniques, graceful exits |
+| 59 | [[day-59\|Proposal Writing + Closing Techniques]] | 5-part template, 6 closing techniques, graceful exits |
 | 60 | [[day-60\|Claims Handling + Graduation]] | Minor + major claims, 60-day review, the 3-year arc |
 
 ## What you should have learnt by now
@@ -25,7 +25,7 @@ tags: [first-60-days, week-10]
 - The [**7 AIA product categories**](/learning-track/first-60-days/day/55) and when each one is the right fit - ILP, Whole Life, Endowment, Universal Life, Term, CI, A&H/Disability Income.
 - How [**Investment-Linked Plans**](/learning-track/first-60-days/day/57) actually work: premium allocation, the 3 right and 3 wrong client profiles, and what honest disclosure sounds like.
 - The [**5 Policy Summary checks**](/learning-track/first-60-days/day/58) - riders, exclusions, structure, gaps, snapshot - so you can review any existing policy with confidence.
-- The [**5-part proposal template and 5 closing techniques**](/learning-track/first-60-days/day/59), including when a graceful exit beats a close.
+- The [**5-part proposal template and 6 closing techniques**](/learning-track/first-60-days/day/59), including when a graceful exit beats a close.
 - How [**claims handling**](/learning-track/first-60-days/day/60) works for both minor and major claims, and why it's the moment the career earns its reputation.
 - Where you stand after 60 days, and what a realistic [**Day 61-1,095 arc**](/learning-track/first-60-days/day/60) looks like from here.
 

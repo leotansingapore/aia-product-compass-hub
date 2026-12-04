@@ -173,11 +173,11 @@ Using the data you collected in the CFR, show their actual exposure.
 Pick one. Don't stack all four - stacking is scare-selling.
 
 ### 5. The transition (30 sec)
-Move to recommendation.
+Move to the second meeting.
 
-> "With that frame, let me show you the specific protection plan that closes these gaps within your budget."
+> "With that frame, let me prepare three protection options that close these gaps within your budget, and we'll go through them when we next meet."
 
-Then present.
+Then book that meeting with the three-options close (section 7b).
 
 ## 4. The "uncontrollable event" principle
 
@@ -289,12 +289,12 @@ Free policy review = goodwill + trust + organic referral conversation. Many of t
 Some meetings warrant both CSTs. Never deliver both in one meeting - it's too much. Sequence across meetings.
 
 ### Meeting 1: Risks Angle
-Establish the foundation. Close the protection plan.
+Establish the foundation. Book the follow-up where the protection plan closes (section 7b).
 
 ### Meeting 2: Wealth Angle
 Now that protection is done, pivot to accumulation. The client feels their plan is stable - they're ready to build.
 
-This is **the textbook CST-aware relationship arc** for a new client. By 3 meetings in, you've covered both angles, closed 2 products, and set up a long relationship.
+This is **the textbook CST-aware relationship arc** for a new client. Within the first few meetings, you've covered both angles, closed 2 products, and set up a long relationship.
 
 ---
 
@@ -349,7 +349,7 @@ Insurance, Savings, Investments, Wealth Management. Wealth Management isn't rele
 | Technique | Realistic? |
 |---|---|
 | **Avoid** the risk | Unrealistic - can't avoid CI, can't avoid old age |
-| **Retain** (self-insure) | Need $200K+ in cash already - eats your retirement, parents shouldn't have to pay |
+| **Retain** (self-insure) | Need $1M in cash already - eats your retirement, parents shouldn't have to pay |
 | **Transfer** (insurance) | (yes) The only viable answer for major risks |
 
 > *"Insurance is nothing but a **risk transfer tool**. Three basic ones everyone needs: Life Insurance, Hospitalisation, Personal Accident."*
@@ -358,7 +358,7 @@ Insurance, Savings, Investments, Wealth Management. Wealth Management isn't rele
 
 **1. Life Insurance - the centre of the base level**
 
-> *"It's the most important policy in your entire portfolio. The moment you set aside say $2-3K a year for life insurance, it covers you about **100x** that amount, against risk Number 1 and Number 3. Some coverage for Number 2 (disability) but may not be sufficient. Mostly: premature death and major illnesses."*
+> *"The moment you set aside say $2-3K a year for life insurance, it covers you about **100x** that amount, against risk Number 1 and Number 3. Some coverage for Number 2 (disability) but may not be sufficient. Mostly: premature death and major illnesses."*
 
 > *"If you hold the plan a long time and nothing happens - at 60+, will it be gone or worth a sum of money? In the future, if all is well, the policy will be worth quite a lot - returns enough to cover inflation. **It is the only policy I know that protects a person from contracting a CI / dying too young, AS WELL AS living too long. That is the dual purpose of a life insurance plan.**"*
 

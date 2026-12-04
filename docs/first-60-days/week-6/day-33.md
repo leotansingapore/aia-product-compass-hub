@@ -49,16 +49,17 @@ For an FC: CPF is the floor every plan stands on. Quote it before you quote any 
 | Age band | Employer | Employee | Total |
 |---|---:|---:|---:|
 | 55 and below | 17% | 20% | **37%** |
-| Above 55 - 60 | 13% | 13% | 26% |
-| Above 60 - 65 | 9% | 7.5% | 16.5% |
-| Above 65 | 7.5% | 5% | 12.5% |
+| Above 55 - 60 | 16% | 18% | 34% |
+| Above 60 - 65 | 12.5% | 12.5% | 25% |
+| Above 65 - 70 | 9% | 7.5% | 16.5% |
+| Above 70 | 7.5% | 5% | 12.5% |
 
 **Contribution caps (drill these):**
 
-- **Monthly Ordinary Wage ceiling: $6,800.** Anything above $6,800 a month is taken home in full, no CPF.
+- **Monthly Ordinary Wage ceiling: $8,000.** Anything above $8,000 a month is taken home in full, no CPF.
 - **Annual cap (salary + bonus): $102,000.** Once year-to-date wages hit $102,000, no more CPF that year.
 - **Maximum CPF per year per job: $37,740** ($102,000 x 37%).
-- Future: monthly ceiling rises to $8,000 post-2026; annual cap will eventually become $136,000, max contribution $50,320.
+- From 1 Jan 2027: above 55 - 60 rises to 35.5% (16.5% + 19%), above 60 - 65 to 26% (13% + 13%). The $8,000 monthly ceiling stays.
 
 ---
 
@@ -79,15 +80,15 @@ For an FC: CPF is the floor every plan stands on. Quote it before you quote any 
 | $3,500 | $805 | $9,660 |
 | $4,500 | $1,035 | $12,420 |
 | $6,000 | $1,380 | $16,560 |
-| $6,800 (ceiling) | $1,564 | $18,768 |
+| $8,000 (ceiling) | $1,840 | $22,080 |
 
-(Salaries above $6,800 a month don't add more CPF - the ceiling caps it.)
+(Salaries above $8,000 a month don't add more CPF - the ceiling caps it.)
 
 ### How long until you can buy a BTO / HDB / condo?
 
 Singapore property downpayment rules of thumb:
 
-- **HDB BTO with HDB loan:** 20% downpayment, can be 100% from CPF OA.
+- **HDB BTO with HDB loan:** 25% downpayment, can be 100% from CPF OA.
 - **HDB resale with bank loan:** 25% downpayment, 5% cash + up to 20% from CPF OA.
 - **Private condo with bank loan:** 25% downpayment, 5% cash + up to 20% from CPF OA.
 
@@ -96,21 +97,21 @@ Singapore property downpayment rules of thumb:
 - Monthly into OA: $4,500 x 23% = $1,035.
 - 5 years of contribution: $1,035 x 60 months = $62,100 (excludes interest).
 - With 2.5% OA interest compounding: closer to $66,000.
-- BTO downpayment needed (HDB loan, 20%): $110,000.
-- **Verdict:** OA alone gets him to about 60% of the downpayment by 30. The gap (around $44K) needs cash savings, parents' help, or a longer runway.
+- BTO downpayment needed (HDB loan, 25%): $137,500.
+- **Verdict:** OA alone gets him to about half of the downpayment by 30. The gap (around $71K) needs cash savings, parents' help, or a longer runway.
 
 **Worked example - 28-year-old couple, combined gross $9,000, eyeing a $700K resale flat at age 32:**
 
 - Combined monthly OA: $9,000 x 23% = $2,070.
 - 4 years of contribution: $2,070 x 48 = $99,360 (around $104K with interest).
-- Downpayment needed (HDB loan, 20%): $140,000.
-- **Verdict:** Around 75% of the downpayment from CPF OA alone. Gap is $36K - achievable with $750/month combined cash savings.
+- Downpayment needed (HDB loan, 25%): $175,000.
+- **Verdict:** Around 60% of the downpayment from CPF OA alone. Gap is around $71K - achievable with about $1,500/month combined cash savings.
 
 **Use this in conversation.** When a 25-year-old says "I have no idea when I can afford a BTO," you can run the math live in 60 seconds and turn it into a plan.
 
 ### For young adults: the CPF mistakes to flag
 
-1. **Don't assume your OA is your "deposit account."** Money in OA can pay for the flat but stops compounding at 2.5%. Cash savings beat OA only if you have a higher-yielding alternative.
+1. **Don't assume your OA is your "deposit account."** OA money you spend on the flat stops earning its 2.5%. Paying part in cash keeps the OA compounding, which comes out ahead when that cash would earn less than 2.5% anywhere else.
 2. **MediSave fills first, then overflows.** Once MA hits the Basic Healthcare Sum, the overflow goes to SA - more retirement savings without you doing anything.
 3. **CPFIS is rarely worth it for a young adult.** Most CPFIS investors underperform OA's 2.5% floor. Don't move money out of OA into funds unless the case is overwhelming.
 
@@ -122,13 +123,13 @@ Singapore property downpayment rules of thumb:
 
 ### Age 55 - the first decision point
 
-A **Retirement Account (RA)** is created automatically. SA and OA transfer in up to the Retirement Sum.
+A **Retirement Account (RA)** is created automatically. Savings from SA, then OA, transfer in up to the Full Retirement Sum, and the SA closes (any SA savings left over move to OA).
 
 | Tier | What it does |
 |---|---|
 | **Basic Retirement Sum (BRS)** | Lower payout. Member can pledge property to keep only BRS in RA. |
 | **Full Retirement Sum (FRS)** | Default payout. Roughly 2x BRS. |
-| **Enhanced Retirement Sum (ERS)** | Highest payout. Roughly 3x BRS. |
+| **Enhanced Retirement Sum (ERS)** | Highest payout. 4x BRS. |
 
 **At 55 you can withdraw:**
 - The excess above FRS in OA + SA, OR
@@ -148,7 +149,7 @@ CPF LIFE is a **lifelong annuity**. Three plans:
 
 ### Two things to know about CPF LIFE that surprise clients
 
-1. **CPF LIFE pays more than a commercial annuity** for the same premium, because the +1%/+2% extra interest keeps accruing on RA balances above $60K right up to age 65 - the actuary prices that in.
+1. **CPF LIFE pays more than a commercial annuity** for the same premium, because the +1%/+2% extra interest keeps accruing on the first $60K of RA balances right up to age 65 - the actuary prices that in.
 2. **BRS / FRS / ERS payouts are NOT proportional.** Doubling the sum doesn't double the payout, because the same fixed extra interest ($900/yr) is spread across different bases. Don't tell clients "BRS is better value" - the math is non-linear, all three are sound.
 
 ### CPF LIFE plan choice - advisory rule
@@ -210,7 +211,7 @@ You earn no commission for that advice. Which is exactly why it builds trust. Th
  - C) Her OA will cover very little, since most of her CPF goes to retirement
  - D) Her OA will cover all of it if she moves it into CPFIS funds first
 
- **Why:** About 23% of $5,000, roughly $1,150 a month, lands in OA, so four years gives around $55,000 before interest. Against a 20% downpayment of $100,000, that's about half, and the gap needs cash savings, family help or a longer runway. C has it backwards: at her age, most of the 37% goes to OA.
+ **Why:** About 23% of $5,000, roughly $1,150 a month, lands in OA, so four years gives around $55,000 before interest. Against a 25% downpayment of $125,000, that's a little under half, and the gap needs cash savings, family help or a longer runway. C has it backwards: at her age, most of the 37% goes to OA.
 
 3. **A client, 34, pays 1.8% on her bank home loan, has a solid cash buffer, and asks whether to pay the monthly instalment from her OA or her cash. What do you suggest?**
  - A) Cash, since her loan costs less than OA earns, so the OA keeps growing (correct)

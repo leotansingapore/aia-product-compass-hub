@@ -30,18 +30,18 @@ By the end of today you should be able to:
 
 Commit this table to memory.
 
-| Rate | Years to double | Doubles in 40 years |
+| Rate | Years to double | Doublings in 40 years |
 |---:|---:|---:|
-| 2% | 36 | 1x |
-| 3% | 24 | 1.7x |
-| 4% | 18 | 2.2x |
-| 5% | 14.4 | 2.8x |
-| 6% | 12 | 3.3x |
-| 7% | 10.3 | 3.9x |
-| 8% | 9 | 4.4x |
-| 9% | 8 | 5.0x |
-| 10% | 7.2 | 5.6x |
-| 12% | 6 | 6.7x |
+| 2% | 36 | 1.1 |
+| 3% | 24 | 1.7 |
+| 4% | 18 | 2.2 |
+| 5% | 14.4 | 2.8 |
+| 6% | 12 | 3.3 |
+| 7% | 10.3 | 3.9 |
+| 8% | 9 | 4.4 |
+| 9% | 8 | 5.0 |
+| 10% | 7.2 | 5.6 |
+| 12% | 6 | 6.7 |
 
 The last column shows how many **doublings** fit in 40 years, which roughly maps to lifetime compounding.
 
@@ -118,17 +118,17 @@ A $500K sum assured feels massive today. In 30 years, with inflation, it's buyin
 
 The Rule of 72 is the single most powerful tool for showing a client the cost of delaying an investment decision - without guilt-tripping them.
 
-![The cost of waiting - gently: Start now at 30, 6% over 35 yrs to 65; Full retirement pot, 100%; Wait until 35, 6% over 30 yrs to 65; ~75% of full pot, 25% permanently lost; Same monthly contribution, same rate, different start.](/first-60-days/images/day-32-m1.webp)
+![The cost of waiting - gently: Start now at 30, 6% over 35 yrs to 65; Full retirement pot, 100%; Wait until 35, 6% over 30 yrs to 65; ~70% of full pot, 30% permanently lost; Same monthly contribution, same rate, different start.](/first-60-days/images/day-32-m1.webp)
 
 **Client, 30, says: "I'll start investing in 5 years when I'm more settled."**
 
 Quick math:
 - At 6% compounding, money doubles in 12 years.
 - 5 years of waiting = ~0.42 doublings lost.
-- Their final retirement pot at 65 will be roughly **0.42 x a full doubling smaller.** That's about **25% less** in final capital, on the same contribution plan started 5 years earlier.
+- On a lump sum, that alone means about 25% less at 65 (2^0.42 ~ 1.34). On the same monthly contribution plan it's about **30% less** in final capital, because the 60 payments they skip are the ones that would have compounded longest.
 
 **Your framing (gentle, not pushy):**
-> "Honestly, waiting 5 years sounds reasonable when life feels full. And mathematically, it costs you roughly 25% of your retirement capital. That might be worth $200K at 65. You can decide if the 5-year break is worth $200K to you - not my decision. But I want you to know the number, so the decision is informed."
+> "Honestly, waiting 5 years sounds reasonable when life feels full. And mathematically, it costs you roughly 30% of your retirement capital. That might be worth $200K at 65. You can decide if the 5-year break is worth $200K to you - not my decision. But I want you to know the number, so the decision is informed."
 
 **Then - silent.** Let them sit with it. Don't press.
 
@@ -154,7 +154,7 @@ Post this table next to your monitor:
 | 3% | 24y |
 | 4% | 18y |
 | 5% | 14y |
-| 6% (CPF OA) | 12y |
+| 6% | 12y |
 | 7% | 10y |
 | 8% | 9y |
 | 9% | 8y |
@@ -165,7 +165,7 @@ See it daily for 10 days. It becomes permanent.
 
 The rule is an approximation. It breaks down at:
 
-- **Very high rates** (>20%). The real doubling time is slightly shorter than 72 predicts.
+- **Very high rates** (>20%). The real doubling time is slightly longer than 72 predicts.
 - **Very short periods** where compounding frequency matters.
 - **Negative rates** (doesn't apply - use half-life formulas instead).
 

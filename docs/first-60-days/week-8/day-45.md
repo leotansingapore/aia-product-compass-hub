@@ -114,7 +114,7 @@ The Marcus story above is a **crisis arc** (the gap caught up with him). The fra
 
 **1. Prospect:** "A client of mine - Ben, 41, runs a small F&B business with his brother. Married, no kids."
 
-**2. Problem:** "Always declined upgrading from a basic Class C / Ward B1 hospital plan. His line was 'Singapore healthcare is great, the basic plan covers me, why pay more?' We had this debate for two years."
+**2. Problem:** "Always declined upgrading from a basic Class C ward hospital plan. His line was 'Singapore healthcare is great, the basic plan covers me, why pay more?' We had this debate for two years."
 
 **3. Pain:** "Ben slipped a disc lifting equipment in the kitchen last June. The basic plan only covered a public ward and a public-sector specialist. Waiting time for the surgery he needed was 6 months. He couldn't run his shop on opioids and physio for 6 months. So he went private - $48k out of his own pocket. The basic plan paid less than $4k."
 
@@ -124,7 +124,7 @@ The Marcus story above is a **crisis arc** (the gap caught up with him). The fra
 
 **6. Purpose:** "The point isn't that basic coverage is bad - it's fine for someone whose body and time aren't directly their income. For a self-employed operator, the basic plan is actually the riskiest plan. Whether the basic plan is right for *you* depends entirely on what you'd lose if you had to wait six months."
 
-**Why it works:** the story doesn't shame the prospect for the same view they currently hold (Ben held it too) - it shows the cost of holding it. The closing line lands as an Right Questions: *"what would you lose if you had to wait six months?"* - the prospect answers themselves.
+**Why it works:** the story doesn't shame the prospect for the same view they currently hold (Ben held it too) - it shows the cost of holding it. The closing line lands as a right question: *"what would you lose if you had to wait six months?"* - the prospect answers themselves.
 
 ### The right-question link - every story ends with a question
 
@@ -211,7 +211,7 @@ Each compression forces clarity. By version 4, you have a story tight enough to 
 
 > "Last year I had a client, Marcus, 34, two kids, tech job. Always said his company plan covered him. In November, his wife got a cancer diagnosis. The company CI plan paid $30K - not enough for the specialist treatment they wanted. They drained the kids' education savings to cover the gap. A $600/month plan - same budget as their eating-out - would've made that completely unnecessary. Marcus told me: 'This is the conversation I should've had 5 years ago.'"
 
-**72 seconds. Everything important. Nothing extra.**
+**Under 60 seconds. Everything important. Nothing extra.**
 
 ## 8. The emotional discipline
 

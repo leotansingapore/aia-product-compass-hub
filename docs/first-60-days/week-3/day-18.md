@@ -49,14 +49,14 @@ Not a motivational slogan, a planning discipline. Aim for 5 calls and you'll fin
 
 A new FC who aims for $60K FYC in Year 1 plans cautiously - 5 meetings a week, friendly follow-ups. They usually land around $60K.
 
-A new FC who aims for $300K FYC in Year 1 plans aggressively - 3 outreach attempts per day, every relationship mined, public content running, mentor meetings weekly. They often land at $150K-200K. **Still 2.5-3x the first person.**
+A new FC who aims for $300K FYC in Year 1 plans aggressively - 3 outreach attempts per day, every relationship mined, public content running, mentor meetings weekly. They often land at $150K-180K. **Still 2.5-3x the first person.**
 
-The goal doesn't need to be hit 100% to be worth setting. 10X goals force 10X plans - which produce 3-5x outcomes.
+The goal doesn't need to be hit 100% to be worth setting. 10X goals force 10X plans - which often produce 2-3x outcomes.
 
 ### Principle 2 - Take massive action
 **Take actions 10x greater than you think are necessary. Over-prepare. Over-deliver.**
 
-The typical new-FC calendar has 3 hours of actual prospecting a week. 10X'ed, that's 15 hours. The typical new-FC posts on LinkedIn once a month. 10X'ed, that's 10 posts a month.
+The typical new-FC calendar has 3 hours of actual prospecting a week. 10X'ed, that's 30 hours. The typical new-FC posts on LinkedIn once a month. 10X'ed, that's 10 posts a month.
 
 You will feel ridiculous doing this in Week 1. That's the point. Everyone else is doing 1x activity and wondering why they're stuck.
 
@@ -126,7 +126,7 @@ The rule is about **inputs you control.** Don't use it as a weapon against thing
 Most new FCs set some version of: "I'll get 5 meetings this month and close 2."
 
 **10X'ed:**
-- Set the target at **20 meetings, 8 closes.**
+- Set the target at **50 meetings.** Closes are the client's decision, so they stay out of the target.
 - Plan to **outreach 150 people** (vs the timid 30).
 - Plan **10 pieces of public content** (vs the timid 1).
 - Plan **2 role-plays/week with mentor** (vs the timid 0.5).
@@ -138,7 +138,7 @@ Realistic landing: maybe you get **12 meetings and 4 closes.** That's:
 - **2x your original close target.**
 - A much bigger skill base to build on next month.
 
-10X targets then 3x results is a normal outcome. 1x targets then 1x results (if you're lucky).
+10X targets then 2-3x results is a normal outcome. 1x targets then 1x results (if you're lucky).
 
 ## 6. The shadow side
 

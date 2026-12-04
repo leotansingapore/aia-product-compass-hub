@@ -136,7 +136,7 @@ These surface **implied needs** - the gaps the client may not yet have named.
 
 ### Around health / CI / hospitalisation
 5. "How much do you think a major critical illness like cancer would cost, all-in?"
-6. "If you were unable to work for 3 years due to illness, what would your family's situation look like?"
+6. "How confident are you that your current hospital coverage is enough?"
 
 ### Around wealth preservation
 7. "What concerns you most about inflation over the next 20 years?"
@@ -297,7 +297,7 @@ This is a small move. It has an outsized impact on meeting quality.
 >
 > When you think about the 20 years ahead, what concerns you most?
 >
-> If you were unable to work for 3 years, what would your family's situation look like?
+> How confident are you that the coverage you have now would be enough for your family?
 >
 > How do you feel about the difference between your company coverage and the coverage that would stay with you if you changed jobs or retired?"
 

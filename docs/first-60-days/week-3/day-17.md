@@ -13,7 +13,7 @@ tags: [first-60-days, week-3, mindset]
 
 > **The one idea for today:** Day 9 gave you the mechanical model of wealth - assets, liabilities, cash flow. The mechanics work for everyone who applies them. The reason most people never apply them is internal. Today is about the inner game - the mindset that makes the mechanics actually compound.
 
-> **From a top producer who closed 12 cases in one month:** *"Even if you close 5 APAs in one weekend, still continue your activity. Even if 3 free-look in a row, take ONE day to feel bad - next day continue. Top performers don't let small things affect them."*
+> **From a top producer who closed 12 APAs in a month:** *"Even if you close 5 APAs in one weekend, I still continue my activity. Even if a policy free-looks, I take ONE day to feel bad about it. Next day, continue. The top performers don't let small things - a peak or a valley - affect their hobby of doing the work."*
 
 ## What you'll walk away with
 

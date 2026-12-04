@@ -132,7 +132,7 @@ Read it top to bottom: 100 approaches becomes 3 appointments, becomes 1-2 real m
 
 These ratios improve as your skills develop. A strong Year-2 FC might close 1 in 30 approaches. A Year-1 FC closing 1 in 100 is normal.
 
-**The uncomfortable truth:** to hit $50K FYC in Year 1 (modest target), the math might require **3,000+ opening approaches** across the year. That's 60/week, 10/day.
+**The uncomfortable truth:** to hit $30K FYC in Year 1 (modest target), the math might require **3,000+ opening approaches** across the year. That's 60/week, 10/day.
 
 Most new FCs make 5-10 approaches per week. Then wonder why they're not closing.
 
@@ -194,7 +194,7 @@ Common starting points:
 
 Doesn't matter which one. What matters: **it happens even on terrible days**. The days you don't feel like it are precisely when it matters most - because that's when everyone else stops, and you stop catching up to them.
 
-> **The 30-day rule of pipeline gravity.**
+> **The 30-day rule of pipeline gravity:** the prospecting you do in any 30-day period pays off over the next 90 days.
 >
 > - **Miss a day** of prospecting and the absence will tend to bite you sometime in the next 90 days.
 > - **Miss a week** and you'll feel it in next quarter's commission cheque.
@@ -279,7 +279,7 @@ The numbers - and they are stable across many FCs in your seat:
 
 > 1. Make 100 calls in 1 sitting. Aim to make 10-20 connects per session.
 > 2. Average appointment from a session: 1-3.
-> 3. Average closing on appointments: 2-4 hours per appointment.
+> 3. Average closes from those appointments: about 1 per session.
 > 4. Pace: 1 successful appointment lasts about 30-45 minutes.
 
 **Tonality basics that move the meter:**

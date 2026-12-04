@@ -31,7 +31,7 @@ tags: [first-60-days, week-4, cheatsheet, prospecting, time-management, closing]
 
 Year-1 baseline ratios (improve with skill):
 - **100 dials -> 10-20 connects -> 1-3 appointments -> <1 close per 100 approaches**
-- $50K FYC in Year 1 ~ 3,000+ opening approaches across the year ~ **10/day, 60/week**
+- $30K FYC in Year 1 ~ 3,000+ opening approaches across the year ~ **10/day, 60/week**
 
 **The counterintuitive move:** count rejections. You control the number of no's; you do not control the number of yeses. **Target: 50 no's per week** as a Year-1 baseline. Each one is a rep that sharpens opener, objection-handling, and tone.
 
@@ -127,7 +127,7 @@ Positive emotion is a *driver* of productivity, not a reward. For a new FC runni
 ## Numbers worth memorising
 
 - **30-90 days** from first prospecting touch to commission paid
-- **60/week, 10/day** - opening approaches required for $50K FYC at Y1 ratios
+- **60/week, 10/day** - opening approaches required for $30K FYC at Y1 ratios
 - **50 no's/week** - the rejection quota for a Year-1 FC
 - **60-90 min** - your peak focus hour, calendar-blocked, phone on DND
 - **20 min** - the context-switch tax per task-type change

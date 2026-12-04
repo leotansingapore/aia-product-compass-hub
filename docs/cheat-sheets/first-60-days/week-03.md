@@ -62,11 +62,11 @@ Real wealth is a portfolio of income sources. If one stream is cut off, lifestyl
 
 ## The early-start math (memorise the 25-year-old example)
 
-**Client:** 25 today, wants $4,000/month (today's dollars) at age 65, for 20 years of retirement.
+**Client:** 25 today, wants $3,250/month (today's dollars) at age 65, for 20 years of retirement.
 
-- Adjust for 2% inflation: $4,000 -> **~$8,830/month at 65**
-- Lump-sum needed: $8,830 x 12 x 20 = **~$2.12M**
-- At bank rate (~0% real): $4,420/month savings required. Impossible.
+- Adjust for 2% inflation: $3,250 -> **~$7,180/month at 65**
+- Lump-sum needed: $7,180 x 12 x 20 = **~$1.72M**
+- At bank rate (~0% real): $3,590/month savings required. Impossible.
 - At 6% p.a. compounding: **~$500/month** for 40 years -> ~$1M
 - Personal outlay: $240K. Compounding does the other $760K.
 
@@ -117,7 +117,7 @@ Add Career Benefit (~100% boost Y2-6) + APF (~1.5%/month from Y7) + PA renewals,
 
 **Does NOT work for outputs you don't control:** client buying decisions, skill acquisition speed, relationship depth, compliance.
 
-**The worked example (next 30 days):** typical FC plans 5 meetings, 2 closes. 10X version: 20 meetings target, 8 closes target, 150 outreaches, 10 content pieces, 2 mentor role-plays/week. Realistic landing: ~12 meetings, 4 closes. **2-3x your original conservative goal.** That's the rule's actual payoff - 10X target produces 3x results, not 10x.
+**The worked example (next 30 days):** typical FC plans 5 meetings, 2 closes. 10X version: 50 meetings target (closes are the client's decision, so they stay out of the target), 150 outreaches, 10 content pieces, 2 mentor role-plays/week. Realistic landing: ~12 meetings, 4 closes. **2-3x your original conservative goal.** That's the rule's actual payoff - 10X targets produce 2-3x results, not 10x.
 
 **The shadow side:** 10X sprints (60-90 days) inside a sustainable year. FCs who try to run 10X for 12 months straight burn out in Year 2. Your first 60 days is one of those sprints.
 

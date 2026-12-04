@@ -31,7 +31,7 @@ tags: [first-60-days, week-6, cheatsheet, tvm, cpf, inflation, investments]
 - 35yo with $50K CPF SA at 4% to age 65 -> 30 years / 18 yrs-per-double = 1.67 doublings -> ~$160K
 - 8yo's $100K Australian degree at 8% education inflation in 13 years -> 1.44 doublings -> $272K
 - $500K life cover at 3% inflation 30 yrs out -> 1.25 doublings -> buys what $210K buys today
-- 5-year delay at 6% return -> 0.42 doublings lost -> ~25% less final capital
+- 5-year delay at 6% return -> 0.42 doublings lost -> ~25% less on a lump sum, ~30% less on monthly contributions
 
 ## CPF - the numbers worth memorising
 
@@ -40,7 +40,7 @@ tags: [first-60-days, week-6, cheatsheet, tvm, cpf, inflation, investments]
 | **37%** | Total CPF rate, under-55 (17% employer + 20% employee) |
 | **62 / 16 / 22** | Of that 37%, share to OA / SA / MA (under-35 band) |
 | **~23%** | Monthly OA contribution as share of gross salary, under 35 |
-| **$6,800** | Monthly Ordinary Wage ceiling (rises to $8,000 post-2026) |
+| **$8,000** | Monthly Ordinary Wage ceiling (since 1 Jan 2026) |
 | **$102,000** | Annual CPF cap (salary + bonus combined) |
 | **$37,740** | Max CPF per year per job at the current cap |
 | **2.5% / 4% / 4%** | OA / SA / MA floor rates |
@@ -52,7 +52,7 @@ tags: [first-60-days, week-6, cheatsheet, tvm, cpf, inflation, investments]
 - **Standard** (default) - moderate payout, moderate bequest
 - **Escalating** - starts lower, +2%/yr for life - the only inflation-hedged option
 
-**Three Retirement Sums at 55:** BRS (~$106K) -> FRS (~$213K, ~2x BRS) -> ERS (~$426K, ~3x BRS). Payouts at 65: ~$930 / ~$1,730 / ~$3,300/month respectively. Payouts are non-linear - doubling the RA does not double the payout.
+**Three Retirement Sums at 55:** BRS (~$106K) -> FRS (~$213K, ~2x BRS) -> ERS (~$426K, ~4x BRS). Payouts at 65: ~$930 / ~$1,730 / ~$3,300/month respectively. Payouts are non-linear - doubling the RA does not double the payout.
 
 ## Real vs nominal return
 
@@ -122,7 +122,7 @@ Safety + Return + Liquidity - pick any two, never three.
 
 ## The cost-of-waiting line (gentle, never guilt)
 
-> "Honestly, waiting 5 years sounds reasonable when life feels full. Mathematically, at 6% it costs about 25% of your retirement capital - maybe $200K at 65. You can decide if the 5-year break is worth $200K to you. I want you to know the number so the decision is informed."
+> "Honestly, waiting 5 years sounds reasonable when life feels full. Mathematically, at 6% it costs roughly 30% of your retirement capital - maybe $200K at 65. You can decide if the 5-year break is worth $200K to you. I want you to know the number so the decision is informed."
 
 Then silent. Don't press.
 

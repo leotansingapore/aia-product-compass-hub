@@ -175,7 +175,7 @@ Some gaps you fix by *adding* a product. Others are signals that the entire port
 
 ### Pattern 2 - Endowment-only (no real cash-value engine)
 
-**What you'll see:** 1-2 endowment plans purchased years ago. They mature at fixed dates with fixed payouts. Cash value relative to total premiums paid is low - typically 1.5-2.5x at maturity.
+**What you'll see:** 1-2 endowment plans purchased years ago. They mature at fixed dates with fixed payouts. Cash value relative to total premiums paid is low at maturity.
 
 **The gap:** the client thinks they have wealth accumulation. They don't, really - returns barely beat inflation, and there's no protection bundled in.
 
@@ -187,7 +187,7 @@ Some gaps you fix by *adding* a product. Others are signals that the entire port
 
 **The hidden problem:** **the CI rider is *accelerated***. When CI is claimed, the death/TPD coverage is reduced or eliminated by the same amount. Claim $300K CI on a $500K whole-life, then death cover drops to $200K. If the policy terminates, the cash value also drops to zero.
 
-**The restructure:** the cleaner architecture is **decoupled** - SFT for pure death/TPD (cheap, high sum), UCC for pure CI (multi-claim, doesn't cannibalise life cover), and a pure ILP (PLP or PWV) for accumulation. Three jobs, three products. Each does its job without compromising the others. Whether to keep or surrender the existing whole-life depends on cash-value math (see [Day 55 next-60-days](/learning-track/next-60-days/day/55) - the cash-value trap).
+**The restructure:** the cleaner architecture is **decoupled** - SFT for pure death/TPD (cheap, high sum), UCC for pure CI (multi-claim, doesn't cannibalise life cover), and a pure investment plan (APA or PWV) for accumulation. Three jobs, three products. Each does its job without compromising the others. Whether to keep or surrender the existing whole-life depends on cash-value math (see [Day 55 next-60-days](/learning-track/next-60-days/day/55) - the cash-value trap).
 
 ### Pattern 4 - PLP-equivalent (ILP-with-coverage hybrid)
 
@@ -195,7 +195,7 @@ Some gaps you fix by *adding* a product. Others are signals that the entire port
 
 **The hidden problem:** at older ages the mortality charge inside the ILP escalates dramatically and starts eating into the investment value. The hybrid that looked efficient at 30 quietly destroys returns at 55-65.
 
-**The restructure:** decouple into **APA (Pro Achiever - pure investment) + SFT (pure protection)**. Better expected returns on the investment side (APA's bonuses + perpetual fee structure beat the ILP wrapper post-IIP), better protection economics on the SFT side. The "all in one wrapper" isn't actually cheaper once the long-horizon math runs.
+**The restructure:** decouple into **APA (Pro Achiever - pure investment) + SFT (pure protection)**. Better expected returns on the investment side (APA's bonuses + perpetual fee structure beat the hybrid's ILP wrapper post-IIP), better protection economics on the SFT side. The "all in one wrapper" isn't actually cheaper once the long-horizon math runs.
 
 ### Pattern 5 - Old whole-life with high cash value + low coverage
 

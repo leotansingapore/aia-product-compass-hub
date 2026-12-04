@@ -153,7 +153,7 @@ Most retirement and education planning runs **backward.** Clients know the targe
 
 **Answer:** PMT ~ **-$3,264/year** (negative - she pays it out).
 
-**Reframe for the client:** "To have $250,000 at 60, you need to set aside about $272/month, starting today. Every year you delay, that monthly amount goes up by roughly 10%."
+**Reframe for the client:** "To have $250,000 at 60, you need to set aside about $272/month, starting today. Every year you delay, that monthly amount goes up by roughly 5%."
 
 ### Solve for **PV** (lump sum required today) - the same Nancy
 
@@ -187,13 +187,13 @@ Most clients have a choice: pay a large lump sum once, or pay smaller regular pr
 |---|---:|---:|---:|---:|---:|
 | Lump sum | 9% | 35 | $12,247 (PV) | $12,247 | $250,000 |
 | Annual premium | 4% | 35 | $3,264/yr (PMT, BGN) | $114,240 | $250,000 |
-| Annual premium | 6% | 35 | $2,017/yr (PMT, BGN) | $70,595 | $250,000 |
-| Annual premium | 9% | 35 | $958/yr (PMT, BGN) | $33,530 | $250,000 |
+| Annual premium | 6% | 35 | $2,116/yr (PMT, BGN) | $74,060 | $250,000 |
+| Annual premium | 9% | 35 | $1,063/yr (PMT, BGN) | $37,205 | $250,000 |
 
 **Three observations:**
 
 1. **Higher rate = less required capital.** The rate assumption matters enormously.
-2. **Lump sum beats regular at the same rate.** A $12,247 lump sum at 9% produces the same result as $33,530 in annual premiums at 9%. The difference is compounding time on the full amount.
+2. **Lump sum beats regular at the same rate.** A $12,247 lump sum at 9% produces the same result as $37,205 in annual premiums at 9%. The difference is compounding time on the full amount.
 3. **Regular premium is more accessible.** Most 25-year-olds don't have $12,247 sitting unused.
 
 **Your job:** help the client pick the option that **fits their reality** - not the one that looks mathematically optimal on paper.
@@ -215,22 +215,22 @@ Most clients have a choice: pay a large lump sum once, or pay smaller regular pr
 1. **Goal planning:** "$500K for my kid's education in 18 years", then discount back to know the required contribution today.
 2. **Comparing options:** "Take $500K lump sum at retirement, or $30K/year for 20 years?", then discount both to today's dollars and compare.
 3. **Business valuation:** the reason most businesses are valued using DCF (discounted cash flow).
-4. **Insurance payouts:** a $500K death benefit in 30 years has a PV of only ~$175K today at 4%. Important when comparing term vs permanent insurance.
+4. **Insurance payouts:** a $500K death benefit in 30 years has a PV of only ~$154K today at 4%. Important when comparing term vs permanent insurance.
 
 ## 9. The multiple-goal client
 
 Real clients don't have one goal. They have three or four:
 
-![The multiple-goal client: Client's monthly capacity, $3,000 / month; Retirement $1M, $1,518 / mo; Education $200K, $1,150 / mo; House downpayment $150K, $2,322 / mo; Medical fund $80K, $550 / mo; Total needed: $5,540 / mo, Gap = $2,540 / mo.](/first-60-days/images/day-28-m3.webp)
+![The multiple-goal client: Client's monthly capacity, $3,000 / month; Retirement $1M, $1,436 / mo; Education $200K, $1,012 / mo; House downpayment $150K, $2,315 / mo; Medical fund $80K, $541 / mo; Total needed: $5,304 / mo, Gap = $2,304 / mo.](/first-60-days/images/day-28-m3.webp)
 
 | Goal | FV | Years away | Discount rate | Monthly PMT |
 |---|---:|---:|---:|---|
-| Retirement | $1M | 25 | 6% | $1,518/mo |
-| Kids' tertiary education | $200K | 12 | 5% | $1,150/mo |
-| House downpayment | $150K | 5 | 3% | $2,322/mo |
-| Parents' medical fund | $80K | 10 | 4% | $550/mo |
+| Retirement | $1M | 25 | 6% | $1,436/mo |
+| Kids' tertiary education | $200K | 12 | 5% | $1,012/mo |
+| House downpayment | $150K | 5 | 3% | $2,315/mo |
+| Parents' medical fund | $80K | 10 | 4% | $541/mo |
 
-**Total required:** ~$5,540/month across all goals. Client's disposable savings capacity: $3,000/month.
+**Total required:** ~$5,304/month across all goals. Client's disposable savings capacity: $3,000/month.
 
 **The math surfaces the trade-off.** The client can't hit all four without either:
 
@@ -284,10 +284,10 @@ With 60 seconds on the calculator:
 - FV = $1,000,000
 - n = 25
 - i = 6%
-- **Solve for PMT (BGN):** ~ **-$1,518/month**
+- **Solve for PMT (BGN):** ~ **-$1,436/month**
 
 **Your answer:**
-> "At a 6% projected return, you'd need to set aside about $1,520 a month, starting now, for 25 years. If you can manage that, yes - you get there. If not, we either adjust the target, extend the timeline, or look at higher-return vehicles (with more risk). Which would you like to explore?"
+> "At a 6% projected return, you'd need to set aside about $1,440 a month, starting now, for 25 years. If you can manage that, yes - you get there. If not, we either adjust the target, extend the timeline, or look at higher-return vehicles (with more risk). Which would you like to explore?"
 
 This is **instant credibility.** You're not guessing. You're showing him the math.
 
@@ -314,10 +314,10 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 - **Mode:** BGN
 - **Solve:** FV
 
-**FV ~ $188,453**
+**FV ~ $189,673**
 
 **Client-friendly:**
-> "If you put aside $2,000 a year from age 30 to 65, at a projected 5% return, you'll have about $188K at retirement."
+> "If you put aside $2,000 a year from age 30 to 65, at a projected 5% return, you'll have about $190K at retirement."
 
 </details>
 
@@ -334,7 +334,7 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 - **Mode:** BGN
 - **Solve:** PMT
 
-**PMT ~ -$640/month**
+**PMT ~ -$642/month**
 
 **Client-friendly:**
 > "About $640/month for 18 years, at a projected 6% return, gets you to $250K for her university."
@@ -354,10 +354,10 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 - **Mode:** BGN
 - **Solve:** i
 
-**i ~ 2.95%**
+**i ~ 3.84%**
 
 **Client-friendly:**
-> "The projected return on this plan is roughly 3% a year - a bit above long-term bank rates but with additional benefits (insurance coverage, forced discipline)."
+> "The projected return on this plan is roughly 3.8% a year - a bit above long-term bank rates but with additional benefits (insurance coverage, forced discipline)."
 
 </details>
 
@@ -373,7 +373,7 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 - **PMT** = 0
 - **Solve:** PV
 
-**PV ~ -$155,906**
+**PV ~ -$155,902**
 
 **Client-friendly:**
 > "If you can invest roughly $156K today at 6%, you'll hit $500K by 55. If you don't have $156K, we look at a monthly contribution plan instead."
@@ -395,12 +395,12 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 
 **Option B:**
 - PMT = -$3,000, i = 5, n = 20, PV = 0, BGN mode
-- FV ~ **$104,157**
+- FV ~ **$104,158**
 
 **Option A wins by about $28K**, despite Option B's total outlay ($60K) being larger than Option A ($50K) - because A's full amount compounds from day 1.
 
 **Client-friendly:**
-> "The lump sum does more work - the full $50K is compounding from day 1, while the monthly version is still being built up. If you have the $50K, A beats B by roughly $28,000."
+> "The lump sum does more work - the full $50K is compounding from day 1, while the yearly version is still being built up. If you have the $50K, A beats B by roughly $28,000."
 
 </details>
 
@@ -416,7 +416,7 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 - **PMT** = 0
 - **Solve:** FV
 
-**FV ~ $9,054/month**
+**FV ~ $9,057/month**
 
 **Client-friendly:**
 > "The lifestyle that costs you $5,000/month today will cost about $9,000/month in 30 years - just from inflation. Your retirement plan has to target the $9K number, not the $5K one."
@@ -449,7 +449,7 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 - **PMT** = 0
 - **Solve:** FV
 
-**FV ~ $201,411**
+**FV ~ $201,454**
 
 **Client-friendly:**
 > "That same $80K degree will cost about $200K when your child hits 18. If we plan for $80K, you'll come up $120K short - which means loans or delaying the degree."
@@ -458,7 +458,7 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 
 ### Problem 9 - Closing the Gap (two-step)
 
-![Problem 9 - Closing the Gap (two-step): Step 1: Project existing CPF, PV=$100K . n=25 . i=4%; CPF at 65, ~$267K; Target at 65, $800K; Gap = $800K - $267K, = $533K; Step 2: Solve for PMT, FV=$533K . n=25 . i=5% . BGN; Additional savings needed, ~$1,050 / month outside CPF.](/first-60-days/images/day-28-m4.webp)
+![Problem 9 - Closing the Gap (two-step): Step 1: Project existing CPF, PV=$100K . n=25 . i=4%; CPF at 65, ~$267K; Target at 65, $800K; Gap = $800K - $267K, = $533K; Step 2: Solve for PMT, FV=$533K . n=300 . i=5/12 . BGN; Additional savings needed, ~$892 / month outside CPF.](/first-60-days/images/day-28-m4.webp)
 
 **Client has $100K in CPF at 40. Target at 65: $800K total. Assume 4% growth on CPF alone. What additional monthly savings (at 5%) are needed to close the gap?**
 
@@ -468,14 +468,14 @@ This is **instant credibility.** You're not guessing. You're showing him the mat
 - PV = -$100,000, n = 25, i = 4, PMT = 0
 - FV ~ **$266,584**
 
-**Step 2 - Gap = $800K - $266K = $533,416**
+**Step 2 - Gap = $800,000 - $266,584 = $533,416**
 
 **Step 3 - Required additional savings:**
-- FV = $533,416, n = 25, i = 5, PV = 0, BGN
-- PMT ~ **-$1,050/month**
+- FV = $533,416, n = 25 x 12 = 300, i = 5/12, PV = 0, BGN
+- PMT ~ **-$892/month**
 
 **Client-friendly:**
-> "Your CPF alone projects to about $267K at 65. To hit your $800K target, you'd need to add about $1,050/month for 25 years at 5% - outside CPF."
+> "Your CPF alone projects to about $267K at 65. To hit your $800K target, you'd need to add about $890/month for 25 years at 5% - outside CPF."
 
 </details>
 
