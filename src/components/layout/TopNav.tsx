@@ -101,9 +101,10 @@ export const TopNav = memo(function TopNav({
   // Custom active-state for items whose default NavLink prefix-match isn't
   // enough — Sales Playbooks needs to stay active on every sub-route.
   const isItemActive = (item: NavItem, defaultActive: boolean) => {
-    if (item.url === "/library/playbooks") {
-      return SALES_PLAYBOOK_ROUTES.some((r) => location.pathname.startsWith(r));
-    }
+    const inSales = SALES_PLAYBOOK_ROUTES.some((r) => location.pathname.startsWith(r));
+    if (item.url === "/library/playbooks") return inSales;
+    // /library/playbooks belongs to Sales Playbooks; Library lights up there only when that entry is hidden.
+    if (item.url === "/library" && inSales && visibleItems.some((i) => i.url === "/library/playbooks")) return false;
     return defaultActive;
   };
 

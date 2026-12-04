@@ -158,8 +158,11 @@ export function MobileBottomNav() {
             // Sales tab is active on the hub or any Sales Playbooks sub-route.
             const isSales = item.name === "Sales";
             const effectiveHref = item.href;
+            const inSales = SALES_PLAYBOOK_ROUTES.some((r) => location.pathname.startsWith(r));
             const isActive = (() => {
-              if (isSales) return SALES_PLAYBOOK_ROUTES.some((r) => location.pathname.startsWith(r));
+              if (isSales) return inSales;
+              // /library/playbooks belongs to the Sales tab; Library lights up there only when Sales is hidden.
+              if (inSales && visiblePrimary.some((i) => i.name === "Sales")) return false;
               if (item.href === "/") return location.pathname === "/";
               return location.pathname.startsWith(item.href);
             })();
