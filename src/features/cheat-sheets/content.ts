@@ -223,7 +223,10 @@ export const SECTION_META: Record<CheatSheetSection, { title: string; tagline: s
 
 export const SECTION_ORDER: readonly CheatSheetSection[] = SECTIONS;
 
-/** A course's sheets open with the course itself: the same tier gate as its track routes in App.tsx. */
+/**
+ * A course's sheets open with the course itself: the same tier gate as its track routes in App.tsx.
+ * Product Mastery and Core Training are left out on purpose: every tier, Explorer included, reads them as a preview (Leo, 4 Dec 2026).
+ */
 export const SECTION_FEATURE: Partial<Record<CheatSheetSection, FeatureKey>> = {
   "first-60-days": FEATURES.PRE_RNF_TRACK,
   "next-60-days": FEATURES.POST_RNF_TRACK,
