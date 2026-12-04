@@ -18,6 +18,7 @@ import {
 import { Link, useNavigate, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 import { useQuery } from "@tanstack/react-query";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
@@ -300,7 +301,7 @@ function AssignmentDetail({
 
         <div className="p-6 sm:p-8">
           <article className="prose prose-neutral dark:prose-invert max-w-none prose-headings:font-serif prose-headings:font-bold prose-p:leading-relaxed prose-a:text-primary prose-a:no-underline hover:prose-a:underline">
-            <ReactMarkdown remarkPlugins={[remarkGfm]} components={assignmentMarkdownComponents}>
+            <ReactMarkdown remarkPlugins={[remarkGfm, remarkDropLeadingH1]} components={assignmentMarkdownComponents}>
               {assignment.markdown}
             </ReactMarkdown>
           </article>

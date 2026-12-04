@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 import rehypeRaw from "rehype-raw";
 import rehypeSanitize from "rehype-sanitize";
 import { markdownSanitizeSchema } from "@/lib/markdown-sanitize";
@@ -95,7 +96,7 @@ export default function First60DaysReference() {
       <Card className="border-border/60 shadow-card">
         <CardContent className="prose prose-sm max-w-none px-4 py-5 dark:prose-invert sm:prose-base sm:px-8 sm:py-8">
           <ReactMarkdown
-            remarkPlugins={[remarkGfm]}
+            remarkPlugins={[remarkGfm, remarkDropLeadingH1]}
             rehypePlugins={[rehypeRaw, [rehypeSanitize, markdownSanitizeSchema]]}
             components={dayMarkdownComponents}
           >

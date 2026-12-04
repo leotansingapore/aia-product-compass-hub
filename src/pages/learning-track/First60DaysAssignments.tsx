@@ -26,6 +26,7 @@ import {
 import { Link, useNavigate, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 import { useQuery } from "@tanstack/react-query";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
@@ -96,7 +97,7 @@ const PEER_GALLERY: Record<string, "image" | "text"> = {
 
 // Module-level so react-markdown's parse cache stays valid across renders —
 // inline `[remarkGfm]` arrays bust the cache every time.
-const REMARK_PLUGINS = [remarkGfm];
+const REMARK_PLUGINS = [remarkGfm, remarkDropLeadingH1];
 
 const NUMBER_WORDS = [
   "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",

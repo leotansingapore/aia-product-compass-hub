@@ -2,6 +2,7 @@ import { Suspense, useEffect, useState } from "react";
 import { Link, useParams, useNavigate, useSearchParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 import rehypeSlug from "rehype-slug";
 import {
   ArrowLeft,
@@ -333,7 +334,7 @@ export default function First14DaysDay() {
       ) : (
         <Card className="border-border/60 shadow-card">
           <CardContent className="lesson-measure prose prose-sm max-w-none px-5 py-6 dark:prose-invert sm:prose-base sm:px-8 sm:py-8">
-            <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeSlug]} components={lessonMarkdownComponents}>
+            <ReactMarkdown remarkPlugins={[remarkGfm, remarkDropLeadingH1]} rehypePlugins={[rehypeSlug]} components={lessonMarkdownComponents}>
               {lessonMarkdown}
             </ReactMarkdown>
           </CardContent>

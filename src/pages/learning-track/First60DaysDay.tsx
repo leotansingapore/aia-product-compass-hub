@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useParams, useNavigate, useSearchParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 // rehype-slug auto-generates id="..." on every heading so #anchor deep links
 // (global search "Inside lessons" hits, shared section links) can land here.
 import rehypeSlug from "rehype-slug";
@@ -515,7 +516,7 @@ export default function First60DaysDay() {
           <Card className="border-border/60 shadow-card">
             <CardContent className="lesson-measure prose prose-sm max-w-none px-3 py-4 dark:prose-invert sm:prose-base sm:px-8 sm:py-8">
               {dayRehypeReady ? (
-                <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={dayRehypePlugins} components={dayMarkdownComponents}>
+                <ReactMarkdown remarkPlugins={[remarkGfm, remarkDropLeadingH1]} rehypePlugins={dayRehypePlugins} components={dayMarkdownComponents}>
                   {day.markdown}
                 </ReactMarkdown>
               ) : (

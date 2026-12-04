@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useParams, useNavigate } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 // rehype-slug auto-generates id="..." on every heading so in-page #anchor
 // links (e.g. from the Case Vault "Read full case" button) resolve correctly.
 // It is small enough not to need code-splitting.
@@ -95,7 +96,7 @@ const BASE_PATH = "/learning-track/product-mastery";
 // `[remarkGfm]` on each render would invalidate the cache and re-parse the
 // entire day markdown (some days are 60-80KB with tables + mermaid) — 200-400ms
 // of wasted work per tab switch on the day page.
-const REMARK_PLUGINS = [remarkGfm];
+const REMARK_PLUGINS = [remarkGfm, remarkDropLeadingH1];
 
 export default function ProductMasteryDay() {
   const { dayNumber: raw } = useParams<{ dayNumber: string }>();
