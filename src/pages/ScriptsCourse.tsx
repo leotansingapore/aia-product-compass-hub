@@ -197,7 +197,7 @@ export default function ScriptsCourse() {
                     <div className="min-w-0">
                       <h2 className="text-lg md:text-xl font-semibold leading-snug">{activeLesson?.stage}</h2>
                       <p className="text-xs text-muted-foreground mt-1">
-                        Lesson {activeIndex + 1} of {lessons.length} · ~{readingMinutes(content)} min read
+                        ~{readingMinutes(content)} min read
                       </p>
                     </div>
                     {isAdmin && (
