@@ -76,7 +76,7 @@ export default function First60DaysReference() {
         <span className="text-muted-foreground/40">/</span>
         <span>Reference</span>
         <span className="text-muted-foreground/40">/</span>
-        <span className="text-foreground">{doc.slug}</span>
+        <span className="min-w-0 truncate text-foreground" title={doc.title}>{doc.title}</span>
       </nav>
 
       <div className="rounded-2xl border border-border/60 bg-gradient-card p-4 sm:p-7 shadow-card">
