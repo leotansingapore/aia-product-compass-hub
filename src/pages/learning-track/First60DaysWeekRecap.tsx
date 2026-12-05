@@ -6,7 +6,7 @@ import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
 import rehypeRaw from "rehype-raw";
 import rehypeSanitize from "rehype-sanitize";
 import { markdownSanitizeSchema } from "@/lib/markdown-sanitize";
-import { ArrowLeft, ArrowRight, Film, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, Film } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { dayMarkdownComponents } from "@/components/first-60-days/dayMarkdownComponents";
@@ -149,11 +149,8 @@ export default function First60DaysWeekRecap() {
                 "radial-gradient(ellipse at top right, hsl(var(--primary) / 0.14), transparent 55%), radial-gradient(ellipse at bottom left, hsl(var(--accent) / 0.12), transparent 55%)",
             }}
           />
+          {/* No "Week N wrap-up" chip here: the page header right above already carries it. */}
           <div className="relative px-5 py-5 sm:px-8 sm:py-8">
-            <div className="mb-3 inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.22em] text-primary">
-              <Sparkles className="h-3 w-3" />
-              Week {weekNumber} wrap-up
-            </div>
             <article className="prose prose-sm max-w-none dark:prose-invert prose-headings:font-serif prose-a:text-primary prose-img:rounded-lg">
               <ReactMarkdown
                 remarkPlugins={[remarkGfm, remarkDropLeadingH1]}
