@@ -1,5 +1,5 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.50.3";
-import { handle, type F60Row } from "./handler.ts";
+import { handle, type CmfasRow, type F60Row } from "./handler.ts";
 
 Deno.serve((req) => {
   const db = createClient(Deno.env.get('SUPABASE_URL') ?? '', Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '', {
@@ -38,12 +38,12 @@ Deno.serve((req) => {
       },
       cmfasAttempts: async (userId) => {
         // shortcut: the newest 1000 sittings only (the API's row cap); page it if anyone ever gets near that.
-        const { data, error } = await db.from('cmfas_attempts').select('module, total, mode, taken_at')
+        const { data, error } = await db.from('cmfas_attempts').select('module, total, mode, taken_at, attempt_id, score, correct, passed')
           .eq('user_id', userId).order('taken_at', { ascending: false }).limit(1000);
-        return { rows: (data ?? []) as { module: string; total: number; mode: string | null; taken_at: string }[], error: error?.message ?? null };
+        return { rows: (data ?? []) as CmfasRow[], error: error?.message ?? null };
       },
       first60: async (userId) => {
-        const { data, error } = await db.from('first_60_days_progress').select('day_number, quiz_passed_at, quiz_attempts, reflection_submitted_at')
+        const { data, error } = await db.from('first_60_days_progress').select('day_number, quiz_passed_at, quiz_attempts, reflection_submitted_at, updated_at')
           .eq('user_id', userId).range(0, 99);
         return { rows: (data ?? []) as F60Row[], error: error?.message ?? null };
       },
@@ -56,6 +56,12 @@ Deno.serve((req) => {
         const { data, error } = await db.from('assignment_submissions').select('item_id, submitted_at')
           .eq('user_id', userId).eq('product_id', 'first-60-days-assignments').range(0, 499);
         return { rows: (data ?? []) as { item_id: string; submitted_at: string }[], error: error?.message ?? null };
+      },
+      cohort: async () => {
+        // shortcut: 5000 passes (611 from 16 learners on 2026-12-05); page it when the cohort nears that.
+        const { data, error } = await db.from('first_60_days_progress').select('user_id, day_number, quiz_passed_at')
+          .not('quiz_passed_at', 'is', null).range(0, 4999);
+        return { rows: (data ?? []) as { user_id: string; day_number: number; quiz_passed_at: string }[], error: error?.message ?? null };
       },
     }),
   });

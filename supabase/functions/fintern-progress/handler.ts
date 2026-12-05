@@ -15,6 +15,9 @@
 // Leo, 2026-12-04: also their First 60 Days days, the assignments they handed in and
 // quizzes they keep failing, so The MoneyBees can mark each week in their group, ask
 // about an assignment, nudge one they skipped and offer help on a stubborn quiz.
+//
+// Leo, 2026-12-05: also their last First 60 quiz try (a quiet spell), their CMFAS sittings of
+// the last 14 days (a failed one gets a retest nudge) and their First 60 pace against everyone's.
 
 import { sameSecret } from '../create-fintern-account/handler.ts'
 
@@ -31,16 +34,19 @@ export interface Reader {
   /** explorer to papers_taker, touching no other tier. */
   openFirst60(userId: string): Promise<{ error: string | null }>
   /** Their CMFAS Prep sittings (cmfas_attempts): paper, questions in it, mode, when. */
-  cmfasAttempts(userId: string): Promise<{ rows: { module: string; total: number; mode: string | null; taken_at: string }[]; error: string | null }>
+  cmfasAttempts(userId: string): Promise<{ rows: CmfasRow[]; error: string | null }>
   /** Their First 60 Days rows. */
   first60(userId: string): Promise<{ rows: F60Row[]; error: string | null }>
   /** First 14 Days quizzes tried and not yet passed. */
   openQuizzes14(userId: string): Promise<{ rows: { day_number: number; quiz_attempts: number }[]; error: string | null }>
   /** Their First 60 Days assignment hand-ins (assignment_submissions, product first-60-days-assignments). */
   submissions(userId: string): Promise<{ rows: { item_id: string; submitted_at: string }[]; error: string | null }>
+  /** Every learner's First 60 Days quiz passes, for the pace everyone keeps. */
+  cohort(): Promise<{ rows: { user_id: string; day_number: number; quiz_passed_at: string }[]; error: string | null }>
 }
 
-export type F60Row = { day_number: number; quiz_passed_at: string | null; quiz_attempts: number | null; reflection_submitted_at: string | null }
+export type F60Row = { day_number: number; quiz_passed_at: string | null; quiz_attempts: number | null; reflection_submitted_at: string | null; updated_at?: string | null }
+export type CmfasRow = { module: string; total: number; mode: string | null; taken_at: string; attempt_id?: string; score?: number | null; correct?: number | null; passed?: boolean | null }
 
 /** First 60 Days done the Academy's way (useFirst60DaysProgress isDayComplete): the quiz passed; Day 60 has only its reflection. */
 export function first60State(rows: F60Row[]) {
@@ -50,7 +56,40 @@ export function first60State(rows: F60Row[]) {
     days_done: new Set(done.map((r) => r.day_number)).size,
     last_done_at: done.map((r) => doneAt(r) as string).sort().at(-1) ?? null,
     finished: done.some((r) => r.day_number === 60),
+    // A quiz try bumps the row's updated_at (handle_updated_at trigger).
+    last_tried_at: rows.filter((r) => (r.quiz_attempts ?? 0) > 0 && r.updated_at).map((r) => r.updated_at as string).sort().at(-1) ?? null,
   }
+}
+
+const DAY = 86_400_000
+
+/** Days in since their first First 60 pass, and the median days done by everyone else who got that far, at that point in their own run. */
+export function first60Pace(me: string, rows: { user_id: string; day_number: number; quiz_passed_at: string }[], now: number) {
+  const by = new Map<string, number[]>()
+  for (const r of rows) {
+    const t = Date.parse(r.quiz_passed_at)
+    if (!Number.isNaN(t)) by.set(r.user_id, [...(by.get(r.user_id) ?? []), t])
+  }
+  const mine = by.get(me)
+  if (!mine) return null
+  const daysIn = Math.floor((now - Math.min(...mine)) / DAY)
+  const counts: number[] = []
+  for (const [user, ts] of by) {
+    const start = Math.min(...ts)
+    if (user === me || now - start < daysIn * DAY) continue
+    counts.push(ts.filter((t) => t <= start + daysIn * DAY).length)
+  }
+  counts.sort((a, b) => a - b)
+  const mid = counts.length >> 1
+  const median = counts.length === 0 ? null : counts.length % 2 ? counts[mid] : (counts[mid - 1] + counts[mid]) / 2
+  return { days_in: daysIn, median_days: median, learners: counts.length }
+}
+
+/** Their CMFAS sittings in the last 14 days, newest first. */
+export function cmfasSittings(rows: CmfasRow[], now: number) {
+  return rows.filter((r) => Date.parse(r.taken_at) >= now - 14 * DAY)
+    .sort((a, b) => (a.taken_at < b.taken_at ? 1 : -1))
+    .map((r) => ({ attempt_id: r.attempt_id ?? null, module: r.module, mode: r.mode, score: r.score ?? null, correct: r.correct ?? null, total: r.total, passed: r.passed ?? null, taken_at: r.taken_at }))
 }
 
 /** The earliest hand-in per assignment. */
@@ -61,7 +100,7 @@ export function handedIn(rows: { item_id: string; submitted_at: string }[]) {
 }
 
 /** Questions answered and the last sitting per paper. A retest of their mistakes repeats questions, so it is not counted. */
-export function cmfasPractice(rows: { module: string; total: number; mode: string | null; taken_at: string }[]) {
+export function cmfasPractice(rows: CmfasRow[]) {
   // null prototype: a module named __proto__ stays a plain key on any runtime (Deno already strips __proto__)
   const out: Record<string, { answered: number; last_at: string }> = Object.create(null)
   for (const r of rows) {
@@ -79,7 +118,7 @@ const FIRST_60_TIERS = ['papers_taker', 'post_rnf', 'level_1', 'level_2']
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } })
 
-export async function handle(req: Request, deps: { secret: string; reader: () => Reader }): Promise<Response> {
+export async function handle(req: Request, deps: { secret: string; reader: () => Reader; now?: () => number }): Promise<Response> {
   if (req.method !== 'POST') return json({ error: 'Method not allowed' }, 405)
   if (!deps.secret || !sameSecret(req.headers.get('x-fintern-secret') ?? '', deps.secret)) {
     return json({ error: 'Unauthorized' }, 401)
@@ -101,10 +140,12 @@ export async function handle(req: Request, deps: { secret: string; reader: () =>
     const opened = await reader.openFirst60(prof.id)
     if (opened.error) return json({ error: opened.error }, 500)
   }
-  const [seen, tier, cmfas, f60, open14, subs] = await Promise.all([
+  const [seen, tier, cmfas, f60, open14, subs, cohort] = await Promise.all([
     reader.firstSeen(prof.id), reader.tier(prof.id), reader.cmfasAttempts(prof.id),
-    reader.first60(prof.id), reader.openQuizzes14(prof.id), reader.submissions(prof.id),
+    reader.first60(prof.id), reader.openQuizzes14(prof.id), reader.submissions(prof.id), reader.cohort(),
   ])
+  const now = deps.now?.() ?? Date.now()
+  const pace = cohort.error ? null : first60Pace(prof.id, cohort.rows, now)
   if (seen.error || tier.error) return json({ error: seen.error ?? tier.error }, 500)
   const retries = [
     ...(open14.error ? [] : open14.rows.map((r) => ({ track: 14, day: r.day_number, attempts: Number(r.quiz_attempts) || 0 }))),
@@ -115,10 +156,11 @@ export async function handle(req: Request, deps: { secret: string; reader: () =>
     found: true, days_done: days.length, last_done_at: last, finished,
     first_login_at: seen.at, first_60_open: FIRST_60_TIERS.includes(tier.tier ?? ''),
     // A failed CMFAS read leaves it out rather than failing the Academy check-ins.
-    ...(cmfas.error ? {} : { cmfas: cmfasPractice(cmfas.rows) }),
+    ...(cmfas.error ? {} : { cmfas: cmfasPractice(cmfas.rows), cmfas_sittings: cmfasSittings(cmfas.rows, now) }),
     // Likewise each of these: a failed read leaves its field out.
     ...(f60.error ? {} : { first_60: first60State(f60.rows) }),
     ...(subs.error ? {} : { assignments: handedIn(subs.rows) }),
     quiz_retries: retries,
+    ...(pace ? { first_60_pace: pace } : {}),
   })
 }
