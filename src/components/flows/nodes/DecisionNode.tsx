@@ -10,7 +10,9 @@ function DecisionNodeInner({ data, selected, isConnectable }: NodeProps) {
   const { bg, text, handleBorder } = getNodeColors('decisionNode', data.color);
   const opacity = data.opacity ?? 1;
   const shadow = data.shadow !== false;
-  const fontSize = data.fontSize || 14;
+  const label = data.label || 'Decision';
+  // shortcut: long questions drop to 12px so they wrap inside the 110px diamond; past ~30 chars they still need a bigger diamond
+  const fontSize = data.fontSize || (label.length > 16 ? 12 : 14);
   const [editing, setEditing] = useState(false);
 
   const handleClass = '!w-3 !h-3 !bg-white !border-2';
@@ -43,8 +45,10 @@ function DecisionNodeInner({ data, selected, isConnectable }: NodeProps) {
         />
       </svg>
 
-      <div className="absolute inset-0 flex flex-col items-center justify-center gap-0.5 px-4">
-        <GitBranch className="w-3.5 h-3.5 shrink-0 pointer-events-none" style={{ color: text }} />
+      <div className="absolute inset-0 flex items-center justify-center px-2">
+        {/* label sits on the diamond's widest line; the icon floats above it instead of pushing it down */}
+        <div className="relative w-full">
+        <GitBranch className="absolute bottom-full left-1/2 -translate-x-1/2 mb-0.5 w-3.5 h-3.5 pointer-events-none" style={{ color: text }} />
         {editing ? (
           <InlineNodeEditor
             value={data.label || ''}
@@ -53,14 +57,15 @@ function DecisionNodeInner({ data, selected, isConnectable }: NodeProps) {
           />
         ) : (
           <span
-            className={cn('font-semibold text-center leading-tight max-w-[70px] truncate cursor-text hover:opacity-80')}
+            className={cn('font-semibold text-center leading-tight w-full break-words line-clamp-3 cursor-text hover:opacity-80')}
             style={{ color: text, fontSize: `${fontSize}px` }}
             onClick={(e) => { e.stopPropagation(); setEditing(true); }}
             title="Click to edit label"
           >
-            {data.label || 'Decision'}
+            {label}
           </span>
         )}
+        </div>
       </div>
 
       {selected && (
