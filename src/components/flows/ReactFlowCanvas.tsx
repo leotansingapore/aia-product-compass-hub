@@ -688,6 +688,8 @@ function ReactFlowCanvasInner({
         multiSelectionKeyCode="Shift"
         selectionOnDrag={false}
         nodesDraggable={!readOnly}
+        // At the default 0 a plain click ends as a "move", adding an undo step and an auto-save.
+        nodeDragThreshold={2}
         nodesConnectable={!readOnly}
         elementsSelectable={!readOnly}
         className="bg-muted/10"
