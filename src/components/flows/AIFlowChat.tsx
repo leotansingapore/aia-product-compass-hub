@@ -103,7 +103,7 @@ export function AIFlowChat({ nodes, edges, flowTitle, onFlowUpdated }: AIFlowCha
   };
 
   return (
-    <div className="absolute bottom-4 right-4 z-50 flex flex-col items-end gap-2">
+    <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2">
       {/* Expanded chat panel */}
       {isOpen && (
         <div className="w-80 bg-background border rounded-xl shadow-xl flex flex-col overflow-hidden"

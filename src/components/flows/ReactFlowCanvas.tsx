@@ -674,7 +674,8 @@ function ReactFlowCanvasInner({
         className="bg-muted/10"
       >
         <Background variant={BackgroundVariant.Dots} gap={20} size={1} color="hsl(var(--muted-foreground)/0.2)" />
-        <Controls showInteractive={false} className="!bottom-3 !left-auto !right-3" />
+        {/* phones: top right, clear of the floating AI button */}
+        <Controls showInteractive={false} className="!top-3 !bottom-auto !left-auto !right-3 md:!top-auto md:!bottom-3" />
         <MiniMap
           className="!bottom-3 !right-14 !w-36 !h-24 hidden sm:block"
           nodeColor={(n) => {
