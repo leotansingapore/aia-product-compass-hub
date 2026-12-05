@@ -120,7 +120,7 @@ export function ThisWeekCard({
               <p className="text-xs text-muted-foreground">Everyone who has started was active in the last 7 days.</p>
             ) : (
               <div>
-                <h3 className="mb-1 text-xs font-medium text-muted-foreground">Started, then no activity for 7+ days. Tap one to open them.</h3>
+                <h3 className="mb-1 text-xs font-medium text-muted-foreground">Started, then no activity for 7+ days.</h3>
                 <ul className="divide-y">
                   {quiet.map((l) => {
                     const body = (
