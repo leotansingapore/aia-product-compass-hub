@@ -507,7 +507,8 @@ export default function ScriptFlows() {
             <FileText className="h-4 w-4 text-primary shrink-0" />
             <span className="font-semibold text-sm truncate">{previewingNode.label}</span>
           </div>
-          <div className="flex items-center gap-1 shrink-0">
+          {/* below lg the sheet's own close X (a 44px touch target) sits absolutely at the top right; keep clear of it */}
+          <div className="flex items-center gap-1 shrink-0 mr-12 lg:mr-0">
             <Button variant="ghost" size="sm" className="h-7 text-xs gap-1" onClick={() => { setEditingNode(previewingNode); setMobilePreviewOpen(false); }}>
               Edit node
             </Button>

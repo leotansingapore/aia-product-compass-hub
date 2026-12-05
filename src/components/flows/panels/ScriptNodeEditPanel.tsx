@@ -115,7 +115,7 @@ export function ScriptNodeEditPanel({
   return (
     <div
       className={cn(
-        'absolute right-2 top-2 w-72 bg-background border rounded-lg shadow-lg z-20 max-h-[calc(100vh-200px)] overflow-y-auto',
+        'absolute right-2 top-2 w-72 bg-background border rounded-lg shadow-lg z-20 max-h-[calc(100%-6rem)] md:max-h-[calc(100vh-200px)] overflow-y-auto',
         'animate-in fade-in-0 slide-in-from-right-2 duration-200'
       )}
     >

@@ -768,11 +768,13 @@ function ReactFlowCanvasInner({
       {flowId && !readOnly && !annotationMode && (
         <button
           onClick={() => setAnnotationMode(true)}
-          className="absolute bottom-4 left-4 z-20 flex items-center gap-1.5 bg-background/95 backdrop-blur border border-border rounded-xl px-3 py-1.5 text-xs font-medium text-muted-foreground hover:text-foreground hover:border-primary/50 shadow transition-all"
+          // phones: icon only, right of the admin "View as" button parked bottom left
+          aria-label="Annotate"
+          className="absolute bottom-4 left-12 sm:left-4 z-20 flex items-center gap-1.5 bg-background/95 backdrop-blur border border-border rounded-xl px-3 py-1.5 text-xs font-medium text-muted-foreground hover:text-foreground hover:border-primary/50 shadow transition-all"
           title="Open annotation tools"
         >
           <PenLine className="h-3.5 w-3.5" />
-          Annotate
+          <span className="hidden sm:inline">Annotate</span>
         </button>
       )}
     </div>

@@ -44,7 +44,12 @@ const CATEGORIES: { label: string; items: PaletteItem[] }[] = [
 ];
 
 export function ShapePalette({ onAddNode }: ShapePaletteProps) {
-  const [collapsed, setCollapsed] = useState<Record<string, boolean>>({});
+  // Phones start folded: open, the palette covers half the canvas.
+  const [collapsed, setCollapsed] = useState<Record<string, boolean>>(() =>
+    window.matchMedia('(max-width: 767px)').matches
+      ? Object.fromEntries(CATEGORIES.map((c) => [c.label, true]))
+      : {}
+  );
 
   const handleDragStart = (e: React.DragEvent, type: NodeType) => {
     e.dataTransfer.setData('application/reactflow-nodetype', type);
