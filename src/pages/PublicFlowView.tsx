@@ -17,12 +17,15 @@ import { scriptFlowEdgeTypes } from '@/components/flows/edges';
 import { NODE_TYPE_DEFAULTS } from '@/utils/flowColorUtils';
 import { Badge } from '@/components/ui/badge';
 import { GitBranch, ArrowLeft } from 'lucide-react';
+import { cn } from '@/lib/utils';
+import { useSimplifiedAuth } from '@/hooks/useSimplifiedAuth';
 import type { FlowNode, FlowEdge } from '@/hooks/useScriptFlows';
 
 const PROPTIONS = { hideAttribution: true };
 
 function PublicFlowViewInner() {
   const { flowId } = useParams<{ flowId: string }>();
+  const { user } = useSimplifiedAuth();
   const [title, setTitle] = useState('');
   const [description, setDescription] = useState<string | null>(null);
   const [nodeCount, setNodeCount] = useState(0);
@@ -116,7 +119,17 @@ function PublicFlowViewInner() {
   }
 
   return (
-    <div className="flex flex-col h-screen">
+    // Fit under the app chrome, not h-screen: the header pushed the zoom buttons and minimap off screen.
+    // Phones: bottom nav always, header only when signed in (the layout hides it on /flows for visitors).
+    // Desktop: 3.5rem covers the 56px learner top nav and the 48px admin and visitor headers.
+    <div
+      className={cn(
+        'flex flex-col md:h-[calc(100dvh_-_3.5rem)]',
+        user
+          ? 'h-[calc(100dvh_-_3.5rem_-_1px_-_var(--mobile-bottom-nav-height)_-_env(safe-area-inset-bottom))]'
+          : 'h-[calc(100dvh_-_var(--mobile-bottom-nav-height)_-_env(safe-area-inset-bottom))]',
+      )}
+    >
       {/* Name the flow in the page title — same reasoning as the shared
           playbook view: this page exists to be opened from a pasted link, and
           it was inheriting the generic app title, so every shared flow looked
@@ -167,10 +180,10 @@ function PublicFlowViewInner() {
           className="bg-muted/10"
         >
           <Background variant={BackgroundVariant.Dots} gap={20} size={1} color="hsl(var(--muted-foreground)/0.2)" />
-          {/* phones: top right, clear of the floating AI button */}
-          <Controls showInteractive={false} className="!top-3 !bottom-auto !left-auto !right-3 md:!top-auto md:!bottom-3" />
+          {/* this canvas runs to the screen bottom, so the floating AI button owns the bottom right */}
+          <Controls showInteractive={false} className="!top-3 !bottom-auto !left-auto !right-3" />
           <MiniMap
-            className="!bottom-3 !right-14 !w-36 !h-24 hidden sm:block"
+            className="!bottom-3 !left-3 !right-auto !w-36 !h-24 hidden sm:block"
             nodeColor={(n) => {
               const rfType = n.type || '';
               return n.data?.color || NODE_TYPE_DEFAULTS[rfType] || '#94a3b8';
