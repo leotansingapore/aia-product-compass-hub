@@ -6,6 +6,7 @@ import {
   getBezierPath,
   getStraightPath,
   useReactFlow,
+  useStore,
   type EdgeProps,
 } from 'reactflow';
 import { CONDITION_COLORS } from '@/utils/flowColorUtils';
@@ -33,6 +34,8 @@ export default function ScriptFlowEdge({
   markerEnd,
 }: EdgeProps) {
   const { setEdges } = useReactFlow();
+  // The public share view turns selection off; there the chip is a plain label, never an edit button
+  const editable = useStore((s) => s.elementsSelectable);
   const [isEditing, setIsEditing] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
   const [editValue, setEditValue] = useState(data?.label ?? '');
@@ -118,17 +121,6 @@ export default function ScriptFlowEdge({
 
   return (
     <>
-      {/* Wider invisible hit area */}
-      <path
-        d={edgePath}
-        fill="none"
-        stroke="transparent"
-        strokeWidth={20}
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-        style={{ cursor: 'pointer' }}
-      />
-
       <BaseEdge
         id={id}
         path={edgePath}
@@ -140,6 +132,17 @@ export default function ScriptFlowEdge({
           animation: animated ? 'flow-dash 0.5s linear infinite' : undefined,
         }}
         markerEnd={markerEnd}
+      />
+
+      {/* Wider invisible hit area, drawn after the edge so it gets the hover, not React Flow's own hit path */}
+      <path
+        d={edgePath}
+        fill="none"
+        stroke="transparent"
+        strokeWidth={20}
+        onMouseEnter={() => setIsHovered(true)}
+        onMouseLeave={() => setIsHovered(false)}
+        style={{ cursor: editable ? 'pointer' : 'default' }}
       />
 
       {/* Animated dash keyframes (injected once) */}
@@ -172,11 +175,25 @@ export default function ScriptFlowEdge({
               className="px-1.5 py-0.5 text-[11px] rounded border border-primary bg-background text-foreground outline-none min-w-[48px] max-w-[120px] text-center shadow-sm"
               style={{ width: `${Math.max(48, editValue.length * 7 + 16)}px` }}
             />
-          ) : (
+          ) : !editable ? (
+            label ? (
+              <span
+                className="px-2 py-0.5 text-[10px] font-medium rounded border shadow-sm select-none whitespace-nowrap"
+                style={{
+                  backgroundColor: 'hsl(var(--background))',
+                  borderColor: condition ? edgeColor : 'hsl(var(--border))',
+                  color: condition ? edgeColor : 'hsl(var(--foreground))',
+                }}
+              >
+                {label}
+              </span>
+            ) : null
+          ) : label || isHovered || selected ? (
             <div className="relative flex items-center gap-0.5">
               <button
                 onClick={handleLabelClick}
-                className="px-2 py-0.5 text-[10px] font-medium rounded border shadow-sm cursor-text select-none whitespace-nowrap"
+                // flow-export-skip: the empty add-label chip is left out of PNG/PDF exports
+                className={`px-2 py-0.5 text-[10px] font-medium rounded border shadow-sm cursor-text select-none whitespace-nowrap${label ? '' : ' flow-export-skip'}`}
                 style={{
                   backgroundColor: 'hsl(var(--background))',
                   borderColor: condition ? edgeColor : 'hsl(var(--border))',
@@ -208,7 +225,7 @@ export default function ScriptFlowEdge({
                 </button>
               )}
             </div>
-          )}
+          ) : null}
         </div>
       </EdgeLabelRenderer>
     </>

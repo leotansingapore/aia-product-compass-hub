@@ -36,7 +36,8 @@ export function useFlowExport() {
           return (
             !classList.contains('react-flow__minimap') &&
             !classList.contains('react-flow__controls') &&
-            !classList.contains('react-flow__panel')
+            !classList.contains('react-flow__panel') &&
+            !classList.contains('flow-export-skip')
           );
         },
       });
@@ -57,7 +58,8 @@ export function useFlowExport() {
           return (
             !classList.contains('react-flow__minimap') &&
             !classList.contains('react-flow__controls') &&
-            !classList.contains('react-flow__panel')
+            !classList.contains('react-flow__panel') &&
+            !classList.contains('flow-export-skip')
           );
         },
       });
@@ -128,7 +130,8 @@ export function useFlowExport() {
           return (
             !classList.contains('react-flow__minimap') &&
             !classList.contains('react-flow__controls') &&
-            !classList.contains('react-flow__panel')
+            !classList.contains('react-flow__panel') &&
+            !classList.contains('flow-export-skip')
           );
         },
       });
