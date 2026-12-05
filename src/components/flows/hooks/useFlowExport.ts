@@ -1,7 +1,7 @@
 import { useCallback } from 'react';
 import { toPng } from 'html-to-image';
 import jsPDF from 'jspdf';
-import type { Node, Edge } from 'reactflow';
+import { getNodesBounds, type Node, type Edge } from 'reactflow';
 
 function downloadBlob(blob: Blob, filename: string) {
   const url = URL.createObjectURL(blob);
@@ -23,10 +23,30 @@ function downloadDataUrl(dataUrl: string, filename: string) {
   document.body.removeChild(link);
 }
 
+// Frame the whole flow, not just the part on screen at the current zoom, pan and panel width.
+function wholeFlow(nodes: Node[]) {
+  const pad = 40;
+  const b = getNodesBounds(nodes);
+  // Keep the picture under browser canvas size limits on very large flows.
+  const scale = Math.min(1, 4096 / Math.max(b.width + pad * 2, b.height + pad * 2));
+  const width = Math.ceil((b.width + pad * 2) * scale);
+  const height = Math.ceil((b.height + pad * 2) * scale);
+  return {
+    width,
+    height,
+    style: {
+      width: `${width}px`,
+      height: `${height}px`,
+      transform: `translate(${(pad - b.x) * scale}px, ${(pad - b.y) * scale}px) scale(${scale})`,
+    },
+  };
+}
+
 export function useFlowExport() {
   const exportAsPng = useCallback(
-    async (element: HTMLElement, filename: string): Promise<void> => {
+    async (element: HTMLElement, filename: string, nodes: Node[]): Promise<void> => {
       const dataUrl = await toPng(element, {
+        ...wholeFlow(nodes),
         backgroundColor: '#ffffff',
         pixelRatio: 2,
         filter: (node) => {
@@ -48,8 +68,9 @@ export function useFlowExport() {
   );
 
   const exportAsPdf = useCallback(
-    async (element: HTMLElement, filename: string): Promise<void> => {
+    async (element: HTMLElement, filename: string, nodes: Node[]): Promise<void> => {
       const dataUrl = await toPng(element, {
+        ...wholeFlow(nodes),
         backgroundColor: '#ffffff',
         pixelRatio: 2,
         filter: (node) => {

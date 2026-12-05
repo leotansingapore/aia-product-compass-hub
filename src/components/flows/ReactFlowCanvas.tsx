@@ -533,6 +533,25 @@ function ReactFlowCanvasInner({
   // Expose controls to parent
   useEffect(() => {
     if (!controlsRef) return;
+    // Selection outlines and resize handles must not end up in the exported picture.
+    const withoutSelection = async (run: () => Promise<void>) => {
+      const selN = new Set(rfGetNodes().filter((n) => n.selected).map((n) => n.id));
+      const selE = new Set(rfGetEdges().filter((e) => e.selected).map((e) => e.id));
+      const had = selN.size > 0 || selE.size > 0;
+      if (had) {
+        setNodes((nds) => nds.map((n) => (n.selected ? { ...n, selected: false } : n)));
+        setEdges((eds) => eds.map((e) => (e.selected ? { ...e, selected: false } : e)));
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+      }
+      try {
+        await run();
+      } finally {
+        if (had) {
+          setNodes((nds) => nds.map((n) => (selN.has(n.id) ? { ...n, selected: true } : n)));
+          setEdges((eds) => eds.map((e) => (selE.has(e.id) ? { ...e, selected: true } : e)));
+        }
+      }
+    };
     controlsRef.current = {
       undo: () => {
         const state = history.undo();
@@ -555,11 +574,11 @@ function ReactFlowCanvasInner({
       autoLayout: handleAutoLayout,
       exportPng: async (filename) => {
         const el = reactFlowWrapper.current?.querySelector('.react-flow__viewport') as HTMLElement;
-        if (el) await flowExport.exportAsPng(el, filename);
+        if (el) await withoutSelection(() => flowExport.exportAsPng(el, filename, rfGetNodes()));
       },
       exportPdf: async (filename) => {
         const el = reactFlowWrapper.current?.querySelector('.react-flow__viewport') as HTMLElement;
-        if (el) await flowExport.exportAsPdf(el, filename);
+        if (el) await withoutSelection(() => flowExport.exportAsPdf(el, filename, rfGetNodes()));
       },
       exportJson: async (title) => {
         await flowExport.exportAsJson(rfGetNodes(), rfGetEdges(), title);
