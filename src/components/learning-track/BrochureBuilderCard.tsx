@@ -272,7 +272,8 @@ export function BrochureBuilderCard({ brandBrief, formData, framework }: Props) 
       });
       // A4 portrait 210 x 297 mm
       const pdf = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
-      pdf.addImage(dataUrl, "PNG", 0, 0, 210, 297);
+      // FAST = lossless Flate; without it jspdf stores raw pixels (~10 MB a page)
+      pdf.addImage(dataUrl, "PNG", 0, 0, 210, 297, undefined, "FAST");
       const blob = pdf.output("blob");
       // Upload to storage + mark rendered, then trigger local download
       const path = await brochure.uploadBrochurePdf(brochure.row.id, blob);

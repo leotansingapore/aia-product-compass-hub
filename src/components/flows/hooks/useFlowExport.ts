@@ -81,7 +81,8 @@ export function useFlowExport() {
         format: [imgWidth, imgHeight],
       });
 
-      pdf.addImage(dataUrl, 'PNG', 0, 0, imgWidth, imgHeight);
+      // FAST = lossless Flate; without it jspdf stores raw pixels (~10 MB a page)
+      pdf.addImage(dataUrl, 'PNG', 0, 0, imgWidth, imgHeight, undefined, 'FAST');
       pdf.save(filename.endsWith('.pdf') ? filename : `${filename}.pdf`);
     },
     []
