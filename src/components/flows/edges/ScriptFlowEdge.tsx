@@ -161,6 +161,8 @@ export default function ScriptFlowEdge({
             position: 'absolute',
             transform: `translate(-50%, -50%) translate(${labelX}px, ${labelY}px)`,
             pointerEvents: 'all',
+            // above unselected nodes (z 0), which otherwise cover a label whose midpoint lands on them
+            zIndex: 1,
           }}
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
