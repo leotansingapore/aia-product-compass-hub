@@ -133,7 +133,8 @@ export default function Next60DaysAssignments() {
         submission={latestBySlug[active.frontmatter.status_key]}
         onSubmitted={() => refetchSubmissions()}
         userId={user?.id}
-        totalCount={assignments.length}
+        // order 0 is the Lead-Gen Setup checklist, done before Assignment 1, so it is not counted.
+        totalCount={assignments.filter((x) => x.frontmatter.order > 0).length}
       />
     );
   }
@@ -196,7 +197,7 @@ export default function Next60DaysAssignments() {
                     </Badge>
                   ) : (
                     <Badge variant="secondary" className="text-[10px] font-semibold uppercase tracking-wide">
-                      Assignment {a.frontmatter.order}
+                      {a.frontmatter.order === 0 ? "Before you start" : `Assignment ${a.frontmatter.order}`}
                     </Badge>
                   )}
                 </div>
@@ -273,7 +274,9 @@ function AssignmentDetail({
             </div>
             <div className="flex-1 min-w-0 space-y-2">
               <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
-                Assignment {assignment.frontmatter.order} of {totalCount}
+                {assignment.frontmatter.order === 0
+                  ? "Before you start"
+                  : `Assignment ${assignment.frontmatter.order} of ${totalCount}`}
               </p>
               <h1 className="text-2xl sm:text-3xl font-serif font-bold leading-tight text-foreground">
                 {assignment.frontmatter.title}
