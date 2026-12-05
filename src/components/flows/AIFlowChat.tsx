@@ -7,6 +7,7 @@ import { Sparkles, Send, Loader2, ChevronDown, ChevronUp, X, Undo2 } from 'lucid
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
 import type { FlowNode, FlowEdge } from '@/hooks/useScriptFlows';
+import { useHideAssistantWhile } from '@/components/assistant/assistantVisibility';
 
 interface Message {
   role: 'user' | 'assistant';
@@ -34,12 +35,15 @@ export function AIFlowChat({ nodes, edges, flowTitle, onFlowUpdated }: AIFlowCha
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [undoStack, setUndoStack] = useState<Array<{ nodes: FlowNode[]; edges: FlowEdge[] }>>([]);
+  // one AI button at a time: the global assistant would sit on this panel's corner
+  useHideAssistantWhile(isOpen);
   const bottomRef = useRef<HTMLDivElement>(null);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     if (isOpen && bottomRef.current) {
-      bottomRef.current.scrollIntoView({ behavior: 'smooth' });
+      // nearest: the default aligns to the top and scrolls the whole page with it
+      bottomRef.current.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   }, [messages, isOpen]);
 
@@ -103,10 +107,11 @@ export function AIFlowChat({ nodes, edges, flowTitle, onFlowUpdated }: AIFlowCha
   };
 
   return (
-    <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2">
+    // pointer-events-none: the 320px-wide wrapper must not swallow taps on Annotate beside the AI pill
+    <div className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2">
       {/* Expanded chat panel */}
       {isOpen && (
-        <div className="w-80 bg-background border rounded-xl shadow-xl flex flex-col overflow-hidden"
+        <div className="pointer-events-auto w-80 bg-background border rounded-xl shadow-xl flex flex-col overflow-hidden"
           style={{ maxHeight: '420px' }}>
           {/* Header */}
           <div className="flex items-center justify-between px-3 py-2 border-b bg-muted/30">
@@ -197,7 +202,7 @@ export function AIFlowChat({ nodes, edges, flowTitle, onFlowUpdated }: AIFlowCha
       {/* Toggle button */}
       <Button
         onClick={() => setIsOpen(o => !o)}
-        className="rounded-full shadow-lg gap-2 h-10 px-4"
+        className="pointer-events-auto rounded-full shadow-lg gap-2 h-10 px-4"
         variant={isOpen ? 'outline' : 'default'}
       >
         <Sparkles className="h-4 w-4" />
