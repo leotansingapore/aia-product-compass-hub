@@ -343,9 +343,6 @@ export default function RecommendedOrder({ steps }: { steps: Step[] }) {
 
   return (
     <div className="space-y-3">
-      <p className="text-xs text-muted-foreground sm:text-sm">
-        Week training, assignments and CMFAS papers woven together, with Product Mastery last.
-      </p>
       {steps.length === 0 ? (
         <div className="rounded-xl border border-dashed bg-muted/20 p-8 text-center text-sm text-muted-foreground">
           Building your recommended path…

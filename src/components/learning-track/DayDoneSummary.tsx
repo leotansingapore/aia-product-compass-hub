@@ -13,7 +13,6 @@ type Props = {
 
 /** Shown right after Mark complete (F126): what the day earned and what comes next. */
 export function DayDoneSummary({ dayNumber, points, nextDay, onOpenNext }: Props) {
-  const nextLine = nextDay ? `Day ${nextDay} is ready.` : "That was the last day.";
   const cardRef = useRef<HTMLDivElement>(null);
   const startRef = useRef<HTMLButtonElement>(null);
   // The Mark complete button this replaces is gone, so focus moves here and scrolls it into view.
@@ -28,7 +27,7 @@ export function DayDoneSummary({ dayNumber, points, nextDay, onOpenNext }: Props
           <div>
             <p className="font-semibold text-foreground">Day {dayNumber} done</p>
             <p className="text-sm text-muted-foreground">
-              You earned {points} points. {nextLine}
+              You earned {points} points.{!nextDay && " That was the last day."}
             </p>
           </div>
         </div>

@@ -7,7 +7,7 @@ describe("DayDoneSummary (F126)", () => {
     const onOpenNext = vi.fn();
     render(<DayDoneSummary dayNumber={3} points={5} nextDay={4} onOpenNext={onOpenNext} />);
     expect(screen.getByText("Day 3 done")).toBeTruthy();
-    expect(screen.getByText("You earned 5 points. Day 4 is ready.")).toBeTruthy();
+    expect(screen.getByText("You earned 5 points.")).toBeTruthy();
     // The Mark complete button it replaces is gone, so focus lands on the next step.
     expect(document.activeElement).toBe(screen.getByRole("button", { name: /Start Day 4/ }));
     fireEvent.click(screen.getByRole("button", { name: /Start Day 4/ }));
