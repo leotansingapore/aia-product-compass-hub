@@ -1,6 +1,7 @@
 // deno test supabase/functions/fintern-progress/handler.test.ts
 import { assertEquals } from "https://deno.land/std@0.190.0/testing/asserts.ts";
 import { handle, type CmfasRow, type F60Row, type Reader } from "./handler.ts";
+import { LESSONS } from "./lessons.gen.ts";
 
 type Attempt = CmfasRow;
 type Pass = { user_id: string; day_number: number; quiz_passed_at: string };
@@ -8,6 +9,7 @@ type Fake = {
   seen?: string | null; tier?: string; opened?: string[]; attempts?: Attempt[]; cmfasError?: string;
   f60?: F60Row[]; open14?: { day_number: number; quiz_attempts: number }[]; subs?: { item_id: string; submitted_at: string }[]; f60Error?: string; subsError?: string;
   cohort?: Pass[]; cohortError?: string;
+  refl?: { track: 14 | 60; day_number: number; reflection_answers: unknown; at: string }[]; reflError?: string; reflSince?: string[];
 };
 function fakeReader(rows: { day_number: number; quiz_passed_at: string }[] | null, asked: string[] = [], f: Fake = {}): Reader {
   let tier = f.tier ?? 'explorer';
@@ -22,6 +24,7 @@ function fakeReader(rows: { day_number: number; quiz_passed_at: string }[] | nul
     openQuizzes14: async () => ({ rows: f.open14 ?? [], error: null }),
     submissions: async () => ({ rows: f.subs ?? [], error: f.subsError ?? null }),
     cohort: async () => ({ rows: f.cohort ?? [], error: f.cohortError ?? null }),
+    reflections: async (_id, since) => { f.reflSince?.push(since); return { rows: f.refl ?? [], error: f.reflError ?? null }; },
   };
 }
 const post = (body: unknown, secret?: string) => new Request('https://x/fintern-progress', {
@@ -53,7 +56,7 @@ Deno.test('days done, the latest, and Day 14 as finished', async () => {
     { day_number: 2, quiz_passed_at: '2026-10-17T02:00:00Z' },
   ], asked);
   assertEquals(await r.json(), { found: true, days_done: 2, last_done_at: '2026-10-17T02:00:00Z', finished: false, first_login_at: null, first_60_open: false, cmfas: {}, cmfas_sittings: [],
-    first_60: { days_done: 0, last_done_at: null, finished: false, last_tried_at: null }, assignments: {}, quiz_retries: [] });
+    first_60: { days_done: 0, last_done_at: null, finished: false, last_tried_at: null }, assignments: {}, quiz_retries: [], passed_days: [], reflections: [] });
   assertEquals(asked, ['a@b.co']);
   const all = Array.from({ length: 14 }, (_, i) => ({ day_number: i + 1, quiz_passed_at: `2026-10-${String(10 + i).padStart(2, '0')}T02:00:00Z` }));
   assertEquals((await (await run(post({ email: 'a@b.co' }, 's3cret'), all)).json()).finished, true);
@@ -177,4 +180,55 @@ Deno.test('no First 60 pass of their own, or a failed cohort read: no pace', asy
   const j = await (await run(post({ email: 'a@b.co' }, 's3cret'), [], [], { cohort: others })).json();
   const k = await (await run(post({ email: 'a@b.co' }, 's3cret'), [], [], { cohort: [...me, ...others], cohortError: 'boom' })).json();
   assertEquals(['first_60_pace' in j, 'first_60_pace' in k, k.found], [false, false, true]);
+});
+
+Deno.test('a lesson on request: its text without the quiz, the quiz on its own, the day titles and its link', async () => {
+  const j = await (await run(post({ email: 'a@b.co', lesson: { track: 60, day: 7 } }, 's3cret'), [])).json();
+  assertEquals([j.lesson.track, j.lesson.day, j.lesson.url], [60, 7, 'https://academy.finternship.com/learning-track/first-60-days/day/7']);
+  assertEquals(typeof j.lesson.title, 'string');
+  assertEquals(j.lesson.days.length, 60);
+  assertEquals(j.lesson.quiz.length > 0 && j.lesson.quiz[0].options.some((o: { correct: boolean }) => o.correct), true);
+  assertEquals(/## (Quick quiz|Quiz|Reflection worksheet)/.test(j.lesson.text), false);
+  assertEquals(j.lesson.text.includes(j.lesson.quiz[0].question), false);
+  assertEquals(typeof j.lesson.week_readme, 'string');
+});
+Deno.test('no track or day: the day they are on now, First 60 once Day 14 is done', async () => {
+  const d14 = Array.from({ length: 14 }, (_, i) => ({ day_number: i + 1, quiz_passed_at: '2026-11-01T00:00:00Z' }));
+  const j = await (await run(post({ email: 'a@b.co', lesson: {} }, 's3cret'), d14, [], {
+    f60: [1, 2, 4].map((d) => ({ day_number: d, quiz_passed_at: '2026-11-20T00:00:00Z', quiz_attempts: 1, reflection_submitted_at: null })),
+  })).json();
+  assertEquals([j.lesson.track, j.lesson.day], [60, 3]);
+  const k = await (await run(post({ email: 'a@b.co', lesson: {} }, 's3cret'), [{ day_number: 1, quiz_passed_at: '2026-11-01T00:00:00Z' }])).json();
+  assertEquals([k.lesson.track, k.lesson.day, k.lesson.quiz.length], [14, 2, 0]);
+});
+Deno.test('a day or track that does not exist: lesson null, nothing else changes; no lesson asked: no field', async () => {
+  for (const lesson of [{ track: 60, day: 61 }, { track: 30, day: 1 }, { track: 60, day: 'x' }]) {
+    const j = await (await run(post({ email: 'a@b.co', lesson }, 's3cret'), [])).json();
+    assertEquals([j.found, j.lesson], [true, null]);
+  }
+  assertEquals('lesson' in await (await run(post({ email: 'a@b.co' }, 's3cret'), [])).json(), false);
+});
+Deno.test('quiz passes of the last 10 days, newest first, both tracks', async () => {
+  const j = await (await run(post({ email: 'a@b.co' }, 's3cret'), [
+    { day_number: 13, quiz_passed_at: '2026-11-24T00:00:00Z' }, { day_number: 14, quiz_passed_at: '2026-11-26T00:00:00Z' },
+  ], [], { f60: [
+    { day_number: 1, quiz_passed_at: '2026-12-02T00:00:00Z', quiz_attempts: 1, reflection_submitted_at: null },
+    { day_number: 2, quiz_passed_at: null, quiz_attempts: 2, reflection_submitted_at: null },
+  ] })).json();
+  assertEquals(j.passed_days, [{ track: 60, day: 1, at: '2026-12-02T00:00:00Z' }, { track: 14, day: 14, at: '2026-11-26T00:00:00Z' }]);
+});
+Deno.test('reflections of the last 14 days, each answer beside its prompt; a failed read leaves the field out', async () => {
+  const since: string[] = [];
+  const j = await (await run(post({ email: 'a@b.co' }, 's3cret'), [], [], { reflSince: since, refl: [
+    { track: 60, day_number: 60, reflection_answers: { '2': ' second ', '1': 'first', '3': '' }, at: '2026-12-04T00:00:00Z' },
+    { track: 14, day_number: 11, reflection_answers: { '1': 'an answer' }, at: '2026-12-01T00:00:00Z' },
+    { track: 60, day_number: 8, reflection_answers: [], at: '2026-12-03T00:00:00Z' },
+  ] })).json();
+  assertEquals(since, ['2026-11-21T02:00:00.000Z']);
+  assertEquals(j.reflections.map((r: { track: number; day: number }) => [r.track, r.day]), [[60, 60], [14, 11]]);
+  assertEquals(j.reflections[0].answers.map((a: { answer: string }) => a.answer), ['first', 'second']);
+  assertEquals(j.reflections[0].answers.map((a: { prompt: string }) => a.prompt), LESSONS['60']['60'].reflection.slice(0, 2));
+  assertEquals(j.reflections[1].answers[0].prompt, null);
+  const k = await (await run(post({ email: 'a@b.co' }, 's3cret'), [], [], { reflError: 'boom' })).json();
+  assertEquals([k.found, 'reflections' in k], [true, false]);
 });

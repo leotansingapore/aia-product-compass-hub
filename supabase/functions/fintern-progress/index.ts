@@ -63,6 +63,18 @@ Deno.serve((req) => {
           .not('quiz_passed_at', 'is', null).range(0, 4999);
         return { rows: (data ?? []) as { user_id: string; day_number: number; quiz_passed_at: string }[], error: error?.message ?? null };
       },
+      reflections: async (userId, since) => {
+        // First 14 stamps a save, First 60 a submit.
+        const [a, b] = await Promise.all([
+          db.from('first_14_days_progress').select('day_number, reflection_answers, at:reflection_saved_at').eq('user_id', userId).gte('reflection_saved_at', since).limit(20),
+          db.from('first_60_days_progress').select('day_number, reflection_answers, at:reflection_submitted_at').eq('user_id', userId).gte('reflection_submitted_at', since).limit(20),
+        ]);
+        type R = { day_number: number; reflection_answers: unknown; at: string };
+        return {
+          rows: [...((a.data ?? []) as R[]).map((r) => ({ ...r, track: 14 as const })), ...((b.data ?? []) as R[]).map((r) => ({ ...r, track: 60 as const }))],
+          error: a.error?.message ?? b.error?.message ?? null,
+        };
+      },
     }),
   });
 });

@@ -18,8 +18,13 @@
 //
 // Leo, 2026-12-05: also their last First 60 quiz try (a quiet spell), their CMFAS sittings of
 // the last 14 days (a failed one gets a retest nudge) and their First 60 pace against everyone's.
+//
+// Leo, 2026-12-05 (round 3): also one lesson on request (a FINtern's question answered from its own text, a
+// quiz question asked days after they passed it), their quiz passes of the last 10 days and the reflections
+// they saved in the last 14, so The MoneyBees can reply to what they wrote.
 
 import { sameSecret } from '../create-fintern-account/handler.ts'
+import { LESSONS, READMES } from './lessons.gen.ts'
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -43,6 +48,8 @@ export interface Reader {
   submissions(userId: string): Promise<{ rows: { item_id: string; submitted_at: string }[]; error: string | null }>
   /** Every learner's First 60 Days quiz passes, for the pace everyone keeps. */
   cohort(): Promise<{ rows: { user_id: string; day_number: number; quiz_passed_at: string }[]; error: string | null }>
+  /** Reflections saved since `since` on either track: answers keyed by prompt number ("1", "2", ...). */
+  reflections(userId: string, since: string): Promise<{ rows: { track: 14 | 60; day_number: number; reflection_answers: unknown; at: string }[]; error: string | null }>
 }
 
 export type F60Row = { day_number: number; quiz_passed_at: string | null; quiz_attempts: number | null; reflection_submitted_at: string | null; updated_at?: string | null }
@@ -112,8 +119,58 @@ export function cmfasPractice(rows: CmfasRow[]) {
   return out
 }
 
+const lessonUrl = (track: number, day: number) => `https://academy.finternship.com/learning-track/first-${track}-days/day/${day}`
+
+/** Quiz passes of the last 10 days, newest first (First 14 Days has no quiz text, so its passes only mark a day done). */
+export function passedDays(rows14: { day_number: number; quiz_passed_at: string }[], rows60: F60Row[], now: number) {
+  return [...rows14.map((r) => ({ track: 14, day: r.day_number, at: r.quiz_passed_at })),
+    ...rows60.filter((r) => r.quiz_passed_at).map((r) => ({ track: 60, day: r.day_number, at: r.quiz_passed_at as string }))]
+    .filter((r) => Date.parse(r.at) >= now - 10 * DAY).sort((a, b) => (a.at < b.at ? 1 : -1))
+}
+
+/** Their saved reflections with each answer next to its prompt (where the lesson has one), newest first. */
+export function reflectionsOf(rows: { track: 14 | 60; day_number: number; reflection_answers: unknown; at: string }[]) {
+  return rows.flatMap((r) => {
+    const a = r.reflection_answers
+    if (!a || typeof a !== 'object' || Array.isArray(a)) return []
+    const prompts = LESSONS[String(r.track)]?.[String(r.day_number)]?.reflection ?? []
+    const answers = Object.entries(a as Record<string, unknown>)
+      // Prompt-number keys are integers, so JS already keeps them in order.
+      .filter(([, v]) => typeof v === 'string' && v.trim())
+      .map(([k, v]) => ({ prompt: prompts[Number(k) - 1] ?? null, answer: (v as string).trim().slice(0, 2000) }))
+    return answers.length ? [{ track: r.track, day: r.day_number, at: r.at, answers }] : []
+  }).sort((x, y) => (x.at < y.at ? 1 : -1))
+}
+
+/** One lesson for The MoneyBees: its text without the quiz or reflection, the quiz on its own, and the track's day titles. */
+export function lessonOf(track: number, day: number) {
+  const days = LESSONS[String(track)]
+  const l = days?.[String(day)]
+  if (!l) return null
+  return {
+    track, day, title: l.title, url: lessonUrl(track, day), text: l.text, quiz: l.quiz,
+    week: l.week, week_readme: READMES[String(track)]?.[String(l.week)] ?? null,
+    days: Object.entries(days).map(([d, x]) => ({ day: Number(d), title: x.title })),
+  }
+}
+
+/** The first day not done on a track, or its last day when all are. */
+const dayOn = (done: number[], total: number) => {
+  for (let d = 1; d <= total; d++) if (!done.includes(d)) return d
+  return total
+}
+
 /** The tiers First 60 Days opens for (src/lib/tiers.ts, pre-rnf-track). */
 const FIRST_60_TIERS = ['papers_taker', 'post_rnf', 'level_1', 'level_2']
+
+/** The lesson asked for; with no track, the one they are on now (First 60 once Day 14 is done); null when there is no such day. */
+function askedLesson(ask: { track?: unknown; day?: unknown }, finished: boolean, days14: number[], rows60: F60Row[] | null) {
+  const track = ask.track === undefined || ask.track === null ? (finished ? 60 : 14) : Number(ask.track)
+  const done60 = (rows60 ?? []).filter((r) => r.quiz_passed_at || (r.day_number === 60 && r.reflection_submitted_at)).map((r) => r.day_number)
+  const day = ask.day === undefined || ask.day === null ? dayOn(track === 14 ? days14 : done60, track) : Number(ask.day)
+  // Any track or day the bundle lacks (61, 30, "x") finds no lesson.
+  return lessonOf(track, day)
+}
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } })
@@ -123,7 +180,7 @@ export async function handle(req: Request, deps: { secret: string; reader: () =>
   if (!deps.secret || !sameSecret(req.headers.get('x-fintern-secret') ?? '', deps.secret)) {
     return json({ error: 'Unauthorized' }, 401)
   }
-  const body = await req.json().catch(() => ({})) as { email?: unknown; open_first_60?: unknown }
+  const body = await req.json().catch(() => ({})) as { email?: unknown; open_first_60?: unknown; lesson?: { track?: unknown; day?: unknown } }
   const email = String(body.email ?? '').trim().toLowerCase()
   if (!EMAIL.test(email) || email.length > 254) return json({ error: 'A valid email is required.' }, 400)
   const reader = deps.reader()
@@ -140,11 +197,12 @@ export async function handle(req: Request, deps: { secret: string; reader: () =>
     const opened = await reader.openFirst60(prof.id)
     if (opened.error) return json({ error: opened.error }, 500)
   }
-  const [seen, tier, cmfas, f60, open14, subs, cohort] = await Promise.all([
+  const now = deps.now?.() ?? Date.now()
+  const [seen, tier, cmfas, f60, open14, subs, cohort, refl] = await Promise.all([
     reader.firstSeen(prof.id), reader.tier(prof.id), reader.cmfasAttempts(prof.id),
     reader.first60(prof.id), reader.openQuizzes14(prof.id), reader.submissions(prof.id), reader.cohort(),
+    reader.reflections(prof.id, new Date(now - 14 * DAY).toISOString()),
   ])
-  const now = deps.now?.() ?? Date.now()
   const pace = cohort.error ? null : first60Pace(prof.id, cohort.rows, now)
   if (seen.error || tier.error) return json({ error: seen.error ?? tier.error }, 500)
   const retries = [
@@ -162,5 +220,8 @@ export async function handle(req: Request, deps: { secret: string; reader: () =>
     ...(subs.error ? {} : { assignments: handedIn(subs.rows) }),
     quiz_retries: retries,
     ...(pace ? { first_60_pace: pace } : {}),
+    passed_days: passedDays(done.rows, f60.error ? [] : f60.rows, now),
+    ...(refl.error ? {} : { reflections: reflectionsOf(refl.rows) }),
+    ...(body.lesson && typeof body.lesson === 'object' ? { lesson: askedLesson(body.lesson, finished, days, f60.error ? null : f60.rows) } : {}),
   })
 }
