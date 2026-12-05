@@ -23,7 +23,7 @@ A goal is a target; a rhythm is a behaviour. Targets without behaviours drift. I
 
 **Signal you got it right:** Monday feels like a continuation, not a cold start. The weekend starts without an open loop buzzing in your head.
 
-**Learning rhythm for the 60 days:** 15 min/day on the current lesson + Sunday re-skim of the week's 6 lessons + 1 real-world practice rep per week. Over 8 weeks: 56 micro-lessons deeply read, 8 integrations, 8 reps.
+**Learning rhythm for the 60 days:** 15 min/day on the current lesson + Sunday re-skim of the week's 6 lessons + 1 real-world practice rep per week. Over the 6 weeks from Day 25: 36 micro-lessons deeply read, 6 integrations, 6 reps.
 
 **A ritual you don't defend isn't a ritual - it's a suggestion.** Calendar-block, decline conflicts with one line ("I have a weekly review at that time - earlier or later?"), audit every 4 weeks. The 4-week audit asks the *harder* version of each question - not "did I run my dials?" but "am I still calling people who could say no in a way that hurts?"
 
@@ -37,7 +37,7 @@ A goal is a target; a rhythm is a behaviour. Targets without behaviours drift. I
 
 | Day type | Outreach | Content | Role-play |
 |---|---:|---|---:|
-| Full | 20 | Draft/post | 1 |
+| Full | 20 | Draft/post | 1 (Mon, Thu) |
 | Partial | 10 | Half-draft | 0 |
 | **MAD (minimum)** | **5** | Skip | 0 |
 | Off (deliberate, sick/holiday) | 0 | Skip | 0 |
@@ -77,7 +77,7 @@ Activities x Skills x Knowledge tells you what to build in yourself. The funnel 
 | **Close Rate (CR)** | ~1 in 3 of shows | Conviction, cushion-first objection handling |
 | **LTV** | $5K+ first close | Service, review cadence, referrals |
 
-**Compounded:** 200 x 5% x 30% x 30% x $5K = **$5K/week ~ $20K/month**. Honest ratios, not stretch numbers. **QO is the most controllable lever** - ASR/CR improve ~10-20% with script work; QO doubles by adding an hour. When in doubt, fix QO first, then climb the funnel.
+**Compounded:** 200 x 5% x 30% x 30% x $5K = **$4.5K/week ~ $18K/month** of lifetime commission, paid out over the clients' years, not this month's pay. Honest ratios, not stretch numbers. **QO is the most controllable lever** - ASR/CR improve ~10-20% with script work; QO doubles by adding an hour. When in doubt, fix QO first, then climb the funnel.
 
 ## Skills x Traits x Beliefs - the bottleneck diagnostic
 
@@ -97,7 +97,7 @@ Once the funnel tells you *where* the leak is, this tells you *what kind* of fix
 
 **Commission rates (sanity-check against latest AIA schedule):** APA (ILP) 35% Y1 / 15% Y2 / 8% Y3 / 5% Y4-5 / 1.5% perpetual. GPP (Whole-Life) 40% / 20% / 5% / - / 1.5% perpetual. **Solitaire PA: 30% perpetual every year.**
 
-**Conservative Year-1 model at $3K/month FYC:** FYC $36K + EPS 1:1 match $36K + PA ~$3K + Bonus (~42% of FYC) ~$15K = **~$90K Year-1 total**. To hit $3K/month FYC at $250 avg premium: ~2-3 closes/month = ~10-15 meetings/month = ~30-60 outreaches/month. That's your scorecard's lower bound.
+**Conservative Year-1 model at $3K/month FYC:** FYC $36K + EPS 1:1 match $36K + PA ~$3K + Bonus (~42% of FYC) ~$15K = **~$90K Year-1 total**. To hit $3K/month FYC at $250 avg premium: ~2-3 closes/month = ~10-15 meetings/month = ~225-340 outreaches/month (about 50-80/week at "good" set and show rates). That's your scorecard's lower bound.
 
 ## TVM - the 5 variables and the speed test
 

@@ -42,7 +42,7 @@ Most people never experience that. They don't know it's possible. Your job, in e
 
 ## 2. Why freedom beats "more money"
 
-Beyond covering basic needs - clean water, food, safe shelter - more money stops buying happiness. What it buys is **optionality.** Optionality is freedom.
+Once basic needs are covered - clean water, food, safe shelter - each extra dollar adds less happiness than the one before. What more money really buys is **optionality.** Optionality is freedom.
 
 This is why a $200K-a-year doctor working 70-hour weeks with no savings is often less free than a $70K-a-year teacher with a paid-off house and 15 years of retirement savings.
 
@@ -62,8 +62,7 @@ Read it top to bottom, but build it bottom to top - Level 1 is the foundation.
 
 | Level | Stage | What it means |
 |---|---|---|
-| 5 | **Wealth Legacy** | Give, inherit, distribute. |
-| 4 | **Wealth Preservation** | Keep what you have built. |
+| 4 | **Wealth Legacy** | Give, inherit, distribute. |
 | 3 | **Wealth Accumulation** | Grow through investing. |
 | 2 | **Short-term Savings** | 3 to 6 months of expenses. |
 | 1 | **Risk Management** (foundation) | Protection first. Everything above rests on this. |
@@ -72,7 +71,7 @@ Read it top to bottom, but build it bottom to top - Level 1 is the foundation.
 
 1. **You can't build Level 3 without Level 1.** An investment portfolio wiped out by an uninsured illness is worse than no portfolio at all.
 2. **Lifestyle expands to match the top.** Most people try to live at Level 4 before they've secured Level 1. One diagnosis reveals the illusion.
-3. **Legacy (Level 5) requires everything below.** You can't pass on what you didn't protect, accumulate, or preserve.
+3. **Legacy (Level 4) requires everything below.** You can't pass on what you didn't protect, save, or accumulate.
 
 Your job as an advisor: diagnose which level your client is *actually* on - not the level their lifestyle pretends they're on - then build up from there.
 
@@ -85,7 +84,7 @@ A concrete example. Meet a hypothetical client - Mr Tan, 35 years old.
 - **Monthly expenses at retirement (age 65), adjusted for 2% p.a. inflation:** ~$9,050
 - **Target retirement duration:** 25 years (to age 90)
 
-### Two paths to the same endpoint
+### Three paths to the same endpoint
 
 **Path A: draw down a lump sum**
 - Total needed (ignoring returns): $9,050 x 12 x 25 = **~$2.72M**
@@ -94,7 +93,7 @@ A concrete example. Meet a hypothetical client - Mr Tan, 35 years old.
 - At a 4% safe withdrawal rate: $9,050 x 12 / 0.04 = **~$2.72M** - same number, different mental model.
 
 **Path C: passive income from multiple streams** (realistic for most Singaporeans)
-- CPF payouts - typically $2,000-3,500/month from CPF LIFE.
+- CPF payouts - about $1,780/month from CPF LIFE at the 2026 Full Retirement Sum, up to about $3,440 at the Enhanced Retirement Sum.
 - Rental income (if any) - variable.
 - Investment dividends / bond coupons.
 - Matured endowment / retirement plan annuities.
@@ -102,7 +101,7 @@ A concrete example. Meet a hypothetical client - Mr Tan, 35 years old.
 
 This framing - "you don't need $2.7M, you need an income stream of ~$9K/month" - is often more motivating for clients than a scary lump sum number.
 
-![Two paths to the same endpoint: CPF LIFE; Monthly need, at 65; Rental /, dividends; Insurance, accumulation.](/first-60-days/images/day-10-m0.webp)
+![Three paths to the same endpoint: CPF LIFE; Monthly need, at 65; Rental /, dividends; Insurance, accumulation.](/first-60-days/images/day-10-m0.webp)
 
 ### The rule
 

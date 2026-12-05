@@ -235,5 +235,5 @@ You don't guilt them. You give them the number. Let them decide.
 
 ## Related
 
-- Previous: [[day-28|Day 28 - Time Value of Money: Core Concept]]
+- Previous: [[day-28|Day 28 - Time Value of Money: The Complete Reference]]
 - Next: [[day-30|Day 30 - Dollar Cost Averaging]]

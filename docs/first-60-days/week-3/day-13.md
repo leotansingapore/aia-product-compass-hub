@@ -70,7 +70,7 @@ This is true, non-pushy, and surfaces the real gap. Most client hospital plans a
 
 ## 4. The life-stage test
 
-Use this checklist in any fact-finding meeting. Map the client's actual coverage against each life scenario.
+Use this checklist in any fact-finding meeting. Map the client's actual coverage against each life scenario. These are the full benchmarks, so they sit above the story's Job B, whose $500,000 death payout is about 6x its salary and whose retirement income is about 60% of it.
 
 | Scenario | What Job B requires | Common client reality |
 |---|---|---|
@@ -79,7 +79,7 @@ Use this checklist in any fact-finding meeting. Map the client's actual coverage
 | **Critically ill** | CI payout 5x annual income for major CI | Usually 0 or grossly underfunded |
 | **Dead** | Life insurance 10x annual income | Employer policies: 1-3x at best |
 | **Hospitalised** | Max-tier hospital plan + rider | Employer plan ends with employment |
-| **Kids' education** | Dedicated savings / endowment plan started early | Usually unplanned - CPF cannot be used to pay school or university fees, so it falls entirely on savings, loans, or scholarships the family may or may not win |
+| **Kids' education** | Dedicated savings / endowment plan started early | Usually unplanned - CPF cannot pay school fees and only lends a parent's Ordinary Account savings for local diploma or degree fees, which the child repays with interest, so most of it falls on savings, loans, or scholarships the family may or may not win |
 | **Retirement** | Income stream ~70% of working income | Most Singaporeans under-save |
 
 A Job A client with gaps in 4+ rows is one bad week away from a catastrophe they can't fix retroactively.

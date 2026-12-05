@@ -70,6 +70,8 @@ For each 10X-worthy activity, write:
 | LinkedIn posts/week | 0 | 7 | 2-3 |
 | Role-plays/week | 0 | 5 | 2 |
 
+Where your current count is 0 there's nothing to multiply, so 10X becomes a stretch number (a post a day, a role-play every workday) and the target is a realistic share of it.
+
 Then translate to **per day**:
 - 80-100 outreaches / 5 work days = **16-20/day.**
 - 2-3 posts / week = **Sunday evening content block + Tuesday/Thursday post drafts.**
@@ -79,7 +81,7 @@ Now the "10X spirit" is living in your calendar as specific numbers.
 
 ## 4. The minimum activity day (MAD)
 
-![The minimum activity day (MAD): Start of day, Declare day type; Which type?; Full targets, 20 outreach . draft/post . 1 rep; Half targets, 10 outreach . half-draft; Bare minimum, 5 outreach . skip content; Zero - deliberate, Not ambiguous drift; Streak protected.](/first-60-days/images/day-26-m1.webp)
+![The minimum activity day (MAD): Start of day, Declare day type; Which type?; Full targets, 20 outreach . draft/post . 1 rep (Mon, Thu); Half targets, 10 outreach . half-draft; Bare minimum, 5 outreach . skip content; Zero - deliberate, Not ambiguous drift; Streak protected.](/first-60-days/images/day-26-m1.webp)
 
 You will have bad days. Sick days. Days with emergencies. Days when you just don't feel it.
 
@@ -87,7 +89,7 @@ You will have bad days. Sick days. Days with emergencies. Days when you just don
 
 | Day type | Outreach | Content | Role-play |
 |---|---:|---|---:|
-| Full day | 20 | Draft/post | 1 |
+| Full day | 20 | Draft/post | 1 (Mon, Thu) |
 | Partial day | 10 | Half-draft | 0 |
 | **MAD day (minimum)** | **5** | Skip | 0 |
 | Off day (sick, holiday) | 0 | Skip | 0 |
@@ -191,5 +193,5 @@ This is the psychological move that separates 10X practitioners from people who 
 
 ## Related
 
-- Previous: [[day-25|Day 25 - Weekly Team Rhythms]]
+- Previous: [[day-25|Day 25 - Your Personal Weekly Rhythm]]
 - Next: [[day-27|Day 27 - Your Personal Activity Scorecard]]

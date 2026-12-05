@@ -43,13 +43,13 @@ AIA ILP Elite funds → hedging and fund structure mean **no client-level divide
 
 ### The compounded cost
 
-On a $2.8M retirement portfolio yielding ~6.3% in dividends = ~$14,900/month ≈ **~$3.6M total dividends over 20 retirement years**.
+On a $2.8M S&P 500 holding at the index's ~1.2% dividend yield = ~$33,600/year, about **~$670K total dividends over 20 retirement years** (flat $2.8M, no growth).
 
-- US-domiciled S&P 500 (30% DWT): ~**$1.08M lost to withholding**.
-- Irish-domiciled (15% DWT): ~**$540K lost**, half as bad, still real.
-- AIA ILP structure (0% at client level): **full $3.6M reaches the policy**.
+- US-domiciled S&P 500 (30% DWT): ~**$200K lost to withholding**.
+- Irish-domiciled (15% DWT): ~**$100K lost**, half as bad, still real.
+- AIA ILP structure (0% at client level): **no withholding at client level**, though the underlying funds still bear it.
 
-**The one-liner:** *"The S&P 500 itself might be a great index. But the way most Singaporeans buy it, through a US-domiciled ETF on a robo app, means the US government takes 30 cents of every dividend dollar before it ever reaches you. Over 20 years of retirement income, that's a million dollars going to the IRS instead of to you."*
+**The one-liner:** *"The S&P 500 itself might be a great index. But the way most Singaporeans buy it, through a US-domiciled ETF on a robo app, means the US government takes 30 cents of every dividend dollar before it ever reaches you. Over 20 years of retirement income, that's about $200,000 going to the IRS instead of to you."*
 
 ---
 

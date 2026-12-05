@@ -81,7 +81,7 @@ You'll get asked this. A simple mental model:
 - **Tied agency model** - you represent one insurer (AIA), can go deep on its products, and benefit from scale and brand.
 - **Independent financial advisor (IFA) model** - represents multiple insurers, can compare quotes, but often thinner on any single product.
 
-**The honest trade-off:** a tied agent is stronger on depth, a broker is stronger on breadth. A well-trained tied agent with a strong moral compass serves clients extremely well, because product depth leads to better-fitted recommendations - not just cheaper ones.
+**The honest trade-off:** a tied agent is stronger on depth, an IFA is stronger on breadth. A well-trained tied agent with a strong moral compass serves clients extremely well, because product depth leads to better-fitted recommendations - not just cheaper ones.
 
 If a client strongly wants a product AIA doesn't have, the right answer is to say so, not to sell around it.
 

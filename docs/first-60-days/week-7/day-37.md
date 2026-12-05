@@ -42,7 +42,7 @@ By the end of today you should be able to:
 - Average Client Lifetime Value: **~$25,000 per client.**
 - 300 well-serviced clients over a career = **$7.5M in total lifetime value.**
 
-**Implication:** a "small" first policy is the start of a 20-year relationship. You don't oversell the first meeting. You recommend the **one or two highest-priority gaps** and earn the right to return.
+**Implication:** a "small" first policy is the start of a 30-year relationship. You don't oversell the first meeting. You recommend the **one or two highest-priority gaps** and earn the right to return.
 
 **"No one buys everything at one go."** Year 1: hospital + basic term. Year 3: CI after a scare. Year 5: regular savings. Year 8: ILP for the kid. Year 12: retirement top-ups. Year 25: estate planning. Same client, 7+ sales events.
 
@@ -50,7 +50,7 @@ By the end of today you should be able to:
 
 ![Two prospect types you have today - two different approaches: Type A. Warm, Family, friends, people, you've drifted from; Type B. Cold, Digital, events, outreach; First Meeting.](/first-60-days/images/day-37-m0.webp)
 
-> **Referred leads come later.** Once you have closed clients (post-RNF), referrals become the highest-converting channel - borrowed trust closes 3x more than cold. That whole playbook is in [[../../next-60-days/week-5/README|Next 60 Days - Week 5]]. For now, your two real channels are warm and cold, and you cannot use the same opener on both. The rest of today is the playbook for each.
+> **Referred leads come later.** Once you have closed clients (post-RNF), referrals become the highest-converting channel - borrowed trust closes 3-5x more than cold. That whole playbook is in [[../../next-60-days/week-5/README|Next 60 Days - Week 5]]. For now, your two real channels are warm and cold, and you cannot use the same opener on both. The rest of today is the playbook for each.
 
 ---
 
@@ -84,7 +84,7 @@ Once the answer is the first one, there's nothing awkward about reaching out. Yo
 
 ### The Taxi Cab Theory - applied to insurance
 
-Borrowed from *Sex and the City*: the right person catches you when you're in the right cab. Apply it here - **when your friend is finally ready to buy insurance, save for retirement, plan for their kids - they should be flagging down *your* cab, not a stranger's.**
+Borrowed from *Sex and the City*: people are like taxis, and when their light turns on, they pick up whoever is standing on the corner. Apply it here - **when your friend is finally ready to buy insurance, save for retirement, plan for their kids - *you* should be the one on the corner, not a stranger.**
 
 That doesn't happen because you "closed" them. It happens because you stayed in their orbit. You called. You sent the article. You showed up at the wedding, the birthday, the funeral. You were the person they already trusted on the topic - long before they needed it.
 
@@ -156,7 +156,7 @@ Don't pitch. Ask for help.
 - It's true. You are learning, and you do need the reps.
 - It flips the frame: they're helping you, not the other way round.
 - "No pitching, no products" is the line that drops their guard. Most people brace for a sales pitch the moment you say "financial". Take that off the table early.
-- 8 out of 10 warm contacts will say yes. Saying yes to *"help me out for 5 minutes"* is much easier than saying yes to *"let me sell you something"*.
+- About 7 out of 10 warm contacts will say yes. Saying yes to *"help me out for 5 minutes"* is much easier than saying yes to *"let me sell you something"*.
 
 **The seeking-help angle** (use if a straight survey feels too formal):
 
@@ -323,7 +323,7 @@ Most first meetings don't close. That's normal. What kills conversion isn't the 
 
 > "Hey [name] - all good, the timing isn't right and I won't keep chasing. Whenever you're ready - whether that's 6 months from now or a year - I'd love to talk it through with you properly. I'll send the occasional useful thing along the way; whenever something resonates, just drop me a message."
 
-**Why 7 and not 3:** industry data consistently shows 60%+ of sales happen after touch 5. Most new FCs quit at touch 2 or 3. The follow-up is the sale.
+**Why 7 and not 3:** many sales only happen after touch 5, and most new FCs quit at touch 2 or 3. The follow-up is the sale.
 
 ### Closed door vs open door - the line that decides Year 3 revenue
 
@@ -342,8 +342,8 @@ What this line is doing:
 
 1. **Acknowledges the no without arguing it.** No reframe attempt, no second pitch.
 2. **Names the future scenario explicitly** - "if anything changes." This gives the prospect *permission* to reach out months later when life shifts. Without that permission, most people feel awkward initiating.
-3. **Plants the referral seed without an ask.** "If someone comes to mind naturally" is *not* a request - it's an invitation. Years later, when their friend mentions a baby on the way, your name surfaces because you told them you'd want to know.
-4. **Removes the obligation.** "No follow-up needed from your side" - the lighter you make the relationship feel, the more likely they reactivate it.
+3. **Plants the referral seed without an ask.** "If anyone you know happens to come up in conversation" is *not* a request - it's an invitation. Years later, when their friend mentions a baby on the way, your name surfaces because you told them you'd want to know.
+4. **Removes the obligation.** "Either way, would love to stay in touch" - the lighter you make the relationship feel, the more likely they reactivate it.
 
 **The seed-and-fruit math:** every door you leave open is a future inbound message. *"Hey - remember you said to reach out if anything changed? My dad just got a CI diagnosis."* That conversation, three years later, came from one well-handled "no" today. Multiply that across the 100+ "not now"s a working FC accumulates and you've built the inbound pipeline that defines Year 3 onwards.
 
@@ -397,7 +397,7 @@ Three implications that quietly change how you work:
 
 1. **You cannot force the light on.** A prospect who isn't ready won't buy no matter how good your pitch is, how tight your illustration is, or how many times you follow up aggressively. The light is an *internal* switch - flipped by a life event (marriage, baby, job change, parent's diagnosis, bonus landing, mortgage approved), not by your persuasion.
 
-2. **You *can* be the one on the corner when it turns on.** This is the entire job of nurture. The 1-1-1-1 cadence isn't about closing - it's about being *visible, casually, non-commercially* so that when their light flips, your name is the one they wave down. Not because you're the perfect fit - because you're *present*.
+2. **You *can* be the one on the corner when it turns on.** This is the entire job of nurture. The 1-1-1-1 cadence isn't about closing - it's about being *visible, casually, non-commercially* so that when their light flips, you're the one standing there. Not because you're the perfect fit - because you're *present*.
 
 3. **"Not now" is not a rejection - it's a light-off signal.** A prospect who says *"not now"* is telling you their light is off today. Your job is not to argue them into switching it on. Your job is to stay in their peripheral vision - through one monthly piece of value, one quarterly check-in, one life-event note - so that the day it flips on, you're right there.
 
@@ -578,5 +578,5 @@ This is the lightest entry point in the warm-market half of the Approach. If a M
 
 ## Related
 
-- Previous: [[../week-6/day-36|Day 36 - TVM Practice Problems]]
+- Previous: [[../week-6/day-36|Day 36 - TVM Mastery Drill: Live Client Speed Test]]
 - Next: [[day-38|Day 38 - Natural Market vs Referred Leads]]

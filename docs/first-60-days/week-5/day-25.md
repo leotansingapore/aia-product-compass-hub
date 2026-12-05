@@ -11,7 +11,7 @@ tags: [first-60-days, week-5, skills]
 
 # Day 25 - Your Personal Weekly Rhythm
 
-> **The one idea for today:** A weekly rhythm turns motivation into a system. Motivation fades on bad days. A system doesn't. These next 55 days are the window to install the rhythm you'll keep for a career.
+> **The one idea for today:** A weekly rhythm turns motivation into a system. Motivation fades on bad days. A system doesn't. The 36 days left in this program are the window to install the rhythm you'll keep for a career.
 
 ## What you'll walk away with
 
@@ -70,9 +70,9 @@ These three are non-negotiable. Install them now, so they're already running by 
 
 **The signal you did it right:** the weekend starts without an open loop buzzing in your head.
 
-## 3. The learning rhythm - for the next 55 days
+## 3. The learning rhythm - for the next 36 days
 
-![The learning rhythm - for the next 55 days: Every day, 15 min . current lesson; Sunday, Re-skim week's 6 lessons; Weekly, 1 practice rep in real life; 8 weeks = 56 lessons, 8 integrations . 8 reps.](/first-60-days/images/day-25-m1.webp)
+![The learning rhythm - for the next 36 days: Every day, 15 min . current lesson; Sunday, Re-skim week's 6 lessons; Weekly, 1 practice rep in real life; 6 weeks = 36 lessons, 6 integrations . 6 reps.](/first-60-days/images/day-25-m1.webp)
 
 On top of the three rituals above, during this 60-day program your week also has a **learning rhythm**. Don't skip this part - the advisors who finish strong are the ones who studied consistently, not those who crammed.
 
@@ -80,7 +80,7 @@ On top of the three rituals above, during this 60-day program your week also has
 - **One weekly read-back** - on Sunday, re-skim the week's 6 days of lessons before your review.
 - **One practice rep per week** - a conversation where you *try* a frame you've learned. Could be over coffee with a friend. Not a pitch. Just practice.
 
-Over 8 weeks, that's 56 micro-lessons deeply read, 8 weekly integrations, and 8 real-world practice reps. That's a foundation most advisors never build.
+Over the 6 weeks left, that's 36 micro-lessons deeply read, 6 weekly integrations, and 6 real-world practice reps. That's a foundation most advisors never build.
 
 ## 4. How to protect these rituals
 

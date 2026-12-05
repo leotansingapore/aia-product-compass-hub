@@ -363,5 +363,5 @@ _Source: Academy scripts library._
 
 ## Related
 
-- Previous: [[day-37|Day 37 - The Approach: Why It Matters]]
+- Previous: [[day-37|Day 37 - The Approach: Cold, Warm, Follow-Up & Nurture]]
 - Next: [[day-39|Day 39 - Building the Prospect List (Project 1000)]]

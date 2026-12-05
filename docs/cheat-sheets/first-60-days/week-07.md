@@ -49,7 +49,7 @@ The friend you haven't spoken to in 7 years is more valuable than the cousin you
 | **Quietly here** | Very distant warm - haven't spoken in years |
 | **2-Liner Hook** | Semi-warm, prefer text, resource as bridge |
 
-**The pre-licence cheat code:** "I'm pre-licensed, so I literally can't sell you anything for the next few weeks. Part of training is doing market surveys with 20 people I trust. 30 minutes, no product talk - can I buy you coffee?" Window closes the day your license drops.
+**The pre-licence cheat code:** "I'm pre-licensed, so I literally can't sell you anything for the next few weeks. Part of training is doing market surveys with 30 people I trust. 30 minutes, no product talk - can I buy you coffee?" Window closes the day your license drops.
 
 ## 4-stage Social Media Journey
 
@@ -86,7 +86,7 @@ Most new FCs try to jump 1 -> 4 via a direct pitch. It doesn't work. Walk every 
 | 6 | 21 | Short call | Relationship-first check-in |
 | 7 | 30 | WhatsApp | "Open door" - move to nurture |
 
-**60%+ of conversions happen after touch 5.** Most new FCs quit at touch 2-3. The follow-up IS the sale.
+**Many conversions only happen after touch 5.** Most new FCs quit at touch 2-3. The follow-up IS the sale.
 
 ## Touchpoint intake - 4 questions that buy you 4-10 years of cadence
 
@@ -119,7 +119,7 @@ End-to-end math: ~100 "not nows" -> 1 closed sale.
 ## Numbers worth memorising
 
 - **149 rejections per close** at typical Y1 ratios. Treat "no" as the price tag of the close, not a verdict.
-- **3-5x close rate** on referred leads vs cold. Borrowed trust closes 3x more.
+- **3-5x close rate** on referred leads vs cold. Borrowed trust closes 3-5x more.
 - **5-10x reply rate** on a value-first DM vs a cold "I'm an FC, can we meet?"
 - **30+ market surveys** is the floor before RNF clears. Below 30, tonality is still stiff.
 - **2 hours/weekend** sets up profile + bio + cover on 3 platforms. One-off cost.

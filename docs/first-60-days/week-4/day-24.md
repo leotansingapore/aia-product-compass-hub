@@ -271,5 +271,5 @@ Every prospect is a *probability over time*, not a yes-or-no on first meeting. T
 ## Related
 
 - Previous: [[day-23|Day 23 - Feel-Good Productivity]]
-- Next: [[../week-5/day-25|Day 25 - Weekly Team Rhythms]]
+- Next: [[../week-5/day-25|Day 25 - Your Personal Weekly Rhythm]]
 - Week 4 summary: [[README|Week 4 - Productivity Principles]]

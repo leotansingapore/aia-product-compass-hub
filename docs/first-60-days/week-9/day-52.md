@@ -256,15 +256,15 @@ Once they're sold on the *concept*, they'll ask the real question: *"Why this an
 
 ### The Dividend Withholding Tax math (if you need to show it)
 
-On a $2.8M portfolio yielding ~6.3% in dividends = ~$14,900/month = ~$178,800/year = **~$3.6M of total dividends over 20 retirement years**.
+On a $2.8M S&P 500 holding at the index's ~1.2% dividend yield = ~$33,600/year = **~$670K of total dividends over 20 retirement years** (flat $2.8M, no growth).
 
 | Holding structure | DWT rate | Withheld over 20 years |
 |---|---|---|
-| US-domiciled ETF (VOO, SPY, VTI) | 30% | **~$1.08M gone to IRS** |
-| Irish-domiciled ETF (CSPX, VWRA) | 15% | ~$540K gone to IRS |
-| AIA ILP fund structure | 0% at client level | $0 withheld - full amount in policy |
+| US-domiciled ETF (VOO, SPY, VTI) | 30% | **~$200K gone to IRS** |
+| Irish-domiciled ETF (CSPX, VWRA) | 15% | ~$100K gone to IRS |
+| AIA ILP fund structure | 0% at client level | $0 at client level (the underlying funds still bear it) |
 
-*"A million dollars of your retirement income going to the IRS instead of you, over 20 years, purely because of where the fund is domiciled. That's not a small number. That's a house."*
+*"About $200,000 of your retirement income going to the IRS instead of you, over 20 years, purely because of where the fund is domiciled. That's not a small number."*
 
 ### The US Estate Tax schedule (if they don't believe the 40%)
 

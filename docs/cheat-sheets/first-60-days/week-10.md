@@ -32,7 +32,7 @@ For a $102K/year ($8,500/mth) earner:
 | Coverage | Multiple | Example |
 |---|---|---|
 | **Premature death / TPD** | 10x gross income + major liabilities | $1.4M ($1M + $400K mortgage) |
-| **Critical Illness** | 3-5x annual income + **$100K buffer** | $300-500K |
+| **Critical Illness** | 5x annual income (major CI) + 2x (early CI) | ~$510K major + ~$204K early |
 | **Accident** | 5x annual income | $500K |
 | **Hospitalisation** | Based on ward preference | Private (Max A) vs subsidised |
 | **Disability Income** | 60-70% of monthly income | ~$5K/mth replacement |
@@ -45,9 +45,9 @@ When prospect asks "why not DIY into S&P / Endowus / robo?" - eight specific ans
 
 | # | Risk in DIY | What AIA structure does | Hook |
 |---|---|---|---|
-| 1 | Dividend withholding tax (30% US-domiciled / 15% Irish-domiciled) | 0% at client level | 30% -> 0% |
+| 1 | Dividend withholding tax (30% US-domiciled / 15% Irish-domiciled) | 0% at client level (underlying funds holding US shares still bear it inside the fund) | 30% -> 0% |
 | 2 | USD/SGD FX risk - DBS forecasts SGD parity by 2040; a USD holding bought at ~1.35 then loses ~26% in SGD terms | SGD-denominated, hedged | ~26% loss at parity |
-| 3 | US estate tax 40% above $60K exemption (non-US person) | Nominated beneficiaries, non-US-situs | $1M gone on $2.8M |
+| 3 | US estate tax up to 40% above a $60K exemption (non-US person) | Nominated beneficiaries, non-US-situs | $1M gone on $2.8M |
 | 4 | Concentration - 100% one market | Global; S&P 500 = ~18% of Elite Adventurous | 18% not 100% |
 | 5 | Lost-decade risk (S&P 2000-2010: -9%; Int'l Small Cap Value: +191%) | Multi-region, multi-asset exposure | -9% vs +191% |
 | 6 | Execution on death - family inherits an app they never logged into | Advisor of record + coordinated estate | One phone call |

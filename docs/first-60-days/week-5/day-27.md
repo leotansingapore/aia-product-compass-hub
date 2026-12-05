@@ -41,7 +41,7 @@ The multiplication matters. It's not **additive** - it's **multiplicative.** Whi
 - High activity x low skill x low knowledge = **very low.**
 - Moderate across all three = **compounds into real results.**
 
-**The diagnostic value:** when your FYC is low, it's never just one thing. It's the **weakest factor multiplying down** the other two. Identify the weakest link first.
+**The diagnostic value:** when your FYC is low, it's usually the **weakest factor multiplying down** the other two. Identify the weakest link first.
 
 ## 2. The three factors - what they actually mean
 
@@ -93,7 +93,7 @@ Meaning: if you hit $30K FYC in your first 90 days, the aspiration is to hit ~$1
 **Why this benchmark matters:**
 
 1. **It's grounded in first-90-day data.** Your 90-day FYC reveals your real work rate more than any inspirational goal.
-2. **It's achievable.** 4x over 4 years is growth, not miracle. It assumes skills + knowledge compound while activities stay roughly consistent.
+2. **It's achievable.** $30K in 90 days is already a $120K-a-year pace, so FYC x 4 asks you to sustain that pace for a full year, not to multiply it. It assumes skills + knowledge compound while activities stay roughly consistent.
 3. **It makes Year 1 matter differently.** If your first-90 FYC determines your ~Year 4 income, it's worth going hard - not because of the first $30K, but because it sets the trajectory.
 
 **The interpretation for a new FC:**
@@ -159,7 +159,7 @@ Same FC, wrong diagnosis - just doing more calls - keeps the frustration running
 
 Activities × Skills × Knowledge tells you *what to build in yourself*. It does not tell you *where in the pipeline this week's effort is leaking*. For that, there's a second formula that operates on the funnel itself:
 
-> **Quantity of Outreach × Appointment Set Rate × Show Up Rate × Close Rate × Lifetime Value = Weekly Income**
+> **Quantity of Outreach x Appointment Set Rate x Show Up Rate x Close Rate x Lifetime Value = Lifetime commission written per week**
 
 | Lever | What it measures | Improved by |
 |---|---|---|
@@ -173,7 +173,7 @@ Activities × Skills × Knowledge tells you *what to build in yourself*. It does
 
 > 200 outreaches × 5% set × 30% show × 30% close × $5K LTV = $4.5K/week ≈ **$18K/month**
 
-That's not a stretch number. It's pipeline math working at honest ratios. The point of running this calculation is **diagnostic, not motivational**: when the income disappoints, exactly one of those five numbers is the culprit, and the fix for each is different.
+That's commission paid out over those clients' years, not this month's pay, and it's not a stretch number. It's pipeline math working at honest ratios. The point of running this calculation is **diagnostic, not motivational**: when the income disappoints, usually one of those five numbers is the culprit, and the fix for each is different.
 
 **Pairs with §6:** the worked example in §6 diagnoses you on Activities × Skills × Knowledge. This formula tells you *where to spend the next week's Activities*. Set-rate low? Rewrite the opener. Show-rate low? Tighten reminders. Close-rate low? Role-play the close. LTV low? You're transactional. Fix service.
 
@@ -224,7 +224,7 @@ A scorecard means nothing without knowing what the activities actually pay. Here
 
 ### What your scorecard needs to show
 
-To hit $3K/month FYC at average premium $250/mo per close, the math is: ~$3K ÷ ($250 × 40% YR1 rate × 12 months annualised) ≈ **2–3 closes per month**. At a Year-1 close ratio of ~1 in 5 meetings, that's **10–15 meetings/month** → **~30–60 outreaches/month** (depending on outreach quality).
+To hit $3K/month FYC at average premium $250/mo per close, the math is: ~$3K / ($250 x 40% YR1 rate x 12 months annualised) ~ **2-3 closes per month**. At a Year-1 close ratio of ~1 in 5 meetings, that's **10-15 meetings/month** -> **~225-340 outreaches/month** (about 50-80 a week) at the "good" set and show rates in section 5, and more while yours are nearer "acceptable".
 
 That's your scorecard's lower bound. Anything below it is below the EPS minimum, meaning you keep your activity but lose the matched allowance. Track to that line, not to a vague "I want to do well" target.
 
@@ -270,7 +270,7 @@ That's your scorecard's lower bound. Anything below it is below the EPS minimum,
  - C) Build steady weekly activity and skill across the full 90 days (correct)
  - D) Look past the first 90 days, since Year 4 income is what counts
 
- **Why:** Your first 90 days show your real work rate, and that rate is the base that grows about four times as skills and knowledge compound. So month-1 income matters less than the foundation you build across all 90 days. A chases this month's number and the comparison with him, and D misses that the 90 days are what set the Year 4 trajectory.
+ **Why:** Your first 90 days show your real work rate, and FYC x 4 is that rate carried across a full year, the pace the benchmark expects you to hold by Year 4. So month-1 income matters less than the foundation you build across all 90 days. A chases this month's number and the comparison with him, and D misses that the 90 days are what set the Year 4 trajectory.
 
 6. **You chose a $2,400 a month EPS. A typical close earns you about $1,200 FYC, and you close about 1 in 4 meetings. You have 4 meetings in the diary this month. What does your scorecard tell you?**
  - A) You're on track, since 4 meetings could easily turn into 2 closes
@@ -285,4 +285,4 @@ That's your scorecard's lower bound. Anything below it is below the EPS minimum,
 ## Related
 
 - Previous: [[day-26|Day 26 - The 10X Rule in Daily Action]]
-- Next: [[day-28|Day 28 - Time Value of Money: The Core Concept]]
+- Next: [[day-28|Day 28 - Time Value of Money: The Complete Reference]]

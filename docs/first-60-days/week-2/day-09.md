@@ -98,8 +98,8 @@ Net worth = **Real assets - Liabilities.** Simple. But honest.
 | | Primary home with mortgage | Equity only (value - outstanding loan) |
 | | Luxury goods | Realistic resale (usually 20-30% of purchase) |
 | **Liabilities (money out)** | Credit card balance | Full amount |
-| | Car loan | Full amount |
-| | Mortgage balance | Full amount |
+| | Car loan | Already netted against the car above |
+| | Mortgage balance | Already netted in home equity above |
 | | Student loans | Full amount |
 
 Subtract honestly. The result is **true net worth.** Most people's is much smaller than their lifestyle suggests.
@@ -114,9 +114,9 @@ _Both earning $180K/year in Singapore._
 | Car | Tesla on car loan (~ $0 net) | Used car, no loan |
 | Other holdings | Watch collection (~ $15-20K resale) | CPF $200K + investments $250K |
 | | CPF $150K + ILP $30K | Retirement plan $80K |
-| **Real net worth** | **~$300-350K** | **~$1.3M** |
+| **Real net worth** | **~$400K** | **~$1.3M** |
 
-Person A looks richer. Person B is roughly 4x wealthier.
+Person A looks richer. Person B is more than 3x wealthier.
 
 Singapore is a high-signalling society. A $180K income with a Tesla, a condo, an expensive watch, and annual European holidays *looks* wealthy. On the inside, that profile often sits on 2 months of emergency savings and a real net worth a quarter of what it appears.
 

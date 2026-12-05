@@ -28,7 +28,7 @@ By the end of today you should be able to:
 
 ## 1. Mindset is the asset nobody puts on their balance sheet
 
-Day 9 was the mechanical model: assets, liabilities, cash flow, cleanly demonstrated. Two FCs in the same team, same starting income, same mechanics: one ends Year 5 with $300K of real net worth, the other with $1.3M. The mechanics were identical. The 4x gap sat between the ears.
+Day 9 was the mechanical model: assets, liabilities, cash flow, cleanly demonstrated. Two FCs in the same team, same starting income, same mechanics: one ends Year 5 with about $400K of real net worth, the other with $1.3M. The mechanics were identical. The 3x gap sat between the ears.
 
 Some asset classes don't show up on any balance sheet but explain more of the outcome than anything that does:
 

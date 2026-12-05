@@ -13,7 +13,7 @@ tags: [first-60-days, week-7]
 
 | Day | Title | Focus |
 |---:|---|---|
-| 37 | [[day-37\|The Approach: Why It Matters]] | 6-step FP Process, Client Lifetime Value, "no one buys everything at one go" |
+| 37 | [[day-37\|The Approach: Cold, Warm, Follow-Up & Nurture]] | 6-step FP Process, Client Lifetime Value, "no one buys everything at one go" |
 | 38 | [[day-38\|Natural Market vs Referred Leads]] | Market survey script, objection handling, ABCD Four Promises, referral asks |
 | 39 | [[day-39\|Building the Prospect List - Project 1000]] | 10-category list, priority A/B/C, 100->8-15 conversion funnel |
 | 40 | [[day-40\|Digital Influence: Setting Up Your Presence]] | 4-stage Social Media Journey, platform positioning, two-prong content strategy |

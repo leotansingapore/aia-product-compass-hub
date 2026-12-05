@@ -84,9 +84,9 @@ When a prospect says *"why not just DIY into S&P 500 / Endowus / a robo-advisor?
 
 | Layer | DIY S&P 500 (typical robo-advisor holding) | AIA ILP structure |
 |---|---|---|
-| Dividend withholding tax | 30% (US-domiciled) / 15% (Irish-domiciled) | **0% at client level** |
+| Dividend withholding tax | 30% (US-domiciled) / 15% (Irish-domiciled) | **0% at client level** (underlying funds that hold US shares still bear it inside the fund, as an Irish ETF does) |
 | USD/SGD FX risk | Full exposure; DBS forecasts SGD parity with the USD by 2040, which would cut a USD holding bought at about 1.35 by around 26% in SGD terms | SGD-denominated, hedged |
-| US estate tax on death | **40% above $60K exemption** on US-situs assets | Nominated beneficiaries, non-US-situs |
+| US estate tax on death | **Up to 40% above a $60K exemption** on US-situs assets | Nominated beneficiaries, non-US-situs |
 | Concentration risk | 100% one market | Global; S&P = ~18% of Elite Adventurous |
 | Execution on death | Family inherits an app they've never logged into | Advisor of record + coordinated estate plan |
 | Generational continuity | Liquidated at death, paid as cash | **Secondary insured** - policy continues on next life assured |

@@ -38,7 +38,7 @@ By the end of today you should be able to:
 
 The target:
 - **1000 names** in the list - built wide, sorted by temperature.
-- For **every 100 names you actively work**: 30-50 market surveys, 20 fact-finds, 8-15 closed clients.
+- For **every 100 names you actively work**: 30-40 market surveys, 20 fact-finds, 8-15 closed clients.
 - Stack that across a 1000-name list and the lifetime maths is enormous - that's the whole point of going big.
 
 **Why 1000, not 100?** Because it's a volume game. The old advice capped lists at ~100 - not because 100 was ideal, but because building and tracking more was painful by hand. Two things killed that ceiling: you can pull names out of your group chats in bulk (screenshot the member list into ChatGPT, paste into your sheet), and you can automate every follow-up (recurring Google Calendar touchpoints). The constraint is gone. More names means more shots, means more business - so you go as wide as you can.
@@ -53,7 +53,7 @@ That single line changes the chemistry of every conversation. The prospect's gua
 
 The opening you can use *only* in this window:
 
-> "Hey [name] - I've just joined a financial advisory programme. I'm pre-licensed, so I literally can't sell you anything for the next few weeks. But part of the training is doing market surveys with 20 people I trust. 30 minutes, no product talk - just trying to understand what people actually care about when it comes to money. Can I buy you coffee next week?"
+> "Hey [name] - I've just joined a financial advisory programme. I'm pre-licensed, so I literally can't sell you anything for the next few weeks. But part of the training is doing market surveys with 30 people I trust. 30 minutes, no product talk - just trying to understand what people actually care about when it comes to money. Can I buy you coffee next week?"
 
 This works for two reasons that disappear the moment you're licensed:
 
@@ -88,7 +88,7 @@ Before you start listing names, understand the three rings your contacts sit in.
 |---|---|---|
 | **Hot** | Parents, siblings, best friends - the 5 to 15 people closest to you | Easiest to meet, open, and close. Burns fast. Month 1-2 territory. |
 | **Semi-Warm** | Friends, ex-colleagues, relatives you see sometimes, old classmates you message once a year | This is **where most of your career lives**. Largest ring, lowest competition, real relationship equity. |
-| **Cold** | Strangers from ads, roadshows, cold calls, referrals | Lower conversion, transactional - but infinite supply. Day 40-42 territory. |
+| **Cold** | Strangers from ads, roadshows, cold calls | Lower conversion, transactional - but infinite supply. Day 40-42 territory. |
 
 **The mistake:** most people look for names in the Hot ring only, then stall when it's depleted. The actual mining work happens in Semi-Warm - and you can't get anywhere near 1000 from Hot alone. The target forces you out of your closest circle and into the Semi-Warm ring - your group chats, old classmates, ex-colleagues - where the real volume and the long-term pipeline live.
 
@@ -100,7 +100,7 @@ Your biggest source is already on your phone: **the WhatsApp group chats you're 
 
 Go group by group and add every name you can place. **If a group is too big to type out, screenshot the member list, drop the screenshots into ChatGPT, and ask it to pull the names into a clean list you can paste straight into your sheet.** A few screenshots of a 200-person group become a ready-made block of names in seconds - that's how you get to 1000 without grinding.
 
-Then top it up from everywhere else. These sources comfortably clear 1000 between them:
+Then top it up from everywhere else. These sources can clear 1000 between them if you go wide:
 
 | Source | Typical # of names |
 |---|---:|
@@ -116,7 +116,7 @@ Then top it up from everywhere else. These sources comfortably clear 1000 betwee
 | IG followers / LinkedIn connections you can place | 50-150 |
 | Friends-of-friends and people met at events | 20-40 |
 
-**Total:** comfortably 1000+.
+**Total:** about 500-1,000. Push the group-chat and IG rows to the top of their range to clear 1000.
 
 **The trick:** don't stop at your "usual suspects." Going wide is the whole game. Old classmates you haven't spoken to in 5 years count. Former colleagues count. Everyone in that condo group counts. The more you add, the more the funnel below pays out.
 
@@ -184,7 +184,7 @@ Not all warm-market contacts are equally valuable. Use this quick scoring to pri
 
 The biggest mistake new FCs make: **treating Project 1000 as a one-time exercise.**
 
-You build the list in Week 1. By Week 10, you've contacted everyone. What now?
+You build the list in Week 1. By Week 10, you've worked through your top names. What now?
 
 **The answer:** Project 1000 is a **living document.** It should be:
 
@@ -293,13 +293,13 @@ Ask these in the first meeting. From four data points you can extrapolate years 
 
 | Milestone | Standard duration |
 |---|---|
-| BMT | 2 months (1 month for PES E/F, ~4 months for PTB) |
+| BMT | 2 months (~4 months if you score under 61 in the pre-enlistee IPPT and do the 8-week Physical Training Phase first) |
 | POP (Passing Out Parade) | Usually a **Saturday**, ~2 months after enlistment |
 | Block leave | 1 week after POP: prospect is home every day, ideal window for a meet-up |
 | Posting results | **Friday** of block-leave week |
 | SCS (Specialist Cadet School) | 6 months |
 | OCS (Officer Cadet School) | 9 months |
-| ORD | Poly batch: ~2 years from enlistment. JC batch: 1 year 10 months |
+| ORD | ~2 years from enlistment (8 weeks shorter for those who qualify on medical fitness and pre-enlistee IPPT) |
 | University start | Usually **August** after ORD |
 | University duration | 4 years (graduation usually May) |
 
@@ -317,7 +317,7 @@ Ask these in the first meeting. From four data points you can extrapolate years 
 | 8–11 | Each new semester | 1 Aug, yearly for 4 years | "All the best for the new semester." |
 | 12 | Graduation | ~May, year 4 | "Congrats on graduating. How's the job hunt? Want to catch up?" → arrange meeting |
 
-That's 12 deliberate touches over 4–6 years, every one tied to something meaningful to the prospect, not a generic check-in. **Receptiveness rises roughly 3–4x when the prospect realises you remember the dates that mattered to them.**
+That's 12 deliberate touches over 6-7 years, every one tied to something meaningful to the prospect, not a generic check-in. **Receptiveness rises roughly 3-4x when the prospect realises you remember the dates that mattered to them.**
 
 ### The Google Calendar SOP (do it the day you meet them)
 

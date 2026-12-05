@@ -13,10 +13,10 @@ tags: [first-60-days, week-5]
 
 | Day | Title | Focus |
 |---:|---|---|
-| 25 | [[day-25\|Weekly Team Rhythms]] | Monday meeting, Thursday training, district sales builder - and your personal rhythm |
+| 25 | [[day-25\|Your Personal Weekly Rhythm]] | Monday meeting, Thursday training, district sales builder - and your personal rhythm |
 | 26 | [[day-26\|The 10X Rule in Daily Action]] | From slogan to specific daily numbers; MAD days; recovery from misses |
 | 27 | [[day-27\|Your Personal Activity Scorecard]] | Activities x Skills x Knowledge = FYC; weekly ratios; FYC x 4 benchmark |
-| 28 | [[day-28\|Time Value of Money: The Core Concept]] | 5 variables (n, i, PV, PMT, FV); financial calculator; sign conventions |
+| 28 | [[day-28\|Time Value of Money: The Complete Reference]] | 5 variables (n, i, PV, PMT, FV); financial calculator; sign conventions |
 | 29 | [[day-29\|Compounding: The 8th Wonder]] | Simple vs compound; Rule of 72; early-start premium |
 | 30 | [[day-30\|Dollar Cost Averaging]] | DCA worked example; vs lump sum; the behavioural advantage |
 

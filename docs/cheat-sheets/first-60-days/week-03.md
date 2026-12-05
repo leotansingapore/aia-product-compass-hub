@@ -31,7 +31,7 @@ Three pillars protect Human Capital. One grows Financial Capital. Together they 
 
 | Pillar | Protects against | Benchmark |
 |---|---|---|
-| **Death / Disability** | Family loses the income engine | 10-20x annual income |
+| **Death / Disability** | Family loses the income engine | 10x annual income (10-20x with young dependants or a large mortgage) |
 | **Critical Illness** *(weakest link)* | Major event + 12-24 months recovery | $100K (cancer drug treatments) + 3-5x annual income |
 | **Hospital & Accident** | Inpatient bills + outpatient injury costs | Hospital + Medishield upgrade + PA plan |
 | **Investment & Savings** | Inflation eroding capital | Global balanced strategy |
@@ -123,7 +123,7 @@ Add Career Benefit (~100% boost Y2-6) + APF (~1.5%/month from Y7) + PA renewals,
 
 ## Numbers worth memorising
 
-- **10-20x annual income** for Death/Disability coverage (TWFPS benchmark, slightly above the basic 10x rule)
+- **10x annual income** for Death/Disability coverage, 10-20x with young dependants or a large mortgage (the TWFPS benchmark)
 - **$200-400K or 5x annual income** for major CI (broken down: $100K cancer drugs + 3-5x recovery)
 - **20% investments + 10-15% insurance** = ~30% of income to *future-you*
 - **6% p.a.** - the default modest return assumption for long-horizon planning

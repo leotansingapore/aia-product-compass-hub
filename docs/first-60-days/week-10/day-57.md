@@ -46,7 +46,7 @@ Client: 35, retire at 50, current expenses $2,500/month, plan to age 85.
 | Age | Milestone |
 |---|---|
 | **55** | CPF withdrawal age - extract OA above FRS, restructure |
-| **65** | Official retirement - CPF LIFE payouts begin, zero active income |
+| **65** | CPF LIFE payouts begin, zero active income (statutory retirement age is 64, rising to 65 from 2029) |
 | **85-90** | Life-expectancy planning target (avg 83, plan to 90) |
 
 ### CPF LIFE retirement sums (2025)
@@ -91,7 +91,7 @@ Worked example, $20K/year into Global Adventurous Income Fund:
 
 ### Why this is powerful right now
 
-Fixed deposit rates are falling. Conservative investors and elderly clients are looking for income alternatives. A ~7% dividend yield with quarterly payouts is a compelling answer.
+Fixed deposit rates are falling. Conservative investors and elderly clients are looking for income alternatives. A ~7% dividend yield (not guaranteed, unlike a fixed deposit rate) with quarterly payouts is a compelling answer.
 
 ### PWV bonus structure
 
@@ -160,7 +160,7 @@ This is the key difference from PWV: **PRE is a structured drawdown plan. The ca
 | Premium type | Total premiums | Approx monthly payout |
 |---|---|---|
 | 5-year pay ($30K/year) | $150K | ~$4,773 |
-| **Single premium** | **$120K** | ~$4,000+ |
+| **Single premium** | **$120K** | ~$4,883 |
 
 Single premium has lower charges -> recommend when client has lump sum (endowment maturity, inheritance, property sale).
 
@@ -168,11 +168,11 @@ Single premium has lower charges -> recommend when client has lump sum (endowmen
 
 Total payout = monthly income x 12 x payout years. Divide by premiums paid = **return multiple**.
 
-> *"$4,883 x 12 x 15 = $878K total payout / $120K premium = **7.3x return**. That's the leverage you get from a structured retirement product vs leaving the money in fixed deposit."*
+> *"At the illustrated 8%, $4,883 x 12 x 15 = $878K total payout / $120K premium = **7.3x return**. That's the leverage you get from a structured retirement product vs leaving the money in fixed deposit."*
 
 ### PRE vs APA for retirement (the choice rule)
 
-- **APA (Pro Achiever):** also accumulates via funds, but at 65 you do a manual fund switch to Dynamic Income Fund and withdraw ~5% perpetually. **Capital preserved.**
+- **APA (Pro Achiever):** also accumulates via funds, but at 65 you do a manual fund switch to Dynamic Income Fund and withdraw ~5% perpetually. **Capital preserved as long as the fund earns at least the ~5% withdrawn.**
 - **PRE:** purpose-built for retirement drawdown with automatic structured payouts. **Capital consumed.**
 - **For younger clients (20s-30s):** APA is better - longer accumulation horizon, capital preservation.
 - **For older clients or lump-sum investors:** PRE is more suitable - structured, lower charges for this specific use case.
@@ -204,9 +204,9 @@ When the prospect says *"I'd rather DIY into S&P 500 / Endowus / Phillip / a rob
 
 | # | Risk in DIY | What AIA does | One-number hook |
 |---|---|---|---|
-| 1 | **Dividend withholding tax** - US-domiciled ETFs lose **30%** of dividends at source (Irish-domiciled: 15%; Singapore direct equity: 0%) | Hedging structure -> **no client-level DWT** inside the policy | 30% -> 0% |
+| 1 | **Dividend withholding tax** - US-domiciled ETFs lose **30%** of dividends at source (Irish-domiciled: 15%; Singapore direct equity: 0%) | **No client-level DWT** inside the policy (underlying funds that hold US shares still bear it inside the fund, as an Irish ETF does) | 30% -> 0% |
 | 2 | **Currency risk** - retirement spent in SGD, portfolio priced in USD. DBS Group Research (Oct 2025) forecasts SGD parity with the USD by 2040. If that happens, a USD holding bought at about 1.35 loses around **26%** of its value in SGD terms | SGD-denominated with currency hedging baked into the fund architecture | ~26% loss at parity |
-| 3 | **US estate tax** - **40%** above the $60K exemption for non-US persons. On $2.8M that's **~$1M gone** before heirs see a cent | Nominated beneficiaries, non-US-situs policy structure -> no US estate tax | 40% -> 0% |
+| 3 | **US estate tax** - **up to 40%** above the $60K exemption for non-US persons. On $2.8M that's **~$1M gone** before heirs see a cent | Nominated beneficiaries, non-US-situs policy structure -> no US estate tax | 40% -> 0% |
 | 4 | **Concentration risk** - S&P 500 is one market, 500 stocks | Global fund architecture. **S&P 500 is only ~18% of Elite Adventurous Index Fund** | 18% not 100% |
 | 5 | **Lost-decade risk** - 2000-2010 S&P 500 returned **-9%**; Int'l Small Cap Value returned **+191%**; Emerging Markets **+148%** | Multi-region, multi-asset exposure. Whichever cycle wins, portfolio owns it | -9% vs +191% |
 | 6 | **Execution risk on death** - robo-advisor app your family has never logged into; who sells, who files US estate tax, who handles FX? | Named beneficiary + advisor of record + pre-coordinated estate/will. One phone call, not a helpdesk | - |
@@ -215,7 +215,7 @@ When the prospect says *"I'd rather DIY into S&P 500 / Endowus / Phillip / a rob
 
 ### The DWT math worth writing on the page
 
-$2.8M portfolio x 6.3% dividend yield ~ **$3.6M of dividends over 20 retirement years**. On a US-domiciled S&P ETF: **$1.08M withheld by the IRS**. Irish-domiciled: ~$540K. AIA ILP structure: **$0 at client level**. A million-dollar gap purely from fund domicile.
+$2.8M portfolio x ~1.2% S&P 500 dividend yield ~ **$670K of dividends over 20 retirement years**. On a US-domiciled S&P ETF: **~$200K withheld by the IRS**. Irish-domiciled: ~$100K. AIA ILP structure: **$0 at client level**, though the underlying funds still bear withholding on the US dividends they receive. A six-figure gap purely from fund domicile.
 
 ### The lost-decade chart (2000-2010 receipts)
 
@@ -236,7 +236,7 @@ When the original life assured dies, the policy does not terminate. No death ben
 
 ### The clean closing line for a sophisticated DIY prospect
 
-*"The S&P 500 itself is fine. But the way most Singaporeans buy it - through a US-domiciled ETF on a robo-advisor - stacks four taxes and two execution risks on top of the market return: 30% dividend withholding, 40% estate tax above $60K, 26% potential FX drag, and the execution problem when your family has never logged into the app. The ILP structure removes all four. That's the difference - not market return, it's everything around the market return."*
+*"The S&P 500 itself is fine. But the way most Singaporeans buy it - through a US-domiciled ETF on a robo-advisor - stacks four taxes and two execution risks on top of the market return: 30% dividend withholding, up to 40% estate tax above $60K, 26% potential FX drag, and the execution problem when your family has never logged into the app. The ILP structure removes all four. That's the difference - not market return, it's everything around the market return."*
 
 ## 0f. The supplementary-charge sub-pitch
 
@@ -244,7 +244,7 @@ Most other major insurers (GE, Manulife, SingLife, Prudential, HSBC, etc.) charg
 
 The math on a $2M retirement portfolio: **0.7% x $2M = $14,000 per year** removed from the policy, every year, forever. Over a 30-year retirement, that's **$420K leaving the portfolio just to fees**.
 
-> *"GE, Manulife, SingLife, Prudential, HSBC - they all have a supplementary charge of 0.6% to 1%. On a $2M portfolio, that's $14K a year being removed. AIA doesn't have that after 65 - so the $2M can stay invested, generating $10K a month in dividend income, without the fee drag eating into it."*
+> *"GE, Manulife, SingLife, Prudential, HSBC - they all have a supplementary charge of 0.6% to 1%. On a $2M portfolio, that's $14K a year being removed. AIA doesn't have that once your 11th annual premium is paid - so the $2M can stay invested, generating $10K a month in dividend income, without the fee drag eating into it."*
 
 This is one of the strongest single sales angles in the entire wealth-accumulation conversation. **Memorise the number - 0.6 to 1% - and the $14K-on-$2M math.**
 
@@ -252,7 +252,7 @@ This is one of the strongest single sales angles in the entire wealth-accumulati
 
 When a client asks *"how much do you actually earn from this?"* - don't dodge. Run the linearisation math out loud:
 
-> *"Let me show you. On a $200/month plan over 40 years, you put in roughly $6,194 of premium across the lifetime. After bonuses, that effectively becomes around $3,000 in lifetime distribution costs to me. Divide that by 40 years x 12 months = **about $1 per month** I earn from your policy. You meanwhile are getting roughly $600/month of value back. So this isn't me selling you a high-margin product - this is structurally a relationship plan."*
+> *"Let me show you. On a $200/month plan over 40 years, you put in about $96,000 of premium, and my distribution cost across the lifetime is roughly $6,194. After bonuses, that effectively becomes around $3,000 in lifetime distribution costs to me. Divide that by 40 years x 12 months = **about $6 per month** I earn from your policy. You meanwhile are getting roughly $600/month of value back. So this isn't me selling you a high-margin product - this is structurally a relationship plan."*
 
 Same calculation can be reframed as a **fraction**: *"For every dollar of value you get, I earn maybe one cent. AIA is essentially losing money selling this to convert it into a long-term relationship."*
 
@@ -313,12 +313,12 @@ Worked example: 40-year-old, $1M death cover to age 70.
 |---|---|---|
 | Annual premium | $12,000 | $1,967 |
 | Total premiums | $120K | ~$60K |
-| At age 70 if nothing happens | Investment value **~$339K** | **$0 - nothing back** |
-| Net cost | $120K paid - $339K = **profit ~$219K** | **$60K lost** |
+| At age 70 if nothing happens | Projected investment value **~$339K** (not guaranteed) | **$0 - nothing back** |
+| Net cost | $120K paid - $339K = **projected profit ~$219K** | **$60K lost** |
 
 > **The pitch:** *"Option 1 - pay $60K over 30 years, get nothing back if you outlive the term. Option 2 - pay $120K over 10 years, double the cost, but you potentially get back 2x your premiums plus profit. Which would you prefer?"*
 
-The trick is the framing: PWE's higher premium is *visible*, but the $339K return at 70 is *bigger and earned*. Most clients pick Option 2 once the math is on paper.
+The trick is the framing: PWE's higher premium is *visible*, but the $339K projected at 70 is *bigger, though not guaranteed*. Most clients pick Option 2 once the math is on paper.
 
 ### Underwriting classes - the "fight for Preferred Plus" angle
 
@@ -339,7 +339,7 @@ Worked example: 40-year-old, $1M sum assured, single premium, Elite Adventurous,
 
 - Single premium: ~$69K (vs ~$80K at standard rate)
 - **Leverage: $69K -> $1M = ~14.5x**
-- At 65 (4% return): investment value ~$75K (lose only ~$5K)
+- At 65 (4% return): investment value ~$75K against the ~$80K standard-rate premium (lose only ~$5K)
 - At 65 (8% return): investment value ~$254K (significant profit)
 
 ### PWE sales applications
@@ -447,7 +447,7 @@ By the end of today you should be able to:
 
 1. **Explain** how an ILP actually works mechanically - premiums, allocation, fees, unit accumulation.
 2. **Identify** the 3 client profiles where ILPs are genuinely appropriate - and the 3 where they're not.
-3. **Illustrate** ILP projections honestly, including guaranteed and non-guaranteed scenarios.
+3. **Illustrate** ILP projections honestly, at both illustrated rates, none of them guaranteed.
 
 ---
 
@@ -518,8 +518,10 @@ A typical ILP premium breakdown (illustrative):
 ### The disclosure discipline
 
 Always show clients the **Benefit Illustration** that shows both:
-- **Guaranteed** surrender values (low - only guaranteed minimum).
-- **Non-guaranteed** projected values (higher, based on illustrated rates like 4% and 8%).
+- The **lower** projected values (illustrated at 4%).
+- The **higher** projected values (illustrated at 8%).
+
+Neither is guaranteed: ILP surrender values move with the funds.
 
 Never present only the optimistic scenario. Clients who later feel misled cause complaints, claw-backs, and reputation damage.
 
@@ -569,11 +571,11 @@ When recommending an ILP, use this disclosure framework:
 
 > "Here's how this plan works mechanically:
 >
-> - You pay $[X]/month. The first 2-3 years have higher charges - about 30-40% of premium goes to insurance costs and fees. This reduces over time. By Year 4, nearly all your premium goes into the funds.
+> - You pay $[X]/month. The first 2-3 years have higher charges - in Year 1, half or more of your premium can go to insurance costs and fees. This reduces over time. By Year 4, nearly all your premium goes into the funds.
 >
 > - The funds are [brief description of selected funds]. Historical return is [X-Y%] but returns are **not guaranteed** - they can go up or down based on markets.
 >
-> - Looking at the illustration: at a projected 4% return, your value in 20 years is $[A]. At 8%, it's $[B]. The guaranteed floor is $[C]. Markets could do worse than 4%, so $[C] is the worst case we should plan for.
+> - Looking at the illustration: at a projected 4% return, your value in 20 years is $[A]. At 8%, it's $[B]. Neither is guaranteed, and markets could do worse than 4%, so your value could end up below $[A].
 >
 > - If you surrender before Year 10, you'll likely get back **less than you paid**. This plan only makes sense if you're committed to 15+ years.
 >
@@ -644,16 +646,16 @@ This transparency builds trust. A client who chooses an ILP after this conversat
 
 2. **Your teammate's ILP presentation explains the higher charges in the first years, shows only the 8% projection because "the 4% column looks weak", warns that surrender before year 10 likely returns less than paid, and states the death benefit. Which part will cause trouble later?**
  - A) Warning about charges in the first years, which may scare the client off
- - B) Showing only the 8% projection, leaving out the 4% and guaranteed values (correct)
+ - B) Showing only the 8% projection and leaving out the 4% column (correct)
  - C) Warning that early surrender likely returns less than the client paid in
  - D) Stating the death benefit, which pulls focus away from the investment side
 
- **Why:** The illustration has to show the guaranteed values and both projected rates, so the client plans around the low case too. A client sold on 8% who later sees much less feels misled, and that's where complaints and claw-backs come from. A and C feel like they cost the sale, but they're the honest parts that make the decision the client's own.
+ **Why:** The illustration has to show both projected rates, 4% and 8%, so the client plans around the low case too. A client sold on 8% who later sees much less feels misled, and that's where complaints and claw-backs come from. A and C feel like they cost the sale, but they're the honest parts that make the decision the client's own.
 
 3. **A prospect, 30, has a 25-year horizon, but says she'd lose sleep if her savings dropped 20% and wants to know what she's guaranteed to get. What fits her?**
  - A) An ILP in a conservative fund mix, since the bonds will soften any drop
  - B) An ILP, since 25 years is long enough to ride out any market fall
- - C) An ILP, showing her only the guaranteed column so she feels secure
+ - C) An ILP, showing her only the 4% column so she feels secure
  - D) An endowment or CPF top-ups, since an ILP can't give her a floor (correct)
 
  **Why:** A long horizon is only one test. A client who can't stomach a drop and wants a guarantee fits the risk-averse profile, and any one of the three wrong profiles rules out an ILP. A is tempting because it sounds like a fix, but even a conservative mix is fund-linked with no guaranteed return. B lets the horizon outweigh what she told you.

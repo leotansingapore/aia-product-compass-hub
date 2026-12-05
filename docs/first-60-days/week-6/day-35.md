@@ -248,4 +248,4 @@ Certain products handle inflation better than others. Keep this in mind:
 ## Related
 
 - Previous: [[day-34|Day 34 - What Are Investments?]]
-- Next: [[day-36|Day 36 - TVM & Investment Practice Problems]]
+- Next: [[day-36|Day 36 - TVM Mastery Drill: Live Client Speed Test]]

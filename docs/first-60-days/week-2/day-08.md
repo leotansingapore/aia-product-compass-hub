@@ -55,7 +55,7 @@ Here is the single most important chart a new FC must internalise: FC income ver
 **What this chart shows:**
 
 - Year 1: You earn less than your corporate peer. This is the trap - most people quit here.
-- Year 2: You catch up. Many careers cross over around here.
+- Year 2: You close the gap. Many careers cross over between Year 2 and Year 3.
 - Year 3+: The curve bends. You pull ahead, and the gap widens every year because of two compounding forces:
   1. **Skill compounding** - better prospecting + sales = more income per hour worked.
   2. **Passive income** - renewal commissions from prior clients show up regardless of what you do this month.
@@ -100,7 +100,7 @@ Most new FCs obsess about **effort** (hours worked, calls made). The ones who br
 
 | Infrastructure element | What it looks like |
 |---|---|
-| **CRM discipline** | Every meeting has a note within 24 hours. No exceptions. |
+| **CRM discipline** | Every meeting has a note in the CRM within 30 minutes of ending. No exceptions. |
 | **Content/posting system** | One piece of public content per week, produced by a repeatable template |
 | **Referral workflow** | Every closed client has a referral ask within 60 days |
 | **Study rhythm** | Fixed weekly time for product + SPIN + CPF study |

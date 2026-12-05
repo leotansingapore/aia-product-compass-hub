@@ -73,7 +73,7 @@ The three classes are defined by what happens *between* pay cheques, not by sala
 
 **The 60-second asset test:** does it put money INTO your pocket -> asset. Does it take money OUT -> liability. A primary home with mortgage, a car, a luxury watch, a country-club membership - all liabilities by this test. Rental property with positive cashflow, dividend-paying stocks, CPF, **FC renewal commissions** - all real assets.
 
-**Same income, 4x net worth example.** Person A: $1.1M condo with $900K mortgage + Tesla on loan + watches + ILP = ~$300-350K real net worth. Person B: $800K paid-off HDB + used car + CPF $200K + investments $250K + retirement plan $80K = ~$1.3M. Same $180K/year income. Person A *looks* richer. Person B *is* roughly 4x wealthier.
+**Same income, 3x net worth example.** Person A: $1.1M condo with $900K mortgage + Tesla on loan + watches + CPF $150K + ILP = ~$400K real net worth. Person B: $800K paid-off HDB + used car + CPF $200K + investments $250K + retirement plan $80K = ~$1.3M. Same $180K/year income. Person A *looks* richer. Person B *is* more than 3x wealthier.
 
 ## Job A vs Job B - the diagnostic for every fact-find
 

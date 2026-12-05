@@ -18,14 +18,14 @@ tags: [first-60-days, week-2]
 | 9 | [[day-09\|The Poor, The Middle Class, and The Rich]] | Class defined by cash-flow behaviour, not salary |
 | 10 | [[day-10\|Your Greatest Purchase = Freedom]] | The freedom formula, the pyramid, the freedom number |
 | 11 | [[day-11\|The Cashflow Quadrant]] | E / S / B / I - and why this career crosses quadrants |
-| 12 | [[day-12\|The Financial Freedom Pyramid]] | The 5-level diagnostic you'll use in every meeting |
+| 12 | [[day-12\|The Financial Freedom Pyramid]] | The 4-level diagnostic you'll use in every meeting |
 
 ## What you should have learnt by now
 
 - The [**five segments**](/learning-track/first-60-days/day/7) of the insurance industry and how AIA is positioned inside them.
 - Why [**class is a cashflow behaviour**](/learning-track/first-60-days/day/9), not a salary figure - and how that changes the conversation with a client.
 - The [**freedom formula**](/learning-track/first-60-days/day/10) and what the **freedom number** actually represents for an individual or household.
-- How to map any household onto the [**5-level Financial Freedom Pyramid**](/learning-track/first-60-days/day/12) (Security -> Freedom -> Wealth).
+- How to map any household onto the [**4-level Financial Freedom Pyramid**](/learning-track/first-60-days/day/12) (Security -> Freedom -> Wealth).
 - The [**Cashflow Quadrant**](/learning-track/first-60-days/day/11) (E/S/B/I) and why this career forces a crossing from left side to right side.
 - The real product you're selling: [**freedom, not insurance**](/learning-track/first-60-days/day/10).
 

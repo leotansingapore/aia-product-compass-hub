@@ -18,7 +18,7 @@ tags: [first-60-days, week-6]
 | 33 | [[day-33\|Understanding CPF]] | 4 accounts, contribution rates, ages 55 & 65, CPF LIFE |
 | 34 | [[day-34\|What Are Investments?]] | Investing vs speculation, 5 product categories, risk matching |
 | 35 | [[day-35\|Inflation: The Silent Wealth Killer]] | Nominal vs real returns, category-specific inflation, the "keeping it safe" reframe |
-| 36 | [[day-36\|TVM & Investment Practice Problems]] | 10 worked problems + timed speed test |
+| 36 | [[day-36\|TVM Mastery Drill: Live Client Speed Test]] | 10 worked problems + timed speed test |
 
 ## What you should have learnt by now
 

@@ -41,9 +41,9 @@ Memorise this map. It's the schematic David uses in Module 2 to navigate the ent
 
 ### A&H - Accident & Health (no cash value)
 
-Solidaire, Platinum Accident Care, Stork Protector (children), Hospital Income, HCC Cash Protector.
+Solitaire PA, Platinum Accident Care, Stork Protector (children), Hospital Income, HCC Cash Protector.
 
-> **The "fries and Coke" rule:** A&H is the side order to the GPP/PLP "burger." Low cost (~$50/month max), always packaged in. Don't propose without it.
+> **The "fries and Coke" rule:** A&H is the side order to the GPP/PLP "burger." Low cost (~$50-$70/month), always packaged in. Don't propose without it.
 
 ### Disability Income
 
@@ -74,7 +74,7 @@ For a worked example of an $8,500/month income earner ($102K/year):
 | Coverage | Guideline | Example ($102K/year income) |
 |---|---|---|
 | **Premature Death / TPD** | 10x gross annual income + major liabilities | $1M + $400K mortgage = **$1.4M** |
-| **Critical Illness** | 3-5x annual income + **$100K buffer** | **$300K-$500K** |
+| **Critical Illness** | 5x annual income (major CI) + 2x (early CI) | **~$510K major + ~$204K early** |
 | **Accident** | 5x annual income | **$500K** |
 | **Hospitalisation** | Based on ward preference | Private vs subsidised |
 
@@ -82,11 +82,11 @@ For a worked example of an $8,500/month income earner ($102K/year):
 
 **TPD** is typically tacked onto death coverage at **75% of the sum assured**.
 
-The $100K buffer on CI specifically funds **cancer drug treatments not covered by the hospital plan** (one vial can cost ~$10K per dose). The 3-5x income covers the recovery period when the client can't work - so the total benchmark is "$100K + 3-5x income" or equivalently "$200-400K or 5x income," which is the same coverage in two different framings.
+Module 2 frames CI as "$100K buffer + 3-5x income": the $100K funds **cancer drug treatments not covered by the hospital plan** (one vial can cost ~$10K per dose) and the multiple covers the recovery period when the client can't work. This course uses 5x for major CI plus 2x for early CI (section 3), which holds that buffer inside the major CI figure.
 
 ## 0b. Product deep-dive - GPP (Guarantee Protect Plus)
 
-The cornerstone whole-life par plan. Pays into the par fund, returns 7/8 of bonuses to policyholders. Limited-pay (15/20/25 years), covered for life. **Has cash value.**
+The cornerstone whole-life par plan. Pays into the par fund, which by MAS rules gives at least 9/10 of distributed profits to policyholders as bonuses. Limited-pay (15/20/25 years), covered for life. **Has cash value.**
 
 ### The multiplier mechanism (the part most new FCs misexplain)
 
@@ -126,7 +126,7 @@ The framing of *"$1,600 more for $275K more"* converts dramatically more than pr
 
 ### The yield reality (be honest with clients)
 
-GPP at age 65, with par fund earning 4.25%, yields **~2.15%** to the policyholder. That's savings/fixed-deposit territory - *not* endowment-level (3.5-3.8%) or ILP-level (7-8%).
+GPP at age 65, with par fund earning 4.25%, yields **~2.15%** to the policyholder. That's savings/fixed-deposit territory - *not* endowment-level (3.5-3.8%) or the 4-8% an ILP is illustrated at (not guaranteed).
 
 > **GPP is a protection product with savings - not a savings product.** Mis-position it as a savings product and you'll lose the case to a comparison-shopper.
 
@@ -213,7 +213,7 @@ Two benefits stack on top of the base:
 
 ### How UCC fits into a package
 
-UCC is *not* a standalone protection. It's a complement:
+UCC is a standalone CI plan, but *not* a full protection plan on its own. It's a complement:
 
 - **GPP $200-300K (with CI rider) + UCC $100K** = comprehensive multi-claim CI at affordable premiums
 - **SFT (high sum, low cost) + UCC** = max death + multi-claim CI, lowest total premium
@@ -265,7 +265,7 @@ Most clients believe their existing protection covers accident outcomes. It does
 | **Plan 3** | ~$596 | $1.5M | ~$1.63/day |
 | **Plan 4** | ~$856 | $2.25M | ~$2.34/day |
 
-The daily-cost reframe is the close. *"Plan 4 is $2.34 a day - less than half a kopi-O at the kopitiam - for $2.25 million in cover and unlimited outpatient claims."*
+The daily-cost reframe is the close. *"Plan 4 is $2.34 a day - about two kopi-O at the kopitiam - for $2.25 million in cover and unlimited outpatient claims."*
 
 ### The "4× price / 7× coverage" comparison
 
@@ -301,7 +301,7 @@ For a 30M, $8.5K/month income, $1M death need, $500K CI need:
 | **GPP** (2x or 3x multiplier) | $300-500K death + CI rider | Foundation - whole life with cash value | $7,000-$9,000 |
 | **SFT** (level term to 65) | $500-700K death + $250K CI | Top up death cover affordably | $1,500-$2,000 |
 | **UCC** (to 65 or 75) | $100-200K multi-claim CI | Multi-claim CI protection | $900-$1,500 |
-| **A&H** (Solidaire / PAC) | Accident cover | Outpatient, TCM, dismemberment | ~$50/month |
+| **A&H** (Solitaire PA / PAC) | Accident cover | Outpatient, TCM, dismemberment | ~$50-$70/month |
 | **HealthShield Gold Max A + riders** | Private hospitalisation | Medical expenses | Base Medisave-payable up to the AWL (cash above it); riders in cash |
 
 The package layers together: GPP as the cornerstone, SFT for cheap death-coverage top-up, UCC for multi-claim CI, A&H for outpatient, HealthShield for hospitalisation. **Never propose without all five categories represented** - the gap on the missing category becomes the comparison shop.
@@ -326,22 +326,22 @@ Before you sell any private hospitalisation upgrade, the client needs to underst
 | Item | Limit |
 |---|---|
 | Ward fee | $830/day |
-| ICU | $5,000/day |
+| ICU | $5,140/day |
 | Surgical procedures | Table 1-7 (max ~$3,900 for the most complex) |
 | Cancer drug treatment | Subject to Cancer Drug List (CDL) limits |
-| **Deductible** | $2,000 (for B2 ward and above, age 80 and below) |
+| **Deductible** | $2,000 (C ward), $2,500 (B1/B2), $3,500 (A ward or private), age 80 and below |
 | **Co-insurance** | 3-10% after the deductible |
 
 ### How deductible + co-insurance actually work
 
 Worked example, $20K hospital bill on plain MediShield Life:
 
-1. Minus **$2,000 deductible** (you pay)
-2. Remaining $18,000 -> **co-insurance ~10% (~$1,800 you pay)**
-3. MediShield Life covers the rest (~$16,200)
-4. **Out-of-pocket: ~$3,800**
+1. Minus **$2,000 deductible** (C ward; you pay)
+2. Remaining $18,000 -> **co-insurance 10% on the first $3,000, 5% on the next $5,000, 3% on the last $10,000 (~$850 you pay)**
+3. MediShield Life covers the rest (~$17,150)
+4. **Out-of-pocket: ~$2,850**
 
-That $3,800 hits even a healthy 35-year-old with a $20K bill. The point of an Integrated Shield Plan (and the VitalHealth Pro rider) is to absorb most of that out-of-pocket exposure.
+That $2,850 hits even a healthy 35-year-old with a $20K bill. The point of an Integrated Shield Plan (and the VitalHealth Pro rider) is to absorb most of that out-of-pocket exposure.
 
 ## 0h2. HealthShield Gold Max - AIA's Integrated Shield Plan
 

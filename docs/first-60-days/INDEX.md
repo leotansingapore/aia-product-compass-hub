@@ -54,10 +54,10 @@ tags: [first-60-days]
 
 ### Week 5 - Operating Rhythms & Daily Discipline
 *Weekly rhythms, scorecards, and the first steps into Time Value of Money.*
-- [ ] [[week-5/day-25|Day 25 - Weekly Team Rhythms]]
+- [ ] [[week-5/day-25|Day 25 - Your Personal Weekly Rhythm]]
 - [ ] [[week-5/day-26|Day 26 - The 10X Rule in Daily Action]]
 - [ ] [[week-5/day-27|Day 27 - Your Personal Activity Scorecard]]
-- [ ] [[week-5/day-28|Day 28 - Time Value of Money: The Core Concept]]
+- [ ] [[week-5/day-28|Day 28 - Time Value of Money: The Complete Reference]]
 - [ ] [[week-5/day-29|Day 29 - Compounding: The 8th Wonder]]
 - [ ] [[week-5/day-30|Day 30 - Dollar Cost Averaging]]
 - -> [[week-5/README|Week 5 Summary]]
@@ -69,12 +69,12 @@ tags: [first-60-days]
 - [ ] [[week-6/day-33|Day 33 - Understanding CPF]]
 - [ ] [[week-6/day-34|Day 34 - What Are Investments?]]
 - [ ] [[week-6/day-35|Day 35 - Inflation: The Silent Wealth Killer]]
-- [ ] [[week-6/day-36|Day 36 - TVM & Investment Practice Problems]]
+- [ ] [[week-6/day-36|Day 36 - TVM Mastery Drill: Live Client Speed Test]]
 - -> [[week-6/README|Week 6 Summary]]
 
 ### Week 7 - The Approach & Digital Prospecting
 *From knowledge to activity. How you get from zero to a full calendar.*
-- [ ] [[week-7/day-37|Day 37 - The Approach: Why It Matters]]
+- [ ] [[week-7/day-37|Day 37 - The Approach: Cold, Warm, Follow-Up & Nurture]]
 - [ ] [[week-7/day-38|Day 38 - Natural Market vs Referred Leads]]
 - [ ] [[week-7/day-39|Day 39 - Building the Prospect List: Project 1000]]
 - [ ] [[week-7/day-40|Day 40 - Digital Influence: Setting Up Your Presence]]

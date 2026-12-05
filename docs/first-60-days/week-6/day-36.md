@@ -136,5 +136,5 @@ If all four are ticked, you're ready to use TVM in a real prospect meeting. **Do
 - Previous: [[day-35|Day 35 - Inflation: The Silent Wealth Killer]]
 - Source material: [[../week-5/day-28|Day 28 - TVM Complete Reference]]
 - Practice warm-up: [[day-31|Day 31 - TVM Practice Day]]
-- Next: [[../week-7/day-37|Day 37 - The Approach: Why It Matters]]
+- Next: [[../week-7/day-37|Day 37 - The Approach: Cold, Warm, Follow-Up & Nurture]]
 - Week 6 summary: [[README|Week 6 - Financial Fundamentals]]
