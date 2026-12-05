@@ -138,7 +138,6 @@ export function AIFlowChat({ nodes, edges, flowTitle, onFlowUpdated }: AIFlowCha
               <div className="text-center py-4 text-muted-foreground text-xs space-y-2">
                 <Sparkles className="h-8 w-8 mx-auto opacity-30" />
                 <p className="font-medium text-foreground text-sm">Ask AI to improve your flow</p>
-                <p>Tell me what to add, remove, or change in plain English.</p>
                 <div className="flex flex-wrap gap-1 justify-center mt-3">
                   {QUICK_PROMPTS.map(p => (
                     <button key={p}
