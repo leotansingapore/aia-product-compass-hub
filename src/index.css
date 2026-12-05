@@ -855,3 +855,16 @@
 .dark .f14-income {
   --inc-active: #5b7fff;
 }
+
+/* React Flow ships white zoom controls and minimap; follow the app theme. Unlayered and scoped so it beats reactflow/dist/style.css, which loads later. */
+.react-flow .react-flow__controls-button {
+  background: hsl(var(--card));
+  border-bottom-color: hsl(var(--border));
+  fill: hsl(var(--foreground));
+}
+.react-flow .react-flow__controls-button:hover {
+  background: hsl(var(--muted));
+}
+.react-flow .react-flow__minimap {
+  background-color: hsl(var(--card));
+}
