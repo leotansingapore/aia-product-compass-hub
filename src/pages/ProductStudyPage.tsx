@@ -498,7 +498,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
               <div className="mt-6 rounded-xl border border-primary/25 bg-gradient-to-br from-primary/5 to-transparent p-4 sm:p-5">
                 <p className="text-sm font-semibold">Ready for the real thing?</p>
                 <p className="text-xs text-muted-foreground mt-1.5 mb-4 max-w-lg leading-relaxed">
-                  When practice feels easy, take the exam. It records your score on your profile.
+                  The exam records your score on your profile.
                 </p>
                 <Button variant="default" size="sm" className="gap-2" onClick={() => navigate(`/product/${productSlug}/exam`)}>
                   Go to exam

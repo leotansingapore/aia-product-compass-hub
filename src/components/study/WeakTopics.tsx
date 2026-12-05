@@ -35,8 +35,7 @@ export function WeakTopics({ stats, onDrill }: { stats: TopicStat[]; onDrill: (c
   if (stats.length === 0) return null;
   return (
     <section aria-labelledby="weak-topics-heading" className="rounded-lg border bg-card p-4 shadow-sm mb-4">
-      <h2 id="weak-topics-heading" className="text-sm font-medium mb-1">Weak topics</h2>
-      <p className="text-xs text-muted-foreground mb-3">Your answers so far, weakest first.</p>
+      <h2 id="weak-topics-heading" className="text-sm font-medium mb-2">Weak topics</h2>
       <ul className="divide-y">
         {stats.map((t) => (
           <li key={t.category} className="flex items-center justify-between gap-3 py-1.5">
