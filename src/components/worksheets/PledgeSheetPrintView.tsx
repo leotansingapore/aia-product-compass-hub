@@ -152,8 +152,9 @@ export default function PledgeSheetPrintView({ values }: { values: WorksheetValu
           <tr>
             <td className="redlabel" rowSpan={5}>My Current Year Production Goals</td>
             <td className="colhdr"> </td>
-            <td className="colhdr">Minimum</td>
-            <td className="colhdr">Stretched</td>
+            {/* Fixed widths: a long Clubs answer otherwise squeezes one column until its header breaks mid-word. */}
+            <td className="colhdr" style={{ width: "20%" }}>Minimum</td>
+            <td className="colhdr" style={{ width: "20%" }}>Stretched</td>
           </tr>
           <tr>
             <td className="rowname">Life FYC</td>
