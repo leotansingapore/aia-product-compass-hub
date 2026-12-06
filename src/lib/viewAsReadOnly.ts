@@ -1,7 +1,7 @@
 // "View as a person": while an admin is signed in as someone else, nothing saves.
 // Imported first in main.tsx: supabase-js captures `fetch` when its client is created,
 // so the guard must be in place before src/integrations/supabase/client.ts loads.
-// Entering and leaving the view reload the page, so the state is fixed for a page's life.
+// The guard checks on every request: a tab opened before viewing started shares the same session.
 
 export const VIEW_AS_KEY = 'view-as-person';
 
@@ -25,8 +25,24 @@ export function readViewAsPerson(): ViewAsPerson | null {
   }
 }
 
-// RPCs that only read. Everything else (update_*, create_*, api_*) is a write.
-const READ_RPC = /^(get|has|is|check|search|count|list)_/;
+// RPCs that only read, by exact name, so a new RPC is blocked until it is known to only read.
+const READ_RPCS = new Set([
+  'get_cohort_display_names',
+  'get_core_video_catalog',
+  'get_learner_completed_items',
+  'get_learner_leaderboard',
+  'get_learning_leaderboard',
+  'get_team_progress',
+  'get_user_admin_role',
+  // Product analytics, for a master admin viewing another admin.
+  'app_daily_active',
+  'app_event_volume',
+  'app_feature_adoption',
+  'app_feature_detail',
+  'app_retention_cohorts',
+  'app_usage_overview',
+  'app_user_engagement',
+]);
 // Edge functions that only read. The rest write, send or spend AI credits.
 const READ_FUNCTIONS = new Set(['aia-training-directory', 'recap-video-proxy']);
 
@@ -44,7 +60,7 @@ export function isBlockedWrite(url: string, method: string): boolean {
   const path = u.pathname;
   // Token refresh and sign-out stay open; PUT /user would change their email or password.
   if (path.startsWith('/auth/v1/')) return m === 'PUT';
-  if (path.startsWith('/rest/v1/rpc/')) return !READ_RPC.test(path.slice('/rest/v1/rpc/'.length));
+  if (path.startsWith('/rest/v1/rpc/')) return !READ_RPCS.has(path.slice('/rest/v1/rpc/'.length));
   if (path.startsWith('/storage/v1/object/sign/') || path.startsWith('/storage/v1/object/list/')) return false;
   if (path.startsWith('/functions/v1/')) return !READ_FUNCTIONS.has(path.split('/')[3] ?? '');
   return true;
@@ -60,14 +76,16 @@ const blockedResponse = () =>
     { status: 403, headers: { 'Content-Type': 'application/json' } },
   );
 
-if (typeof window !== 'undefined' && readViewAsPerson()) {
+if (typeof window !== 'undefined') {
   const realFetch = window.fetch.bind(window);
   window.fetch = (input: RequestInfo | URL, init?: RequestInit) => {
-    const url = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
-    const method = init?.method ?? (input instanceof Request ? input.method : 'GET');
-    if (isBlockedWrite(url, method)) {
-      console.warn(`[view-as] blocked ${method} ${url}`);
-      return Promise.resolve(blockedResponse());
+    if (readViewAsPerson()) {
+      const url = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+      const method = init?.method ?? (input instanceof Request ? input.method : 'GET');
+      if (isBlockedWrite(url, method)) {
+        console.warn(`[view-as] blocked ${method} ${url}`);
+        return Promise.resolve(blockedResponse());
+      }
     }
     return realFetch(input, init);
   };
