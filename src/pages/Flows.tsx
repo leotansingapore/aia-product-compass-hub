@@ -1,5 +1,6 @@
 import { lazy, Suspense, useState } from "react";
 import { Link } from "react-router-dom";
+import { useStickyTab } from "@/hooks/useStickyTab";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { BrandedPageHeader } from "@/components/layout/BrandedPageHeader";
 import { ScriptsHubHeaderTabs } from "@/components/scripts/ScriptsTabBar";
@@ -91,6 +92,8 @@ function BranchCard({ branch }: { branch: FlowBranch }) {
 
 function FlowCard({ flow, defaultOpen }: { flow: AppointmentFlow; defaultOpen: boolean }) {
   const [open, setOpen] = useState(defaultOpen);
+  // One pick for every flow card, remembered: ?view=visual, else the last pick, else Text.
+  const [flowView, setFlowView] = useStickyTab("view", "flows-view", ["text", "visual"], "text");
   return (
     <section className="rounded-2xl border bg-card shadow-sm overflow-hidden">
       <button
@@ -121,7 +124,7 @@ function FlowCard({ flow, defaultOpen }: { flow: AppointmentFlow; defaultOpen: b
 
       {open && (
         <div className="border-t bg-muted/10 p-4 md:p-5">
-          <Tabs defaultValue="text" className="w-full">
+          <Tabs value={flowView} onValueChange={setFlowView} className="w-full">
             <TabsList className="mb-4">
               <TabsTrigger value="text" className="text-xs">Text</TabsTrigger>
               <TabsTrigger value="visual" className="text-xs">Visual map</TabsTrigger>

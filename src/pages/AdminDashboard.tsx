@@ -28,21 +28,16 @@ const PanelFallback = () => (
   </div>
 );
 import { Users, Video, Brain, MessageSquare, Trophy, BookOpen, GraduationCap, BarChart3, Inbox, FolderTree, LineChart } from 'lucide-react';
-import { useSearchParams } from 'react-router-dom';
+import { useStickyTab } from '@/hooks/useStickyTab';
 import { useSimplifiedAuth } from '@/hooks/useSimplifiedAuth';
 import { isProductAnalyticsAdmin } from '@/lib/productAnalyticsAccess';
 import { ProductAnalyticsPanel } from '@/components/product-analytics/ProductAnalyticsPanel';
 
+const ADMIN_TABS = ['users', 'video-progress', 'performance', 'question-bank', 'leaderboard', 'tier-requests', 'feedback', 'categories', 'product'] as const;
+
 export default function AdminDashboard() {
-  const [searchParams, setSearchParams] = useSearchParams();
   // The tab lives in the URL, so a link to ?tab=feedback switches tabs even when the dashboard is already open.
-  const tab = searchParams.get('tab') || 'users';
-  const setTab = (value: string) =>
-    setSearchParams((prev) => {
-      const next = new URLSearchParams(prev);
-      next.set('tab', value);
-      return next;
-    }, { replace: true });
+  const [tab, setTab] = useStickyTab('tab', 'admin-tab', ADMIN_TABS, 'users');
   const needsYou = useAdminNeedsYou();
   const tabListRef = useRef<HTMLDivElement>(null);
   // The tab row scrolls sideways on a phone, so a link to a later tab (?tab=feedback) opened with it out of sight.

@@ -5,6 +5,7 @@ Any state a learner would come back to, send to someone, or be sent to by a job 
 Rules every page follows:
 
 - Defaults stay out of the URL. `/product/training-meetings` and `?tab=course-content` open the same screen.
+- Tabs and views marked remembered open on the learner's last pick when the link names none (per device, `useStickyTab`). A link that names one always wins.
 - Unknown or stale values are ignored and the page falls back to its default. Old links never error.
 - Filters, tabs and search replace the history entry. Changing lesson replaces too, so Back leaves the course.
 - Param names never change once shipped. To rename one, keep reading the old name.
@@ -36,13 +37,19 @@ Found by the deep-links audit on 2026-10-16. Values are whatever the page code a
 
 | Page | Path | Query params |
 |---|---|---|
-| Admin dashboard | `/admin` | `tab` |
+| Admin dashboard | `/admin` | `tab` (remembered), `view` on the Product tab (remembered), `days` |
 | CMFAS exams | `/cmfas-exams/:workspaceMode/:slideSlug` | `mode` |
 | Case vault | `/case-vault` | `case` |
 | Concept cards | `/concept-cards` | `q` |
 | Library | `/library` | `tab` |
 | Review all | `/review-all` | `product`, `bank`, `category`, `q` |
-| Roleplay | `/roleplay` | `tab` |
+| Roleplay | `/roleplay` | `tab` (`pitch-analysis`; remembered) |
+| Playbooks | `/playbooks` | `tab` (`favourites`, `others`, `hidden`; remembered) |
+| Appointment flows | `/appointment-flows` | `view` (`visual`; remembered) |
+| Leaderboard | `/leaderboard`, `/leaderboard/tracker` | none; admins' bare link opens the tab used last |
+| Pre-RNF | `/learning-track/pre-rnf/assignments` | `view` (`checklist`; remembered) |
+| Post-RNF | `/learning-track/post-rnf/:tab` | none; the bare `/learning-track/post-rnf` opens the tab used last |
+| First 60 Days admin | `/learning-track/admin/first-60-days` | `tab` (`urls`, `submissions`; remembered) |
 | Scripts course | `/scripts/course` | `lesson` |
 | Scripts and objections | `/scripts/:scriptId`, `/objections` | `v`, `q`, `category`, `audience`, `role`, `tag` |
 | Servicing | `/servicing/:scriptId` | `q`, `category`, `audience`, `role`, `tag` |

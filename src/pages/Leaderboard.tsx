@@ -508,7 +508,11 @@ export default function Leaderboard() {
   const admin = isAdmin() || isMasterAdmin();
   const { tab } = useParams<{ tab?: string }>();
   const navigate = useNavigate();
-  const activeTab = tab === "tracker" ? "tracker" : "rankings";
+  // A bare /leaderboard opens the tab an admin used last. Written straight to storage:
+  // the tab switch changes route and remounts this page before a state updater would run.
+  let savedTab: string | null = null;
+  try { savedTab = localStorage.getItem("leaderboard-tab"); } catch { /* storage blocked */ }
+  const activeTab = tab === "tracker" || (!tab && admin && savedTab === "tracker") ? "tracker" : "rankings";
   const scopedTier =
     tier === "explorer" || tier === "papers_taker" || tier === "post_rnf"
       ? tier
@@ -587,9 +591,10 @@ export default function Leaderboard() {
       {admin ? (
         <Tabs
           value={activeTab}
-          onValueChange={(v) =>
-            navigate(v === "tracker" ? "/leaderboard/tracker" : "/leaderboard")
-          }
+          onValueChange={(v) => {
+            try { localStorage.setItem("leaderboard-tab", v); } catch { /* storage blocked */ }
+            navigate(v === "tracker" ? "/leaderboard/tracker" : "/leaderboard");
+          }}
           className="space-y-5"
         >
           <TabsList className="grid w-full grid-cols-2 sm:w-auto sm:inline-grid">

@@ -1,4 +1,4 @@
-import { Suspense, lazy } from "react";
+import { Suspense, lazy, useEffect } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { ChevronRight, Loader2, Sparkles } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -18,6 +18,11 @@ export default function PostRnfTrack() {
     : pathname.includes("/aia-training")
       ? "aia-training"
       : "next60";
+
+  // App.tsx sends a bare /learning-track/post-rnf link to the tab used last.
+  useEffect(() => {
+    try { localStorage.setItem("post-rnf-view", view); } catch { /* storage blocked */ }
+  }, [view]);
 
   const tabClass = (isActive: boolean) =>
     cn(

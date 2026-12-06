@@ -7,6 +7,7 @@
 // back to the first tab.
 
 import { useSearchParams } from 'react-router-dom'
+import { useStickyTab } from '@/hooks/useStickyTab'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Card, CardContent } from '@/components/ui/card'
 import { OverviewView } from './OverviewView'
@@ -29,7 +30,7 @@ const VIEW_LABEL: Record<View, string> = {
 export function ProductAnalyticsPanel() {
   const [params, setParams] = useSearchParams()
 
-  const view = (VIEWS.includes(params.get('view') as View) ? params.get('view') : 'overview') as View
+  const [view, setView] = useStickyTab('view', 'product-analytics-view', VIEWS, 'overview')
   const daysParam = Number(params.get('days'))
   const days = RANGES.includes(daysParam as (typeof RANGES)[number]) ? daysParam : 30
 
@@ -87,7 +88,7 @@ export function ProductAnalyticsPanel() {
         </div>
       </div>
 
-      <Tabs value={view} onValueChange={(v) => set('view', v)}>
+      <Tabs value={view} onValueChange={setView}>
         <TabsList className="grid w-full grid-cols-4 sm:w-auto sm:inline-flex">
           {VIEWS.map((v) => (
             <TabsTrigger key={v} value={v} className="text-xs sm:text-sm">

@@ -1,5 +1,6 @@
 import { useState, useMemo, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
+import { useStickyTab } from "@/hooks/useStickyTab";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { BrandedPageHeader } from "@/components/layout/BrandedPageHeader";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
@@ -143,12 +144,12 @@ export default function Playbooks() {
   const { user } = useSimplifiedAuth();
   const { isMasterAdmin, hasRole } = usePermissions();
   const { playbooks, isLoading, error, refetch, createPlaybook, updatePlaybook, deletePlaybook, userId } = usePlaybooks();
-  const { isFavourite, isHidden, toggleFavourite, toggleHidden } = usePlaybookPrefs();
+  const { isFavourite, isHidden, toggleFavourite, toggleHidden, prefsLoading } = usePlaybookPrefs();
   const navigate = useNavigate();
 
   const canManage = (createdBy: string) => userId === createdBy || isMasterAdmin() || hasRole('admin');
 
-  const [tab, setTab] = useState("mine");
+  const [tab, setTab] = useStickyTab("tab", "playbooks-tab", ["mine", "favourites", "others", "hidden"], "mine");
   const [createOpen, setCreateOpen] = useState(false);
   const [editPlaybook, setEditPlaybook] = useState<{ id: string; title: string; description: string } | null>(null);
   const [deleteTarget, setDeleteTarget] = useState<string | null>(null);
@@ -214,8 +215,9 @@ export default function Playbooks() {
   // If the user unhides the last hidden playbook while on the Hidden tab, the
   // tab trigger disappears — bounce back to My Playbooks so they aren't stranded.
   useEffect(() => {
-    if (tab === "hidden" && hiddenPlaybooks.length === 0) setTab("mine");
-  }, [tab, hiddenPlaybooks.length]);
+    // Wait for both lists, or a remembered Hidden tab bounces before its playbooks load.
+    if (tab === "hidden" && !isLoading && !prefsLoading && hiddenPlaybooks.length === 0) setTab("mine");
+  }, [tab, isLoading, prefsLoading, hiddenPlaybooks.length]);
 
   if (isLoading) {
     return (

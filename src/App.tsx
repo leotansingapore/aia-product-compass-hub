@@ -141,6 +141,14 @@ const SolitairePaStudy = lazyWithRetry(() => import("./pages/SolitairePaStudy"))
 const UltimateCriticalCoverStudy = lazyWithRetry(() => import("./pages/UltimateCriticalCoverStudy"));
 const GuaranteedProtectPlusStudy = lazyWithRetry(() => import("./pages/GuaranteedProtectPlusStudy"));
 
+// A bare Post-RNF link opens the tab the learner used last (PostRnf.tsx saves it).
+function PostRnfLastView() {
+  let last: string | null = null;
+  try { last = localStorage.getItem("post-rnf-view"); } catch { /* storage blocked */ }
+  const to = last === "assignments" || last === "aia-training" ? last : "next-60-days";
+  return <Navigate to={`/learning-track/post-rnf/${to}`} replace />;
+}
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
   <HelmetProvider>
@@ -269,7 +277,7 @@ const App = () => (
                       <Route path="pre-rnf/assignments/audience-differentiation/tool" element={<RequireTier feature="pre-rnf-track"><FinancialAdvisorDifferentiation /></RequireTier>} />
                       <Route path="pre-rnf/assignments/audience-differentiation/tool/:tab" element={<RequireTier feature="pre-rnf-track"><FinancialAdvisorDifferentiation /></RequireTier>} />
                       <Route path="pre-rnf/:itemId" element={<Navigate to="/learning-track/pre-rnf/assignments" replace />} />
-                      <Route path="post-rnf" element={<Navigate to="/learning-track/post-rnf/next-60-days" replace />} />
+                      <Route path="post-rnf" element={<PostRnfLastView />} />
                       <Route path="post-rnf/first-30-days" element={<Navigate to="/learning-track/post-rnf/next-60-days" replace />} />
                       <Route path="post-rnf/next-60-days" element={<RequireTier feature="post-rnf-track"><LearningTrackPostRnf /></RequireTier>} />
                       <Route path="post-rnf/assignments" element={<RequireTier feature="post-rnf-track"><LearningTrackPostRnf /></RequireTier>} />

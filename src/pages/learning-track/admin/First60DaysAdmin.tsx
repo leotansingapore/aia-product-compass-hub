@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { useStickyTab } from "@/hooks/useStickyTab";
 import { Loader2, Save } from "lucide-react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
@@ -28,17 +28,7 @@ export default function First60DaysAdmin() {
   const qc = useQueryClient();
   const isMobile = useIsMobile();
   // Each tab has its own link (?tab=urls), so the admin nav can open Day URLs directly.
-  const [searchParams, setSearchParams] = useSearchParams();
-  const tab = searchParams.get("tab") ?? "progress";
-  const setTab = (value: string) =>
-    setSearchParams(
-      (prev) => {
-        const next = new URLSearchParams(prev);
-        next.set("tab", value);
-        return next;
-      },
-      { replace: true },
-    );
+  const [tab, setTab] = useStickyTab("tab", "first-60-admin-tab", ["progress", "urls", "submissions"], "progress");
 
   const byDay = useMemo(() => {
     const m: Record<number, DayMeta> = {};

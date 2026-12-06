@@ -14,7 +14,7 @@ export function usePlaybookPrefs() {
   const { user } = useSimplifiedAuth();
   const queryClient = useQueryClient();
 
-  const { data: prefs = [] } = useQuery({
+  const { data: prefs = [], isLoading: prefsLoading } = useQuery({
     queryKey: ['playbook-prefs', user?.id],
     queryFn: async () => {
       if (!user) return [];
@@ -65,5 +65,5 @@ export function usePlaybookPrefs() {
   const toggleHidden = (playbookId: string) =>
     upsertPref.mutate({ playbookId, patch: { is_hidden: !isHidden(playbookId) } });
 
-  return { prefs, isFavourite, isHidden, toggleFavourite, toggleHidden };
+  return { prefs, prefsLoading, isFavourite, isHidden, toggleFavourite, toggleHidden };
 }

@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useStickyTab } from '@/hooks/useStickyTab';
 import { PageLayout } from '@/components/layout/PageLayout';
 import { BrandedPageHeader } from '@/components/layout/BrandedPageHeader';
 import { RoleplayDiagnostics } from '@/components/roleplay/RoleplayDiagnostics';
@@ -26,12 +26,7 @@ const ROLEPLAY_TAB_ACTIVE_CLASS = "border-white text-white";
 
 export default function Roleplay() {
   const { scenarios, selectedScenario, handleStartRoleplay, handleBackToSelection } = useRoleplay();
-  const [searchParams, setSearchParams] = useSearchParams();
-  const activeTab = searchParams.get('tab') || 'roleplay';
-
-  const handleTabChange = (tab: string) => {
-    setSearchParams(tab === 'roleplay' ? {} : { tab }, { replace: true });
-  };
+  const [activeTab, handleTabChange] = useStickyTab('tab', 'roleplay-tab', ['roleplay', 'pitch-analysis'], 'roleplay');
 
   if (selectedScenario) {
     return (
