@@ -129,7 +129,7 @@ export function ViewAsPersonDialog({ open, onOpenChange }: { open: boolean; onOp
           <CommandList>
             {term.length < 2 ? (
               <p className="px-3 py-6 text-center text-sm text-muted-foreground">
-                Type a name or email. You see their screens; nothing you do saves.
+                You see their screens; nothing you do saves.
               </p>
             ) : isFetching && people.length === 0 ? (
               <p className="flex items-center justify-center gap-2 py-6 text-sm text-muted-foreground">

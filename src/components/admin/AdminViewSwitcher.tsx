@@ -160,10 +160,7 @@ export function AdminViewSwitcher() {
         <DropdownMenuContent align="start" side="top" className="w-52">
           <DropdownMenuItem onClick={() => setPersonOpen(true)} className="gap-2">
             <UserSearch className="h-4 w-4 text-primary" />
-            <span className="flex-1">
-              <span className="block text-sm font-medium">View as a person…</span>
-              <span className="block text-[11px] text-muted-foreground">See exactly what they see</span>
-            </span>
+            <span className="flex-1 text-sm font-medium">View as a person…</span>
           </DropdownMenuItem>
           <DropdownMenuSeparator />
           <DropdownMenuLabel className="text-[10px] uppercase tracking-wider text-muted-foreground">
