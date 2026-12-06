@@ -36,6 +36,22 @@ test.describe("Learning Track — recruit flow", () => {
     await expect(page.getByRole("link", { name: /Post-RNF Training/ }).first()).toBeVisible();
   });
 
+  test("Pre-RNF remembers the last view picked", async ({ page }) => {
+    await signIn(page, RECRUIT.email, RECRUIT.password);
+
+    await page.goto("/learning-track/pre-rnf/assignments");
+    await page.getByRole("tab", { name: "Checklist" }).click();
+    await expect(page).toHaveURL(/view=checklist/);
+
+    // A plain visit (no ?view=) opens on the view picked last time.
+    await page.goto("/learning-track/pre-rnf/assignments");
+    await expect(page.getByRole("tab", { name: "Checklist" })).toHaveAttribute("aria-selected", "true", { timeout: 15_000 });
+
+    // A link's ?view= wins over the saved pick.
+    await page.goto("/learning-track/pre-rnf/assignments?view=recommended");
+    await expect(page.getByRole("tab", { name: "Recommended order" })).toHaveAttribute("aria-selected", "true", { timeout: 15_000 });
+  });
+
   test("loads the Post-RNF hub", async ({ page }) => {
     await signIn(page, RECRUIT.email, RECRUIT.password);
 

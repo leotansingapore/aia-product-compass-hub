@@ -1,5 +1,6 @@
-import { useParams } from "react-router-dom";
+import { useParams, useSearchParams } from "react-router-dom";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { useLocalStorage } from "@/hooks/useLocalStorage";
 import First60DaysAssignments from "@/pages/learning-track/First60DaysAssignments";
 import StudentProgressChecklist from "@/components/learning-track/StudentProgressChecklist";
 import RecommendedOrder, { PreRnfTopCard, useRecommendedSteps } from "@/components/learning-track/RecommendedOrder";
@@ -14,6 +15,15 @@ function PreRnfLearnerView() {
   const { itemId } = useParams<{ itemId?: string }>();
   const isDetailView = !!itemId;
   const steps = useRecommendedSteps();
+  // The learner's last pick sticks (per device); ?view= in a link wins over it.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [savedView, setSavedView] = useLocalStorage<string>("pre-rnf-view", "recommended");
+  const pick = (v: string | null) => (v === "checklist" || v === "recommended" ? v : null);
+  const view = pick(searchParams.get("view")) ?? pick(savedView) ?? "recommended";
+  const onViewChange = (v: string) => {
+    setSavedView(v);
+    setSearchParams((p) => { p.set("view", v); return p; }, { replace: true });
+  };
 
   return (
     <div className="space-y-5" data-testid="pre-rnf-page">
@@ -27,7 +37,7 @@ function PreRnfLearnerView() {
           {/* Learners land here, not on Home, so the drilling shortcut lives here too. */}
           <ContinueDrillingCard />
           <GlobalSearchTrigger variant="bar" />
-          <Tabs defaultValue="recommended" className="space-y-4">
+          <Tabs value={view} onValueChange={onViewChange} className="space-y-4">
             <TabsList className="grid w-full grid-cols-2 sm:w-auto sm:inline-grid">
               <TabsTrigger value="recommended">Recommended order</TabsTrigger>
               <TabsTrigger value="checklist">Checklist</TabsTrigger>
