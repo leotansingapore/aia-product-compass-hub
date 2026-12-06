@@ -38,6 +38,7 @@ import posthog, { type CaptureResult, type CapturedNetworkRequest } from 'postho
 import { supabase } from '@/integrations/supabase/client'
 import { ADDRESS_SCHEME, PRODUCTION_HOST, scrubUrl } from './scrubUrl'
 import { linkPostHogSession } from './telemetryLink'
+import { readViewAsPerson } from './viewAsReadOnly'
 
 export { scrubUrl }
 
@@ -193,6 +194,8 @@ export async function initPostHog(): Promise<void> {
 
   // Fires INITIAL_SESSION straight away, then on every sign-in and sign-out.
   supabase.auth.onAuthStateChange((event, session) => {
+    // Entering "view as a person" switches accounts; never tie the admin's visits to the learner.
+    if (readViewAsPerson()) return
     const user = session?.user
     if (!user) {
       excluded = false

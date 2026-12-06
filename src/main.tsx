@@ -1,3 +1,5 @@
+// First: blocks writes while an admin views as someone, before the Supabase client captures fetch.
+import { readViewAsPerson } from './lib/viewAsReadOnly'
 import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 import './index.css'
@@ -46,5 +48,7 @@ createRoot(document.getElementById("root")!).render(
 // there is signed in, so no ad tags or referrer are lost by waiting. Elsewhere
 // it starts at once, before a redirect (/ to /auth) drops the utm tags.
 const startAnalytics = () => void import('./lib/posthog').then((m) => m.initPostHog()).catch(() => {})
-if (window.location.pathname.startsWith('/learning-track/')) scheduleAfterLoad(3000, startAnalytics)
+// No analytics while an admin views as someone: their visits are not the learner's.
+if (readViewAsPerson()) { /* skip */ }
+else if (window.location.pathname.startsWith('/learning-track/')) scheduleAfterLoad(3000, startAnalytics)
 else startAnalytics()

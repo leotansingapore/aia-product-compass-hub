@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { Eye, EyeOff, ChevronDown, Shield, Check } from 'lucide-react';
+import { Eye, EyeOff, ChevronDown, Shield, Check, UserSearch } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useAdmin } from '@/hooks/useAdmin';
 import { usePermissions } from '@/hooks/usePermissions';
@@ -14,6 +14,8 @@ import {
 } from '@/components/ui/dropdown-menu';
 import { TIER_LEVELS, TIER_META, type TierLevel } from '@/lib/tiers';
 import { cn } from '@/lib/utils';
+import { readViewAsPerson } from '@/lib/viewAsReadOnly';
+import { ViewAsPersonDialog, ViewingAsBar } from './ViewAsPerson';
 
 const STORAGE_KEY = 'view-as-tier';
 
@@ -111,9 +113,14 @@ export function AdminViewSwitcher() {
   const { loading: authLoading, user } = useSimplifiedAuth();
   const { viewAsTier, setViewAsTier } = useViewMode();
   const [open, setOpen] = useState(false);
+  const [personOpen, setPersonOpen] = useState(false);
 
   // Losing admin drops the impersonation — handled in ViewModeProvider, which
   // owns the localStorage key and re-checks admin status before honouring it.
+
+  // Signed in as someone else: only the way back shows, never the picker.
+  const viewingAs = readViewAsPerson();
+  if (viewingAs) return <ViewingAsBar state={viewingAs} />;
 
   if (loading || authLoading || !isActualAdmin) return null;
 
@@ -151,6 +158,14 @@ export function AdminViewSwitcher() {
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="start" side="top" className="w-52">
+          <DropdownMenuItem onClick={() => setPersonOpen(true)} className="gap-2">
+            <UserSearch className="h-4 w-4 text-primary" />
+            <span className="flex-1">
+              <span className="block text-sm font-medium">View as a person…</span>
+              <span className="block text-[11px] text-muted-foreground">See exactly what they see</span>
+            </span>
+          </DropdownMenuItem>
+          <DropdownMenuSeparator />
           <DropdownMenuLabel className="text-[10px] uppercase tracking-wider text-muted-foreground">
             Debug view
           </DropdownMenuLabel>
@@ -189,6 +204,7 @@ export function AdminViewSwitcher() {
           })}
         </DropdownMenuContent>
       </DropdownMenu>
+      <ViewAsPersonDialog open={personOpen} onOpenChange={setPersonOpen} />
     </div>
   );
 }
