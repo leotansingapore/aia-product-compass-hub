@@ -25,6 +25,8 @@ interface NavItem {
   title: string;
   url: string;
   icon: React.ElementType;
+  /** The word under the icon on tablets, where the full title does not fit. */
+  short?: string;
   features?: readonly string[];
   adminOnly?: boolean;
 }
@@ -32,6 +34,7 @@ interface NavItem {
 const ALL_NAV_ITEMS: NavItem[] = [
   {
     title: "My Learning",
+    short: "Learning",
     url: "/learning-track",
     icon: GraduationCap,
     features: [FEATURES.EXPLORER_TRACK, FEATURES.PRE_RNF_TRACK, FEATURES.POST_RNF_TRACK],
@@ -43,6 +46,7 @@ const ALL_NAV_ITEMS: NavItem[] = [
   // missing the entry which made it invisible on the laptop view.
   {
     title: "Sales Playbooks",
+    short: "Playbooks",
     url: "/library/playbooks",
     icon: TrendingUp,
     features: [FEATURES.SALES_PLAYBOOKS, FEATURES.PLAYBOOKS, FEATURES.SCRIPTS],
@@ -57,8 +61,10 @@ const ALL_NAV_ITEMS: NavItem[] = [
 // nav is over-full at md (768px) widths — items overflow horizontally instead
 // of wrapping into two lines (which looked broken on the FINternship logo +
 // 6-item row at 768-900px). Outer container scrolls horizontally if needed.
+// Below xl (iPads, small laptops) a short word sits under the icon; xl+ puts the full title beside it.
+// At lg the full titles ran 156px past the row and hid Bookmarks behind a sideways scroll.
 const LINK_BASE =
-  "shrink-0 inline-flex items-center gap-1.5 px-2 lg:px-3 py-1.5 rounded-lg text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground whitespace-nowrap";
+  "shrink-0 inline-flex flex-col xl:flex-row items-center gap-0.5 xl:gap-1.5 px-1.5 xl:px-3 py-1 xl:py-1.5 rounded-lg text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground whitespace-nowrap";
 const LINK_ACTIVE = "bg-primary/10 text-primary font-semibold";
 
 // Routes that should light up the "Sales Playbooks" TopNav entry. Mirrors
@@ -113,19 +119,19 @@ export const TopNav = memo(function TopNav({
       {/* Logo */}
       <NavLink
         to="/"
-        className="flex items-center gap-2 shrink-0 mr-2 lg:mr-4 hover:opacity-80 transition-opacity"
+        className="flex items-center gap-2 shrink-0 mr-2 xl:mr-4 hover:opacity-80 transition-opacity"
       >
         <img
           src={FINTERNSHIP_LOGO_NAVY}
           alt="FINternship"
-          className="h-8 w-auto object-contain dark:brightness-0 dark:invert"
+          className="h-7 xl:h-8 w-auto object-contain dark:brightness-0 dark:invert"
           decoding="async"
         />
       </NavLink>
 
       {/* Nav links — horizontal scroll if over-full at narrow md widths so
           labels stay on one line instead of wrapping. */}
-      <div className="flex min-w-0 flex-1 items-center gap-0.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div className="flex min-w-0 flex-1 items-center xl:gap-0.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {visibleItems.map((item) => (
           <NavLink
             key={item.title}
@@ -137,11 +143,9 @@ export const TopNav = memo(function TopNav({
             }
           >
             <item.icon className="h-4 w-4 shrink-0" />
-            {/* Show text label on lg+ only — at md (768-1023px) we go
-                icon-only with a tooltip so the row never overflows on
-                tablet. Avatar/Theme buttons on the right stay full size. */}
-            <span className="hidden lg:inline">{item.title}</span>
-            <span className="sr-only lg:hidden">{item.title}</span>
+            {/* Icons alone left iPad learners guessing (two share the cap icon), so every width shows a word. */}
+            <span className="hidden xl:inline">{item.title}</span>
+            <span className="text-[11px] leading-tight xl:hidden">{item.short ?? item.title}</span>
           </NavLink>
         ))}
       </div>
