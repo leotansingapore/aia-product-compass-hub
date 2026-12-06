@@ -24,6 +24,7 @@ import { ProtectedPage } from "@/components/ProtectedPage";
 import { ProtectedAdminPage } from "@/components/ProtectedAdminPage";
 import { RequireAuth } from "@/components/RequireAuth";
 import { RequireTier } from "@/components/RequireTier";
+import { RequireCmfasReady } from "@/components/cmfas/RequireCmfasReady";
 import { RequirePlaybookAccess } from "@/components/playbooks/RequirePlaybookAccess";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { RouteTracker } from "@/components/RouteTracker";
@@ -194,8 +195,8 @@ const App = () => (
                     <Route path="/cmfas-exams/manage" element={<RequireAuth><ProtectedAdminPage><CMFASManage /></ProtectedAdminPage></RequireAuth>} />
                     <Route path="/cmfas-exams/:workspaceMode" element={<RequireAuth><RequireTier feature="cmfas"><CMFASExams /></RequireTier></RequireAuth>} />
                     <Route path="/cmfas-exams/:workspaceMode/:slideSlug" element={<RequireAuth><RequireTier feature="cmfas"><CMFASExams /></RequireTier></RequireAuth>} />
-                    <Route path="/cmfas/module/:moduleId" element={<RequireAuth><RequireTier feature="cmfas"><CMFASModuleDetail /></RequireTier></RequireAuth>} />
-                    <Route path="/cmfas/module/:moduleId/video/:videoSlugOrId" element={<RequireAuth><RequireTier feature="cmfas"><CMFASVideoDetail /></RequireTier></RequireAuth>} />
+                    <Route path="/cmfas/module/:moduleId" element={<RequireAuth><RequireTier feature="cmfas"><RequireCmfasReady><CMFASModuleDetail /></RequireCmfasReady></RequireTier></RequireAuth>} />
+                    <Route path="/cmfas/module/:moduleId/video/:videoSlugOrId" element={<RequireAuth><RequireTier feature="cmfas"><RequireCmfasReady><CMFASVideoDetail /></RequireCmfasReady></RequireTier></RequireAuth>} />
                     <Route path="/cmfas/chat/:moduleId?" element={<RequireAuth><RequireTier feature="cmfas"><CMFASChat /></RequireTier></RequireAuth>} />
                     <Route path="/roleplay" element={<RequireAuth><RequireTier feature="roleplay"><Roleplay /></RequireTier></RequireAuth>} />
                     <Route path="/roleplay/feedback/:sessionId" element={<RequireAuth><RequireTier feature="roleplay"><RoleplayFeedback /></RequireTier></RequireAuth>} />
