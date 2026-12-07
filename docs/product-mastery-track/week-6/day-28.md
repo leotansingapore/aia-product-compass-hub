@@ -31,7 +31,7 @@ By the end of Part 1 you should be able to recite the full basic-benefit insured
 | 2. Accidental Major Dismemberment | S$300,000 | S$750,000 | S$1,500,000 | S$2,250,000 |
 | 3. Accidental Permanent Total Disability | S$300,000 | S$750,000 | S$1,500,000 | S$2,250,000 |
 | 4. Accidental Dismemberment and Burns | S$100,000 | S$250,000 | S$500,000 | S$750,000 |
-| 5. Additional Payout (Public/Private Transport, Pedestrian, PMD, Building Fire) | S$100,000 | S$250,000 | S$500,000 | S$750,000 |
+| 5. Additional Payout for Accidental Death (Public/Private Transport, Pedestrian, PMD, Building Fire) | S$100,000 | S$250,000 | S$500,000 | S$750,000 |
 | 6. Accident Medical Reimbursement (**per accident**) | S$2,000 | S$3,000 | S$4,000 | S$5,000 |
 | 7. TCM/Chiropractic Reimbursement (**per accident**) | S$500 | S$750 | S$1,000 | S$1,250 |
 | 8. Renewal Bonus | 5%/year up to 6 years (max 30% increase on Benefits 1-5) if no claim under Benefit 4 |
@@ -67,7 +67,7 @@ S$855.69 (basic) + S$222.23 (Lifestyle) + S$140.89 (Hospitalisation) + S$162.96 
 ≈ S$3.79/day
 ```
 
-For a fully-loaded young-adult prospect, under S$4/day for the most comprehensive PA cover in the market.
+For a fully-loaded young-adult prospect, under S$4/day for every benefit and optional group this plan offers.
 
 ## Optional benefits insured amounts (Plan 4 examples)
 
@@ -104,7 +104,7 @@ Highlights to memorise:
 | Dislocations: Hip | 30% |
 | Dislocations: Knee | 15% |
 | Dislocations: Wrist/elbow | 12% |
-| Dislocations: Ankle/shoulder/collarbone | 6% |
+| Dislocations requiring surgery: Ankle/shoulder blade/collarbone | 6% |
 | Internal injuries requiring open surgery | 15% |
 | Concussion with loss of consciousness and amnesia | 15% |
 | Hospital admission ≥48 hrs (no other A-J benefit applies) | 1.2% |
@@ -119,11 +119,11 @@ Aggregate lifetime cap: **100% of Broken Bones insured amount**.
 |---|---|
 | Increment | **5% per renewal year on Benefits 1-5 insured amounts** |
 | Maximum | **6 renewals (30% extra coverage)** |
-| Forfeiture trigger | Any admitted claim under Benefit 4 (Accidental Dismemberment and Burns) |
+| Stop trigger | Any admitted claim under Benefit 4 (Accidental Dismemberment and Burns) ends bonuses at later renewals; bonuses already accrued are kept |
 
 [Brochure p.2, PS p.6]
 
-The trade-off: claim Benefit 4 → lose all accumulated renewal bonus. Most clients never claim Benefit 4 (partial-disability event), so the bonus quietly compounds.
+The trade-off: claim Benefit 4 → stop earning new renewal bonuses, but bonuses already accrued stay on the policy. Most clients never claim Benefit 4 (partial-disability event), so the bonus keeps building at 5% a renewal up to 30%.
 
 ## Coverage reduction at 75 + termination at 80
 
@@ -135,9 +135,9 @@ This is a critical disclosure. Day 5 covers in detail.
 
 > *"Is this $5K a lifetime benefit? No, it's not. It's a per accident benefit. That means you can claim again and again and again all the time."* [Video 7]
 
-> *"If your bill is $100, we give you $100. If your bill is $5,000, we give you $5,000. If your bill is $10,000, we still give you $5,000. It's capped."* [Video 1, Video 7]
+> *"We reimburse reasonable and customary accident treatment costs not already paid by another policy, up to your plan limit. On Plan 4, a $100 bill gets up to $100 back, and a $5,000 bill gets up to $5,000. If your bill is $10,000, we still give you $5,000. It's capped."* [Video 1, Video 7]
 
-This is the highest-frequency-claims feature in the AIA stack. Multiple accidents in a year = multiple reimbursement claims (up to S$2,000–S$5,000 per accident depending on plan).
+This is the highest-frequency-claims feature in the AIA stack. Multiple accidents in a year = multiple reimbursement claims (up to S$2,000 to S$5,000 per accident depending on plan).
 
 ## Distribution cost disclosure
 
@@ -148,7 +148,7 @@ This is the highest-frequency-claims feature in the AIA stack. Multiple accident
 
 [PS p.2]
 
-Mention only if asked. The cost is justified by the per-accident reimbursement workhorse and the AIA+ self-claim service.
+It is disclosed in the Product Summary. Point it out when you go through the Product Summary with the client, and note that distribution cost, charges and expenses are available upon written request.
 
 ## The numbers cheat sheet
 
@@ -161,7 +161,7 @@ Mention only if asked. The cost is justified by the per-accident reimbursement w
 | 5 | Plan 4 medical reimb (per accident) | S$5,000 |
 | 6 | Plan 4 TCM/chiro reimb (per accident) | S$1,250 |
 | 7 | Renewal Bonus | 5%/year up to 30% |
-| 8 | Renewal Bonus forfeiture | Claim under Benefit 4 |
+| 8 | Renewal Bonus stops (accrued bonus kept) | Admitted claim under Benefit 4 |
 | 9 | Schedule of Indemnity aggregate cap | 125% per accident |
 | 10 | Coverage reduction at 75 | -50% basic benefits |
 | 11 | Optional benefits termination | Check the current AIA product summary |
@@ -184,7 +184,7 @@ By the end of Part 2 you should be able to deliver each answer in under 30 secon
 
 **A (cushion → reframe → trial close):**
 
-> *"Totally fair. Most people I sit with say that, and they're usually right that they're careful. The thing is, "accident" by definition means the bit you didn't see coming. Of all the policies I service across my book, the accident plan is the one I claim on the most. Every week I'm processing one or two claims for clients. Buffet that didn't sit right, kid needing stitches at the playground, finger jammed at the gym. Worth at least seeing the numbers?"*
+> *"Totally fair. Most people I sit with say that, and they're usually right that they're careful. The thing is, "accident" by definition means the bit you didn't see coming. Across the agency I'm with, the accident plan is the policy clients claim on most often, mostly for small everyday injuries. Buffet that didn't sit right, kid needing stitches at the playground, finger jammed at the gym. Worth at least seeing the numbers?"*
 
 [Video 2, Video 5, Video 10]
 
@@ -192,7 +192,7 @@ By the end of Part 2 you should be able to deliver each answer in under 30 secon
 
 **A (cushion → reframe → trial close):**
 
-> *"That's a fair question. It's not obvious from the policy wording. Your hospital plan only triggers when you're warded six hours or undergoing surgery. PA covers the wider net: minor injuries, insect bites, food poisoning, outpatient stuff. I had a client whose kid needed stitches at KK Hospital and came home with a few-hundred-dollar bill that the hospital plan denied flat. PA's where that gets paid. Make sense?"*
+> *"That's a fair question. It's not obvious from the policy wording. Hospital plans are built around hospital stays and surgery, so a small outpatient bill after an accident often isn't covered. PA reimburses treatment for accidental injuries, including outpatient visits, plus covered events like insect bites and food poisoning. Say a client's child needs stitches at KK Hospital and comes home with a few-hundred-dollar bill the hospital plan won't pay. That's where an accident plan pays. Your Solitaire PA covers you, and for your kids we'd look at a children's plan like AIA Star Protector Plus. Make sense?"*
 
 [Video 2, Video 5]
 
@@ -212,9 +212,9 @@ This is the single most common misunderstanding. Clarify it crisply.
 
 Compare with competitors:
 
-> *"Other companies, you call someone, fill in forms, go down in person. Through us, it's seamless."*
+> *"With AIA, you can submit the claim yourself in the AIA+ app in a few minutes."*
 
-If you have real claim screenshots, show them. Range S$14.50 to S$156 [Video 10]. The spread tells the prospect that PA claims happen frequently for everyday amounts.
+If you have claim examples with the client's written consent and all personal details removed, show them. Range S$14.50 to S$156 [Video 10]. The spread tells the prospect that PA claims happen frequently for everyday amounts.
 
 ## Q5: "Why Plan 4 instead of Plan 1?"
 
@@ -228,13 +228,13 @@ If you have real claim screenshots, show them. Range S$14.50 to S$156 [Video 10]
 | Major Dismemberment | S$300,000 | S$2,250,000 | 7.5× |
 | Accidental Death | S$100,000 | S$750,000 | 7.5× |
 
-> *"For roughly 4× the cost, you're getting 7× the value. That's the curve that makes Plan 4 the better dollar for most people I sit with. Want me to run both sets of numbers for your age and class?"* [Video 3, Video 4, Video 7]
+> *"For roughly 4 times the cost, your lump-sum cover is 7.5 times higher and your medical reimbursement limit is 2.5 times higher. That's the curve that makes Plan 4 the better dollar for most people I sit with. Want me to run both sets of numbers for your age and class?"* [Video 3, Video 4, Video 7]
 
 ## Bonus question: "What happens at age 75?"
 
 **A:** Basic benefits insured amounts reduce by 50%. For the optional benefits, check the current AIA product summary. Policy itself terminates at age 80.
 
-> *"Get the cover now while you're young. It's at full strength until 75. After that it steps down. After 80 it's gone."* [PS p.3, p.14]
+> *"Each renewal is a one-year term and renewal is not guaranteed. While renewed, the basic benefits are at full strength until the renewal after your 75th birthday, when they halve and the optional benefits end. Renewals stop at 80."* [PS p.3, p.14]
 
 ## The handover-to-Day-4 transition
 
@@ -258,9 +258,9 @@ Those are objections. Day 4 has the conviction stories.
 - C) Basic and optional
 - D) Inpatient and outpatient
 
-**Why:** Day 3 frames lump-sum benefits 1-5 as the headline drama (up to S$2.25M Plan 4) and reimbursement benefits 6 and 7 plus the optional Broken Bones rider as the workhorse with per-accident resets.
+**Why:** Day 3 frames lump-sum benefits 1-5 as the headline drama (up to S$2.25M Plan 4) and reimbursement benefits 6 and 7, which reset per accident, plus the Broken Bones Benefit in the optional Accidental Hospitalisation group, which has a 100% lifetime cap, as the workhorse.
 
-2. **Per Day 3, what triggers forfeiture of the accumulated Renewal Bonus?**
+2. **Per Day 3, what stops the Renewal Bonus from being added at future renewals?**
 - A) Any claim under Benefit 6 (Accident Medical Reimbursement)
 - B) An admitted claim under Benefit 4 (Accidental Dismemberment and Burns) ✓
 - C) Switching plans at renewal
@@ -302,7 +302,7 @@ Those are objections. Day 4 has the conviction stories.
 
 7. **Day 3 answers Q3 ("Is the $5K medical reimbursement a lifetime cap?") in what way?**
 - A) Yes, it is a lifetime cap that resets only at renewal
-- B) No, it is a per-accident benefit; the cap resets every accident, so multiple accidents in a year mean multiple reimbursement claims (each up to the plan limit: S$2,000–S$5,000 per accident) ✓
+- B) No, it is a per-accident benefit; the cap resets every accident, so multiple accidents in a year mean multiple reimbursement claims (each up to the plan limit: S$2,000 to S$5,000 per accident) ✓
 - C) Yes, with annual top-up
 - D) Only resets after the policy is reinstated
 

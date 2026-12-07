@@ -35,7 +35,7 @@ This converts the discovery from "interrogation" to "professional work."
 
 A permission close that compresses two weeks of document chasing into ten minutes:
 
-> *"Mind if I help you log in via SingPass right now? It pulls every insurance policy across every insurer into one screen. Saves us both a lot of follow-up emails, and we can actually look at the gaps in this meeting."*
+> *"Would you be open to logging in with SingPass on your own phone right now, so we can look at your policies together? It pulls your policies with the participating insurers into one screen. Saves us both a lot of follow-up emails, and we can actually look at the gaps in this meeting."*
 
 This single move:
 - Converts a 2-week document-chasing cycle into a 10-minute live extraction
@@ -64,7 +64,7 @@ Run in any order, but capture all 16:
 6. **Previous investment experience** (good AND bad)
 
 ### Capital sources
-7. **CPF balances**: OA, SA, MA, RA (request screenshot or pull live via Healthcare Dashboard)
+7. **CPF balances**: OA, MA, plus SA if under 55 or RA if 55 and above (request screenshot or pull live from the CPF website or app via SingPass)
 8. **Properties**: own/rent, mortgage balance, remaining tenure, rental income
 9. **Investments**: stocks, bonds, unit trusts, fixed deposits, ETFs
 10. **SRS account and balance** (deductions up to S$15,300/year for citizens/PRs)
@@ -177,13 +177,13 @@ This is where the 7-panel Drawing Concept (Day 1 Part 2) Panels 1-4 land. Walk t
 - CPF setup (their actual numbers)
 - FRS reveal
 - Growth from 55 to 65
-- The three limitations (no interest after 65, no bequest after 81, no liquidity)
+- The three trade-offs (CPF Life pays a fixed income stream rather than a balance you control, the amount left for your family shrinks as payouts are received, and only limited lump sum withdrawals are allowed)
 
 Verbatim phrases:
 
-> *"After age 81, remaining capital goes to the CPF pool, not your family. CPF Life is an annuity, not a savings account."*
+> *"CPF Life pays you for life. If you pass away early, your family receives the premiums not yet paid out to you, without interest, and that amount shrinks every year you receive payouts. CPF Life is an annuity, not a savings account."*
 
-> *"Females receive slightly higher CPF Life payouts because of longevity tables."*
+> *"Females receive slightly lower monthly CPF Life payouts because they tend to live longer, so the same savings are paid out over more years."*
 
 > *"If you have a property, you can pledge it and reduce your RA requirement."*
 
@@ -195,7 +195,7 @@ This is THE moment the client feels the cost of doing nothing. Walk the gap:
 
 > *"$4,000 desired minus $1,400 CPF Life equals $2,600 monthly gap. That's $31,200 per year."*
 
-> *"At 3% in fixed deposits, you'd need $800,000 to generate $2,000 per month. At 6% in our dividend portfolio, you need $400,000. That's the difference between working 10 more years or retiring comfortably."*
+> *"At 3% in fixed deposits, you'd need $1,040,000 to generate that $2,600 per month. At an illustrative 6%, you'd need about $520,000 for the same $2,600, but fund dividends are not guaranteed, can be cut or paid out of capital, and the capital itself can fall, unlike a fixed deposit."*
 
 The inflation reframe (always include):
 
@@ -205,7 +205,7 @@ The inflation reframe (always include):
 
 The Capital Requirement Spectrum:
 
-| Capital | At 6% dividend | At 3% FD |
+| Capital | At an illustrative 6% fund dividend (not guaranteed, capital at risk) | At 3% FD |
 |---|---|---|
 | $200K | $1,000/month | $500/month |
 | **$400K** | **$2,000/month** | $1,000/month |
@@ -235,7 +235,7 @@ Three moves:
 
 ### 1. Summarise 3 specific findings
 
-> *"Three things came out of today: [gap of $2,600/month], [no liquidity in CPF], [your old policy is yielding only 1.5%]."*
+> *"Three things came out of today: [gap of $2,600/month], [no liquidity in CPF], [your existing policies, which we will review side by side, including what you would lose by changing them]."*
 
 Specific numbers. Not vague summaries.
 
@@ -262,7 +262,7 @@ This positions PWV as ONE of four methods, which makes the eventual recommendati
 
 ## The pacing rule
 
-Meeting 1 should NEVER cross 75 minutes. If you're at 75 and still in Phase 5, compress Phase 6 to 2 minutes and book Meeting 2. Don't trade fatigue for content.
+Meeting 1 should NEVER cross 75 minutes. If you're at 65 and still in Phase 5, compress Phase 6 to 2 minutes and book Meeting 2. Don't trade fatigue for content.
 
 ---
 
@@ -339,13 +339,13 @@ Meeting 1 should NEVER cross 75 minutes. If you're at 75 and still in Phase 5, c
 
 **Why:** Day 2's Phase 7 explicitly lists these 3 moves: 3 specific findings, Meeting 2 within 10 days, and WhatsApp group + same-day PDF.
 
-10. **You're 50 minutes into Meeting 1. You've completed Phases 1-4 but Phase 5 (Gap Analysis) still needs 15 minutes. Per Day 2's pacing rule, what should you do?**
+10. **You're 65 minutes into Meeting 1 and Phase 5 (Gap Analysis) still needs a few more minutes. Per Day 2's pacing rule, what should you do?**
 - A) Skip Phase 5 and go straight to Phase 6
 - B) Run all phases fully, never compromise content
 - C) Run Phase 5 fully, then compress Phase 6 to 2 minutes and book Meeting 2; never cross 75 minutes ✓
 - D) Pause and rebook the entire meeting
 
-**Why:** Day 2's pacing rule: Meeting 1 should NEVER cross 75 minutes; if at 75 and still in Phase 5, compress Phase 6 to 2 minutes and book Meeting 2.
+**Why:** Day 2's pacing rule: Meeting 1 should NEVER cross 75 minutes; if at 65 and still in Phase 5, compress Phase 6 to 2 minutes and book Meeting 2.
 
 ## Related
 

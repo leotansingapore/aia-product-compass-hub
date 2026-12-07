@@ -56,7 +56,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 **The conviction:**
 - Corporate cover is non-portable
-- Pre-existing conditions become permanent exclusions if you wait
+- Conditions that show up before you apply may be excluded, loaded or declined at underwriting, so cover is easier to get while you are healthy
 - HSGM as the foundation, corporate as the top-up, not the other way round
 
 **Sources:** Video 9 (urgency framing), Video 7 (switching window for healthy clients), [Brochure p.20] (pre-existing exclusion clauses)
@@ -71,7 +71,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 >
 > *Your maximum exposure on a single bill is the deductible plus 10% co-insurance. On a S$100,000 bill, that's S$3,500 plus S$9,650, about S$13,150 out of pocket. On a S$1 million bill, the 10% co-insurance alone is roughly S$99,650.*
 >
-> *So the rider isn't really a luxury. It's what stops a S$1 million event from becoming a S$100,000 personal bill. With AIA Max VitalHealth Pro A, you pay 5% capped at S$6,000 a year, full stop, provided you're treated by a preferred provider OR you've got pre-authorisation OR it's an A&E referral from a Singapore hospital. For a young adult, that rider is roughly S$60 to S$80 a month for private.*
+> *So the rider isn't really a luxury. It's what stops a S$1 million event from becoming a S$100,000 personal bill. With AIA Max VitalHealth Pro A, you pay the S$3,500 deductible plus a 5% co-payment capped at S$6,000 a year, provided you're treated by a preferred provider OR you've got pre-authorisation OR it's an A&E referral from a Singapore hospital. For a young adult, that rider is roughly S$60 to S$80 a month for private.*
 >
 > *Does that math change how you'd think about whether to take it?"*
 
@@ -90,9 +90,9 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 > *"Totally fair. The cash gap between A and B is real. Three things worth weighing.*
 >
-> *First, waiting time. As a young adult, your priority for a public bed is low: three, six, even seven hours waiting just to be admitted.*
+> *First, waiting time. First, the ward. Plan A covers a standard room in a private hospital, while Plan B covers up to an A-class ward in a public hospital.*
 >
-> *Second, control. With a private hospital you choose your doctor, you get a private room, your follow-up appointments come faster.*
+> *Second, control. With a private hospital you choose your doctor, you get a standard room in a private hospital, your follow-up appointments come faster.*
 >
 > *Third, the one most people miss, flexibility. If you start with Plan A and later decide it's too expensive, you can downgrade to B with no fresh underwriting. But if you start with B and later want to upgrade to A, you face full underwriting again. By then, if anything has shown up on a medical report, you may not qualify.*
 >
@@ -100,7 +100,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 **The conviction:**
 - Optionality has value: A → B is automatic, B → A faces underwriting
-- Public-ward priority is age-banded against young adults
+- Plan A covers a standard room in a private hospital; Plan B covers up to an A-class ward in a public hospital
 - The cash-portion gap between A and B at young ages is small; the gap at older ages is real, and that's when the option to downgrade matters most
 
 **Sources:** Video 4 (public-ward 7-hour wait, downgrade-anytime logic), Video 7 (upsell-A-by-flexibility argument in full), Video 15 (age-band cost realism), [Brochure p.2] (three-tier ward entitlements)
@@ -113,16 +113,16 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 > *"That's a fair question. Most people I sit with want to know they're not locked in. Two things to know.*
 >
-> *HSGM is portable: it's yours regardless of employer. If you ever want to switch insurers, the IP system handles it on the back-end: when your new policy is approved, the old one auto-terminates. You don't have to call customer service.*
+> *HSGM is portable: it's yours regardless of employer. If you ever want to switch insurers, the IP system handles it on the back-end: when your new policy starts, the old one ends automatically. You don't have to call customer service.*
 >
 > *The catch is medical underwriting. If you've made claims or developed any condition between now and then, the new insurer can decline you, load your premium, or exclude the condition. Switching is easy when you're healthy and hard when you're not, which is exactly why locking it in now matters.*
 >
-> *On the AIA side specifically, the SMA IP Providers Survey 2022 (published August 2023) ranked AIA #1 across all six metrics, with overall rating 3.86 against Prudential 3.27, NTUC 3.22, AXA 2.56, GE 2.50 (8world.com/singapore/ip-providers-ranking-2161476). So the case for switching out later is usually weak, but the choice stays yours. Does that line up with how you'd want it to work?"*
+> *On the AIA side specifically, the SMA Integrated Shield Plan Providers' Ranking Survey 2022 (published June 2023) rated AIA highest overall, with AIA rated highest overall (8world.com/singapore/ip-providers-ranking-2161476). So the case for switching out later is usually weak, but the choice stays yours. Does that line up with how you'd want it to work?"*
 
 **The conviction:**
 - Portability is structural to the IP system, not a sales claim
 - Switching is easy in the healthy-and-no-claims state, hard in any other state
-- AIA was rated #1 across all 6 metrics in the SMA IP Providers Survey 2022. That removes most prospects' rationale for switching out
+- AIA was rated highest overall in the SMA Integrated Shield Plan Providers' Ranking Survey 2022. That removes most prospects' rationale for switching out
 
 **Sources:** Video 7 (switching mechanics on the back-end), Video 19 (SMA survey + claims-based pricing trap at competitors), [Brochure p.1] (SMA 2022 #1 overall rating citation)
 
@@ -177,11 +177,11 @@ The trigger questions in fact-find:
 
 ## The HSGM-to-APA pivot (Video 30)
 
-Lifetime healthcare costs project to roughly **S$300,000+**; annual costs in retirement can exceed **S$26,000**. Reframe HSGM not as an expense but as a known liability that a dividend-paying retirement plan can fund for life.
+Lifetime healthcare costs project to roughly **S$300,000+**; annual costs in retirement can exceed **S$26,000**. Reframe HSGM premiums as a rising, non-guaranteed cost that a retirement plan could help set money aside for, noting that its dividends are not guaranteed.
 
 The script:
 
-> *"Out of curiosity, has anyone shown you what your lifetime hospital premium adds up to? Most pre-retirees I sit with are surprised: it lands around S$300,000. Worth asking: instead of just paying that as an expense, what if a dividend-paying plan like APA generated the income that paid those premiums for you, for life? Today's protection AND tomorrow's premium-paying capacity in one architecture."*
+> *"Out of curiosity, has anyone shown you what your lifetime hospital premium adds up to? Most people are surprised when they see the lifetime premium estimate in the Product Summary for their plan, and those premiums are not guaranteed. Worth asking: instead of just paying that as an expense, what if a plan like APA could help build income toward those premiums? Its dividends are not guaranteed, so I'll show you the guaranteed and non-guaranteed figures side by side. Today's protection AND tomorrow's premium-paying capacity in one architecture."*
 
 This is the bridge into a follow-up APA appointment. Don't bundle in the HSGM close. Two appointments.
 
@@ -207,7 +207,7 @@ Decision tree:
 
 | Prospect state | Recommendation |
 |---|---|
-| Healthy, no claims | Switch to AIA HSGM (back-end auto-terminates old IP) |
+| Healthy, no claims | Consider a switch only after a needs analysis and the full switching disclosure (possible loss of cover for conditions, new waiting periods, higher premiums); the old IP ends when the new one starts |
 | Has condition on file or made claims | **Don't switch.** Leave existing IP. Sell complementary cover (CI / accident / life) instead |
 | Unsure | Ask for medical history. If anything material, leave existing IP |
 
@@ -217,7 +217,7 @@ Switching a claims-history prospect risks losing them entirely to a fresh-underw
 
 | Booster | Value |
 |---|---|
-| Engagement booster | 3% of first gross annualised premium |
+| Engagement booster | 3% of the first gross annualised premium of AIA Max VitalHealth Pro, on completing the Vitality weekly fitness challenge within 100 days of policy issue |
 | Annual insurance booster | Up to 10% of gross annualised premium based on Vitality status at renewal |
 
 [Brochure p.7]
@@ -227,7 +227,7 @@ For health-conscious prospects, this is a real reason to enrol Vitality at deliv
 ## Cross-sell discipline rules
 
 1. **Don't bundle PA / CI / APA into the HSGM close.** Each is a separate appointment.
-2. **Always include Cancer Care Pro by default on Plan A** unless prospect actively opts out.
+2. **Recommend Cancer Care Pro on AIA Max VitalHealth Pro A when the fact-find shows the need**, and record the client's choice either way.
 3. **Always check for spouse / kids / ageing parents** during fact-find. Multi-policy quotes are the highest-conversion cross-sell.
 4. **Don't switch a competitor IP unless the prospect is healthy + no claims.** Discipline > short-term commission.
 5. **Use Video 30's healthcare-cost framing** to bridge HSGM → APA. This is the highest-leverage long-term cross-sell.
@@ -245,7 +245,7 @@ For health-conscious prospects, this is a real reason to enrol Vitality at deliv
 
 2. **The strongest reason to layer HSGM under existing employer/corporate medical is:**
 - A) The corporate plan has higher premiums
-- B) Corporate cover disappears when the job disappears, and pre-existing conditions developed under it become uninsurable later ✓
+- B) Corporate cover disappears when the job disappears, and pre-existing conditions developed under it may be excluded from a new individual plan later ✓
 - C) HSGM is required by MAS
 - D) Corporate plans never cover surgery
 
@@ -257,12 +257,12 @@ For health-conscious prospects, this is a real reason to enrol Vitality at deliv
 - C) "Riders are mandatory under MediShield Life."
 - D) "The rider is cheaper than CI, so it's a bargain."
 
-**Why:** The S$1M math is the conviction: rider converts unbounded medical risk into a known annual maximum (S$6,000 cap). It is not a luxury; it is what stops a S$1M event from becoming a personal bankruptcy.
+**Why:** The S$1M math is the conviction: rider converts unbounded medical risk into a known annual maximum (S$3,500 deductible plus the S$6,000 co-payment cap, when the cap conditions are met). It is not a luxury; it is what stops a S$1M event from becoming a personal bankruptcy.
 
 4. **The optionality conviction (why Plan A now over Plan B) hinges on:**
 - A) Plan A premiums never rise
 - B) Plan A is the only one with Cancer Care Pro
-- C) A → B is automatic with no fresh underwriting; B → A requires full underwriting and may be declined ✓
+- C) A → B is available on request if the lower plan is offered; B → A requires full underwriting and may be declined ✓
 - D) Plan B excludes all private hospitals
 
 **Why:** Downgrade A→B is free; upgrade B→A faces fresh underwriting. Plan A now buys the option to stay or step down. Plan B now closes the upgrade door.
@@ -297,7 +297,7 @@ For health-conscious prospects, this is a real reason to enrol Vitality at deliv
 - C) Don't switch: leave the existing IP and sell complementary cover (CI / accident / life) instead ✓
 - D) Tell them to lapse the old policy first, then apply
 
-**Why:** Switching a claims-history or condition-on-file prospect risks a fresh-underwriting decline. Discipline > short-term commission. Sell complementary cover.
+**Why:** Switching a claims-history or condition-on-file prospect risks losing cover for conditions the current IP already covers. Discipline > short-term commission. Sell complementary cover.
 
 9. **The HSGM-to-APA pivot uses which lifetime-cost number to reframe HSGM as a known liability?**
 - A) ~S$50,000
@@ -305,7 +305,7 @@ For health-conscious prospects, this is a real reason to enrol Vitality at deliv
 - C) ~S$300,000+ (annual retirement healthcare costs can exceed ~S$26,000) ✓
 - D) ~S$1,000,000
 
-**Why:** Lifetime healthcare costs project to ~S$300,000+; annual retirement healthcare can exceed S$26,000. The frame: use APA dividends to throw off income that pays the hospital plan for life.
+**Why:** Lifetime healthcare costs project to ~S$300,000+; annual retirement healthcare can exceed S$26,000. The frame: a retirement plan can help set money aside toward rising hospital premiums, but its dividends are not guaranteed.
 
 10. **Scenario: A 35-year-old prospect with a 2-year-old child, a wife, and ageing parents asks "what should I get first?" Following cross-sell discipline, which sequence is correct?**
 - A) Bundle HSGM + PA + CI + APA + spouse all today

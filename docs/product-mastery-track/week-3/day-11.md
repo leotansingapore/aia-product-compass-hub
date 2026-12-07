@@ -36,7 +36,7 @@ Open with a question, not a product claim:
 
 Then the contrast:
 
-> *"Term is cheaper. GPP costs more, but at 65 if no claim you get the money back plus bonuses. That's the difference."*
+> *"Term is cheaper. GPP costs more, but it covers you for life and builds cash value, and at 100 it pays the base sum assured plus any bonuses, which are not guaranteed. That's the difference."*
 
 ## The three things that make GPP different
 
@@ -52,9 +52,9 @@ The booster is high temporary cover that disappears when the prospect's financia
 
 ### 3. Cash refund at maturity
 
-If no claim is made, the prospect gets all premiums back **plus accumulated bonuses** by age 65 or earlier. This is the line that flips term-sceptics:
+If no claim is made, the plan matures at 100 and pays the Accumulator sum assured plus any bonuses, which are not guaranteed. Nothing is paid out when the booster drops off at 65 or 75. This is the line that flips term-sceptics:
 
-> *"The good thing about our plan is that you get money back. At the end of the day, at 65 years old, you'll still get all the money back, maybe plus even some interest."*
+> *"The good thing about our plan is that it builds cash value. The base cover stays with you for life, and at 100 it pays out the base sum assured plus any bonuses, which are not guaranteed."*
 
 ## The "buying a house" framing
 
@@ -104,7 +104,7 @@ Then permission to draw:
 
 ### Talk-track when they ask "so how does it actually work?"
 
-> *"Three pieces. Pay for 15, 20, or 25 years, covered to 100. There's a booster for the high-responsibility years that drops off at 65 or 75. If you never claim, you get the premiums back at maturity with bonuses on top. We match the multiplier to your responsibility window."*
+> *"Three pieces. Pay for 15, 20, or 25 years, covered to 100. There's a booster for the high-responsibility years that drops off at 65 or 75. If you never claim, at 100 the plan pays out the base sum assured plus any bonuses declared, and bonuses are not guaranteed. We match the multiplier to your responsibility window."*
 
 ---
 
@@ -185,7 +185,7 @@ The default-3x discipline: **if you don't have a strong reason to deviate, you'r
 |---|---|---|---|---|
 | 5x | $60k | $240k | ~$2,200 | ~1.25% |
 | **3x (default)** | **$100k** | **$200k** | **~$2,600** | **~2%** |
-| 2x | $150k | $150k | ~$3,800 | highest |
+| 2x | $150k | $150k | re-quote before use | highest |
 
 ### Coverage drop at 65
 
@@ -195,7 +195,7 @@ The default-3x discipline: **if you don't have a strong reason to deviate, you'r
 
 ### Smaller-case example (most common)
 
-$200k cover, age 25, 3x, drop-off 65 → ~$1,946/year. Bonuses keep cover ~$120k post-65.
+$200k cover, age 25, 3x, drop-off 65 → ~$1,946/year. Guaranteed cover post-65 is the ~$67k base. Bonuses could lift it to around $120k at the 4.25% illustrated rate, less at 3.00%, and they are not guaranteed.
 
 ### Minimum policy size
 
@@ -282,7 +282,7 @@ The diagram is for *uncertain* prospects in *normal-length* appointments. Read t
 - C) $150k base + $150k booster
 - D) $200k base + $100k booster
 
-**Why:** At the 3x business-class default the split is $100k Accumulator base and $200k Booster, premium ~$2,600/yr, yield ~2%.
+**Why:** At the 3x business-class default the split is $100k Accumulator base and $200k Booster, premium ~$2,600/yr. Any yield quoted is illustrated at 4.25% p.a. and is not guaranteed.
 
 8. **A prospect says "this looks complex, I just want pure term until 65." Best move?**
 - A) Push the rocket-ship diagram harder until they understand
@@ -294,7 +294,7 @@ The diagram is for *uncertain* prospects in *normal-length* appointments. Read t
 
 9. **A prospect asks "why should I take GPP instead of just the cheapest term?" Which line is the highest-leverage opener?**
 - A) "Term is bad. Never buy term."
-- B) "Term is renting. GPP is buying. At 65, term gives you nothing; GPP gives you cover for life and your money back." ✓
+- B) "Term is renting. GPP is buying. At 65, term cover ends with nothing back; GPP keeps covering you for life and builds cash value, with bonuses that are not guaranteed." ✓
 - C) "Term has no cash value, GPP has a 12% IRR."
 - D) "GPP is mandatory if you have dependants."
 

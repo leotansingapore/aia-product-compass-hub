@@ -17,7 +17,7 @@ Part 1 covers what PWV is. Part 2 covers the Drawing Concept (the 7-panel signat
 
 # Part 1: PWV in 5 Minutes: What It Is, Who It's For, Why It Exists
 
-PWV 3.0 is a 5-year premium-paying ILP designed for pre-retirees converting accumulated wealth (CPF excess, maturing endowments, lazy cash) into a quarterly dividend income stream while preserving capital. The first 5 minutes aren't a product pitch. They're permission to have the rest of the conversation.
+PWV 3.0 is a 5-year premium-paying ILP designed for pre-retirees converting accumulated wealth (CPF excess, maturing endowments, lazy cash) into potential dividend income, if a dividend-paying fund is chosen. Dividends, how often they are paid, and the capital are not guaranteed. The first 5 minutes aren't a product pitch. They're permission to have the rest of the conversation.
 
 By the end of Part 1 you should be able to: describe PWV in two sentences, name the three structural "moats" vs CPF Life, recite the four bonus mechanisms, and recognise the personas most likely to push back on PWV (under-50 prospects, no accumulated wealth), and the reframes for each.
 
@@ -30,7 +30,7 @@ A SGD-denominated, **5-year premium-paying Investment-Linked Plan** issued by AI
 Canonical premium term per PWV 3.0 PS ver 1.0 (Oct 2026) Section 2: **5 years** for the main plan (a 2-year term and a 1-year single premium paid from SRS are also offered). Designed for pre-retirees aged 50-65 who have:
 - CPF OA excess (after FRS at 55)
 - Maturing endowments
-- Existing legacy ILPs underperforming
+- Existing policies maturing soon (surrendering a policy early to fund PWV is a replacement and needs the switching disclosure)
 - Lazy cash sitting in fixed deposits
 
 PWV converts these into a quarterly dividend income stream that the client can either draw down now or compound into a bigger income stream later.
@@ -53,8 +53,8 @@ PWV's positioning is NOT "CPF Life is bad". CPF Life is compulsory and provides 
 
 | | CPF Life | PWV |
 |---|---|---|
-| **Interest after 65** | 0% (annuity, not savings) | Continues compounding |
-| **Bequest after 81** | 0% (depleted) | Capital guaranteed on death |
+| **Interest after 65** | RA savings become the CPF LIFE premium, pooled and earning interest | Policy value stays invested and can rise or fall, not guaranteed |
+| **Bequest** | Premium not yet paid out, without interest; shrinks with every payout and can reach zero | Death benefit: higher of premiums paid plus top-ups less withdrawals, or policy value, while the policy is in force |
 | **Liquidity** | None (locked) | Full liquidity after year 7 |
 
 [PS p.1, Section 3.1]
@@ -80,7 +80,7 @@ The bridge:
 | 2 | **3.60% p.a.** | Supplementary Charge on Regular Premium Policy Value, monthly, **first 7 policy years only** (charged even during Premium Holiday) [PS ver 1.0 (Oct 2026) Section 5.2] |
 | 3 | **14 days** | Free-look period from receipt of policy documents [PS p.8, Section 7.3] |
 | 4 | **5 years** | Premium-paying term [PS ver 1.0 (Oct 2026) Section 2] |
-| 5 | **6% / 7%** | Project at 6% with client (underpromise); fund history around 7% on AIA Global Adventurous Income Fund [Brochure p.5] |
+| 5 | **6% / 7%** | The AIA Global Adventurous Income Fund's average dividend yield since inception is about 7% p.a. It is not guaranteed, it is not the fund's total return, and dividends may be paid out of capital. For projections use only the 4% and 8% rates in AIA's policy illustration [Brochure p.5] |
 
 ## Target client profile
 
@@ -99,8 +99,8 @@ Be straight about who the plan doesn't suit. Cushion first, then the honest disq
 
 Three points, in order:
 
-1. **Capital preservation.** The death benefit is the higher of total regular premiums paid plus top-ups (less withdrawals) or current policy value. Your family never receives less than what you put in.
-2. **Quarterly dividends.** From the time the fund declares dividends, you choose each quarter: cash payout via PayNow, or reinvestment. Switchable.
+1. **Death benefit floor.** If the insured passes away while the policy is in force, the death benefit is the higher of total regular premiums paid plus top-ups (less withdrawals) or current policy value. This floor applies only on death. If you surrender, you receive the policy value, which can be less than what you put in.
+2. **Optional dividends.** If you choose a dividend-paying fund, any dividends AIA declares are reinvested by default, or paid to you via PayNow if you opt for cash. The rate and frequency are set by AIA and are not guaranteed. Switchable.
 3. **Liquidity after year 7.** Full access to cash value with no surrender charges from year 8. Partial withdrawals are available from year 1 with a declining charge factor.
 
 Then the permission close into the Drawing Concept:
@@ -139,7 +139,7 @@ Use this in training. **Never use it with a real client**. Always use the client
 |---|---|
 | Client | Female, age 52 |
 | OA | S$140,000 |
-| SA | S$235,000 |
+| SA | S$240,000 |
 | MA | S$75,000 |
 | Combined OA + SA | S$380,000 |
 | FRS at 55 | S$236,000 ⚠️ |
@@ -148,7 +148,7 @@ Use this in training. **Never use it with a real client**. Always use the client
 | CPF Life monthly | ~S$1,760 |
 | Capital depletion | $350K / $1,760 = 198 months ≈ 16 years → balance hits zero ~age 81 |
 | ERS comparison | $472K (2x FRS) → $3,420/month (1.94x payout) |
-| PWV scenario | $40K/year × 5 years = $200K → ~$350K at 65 (illustrator) → ~$2,041/month at 6% dividend |
+| PWV scenario | $40K/year × 5 years = $200K → ~$350K at 65 (illustrator) → ~$1,750/month at an assumed, non-guaranteed 6% dividend |
 
 > **⚠️ FRS year-stamp note (update annually):** S$236,000 is the **projected FRS for a client turning 55 in ~2028**. Current FRS per CPF Board: **2025 = S$213K · 2026 = S$220.4K · 2027 = S$227.8K · 2028 = S$236K (projected)**. Always pull the actual FRS from cpf.gov.sg / CPF LIFE Estimator for the prospect's specific age-55 year at the start of every Drawing Concept appointment.
 
@@ -160,14 +160,14 @@ Use this in training. **Never use it with a real client**. Always use the client
 
 ### Panel 1: Setup the CPF picture (use client's REAL numbers)
 
-> *"Mrs Tan, you're 52 today. Let me draw your CPF picture. Your OA is $140,000, your SA is $235,000, your MA is $75,000. Combined OA plus SA: $380,000. At age 55, your OA and SA accounts are going to merge into something called the Retirement Account."*
+> *"Mrs Tan, you're 52 today. Let me draw your CPF picture. Your OA is $140,000, your SA is $240,000, your MA is $75,000. Combined OA plus SA: $380,000. At age 55, your OA and SA accounts are going to merge into something called the Retirement Account."*
 
 Sketch:
 ```
 Age 52 today               Age 55: OA + SA → Retirement Account (RA)
 ─────────────              ─────────────────────────────────────
 OA  S$140,000              FRS:    S$236,000 (locked into RA)
-SA  S$235,000              Excess: S$144,000 (stays in OA)
+SA  S$240,000              Excess: S$144,000 (stays in OA)
 MA  S$75,000
 ```
 
@@ -194,13 +194,13 @@ RA $236K  →    RA $350K (4% p.a.)
 
 This is the panel that creates the gap.
 
-> *"Now here's something most people don't know. After age 65, your RA stops accumulating interest. The $1,760 you receive monthly is simply a drawdown of your own capital. Take out your calculator: $350,000 divided by $1,760. That's 198 months, about 16 years. Your RA balance hits zero around age 81."*
+> *"Now here's something most people don't know. After age 65, your RA savings become your CPF LIFE premium. The pool keeps earning interest and pays you for life, but the amount left for your family shrinks with every payout. Take out your calculator: $350,000 divided by $1,760. That's 198 months, about 16 years. Your RA balance hits zero around age 81."*
 
 Pause. Let it land.
 
 > *"Three things to notice:*
-> *One: no interest after 65. You lose 4% of $350K every year.*
-> *Two: no bequest after 81. If you pass at 81 or later, your kids receive zero.*
+> *One: no interest for your family. The interest keeps your payouts going, but if you pass away your family gets back only the premium not yet paid out, without interest.*
+> *Two: a shrinking bequest. Every payout reduces what your kids receive, and if you live long enough it reaches zero.*
 > *Three: no liquidity. The $350K is fully locked up. If an emergency happens, you cannot touch it."*
 
 Three things. Memorise the list.
@@ -213,12 +213,12 @@ Don't volunteer this. Use only if the prospect asks about ERS or topping up CPF.
 
 ### Panel 5: Side-by-side PWV vs CPF Life
 
-> *"Now let me draw the alternative. Same starting point: $200,000 invested over 5 years, $40,000 per year. Inside our PWV illustrator, at age 65 the value is also about $350,000.*
+> *"Now let me draw the alternative. Same starting point: $200,000 invested over 5 years, $40,000 per year. Inside our PWV illustrator, the projected value at 65 is shown at both the 4% and 8% illustrated rates. Neither is guaranteed, and the value can end up below the $200,000 you put in.*
 >
 > *But look at the difference:*
-> *CPF Life gives you $1,760/month. PWV at 6% dividend on $350K gives you about $2,041/month.*
-> *CPF Life: no interest after 65. PWV: dividends continue.*
-> *CPF Life: zero bequest after 81. PWV: capital guaranteed on death, the higher of account value or capital invested.*
+> *CPF Life gives you $1,760/month. If the fund paid a 6% dividend on $350K, that would be about $1,750/month, but the dividend is not guaranteed and can be cut or paid out of capital.*
+> *CPF Life: no interest for your family. PWV: dividends continue, though they are not guaranteed.*
+> *CPF Life: a bequest that shrinks with every payout. PWV: capital guaranteed on death, the higher of account value or capital invested.*
 > *CPF Life: no liquidity. PWV: capital fully liquid after 7 years."*
 
 Sketch:
@@ -227,7 +227,7 @@ Sketch:
 Capital:        $350K       $350K
 Monthly:        $1,760      $2,041
 Post-65 growth: 0%          continues
-Bequest at 85:  $0          capital floor + value
+Bequest at 85:  $0          higher of premiums or value
 Liquidity:      None        Full after Year 7
 ```
 
@@ -237,17 +237,17 @@ Liquidity:      None        Full after Year 7
 >
 > *CPF Life gives you $1,760. Your existing Manulife plan gives you $500 from age 70. Your Prudential plan gives you another $500. That's $2,760.*
 >
-> *Your gap is $2,240/month. At 6% dividend yield, that gap needs about $400,000 in capital. At 3% in fixed deposits, the same $2,000/month gap needs $800,000. At 1%, it needs $2.4 million."*
+> *Your gap is $2,240/month. At an assumed 6% yield, which is not guaranteed, that gap needs about $448,000 in capital. At 3% in fixed deposits, it needs about $896,000. At 1%, about $2.7 million."*
 
 Capital Requirement Spectrum:
 
 | Yield | Capital for $2K/month |
 |---|---|
-| 6% (PWV target) | **$400,000** |
+| 6% (assumed, not guaranteed) | **$400,000** |
 | 3% (fixed deposit) | $800,000 |
 | 1% (savings) | $2,400,000 |
 
-The number that lands: **6% needs HALF the capital that 3% needs.** That's the leverage.
+Make this point carefully: a 6% dividend would need half the capital of a 3% deposit, but the deposit rate is fixed while the dividend is not guaranteed and may be paid out of capital, which reduces what you invested.
 
 ### Panel 7: The Funding Mechanism (the "no new money" reveal)
 
@@ -261,9 +261,9 @@ This is the panel that turns the close.
 >
 > *The plan funds itself from resources you already have."*
 
-The funding priority (memorise):
-1. **CPF OA excess** at 55
-2. **Policy surrender values** (maturing endowments, legacy ILPs)
+The funding priority (memorise), using each source once it is available:
+1. **CPF OA excess** at 55, withdrawn to cash first (PWV premiums are cash only)
+2. **Maturity proceeds** from endowments that are maturing anyway. Never recommend surrendering an existing policy to fund PWV without a full replacement comparison and the switching disclosure
 3. **Liquid cash** (bank balances, fixed deposits)
 
 The clinching line:
@@ -280,15 +280,15 @@ These appear across multiple panels. Drill them cold:
 
 > *"CPF Life is an annuity, not a savings account."*
 
-> *"Three things to notice: no interest after 65, no bequest after 81, no liquidity."*
+> *"Three things to notice: no interest for your family, a shrinking bequest, no liquidity."*
 
 > *"Your $144,000 excess at 55 is your ammunition."*
 
-> *"If your account value drops below your invested capital (say, $150,000 in a market crash), your family still gets back the higher amount, $200,000."*
+> *"If you pass away while the policy is in force and your account value has dropped below your invested capital, say to $150,000 in a market crash, your family still receives the higher amount, $200,000, less any withdrawals. If you surrender, you receive the policy value."*
 
 > *"You don't need new money to fund this plan. The plan funds itself from resources you already have."*
 
-> *"Reinvesting dividends gives you about $2,000/month at 65. Withdrawing from year 1 gives you $1,000/month immediately. Same capital, two different lifestyles. Which one fits your needs?"*
+> *"Taking dividends from year 1 starts at about $200/month on the first $40,000 and grows as each premium goes in. Reinvesting them may build a larger income later. Both assume a 6% dividend that is not guaranteed. Same capital, two different lifestyles. Which one fits your needs?"*
 
 ## The dividend ladder (Panel 6 reference)
 
@@ -324,10 +324,10 @@ For a fresh, normal pre-retiree, all 7 panels at full delivery in 25 minutes.
 2. **What are the "3 structural moats" of PWV vs CPF Life that Day 1 tells you to memorise?**
 - A) Higher guaranteed yield, government backing, and tax relief
 - B) Lower fees, faster payout, and shorter premium term
-- C) Interest after 65, bequest after 81, and liquidity ✓
+- C) Interest after 65, bequest, and liquidity ✓
 - D) Free-look, premium holiday, and secondary insured
 
-**Why:** Day 1 frames PWV's positioning as continued compounding after 65, capital guaranteed on death (vs CPF Life depleting around 81), and full liquidity after year 7.
+**Why:** Day 1 frames PWV's positioning as continued compounding after 65, capital guaranteed on death (vs a CPF Life bequest that shrinks with every payout), and full liquidity after year 7.
 
 3. **In the Cynthia canonical demo case, what is the verbatim phrase used to describe the $144,000 OA excess at age 55?**
 - A) "Your retirement reserve"
@@ -371,7 +371,7 @@ For a fresh, normal pre-retiree, all 7 panels at full delivery in 25 minutes.
 
 8. **In Phase 4 (the "three limitations" panel), what is the verbatim closing line about CPF Life?**
 - A) "CPF Life is unfair to your family"
-- B) "Three things to notice: no interest after 65, no bequest after 81, no liquidity" ✓
+- B) "Three things to notice: no interest for your family, a shrinking bequest, no liquidity" ✓
 - C) "The CPF system is broken. You need to opt out"
 - D) "After 65 your CPF Life balance disappears overnight"
 

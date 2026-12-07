@@ -11,7 +11,7 @@ tags: [product-mastery-track, week-4, ultimate-critical-cover]
 
 > **Today's frame:** The objections to UCC are a single underlying objection wearing different clothes. Every answer routes back to the staircase: claim, reset, claim again. The cross-sell is the canonical GPP+UCC pair: two halves of the same protection design.
 
-This is the longest module. Part 1 covers the 5 objections (the conviction-story heart). Part 2 covers the canonical GPP+UCC pairing + 6 restructure cases. Estimated read + drill: ~65 minutes.
+This is the longest module. Part 1 covers the 5 objections (the conviction-story heart). Part 2 covers the canonical GPP+UCC pairing + 3 restructure cases. Estimated read + drill: ~65 minutes.
 
 ---
 
@@ -35,7 +35,7 @@ By the end of Part 1 you should be able to recite all 5 conviction stories from 
 
 **The conviction:**
 - Bundled CI plans (GPP, PLP, ASCC, whole-life-with-CI-rider) collapse on first claim: death cover reduces, surrender value disappears
-- UCC is pure CI: claiming on UCC leaves death cover and savings completely untouched
+- UCC is a standalone CI plan with only a small death benefit: claiming on UCC leaves the death cover and savings in your other plans untouched
 - The fix isn't to cancel GPP/PLP. It's to LAYER UCC on top for Early CI + recurring claims (Day 4 Part 2)
 
 **Sources:** Video 4, Video 8 (Case Studies), Video 9
@@ -50,14 +50,14 @@ By the end of Part 1 you should be able to recite all 5 conviction stories from 
 
 > *"Most claims are for cancer and heart attacks, and those often recur. That's why the Enhancer is important."* [Video 2]
 
-> *"For just $7 more a month, you get coverage if cancer or heart attack comes back."* [Video 2]
+> *"For a small extra premium, the Enhancer can pay again if a major cancer, heart attack or stroke already paid in full comes back at least two years later, at 50% a claim up to 100% in total."* [Video 2]
 
 **The conviction:**
-- Cancer recurrence rates and second heart events are statistically significant, far from "rare"
-- Robert case study: 4 separate claims totalling S$500,000 across 8 years from a single S$100,000 base [Brochure p.10]
+- Relapse after cancer, heart attack or stroke is possible, which is why the Enhancer exists; show it with the brochure's Robert illustration rather than recurrence statistics
+- Robert case study: 5 claim events (6 payouts) totalling S$500,000 across about 8 years from a single S$100,000 base [Brochure p.10]
 - ~$7/month for the Enhancer covers exactly the recurrence scenario most likely to happen
 
-**Numbers:** Robert at age 43, S$100,000 base UCC. Multi-stage stroke claim, then major-stage Liver Cancer with Catastrophic, then Heart Attack at early stage, then two Liver Cancer relapses. Total payouts S$500,000+ across 8 years. [Brochure p.10]
+**Numbers:** Robert at age 43, S$100,000 base UCC. Early-stage stroke claim, then major-stage Liver Cancer with Catastrophic, then Heart Attack at early stage, then two Liver Cancer relapses. Total payouts S$500,000 across about 8 years. [Brochure p.10]
 
 **Sources:** Video 2, [Brochure p.10]
 
@@ -74,7 +74,7 @@ By the end of Part 1 you should be able to recite all 5 conviction stories from 
 **The conviction:**
 - Modern imaging (PET, MRI, advanced screening) catches conditions at stages that didn't have payouts a decade ago
 - The years the prospect needs cash MOST are the diagnosis-to-recovery years, not the worst-case major stage
-- UCC covers 42 Early Stage and 35 Intermediate Stage conditions, with the same S$350,000 per-episode cap on each [Brochure p.13, PS p.3]
+- UCC covers 42 Early Stage and 35 Intermediate Stage conditions, with each early or intermediate claim capped at S$350,000, one combined S$350,000 per life for the early and intermediate stages of the same illness across all UCC policies, and a 500% overall limit on early and intermediate claims [Brochure p.13, PS p.3]
 
 **Sources:** Video 9, Brochure p.3, p.13
 
@@ -114,7 +114,7 @@ Total claims: S$500,000+ across 8 years from S$100,000 base.
 
 ### vs Prudential PRUActive Protect
 
-> *"For Prudential, you cannot claim because it's a related CI. Because coronary artery disease versus bypass versus heart attack. As long as it's related to the same area, all the future claims related to heart conditions are not claimable anymore."* [Video 5]
+> *"For Prudential, you cannot claim because it's a related CI. Because coronary artery disease versus bypass versus heart attack. On some plans, a further claim in the same category of illness comes with a waiting period and needs an extra rider, so compare those terms side by side using each insurer's own product summary."* [Video 5]
 
 Note: on PRUActive Protect II, a further claim needs the optional Protect Plus rider (up to 500% in total), and a claim in the same category waits 24 months (12 months for a different category).
 
@@ -122,7 +122,7 @@ Note: on PRUActive Protect II, a further claim needs the optional Protect Plus r
 - Max claims: Up to 500% in total (optional Protect Plus rider required)
 - Coverage term: 10 to 99 years (customisable)
 - Sum assured: $50K – $500K
-- UCC has no 24-month same-category wait; no 500% cap on major-stage claims; no separate rider needed for multi-claim
+- UCC pays for a different critical illness again once coverage resets 12 months after the last claim, with no cap on major-stage claims; a relapse of the same illness needs the UCC Enhancer, after a 2-year wait, up to 100% of coverage in total
 - Brochure: https://www.prudential.com.sg/content/dam/prudential-aem-lbu/pacs/en/project/prudential/pdf/ebrochures/pruactive-protect/PRUActive-Protect-Brochure-en.pdf
 
 ### vs Great Eastern GREAT Critical Cover: Complete
@@ -133,7 +133,7 @@ Note: on PRUActive Protect II, a further claim needs the optional Protect Plus r
 - Max claims: Up to 3 (with Protect Me Again rider)
 - Coverage term: To age 65 or 85
 - Sum assured: $50K – $350K (lower max than competitors)
-- Death benefit only $25K, minimal legacy value
+- Death benefit of $25K (UCC's own death benefit is 5% of the coverage amount, so neither plan is built for legacy)
 - UCC has no claim-count cap on major-stage claims; higher SA max; automatic 12-month reset
 - Brochure: https://www.greateasternlife.com/sg/en/personal-insurance/lifepedia/medical-coverage/find-the-right-critical-illness-plan.html
 
@@ -143,7 +143,7 @@ Note: on PRUActive Protect II, a further claim needs the optional Protect Plus r
 - Max claims: Multiple
 - Coverage term: 10 years up to age 99
 - Many conditions show "Not applicable" at Early/Intermediate stages
-- No unlimited coverage reset; less established claims track record
+- No unlimited coverage reset
 - Brochure: https://singlife.com/content/dam/public/sg/documents/critical-illness-insurance/singlife-multipay-critical-illness-ii/brochure.pdf
 
 ### Headline comparison (verify pricing in iPOS, pricing is time-bound)
@@ -208,11 +208,11 @@ GPP and UCC sit in Bucket 2 together. **Two-appointment discipline.**
 
 > *"The good thing about APA and the term rider is that if you pass away, you will get whatever value in the APA, plus the coverage of the term rider. UCC does not affect the term rider, even if you claim multiple times for UCC, it will not affect the term rider, will not affect the APA."* [Video 8]
 
-Decoupled architecture: claim CI on UCC → APA value untouched. The investment side keeps growing regardless of CI claims.
+Decoupled architecture: claim CI on UCC → APA value untouched. The APA policy value is not reduced by UCC claims; it stays invested and moves with fund performance, which is not guaranteed.
 
-## The 6 restructure cases (from Video 8)
+## The 3 restructure cases (from Video 8)
 
-When a prospect already holds bundled CI plans, the cross-sell becomes a restructure. Use whichever case study matches.
+When a prospect already holds bundled CI plans, default to layering UCC on top. If a replacement is still considered, give the full switching disclosure first: surrender value lost, death and savings benefits given up, fresh underwriting and pre-existing condition exclusions, and a new 90-day wait for heart and cancer claims.
 
 ### Case 1: Proactive Life single-claim → UCC restructure
 
@@ -222,7 +222,7 @@ When a prospect already holds bundled CI plans, the cross-sell becomes a restruc
 | Premium | ~S$292/month for S$100,000 | ~S$55/month |
 | Cashflow saved | — | ~S$60/month |
 | Redirect to | — | APA |
-| Projected at retirement | — | S$100,000+ in investment returns |
+| Projected at retirement | — | an illustrated, non-guaranteed APA value at retirement, quoted only from the official APA benefit illustration |
 
 ### Case 2: GPP + ASCC bundle → UCC swap
 
@@ -238,14 +238,14 @@ When a prospect already holds bundled CI plans, the cross-sell becomes a restruc
 
 | | Before | After |
 |---|---|---|
-| Plans | S$149/month for S$150,000 single-claim CI | UCC S$91/mo + Term rider S$35/mo = S$125/mo |
+| Plans | S$149/month for S$150,000 single-claim CI | UCC S$91/mo + Term rider S$35/mo = S$126/mo |
 | CI coverage | S$150,000 single-claim | S$150,000 multi-claim |
 | Death cover | (bundled) | S$500,000 Death + TPD via Term |
-| Monthly | S$149 | S$125 |
+| Monthly | S$149 | S$126 |
 
 ### The decoupling principle (from Video 4)
 
-> *"Instead of having all three merged together where one claim destroys everything, let's decouple your coverage. You get a pure CI plan where you can claim as many times as you want, and it doesn't affect your death coverage or your savings at all."* [Video 4]
+> *"Instead of having all three merged together where one claim destroys everything, let's decouple your coverage. You get a CI plan that can pay for different critical illnesses again and again, with unlimited major-stage claims, as your coverage resets 12 months after each claim, and it doesn't affect your death coverage or your savings at all."* [Video 4]
 
 This is the framing for any restructure conversation. Don't lead with "cancel your existing plan." Lead with "decouple."
 
@@ -283,7 +283,7 @@ DON'T restructure. Layer UCC on top of the existing plan instead. The discipline
 - C) S$200K base producing S$1M total payouts over 15 years
 - D) S$500K base producing S$1M total payouts over 5 years
 
-**Why:** The brochure shows Robert at age 43 with S$100,000 base UCC cover claiming S$500,000+ across 4 separate events over 8 years: multi-stage stroke, Liver Cancer (Major + Catastrophic), Heart Attack early-stage, plus two Liver Cancer relapses [Brochure p.10].
+**Why:** The brochure shows Robert at age 43 with S$100,000 base UCC cover claiming S$500,000 across 5 claim events over about 8 years: early-stage stroke, Liver Cancer (Major + Catastrophic), Heart Attack early-stage, plus two Liver Cancer relapses [Brochure p.10].
 
 3. **The canonical GPP+UCC packaging line says GPP carries the Major CI / death / savings layer, while UCC carries which layer?**
 - A) Hospitalisation and accident
@@ -295,7 +295,7 @@ DON'T restructure. Layer UCC on top of the existing plan instead. The discipline
 
 4. **Why does UCC pair naturally with APA?**
 - A) APA is required to underwrite UCC
-- B) Multiple UCC claims do not affect the term rider or APA value: the investment side keeps growing regardless of CI claims ✓
+- B) Multiple UCC claims do not affect the term rider or APA value: the APA stays invested regardless of CI claims, though its value is not guaranteed ✓
 - C) APA premiums waive after a UCC claim
 - D) Both plans share the same coverage cap
 
@@ -311,7 +311,7 @@ DON'T restructure. Layer UCC on top of the existing plan instead. The discipline
 
 6. **UCC vs the Prudential multi-claim plan: what specific competitor restriction does UCC NOT have?**
 - A) A 90-day waiting period for heart attack and cancer
-- B) A 24-month wait before a claim in the same category (e.g. a second heart condition), with further claims only through the optional Protect Plus rider, up to 500% ✓
+- B) Further claims only through an optional rider, capped at 500% in total ✓
 - C) A 5-year exclusion on cancer
 - D) A higher per-life cap of only S$1M
 
@@ -347,7 +347,7 @@ DON'T restructure. Layer UCC on top of the existing plan instead. The discipline
 - C) Sell only AIA Vitality
 - D) Recommend GE Great Critical Cover instead
 
-**Why:** Aaron's gaps (no Early CI, no multi-claim, bundled-collapse risk, S$400K-S$600K shortfall vs 5x-10x income) match the canonical layered-UCC scenario; book a separate UCC appointment per the two-appointment discipline.
+**Why:** Aaron's gaps (no Early CI, no multi-claim, bundled-collapse risk, S$200K-S$600K shortfall vs 5x-10x income) match the canonical layered-UCC scenario; book a separate UCC appointment per the two-appointment discipline.
 
 ## Related
 

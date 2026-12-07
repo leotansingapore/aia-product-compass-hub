@@ -1166,10 +1166,10 @@ The parents' agent placed an adequate plan for *1995*. The structure no longer m
 | Death cover | $200K (erodes on CI claim) | $500K-$1M term ($60-90/mo) |
 | CI cover | $200K single-claim | **$300K recurring multi-claim** (UCC) |
 | Cash value | $50-100K @65 (bundled) | $0 (no bundled investment) |
-| Investment | Bundled, ~2-3% effective | **$800/yr (or more) into APA at 8%** |
+| Investment | Bundled, ~2-3% effective | **$800/yr (or more) into APA**, illustrated at 4% and 8%, neither guaranteed |
 | Monthly | $200 ($2,400/yr) | $130/mo combined or $200/mo with APA redirect |
 
-If just the $800/yr savings is redirected (the lower-commitment version): $800/yr × 35 years × 8% compounding = **~$100K of additional retirement value** at 65. Plus the recurring CI cover that pays multi-claim. Plus the death cover that doesn't erode.
+If just the $800/yr savings is redirected (the lower-commitment version): $800/yr × 35 years at an illustrated 8% = **about $138K** at 65 (about $59K at 4%), neither rate guaranteed. Plus the recurring CI cover that pays multi-claim. Plus the death cover that doesn't erode.
 
 ### What the pitch sounded like
 
@@ -1177,9 +1177,9 @@ If just the $800/yr savings is redirected (the lower-commitment version): $800/y
 >
 > *Once you claim for CI, the death cover gets reduced by the same amount. Claim TPD, the cash value goes to zero. The plan partially terminates the moment you actually use it. And it only pays once: if you recover from cancer at 45 and have a heart attack at 60, the second event doesn't pay.*
 >
-> *Same $200 a month, decoupled: a term plan with recurring CI multi-claim ($500K-$1M death + $300K CI that pays multiple times) for about $130 a month, and you save $70 a month, roughly $800 a year, to invest in APA. That $800 invested over the next 35 years at 8% compounds to about $100K at retirement.*
+> *Same $200 a month, decoupled: a term plan with recurring CI multi-claim ($500K-$1M death + $300K CI that pays multiple times) for about $130 a month, and you save $70 a month, roughly $800 a year, to invest in APA. Invested for the next 35 years, that $800 a year is illustrated at about $138K by 65 at 8%, or about $59K at 4%. Neither rate is guaranteed.*
 >
-> *Yes, you lose the surrender value from the existing whole-life. But you gain: CI cover that pays out repeatedly, death cover that stays intact, and an additional ~$100K of liquid retirement savings. More coverage, more cash value, more flexibility."*
+> *Yes, you lose the surrender value from the existing whole-life. But you gain: CI cover that pays out repeatedly, death cover that stays intact, and a separate pot of retirement savings, illustrated at about $138K by 65. More coverage, more cash value, more flexibility."*
 
 ### What closed
 
@@ -1886,12 +1886,12 @@ Parents' agent placed an adequate plan for 1995. The structure no longer makes s
 | Death cover | $200K (erodes on CI claim) | $500K-$1M term ($60-90/mo) |
 | CI cover | $200K single-claim | **$300K recurring multi-claim** (UCC) |
 | Cash value | $50-100K @65 | $0 (no bundled investment) |
-| Investment | Bundled, ~2-3% effective | **$800/yr into APA at 8%** |
+| Investment | Bundled, ~2-3% effective | **$800/yr into APA**, illustrated at 4% and 8%, neither guaranteed |
 | Monthly | $200 ($2,400/yr) | $130 + $70 APA = $200/mo combined |
 
-Same monthly outflow. Multi-claim CI. Death cover doesn't erode. Cash compounding at 8% instead of 2-3%.
+Same monthly outflow. Multi-claim CI. Death cover doesn't erode. The investment side illustrated at 4% to 8% instead of about 2-3%, neither guaranteed.
 
-$800/yr into APA × 35 years × 8% compounding = **~$100K of additional retirement value** at 65, on top of the recurring multi-claim CI cover and the intact death cover.
+$800/yr into APA × 35 years at an illustrated 8% = **about $138K** at 65 (about $59K at 4%), neither rate guaranteed, on top of the recurring multi-claim CI cover and the intact death cover.
 
 ### What the pitch sounded like
 

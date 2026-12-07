@@ -15,7 +15,7 @@ tags: [product-mastery-track, week-3, guaranteed-protect-plus]
 
 # Part 1: The Numbers: Premiums, Riders, Accelerated CI Mechanics, Illustration Discipline
 
-> **The one idea for Part 1:** GPP's headline numbers (~2% IRR, $48k → $192k cash) genuinely beat a bank / FD with cover attached. But the catch most FCs miss: a CI claim *reduces* the death benefit by the claim amount. This is accelerated CI. Disclose it upfront. Burying it costs cases later.
+> **The one idea for Part 1:** GPP's illustrated numbers at 4.25% p.a. (~2% IRR, about $48k in and $192k at age 100) are not guaranteed and are lower at 3.00%, but they come with cover attached. But the catch most FCs miss: a CI claim *reduces* the death benefit by the claim amount. This is accelerated CI. Disclose it upfront. Burying it costs cases later.
 
 By the end of Part 1 you should be able to: state every key number from memory, walk through accelerated-CI mechanics in 30 seconds, defend the cash-value math against bank / FD comparisons, and present the Income Drawdown Facility (IDF) when a prospect asks about post-pay-term cashflow.
 
@@ -27,7 +27,7 @@ Most FCs lose GPP cases because they treat the cash value as the headline. It's 
 
 Lead with this when a prospect probes the math:
 
-> *"If you put it in your bank, you don't get coverage and you also don't get any interest. Over here, you get both the coverage and the returns. Isn't that like killing two birds with one stone?"*
+> *"If you put it in your bank, you don't get coverage and your interest is the only return. Over here, you get the coverage plus a cash value, part guaranteed and part from bonuses that are not guaranteed. Isn't that like killing two birds with one stone?"*
 
 Then the post-pay-term reassurance:
 
@@ -51,7 +51,7 @@ This is where most FCs fumble. Internalise the structure cold:
 
 - Covers **~150 conditions** + **15 special conditions**
 - Pays 100% per claim
-- Max **5 claims** total
+- One full CI payout, which reduces the death cover; the 5-claim limit (1 claim per condition) applies only to the 15 special conditions
 - Max **$350k per episode**
 - 1 claim per condition
 
@@ -119,13 +119,13 @@ Saying this *out loud during the pitch* (not at the close) is the trust move. Bu
 
 The verbatim cash-value reframe at maturity:
 
-> *"It is a limited payment term, meaning from now until 50 years old, you pay, but you get coverage for life. You're putting in $72,000 and getting back $285,000. There's actually a profit, the yield is 2.11%."*
+> *"It is a limited payment term, meaning from now until 50 years old, you pay, but you get coverage for life. You're putting in about $65,000 and the illustration at 4.25% shows about $285,000 at age 100, around 2.11% a year. Those bonuses are not guaranteed, and at 3.00% the figure is lower."*
 
 ---
 
 ## The Income Drawdown Facility (IDF)
 
-Optional structured withdrawal post-multiplier-expiry. Two utilisation modes:
+Optional structured withdrawal, available once from the later of booster expiry or end of premium term, until the policy anniversary after age 85. Two utilisation modes:
 
 ### 50% utilisation
 
@@ -142,7 +142,7 @@ Optional structured withdrawal post-multiplier-expiry. Two utilisation modes:
 ### Worked example ($100k cover / 2x / IDF 100%)
 
 ```
-$10k/yr × 10 yrs = $123k total income drawn
+10% of the $100k insured amount surrendered yearly for 10 yrs = about $123k total income drawn at the 4.25% illustrated rate (not guaranteed, lower at 3.00%)
 vs
 $146k surrender value if not used
 ```
@@ -159,9 +159,9 @@ So IDF 100% gives up ~$23k of surrender value in exchange for a structured 10-ye
 | 3x | **+15% (default)** |
 | 5x | +25% |
 
-Boost declines yearly unless prospect signs up for **Vitality Platinum** (separate enrolment).
+The PowerUp Dollar needs AIA Vitality membership and adjusts each year with Vitality status: Gold keeps it level, Platinum raises it by 5% of the base, Silver and Bronze reduce it, and no status resets it to $0.
 
-The disclosure: bonuses are **non-guaranteed.** They depend on participating fund performance.
+The disclosure: PowerUp Dollar is extra insurance coverage, not a cash bonus. It moves with AIA Vitality status, not fund performance, and becomes guaranteed from the later of the multiplier cut-off age or 15 years.
 
 ---
 
@@ -190,7 +190,7 @@ Print this, laminate it, keep it in your folio.
 | 9 | Total CI cap (across all AIA CI policies) | $3M aggregate |
 | 10 | Standard $200k / 3x / 25yo / drop-off 65 | ~$1,946/yr |
 | 11 | Standard $300k / 3x / 25yo / 25-yr | ~$2,600/yr |
-| 12 | Cash value at 100 ($200k/3x/25yo) | ~$192k from ~$48k in (~2%) |
+| 12 | Cash value at 100 ($200k/3x/25yo, at 4.25% illustrated, not guaranteed) | ~$192k from ~$48k in (~2%) |
 | 13 | Power-Up Dollar 1st-yr boost (3x) | +15% |
 | 14 | Free-look period | 14 days |
 | 15 | Survival period after diagnosis | 7 days |
@@ -219,7 +219,7 @@ By the end of Part 2 you should be able to: deliver each of the 5 answers in und
 
 The answer:
 
-> *"You're not. The whole point of this plan is that you DO get money back. By age 65, even if you make no claim, you'll have your premiums refunded plus accumulated bonuses. The plan's yield is around 2% p.a., better than a bank, AND you've had cover the entire time.*
+> *"You're not. The whole point of this plan is that you DO get money back. If you make no claim, the plan still builds a cash value: part is guaranteed and the bonuses on top are not. If you surrender early you may get back less than you paid. At the 4.25% illustrated rate the yield is around 2% p.a., lower at 3.00%, AND you've had cover the entire time.*
 >
 > *Think of it as killing two birds with one stone: coverage AND a savings vehicle. Your bank gives you neither cover nor meaningful interest. Make sense?"*
 
@@ -227,7 +227,7 @@ The closing question is the micro-commit.
 
 The verbatim from source:
 
-> *"Worst case is that you don't get cancer, don't pass away, don't get any illness. You will still get the money back."*
+> *"If you never claim and keep the plan, it still builds cash value. If you stop early, especially in the first years, you may get back less than you paid."*
 
 > *"If you put it in your bank, you don't get coverage and you also don't get any interest. Over here, you get both the coverage and the returns."*
 
@@ -237,7 +237,7 @@ The verbatim from source:
 
 The answer:
 
-> *"The base, what we call the Accumulator, keeps running. It's lifelong. Plus the non-guaranteed bonuses that have accumulated. So if your $300k cover today is $100k base + $200k booster, then at 65 you still have your $100k base plus bonuses, usually adding up to around $120k of cover.*
+> *"The base, what we call the Accumulator, keeps running. It's lifelong. Plus the non-guaranteed bonuses that have accumulated. So if your $300k cover today is $100k base + $200k booster, then at 65 you still have your $100k base plus bonuses, which are not guaranteed; your Policy Illustration shows the projected total at both the 4.25% and 3.00% illustrated rates.*
 >
 > *And by 65, your obligations are different. Kids grown, mortgage paid, retirement built. You need less cover. The booster falls off when you don't need the high cover anymore. Make sense?"*
 
@@ -245,7 +245,7 @@ The verbatim:
 
 > *"Think of it like a reducing term rider. At the start your booster is quite a lot, but over time the coverage of the booster will start to go down."*
 
-(Note: the source phrasing is slightly imprecise. The booster doesn't *gradually* reduce in modern GPP variants; it drops at 65. Use the cleaner "drops at 65" framing in your delivery.)
+(Note: the source phrasing is slightly imprecise. The booster doesn't *gradually* reduce in modern GPP variants; it drops at the chosen multiplier cut-off age, 65 or 75. Use the cleaner "drops at your cut-off age" framing in your delivery.)
 
 ---
 
@@ -253,7 +253,7 @@ The verbatim:
 
 The answer:
 
-> *"Yes, but only after the booster expires (so post-65 if you picked drop-off 65). Before that, the cash value is locked into the cover.*
+> *"Yes. You can surrender all or part of the policy for its cash value at any time, though early on you may get back less than you paid, and cover drops with it. The Income Drawdown Facility opens after the booster expires or premiums end, whichever is later.*
 >
 > *Withdrawal is proportional. If you take out 50% of the accumulator, your cover drops by 50%. So we usually use the Income Drawdown Facility, a structured way to take 5% or 10% per year over 10 years. Better than ad-hoc withdrawals.*
 >
@@ -287,7 +287,7 @@ The verbatim:
 
 The answer:
 
-> *"There's a feature called Premium Pass Option. After you've paid premiums for at least 3 years, if you lose your job, you can pause payments for up to 12 months.*
+> *"There's a feature called Premium Pass Option. If you are involuntarily retrenched from a full-time job after the third policy anniversary, with the first 3 years of premiums fully paid, you can pause payments for 12 consecutive months, once in the policy's lifetime. Resignation or self-employment does not qualify.*
 >
 > *But, important, it's not free money. It's an interest-free loan for the first 12 months. After that, you have 12 months to pay it back interest-free. Beyond that, interest accrues.*
 >
@@ -330,7 +330,7 @@ Those are **objections**, not questions. They need the conviction stories from D
 
 ### "What about suicide?"
 
-> *"Not covered in the first policy year. After year 1, it's covered."*
+> *"Within one year of the policy issue or reinstatement date, whichever is later, AIA only returns the premiums paid, without interest. After that, death by suicide is covered."*
 
 ### "What about pre-existing conditions?"
 
@@ -342,11 +342,11 @@ The verbatim:
 
 ### "How long do I wait after diagnosis before I can claim?"
 
-> *"7-day survival period after diagnosis. 90 days waiting for most listed conditions. 1 year for ADHD-related conditions."*
+> *"A survival period and waiting periods apply, and they differ by rider and condition. I'll show you the exact ones in the rider's product summary."*
 
 ### "What about Vitality?"
 
-> *"Vitality Platinum optional enrolment maintains the Power-Up Dollar bonus declining schedule. Without it, the first-year boost (e.g. +15% on 3x) reduces yearly. With Vitality Platinum, the boost grows (up to 37.5% of basic cover on 5x). Worth setting up; we'll cover it at delivery."*
+> *"PowerUp Dollar comes with AIA Vitality membership. Each year it adjusts with your status: Gold keeps it level, Silver or Bronze reduce it, and if you have no Vitality status it drops to $0. With Vitality Platinum, the boost grows (up to 37.5% of basic cover on 5x). Worth setting up; we'll cover it at delivery."*
 
 ---
 
@@ -373,11 +373,11 @@ The verbatim:
 - C) "Better than CPF Special Account"
 - D) "Tax-free withdrawals at any age"
 
-**Why:** The verbatim source line frames GPP as giving both coverage and returns when a bank gives neither.
+**Why:** The verbatim source line frames GPP as giving both coverage and a cash value, while a bank account gives interest but no cover.
 
 4. **What is the Power-Up Dollar (PUD) and what controls whether the boost stays at full level?**
 - A) A discretionary annual bonus controlled by AIA's board
-- B) A first-year bonus that declines yearly unless prospect maintains Vitality Platinum status ✓
+- B) Additional insurance coverage that adjusts yearly with AIA Vitality status: Gold keeps it level, Platinum raises it, Silver and Bronze reduce it ✓
 - C) A guaranteed top-up paid at maturity
 - D) A premium discount tied to GIRO frequency
 
@@ -417,7 +417,7 @@ The verbatim:
 
 9. **A prospect asks "Can I withdraw my money if I need it?" What is the correct answer per Day 3?**
 - A) Yes, anytime, with no impact on cover
-- B) Yes after the booster expires; withdrawal is proportional and reduces cover; structured via Income Drawdown Facility ✓
+- B) Yes, by surrendering all or part of the policy at any time, which reduces cover; the Income Drawdown Facility opens from the later of booster expiry or end of premium term ✓
 - C) No, GPP has no surrender value
 - D) Only after age 100 maturity
 

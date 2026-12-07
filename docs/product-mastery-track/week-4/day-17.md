@@ -32,7 +32,7 @@ The discipline: ask, listen, mirror back. Don't pitch UCC until you've gotten at
 > *"Does your whole life plan actually cover you for early CI?"* [Video 4]
 
 If "no" → UCC covers 42 Early-Stage conditions. Gap surfaced.
-If "yes" → ask which conditions and the cap. Most bundled Early CI riders cap at $50K-$100K. UCC's per-life Early/Intermediate cap is S$350K [Brochure p.14].
+If "yes" → ask which conditions and the cap. Ask what share of the cover their early CI pays. On UCC, an early or intermediate claim pays up to the current coverage amount, with a limit of S$350K per life for the early and intermediate stages of the same illness [Brochure p.14].
 
 ### Question 2: "Is your existing plan multi-claim?"
 
@@ -50,11 +50,11 @@ This is the question that surfaces the "bundled collapse" problem. The prospect'
 
 > *"If you claim for early CI, what do you think happens to the major CI? In fact, the early CI will actually reduce the coverage for the major CI."* [Video 4]
 
-The accelerated-CI mechanic makes bundled plans inferior: every Early CI claim shrinks the death benefit. UCC doesn't.
+On an accelerated plan, every early CI claim reduces the death benefit. UCC keeps CI separate from death cover, but its death benefit is only 5% of the coverage amount (100% for accidental death), and an early claim still counts toward the 100% limit for all stages of the same illness.
 
 ### Question 5: "Can you buy another CI plan after claiming?"
 
-After a CI claim on a bundled plan, the prospect typically becomes uninsurable for fresh CI. UCC's Ultimate Reset Benefit means you don't need a new plan. The existing one resets.
+After a CI claim on a bundled plan, the prospect typically becomes uninsurable for fresh CI. If UCC is still in force 12 months after the last claim, the Ultimate Reset Benefit restores the coverage amount to 100%, so other illnesses stay covered without a new plan. A stage already claimed for the same illness is not paid again.
 
 ## The 5-year recovery-period frame
 
@@ -80,7 +80,7 @@ Use the DBR (Don't Buy Insurance Again) calculator only as visual confirmation o
 |---|---|
 | 1 in 4 Singaporeans may develop cancer in their lifetime | [Brochure p.2] |
 | 74% gap in CI protection across Singaporeans and PRs | LIA Protection Gap Study 2022 [Brochure p.2] |
-| Most CIs require ~5 years of recovery (cannot work) | [Video 9] |
+| Planning rule of thumb, not a statistic: budget about 5 years of income for recovery | [Video 9] |
 
 ## What a complete UCC fact-find looks like
 
@@ -114,10 +114,10 @@ Open    →   Pitch (picture) → TVM         →  Riders      →   Case Studie
 
 | Phase | Time | Micro-commit |
 |---|---|---|
-| 1. Open with 5 power questions | 5–8 min | At least 3 gaps surfaced |
+| 1. Open with 5 power questions | 5–8 min | At least 3 questions answered, 1 gap acknowledged |
 | 2. Pitch: the staircase visual | 5 min | "Yes, I can claim again" |
 | 3. TVM math (only if restructuring existing CI) | 4 min | "I see the savings" |
-| 4. Term decision + riders sequenced | 5 min | Term picked, Enhancer in, ECPWP added |
+| 4. Riders sequenced (term picked in Phase 2) | 5 min | Term picked, Enhancer in, ECPWP added |
 | 5. Case studies + close | 4 min | Sign |
 | **Total** | **~25 min** | **Term picked, riders sequenced** |
 
@@ -131,23 +131,23 @@ Let them list factors. Confirm: age, coverage amount, coverage duration. Then pr
 
 | Term | Sample annual premium (25-yo female, S$200K cover) | Total premium |
 |---|---|---|
-| To Age 65 | ~S$1,436 | ~S$56,000–70,000 over 40–50 yrs [Video 5/9] |
+| To Age 65 | ~S$1,436 | ~S$57,000 over 40 yrs [Video 5/9] |
 | To Age 75 | ~S$1,908 | ~S$95,000 over 50 yrs |
 | To Age 85 | ~S$2,512 | ~S$151,000 over 60 yrs |
 
-The premium loading: To 75 ~+40% over To 65. To 85 ~+100% (double). [Video 1, Video 3]
+The premium loading on these samples: To 75 is about +33% over To 65. To 85 is about +75%. [Video 1, Video 3]
 
 Then make the prospect own the math:
 
 > *"Can you take out your calculator and calculate with me how much you'll be paying in total?"* [Video 5]
 
-Ownership of the number drives ownership of the decision.
+Ownership of the number drives ownership of the decision. Tell them the total uses today's rates: UCC premiums are not guaranteed and AIA can revise them.
 
 ## Phase 2: The risk-reward reframe
 
 Don't frame the term decision as "more expensive" vs "cheaper." Frame as risk:
 
-> *"It's more expensive because it's riskier for the company. They know you'll most likely claim something before 85. But it's safer for you."* [Video 5]
+> *"It's more expensive because it's riskier for the company. The longer term costs more because the cover runs into the ages when critical illness is more common. But it's safer for you."* [Video 5]
 
 Then the choice question:
 
@@ -165,7 +165,7 @@ Order matters. Two rules:
 
 > *"By default I will always select the Enhancer."* [Video 7]
 
-The Enhancer adds same-illness recurrence cover. Don't ask the prospect to opt in. Default it in. Mention it at the close, never the opening.
+The Enhancer adds relapse cover for 5 named conditions (cancer, heart attack, stroke, organ or bone marrow transplant, heart valve surgery) after a 2-year wait, plus a one-time Catastrophic CI Benefit. Recommend it in Phase 4, show its premium separately, explain what it covers, and add it only if the prospect agrees.
 
 ### Rule 2: Hold ECPWP (Premium Waiver) until AFTER the term decision
 
@@ -177,7 +177,7 @@ The Premium Waiver math (Day 5 Part 2 covers fully):
 
 | Scenario | Outcome |
 |---|---|
-| Best case (claim year 2 of 50-yr term) | S$1,908 × 49 = S$93,492 of premiums waived against ~S$168/yr cost = **~557x return** [Video 7] |
+| Best case (diagnosed in year 1, so all 49 premiums from year 2 are waived) | S$1,908 × 49 = S$93,492 of premiums waived against ~S$168/yr cost = **~557x return** [Video 7] |
 | Worst case (no claim ever) | ~S$8,400 paid over 50 yrs [Video 7] |
 
 That's the asymmetric risk-reward close on the Premium Waiver.
@@ -195,7 +195,7 @@ For health-conscious prospects, this is a real reason to enrol Vitality at deliv
 
 ## Phase 5: Case studies (the source's 6 restructure examples)
 
-Video 8 has 6 real restructure cases. Use whichever matches the prospect's current cover:
+Video 8 has 6 real restructure cases. Before using any of them, complete the switching disclosure, show what the client gives up (death cover, cash value, new 90-day and pre-existing condition exclusions), and keep the old policy until the new one is issued. Use whichever matches the prospect's current cover:
 
 ### Case 1: Proactive Life single-claim → UCC restructure
 
@@ -203,8 +203,8 @@ Video 8 has 6 real restructure cases. Use whichever matches the prospect's curre
 |---|---|---|
 | Plan | Proactive Life single-claim CI | UCC multi-claim |
 | Premium | ~S$292/month for S$100,000 | ~S$55/month |
-| Cashflow saved | — | ~S$60/month |
-| Redirected to APA | — | Projected S$100,000+ at retirement |
+| Cashflow saved | - | ~S$237/month |
+| Redirected to APA | — | Illustrated at retirement, not guaranteed: show the policy illustration's projected values and explain they depend on fund performance |
 
 ### Case 2: GPP + ASCC bundle → UCC swap
 
@@ -218,8 +218,8 @@ Video 8 has 6 real restructure cases. Use whichever matches the prospect's curre
 
 | | Before | After |
 |---|---|---|
-| Plans | S$149/month for S$150,000 single-claim CI | UCC S$91/mo + Term rider S$35/mo = S$125/mo |
-| Coverage | S$150,000 single-claim CI | S$150,000 multi-claim CI + S$500,000 Death + TPD |
+| Plans | S$149/month for S$150,000 single-claim CI | UCC S$91/mo + Term rider S$35/mo = S$126/mo |
+| Coverage | S$150,000 single-claim CI | S$150,000 multi-claim CI (UCC) + S$500,000 Death + TPD (separate term plan) |
 
 ## The pacing rule
 
@@ -252,7 +252,7 @@ If you're approaching the 30-minute mark and still in Phase 4, you're losing the
 
 **Why:** The script states most critical illnesses last about 5 years during which the prospect cannot work, and the family also stops working. That is why the 5x income default holds [Video 9].
 
-4. **According to the LIA Protection Gap Study 2022 cited in the brochure, what percentage of Singaporeans and PRs have a CI protection gap?**
+4. **According to the LIA Protection Gap Study 2022 cited in the brochure, how large is the critical illness protection gap for Singaporeans and PRs?**
 - A) 24%
 - B) 50%
 - C) 74% ✓
@@ -272,19 +272,19 @@ If you're approaching the 30-minute mark and still in Phase 4, you're losing the
 - A) About the same
 - B) About 20% more
 - C) About 40% more
-- D) About 100% more (double) ✓
+- D) About 75% more ✓
 
-**Why:** To Age 85 carries roughly +100% (double) loading over To Age 65; To Age 75 is roughly +40% over To Age 65 [Video 1, Video 3].
+**Why:** On the Phase 2 sample premiums, To Age 85 (S$2,512) costs about 75% more than To Age 65 (S$1,436), and To Age 75 (S$1,908) about 33% more.
 
 7. **What is the correct rider sequencing rule in Phase 4?**
 - A) Mention ECPWP in Phase 2 to soften the term decision
-- B) Enhancer is selected by default; hold ECPWP (Premium Waiver) until AFTER the term decision ✓
+- B) Recommend the Enhancer with its premium shown and add it only if the client agrees; hold ECPWP (Premium Waiver) until AFTER the term decision ✓
 - C) Always opt prospects out of the Enhancer until they ask
 - D) ECPWP first, then Enhancer, then term
 
 **Why:** The Enhancer is in by default and ECPWP is presented after the term decision is locked, so the term decision is not fragmented [Video 7].
 
-8. **A prospect hesitates between the To 75 and To 85 terms. Which closing line follows the source's risk-reward reframe?**
+8. **A prospect hesitates between the To 65 and To 85 terms. Which closing line follows the source's risk-reward reframe?**
 - A) "Most people just go with the cheapest option."
 - B) "Would you prefer something that's safer at S$2,512 a year, or something that's riskier at S$1,436 a year?" ✓
 - C) "You should buy what you can afford."
@@ -306,7 +306,7 @@ If you're approaching the 30-minute mark and still in Phase 4, you're losing the
 - C) Coverage stays flat and premium stays flat
 - D) Coverage doubles and premium doubles
 
-**Why:** Case 2 shows the GPP+ASCC restructure delivers a 50% coverage uplift to S$300,000 multi-claim while saving roughly S$281/year [Video 8].
+**Why:** Case 2 raises CI cover from S$200,000 single-claim to S$300,000 multi-claim while saving roughly S$281/year, but the client gives up GPP's whole life death cover and cash value, since UCC pays only 5% on non-accidental death [Video 8].
 
 ## Related
 

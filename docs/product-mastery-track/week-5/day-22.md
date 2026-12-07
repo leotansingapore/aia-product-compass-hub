@@ -17,7 +17,7 @@ Part 1 covers the fact-find. Part 2 covers the 8-phase pitch flow.
 
 # Part 1: The Fact-Find: What to Ask Before Pitching HSGM
 
-Walk in asking the four-pillar question and listening, the prospect points at hospitalisation themselves, and the rest of the meeting is downhill. Walk in already pitching, the prospect resists.
+Start with the CPF Healthcare Dashboard check, then ask the four-pillar question and listen: the prospect points at hospitalisation themselves, and the rest of the meeting is downhill. Walk in already pitching, the prospect resists.
 
 By the end of Part 1 you should be able to: pull up the CPF Healthcare Dashboard with the prospect in 60 seconds, run the four-pillar discovery question naturally, surface the urgency signal (pre-existing-condition risk), and walk away with everything iPOS needs.
 
@@ -37,7 +37,7 @@ Three outcomes:
 | HSGM (existing AIA) | Service review or rider upgrade conversation |
 | Competitor IP (Pru, GE, NTUC, etc.) | **Switching conversation**: apply discipline (Day 4 Objection 5) |
 
-If switching, only proceed if the prospect is healthy and has no claims history. Otherwise leave the existing IP in place and sell complementary cover (CI / accident / life) instead. Switching a claims-history prospect risks losing them to a fresh-underwriting decline.
+If switching, only proceed if the prospect is healthy and has no claims history. Otherwise leave the existing IP in place and sell complementary cover (CI / accident / life) instead. Before any switch, take the client through AIA's switching disclosure: the existing IP ends automatically once HSGM starts, conditions covered under the old plan may not be covered under HSGM, and the new plan may cost more or have fewer benefits.
 
 ## Step 2: The four-pillar discovery question
 
@@ -69,9 +69,9 @@ Bring out specific numbers. Pick one that matches the prospect's life stage / fa
 
 Then the framing question:
 
-> *"Recently my client was hospitalised for [X] days. The bill was S$[Y]. Could you write a cheque for that today?"*
+> *"One case from our training material: a [X]-day hospital stay that came to S$[Y]. Could you write a cheque for that today?"*
 
-Specific worked example for rich-but-uncovered prospects:
+Specific worked example for prospects with some savings but no IP:
 
 > *"S$40,000 hospital bill against S$20,000 in savings = goes into debt."*
 
@@ -88,13 +88,13 @@ If the prospect says *"I'll buy next time"*, cushion before reframing:
 Before you open iPOS, you need:
 
 - ✅ Age next birthday
-- ✅ Smoker / non-smoker (smoker premium ~**40.8% higher** [Video 3])
+- ✅ Smoker / non-smoker (needed for the health declaration; HSGM premiums in the Product Summary are set by age next birthday, not smoker status)
 - ✅ Existing employer/corporate medical (annual cap, exclusions)
 - ✅ Existing IP and rider (from CPF Healthcare Dashboard)
 - ✅ Family history of cancer (drives Cancer Care Pro recommendation)
 - ✅ Ward preference (private vs public vs B1)
 - ✅ Bank for GIRO
-- ✅ Cadence preference (almost always monthly)
+- ✅ Rider payment mode (annual or monthly; the HSGM premium itself is annual via MediSave)
 
 If any of these is missing, the close fumbles. Go back and ask.
 
@@ -102,12 +102,12 @@ If any of these is missing, the close fumbles. Go back and ask.
 
 | Item | Number |
 |---|---|
-| Smoker premium loading | ~40.8% higher than non-smoker |
-| Premium climb age 25→35 | ~+44.5% (illustrative: S$583 → S$842) |
-| Plan A vs Plan B premium gap (age 25) | ~59.7% higher |
-| Plan A vs Plan B premium gap (age 35) | ~48% higher |
+| Premium basis | Age next birthday band (no smoker rate in the Product Summary) |
+| Premium climb age 25→35 | ~+56% (Plan A additional premium in the Product Summary: S$310 at age next birthday 21-25, S$484 at 31-35; replaces the old S$583 → S$842) |
+| Plan A vs Plan B additional premium (age next birthday 21-25) | S$310 vs S$128, ~142% higher |
+| Plan A vs Plan B additional premium (age next birthday 31-35) | S$484 vs S$197, ~146% higher |
 
-Use these to honestly answer "is it worth waiting?" The answer is no, costs explode with age + Plan A becomes harder to justify the longer they wait.
+Use these to answer "is it worth waiting?" honestly: premiums step up with each age band and are not guaranteed, and a condition found before you apply may be excluded or lead to a decline.
 
 ---
 
@@ -139,7 +139,7 @@ Open    →   First-Line-Defence → Pain      →   Value-Stack →   Price-Anc
 | 8. Two-option close | 3 min | Plan A or Plan B picked |
 | **Total** | **~28 min** | **8+ small yeses** |
 
-Phase 4 annual limit: S$2M is the AIA Partner Facility limit; it is S$1.35M at an Extended Partner Facility and S$1M elsewhere.
+Phase 4 annual limit (Plan A): S$2M at an AIA Partner Facility, S$1.35M at an Extended Partner Facility and S$1M elsewhere (Plan B: S$1.2M at an AIA Partner Facility, otherwise S$1M; B Lite: S$300,000). On Plan A, the 13 months of pre- and post-hospitalisation cover needs an AIA preferred provider; otherwise it is 100 days.
 
 ## Phase 3: Establishing pain (the script)
 
@@ -151,7 +151,7 @@ Then sharpen with a specific scenario:
 
 For young-adult prospects who push back on private:
 
-> *"Your priority for a public bed as a young adult is very low. You might wait three to seven hours just to get a bed. You cannot choose your doctor, you share rooms, and the waiting time is long."*
+> *"On Plan B you are covered up to an A-class ward in a public hospital. The real trade-off is private hospitals: Plan A covers a standard room there, while Plan B pays only 70% of eligible private hospital bills before deductible and co-insurance."*
 
 ## Phase 7: Demo differentiators (the problem-feature-benefit framework)
 
@@ -161,21 +161,21 @@ Never name a feature without naming the problem first. Four examples, in order o
 
 > *"Imagine you have to pay S$50K upfront and wait two weeks for the money to come in."* [Pause. Wait.]
 >
-> *"With pre-authorisation, AIA processes within 3 working days BEFORE the surgery. The bill goes direct to AIA. You don't pay upfront."*
+> *"With pre-authorisation, you apply through the AIA+ app or hotline, and AIA assesses it within 3 working days of receiving your complete information. You know the covered amount ahead of time, and AIA settles with the hospital, so no upfront cash."*
 
 ### AIA Quality Healthcare Partners (preferred provider panel)
 
-> *"One thing most people don't think about: when a doctor sees you have insurance, the temptation to overcharge or pile on extra investigations is real. The AIA Quality Healthcare Partner panel solves that two ways: over 600 specialists vetted by AIA on transparent pricing, and appointment booking within 3 working days. You're choosing from a curated list, not gambling on whoever answers the phone."*
+> *"One thing most people don't think about: when a doctor sees you have insurance, the temptation to overcharge or pile on extra investigations is real. The AIA Quality Healthcare Partner panel solves that two ways: over 600 AIA Quality Healthcare Partner specialists at negotiated outpatient consultation rates, and a medical concierge who can help you book with an AIA preferred provider. You're choosing from a curated list, not gambling on whoever answers the phone."*
 
 The full AIA panel across all specialties is 962 doctors (healthcare.aia.com.sg/aiaplus/oaop). Quote that figure only if a prospect probes panel breadth.
 
 ### Teladoc personal case management
 
-> *"If a doctor recommends chemo or surgery, is that 100% the only path? Most people I sit with want a second opinion before something that big, but they don't know where to start, and asking another doctor in the same hospital feels awkward. Teladoc connects you to a panel of over 50,000 global specialists for a structured second opinion. That service usually costs around S$20,000 out of pocket. AIA customers get it included."*
+> *"If a doctor recommends chemo or surgery, is that 100% the only path? Most people I sit with want a second opinion before something that big, but they don't know where to start, and asking another doctor in the same hospital feels awkward. Teladoc gives you medical advice on serious conditions from over 50,000 leading global specialists, plus a dedicated physician case manager. It comes with the AIA Max VitalHealth Pro A or Pro B rider, as a value-added service rather than a contractual benefit."*
 
 ### AIA+ app + telemedicine
 
-> *"Imagine queueing three or four hours at a GP just for an MC. With this, get an MC online in about a minute."*
+> *"Imagine queueing hours at a GP just to be seen. With WhiteCoat, you see a GP by video at a negotiated fee, and your medication can be delivered in as quickly as 90 minutes."*
 
 Demo all four LIVE if possible: open the AIA+ app, show the preferred-provider directory, show the Teladoc launch screen. Physical demo beats any slide.
 
@@ -185,7 +185,7 @@ Never ask "do you want to buy?" That's a one-shot binary that invites *"let me t
 
 > *"Which would you prefer, public or private?"*
 
-Both answers move the meeting forward to iPOS. The rider is **assumed in**: never offer with-rider/without-rider as the choice (that fragments the close).
+Both answers move the meeting forward to iPOS. Recommend the rider when it fits the client's needs and budget, and show its cash premium on its own: it is optional, paid in cash only, and the client can take the plan without it.
 
 The bridge into Phase 8 (after Phase 7 demos) is a permission close:
 
@@ -202,11 +202,11 @@ Verify in iPOS at quote time. These move with each rate update. Approximate band
 | HSG Max A (private) | S$70–S$80/month |
 | HSG Max B (public A-class) | S$15-S$16/month |
 
-Plus ~S$48/year MediSave shortfall for young Plan A (at age 25 and below the AIA top-up exceeds the Additional Withdrawal Limit by ~S$48).
+Plus a small MediSave shortfall for young Plan A, paid in cash with the application: S$10/year at age next birthday 1 to 25 (S$310 premium against the S$300 Additional Withdrawal Limit) and S$99/year at 26 to 30.
 
 ## Phase reference: AIA Quality Healthcare Partner specialist count
 
-The April 2026 brochure (p.5) cites **over 600 AQHP specialists**. The full AIA panel across all specialties is **962 doctors** (healthcare.aia.com.sg/aiaplus/oaop). The SMA IP Providers Survey 2022 cites over 500 private specialists across the AIA network. Use 600+ as the headline number in the pitch; verify before each meeting in case AIA refreshes the brochure.
+The April 2026 brochure (p.5) cites **over 600 AQHP specialists**. The full AIA panel across all specialties is **962 doctors** (healthcare.aia.com.sg/aiaplus/oaop). The brochure cites the SMA Integrated Shield Plan Providers Ranking Survey 2022 for AIA being rated highest overall and for the fastest and easiest pre-authorisation, not for a specialist count. Use 600+ as the headline number in the pitch; verify before each meeting in case AIA refreshes the brochure.
 
 ## Pacing rule
 
@@ -255,7 +255,7 @@ If you're approaching the 30-minute mark and you're still in Phase 7, you're los
 
 **Why:** Only MediShield Life means no IP yet: full HSGM pitch path. HSGM listed = service review; competitor IP = switching conversation with discipline.
 
-6. **The smoker premium loading on HSGM is approximately:**
+6. **HSGM standard premiums in the Product Summary are set by:**
 - A) ~10% higher than non-smoker
 - B) ~25% higher than non-smoker
 - C) ~40.8% higher than non-smoker ✓
@@ -281,7 +281,7 @@ If you're approaching the 30-minute mark and you're still in Phase 7, you're los
 
 9. **The two-option close is "Private or public?", never "with-rider or without-rider." Why?**
 - A) Riders are only sold separately by AIA
-- B) The rider is assumed in by default; offering with/without fragments the close and signals doubt ✓
+- B) Neither rule holds: the rider is optional and paid in cash, so recommend it on the client's needs and let them choose with or without it ✓
 - C) Without-rider is illegal under MAS
 - D) Only Plan A allows a rider
 
@@ -289,7 +289,7 @@ If you're approaching the 30-minute mark and you're still in Phase 7, you're los
 
 10. **Scenario: A 28-year-old prospect pushes back on Plan A, saying "B is cheaper, I'll just take the public bed." During Phase 3 (Pain), what specific image lands hardest?**
 - A) "Plan A has better food in hospital."
-- B) "Your priority for a public bed as a young adult is very low: you might wait three to seven hours just to get a bed, you cannot choose your doctor, and you share rooms." ✓
+- B) "Plan B covers you up to an A-class ward in a public hospital. If you ever want a private hospital, Plan B pays only 70% of the eligible bill before deductible and co-insurance, while Plan A covers a private standard room." ✓
 - C) "Most young adults regret going public after a year."
 - D) "Plan B has more exclusions than Plan A."
 

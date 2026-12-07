@@ -42,9 +42,9 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 **The script (cushion → three-point reframe → trial close):**
 
-> *"That makes sense. Corporate cover usually does a fair job while you have it. Three things worth checking, though. The caps are typically low: S$50,000 to S$200,000 maximum. It's tied to your job, so resignation or retrenchment ends it overnight. And it rarely covers TCM, chiropractic, the full partial-disability schedule, or 24/7 worldwide claims.*
+> *"That makes sense. Corporate cover usually does a fair job while you have it. Three things worth checking, though. Group caps are often modest, so it's worth checking the figure on your own group policy. It's tied to your job, so resignation or retrenchment ends it overnight. And it rarely covers TCM, chiropractic, the full partial-disability schedule, or 24/7 worldwide claims.*
 >
-> *Solitaire PA Plan 4 carries S$2.25 million on dismemberment, S$5,000 per accident on medical reimbursement with no cap on the number of accidents, plus the full Schedule of Indemnity for partial losses. And it stays yours regardless of employer. Worth layering it under, not replacing. Does that make sense?"* [Video 9]
+> *Solitaire PA Plan 4 carries S$2.25 million on major dismemberment, such as losing two limbs or the sight of both eyes,, S$5,000 per accident on medical reimbursement, covering the part of the bill your other insurance does not reimburse, plus the full Schedule of Indemnity for partial losses. And it's your own policy, so leaving a job doesn't end it, though it renews yearly and renewal is not guaranteed. Worth layering it under, not replacing. Does that make sense?"* [Video 9]
 
 **The numbers:**
 - Employer GPA cap range: S$50,000-S$200,000 (illustrative, flagged in source-quality notes)
@@ -75,7 +75,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 **The script (cushion → frequency proof → trial close):**
 
-> *"That's a good question, and I appreciate you wanting to see the data. Honestly, probability is the wrong lens. Frequency is the right one. Across my entire book of clients, the accident plan is the policy I claim on the most. Every week I'm processing one or two claims: TCM visits, chiropractor, food poisoning, polyclinic stitches. The claim screenshots range from S$14.50 to S$156. Death and TPD claims are the rare ones. Accident claims are the routine ones. Mind if I show you a few of the actual screenshots?"* [Video 5, Video 10]
+> *"That's a good question, and I appreciate you wanting to see the data. Honestly, probability is the wrong lens. Frequency is the right one. Across my entire book of clients, the accident plan is the policy I claim on the most. My senior colleagues process accident claims like these every week: TCM visits, chiropractor, food poisoning, polyclinic stitches. The claim screenshots range from S$14.50 to S$156. Death and TPD claims are the rare ones. Accident claims are the routine ones. Mind if I show you a few real claims, with the client details removed?"* [Video 5, Video 10]
 
 **The conviction:**
 - Frequency > probability. Show real claims, not statistics.
@@ -94,7 +94,7 @@ If you have real claim screenshots from your own book, show them. Concrete > abs
 
 (Wait. Let them surface the real concern.)
 
-> *"Got it. Worth noting: across Plans 1 to 4, the premium is S$0.62 to S$2.34 a day. You're spending more than that on coffee or MRT without thinking about it. The actual question isn't the price. It's whether next time someone falls off a bike or a kid needs stitches, you'd rather not pay out of pocket. Plan 1, 2, 3, or 4?"* [Video 7]
+> *"Got it. Worth noting: across Plans 1 to 4, the premium is S$0.62 to S$2.34 a day. You're spending more than that on coffee or MRT without thinking about it. The actual question isn't the price. It's whether next time you fall off a bike or need stitches after a kitchen cut, you'd rather not pay out of pocket. Plan 1, 2, 3, or 4?"* [Video 7]
 
 **The conviction:**
 - Daily cost reframe collapses "let me think" into a non-issue
@@ -105,7 +105,7 @@ If you have real claim screenshots from your own book, show them. Concrete > abs
 
 When a prospect drifts back to "let me look into it":
 
-> *"Solitaire PA at S$30/month plus your existing hospital plan is the basic-medical foundation. Fix it now while it's S$30. The next time something happens, you'll be glad you did. Plan 1, 2, 3, or 4?"*
+> *"Solitaire PA from about S$19 a month plus your hospital plan is the basic-medical foundation. If it fits your budget, we can start the cover now so you're protected from the day it's accepted. Plan 1, 2, 3, or 4?"*
 
 Direct close. Don't elaborate.
 
@@ -163,7 +163,7 @@ Always sell PA as part of a basic-medical conversation. Sample bundles:
 | Component | Monthly cost |
 |---|---|
 | HSGM A (private ward) | ~S$100/month |
-| Solitaire PA Plan 4 (Class 1-2) | ~S$73.76/month basic |
+| Solitaire PA Plan 4 (Class 1-2) | ~S$74/month basic |
 | **Total** | **~S$174/month** |
 
 [PS p.2]
@@ -175,13 +175,13 @@ Always sell PA as part of a basic-medical conversation. Sample bundles:
 | HSGM A or B | varies |
 | Solitaire PA Plan 3 or 4 | varies |
 | **Typical total** | **~S$6,000-7,000/year** |
-| FC commission (~30% FYC) | **~S$2,000-3,000** |
+| FC commission (~30% FYC) | **~S$1,800-2,100** |
 
 [Video 9]
 
 ## The script for the bundling close
 
-> *"Mr Prospect, your hospital plan covers inpatient. Solitaire PA covers outpatient and partial disability. Together they're your basic medical foundation. The total for a young adult on Plan 1 + HSGM B is about S$45 a month. That's two coffees a day. Want to set both up today?"*
+> *"Mr Prospect, your hospital plan covers inpatient. Solitaire PA covers treatment after accidents, including outpatient, and partial disability from accidents. Together they're your basic medical foundation. The total for a young adult on Plan 1 + HSGM B is about S$45 a month. That's about S$1.50 a day. Want to set both up today?"*
 
 ## Family expansion: the AIA Star Protector Plus hook
 
@@ -199,29 +199,29 @@ This is a PUSH from Plan 1 → Plan 2 for parents.
 
 ## Layering with GPP/PLP: the partial-disability cross-sell
 
-GPP and PLP pay only on TPD-strict (lose two-of-any). Solitaire PA's Benefit 3 (Accidental Permanent Total Disability) and Benefit 4 (Accidental Dismemberment and Burns Schedule) catch the partial cases.
+GPP and PLP pay only on TPD-strict (lose two-of-any). Solitaire PA's Benefit 4 (Accidental Dismemberment and Burns Schedule) catches the partial cases, and Benefit 3 (Accidental Permanent Total Disability) pays when an accident leaves the client unable to work in any suitable occupation.
 
 Plus the **Monthly Disability Care Benefit** (optional) pays:
 - S$2,000/month at Plan 4
 - Trigger: unable to perform 2 of 6 ADLs
 - Maximum: 120 months lifetime
 - 90-day deferment before payment begins
-- Premium waiver while benefit is being paid
+- Premium for this benefit waived while it is being paid, with premiums for that period refunded
 
 [PS p.11]
 
-This is the only AIA stack that pays out across the full disability spectrum:
+This stack pays across the disability spectrum, but the Solitaire PA parts pay only when an accident causes the disability:
 - Total disability (lose 2-of-any) → GPP/PLP TPD payout
 - Partial disability (lose 1-of-any) → Solitaire PA Schedule of Indemnity
 - ADL-based disability (can't dress, bathe, etc.) → Solitaire PA Monthly Disability Care Benefit
 
 The script:
 
-> *"Your GPP covers death and total disability. That's lose two arms or two eyes. Solitaire PA picks up where GPP stops: single losses on the Schedule of Indemnity, plus a Monthly Disability Care Benefit if you can't do 2 of 6 ADLs."*
+> *"Your GPP covers death and total and permanent disability as that policy defines it. Solitaire PA picks up where GPP stops for accidents: single losses on the Schedule of Indemnity, plus, if you add it, a Monthly Disability Care Benefit if an accident leaves you unable to do 2 of 6 ADLs."*
 
 ## Cross-sell discipline rules
 
-1. **Never sell Solitaire PA standalone.** Always paired with HSGM in a basic-medical conversation.
+1. **Never sell Solitaire PA standalone.** Pair it with a hospital plan review in a basic-medical conversation, and never replace an existing hospital plan without the switching disclosure.
 2. **Push Plan 2+ for parents**: Star Protector Plus 10% discount unlocks at Plan 2.
 3. **Layer with GPP/PLP for partial-disability cover**: the Monthly Disability Care rider is the unique selling point.
 4. **Don't replace existing employer GPA**: layer Solitaire PA UNDER it.
@@ -304,7 +304,7 @@ The script:
 
 10. **Scenario: a 38-year-old prospect with a S$100,000 employer GPA cap that ends at retrenchment, an HSGM A plan, and two children. Based on Day 4, which positioning sequence is best?**
 - A) Decline to write Solitaire PA because employer GPA already exists
-- B) Layer Solitaire PA UNDER the employer cover (portable, lifetime, S$2.25M Plan 4 dismemberment, partial-disability schedule) and push Plan 2+ for the Star Protector Plus family discount ✓
+- B) Layer Solitaire PA UNDER the employer cover (portable, renewable yearly up to age 80 but not guaranteed renewable, S$2.25M Plan 4 major dismemberment, partial-disability schedule) and push Plan 2+ for the Star Protector Plus family discount ✓
 - C) Replace the employer GPA entirely with Plan 1
 - D) Recommend just the Monthly Disability Care Benefit standalone
 

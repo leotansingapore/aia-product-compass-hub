@@ -30,11 +30,11 @@ A SGD-denominated, **non-participating regular-premium critical illness plan** i
 Distinguishing features:
 - **No cash value**: pure CI, no surrender benefit, no maturity benefit
 - **73 underlying critical illnesses** mapped across 150 condition-stage entries: 42 Early Stage, 35 Intermediate Stage, 73 Major Stage [Brochure p.13]
-- **Unlimited claims for major-stage CI**, with the Current Insured Amount resetting to 100% twelve months after the latest admitted claim, the **Ultimate Reset Benefit** [Product Summary p.7]
+- **Unlimited claims for major-stage CI**, with the Current Insured Amount resetting to 100% twelve months after the diagnosis date of the latest CI claim admitted, the **Ultimate Reset Benefit** [Product Summary p.7]
 
 The line that opens every UCC conversation:
 
-> *"It's basically just a recurring critical illness plan without any cash value, with so it purely just covers for the CI part. So it doesn't cover for death, the answer is no, it's only going to cover for the critical illness side of things."* [Video 4]
+> *"It's basically just a recurring critical illness plan without any cash value, with so it purely just covers for the CI part. So it doesn't build up cash value, and it's mainly for the critical illness side of things. It only pays a small death benefit, 5% of the coverage amount, or 100% if the death is accidental."* [Video 4]
 
 Note: UCC does pay a death benefit, 5% of the coverage amount, or 100% for accidental death.
 
@@ -81,7 +81,7 @@ Every UCC sale starts with at least one of these gaps. If none apply, UCC may no
 | 1 | **150 / 42 / 35 / 73** | Total condition-stage entries / Early / Intermediate / Major Stage (73 underlying CIs) [Brochure p.13] |
 | 2 | **12 months** | Ultimate Reset Benefit: restores Insured Amount to 100% after latest admitted claim [PS p.7] |
 | 3 | **S$350,000** | Per-life cap on combined Early + Intermediate stage payouts for the same CI [Brochure p.14] |
-| 4 | **500%** | Combined cap on total Early + Intermediate stage payouts (across all stages) [PS p.4] |
+| 4 | **500%** | Combined cap on total Early + Intermediate stage payouts across all CIs (major stage is uncapped) [PS p.4] |
 | 5 | **S$3,000,000** | CI per-life limit, aggregated across all AIA CI policies on the same insured [PS p.11] |
 
 ## Sample premium reference
@@ -109,13 +109,13 @@ Permission to walk them through:
 
 ### Talk-track when they ask "so how does it actually work?"
 
-> *"Three pieces. One, pure CI, no cash value or death cover bundled in. Two, multi-claim: after a major-stage claim, full cover resets to 100% twelve months later. Three, 150 conditions across three stages, including early-stage where most modern diagnoses land. Term options are To 65, To 75, or To 85."*
+> *"Three pieces. One, built for CI, no cash value, and only a small death benefit: 5% of cover, or 100% for accidental death. Two, multi-claim: after a major-stage claim, full cover resets to 100% twelve months later. Three, 150 conditions across three stages, including early-stage where most modern diagnoses land. Term options are To 65, To 75, or To 85."*
 
 ---
 
 # Part 2: The Signature Pitch Concept: The Multi-Claim Staircase
 
-The staircase is the visual that does the heavy lifting for UCC. The heart-condition progression (claim → 12-month wait → reset → claim again) is the whole conviction in one diagram. Walking the prospect up the staircase also surfaces where single-claim competitors fall short (Prudential's 24-month wait for a same-category claim, Great Eastern's three-claim cap).
+The staircase is the visual that does the heavy lifting for UCC. The heart-condition progression (claim → 12-month wait → reset → claim again) is the whole conviction in one diagram. Walking the prospect up the staircase also surfaces where capped multi-claim competitors fall short (Prudential's 24-month wait for a same-category claim, Great Eastern's three-claim cap).
 
 By the end of Part 2 you should be able to draw the staircase from memory, run the heart-condition progression script, recall the per-episode caps without notes, and use the staircase to handle single-claim competitor comparisons.
 
@@ -146,7 +146,7 @@ After each step, ask:
 
 > *"Can you still claim again? Yes."*
 
-The repetition lands the multi-claim mechanic. The brochure illustrates this with **Robert at age 43**: 4 separate claims totalling S$500,000 across 8 years from a single S$100,000 base [Brochure p.10]. Use this when the prospect wants a worked example before they trust the mechanic.
+The repetition lands the multi-claim mechanic. The brochure illustrates this with **Robert at age 43**: 5 diagnoses and 6 payouts totalling S$500,000 across 8 years from a S$100,000 coverage amount, of which S$300,000 came from base UCC and S$200,000 from the UCC Enhancer rider [Brochure p.10]. Use this when the prospect wants a worked example before they trust the mechanic.
 
 ## The verbatim Phase-2 script
 
@@ -164,7 +164,7 @@ The brochure framing:
 
 | Stage | Cap |
 |---|---|
-| Early Stage | S$350,000 per life across all UCC policies (same insured) [PS p.3] |
+| Early Stage | S$350,000 maximum per claim; early and intermediate payouts for the same CI together capped at S$350,000 per life across all UCC policies [PS p.3, p.4] |
 | Intermediate Stage | S$350,000 per life [Brochure p.13] |
 | Combined Early + Intermediate | 500% of coverage amount in aggregate [PS p.4] |
 | Angioplasty & Other Invasive Treatment for Coronary Artery (Major) | 10% of Current Insured Amount, capped at S$25,000 [PS p.3] |
@@ -176,7 +176,7 @@ When a prospect mentions another insurer, cushion before you compare. Something 
 
 ### vs Prudential PRUActive Protect
 
-> *"For Prudential, you cannot claim because it's a related CI. Coronary artery disease versus bypass versus heart attack. As long as it's related to the same area, all the future claims related to heart conditions are not claimable anymore."* [Video 5]
+> *"For Prudential, you cannot claim because it's a related CI. Coronary artery disease versus bypass versus heart attack. On PRUActive Protect II, a further claim needs the optional Protect Plus rider, and another claim in the same category, such as a second heart condition, has a 24-month wait."* [Video 5]
 
 Note: on PRUActive Protect II, a further claim needs the optional Protect Plus rider (up to 500% in total), and a claim in the same category waits 24 months (12 months for a different category).
 
@@ -184,7 +184,7 @@ Note: on PRUActive Protect II, a further claim needs the optional Protect Plus r
 - Multi-claim is NOT built in: requires the optional "Protect Plus" rider (up to 500% in total)
 - Coverage term: 10 to 99 years (customisable)
 - Sum assured: $50K – $500K
-- UCC has no 24-month wait for a same-category claim, no 500% cap on major-stage claims, and multi-claim is built in (no extra rider)
+- UCC has no 500% cap on major-stage claims, and multi-claim across different CIs is built in, with cover resetting 12 months after the last claim; a relapse of the same CI needs the UCC Enhancer rider, which has a two-year waiting period
 - Source: https://www.prudential.com.sg/products/critical-illness-insurance/pruactive-protect
 
 ### vs Great Eastern GREAT Critical Cover: Complete
@@ -195,7 +195,7 @@ Note: on PRUActive Protect II, a further claim needs the optional Protect Plus r
 - Multi-claim caps at 3 (with rider)
 - Coverage term: To age 65 or 85
 - Sum assured: $50K – $350K
-- Death benefit only $25K, minimal legacy value
+- Death benefit of $25K (for comparison, UCC pays 5% of the coverage amount on death, or 100% on accidental death)
 - UCC has no claim-count cap on major-stage claims, and a higher sum-assured ceiling
 - Source: https://www.greateasternlife.com
 
@@ -204,7 +204,7 @@ Note: on PRUActive Protect II, a further claim needs the optional Protect Plus r
 - 60 critical illnesses covered at severe stage, 135 conditions in all, per Singlife's Dec 2025 brochure for Multipay Critical Illness II (vs UCC's 73)
 - Multi-claim available
 - Coverage term: 10 years up to age 99
-- Many conditions show "Not applicable" at Early/Intermediate stages
+- Some conditions are not covered at Early/Intermediate stages (UCC also covers only 42 Early and 35 Intermediate of its 73 CIs), so compare the stage tables side by side
 - No unlimited coverage reset built in
 - Source: https://singlife.com/content/dam/public/sg/documents/critical-illness-insurance/singlife-multipay-critical-illness-ii/brochure.pdf
 
@@ -221,7 +221,7 @@ Pricing comparisons go stale fast. Always pull the live iPOS quote before quotin
 
 ## Same-illness recurrence: why the Enhancer matters
 
-The base UCC is unlimited across **different** CIs but pays only **once per illness**. Same-illness recurrence, for example a cancer relapse, needs the **UCC Enhancer rider** (covered in detail Day 3 Part 1).
+The base UCC is unlimited across **different** CIs, but each CI pays once per stage and at most 100% of cover across all its stages. Same-illness recurrence, for example a cancer relapse, needs the **UCC Enhancer rider** (covered in detail Day 3 Part 1).
 
 The verbatim:
 
@@ -266,7 +266,7 @@ The Enhancer adds 5 named relapse conditions at 50% of cover per episode (capped
 
 4. **What does it mean that UCC is "pure CI"?**
 - A) It only pays out if the diagnosis is in its earliest stage
-- B) It has no cash value, no surrender benefit, and no maturity benefit, covering only critical illness ✓
+- B) It has no cash value, no surrender benefit, and no maturity benefit, and is built for critical illness, with only a small death benefit (5% of cover, or 100% for accidental death) ✓
 - C) It only covers cancer-related conditions
 - D) It is sold without any optional riders
 
@@ -286,7 +286,7 @@ The Enhancer adds 5 named relapse conditions at 50% of cover per episode (capped
 - C) 10% of Current Insured Amount, capped at S$25,000 ✓
 - D) 25% of Current Insured Amount, no cap
 
-**Why:** The major-stage payout for Angioplasty is 10% of Current Insured Amount, capped at S$25,000 per episode [PS p.3].
+**Why:** The major-stage payout for Angioplasty is 10% of Current Insured Amount, capped at S$25,000, payable once [PS p.3].
 
 7. **What is the survival period that applies to all UCC claims?**
 - A) 14 days from diagnosis

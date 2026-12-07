@@ -31,13 +31,13 @@ This is why the Enhancer matters:
 
 > *"The most common CIs (cancer, heart attack) often recur. But the base plan only covers once. That's why the Enhancer matters."* [Video 2]
 
-> *"For just $7 more a month, you get coverage if cancer or heart attack comes back."* [Video 2]
+> *"In this sample, for about $7 more a month, the Enhancer can pay again if major cancer or a major heart attack comes back more than 2 years after a claim that paid out 100% of your cover."* [Video 2]
 
 ## Per-episode caps (memorise)
 
 | Stage | Cap |
 |---|---|
-| Early Stage per episode | S$350,000 per life across all UCC policies (same insured, same CI) [Brochure p.14] |
+| Early Stage per claim | Lower of Current Insured Amount or S$350,000 Maximum Claim Limit; Early + Intermediate of the same CI combined capped at S$350,000 per life across all UCC policies [PS p.3-4] |
 | Intermediate Stage per episode | S$350,000 per life [Brochure p.14] |
 | Combined Early + Intermediate (across all stages) | 500% of coverage amount in aggregate [PS p.4] |
 | Major Stage: Angioplasty & Other Invasive Treatment for Coronary Artery | 10% of Current Insured Amount, **capped at S$25,000** [PS p.3] |
@@ -62,7 +62,7 @@ Pays the lower of **50% of coverage amount or current insured amount** per relap
 
 [Enhancer p.2, Brochure p.4]
 
-**Relapse waiting period:** 2 years from prior admitted claim of the same illness [Enhancer p.6].
+**Relapse waiting period:** 2 years from the date of the last diagnosis (or surgery, for transplant and heart valve surgery) of that illness for which a claim was admitted [Enhancer p.6].
 
 ### Catastrophic CI Benefit: the asymmetric add-on
 
@@ -99,13 +99,13 @@ Sample: 25-yo, S$200,000 cover, To Age 75 [Video 7]:
 |---|---|
 | Base UCC alone | ~S$1,908/year |
 | With ECPWP rider | ~S$2,076/year |
-| Rider cost | ~S$168/year (~S$15/month) |
+| Rider cost | ~S$168/year (~S$14/month) |
 | **Best case** (claim year 2 of 49 remaining) | S$1,908 × 49 = **S$93,492 waived** = ~557x return |
 | **Worst case** (no claim, 50 years paid) | **~S$8,400 paid** without claim |
 
 The framing:
 
-> *"We have something called a waiver of premium rider. The moment you claim once, your plan becomes completely free for the rest of the coverage period. The best case is you paid $168 and you received $93,000 worth of free insurance premiums. The worst case is you pay an extra $8,400 over your lifetime and never use it."* [Video 7]
+> *"We have something called a waiver of premium rider. Once you are diagnosed with any of the 149 critical illnesses covered by the Early Critical Protector Waiver of Premium (II), the future premiums of your plan and eligible riders are waived. The best case is you paid $168 and you received $93,000 worth of free insurance premiums. At current rates, if you never claim you would pay about $8,400 extra over the term, and premiums are not guaranteed."* [Video 7]
 
 Asymmetric risk-reward.
 
@@ -198,7 +198,7 @@ For full death cover, the prospect needs GPP / Term / PLP. UCC is the CI layer, 
 
 ## Bonus question: "Will Vitality help?"
 
-**A:** Yes, AIA Vitality offers an immediate **10% premium discount** on UCC and the UCC Enhancer for the first year, with future discounts up to **15%** based on Vitality status. Annual adjustment by Bronze (+2%) / Silver (+1%) / Gold (-1%) / Platinum (-2%); minimum cumulative 85%, maximum 100%.
+**A:** Yes, AIA Vitality gives an upfront premium discount on UCC and the UCC Enhancer for the first year (10% per the July 2025 brochure; the Product Summary v1.0 sets it at 5%, so confirm the current rate), with future discounts up to **15%** based on Vitality status. Annual adjustment by Bronze (+2%) / Silver (+1%) / Gold (-1%) / Platinum (-2%); minimum cumulative 85%, maximum 100%.
 
 [Sources: PS p.9, Brochure p.8]
 
@@ -298,7 +298,7 @@ Those are objections. Day 4 Part 1 has the 5 conviction stories.
 - C) "Major cancer is excluded under UCC."
 - D) "You must wait 2 years from issue to claim cancer."
 
-**Why:** The 90-day waiting on Major Cancer applies from issue or reinstatement, so a year-1.5 diagnosis is past the waiting period; the only remaining requirement is the 7-day survival period from diagnosis [PS p.3, p.7].
+**Why:** The 90-day waiting on Major Cancer applies from issue or reinstatement, so a year-1.5 diagnosis is past the waiting period; the 7-day survival period still applies, and the claim must still meet the Major Cancer definition, the exclusions and the 90-day claim filing rule [PS p.3, p.7].
 
 ## Related
 

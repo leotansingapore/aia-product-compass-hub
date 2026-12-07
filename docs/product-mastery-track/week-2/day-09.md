@@ -29,18 +29,18 @@ By the end of Part 1 you should be able to recite all 5 conviction stories from 
 
 **The script:**
 
-> *"GPP and PLP target different needs. GPP is a fixed-term whole-life with multipliers and a booster: high cover for 20-25 years, lower cover for life. PLP is a permanent floor that doesn't drop. With GPP you must pay the full term to keep cover; if you stop within the first 20 years, you lose everything. With PLP you can stop after 10 years and the policy continues to grow and protect. Different premium, different mechanic. PLP earns its premium through flexibility and the cash value engine."* [Video 5, Video 7]
+> *"GPP and PLP target different needs. GPP is a fixed-term whole-life with multipliers and a booster: high cover for 20-25 years, lower cover for life. PLP is a permanent floor that doesn't drop. With GPP you commit to the full premium term; if you stop early, you get the surrender value, which may be less than what you paid. With PLP you can pause premiums and the policy stays in force as long as the policy value can pay the monthly charges. The value is not guaranteed, so if it runs out, cover lapses unless you top up. Different premium, different mechanic. PLP earns its premium through flexibility and the cash value engine."* [Video 5, Video 7]
 
 The clinching line:
 
-> *"The downside of GPP is that you can't pause the plan. For GPP you have to pay all the way for 25 years. The moment you stop, the plan stops. Whereas for PLP, you can stop paying. The policy still continues, the coverage is still there."* [Video 5]
+> *"The downside of GPP is that you can't pause the plan. For GPP you have to pay all the way for 25 years. The moment you stop, the plan stops. Whereas for PLP, you can stop paying and the policy continues as long as the policy value covers the charges. If the value falls to zero, the coverage lapses unless you top up."* [Video 5]
 
 **Numbers (sample comparison, $200/month × 20 yr pay, age 20, $200K cover):**
 
 | | GPP | PLP |
 |---|---|---|
 | Total in | ~$48,000 | ~$48,000 |
-| Total return at age 100 | ~$300,000–400,000 | ~$3,400,000 [Video 5, 7] |
+| Total return at age 100 | ~$300,000–400,000 | ~$3,400,000 projected at the illustrated rate, not guaranteed [Video 5, 7] |
 
 **The conviction:** GPP buys booster cover; PLP buys a permanent asset.
 
@@ -52,9 +52,9 @@ The clinching line:
 
 **The script:**
 
-> *"Lifelong is the point of the floor. GPP's high-cover period ends: its booster steps down, and many term plans die at 75. After 65, if you still want $500,000 of coverage, the SFT cost is roughly $21,000/year. With PLP, after 65 the insurance is essentially free because the sum-at-risk has gone to zero on Max. So 'lifelong' isn't an extra you're buying. It's the cost you avoid later."* [Video 9]
+> *"Lifelong is the point of the floor. GPP's high-cover period ends: its booster steps down, and many term plans die at 75. After 65, if you still want $500,000 of coverage, the SFT cost is roughly $21,000/year. With PLP on Max, if the policy value grows past the insured amount, the sum-at-risk falls to zero and no benefit charge is deducted that month. That depends on fund performance and is not guaranteed. So 'lifelong' isn't an extra you're buying. It's the cost you avoid later."* [Video 9]
 
-> *"Until age 100. If you wanted to extend an SFT from 65 to 95, $500,000 of cover, the pricing is about $21,000 per year. With PLP you don't pay that. It's already built in."* [Video 9]
+> *"Until age 100. If you wanted to extend an SFT from 65 to 95, $500,000 of cover, the pricing is about $21,000 per year. With PLP the cover is part of the same policy, but it is paid for by monthly benefit charges from the policy value, and those charges rise with age."* [Video 9]
 
 **The conviction:** Lifelong is a cost you avoid, not an extra you buy.
 
@@ -66,7 +66,7 @@ The clinching line:
 
 **The script:**
 
-> *"If you go pure investment plus term, APA at $900 plus SFT at $100, your returns are about 10% higher than PLP at $1,000. But the SFT only goes to 75. After 75, you have nothing. PLP goes to 100. The 10% extra return on APA gets eaten by the term renewal cost after 65. So at the same premium you can get 10% more growth and lose lifelong cover, or you can get a slightly lower return with the floor permanently locked in. It's a trade, not a winner."* [Video 9]
+> *"If you go pure investment plus term, APA at $900 plus SFT at $100, your returns are about 10% higher than PLP at $1,000. But the SFT in this example only goes to 75. After 75, that cover stops unless you pay to extend it. PLP goes to 100. The 10% extra return on APA gets eaten by the term renewal cost after 65. So at the same premium you can get 10% more growth and lose lifelong cover, or you can accept a projected lower return for cover to 100 that stays in force as long as the policy value can pay the charges. It's a trade, not a winner."* [Video 9]
 
 **The discipline:**
 
@@ -82,7 +82,7 @@ The clinching line:
 
 After incorporating post-65 SFT renewal cost (~$21K/yr to extend to 95), the APA+SFT advantage closes substantially.
 
-**The conviction:** The 10% return advantage gets eaten by post-65 term renewal, and you lose lifelong cover.
+**The conviction:** At the same premium, APA plus term projects more growth; post-65 term costs narrow that gap, and you trade it for cover to 100.
 
 ---
 
@@ -92,11 +92,11 @@ After incorporating post-65 SFT renewal cost (~$21K/yr to extend to 95), the APA
 
 **The script:**
 
-> *"Two answers. One: the milestone increase option lets you raise the insured amount up to S$200,000 across two exercises without medical underwriting on each major life event: marriage, birth of child, adoption. Two: the policy value compounds over decades, so on the Max plan the death benefit is the higher of insured amount or policy value. The policy value tracks growth and outpaces inflation in long horizons."* [Brochure p.1, PS p.2]
+> *"Two answers. One: the milestone increase option lets you raise the insured amount up to S$200,000 across two exercises without medical underwriting on each major life event: marriage, birth of child, adoption. Two: the policy value compounds over decades, so on the Max plan the death benefit is the higher of insured amount or policy value. The policy value can grow over long horizons, but it is not guaranteed and can fall."* [Brochure p.1, PS p.2]
 
 **Numbers:**
 - Milestone: up to S$200,000 aggregate, lower of S$100,000 or 50% per exercise, before age 60 [PS p.2, Brochure p.1]
-- Max plan: death benefit = higher of Insured Amount or Policy Value (so cover automatically grows with the policy value) [PS p.4]
+- Max plan: death benefit = higher of Insured Amount plus top-ups less withdrawals, or Policy Value (so cover grows only once the policy value exceeds that amount) [PS p.4]
 
 **The conviction:** PLP has a built-in inflation hedge via Milestone + Max-plan growth tracking.
 
@@ -108,9 +108,9 @@ After incorporating post-65 SFT renewal cost (~$21K/yr to extend to 95), the APA
 
 **The script:**
 
-> *"The price is one number. The structure is what matters. Competitor whole-life is usually par: cash value compounds at a guaranteed plus non-guaranteed bonus rate that historically tracks 3-4%. PLP's investment engine is Mercer-guided and fully invested by Year 5. The long-term illustrated return is materially higher.*
+> *"The price is one number. The structure is what matters. Competitor whole-life is usually par: cash value compounds at a guaranteed plus non-guaranteed bonus rate that historically tracks 3-4%. PLP's investment engine is Mercer-guided and fully invested by Year 5. PLP's returns depend on the funds chosen, are not guaranteed and can be higher or lower than a par plan's.*
 >
-> *Plus PLP is the only one that lets you pause without losing cover, take partial withdrawals, and dial down coverage in retirement to maximise returns. You're not paying for the same product."* [Video 10, Video 11, Brochure p.4]
+> *Plus PLP lets you take premium holidays while the policy value covers the charges, take partial withdrawals after the 2nd policy year, and reduce coverage later in life to focus on accumulation. You're not paying for the same product."* [Video 10, Video 11, Brochure p.4]
 
 **Numbers / credentials:**
 - Mercer credentials: "US$12.9 trillion in assets under advisement as at 30 June 2019" [Brochure p.4]
@@ -131,9 +131,9 @@ When a prospect drifts back to "let me just stick with cheaper":
 
 # Part 2: Cross-sell + Bundling: 4 Stacks
 
-> **The one idea for Part 2:** PLP rarely sells alone. Its highest-leverage placement is as the permanent floor underneath a GPP + UCC stack, covering booster years with GPP, lifelong CI tail with UCC, and permanent death/legacy floor with PLP. For families: PLP + Child Critical Cover rider with conversion privilege. For HNW: PLP + Payor Benefit + Milestone Option.
+> **The one idea for Part 2:** PLP rarely sells alone. Its highest-leverage placement is as the permanent floor underneath a GPP + UCC stack, covering booster years with GPP, lifelong CI tail with UCC, and permanent death/legacy floor with PLP. For families: PLP + Child Critical Cover rider with conversion privilege. Add Payor Benefit for the parent, and the Milestone Option (before age 60) to raise cover later.
 
-By the end of Part 2 you should be able to deploy the 4 stack patterns per prospect type, recommend the rider strategy correctly (strip LCC, sell UCC separately for CI), reframe the most common pushbacks on PLP, and book the next cross-sell appointment.
+By the end of Part 2 you should be able to deploy the 4 stack patterns per prospect type, recommend the rider strategy for each prospect (load LCC for one-plan prospects, strip LCC and sell UCC separately for cost-efficient ones), reframe the most common pushbacks on PLP, and book the next cross-sell appointment.
 
 ---
 
@@ -148,7 +148,7 @@ GPP booster: high cover             GPP booster: stepped down
 PLP base:    permanent floor        PLP:        still running, value compounding
 
 Combined cover:
-Death + Major CI = GPP + PLP        Death + Major CI = PLP only (GPP at lower base)
+Death + Major CI = GPP + PLP        Death = PLP only (GPP at lower base); Major CI only if a CI rider is attached
 Liquidity        = both              Liquidity        = PLP partial withdrawal
 ```
 
@@ -177,12 +177,12 @@ For prospects who already have solid protection cover and want pure accumulation
 
 The script (from Video 14):
 
-> *"If a person wants coverage, my default stance is to sell APA plus GPP because there's gonna be less trouble along the way. But if you really want to defend yourself, PLP can stand on its own. It has the SFT embedded inside, and after 65, the insurance is essentially free."* [Video 9]
+> *"If a person wants coverage, my default stance is to sell APA plus GPP because there's gonna be less trouble along the way. But if you really want to defend yourself, PLP can stand on its own. It has its own death cover built in, paid by monthly benefit charges that rise with age; after 65 those charges are low only if the policy value has grown close to the insured amount."* [Video 9]
 
 The mechanic:
 - PLP for permanent protection + base accumulation (Mercer-guided)
 - APA for pure investment growth (no insurance drag)
-- Together: ~$7M PLP + APA compound over 60 years
+- Together: PLP for cover plus accumulation, APA for pure investment (projected values, not guaranteed)
 
 **Numbers (Video 8 sample, $400/month total split):**
 
@@ -191,7 +191,7 @@ The mechanic:
 | PLP alone at $400/month | ~$7,000,000 |
 | APA $200 + GPP $200 | ~$4.7M ($4.4M APA + $324K GPP cash value) |
 
-PLP wins long-run by ~$2.3M but the GPP+APA combo gives a guaranteed-cash component.
+At the illustrated rates PLP projects about $2.3M more, but neither figure is guaranteed, while the GPP+APA combo includes a guaranteed cash value component.
 
 ## Stack 4: Family / Multi-Generation (PLP + Child Critical Cover + Payor Benefit)
 
@@ -199,13 +199,13 @@ The legacy stack for parents.
 
 ### Child Critical Cover rider
 
-> *"Buying this plan for your little one? Plan for guaranteed coverage. Protect your child against 25 medical conditions including ADHD, Autism & Dyslexia. Future premiums will be waived up to his/her 25th birthday upon diagnosis of any covered condition."* [Brochure p.5]
+> *"Buying this plan for your little one? Plan for guaranteed coverage. Protect your child against 25 medical conditions including ADHD, Autism & Dyslexia. Child Critical Cover rider is specially designed for your little one. He/she receives protection against 25 child medical conditions until age 21."* [Brochure p.5]
 
 | Mechanic | Detail |
 |---|---|
 | Conditions covered | 25 child medical conditions including ADHD, Autism, Dyslexia |
 | Coverage to | Age 21 |
-| Conversion | Between 18th and 21st birthday with **NO underwriting** to whole-life or endowment |
+| Conversion | After age 21, option to convert into a lifelong plan (check the rider contract for timing and underwriting terms) |
 | Policy size | S$10K – S$150K |
 | Per-life limit | S$150K |
 | Aggregated CI limit across AIA | S$3M |
@@ -218,7 +218,7 @@ The conversion privilege is the sticky cross-sell: the child is locked in as a f
 
 | Mechanic | Detail |
 |---|---|
-| Trigger (parent) | Diagnosis of 72 major OR 149 multi-stage CIs |
+| Trigger (parent) | Diagnosis of 72 major CIs, TPD or death (Payor Benefit Comprehensive Special (II)), or 149 early, intermediate or major stage CIs, TPD or death (Early Critical Protector Payor Benefit (II)) |
 | Effect | Future premiums waived to child's **25th birthday** |
 
 [Brochure p.5]
@@ -231,7 +231,7 @@ If the prospect:
 - Already has GPP with CI rider
 - Has UCC or plans to buy UCC
 - Wants maximum investment growth (LCC charges drag the return)
-- Is older (LCC charges scale with age: see Day 3 cheat sheet, age 80 LCC charge = $129.66 per $1,000 PIA)
+- Is older (LCC charges scale with age: see Day 3 cheat sheet, age 80 male non-smoker LCC charge = $129.66 per $1,000 PIA a year)
 
 Strip LCC. Sell UCC separately.
 
@@ -260,7 +260,7 @@ Strip LCC. Sell UCC separately.
 - C) PLP ~$1M / GPP ~$1M
 - D) PLP ~$10M / GPP ~$5M
 
-**Why:** ~$48K total in PLP gets ~$3.4M; same in GPP gets ~$300-400K [Video 5, Video 7].
+**Why:** ~$48K total in PLP projects to ~$3.4M at the illustrated rate, not guaranteed; same in GPP projects to ~$300-400K [Video 5, Video 7].
 
 3. **According to the Day 4 framing, extending an SFT from 65 to 95 at $500K cover costs roughly how much per year?**
 - A) S$2,100/year
@@ -268,7 +268,7 @@ Strip LCC. Sell UCC separately.
 - C) S$21,000/year ✓
 - D) S$50,000/year
 
-**Why:** Roughly $21,000/year, and PLP doesn't pay this because lifelong cover is built in [Video 9].
+**Why:** Roughly $21,000/year, and PLP covers this through benefit charges deducted from the policy value, which rise with age [Video 9].
 
 4. **Mercer's credentials, as quoted in the brochure, are:**
 - A) US$1.29 trillion AUM, 10 years experience
@@ -276,7 +276,7 @@ Strip LCC. Sell UCC separately.
 - C) US$12.9 trillion in assets under advisement as at 30 June 2019, over 40 years of investment advice ✓
 - D) US$50 trillion AUM, 60 years experience
 
-**Why:** Mercer holds US$12.9T AUM (as at 30 June 2019) with 40+ years of investment advice [Brochure p.4].
+**Why:** Mercer's clients have US$12.9 trillion in assets under advisement (as at 30 June 2019), and Mercer has over 40 years of investment advice [Brochure p.4].
 
 5. **The Milestone Increase option allows what?**
 - A) Up to 5 increases of S$500K each, anytime
@@ -284,7 +284,7 @@ Strip LCC. Sell UCC separately.
 - C) Unlimited increases with full medical underwriting each time
 - D) One increase of any size, no age cap
 
-**Why:** Up to 2 exercises, S$200K aggregate cap, lower of S$100K or 50% of original IA per exercise, before 60th birthday, no underwriting on the increase [PS p.2, Brochure p.1].
+**Why:** Up to 2 exercises, S$200K aggregate cap, lower of S$100K or 50% of original IA per exercise, before 60th birthday, without full health underwriting on the increase (financial underwriting still applies) [PS p.2, Brochure p.1].
 
 6. **The TPD per-life and CI per-life aggregate limits across AIA are:**
 - A) TPD S$1M / CI S$500K
@@ -296,7 +296,7 @@ Strip LCC. Sell UCC separately.
 
 7. **The Child Critical Cover rider conversion privilege:**
 - A) Converts at age 30 with full underwriting
-- B) Converts between the 18th and 21st birthday with NO underwriting to whole-life or endowment ✓
+- B) Can be converted into a lifelong plan after the rider ends at age 21 ✓
 - C) Cannot be converted, only renewed
 - D) Converts only if a CI claim has been made
 
@@ -304,7 +304,7 @@ Strip LCC. Sell UCC separately.
 
 8. **Objection: "Buy term and invest the rest." The correct PLP defense is:**
 - A) "Term is always wrong; only buy whole-life"
-- B) "APA $900 + SFT $100 returns ~10% more than PLP, but SFT only goes to 75; after 75 you have no cover, and post-65 SFT renewal cost eats the 10% advantage. PLP keeps lifelong cover locked in" ✓
+- B) "APA $900 + SFT $100 returns ~10% more than PLP, but SFT only goes to 75; after 75 you have no cover, and post-65 SFT renewal cost eats the 10% advantage. PLP offers cover to 100, which stays in force as long as the policy value can pay the charges" ✓
 - C) "PLP always returns more than APA + SFT in every scenario"
 - D) "BTID is illegal in Singapore"
 

@@ -11,7 +11,7 @@ tags: [product-mastery-track, week-3, guaranteed-protect-plus]
 
 # Part 1: Risk Disclosures as Objection-Handling
 
-The three disclosures aren't there to scare the prospect. They're there to surface the three objections you already know are coming, and handle them on your terms. Treat each one as an objection you can reframe.
+The four disclosures aren't there to scare the prospect. They're there to surface the four objections you already know are coming, and handle them on your terms. Treat each one as an objection you can reframe.
 
 ---
 
@@ -23,7 +23,7 @@ Anticipated objection: *"The illustration shows bonuses, but they're not guarant
 
 The reframe:
 
-> *"Right, the bonuses aren't guaranteed. They're tied to AIA's participating fund performance. Two things on that. One, the BI shows you two columns: the guaranteed column is locked, no matter what. So even worst-case, the guaranteed column is yours. Two, historically AIA's par fund has tracked very close to the illustrated rate. The illustrated total is the projection, the guaranteed column is the floor. Either way you walk away ahead vs pure term that pays nothing if you don't claim."*
+> *"Right, the bonuses aren't guaranteed. They're tied to AIA's participating fund performance. Two things on that. One, the BI shows you two columns: the guaranteed column is locked, no matter what. So even worst-case, the guaranteed column is yours. Two, future bonuses aren't guaranteed, and GPP (IV) is a new product with no bonus declarations yet, so there's no track record to point to. The illustrated total is a projection, the guaranteed column is the floor. If you surrender early, you can still get back less than you paid."*
 
 ### Disclosure 2: "Cash values lower than premiums paid in early years"
 
@@ -31,7 +31,7 @@ Anticipated objection: *"Why is my cash value less than what I've paid in?"*
 
 The reframe:
 
-> *"In the first 5 to 10 years, yes, the cash value sits below total premiums paid. That's the cost of distribution and the risk component being front-loaded. By the end of the pay term, it catches up. By age 65, you're at parity or above. By 100, you're well above. The early-year dip is the structural price for the lifetime cover + cash refund at maturity. If you stayed in term, you'd be paying for cover you don't get to keep: same money, nothing back. With GPP that money compounds back to you."*
+> *"In the first 5 to 10 years, yes, the cash value sits below total premiums paid. That's the cost of distribution and the risk component being front-loaded. Over a long holding period the illustration projects the cash value rising above premiums paid, but only the guaranteed column is certain. The rest depends on bonuses, and surrendering early can return less than you paid in. The early-year dip is the structural price for the lifetime cover + cash refund at maturity. If you stayed in term, you'd be paying for cover you don't get to keep: same money, nothing back. With GPP that money compounds back to you."*
 
 ### Disclosure 3: "Accelerated CI reduces death benefit"
 
@@ -47,7 +47,7 @@ Anticipated objection: *"If I lose my job, can I just pause without consequence?
 
 The reframe:
 
-> *"You can pause. It's a 12-month interest-free loan, not a free waiver. The premiums are still owed; you just have 12 months to repay interest-free. After that, interest accrues. The Pause exists as a safety net for unemployment, not as a casual feature. Most clients never use it. The framing for the prospect: it's there if life happens, it's not a way to skip premiums."*
+> *"Only if you're involuntarily retrenched from a full-time job, after the third policy anniversary, and only once. Premiums are deferred for 12 months interest-free, then become an interest-free loan repaid over the next 12 months, if there's enough guaranteed cash value. After that, interest accrues. The Pause exists as a safety net for unemployment, not as a casual feature. Most clients never use it. The framing for the prospect: it's there if life happens, it's not a way to skip premiums."*
 
 ---
 
@@ -57,8 +57,8 @@ State these proactively. Don't make the prospect ask.
 
 ### Standard exclusions
 
-- **Suicide**: not covered in the first policy year. Covered after year 1.
-- **Pre-existing conditions**: anything pre-existing or any surgery before policy start is hard-excluded.
+- **Suicide**: suicide within one year of the policy issue or reinstatement date, whichever is later, is limited to a refund of premiums paid without interest. TPD from suicide attempts or self-injury is excluded at any time.
+- **Pre-existing conditions**: conditions that existed before cover starts may be excluded, especially under the CI riders. Declare everything at application; underwriting decides what is covered, excluded or loaded.
 - **War and warlike operations**
 - **Deliberate self-endangerment** (illegal activity, intoxication, professional sports per policy)
 
@@ -70,7 +70,7 @@ The verbatim:
 
 | Condition type | Waiting period |
 |---|---|
-| Most listed CI conditions (heart attack, stroke, cancer, etc.) | 90 days |
+| Selected CI conditions only (e.g. major cancer, heart attack, coronary artery disease; check the rider product summary) | 90 days |
 | ADHD-related conditions | 1 year |
 | Survival required after diagnosis | 7 days |
 
@@ -86,7 +86,7 @@ The verbatim:
 
 ## The 14-day free-look (state at delivery)
 
-> *"After AIA issues the policy, you have 14 days from receipt to free-look it. If you change your mind in that window, AIA refunds the premium paid. Some adjustments may apply if the participating fund value has moved, but you don't get to keep any profit: refund is capped at premiums paid."*
+> *"After AIA issues the policy, you have 14 days from receipt to free-look it. If you change your mind in that window, AIA refunds the premium paid. AIA refunds the premiums paid, less any medical fees and expenses it incurred, such as medical check-ups and medical reports."*
 
 State this proactively at Phase 7 delivery. Don't wait for them to ask.
 
@@ -110,10 +110,10 @@ If a prospect wants more than $3M CI cover via AIA, you can't write it. Refer to
 Three objections that surface most often, and the reframes:
 
 ### "My time horizon is under 10 years"
-Reframe it: GPP is the long-term protection bucket. The lifetime cover sits on top of a 15/20/25-year pay term, but the protection runs to age 100 regardless. The 10-year minimum holding logic is about cash-value optics in the BI, but the cover is doing its job from day 1. If they need *cash* in under 10 years that's a different conversation; the cover argument doesn't care about that horizon.
+Reframe it: GPP is the long-term protection bucket. The lifetime cover sits on top of a 15/20/25-year pay term, but the protection runs to age 100 regardless. Surrendering in the early years can return zero or less than the premiums paid, so this plan only suits money they won't need back. If they may need cash within 10 years, sort that out first with an emergency fund before sizing the GPP premium. If they need *cash* in under 10 years that's a different conversation; the cover argument doesn't care about that horizon.
 
 ### "I can't afford the minimum"
-Reframe it: GPP at the minimum is still cheaper than equivalent CI cover via a standalone CI policy + term combination over a 25-year window. We're not asking them to budget for a luxury. We're matching the floor of cover they already need to a structure that doesn't expire worthless. If genuinely can't, then reduce the multiplier or scale back the SA rather than walking.
+Reframe it: GPP at the minimum costs more than term plus standalone CI for the same cover, but part of what you pay builds cash value and the base cover lasts to age 100. We're not asking them to budget for a luxury. We're matching the floor of cover they already need to a structure that doesn't expire worthless. If genuinely can't, then reduce the multiplier or scale back the SA rather than walking.
 
 ### "Term gives me more cover per dollar"
 Reframe it: True, term wins on cost-per-dollar today. But the moment health changes, term gets harder to renew and pure term expires with nothing back. GPP gets you a lower-but-permanent cover floor plus the cash refund. The trade-off is structural, not "wrong vs right." Some clients run both (term layer + GPP floor), which is often the cleanest answer for higher-cover prospects.
@@ -172,7 +172,7 @@ The default split:
 ```
 $300k CI total =
    $150k Early CI rider
-+  $150k Major CI (within GPP base)
++  $150k Major CI (Critical Protector Life (IV) rider)
 ```
 
 This keeps the Early CI rider price down while still giving meaningful coverage at every CI stage. Half-half is the standard recommendation; only deviate if the prospect specifically asks.
@@ -187,8 +187,8 @@ The standard close numbers (memorise):
 | Drop-off | 65 |
 | Major CI only premium | ~$3,200/yr |
 | With half-half Early CI | ~$3,995/yr |
-| Differential | ~$795/yr (~$60/mo) |
-| Cash value at 100 | ~$285k |
+| Differential | ~$795/yr (~$66/mo) |
+| Illustrated maturity value at 100 (non-guaranteed, at 4.25% p.a.) | ~$285k |
 
 ---
 
@@ -232,7 +232,7 @@ Walk through the Financial Health Review. Get signature.
 
 If the prospect has Vitality Platinum status, the Power-Up Dollar bonus boost grows (up to 37.5% of basic cover on 5x). If not, encourage enrolment as a separate step:
 
-> *"Optional but worth it: Vitality Platinum keeps your first-year bonus boost from declining over time. Enrolment takes 10 minutes through the AIA app. Want me to walk you through it?"*
+> *"Enrol in AIA Vitality before the policy starts, because the PowerUp Dollar extra coverage is only given if you're a member at commencement. After that, Gold keeps it level and Platinum grows it each year, up to 150% of the base. Want me to walk you through it?"*
 
 ### Step 6: Calendar the next conversation
 
@@ -347,7 +347,7 @@ Term protection case studies from real closes. Common patterns: prospect believe
 
 | Setup | Premium | Cover till | Cover quality | Cash value |
 |---|---|---|---|---|
-| **GPP term till 65** | $70/mo | 65 | $1M Death / TPD, fixed | $0 (premium-only) |
+| **AIA term plan till 65** | $70/mo | 65 | $1M Death / TPD, fixed | $0 (premium-only) |
 | **Whole-life equivalent** | ~$250/mo | Lifelong | $200-300K Death / TPD (smaller for same premium) | ~$100-200K @65 |
 
 For a 25-yo, the structural argument:
@@ -361,7 +361,7 @@ For a 25-yo, the structural argument:
 >
 > *$1M term till 65: $70 a month. $1M of cover for the entire window when you need it most. After 65, your cover need has dropped: your kids are independent, mortgage is paid down.*
 >
-> *Whole-life equivalent for the same $1M would be $250+ a month, and you'd be paying that premium for life. Yes, you get cash value at the end. But that $180 a month difference, invested at 8% over 40 years, compounds to about $560K. That's vastly more than any whole-life cash value at 65, and it's fully liquid.*
+> *Whole-life cover for $250+ a month would buy only about $200-300K, a fraction of the $1M. Yes, you get cash value at the end. That $180 a month difference could be invested instead, but investment returns are not guaranteed and can be lower or negative. Compare any projection against the guaranteed and illustrated values in the BI before deciding.*
 >
 > *Term + invest the rest. The cover need is solved by the term. The 'lifelong cash value' is solved by the investment, more efficiently."*
 
@@ -392,7 +392,7 @@ For a 25-yo, the structural argument:
 
 > *"On price, Singlife Elite Term and AIA's equivalent setup are within $5 of each other, basically the same. So the question becomes: when you actually need to claim, which company processes faster? Which agent is still going to be here in 10 years? Which ecosystem of services do you actually use?*
 >
-> *Singlife outsources most claims processing. AIA has in-house claims, same building, single point of accountability. Singlife agents are typically IFAs who rotate firms every 2-3 years. I'm a tied AIA agent. My compensation is structured for the 30-year servicing relationship.*
+> *On price the two are about the same. So compare what matters to you: how claims are handled, who will service the policy over the years, and which added services you'd actually use. I'm a tied AIA agent. My compensation is structured for the 30-year servicing relationship.*
 >
 > *And on the value-add side, AIA bundles Vitality (premium discounts for staying healthy), TeleDoc (medical concierge), AIA Altitude (rewards), and priority hospital access. Singlife doesn't have that ecosystem.*
 >
@@ -436,9 +436,9 @@ MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS
 
 > *"MINDEF Singlife plans are a great deal during NS: cheap premiums, basic cover. Keep them. But here's the structural blind spot: when NS ends, your premiums rise. And MINDEF plans only cover Major CI single-claim. They don't cover Early CI or recurring claims.*
 >
-> *Most serious illnesses today get caught at Stage 0 or Stage 1, which is Early CI territory, not Major CI. MINDEF wouldn't pay out for those. And if you have one event in your 40s and a different illness in your 50s, MINDEF's single-claim structure means the second event doesn't pay.*
+> *Most serious illnesses today get caught at Stage 0 or Stage 1, which is Early CI territory, not Major CI. Let's check your MINDEF scheme's benefit summary together to see whether it covers early-stage CI and repeat claims, and fill any gaps with AIA cover.*
 >
-> *Layer AIA GPP + UCC on top while you're still 25. Premiums are locked at age-25 pricing: $70/mo for $1M Death/TPD, $155/mo for $300K recurring Early CI. The MINDEF plans handle the immediate years. The AIA plans build the structurally complete cover for the rest of your life."*
+> *Layer an AIA term plan + UCC on top while you're still 25, so you get cover at today's age and health: about $70/mo for $1M Death/TPD, $155/mo for $300K recurring Early CI. The MINDEF plans handle the immediate years. The AIA plans build the structurally complete cover for the rest of your life."*
 
 ---
 
@@ -449,7 +449,7 @@ MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS
 - C) AIA pays a bonus for verbal disclosure
 - D) Disclosures aren't required at all
 
-**Why:** Each "disclosure" is an anticipated objection. Reframing it (e.g., bonuses aren't guaranteed → but the guaranteed column is locked, AND historically the par fund tracks close to illustrated) keeps the conversation moving toward conviction instead of toward doubt.
+**Why:** Each "disclosure" is an anticipated objection. Reframing it (e.g., bonuses aren't guaranteed → but the guaranteed column is locked, AND the BI shows non-guaranteed projections at both 3.00% and 4.25%, so the prospect sees a range rather than a promise) keeps the conversation moving toward conviction instead of toward doubt.
 
 2. **What does it mean that GPP's bonus is "non-guaranteed"?**
 - A) AIA can revoke already-credited bonuses anytime
@@ -517,7 +517,7 @@ MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS
 
 10. **Scenario: A 28-year-old prospect says they "might need the money back within 5 years if anything comes up." Per Day 5, the right move is:**
 - A) Decline the case and walk away
-- B) Reframe: GPP is the long-term protection bucket. The cover runs from day 1 regardless of pay term. The 10-year horizon logic is about cash-value optics in the BI, not about whether the cover is doing its job. If they truly need cash inside 5 years, that's a separate emergency-fund conversation; the cover argument still stands ✓
+- B) Reframe: GPP is the long-term protection bucket. The cover runs from day 1 regardless of pay term. Early surrender can return zero or less than premiums paid, so confirm the premium is money they won't need back. Any cash need inside 5 years belongs in an emergency fund, and the GPP premium should be sized around it. If they truly need cash inside 5 years, that's a separate emergency-fund conversation; the cover argument still stands ✓
 - C) Push the 15-year pay term to compress the timeline
 - D) Promise a free-look extension
 

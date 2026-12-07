@@ -9,7 +9,7 @@ tags: [product-mastery-track, week-6, solitaire-pa]
 ---
 # Day 2: Run the Meeting: Fact-Find + 7-Phase Pitch Flow
 
-> **Today's frame:** The fact-find for PA is short but not skippable. Three confirmations, then the 7-phase pitch flow. Always sold paired with HSGM (basic-medical bundle), never standalone.
+> **Today's frame:** The fact-find for PA is short but not skippable. Three confirmations, then the 7-phase pitch flow. Often sold alongside a hospital plan such as HSGM. If the prospect already has a hospital plan, sell PA on its own, and never suggest replacing an existing plan without the switching disclosure.
 
 Part 1 covers the 5-minute fact-find. Part 2 covers the 7-phase pitch flow.
 
@@ -68,7 +68,7 @@ Any "yes" to lifestyle risk = stronger pitch for Plan 3 or 4.
 
 [Brochure p.3, PS p.2]
 
-**Plan 4 has an income threshold**: prospects on S$2,000-S$3,000/month income are auto-capped at Plan 3 by the SQS system [Video 8]. Verify before quoting Plan 4 to a borderline-income prospect.
+**Plan 4 has an income threshold**: prospects on S$2,000-S$3,000/month income may be capped at Plan 3 by the SQS system unless an FHR is completed for Plan 4 [Video 8]. Verify before quoting Plan 4 to a borderline-income prospect.
 
 ## The KK Hospital opener (use only if prospect doesn't have own story)
 
@@ -76,7 +76,7 @@ Any "yes" to lifestyle risk = stronger pitch for Plan 3 or 4.
 
 Then:
 
-> *"Hospital plans require either minimum 6 hours hospitalization, or a surgical procedure. Outpatient treatments don't qualify."* [Video 5]
+> *"Hospital plans mainly pay for inpatient stays and day surgery. An A&E visit for stitches where you are not admitted is usually not covered."*
 
 If the prospect has their own story (recent denial, outpatient bill paid out of pocket), USE THAT. Their story is more powerful than yours.
 
@@ -151,7 +151,7 @@ Otherwise, the KK Hospital story:
 
 Then:
 
-> *"Hospital plans require either minimum 6 hours hospitalization, or a surgical procedure. Outpatient treatments don't qualify."* [Video 5]
+> *"Hospital plans mainly pay for inpatient stays and day surgery. An A&E visit for stitches where you are not admitted is usually not covered."*
 
 ## Phase 2: Define accident + 3 coverage tiers
 
@@ -163,7 +163,7 @@ Then walk the 3 coverage tiers:
 
 ### Tier 1: Day-to-day (high frequency)
 
-> *"Amateur sports, recreational sports, food poisoning, dengue fever... You play football, sprain your ankle. You go to a buffet, eat some oysters, lao sai. Insect bites: got bitten by a wasp at Botanic Gardens, hospital bills all covered."* [Video 1, Video 6]
+> *"Amateur sports, recreational sports, food poisoning, dengue fever... You play football, sprain your ankle. You go to a buffet, eat some oysters, lao sai. Insect bites: got bitten by a wasp at Botanic Gardens, the medical bills are reimbursed up to your plan's Accident Medical Reimbursement limit."* [Video 1, Video 6]
 
 ### Tier 2: Moderate (medium frequency)
 
@@ -189,7 +189,7 @@ Pause. Let it land.
 
 The verbatim:
 
-> *"Plan 4 is four times more expensive than Plan 1, but the coverage is seven times more."* [Video 4]
+> *"Plan 4 costs about 3.8 times Plan 1, and the death and disability lump sums are 7.5 times higher. Medical reimbursement goes from S$2,000 to S$5,000 per accident."* [Video 4]
 
 The math:
 
@@ -208,7 +208,7 @@ The framing:
 
 ## Phase 5: Daily cost anchor
 
-> *"$2 a day is still cheaper than your cai fan. You're already spending so much on so many things. Why not just spend $1 per day for this?"* [Video 4, Video 7]
+> *"Plan 4 is about $2.34 a day, still cheaper than your cai fan. Plan 2 is about $1.02 a day. You're already spending so much on so many things."* [Video 4, Video 7]
 
 > *"Plan 2 is just $1 per day. You're already spending so much on food, transport, shopping, and holidays. $30 a month is nothing."* [Video 7]
 
@@ -233,9 +233,9 @@ Show the actual process:
 3. AIA pays out via PayNow
 4. Usually within a few working days
 
-If possible, show **real claim screenshots** from your own book, claim amounts ranging S$14.50 to S$156. Concrete > abstract.
+If possible, show **real claim screenshots** from your own book, claim amounts ranging S$14.50 to S$156, only with the client's written consent and with names, NRIC and policy numbers redacted. Concrete > abstract.
 
-> *"Through AIA, very easy. The AIA+ app has a self-claiming feature. The claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA pays you directly via PayNow, usually within a few working days. Other companies, you call someone, fill in forms, go down in person. Through us, it's seamless."* [Video 4, Video 10]
+> *"Through AIA, very easy. The AIA+ app has a self-claiming feature. The claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA pays you directly via PayNow, usually within a few working days. Through AIA, the whole claim can be done in the app."* [Video 4, Video 10]
 
 ## Phase 7: The "Plan 1, 2, 3, or 4?" close
 

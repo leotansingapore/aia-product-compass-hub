@@ -449,9 +449,9 @@ export const CASES: CaseEntry[] = [
     title: "The young adult's $200/mo whole-life restructure",
     prospect: "Young adult with $200K whole-life from parents' agent",
     play: "Decoupling",
-    anchor: "UCC multi-claim + GPP term",
+    anchor: "UCC multi-claim + term",
     headline:
-      "$200/mo whole-life → $1.6K/yr UCC + term, $800/yr savings invested = +$100K at retirement, CI cover recurring",
+      "$200/mo whole-life → $1.6K/yr UCC + term, $800/yr savings invested = about $138K by 65 at an illustrated 8%, CI cover recurring",
     tags: ["young-adult", "whole-life", "restructure", "decoupling", "parents-agent"],
     drawings: [
       "Decoupling — term + standalone CI + pure invest",
@@ -685,7 +685,7 @@ export const CASES: CaseEntry[] = [
     play: "Decoupling",
     anchor: "Bundled whole-life → BTIR",
     headline:
-      "$200/mo bundled → $1.6K/yr term + UCC + $800/yr APA redirect = +$100K at retirement",
+      "$200/mo bundled → $1.6K/yr term + UCC + $800/yr into APA = about $138K by 65 at an illustrated 8%",
     tags: ["young-adult", "whole-life", "parents-agent", "btir"],
     drawings: [
       "Decoupling — term + standalone CI + pure invest",

@@ -33,7 +33,7 @@ If you finish a fact-find without surfacing all three, you'll lose the close at 
 
 ## The Total Wealth four-bucket setup
 
-Open the conversation by naming the four protection buckets the prospect needs to address. GPP only addresses two of them (CI + death). Say so:
+Open the conversation by naming the four protection buckets the prospect needs to address. GPP covers death (to age 100) and TPD (to age 70); CI is added with the Critical Protector Life (IV) or Early Critical Protector Life (IV) rider. Say so:
 
 > *"For long-term planning, allocate about 10% of income. With that 10%, I can help you plan for life, CI, death, hospitalisation, and accident coverage."*
 
@@ -45,13 +45,13 @@ For a $60k income → ~$500/month protection budget. **Use this as your anchor f
 
 ## Surface the CI gap (the 5x benchmark)
 
-LIA / industry guideline: critical illness cover should equal **5 years of annual income** (recovery + family income replacement). Run the math out loud:
+Planning benchmark used in this track: critical illness cover of **5 years of annual income** (the MoneySense / LIA guide minimum is 4 times annual income) (recovery + family income replacement). Run the math out loud:
 
 > *"Based on CST, you need at least 5 years of income for CI coverage. Currently you have a shortfall."*
 
 Concrete: $60k income → $300k CI cover needed. If they have $0 CI today, that's the gap GPP closes.
 
-For early CI specifically, the recovery-shorter benchmark is **3 years of annual income** ($180k for the same prospect). Use this when proposing the half-half Early CI add-on later (Day 2 Part 2 Phase 5).
+For early CI specifically, the recovery-shorter benchmark is **3 years of annual income** ($180k for the same prospect). Use this when proposing the half-half Early CI add-on later; note that a half-half split of $300k gives $150k of Early CI, $30k under this benchmark.
 
 ---
 
@@ -90,7 +90,7 @@ If any of these is missing, the close at Phase 6 will fumble. Go back and ask.
 
 # Part 2: The 1-1 Pitch Flow (Phase 1–6): How to Actually Run the Meeting
 
-> **The one idea for Part 2:** The source describes an explicit 6-phase flow that maps cleanly onto a single 25-minute meeting. Each phase ends with a specific micro-commitment. By Phase 5 the prospect has cleared the four hoops; Phase 6 is the formal binary close (with-Early-CI or without). Run the phases out of order at your peril.
+> **The one idea for Part 2:** The source describes an explicit 6-phase flow that maps cleanly onto a single 25-minute meeting. Each phase ends with a specific micro-commitment. By Phase 5 the prospect has cleared the four hoops; Phase 5 ends with the binary close (with-Early-CI or without) and Phase 6 packages and signs. Run the phases out of order at your peril.
 
 By the end of Part 2 you should be able to: name all 6 phases in order, know which micro-commitment each phase is hunting for, recognise the Apple Store "layer last" move at Phase 5, and run the full appointment in under 30 minutes.
 
@@ -123,11 +123,11 @@ This is your Day 2 Part 1 fact-find compressed into the meeting:
 2. Anchor the 10%-of-income budget
 3. Ask the cash-value question
 4. Surface the CI gap with the 5x benchmark
-5. Position the limited-pay / lifelong cover / sure-win framing
+5. Position the limited-pay and lifelong cover framing, with cash value that is partly guaranteed and partly from non-guaranteed bonuses
 
 The bridge into Phase 2:
 
-> *"It is a limited payment term, meaning from now until 50 years old, you pay, but you get coverage for life. You're putting in $72,000 and getting back $285,000. There's actually a profit, the yield is 2.11%."*
+> *"It is a limited payment term, meaning from now until 50 years old, you pay, but you get coverage for life. You're putting in about $70,000. At the 4.25% illustrated rate the projected value at 100 is about $285,000, and it is lower at 3.00%. Only part of it is guaranteed, because bonuses are not guaranteed."*
 
 **Phase 1 micro-commit target:** the *"quite a waste"* answer to the cash-value question.
 
@@ -163,12 +163,12 @@ Then the now-vs-+10-years contrast:
 
 | If you start now (age 25) | If you wait 10 years (age 35) |
 |---|---|
-| $2,800/yr × 25 yrs = $72,000 in | $4,160/yr × 25 yrs = $104,000 in |
-| Same cover, same drop-off 65 | ~$32,000 more for less coverage |
+| $2,800/yr × 25 yrs = $70,000 in | $4,160/yr × 25 yrs = $104,000 in |
+| Same cover, same drop-off 65 | ~$34,000 more for less coverage |
 
 The script:
 
-> *"You buy this plan today, then maybe 25, 30, 40 years later, you call and say 'do I still have that plan?' And you'll find maybe $100k+ sitting inside, waiting for your retirement."*
+> *"You buy this plan today, then maybe 25, 30, 40 years later, you call and say 'do I still have that plan?' And you'll see the cash value it has built up for your retirement. Part of it is guaranteed; the bonus part is not, so look at both the 3.00% and 4.25% columns in your illustration."*
 
 The warranty analogy, for prospects who push back on premium:
 
@@ -183,7 +183,7 @@ The warranty analogy, for prospects who push back on premium:
 Generate the actual quote at FHR (Financial Health Review). Walk through it focused on three columns:
 
 1. **Surrender value column**: show how it grows even after pay term ends
-2. **Post-pay-term cash growth**: frame as "set and forget, money keeps working"
+2. **Post-pay-term cash growth**: show the guaranteed and non-guaranteed columns at 3.00% and 4.25%, and note that early surrender can return less than premiums paid
 3. **Partial vs full surrender**: you almost never use this; it's there for completeness
 
 Keep it tight. Don't read every row of a 30-year table. Anchor on year 25 (end of pay), year 35 (post-pay growth), year 40 (retirement).
@@ -200,18 +200,18 @@ This is the source's most explicit teaching. Quote:
 
 Same move with GPP:
 
-1. Phase 4 closed on the Major-CI-only price (~$2,800/yr)
+1. Phase 4 closed on the Major-CI-only price (~$3,200/yr in the source example)
 2. NOW you layer Early CI, with the half-half split
 
 The half-half split:
 
-> *"Major CI covers 73 conditions. Early CI covers about 150 conditions plus 15 special conditions. We can split your $300k CI cover as $150k Early + $150k Major. That gives you full coverage at every stage of every condition."*
+> *"Major CI covers 73 conditions. Early CI covers about 150 conditions plus 15 special conditions. We can split your $300k CI cover as $150k Early + $150k Major. That way the covered critical illnesses can pay out from the early stage, not only the major stage, subject to the policy definitions and exclusions."*
 
 The cost differential:
 
-> *"It's only $60 more per month to get this additional $150K Early CI coverage."*
+> *"It's only about $66 more per month to have $150K of your CI cover pay out from the early stage."*
 
-(Source example: $3,200/yr Major-CI-only vs $3,995/yr with half-half Early CI = ~$795/yr = ~$60/month.)
+(Source example: $3,200/yr Major-CI-only vs $3,995/yr with half-half Early CI = ~$795/yr = ~$66/month.)
 
 The transparency move:
 
@@ -235,7 +235,7 @@ Two moves:
 
 The source's explicit packaging strategy:
 
-> *"I do not sell the Early CI part. I just purely sell the Major CI part. And then I package the rest on a UCC for the Early CI part. The life plan gives the coverage for the Major CI part, the death part, and the savings part. For subsequent claims, recurring claims, and Early CI claims, that's where the UCC would actually come in."*
+> *"For clients who chose Major CI only on GPP, I package the Early CI part on a UCC instead. The life plan gives the coverage for the Major CI part, the death part, and the savings part. For subsequent claims, recurring claims, and Early CI claims, that's where the UCC would actually come in."*
 
 (Day 4 Part 2 covers the full UCC packaging. For Phase 6 today, just plant the seed.)
 
@@ -243,7 +243,7 @@ The source's explicit packaging strategy:
 
 Close with the value-stack reassurance:
 
-> *"Death disability settled, CI settled, early CI settled, savings settled. Basically all four areas are now adequately covered."*
+> *"Death and disability, CI, early CI and savings are now planned for. Hospitalisation and accident are the two areas we still need to look at."*
 
 > *"Constantly reinforcing, reassuring the customer that you're doing a good thing."*
 
@@ -283,7 +283,7 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 | Premium (Major CI only) | ~$2,800/yr |
 | Premium with half-half Early CI | ~$3,995/yr |
 | Differential | ~$795/yr (~$60/mo) |
-| Total cash value at 100 (no claim) | ~$285k |
+| Projected maturity value at 100, 4.25% illustrated rate, not guaranteed (no claim) | ~$285k |
 | Yield (Major CI only) | ~2.11% |
 | Now-vs-10-yrs delta (age 25 → 35) | ~$32k more / less coverage |
 
@@ -312,7 +312,7 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 - C) Hospitalisation rider
 - D) Accident plan SA
 
-**Why:** LIA / industry guideline says CI cover should equal 5 years of annual income, e.g. $60k income → $300k CI shortfall to close.
+**Why:** Our planning benchmark is CI cover of 5 years of annual income (the MoneySense / LIA guide minimum is 4x), e.g. $60k income → $300k CI shortfall to close.
 
 4. **The protection-budget anchor for the full Total Wealth stack is what fraction of annual income?**
 - A) 5%
@@ -328,7 +328,7 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 - C) "I'd rather invest the difference"
 - D) "I already have CI cover"
 
-**Why:** The "quite a waste" response means cash value is the conversion lever: pitch GPP. The other answers are term clients; respect the close.
+**Why:** The "quite a waste" response means cash value is the conversion lever: pitch GPP. Answers A and C point to a term client; respect the close. Answer D means you check the existing cover against the 5x benchmark first.
 
 6. **In the now-vs-+10-years contrast at Phase 3, what is the rough premium delta when a 25-year-old waits to age 35 (same $300k / 3x / 25-yr)?**
 - A) ~$200/yr more
@@ -336,7 +336,7 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 - C) ~$1,360/yr more (~$32k more total, less coverage) ✓
 - D) Same premium, just less time covered
 
-**Why:** Source numbers: ~$2,800/yr at 25 vs ~$4,160/yr at 35 = ~$1,360/yr more, ~$32,000 more total over 25 years, with less coverage years.
+**Why:** Source numbers: ~$2,800/yr at 25 vs ~$4,160/yr at 35 = ~$1,360/yr more, ~$34,000 more total over 25 years, with less coverage years.
 
 7. **What is the cost differential between Major-CI-only and the half-half Early CI add-on at Phase 5?**
 - A) ~$10/month
@@ -360,7 +360,7 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 - C) Buy now → Need CI cover → With Early CI → 3x multiplier
 - D) 3x multiplier → Buy now → Need CI cover → With Early CI
 
-**Why:** Hoop 1 (Phase 1: need CI), hoop 2 (Phase 3: buy now), hoop 3 (Phase 2/4: 3x), hoop 4 (Phase 5: with Early CI). Never collapse them into one decision.
+**Why:** Hoop 1 (Phase 1: need CI), hoop 2 (Phase 3: buy now), hoop 3 (Phase 4: 3x confirmed on the iPOS+ quote; Phase 2 only sets the default), hoop 4 (Phase 5: with Early CI). Never collapse them into one decision.
 
 10. **Scenario: it is minute 24 of a 25-minute appointment and you are still in Phase 4 walking the surrender-value column. What is the right move?**
 - A) Push through all 6 phases now and close in this session

@@ -9,7 +9,7 @@ tags: [product-mastery-track, week-5, healthshield-gold-max]
 ---
 # Day 1: HSGM Foundations: What It Is + First-Line-of-Defence + Travel Package
 
-> **Today's frame:** HSGM is the foundation of any protection plan. It does one job: when the bill arrives, it pays the hospital so the client doesn't have to. Lock that idea in first; everything else (riders, ward classes, cancer add-ons, math) is detail.
+> **Today's frame:** HSGM is the foundation of any protection plan. It does one job: when the bill arrives, it pays most of it, so the client is left with the deductible and co-insurance instead of the whole bill. Lock that idea in first; everything else (riders, ward classes, cancer add-ons, math) is detail.
 
 Part 1 covers what HSGM is and why MediShield Life leaves a gap. Part 2 covers the signature pitch sequence: first-line-of-defence, the travel-package wraparound, and value-stack-before-price.
 
@@ -17,7 +17,7 @@ Part 1 covers what HSGM is and why MediShield Life leaves a gap. Part 2 covers t
 
 # Part 1: HSGM in 5 Minutes: What It Is, Who It's For, Why It Exists
 
-MediShield Life subsidises bills only for B2/C-class wards in public hospitals. The moment the client upgrades the ward or steps into a private hospital, they face a gap. HSGM closes that gap. It pays the hospital, not the client. That's the difference vs CI insurance.
+MediShield Life is sized for B2/C-class ward bills in public hospitals and pays only a pro-rated amount above that. The moment the client upgrades the ward or steps into a private hospital, they face a gap. HSGM closes that gap. It reimburses the actual eligible bill, whether paid to the hospital or to the client, instead of paying a fixed lump sum. That's the difference vs CI insurance.
 
 By the end of Part 1 you should be able to: describe HSGM in two sentences without notes, name the three plan tiers and what they cover, explain the difference between hospitalisation insurance (reimbursement) and CI insurance (lump sum), and state the four most-quoted numbers cold.
 
@@ -57,13 +57,13 @@ Then the trial close:
 
 ## Trigger condition (when HSGM applies)
 
-> *"Hospital plan is for inpatient care. You must be warded or undergo surgery, minimum 6 hours hospitalisation."*
+> *"This plan pays for hospital stays and surgery, including day surgery, the treatment before and after, and selected outpatient treatments like cancer drug treatment, radiotherapy and kidney dialysis. A GP visit or an A&E visit without admission isn't covered."*
 
 For minor outpatient (stitches, A&E visits without admission), HSGM doesn't apply. That's what a separate Personal Accident plan is for. Cross-sell coming on Day 4 Part 2.
 
 ## Target client profile
 
-- Young adults locking in coverage cheap (premium is age-banded: every year delayed costs more)
+- Young adults getting covered while healthy (premiums follow the age-band table at every renewal whenever you buy, but conditions that exist before cover starts are not covered unless declared and accepted)
 - Growing families worried about children's hospital bills
 - Active professionals who don't want to share a 6-bedder
 - Pre-retirees protecting savings from medical inflation (Singapore 2004→2024: **+55.8%** medical inflation [Brochure p.1])
@@ -99,7 +99,7 @@ Reflect and bridge:
 
 Three things, in order:
 
-1. **It closes the ward-class gap.** MediShield Life subsidises B2/C-class only; HSGM Max A removes pro-ration on private bills and pays up to S$1 million a year (S$1.35 million at an Extended Partner Facility, S$2 million at an AIA Partner Facility).
+1. **It closes the ward-class gap.** MediShield Life is sized for B2/C-class bills and pro-rates anything above that; HSGM Max A removes pro-ration on private bills and pays up to S$1 million a year (S$1.35 million at an Extended Partner Facility, S$2 million at an AIA Partner Facility).
 2. **It pays the hospital, not the client.** Lifetime, unlimited claims, no premium loading because you claimed.
 3. **It's portable for life.** Employer medical disappears with the job. HSGM follows the person, not the payroll.
 
@@ -135,7 +135,7 @@ The metaphor that lands the wraparound coverage:
 
 Then make it concrete:
 
-> *"Before the hospitalisation, you need MRI scans and specialist consults. After, you need follow-up consultations and chemotherapy. All of that is covered, up to 13 months on each side under HSG Max A with an AIA preferred provider."*
+> *"Before the hospitalisation, you need MRI scans and specialist consults. After, you need follow-up consultations and tests. Those are covered for up to 13 months on each side under HSG Max A when your hospital stay is with an AIA preferred provider. Chemotherapy drugs are covered separately under the cancer drug benefit, within its own monthly limits."*
 
 Most competitor IPs cap at 180 days pre and 365 days post. AIA's 13-month wraparound is a real differentiator. Mention it if the prospect is cross-shopping; otherwise let the picture do the work.
 
@@ -155,7 +155,7 @@ Stacked value:
 + 13 months pre/post wraparound
 + Unlimited claims for life (resets every year)
 + No premium change after a claim
-+ Cancer Care Pro: 16x MSHL CDL drugs, S$200K/year non-CDL
++ Optional, extra cost: Cancer Care Pro on AIA Max VitalHealth Pro A: 16x MSHL CDL drugs, S$200K/year non-CDL
 + Lifetime coverage, portable for life
 ```
 
@@ -167,11 +167,11 @@ Let them guess. Most prospects anchor at **S$150–S$300/month**.
 
 Then the reveal:
 
-> *"It's actually starting from just S$15 a month for public, or about S$70 to S$80 a month for private."*
+> *"At your age, 31 to 35 next birthday, HSG Max B for public hospitals is S$700 a year including MediShield Life, all payable from MediSave. HSG Max A for private is S$987 a year, about S$82 a month, with S$184 of it in cash. VitalHealth Pro A and Cancer Care Pro add about S$73.50 a month in cash. Premiums rise with age and aren't guaranteed."*
 
 The contrast between their anchor and the actual number is the conversion moment.
 
-For the right prospect (older, Hokkien-speaking, casual register) *"you bao ga liao"* lands naturally as a closing line on the stack. For everyone else, *"that covers basically everything that matters"* does the same job without forcing it.
+For the right prospect (older, Hokkien-speaking, casual register) Close on what it pays and what it doesn't, in whatever language fits the client: *"It pays most of a big bill. You still carry the deductible and co-insurance, and conditions you had before buying aren't covered unless declared and accepted."*
 
 ## Move 5: The cancer-drug-coverage angle (when relevant)
 
@@ -189,7 +189,7 @@ If the prospect has any family history of cancer (always surface in the fact-fin
 
 The script for cancer-history prospects:
 
-> *"Outpatient cancer drug treatment is the gap that wipes out savings. Most people don't realise MediShield Life caps cancer drug coverage at a relatively low monthly limit. Cancer Care Pro lifts that ceiling 16-fold for CDL drugs, plus another S$200,000 a year for non-CDL drugs. For someone whose family has been through cancer treatment, that's the line that matters."*
+> *"Outpatient cancer drug treatment is the gap that wipes out savings. Most people don't realise MediShield Life caps cancer drug coverage at a relatively low monthly limit. HSG Max A already raises that to 5 times, and Cancer Care Pro adds another 16 times on top for CDL drugs, plus another S$200,000 a year for non-CDL drugs. For someone whose family has been through cancer treatment, that's the line that matters."*
 
 ## What NOT to do in the signature pitch
 
@@ -230,7 +230,7 @@ The script for cancer-history prospects:
 - C) Inpatient hospitalisation of at least 6 hours OR surgery ✓
 - D) Any prescription drug purchase
 
-**Why:** HSGM is an inpatient plan: the prospect must be warded for at least 6 hours or undergo surgery.
+**Why:** HSGM pays for hospital stays and surgery, including day surgery, plus pre- and post-hospitalisation treatment and selected outpatient treatments such as cancer drug treatment and dialysis. GP visits, A&E visits without admission and pharmacy purchases are not covered.
 
 5. **What is the highest annual policy-year claim limit HSG Max A can pay?**
 - A) S$1,000,000
@@ -246,7 +246,7 @@ The script for cancer-history prospects:
 - C) 12 months each side
 - D) 13 months each side ✓
 
-**Why:** 13 months pre and 13 months post on HSG Max A with a preferred provider (100 days otherwise). Most competitor IPs cap at 180 days pre and 365 days post [Brochure p.10].
+**Why:** 13 months pre and 13 months post on HSG Max A with a preferred provider (100 days otherwise). AIA describes this as the longest pre- and post-hospitalisation window in the market [Brochure p.2].
 
 7. **The last entry age for HSGM is:**
 - A) 65 next birthday
@@ -270,7 +270,7 @@ The script for cancer-history prospects:
 - C) Show the IPOS quote immediately
 - D) Compare premiums against three competitors
 
-**Why:** Stack the values, then have the prospect guess (most anchor at S$150–S$300/month). The contrast against the actual ~S$70–S$80/month for private is the conversion moment.
+**Why:** Stack the values, then have the prospect guess (most anchor at S$150–S$300/month). Then quote the real premium for the client's age band from the premium table, including any riders that were in the stack, and say that premiums rise with age and are not guaranteed.
 
 10. **Scenario: A 32-year-old prospect with a mother who survived breast cancer asks why she needs Cancer Care Pro. Which line lands the value best?**
 - A) "Cancer is rare, but it's good to have just in case."

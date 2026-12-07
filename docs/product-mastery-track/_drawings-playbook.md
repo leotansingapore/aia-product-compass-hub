@@ -170,8 +170,8 @@ These are the drawings every FC must be able to produce from memory on a blank w
 2. Row 1: **Premium**. Term: $1,600/yr | Life: $2,400/yr (use the prospect's actual figures)
 3. Row 2: **Coverage**. Term: $500K death + $200K CI till 65 | Life: $200K death/TPD/CI lifelong
 4. Row 3: **What happens on CI claim**. Term: cover continues for death/TPD until claim exhausts | Life: death/TPD cover *reduced or eliminated*, cash value forfeited
-5. Row 4: **Cash value at 65**. Term: $0 (but you've saved $800/yr × 35 yrs invested at 8% = ~$130K-150K extra) | Life: ~$100-200K (depending on plan)
-6. Below the table, draw arrows showing the $800/yr savings from Term flowing into an "Invested" box that grows to ~$150K at 65.
+5. Row 4: **Cash value at 65**. Term: $0 (but you've saved $800/yr × 35 yrs invested at an illustrated 8% = about $138K extra) | Life: ~$100-200K (depending on plan)
+6. Below the table, draw arrows showing the $800/yr savings from Term flowing into an "Invested" box that grows to about $138K at 65 (illustrated 8%, not guaranteed).
 
 **The script:**
 > *"Term and Life are doing the same job: providing cover. But the cost structure is different. Term is cheaper monthly, but you don't get cash value at the end. Life is more expensive monthly, but you get some cash value back.*

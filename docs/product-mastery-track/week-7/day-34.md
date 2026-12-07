@@ -63,7 +63,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 **The script (cushion → reframe → trial close):**
 
-> *"Honestly, fair, and I'd be uncomfortable with any plan that asked you to lump-sum into a volatile market too. The shape of PWV is actually a 5-year staggered premium, so you're buying at different price points across the cycle by design. On top of that, the death benefit floor means your family receives at least the total premiums you've paid in, regardless of where the market sits. Does that change how you'd weigh the timing concern?"*
+> *"Honestly, fair, and I'd be uncomfortable with any plan that asked you to lump-sum into a volatile market too. The shape of PWV is actually a 5-year staggered premium, so you're buying at different price points across the cycle by design. On top of that, the death benefit is the higher of your policy value or the premiums you've paid in, less any withdrawals, so a market fall does not cut what your family receives on death, unless a secondary insured takes over the policy instead. Does that change how you'd weigh the timing concern?"*
 
 **The conviction:**
 - 5-year DCA = buy at different price points = average down the entry
@@ -71,7 +71,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 - Market timing is impossible; structural protection is built-in
 
 **Numbers:**
-- 5 years of premium contributions at quarterly bid pricing [PS p.3, Section 4.1]
+- 5 years of premium contributions, each buying units at the bid price on its valuation day (forward pricing) [PS p.4, Section 4.1]
 - Death benefit floor: total regular premium paid + total top-up premium - total withdrawals [PS p.1, Section 3.1]
 
 **Sources:** Video 30, Video 31
@@ -80,19 +80,19 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 ## Objection 4: "I prefer fixed deposits, they're guaranteed"
 
-**The frame:** PWV's capital floor on death is also "guaranteed." The yield differential is the real story.
+**The frame:** PWV is not a deposit and its value is not guaranteed. The only floor is the death benefit. Acknowledge the FD's guarantee, then compare purpose, time horizon and risk.
 
 **The script (cushion → reframe with numbers → trial close):**
 
-> *"That makes total sense. Guaranteed is reassuring, especially at this stage of life. Two things worth flagging though. Your capital is also contractually protected here on death: your family receives at least what you invested. The bigger difference is the yield: 6% conservative on PWV vs 2.5% on FD. On $200K of capital, that's around $7,000 a year, and over 20 years, roughly $300K in compounded growth you'd otherwise leave on the table.*
+> *"That makes total sense. Guaranteed is reassuring, especially at this stage of life. Two things worth flagging though. On death, your family receives at least the premiums you paid in, less any withdrawals, but while you are alive your policy value is not guaranteed. The bigger difference is the trade-off: an FD guarantees your capital and rate, while PWV's returns are not guaranteed and could be lower than an FD, or negative. Let me show you the policy illustration at 4% and 8% so you can see the range.*
 >
-> *FDs also roll at the prevailing rate. When SIBOR drops, your income drops with it. PWV pays quarterly dividends and the underlying fund yield has been more stable than FD rates historically. Worth at least pressure-testing both side-by-side?"*
+> *FDs also roll at the prevailing rate. When rates drop, your FD rate on renewal drops with it. If you choose a dividend-paying fund, it may pay dividends, but the rate and frequency are not guaranteed and can be cut or paid out of capital, which lowers your policy value. Worth at least pressure-testing both side-by-side?"*
 
 **The conviction:**
 - Capital floor on death is contractual (re-emphasise)
 - Yield differential = $7,000/year on $200K capital = ~$300K over 20 years (Video 30)
 - FD reset risk: when SIBOR drops, income drops
-- PWV stability historically better than FD rate fluctuation
+- PWV returns and any dividends can fall and are not guaranteed; never claim they are more stable than FD rates
 
 **Numbers:**
 - FD vs PWV: 2.5% vs 6% conservative on $200K = **$7,000 annual differential**
@@ -108,9 +108,9 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 **The script:**
 
-> *"Totally fair. Life rarely has a perfect moment for something this size. The one thing I'd want you to weigh is the cost of waiting. You're 52 today. If we start now, your $144K OA excess at 55 lines up to fund Year 4 of the premiums. Wait a year, you're 53 starting. Same plan, same outcome, but you've burned a year of compounding.*
+> *"Totally fair. Life rarely has a perfect moment for something this size. The one thing I'd want you to weigh is the cost of waiting. You're 52 today. If we start now, your $144K OA excess at 55 lines up to fund Year 4 of the premiums. Wait a year, you're 53 starting. Same plan, but one less year invested.*
 >
-> *On a 5-year staggered plan, a one-year delay reduces your year-21 policy value by roughly $60K. Mind if I show you the delay-cost analysis side-by-side?"*
+> *Starting later means one less year invested. I can show you the policy illustration at 4% and 8% for both start dates, and neither result is guaranteed. Mind if I show you the delay-cost analysis side-by-side?"*
 
 **The conviction:**
 - Delay cost is real and computable
@@ -130,7 +130,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 When a prospect drifts back to "let me consider", cushion before reframing:
 
-> *"Totally respect that, and the good news is, you don't need new money for this. The plan funds itself from resources you already have. The actual question isn't whether to do this. It's whether to start now while the funding mechanism aligns with your CPF OA timing, or wait and lose a year of compounding. Every concern so far has been solvable. Which one is actually stopping you?"*
+> *"Totally respect that, and the good news is, you don't need new money for this. This can be funded from money you already have, your savings, CPF and existing policies, so it is still your money going in. Whether it fits your goals is your decision, and deciding not to go ahead is fine too. Every concern so far has been solvable. Which one is actually stopping you?"*
 
 This narrows the conversation to the real concern. Ask. Wait.
 
@@ -170,17 +170,17 @@ Real-meeting yield findings (from Video 19):
 
 | Policy | True yield |
 |---|---|
-| **Pro Achiever ILP** ($67K paid over 7 years → $74K) | ~1.4% IRR |
+| **Pro Achiever ILP** ($67K paid over 7 years → $74K) | about 2.5% to 3% IRR (premiums paid over 7 years, not on day one) |
 | **NTUC whole life** (long-held) | 1.07% |
 | **GE Living Assurance** ($48K cash vs $50K death after 29 years) | Protection essentially gone |
 | **Prudential** | Cost of insurance escalation $11/$1K at 55 → $67/$1K at 69 |
 
-These are real client cases. Use the same pattern.
+These are real client cases. Discuss only the client's own policy figures from its documents, and never characterise another insurer or its products.
 
 ### Step 3: Compare PWV alternative
 
 Same capital deployed into PWV at:
-- 6% conservative dividend
+- Projected returns from the AIA policy illustration at 4% and 8% p.a., neither guaranteed
 - Capital floor on death
 - Full liquidity from year 8
 
@@ -195,7 +195,7 @@ Restructure scenario (surrender + redeploy into PWV):
   Surrender charge today (calculate)
   Net proceeds → into PWV
   Plus the $4,800/year freed up → into PWV top-ups
-  Projected at 6% dividend with capital floor
+  Projected from the AIA illustration at 4% and 8% p.a., not guaranteed
 ```
 
 ### Step 4: Document the trade-off
@@ -209,9 +209,9 @@ Always document BOTH outcomes:
 | Scenario | Cost today | 10-year outcome | Notes |
 |---|---|---|---|
 | Hold | S$0 | Project from existing IRR | Forfeit funding flexibility |
-| Surrender + redeploy | Surrender charge | Project at 6% dividend + capital floor | Free up cashflow, reset capital |
+| Surrender + redeploy | Surrender charge | Policy illustration at 4% and 8% p.a. (not guaranteed); floor applies only on death | Free up cashflow, reset capital |
 
-Write it. Sign it. Have the client sign it. **Never recommend surrender without this paper trail.**
+Write it. Include the switching disclosure: surrender losses, protection and guarantees given up, PWV's new surrender charges (60% in years 1 and 2, nil from year 8), and that the new policy may cost more or have fewer benefits. Sign it. Have the client sign it. **Never recommend surrender without this paper trail.**
 
 The script:
 
@@ -221,7 +221,7 @@ The script:
 
 Surrender proceeds + freed-up monthly premiums become the funding source for the new PWV.
 
-> *"By restructuring these three policies, you'll free up about $7,000 per year in premiums. That funds part of the new plan without any new money out of pocket."*
+> *"By restructuring these three policies, you'll free up about $9,000 per year in premiums. That funds part of the new plan without any new money out of pocket."*
 
 The plan funds itself.
 
@@ -233,9 +233,9 @@ The reframe of "I can't afford new premium":
 
 ```
 Before restructure:
-  $4,800/year, Pro Achiever (yielding 1.4%)
+  $4,800/year, Pro Achiever (IRR about 2.5% to 3%)
 + $2,400/year, NTUC whole life (yielding 1.07%)
-+ $1,800/year, GE Living Assurance (death benefit gone)
++ $1,800/year, GE Living Assurance (protection essentially gone)
 = $9,000/year going into low-return legacy plans
 
 After restructure (surrender + redeploy):
@@ -243,7 +243,7 @@ After restructure (surrender + redeploy):
 + $9,000/year freed cashflow → PWV regular premium
 + CPF OA excess at 55 → PWV year-4 funding
 + Maturing endowment → PWV year-5 funding
-= Funded $40K-$50K/year PWV with no new money out of pocket
+= Part-funds a $40K to $50K/year PWV; years 1 to 3 still need about $31K to $41K/year from the client's own savings, shown line by line
 ```
 
 This is the funding mechanism that makes PWV "self-funding."
@@ -256,7 +256,7 @@ The compliance discipline. Don't restructure if:
 2. **Legacy policy has guaranteed bonuses approaching vesting**: wait for vesting first
 3. **Existing rider provides protection that PWV doesn't replace**: keep the rider, layer PWV on
 4. **Client is in a claim period** (CI claim pending, pre-existing condition disclosed): fresh underwriting may decline
-5. **Surrender would lock in a loss in a market downturn**: wait for market recovery
+5. **Surrender would lock in a loss in a market downturn**: compare the loss against the alternatives; a recovery is not guaranteed
 
 Respect any case where the math says hold. The FC who acknowledges this earns more trust than the FC who always recommends surrender.
 
@@ -269,16 +269,16 @@ Respect any case where the math says hold. The FC who acknowledges this earns mo
 | 7 | 10% |
 | 8+ | **0%** |
 
-[PS ver 1.0 (Oct 2026) Section 5.5. Verify the exact year-by-year tapering schedule in iPOS or the policy contract.]
+[PS ver 1.0 (Oct 2026) Section 5.5. Full schedule from the PS: year 1 60%, year 2 60%, year 3 50%, year 4 40%, year 5 30%, year 6 20%, year 7 10%, year 8 onwards 0%, applied to the basic premium policy value.]
 
 The legacy ILP's surrender schedule will differ. Pull it from its policy contract. Compare both schedules side-by-side before recommending surrender.
 
 ## Cross-sell discipline rules
 
-1. **Always pull SingPass IN the meeting** (Phase 3 of Day 2). Don't accept "I'll send later."
+1. **Always pull SingPass IN the meeting** (Phase 3 of Day 2). If the client prefers to send it later, agree a date and follow up.
 2. **Document surrender-vs-hold in writing** before recommending surrender.
 3. **Respect the math**: sometimes hold is the right answer.
-4. **Frame as "redeployment" not "cancellation"**: the client's mental frame matters.
+4. **Call it what it is, a surrender and replacement, and give the client the switching disclosure: the new policy may cost more or have fewer benefits**: the client's mental frame matters.
 5. **Use freed cashflow as the funding mechanism**: Day 1 Part 2 Panel 7 carries through.
 
 ---
@@ -306,7 +306,7 @@ The legacy ILP's surrender schedule will differ. Pull it from its policy contrac
 - C) $10,000/year differential; ~$500K over 20 years
 - D) $15,000/year differential; ~$1M over 20 years
 
-**Why:** Day 4 cites $7,000/year differential on $200K capital (2.5% FD vs 6% PWV conservative), or roughly $300K over 20 years (Video 30).
+**Why:** Day 4 cites $7,000/year differential on $200K capital (2.5% FD vs an assumed 6%, which is not a PWV yield and must not be quoted to clients; PWV returns are not guaranteed), or roughly $300K over 20 years (Video 30).
 
 4. **According to Day 4, what is the cost of a 1-year delay on a 5-year staggered PWV plan, measured at year 21?**
 - A) ~$10K loss
@@ -314,7 +314,7 @@ The legacy ILP's surrender schedule will differ. Pull it from its policy contrac
 - C) ~$60K loss ✓
 - D) ~$120K loss
 
-**Why:** Day 4's Objection 5 ("I'll do it next year") teaches that a 1-year delay reduces the year-21 policy value by roughly $60K (Video 30).
+**Why:** Day 4's Objection 5 ("I'll do it next year") teaches that delay means less time invested, and that any dollar figure must come from the AIA policy illustration at 4% and 8%, not a fixed number (Video 30).
 
 5. **The 5-step APA→PWV restructure sequence runs in what order?**
 - A) Compare → Audit → Quantify → Document → Redeploy
@@ -326,11 +326,11 @@ The legacy ILP's surrender schedule will differ. Pull it from its policy contrac
 
 6. **Which legacy yield finding from real client cases is cited in Day 4?**
 - A) Pro Achiever ILP at 5% IRR; NTUC whole life at 4%
-- B) Pro Achiever ILP at ~1.4% IRR; NTUC whole life at 1.07%; GE Living Assurance protection essentially gone ✓
+- B) Pro Achiever ILP at about 2.5% to 3% IRR; NTUC whole life at 1.07%; GE Living Assurance protection essentially gone ✓
 - C) Pro Achiever ILP at 8%; NTUC whole life at 6%
 - D) Pro Achiever ILP at 0.5%; NTUC whole life at 0.3%
 
-**Why:** Day 4's Step 2 (Quantify) lists these real-meeting yield findings: Pro Achiever ~1.4% IRR ($67K paid → $74K over 7 years), NTUC 1.07%, GE Living Assurance $48K cash vs $50K death after 29 years.
+**Why:** Day 4's Step 2 (Quantify) lists these real-meeting yield findings: Pro Achiever about 2.5% to 3% IRR ($67K paid over 7 years, now $74K), NTUC 1.07%, GE Living Assurance $48K cash vs $50K death after 29 years.
 
 7. **According to Day 4, what is the verbatim discipline script for the surrender-vs-hold trade-off?**
 - A) "Always surrender, it's the only way to grow your wealth"
@@ -354,11 +354,11 @@ The legacy ILP's surrender schedule will differ. Pull it from its policy contrac
 - C) "Volatility doesn't matter because dividends are guaranteed"
 - D) "You should switch to fixed deposits instead"
 
-**Why:** Day 4 reframes volatility as the REASON for DCA, not the reason against: 5 years of premium contributions at quarterly bid pricing plus death benefit floor (PS p.1 Section 3.1, PS p.3 Section 4.1).
+**Why:** Day 4 reframes volatility as the REASON for DCA, not the reason against: 5 years of premium contributions, each buying units at the prevailing bid price, plus death benefit floor (PS p.1 Section 3.1, PS p.4 Section 4.1).
 
-10. **A 54-year-old prospect has three legacy policies pulled from SingPass: $4,800/year Pro Achiever (1.4% IRR), $2,400/year NTUC whole life (1.07%), and $1,800/year GE Living Assurance (death benefit gone). She says "I can't afford new premium for PWV." Per Day 4's cash flow transformation, what is the correct move?**
+10. **A 54-year-old prospect has three legacy policies pulled from SingPass: $4,800/year Pro Achiever (IRR about 2.5% to 3%), $2,400/year NTUC whole life (1.07%), and $1,800/year GE Living Assurance (protection essentially gone). She says "I can't afford new premium for PWV." Per Day 4's cash flow transformation, what is the correct move?**
 - A) Lower the PWV premium to fit her current cashflow
-- B) Restructure the three legacy policies to free up ~$9,000/year of cashflow plus surrender proceeds, redeploy into PWV, funded with no new money out of pocket ✓
+- B) Audit the three policies, document surrender versus hold in writing with the switching disclosure, restructure only where the math clearly favours it, and size PWV to what she can actually fund ✓
 - C) Drop the PWV recommendation and pitch a smaller plan
 - D) Wait until she has a salary increase
 

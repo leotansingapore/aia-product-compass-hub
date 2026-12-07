@@ -35,7 +35,7 @@ The opener:
 
 The pain reinforcement:
 
-> *"If you don't do anything today, you are still going to spend this $412,000 no matter what. Just for hospitalization plan."*
+> *"Whatever you decide, these premiums will keep coming, so it is worth planning now how you will fund them. Just for hospitalization plan."*
 
 > *"And this is based on today's figures. The premium has been adjusted every 2-3 years over the past decade because of healthcare inflation."*
 
@@ -43,14 +43,14 @@ The pain reinforcement:
 
 > *"Instead of paying this $400,000 to the insurer as an expense, what if we set this money aside today to build an asset for yourself? You'd generate enough income to pay for your hospitalization plan premium AND have excess for your lifestyle AND leave the capital to your family when you pass on."*
 
-> *"Even at 6% dividend yield, we cover all the premiums. Even at 5%, we still cover all the premiums. But what our clients are actually getting is around 7%."*
+> *"If the fund keeps paying a dividend yield near 6%, the payouts could go a long way toward these premiums. Dividends are not guaranteed, can be cut, and may be paid out of capital, so let us look at the 4% and 8% illustrations together."*
 
 The math:
 
 ```
 $412,000 of HSGM premium over 30 years (age 55-85)
 vs
-$200K-$400K invested in PWV at 6% dividend
+$400K or more invested in PWV, if dividends hold near 6% (not guaranteed)
 =
 PWV income that COVERS the HSGM premium AND has excess for lifestyle AND preserves capital for family
 ```
@@ -113,7 +113,7 @@ Examples (real client cases from Video 19):
 
 The reframe script:
 
-> *"Your NTUC whole life is yielding 1.07%. Your bank fixed deposit gives you 2.5%. By restructuring this and your other two red policies, you'll save $7,000 per year. That's money that could be working for you instead."*
+> *"This whole life plan's cash value has grown slowly, but it also gives you life cover, so it is not a like-for-like comparison with a fixed deposit. Before we change any of these, I will take you through the switching disclosure: surrender charges, cover you would lose, fresh underwriting, and that a new policy may cost more or have fewer benefits. That's money that could be working for you instead."*
 
 ## The PWV fee architecture (worth memorising)
 
@@ -164,9 +164,9 @@ Sample Benefit Charges (per S$1,000 SAR, annual):
 |---|---|---|
 | 1 | HSGM A lifetime premium | ~$412,000 |
 | 2 | Top-up Premium Charge | 3% per top-up |
-| 3 | Supplementary Charge | 3.60% p.a., first 7 years only |
+| 3 | Supplementary Charge | 3.60% p.a. (5-year term; 2.9% for single premium and 2-year), first 7 years only |
 | 4 | Welcome Bonus (top tier, $42K+) | 12% cumulative (3% / 4% / 5% across Y1 / Y2 / Y3) |
-| 5 | Investment Bonus | 2.5% × 4 years (Y8, Y9, Y10, Y11) = 10% cumulative |
+| 5 | Investment Bonus | 2.5% × 4 years (Y8, Y9, Y10, Y11) = 10% cumulative for the 5-year plan only (2-year: 1% a year, 4% total; single premium: 0.5% a year, 2% total) |
 | 6 | Performance Bonus | 0.40% p.a. from year 8 |
 | 7 | Full Surrender Y1 charge | 60% |
 | 8 | Full Surrender Y8+ charge | 0% |
@@ -193,9 +193,9 @@ By the end of Part 2 you should be able to deliver each answer in under 60 secon
 
 **A (cushion → conservative projection → proof):**
 
-> *"Great question, and I'm glad you asked because the honest answer matters. Dividends are not guaranteed; that's regulated and I'll always say it. We project at 6% conservatively. The AIA Global Adventurous Income Fund has historically achieved around 7% per annum since inception, but past performance is not a guarantee.*
+> *"Great question, and I'm glad you asked because the honest answer matters. Dividends are not guaranteed; that's regulated and I'll always say it. I will show you the policy illustration, which AIA prepares at 4% and 8% investment returns. The AIA Global Adventurous Income Fund has historically paid average dividend yields of about 7% p.a. since inception. That is a payout rate, not the fund's total return, and dividends can be paid out of capital, but past performance is not a guarantee.*
 >
-> *That said, I can show you actual quarterly payouts from real clients so you can see what's been happening, not just projections. One client with $120K invested received about $2,100 last quarter. Real money, not a slide deck."*
+> *That said, I can show you actual quarterly payouts from real clients so you can see what's been happening, not just projections. I can show you the fund's published dividend history on aia.com.sg, so you can see what has been declared in the past. Past payouts do not tell us what future ones will be."*
 
 [Sources: Brochure p.5, PS p.13]
 
@@ -210,7 +210,7 @@ The discipline:
 - Total premiums you've paid in (less any withdrawals)
 - Policy value at the time
 
-> *"So if your account value is $300K when you pass, they get $300K. If the market drops and your account is at $150K, they still get back at least the $200K you put in. That capital floor is a contractual feature of the policy."*
+> *"So if your account value is $300K when you pass, they get $300K. If the market drops and your account is at $150K, they still get back at least the $200K you put in. That capital floor is a contractual feature while the policy is in force. One catch: if you appoint a secondary insured, no death benefit is paid on your death, because the policy passes to them instead."*
 
 [Source: PS p.1, Section 3.1]
 
@@ -225,7 +225,7 @@ This is the single most reassuring fact about PWV. Always emphasise.
 | **Partial withdrawal** | Allowed from Year 1, declining charge factor over time, zero from Year 8+ |
 | **Full surrender** | Charge tapers from 60% Y1 → 30% Y5 → 10% Y7 → 0% Y8+ |
 
-> *"The plan is built to be fully liquid after year 7 on a full surrender. You can also take partial withdrawals from Year 1. The charge factor declines each year. So if you need access in years 1-7, you have it, you just pay a charge. Most of my clients never need to trigger it."*
+> *"The plan is built to be fully liquid after year 7 on a full surrender. You can also take partial withdrawals from Year 1. The charge factor declines each year. So if you need access in years 1-7, you have it, but it is costly: in years 1 and 2 every S$1,000 you withdraw costs another S$1,500 in charges, falling to S$111 by year 7. Most of my clients never need to trigger it."*
 
 [Sources: PS Section 5.5, PS Section 6.4. Verify the exact partial-withdrawal year-by-year factor in iPOS at quote time.]
 
@@ -234,7 +234,7 @@ This is the single most reassuring fact about PWV. Always emphasise.
 **A:** Quarterly. Two options:
 
 ### Option A: Cash payout
-- Paid into wallet via PayNow NRIC every quarter
+- Paid via PayNow NRIC/FIN (cheque for corporate owners or multiple trustees or assignees); payouts under S$50 are reinvested, and AIA sets the payout frequency
 - Use however you want
 
 ### Option B: Reinvestment
@@ -256,7 +256,7 @@ On Regular Premium Policy Value, deducted monthly, **first 7 policy years only**
 On any top-up premiums you make. [PS Section 5.1]
 
 ### 3. Benefit Charge: age/gender-rated
-Per S$1,000 of Sum-at-Risk per year. Sample at age 55 male: $7.12; female: $5.22. [PS Appendix A, verify in iPOS]
+Per S$1,000 of Sum-at-Risk per year. Sample at age 55 male: $7.12; female: $5.22. Also tell the client about the fund management charge taken inside each fund (1.45% to 1.49% p.a. in AIA's brochure examples) and the surrender and partial withdrawal charges in years 1 to 7. [PS Appendix A, verify in iPOS]
 
 ### Against these fees, you receive bonuses:
 
@@ -266,15 +266,15 @@ Per S$1,000 of Sum-at-Risk per year. Sample at age 55 male: $7.12; female: $5.22
 | Investment Bonus | **2.5% × 4 years = 10% cumulative** across Y8-Y11 |
 | Performance Bonus | **0.40% per year** from Y8 onwards |
 
-> *"The bonuses largely offset the fees through the first 7 years, and from year 8 the supplementary charge stops while the Investment and Performance Bonuses kick in."*
+> *"The charges in the first 7 years are well above the welcome bonus, which is why this plan suits money you can leave in for at least 8 years, and from year 8 the supplementary charge stops while the Investment and Performance Bonuses kick in."*
 
 ## Bonus question: "Why not just keep my money in fixed deposit at 2.85%?"
 
 **A:** Three reasons:
 
-1. **Capital floor**: FD has FDIC up to limits but no insurance death benefit; PWV has the higher-of capital guarantee
-2. **Yield**: 6% PWV vs 2.5% FD = $7,000 extra annual income on $200K capital. Over 20 years, ~$300K of lost compounding
-3. **Reset risk**: FDs roll at the prevailing rate; SIBOR drops, your income drops. PWV dividend frequency is quarterly and the underlying fund yield has historically been more stable than FD rates.
+1. **Capital floor**: FD is protected by SDIC up to limits but has no insurance death benefit; PWV pays the higher of premiums paid (less withdrawals) or policy value on death while the policy is in force; the capital itself is not guaranteed and can be lost on surrender
+2. **Yield**: 6% PWV vs 2.85% FD = about $6,300 extra a year on $200K capital, if the dividend holds (not guaranteed). Over 20 years, ~$300K of lost compounding
+3. **Reset risk**: FDs roll at the prevailing rate; SIBOR drops, your income drops. PWV dividend frequency is quarterly and PWV dividends can also change or be cut with market conditions, so this is a trade-off between a guaranteed FD rate and a higher but non-guaranteed payout.
 
 [Source: Video 30]
 
@@ -328,7 +328,7 @@ Those are objections. Day 4 has the conviction stories.
 
 5. **What is the PWV Supplementary Charge and how long does it apply?**
 - A) 1.45% p.a. for the entire policy term
-- B) 3.60% p.a. of Regular Premium Policy Value, monthly, first 7 policy years only ✓
+- B) 3.60% p.a. of basic premium policy value (5-year term; 2.9% for single premium and 2-year), monthly, first 7 policy years only ✓
 - C) 5% p.a. for the first 5 years
 - D) 3% per top-up indefinitely
 
@@ -364,7 +364,7 @@ Those are objections. Day 4 has the conviction stories.
 - C) "You can't downgrade, it's not allowed under MAS rules"
 - D) "Public hospitals are unsafe, you shouldn't downgrade"
 
-**Why:** Day 3 supplies this verbatim pre-emption: doubling the number to ~$600K when the spouse is included usually rebounds the prospect.
+**Why:** Day 3 supplies this verbatim pre-emption: adding the spouse's premiums brings the household figure to ~$600K, which usually rebounds the prospect.
 
 10. **A prospect asks: "Why not just keep my money in fixed deposit at 2.85%?" Day 3 lists three reasons. Which set is correct?**
 - A) Tax efficiency, government backing, FDIC limits

@@ -27,7 +27,7 @@ By the end of Part 1 you should be able to reframe each disclosure as objection-
 
 ### Disclosure 1: Yearly-renewable, NOT guaranteed renewable
 
-> *"This is a short-term accident and health policy. It's renewable yearly but **not guaranteed renewable**. AIA can decline renewal or change premiums with at least 31 days' written notice. The insurer can also give 30 days' notice to terminate."* [PS p.13]
+> *"This is a short-term accident and health policy. It's renewable yearly but **not guaranteed renewable**. AIA is not required to renew it, and can change premiums with at least 31 days' written notice. The insurer can also give 30 days' notice to terminate."* [PS p.13]
 
 The script:
 
@@ -49,14 +49,14 @@ This is critical for older prospects:
 
 | Item | Detail |
 |---|---|
-| Free-look period | 14 days from receipt of policy documents (or 7 days from posting / SMS notification) [PS p.13] |
+| Free-look period | 14 days from receipt of policy documents (for e-policies, 14 days from the SMS or email notification; for posted policies, 14 days starting 7 days after posting) [PS p.13] |
 | Free-look refund | Premium plus GST, less medical fees and expenses |
 | Not Medisave-approved | **Cannot use Medisave to pay** [PS p.13] |
 | Distribution cost | 73% of annual premium in year 1; 40% in renewal years [PS p.2] |
 | Last entry age | 70 last birthday |
 | Renewal-only ages | 71-79 last birthday |
 | Coverage reduction | 50% from renewal following 75th birthday |
-| Optional benefits termination | Check the current AIA product summary |
+| Optional benefits termination | Renewal date on or immediately following the 75th birthday (all optional benefit groups end) |
 | Policy termination | Age 80 |
 | SDIC protection | Up to specified limits [Brochure p.3, PS p.15] |
 | Claim notification window | 60 days from date of loss [PS p.14] |
@@ -64,7 +64,7 @@ This is critical for older prospects:
 
 ## The MAS switching disclosure (verbatim)
 
-> *"You are discouraged from switching from an existing accident and/or health insurance policy to a new one without considering whether the switch is detrimental, as there may be potential disadvantages."* [Brochure p.3, PS p.14]
+> *"You are discouraged from switching from an existing accident and/or health insurance policy to a new one without considering whether the switch is detrimental, as there may be potential disadvantages with switching. A penalty may be imposed for early policy termination and the new policy may cost more or have fewer benefits at the same cost."* [Brochure p.3, PS p.14]
 
 This is verbatim MAS language. Recite it word-for-word when applicable.
 
@@ -83,7 +83,7 @@ This is verbatim MAS language. Recite it word-for-word when applicable.
 | **Illness** | Any kind of disease or illness (EXCEPT food poisoning and insect/animal bites/dengue/Zika under Policy Extensions) |
 | **HIV** | AIDS and HIV |
 | **Pre-existing** | Pre-existing conditions |
-| **Military** | Air, military, naval training/exercises/manoeuvres (NS duties carve-out) |
+| **Military** | Air, military, naval training/exercises/manoeuvres (carve-out only for operationally ready national service duties under the Enlistment Act) |
 | **Air travel** | Air travel except as fare-paying passenger or licensed crew |
 | **Sport** | Sport in a professional capacity |
 | **Racing** | Racing of any kind other than on foot or swimming |
@@ -101,7 +101,7 @@ This is verbatim MAS language. Recite it word-for-word when applicable.
 | Disappearance after sinking/wreck/destruction (12-month presumption) | ✓ |
 | Hijack, murder, assault | ✓ |
 | Food poisoning | ✓ |
-| Private flight (non fare-paying, properly licensed) | ✓ |
+| Private flight (non fare-paying passenger in a properly licensed private aircraft or helicopter, only on a business trip outside Singapore) | ✓ |
 | Insect/animal bites, stings, attacks (including dengue and Zika) | ✓ |
 | Amateur sports as recreation | ✓ |
 | Motorcycling (rider and pillion) | ✓ |
@@ -112,7 +112,7 @@ This is verbatim MAS language. Recite it word-for-word when applicable.
 
 This is the most-misunderstood compliance point:
 
-> *"Solitaire PA is guaranteed-issue: clients with pre-existing conditions (even cancer) can buy the policy."* [Video 8]
+> *"Solitaire PA needs no medical check-up, so clients with pre-existing conditions (even cancer) can apply, but every application is still subject to AIA's underwriting and acceptance."* [Video 8]
 
 BUT:
 
@@ -122,12 +122,12 @@ BUT:
 
 ## Reframe each item as objection-handling
 
-The four items above (yearly-renewable / not-guaranteed renewable, age-75 step-down + age-80 termination, pre-existing exclusion, 14-day free-look) need to be in the prospect's awareness. Surface each as a reframe when it naturally comes up, not as a back-to-back block before signature:
+The five items above (yearly-renewable / not-guaranteed renewable, premium not guaranteed, age-75 step-down + age-80 termination, pre-existing exclusion, 14-day free-look) need to be in the prospect's awareness. Cover each item with every client before they sign, and use the reframe when the client raises it as a concern:
 
-- **"Not guaranteed renewable"** → reframe: this is standard for accident plans across the market, AIA can re-price with 31 days' notice, same as every competitor. The trade-off is guaranteed-issue at the start with no underwriting. Worth far more than a fixed-premium plan that requires medicals.
+- **"Not guaranteed renewable"** → reframe: this is standard for accident plans across the market, AIA can re-price with 31 days' notice, same as every competitor. The trade-off is no medical check-up at the start, though AIA still reviews and accepts each application. Compare it on benefits and premium, not on renewal terms alone.
 - **"Benefits reduce at 75, policy terminates at 80"** → reframe: the high-utility years are precisely the working/family-responsibility years before 75. By 75 most retirees have hospital plans + savings to absorb minor accidents. The age-80 cut-off is when accident plans across the market typically taper anyway.
-- **"Pre-existing conditions excluded"** → reframe: pre-existing exclusion is universal across accident plans. The distinction worth flagging: guaranteed-issue means no underwriting at entry, but pre-existing conditions still won't claim. Most prospects don't have material pre-existing accident-relevant conditions, so in practice this rarely bites.
-- **"14-day free-look"** → use as a closing tool for "let me think about it", not as a defensive disclosure.
+- **"Pre-existing conditions excluded"** → reframe: pre-existing exclusion is universal across accident plans. The distinction worth flagging: no medical check-up is needed to apply, but any claim arising from a pre-existing condition is excluded. Ask about existing conditions and explain clearly which claims would not be paid.
+- **"14-day free-look"** → disclose it plainly as the client's right to review the policy and cancel; if they want time to think, give them that time and follow up.
 
 ---
 
@@ -153,7 +153,7 @@ If they ask for guidance:
 
 If the prospect is wavering on price:
 
-> *"$2 a day is still cheaper than your cai fan. You're already spending so much on so many things. Why not just spend $1 per day for this?"* [Video 4, Video 7]
+> *"$1 a day is still cheaper than your cai fan. You're already spending so much on so many things. Why not just spend $1 per day for this?"* [Video 4, Video 7]
 
 > *"Plan 2 is just $1 per day. You're already spending so much on food, transport, shopping, and holidays. $30 a month is nothing."* [Video 7]
 
@@ -172,13 +172,13 @@ Don't compete on price. Compete on service.
 1. **Create SQS Quotation**
 2. **Category:** HealthShield Gold Max (note: this is the SQS category label at time of recording; Solitaire PA is housed under HSGM in SQS)
 3. **Select** AIA HealthShield Gold Max PA
-4. **Choose** annual or single-pay
+4. **Choose** annual, semi-annual or monthly premium mode
 5. **Choose plan level** (1, 2, 3, or 4)
 6. **Add to Quotation**
 7. **SingPass verification** (mandatory)
 8. **Continue without e-picture**: skip the full illustration step
 9. **No FHR for Plans 1-3** regardless of income. **FHR required for Plan 4** if income insufficient.
-10. **No medical underwriting**, guaranteed issue.
+10. **No medical check-up required**; the application is still subject to AIA's underwriting and acceptance.
 
 ## Occupation classification (Class 1-4)
 
@@ -199,7 +199,7 @@ Class 3-4 loads the premium ~75% above Class 1-2.
 
 | Scenario | Action |
 |---|---|
-| Cancer (pre-existing) | Issue policy (guaranteed-issue), but disclose claim exclusion clearly |
+| Cancer (pre-existing) | Submit the application (no medical check-up; acceptance is still subject to AIA's underwriting), and disclose the claim exclusion clearly |
 | Active medical condition | Issue policy, disclose claim exclusion |
 | Recent A&E history | Issue policy. Claim eligibility depends on whether condition is pre-existing |
 
@@ -214,11 +214,11 @@ Demo at point of sale. The 5-minute claim demo is the AIA differentiator:
 3. AIA pays out via PayNow
 4. Usually within a few working days
 
-> *"These are real claim approvals from actual clients: TCM, chiropractor, $14.50, $156. Just send a receipt to me and AIA pays now to you, usually within a few working days."* [Video 10]
+> *"These are real claim approvals from actual clients: TCM, chiropractor, $14.50, $156. Submit your receipt through the AIA+ app and AIA assesses the claim; once approved, payment can go straight to your PayNow."* [Video 10]
 
 > *"It's easy to claim and easy to process."* [Video 10]
 
-Show real claim screenshots if you have them. Concrete > abstract.
+Use AIA-approved demo material, or a claim screenshot only with the client's written consent and all personal details removed.
 
 ## Post-sale service rhythm
 
@@ -228,7 +228,7 @@ Solitaire PA is a service-relationship product. Set up the rhythm at delivery:
 |---|---|
 | Day 7-14 (free-look window) | Check-in WhatsApp |
 | Any minor accident (claim event) | Process the claim immediately via AIA+, turn it into a relationship deepener |
-| Annual renewal (~13 months) | Vitality status check, plan review, any life-event coverage updates |
+| Annual renewal (12 months) | Vitality status check, plan review, any life-event coverage updates |
 | Major life event (marriage, kid, job change) | Re-engagement |
 | Age 70 | Final entry-age window, ensure plan is locked in |
 | Age 75 | Reduction reminder: flag the 50% basic benefit cut |
@@ -296,7 +296,7 @@ A young single adult with no dependants and minimal savings has a specific cover
 3. **Third**: CI / ECI (income replacement when ill, matters more once income is meaningful)
 4. **Fourth**: Death / TPD (for dependants, irrelevant until there are dependants or significant debt)
 
-The Singlife agent inverted this hierarchy. They sold a $200/mo Death/TPD/CI plan to a young client with no dependants, no debt, no savings, and no basic medical coverage. Structurally wrong.
+The existing plan puts Death/TPD/CI ahead of hospital and accident cover, for a client with no dependants, no debt, no savings and no basic medical coverage. Review whether it still fits his priorities.
 
 ### The structural attack script
 
@@ -306,7 +306,7 @@ The Singlife agent inverted this hierarchy. They sold a $200/mo Death/TPD/CI pla
 >
 > *What you don't have: hospital plan, accident plan. The two things most likely to actually trigger a claim at your age.*
 >
-> *Honest recommendation: cancel the Singlife plan, save $200 a month. Buy a Solitaire PA accident plan and a HealthShield Gold Max hospital plan for about $36 a month combined. You'll have $164 a month saved, the right coverage for your situation, and a structure that scales up as your life situation changes."*
+> *My recommendation: put a hospital plan and an accident plan in place first. Before you change your existing plan, let's review what you would give up, because cancelling can cost you CI cover that may be harder or dearer to get later, and penalties may apply. Buy a Solitaire PA accident plan and a HealthShield Gold Max hospital plan for about $36 a month combined. You'll have $164 a month saved, the right coverage for your situation, and a structure that scales up as your life situation changes."*
 
 ### The "responsible advisor" frame
 
@@ -333,8 +333,8 @@ The trust this builds long-term is significant. The prospect saves money now, ge
 | Accidental Major Dismemberment | $300K | $750K | $1,500K | $2,250K |
 | Accidental TPD | $300K | $750K | $1,500K | $2,250K |
 | Medical reimbursement per accident | $2K | $3K | $4K | $5K |
-| Daily accidental hospital income | $50/day | $150/day | $250/day | $350/day |
-| Monthly basic premium (approx, Class 1-2) | ~$19 | ~$31 | ~$50 | ~$71 |
+| Daily accidental hospital income (optional Accidental Hospitalisation group, extra premium) | $50/day | $150/day | $250/day | $350/day |
+| Monthly basic premium (approx, Class 1-2, ages 16-65) | ~$19 | ~$32 | ~$51 | ~$74 |
 
 [PS p.1, Brochure p.2-3]
 
@@ -383,7 +383,7 @@ For elderly parents, falls are the dominant claim trigger, and most fall injurie
 
 > *"Your parents' hospital plan covers them if they're warded for 6 hours or have surgery. What it doesn't cover: a sprain at A&E, a TCM visit for a back injury, dengue treatment, food poisoning. And those are the most common claims for people in their 60s and 70s. They're not always hospitalised, but they generate real expenses.*
 >
-> *Solitaire PA Plan 2 for both your parents is about $744-1,121 a year combined. That covers $3K per accident in medical reimbursement (Plan 2 basic), $250K of accidental death cover each, and, if you add the Accidental Hospitalisation group, $150/day hospital cash if they are warded. For a few hundred a year, you've closed a coverage gap that has a real claim probability for elderly parents."*
+> *Solitaire PA Plan 2 for both your parents is about $744-1,121 a year combined. That covers $3K per accident in medical reimbursement (Plan 2 basic) and $250K of accidental death cover each, and, if you add the Accidental Hospitalisation group, $150/day hospital cash if they are warded. They must be 70 or younger to join; from 75 the basic amounts halve and the hospital cash group ends. For a few hundred a year, you've closed a coverage gap that has a real claim probability for elderly parents."*
 
 ---
 
@@ -398,7 +398,7 @@ For elderly parents, falls are the dominant claim trigger, and most fall injurie
 
 2. **Day 5 distinguishes "guaranteed-issue" from "covered for claims." What is the practical implication for pre-existing conditions?**
 - A) The policy will not be issued if any pre-existing condition exists
-- B) The policy is issued (guaranteed-issue) but claims arising from pre-existing conditions are explicitly excluded ✓
+- B) No medical check-up is needed to apply, but acceptance is still subject to AIA's underwriting, and claims arising from pre-existing conditions are excluded ✓
 - C) Pre-existing conditions are covered after a 90-day waiting period
 - D) Pre-existing conditions are covered only on Plan 4
 
@@ -406,7 +406,7 @@ For elderly parents, falls are the dominant claim trigger, and most fall injurie
 
 3. **Per Product Summary p.13 cited in Day 5, what is the free-look period for Solitaire PA?**
 - A) 7 days from policy issue
-- B) 14 days from receipt of policy documents (or 7 days from posting/SMS notification) ✓
+- B) 14 days from receipt of policy documents (14 days from the SMS or email notice for e-policies; 14 days starting 7 days after posting for posted policies) ✓
 - C) 21 days from premium payment
 - D) 30 days from cover effective date
 
@@ -426,7 +426,7 @@ For elderly parents, falls are the dominant claim trigger, and most fall injurie
 - C) 100% in Year 1 and 0% afterwards
 - D) 30% across all years
 
-**Why:** Per Product Summary p.2, the total distribution cost is 73% of annual premium in the first year and 40% in renewal years; Day 5 lists this as a compliance disclosure to mention only if asked.
+**Why:** Per Product Summary p.2, the total distribution cost is 73% of annual premium in the first year and 40% in renewal years; Day 5 lists this as a compliance disclosure from the Product Summary.
 
 6. **The Day 5 SQS quotation flow indicates that no FHR is required for which plans?**
 - A) All four plans require FHR

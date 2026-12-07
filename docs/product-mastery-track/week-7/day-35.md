@@ -15,7 +15,7 @@ tags: [product-mastery-track, week-7, platinum-wealth-venture]
 
 # Part 1: Compliance + Risk Disclosures (10 Critical Points)
 
-> **The one idea for Part 1:** PWV is an ILP. Capital NOT guaranteed during the term. Dividends NOT guaranteed. Past performance NOT indicative. The FC who delivers these crisply earns trust because the client has been waiting to find out the catch, and naming risks first, then reframing, turns compliance into reassurance.
+> **The one idea for Part 1:** PWV is an ILP. Capital NOT guaranteed, during the term or at maturity. Dividends NOT guaranteed. Past performance NOT indicative. The FC who delivers these crisply earns trust because the client has been waiting to find out the catch, and naming risks first, then reframing, turns compliance into reassurance.
 
 By the end of Part 1 you should be able to deliver the critical risk disclosures as objection reframes, and use the 14-day free-look as a closing tool for "I want to think about it" rather than as a defensive disclosure.
 
@@ -39,9 +39,9 @@ By the end of Part 1 you should be able to deliver the critical risk disclosures
 
 ### Pillar 3: When you say 6%, you mean a working assumption
 
-> *"When I project at 6%, that is a conservative working assumption, not a promise. Our fund has historically delivered around 7% on average, but historical performance is not a guarantee of future performance."*
+> *"When I project at 6%, that is a conservative working assumption, not a promise. The AIA Global Adventurous Income Fund has paid average dividend yields of about 7% p.a. since inception, but a dividend yield is not the fund's total return, and past dividends do not guarantee future ones."*
 
-The discipline: ALWAYS use 6% in client conversation. Never 7%, never 8%. The brochure case studies show 8%. Disregard those when projecting in front of a real client.
+The discipline: project only with the rates in AIA's policy illustration, 4% and 8% p.a. before fund charges, and always show both. The brochure case studies also show results at 4% and 0%. Neither rate is a promise.
 
 ## The 10 critical compliance points (must cover before sign-up)
 
@@ -63,11 +63,11 @@ The discipline: ALWAYS use 6% in client conversation. Never 7%, never 8%. The br
 | Item | Value |
 |---|---|
 | Free-look period | **14 days** from receipt of policy documents [PS p.8] |
-| Premium Holiday Charge | 60% (early years) tapering, none once the 5 years of regular premiums are paid [PS p.5, Section 5.4] |
+| Premium Holiday Charge | 5-year plan: 60%, then 30%, 20%, 20%, none once the 5th annual premium is paid. 2-year plan: 60%, none once the 2nd annual premium is paid [PS p.5, Section 5.4] |
 | Suicide clause | Liability limited to 100% of policy value if within 1 year of issue/reinstatement [PS p.9, Section 7.6] |
-| Material misrepresentation clause | 2-year window from issue/reinstatement [PS p.9, Section 7.6] |
+| Material misrepresentation clause | Liability limited to 100% of policy value for material misrepresentation or concealment, no time window stated in the PS [PS p.9, Section 7.6] |
 | Reinstatement window | Within 5 years from policy lapse [PS p.9, Section 7.4] |
-| Minimum premium | S$18,000 annual / S$9,000 semi / S$4,500 quarterly / S$1,500 monthly [PS p.6, Section 6.1] |
+| Minimum premium | 5-year plan: S$18,000 annual / S$9,000 semi / S$4,500 quarterly / S$1,500 monthly. 2-year plan: S$48,000 / S$24,000 / S$12,000 / S$4,000. Single premium (SRS only): S$15,000 [PS p.6, Section 6.1] |
 
 ## The reframe discipline (compliance into reassurance)
 
@@ -80,7 +80,7 @@ Examples:
 
 | Risk stated | Reassurance reframe |
 |---|---|
-| "Capital not guaranteed" | "Which is why we project at 6% conservative (actual fund history is ~7%) and the death benefit floor is contractual" |
+| "Capital not guaranteed" | "Which is why we look at both the 4% and 8% illustrations, and on death the policy pays at least your premiums less withdrawals, unless a secondary insured takes over" |
 | "Dividends not guaranteed" | "Which is why we deploy across 5 years for dollar cost averaging, and you can switch between cash payout and reinvestment any time" |
 | "Fees can be revised" | "Which is why we underpromise on returns. Even at 5% the math works for your retirement income gap" |
 
@@ -94,13 +94,13 @@ The most common pre-retiree pushbacks on PWV, and the reframes:
 Reframe it: this slice is the dividend-income slice. It's designed to deliver retirement income, not act as the emergency-cash bucket. Most pre-retirees already hold cash, CPF Life, and other liquid buckets; PWV sits as the income-engine layer alongside those. We're not asking you to put the emergency fund here; we're matching this slice to the retirement-income job.
 
 ### "I want fully guaranteed returns, CPF Life or a fixed deposit instead"
-Reframe it: CPF Life and FDs cap the upside at the published rate. PWV's projection is conservative at 6% (actual par-fund history is around 7%), and importantly, you keep optionality on the dividend payout vs reinvestment, you can step the income up over time, and the death benefit floor is contractual. The honest comparison is: do you want a capped-but-guaranteed number, or a slightly-flexible number with upside that's underwritten by a 100-year-old institution?
+Reframe it: CPF Life and FDs cap the upside at the published rate. PWV's policy illustration shows returns at both 4% and 8% p.a., and neither is guaranteed, and importantly, you keep optionality on the dividend payout vs reinvestment, you can step the income up over time, and the death benefit floor is contractual. The honest comparison is: do you want a capped-but-guaranteed number, or a non-guaranteed number with upside and downside, where you carry the investment risk?
 
 ### "Dividends aren't guaranteed. What if AIA cuts them?"
-Reframe it: dividends aren't contractually guaranteed, but the participating fund is regulated under the SIA and the fund's performance has tracked close to the illustrated rates historically. Plus, even in a soft year you can switch from cash payout to reinvestment, which lets the policy value catch up. The non-guaranteed shape is what gives the upside potential vs an annuity.
+Reframe it: dividends aren't contractually guaranteed, but dividends come from the ILP sub-funds you choose, can be reduced or paid out of capital, and past dividends do not predict future ones. Plus, even in a soft year you can switch from cash payout to reinvestment, which lets the policy value catch up. The non-guaranteed shape is what gives the upside potential vs an annuity.
 
 ### "What if fees go up?"
-Reframe it: fees can be revised with 1 month's notice. That's standard ILP industry language. AIA has not historically moved charges arbitrarily on existing policies, and at the projected 6% (already conservative vs actual 7%), the math holds even with modest fee movement.
+Reframe it: fees can be revised with 1 month's notice. That's standard ILP industry language. AIA can change charges with at least 1 month's written notice, so we check the plan still meets your goal at the 4% illustration.
 
 ---
 
@@ -120,7 +120,7 @@ Examples:
 
 > *"Would you prefer to start with $30K or $42K annually?"*
 
-> *"Would you like dividends paid quarterly to your wallet, or reinvested for the first 3 years?"*
+> *"Would you like any dividends paid out to you, or reinvested for now?"*
 
 > *"Should we set this up under your name, or your spouse's?"*
 
@@ -130,11 +130,11 @@ Three options paralyses. Two creates a choice between two yeses.
 
 For pre-retirees, naming the exits reduces the emotional barrier:
 
-> *"You have 14 days to review and cancel with full refund, no questions asked."*
+> *"Once you receive your policy documents, you have 14 days to review and cancel. The refund is your premiums adjusted for any change in fund value and any medical fees, and never more than you paid."*
 
 > *"We can submit the application without any payment first, just to see if you qualify under the underwriting. If anything comes up that you're not comfortable with, you walk away with no commitment."*
 
-> *"Begin with $10-12K, monitor for a year, then scale up. That way you see the dividend behaviour with your own eyes before committing to the full size."*
+> *"The 5-year plan starts at S$18,000 a year. The premium cannot be raised later, but you can add top-ups from S$1,000, less a 3% premium charge. That way you see the dividend behaviour with your own eyes before committing to the full size."*
 
 Three exits stacked = no excuse to delay.
 
@@ -148,7 +148,7 @@ By the time the closing question is asked, the prospect has said yes ~15 times t
 | "Yes, that's my retirement target" | Phase 3 |
 | "Yes, age 81 limit is concerning" | Phase 4 CPF Education |
 | "Yes, I have a $2,600 monthly gap" | Phase 5 Gap Analysis |
-| "Yes, $400K capital at 6% beats $800K at 3%" | Phase 5 |
+| "Yes, I see $400K at a non-guaranteed 6% gives the same $24K a year as $800K at 3%" | Phase 5 |
 | "Yes, the funding mechanism makes sense" | Phase 5 |
 | "Yes, I'd prefer dividends reinvested first" | Phase 6 |
 | "Yes, $36K annually fits my cashflow" | Phase 6 |
@@ -173,7 +173,7 @@ The closing "yes" feels like the natural extension of all the previous yeses.
 
 > *"Beneficiary nomination: paper form plus electronic with two witnesses. I have witnesses available right now."*
 
-Have two staff members on standby for witness signatures. This is non-negotiable.
+Before any nomination, ask whether the client wants a secondary insured instead, because a policy with a nomination cannot have one. If the client chooses to nominate, have two witnesses available.
 
 ### Dividend preference setup
 
@@ -209,7 +209,7 @@ Run every item. Skip none.
 | Promotional trigger | When to deploy |
 |---|---|
 | 10% bonus on contributions over $60K month-end | If running through end of month |
-| Submit before Dec 9 to catch next dividend distribution | If quarterly cutoff approaching |
+| Never use a dividend date as urgency: the unit price drops by the dividend paid | If quarterly cutoff approaching |
 | Tranche limits when promoted | If AIA is running campaign caps |
 
 [Video 22]
@@ -284,7 +284,7 @@ Anonymised case studies from real PWV closes: pre-retiree restructures, ILP cros
 
 > *"Citibank quoted you 4.39% on a $300K PIW. That number is right on the brochure. What they didn't show you: it's USD-denominated, and over a 15-year horizon, USD typically depreciates 1.5-2% per year against SGD. So your real net return is closer to 3%, and you carry the currency risk for the entire holding period.*
 >
-> *On the SGD side, we have three options that all sit at 3.5-3.9% net, with no FX exposure. Same return, less risk. And if you want monthly income flowing rather than just accumulation, the Retirement Saver gives you ~3.9% as a monthly dividend stream from year 1, or PGLP gives you ~3.5% income from year 4 onwards while the capital stays locked for life. That's a passive income engine for you and a managed-policy inheritance for your spouse / kids."*
+> *On the SGD side, we have three options with no currency risk. Their projected rates are around 3.5-3.9% but are not guaranteed, so let's compare their policy illustrations side by side. And if you want monthly income flowing rather than just accumulation, the Retirement Saver gives you ~3.9% as a monthly dividend stream from year 1, or PGLP gives you ~3.5% income from year 4 onwards while the capital stays locked for life. That's a passive income engine for you and a managed-policy inheritance for your spouse / kids."*
 
 **The verified comparison (per AIA's product summaries, verify in iPOS at quote time):**
 
@@ -308,9 +308,9 @@ Anonymised case studies from real PWV closes: pre-retiree restructures, ILP cros
 > **TLDR**
 > - 58-yo prospect with **$185K in CPF OA** doing nothing (0% interest after 65, illiquid in RA after top-up)
 > - Plus a **$52K matured Prudential payout** sitting uninvested
-> - Plus a legacy AIA Pro Achiever with 1.4% IRR (poorly performing, can paid-up + redirect)
+> - Plus a legacy AIA Pro Achiever with an IRR of about 2.5% to 3%. Review it before any change: stopping premiums or switching may cost more or lose benefits, and this must be disclosed in writing.
 > - Hospital plan: existing AIA private with rider, needs ongoing funding through retirement
-> - **Attack: if he does nothing, OA depletes by ~80 funding hospital premiums + lifestyle. If he redirects $237K (OA + Pru) into PWV dividend mode, hospital plan is funded perpetually and capital stays intact for bequest.**
+> - **Attack: if he does nothing, OA depletes by ~80 funding hospital premiums + lifestyle. If he puts the Pru payout and other cash into a 2-year or 5-year PWV plan, the dividends may help fund the hospital plan, but neither dividends nor capital are guaranteed.**
 
 **The structural problem (the retirement healthcare funding angle):**
 
@@ -335,11 +335,11 @@ This is Leo's canonical "retirement healthcare funding angle". See the [Drawings
 
 ### The structural attack script
 
-> *"Your $185K in OA is doing nothing for you after age 65: interest stops, and if you top up to RA it gets locked. Your $52K Pru payout is sitting in the bank earning 0.5%. Combined that's $237K of capital that's structurally idle.*
+> *"Your $185K in OA earns about 2.5% a year in CPF, and if you top up to RA it gets locked. Your $52K Pru payout is sitting in the bank earning 0.5%. Combined that's $237K earning between 0.5% and 2.5%.*
 >
 > *Over the next 25 years, your hospital plan premiums will compound. By your 70s you're paying $8K-12K a year just for the cover. If you fund that from drawdown, that's $200-300K of principal gone over your retirement. Your bequest at 85: zero.*
 >
-> *Alternative: same $237K, redirected into a PWV dividend-mode policy. At a 6% yield, that's $14,220/year of dividends, perpetually. That covers your hospital plan, leaves something for lifestyle, and the principal stays intact. When you pass, your spouse inherits a working dividend engine, not just the leftover cash. Three generations of income from one redirect today."*
+> *Alternative: same $237K, redirected into a PWV dividend-mode policy. If the fund paid around 6%, that would be about $14,220 a year in dividends, which could help pay the hospital plan. Dividends can be cut or paid out of capital, and the capital itself is not guaranteed. When you pass, your spouse inherits a working dividend engine, not just the leftover cash. Three generations of income from one redirect today."*
 
 ---
 
@@ -379,9 +379,9 @@ This is Leo's canonical "retirement healthcare funding angle". See the [Drawings
 >
 > *That's the banker pattern. They close, get the commission, and rotate to a different role within 18-24 months. The next banker who 'services' your case is someone you've never met. By year 5, your plans are effectively orphaned: they keep deducting premiums, but no one's monitoring them.*
 >
-> *And Manulife specifically, they're single-fund products. Your agent is supposed to actively rebalance the allocation. If no one's doing that, your funds drift. I've seen prospects with 50% China + 50% Tech because the original agent set that allocation 5 years ago and no one's touched it since.*
+> *If no one is reviewing these plans, your fund allocation may have drifted. Let's check how each plan is invested today. If no one's doing that, your funds drift. I've seen prospects with 50% China + 50% Tech because the original agent set that allocation 5 years ago and no one's touched it since.*
 >
-> *We can audit each of the 4 plans, identify the underperformers, and consolidate into a structurally cleaner setup."*
+> *We can review each of the 4 plans with you. Before any change, we will compare what you would lose by surrendering against what a new plan offers, and set that out in writing."*
 
 ---
 
@@ -394,7 +394,7 @@ This is Leo's canonical "retirement healthcare funding angle". See the [Drawings
 > - Multiple CI plans with little/no cash value + several endowments (legacy from younger years)
 > - Considering ERS top-up but exploring alternatives
 > - Desired retirement income: **$7,200/mo at 65** (factoring 2.5% annual inflation on her current $5K/mo lifestyle)
-> - **Attack: ERS locks $200K+ for marginal income gain. PWV / dividend pot gives more income, full liquidity, secondary insured for legacy.**
+> - **Attack: ERS locks $200K+ for marginal income gain. PWV / dividend pot pays less monthly income than ERS and is not guaranteed, but the capital is not locked in CPF and surrender charges end after year 7.**
 
 ### The retirement gap calculation
 
@@ -412,9 +412,9 @@ Using the Drawings Playbook → Drawing 4 (Retirement-gap calculation):
 
 | Option | $200K committed | Monthly income at 65 | Liquidity | Inheritance |
 |---|---|---|---|---|
-| **CPF ERS top-up** | $200K (RA top-up) | ~$1,500/mo additional CPF Life | Zero (locked in RA) | Zero bequest after age 80-ish (CPF Life Standard payout pattern) |
-| **AIA PWV (SGD)** | $200K single-premium (from SRS) / phased | ~$1,000-1,100/mo dividends at 6% yield | Full (surrender any time after Y7) | Full bequest + dividend continuation via secondary insured |
-| **DIY (S&P 500 + dividend ETFs)** | $200K | Variable, USD-denominated, ~$700-900/mo at 5% yield after taxes | Full | 40% US estate tax + 30% dividend withholding tax, heirs inherit 60-70% |
+| **CPF ERS top-up** | $200K (RA top-up) | ~$1,500/mo additional CPF Life | Zero (locked in RA) | Bequest shrinks with every payout and can reach zero (CPF Life Standard payout pattern) |
+| **AIA PWV (SGD)** | $200K single-premium (from SRS) / phased | ~$1,000-1,100/mo dividends at 6% yield | Full (surrender any time after Y7) | Death benefit paid under SRS rules; a secondary insured is not allowed on an SRS policy |
+| **DIY (S&P 500 + dividend ETFs)** | $200K | Variable, USD-denominated, ~$580/mo at 5% yield after 30% withholding tax | Full | 40% US estate tax + 30% dividend withholding tax, heirs inherit 60-70% |
 
 ERS top-up gives slightly higher absolute income but at the cost of total liquidity and zero bequest. PWV delivers comparable income with full flexibility and a 3-generation legacy structure.
 
@@ -422,7 +422,7 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 
 > *"If you top up to ERS, you're committing $200K to CPF for a marginal $1,500/mo income lift. That money is locked, illiquid, and once CPF Life Standard pays out for 30 years, the bequest stops. You've effectively given $200K to CPF.*
 >
-> *The PWV alternative: same $200K, generates $1,000-1,100/mo of dividends, slightly less monthly than ERS, but the capital stays intact, and your spouse inherits a working dividend engine. Net total benefit over 30 years: meaningfully larger when you include the bequest. Net total flexibility: vastly larger because you can surrender / withdraw / restructure at any point from Y11.*
+> *The PWV alternative: same $200K could pay around $1,000/mo of dividends if the fund yields 6%, which is less than ERS and not guaranteed. The capital is not guaranteed either, but it stays accessible and forms part of your estate. Net total benefit over 30 years: meaningfully larger when you include the bequest. Net total flexibility: vastly larger because you can surrender or withdraw at any time, with no surrender or withdrawal charges from policy year 8.*
 >
 > *ERS makes sense for prospects who need maximum income certainty and have no legacy goals. PWV makes sense for prospects who want comparable income, full flexibility, and a structured inheritance."*
 
@@ -471,7 +471,7 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 
 6. **According to Day 5, what is the suicide clause window and the misrepresentation clause window?**
 - A) Suicide 6 months / misrepresentation 1 year
-- B) Suicide 1 year / misrepresentation 2 years from issue or reinstatement ✓
+- B) Suicide 1 year from issue or reinstatement (whichever is later) / misrepresentation: liability limited to policy value, no window stated ✓
 - C) Suicide 2 years / misrepresentation 5 years
 - D) Suicide 5 years / misrepresentation 10 years
 
@@ -487,7 +487,7 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 
 8. **What is Day 5's discipline regarding projecting returns to clients?**
 - A) Project at the brochure case study rate of 8%
-- B) Always use 6% in client conversation; never 7% or 8%, even though brochure cases show 8% ✓
+- B) Use the policy illustration's 4% and 8% rates and show both; never quote a single rate as the expected return ✓
 - C) Project at the historical fund yield of 7%
 - D) Project at whatever rate the client requests
 
@@ -503,7 +503,7 @@ ERS top-up gives slightly higher absolute income but at the cost of total liquid
 
 10. **You are 75 minutes into the closing meeting with Mr Lim. He has signed the application, made payment, set dividend preference, and SingPass-authenticated. He says "Let's do beneficiary nominations another day. I need to think about who to name." Per Day 5's "case is closed" definition and the 12-item checklist, what is the correct move?**
 - A) Agree, schedule a follow-up. The case is essentially closed
-- B) Get the beneficiary nominations done now with the two witnesses on standby; every follow-up needed for "later paperwork" is a future cancellation in disguise ✓
+- B) Explain that a nomination would rule out a secondary insured, then book a short follow-up so he can decide without pressure; every follow-up needed for "later paperwork" is a future cancellation in disguise ✓
 - C) Skip nominations entirely. They aren't required for ILP
 - D) Cancel the case if nominations can't be done today
 
