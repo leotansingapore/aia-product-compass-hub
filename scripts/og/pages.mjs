@@ -281,27 +281,27 @@ export default {
     "card": "cheat-sheets-next-60-days-week-10"
   },
   "/cheat-sheets/product-mastery/week-01": {
-    "title": "Product Mastery - Week 1: Pro Achiever 3.0: cheat sheet",
+    "title": "Product Mastery - Week 1: Pro Achiever 3.0 (APA): cheat sheet",
     "description": "APA is a guaranteed-issue SGD ILP (no medicals) that gives the prospect institutional fund management plus a stacking bonus structure no DIY platform can replicate - structurally...",
     "card": "cheat-sheets-product-mastery-week-01"
   },
   "/cheat-sheets/product-mastery/week-02": {
-    "title": "Product Mastery - Week 2: Pro Lifetime Protector: cheat sheet",
+    "title": "Product Mastery - Week 2: Pro Lifetime Protector (PLP): cheat sheet",
     "description": "PLP is the only AIA plan that lets a prospect pay for 10 years and then walk away - the policy keeps compounding, the cover keeps running to age 100, and on Max the insurance...",
     "card": "cheat-sheets-product-mastery-week-02"
   },
   "/cheat-sheets/product-mastery/week-03": {
-    "title": "Product Mastery - Week 3: Guaranteed Protect Plus: cheat sheet",
+    "title": "Product Mastery - Week 3: Guaranteed Protect Plus (GPP): cheat sheet",
     "description": "GPP is the answer for the prospect who wants serious CI / death cover but refuses to pay for term that \"expires worthless\" - heavy temporary cover via the booster during the...",
     "card": "cheat-sheets-product-mastery-week-03"
   },
   "/cheat-sheets/product-mastery/week-04": {
-    "title": "Product Mastery - Week 4: Ultimate Critical Cover: cheat sheet",
+    "title": "Product Mastery - Week 4: Ultimate Critical Cover (UCC): cheat sheet",
     "description": "UCC is a pure-CI plan that decouples critical-illness cover from death and savings - claim once, the cover resets to 100% twelve months later, claim again, reset again.",
     "card": "cheat-sheets-product-mastery-week-04"
   },
   "/cheat-sheets/product-mastery/week-05": {
-    "title": "Product Mastery - Week 5: HealthShield Gold Max: cheat sheet",
+    "title": "Product Mastery - Week 5: HealthShield Gold Max (HSGM): cheat sheet",
     "description": "HSGM is the protection floor every other plan rests on - it pays the hospital so the client doesn't have to, and if it isn't in place, every CI lump sum and every accumulated...",
     "card": "cheat-sheets-product-mastery-week-05"
   },
@@ -311,7 +311,7 @@ export default {
     "card": "cheat-sheets-product-mastery-week-06"
   },
   "/cheat-sheets/product-mastery/week-07": {
-    "title": "Product Mastery - Week 7: Platinum Wealth Venture: cheat sheet",
+    "title": "Product Mastery - Week 7: Platinum Wealth Venture (PWV) 3.0: cheat sheet",
     "description": "PWV is a 5-year-pay ILP for pre-retirees that converts accumulated wealth (CPF OA excess, maturing endowments, lazy cash) into a quarterly dividend stream while preserving capital...",
     "card": "cheat-sheets-product-mastery-week-07"
   },
@@ -971,7 +971,7 @@ export default {
     "card": "learning-track-first-60-days-recap-9"
   },
   "/learning-track/first-60-days/reference/INDEX-VIDEO-COURSES": {
-    "title": "Video Courses Master Index, First 60 Days (Light Reference)",
+    "title": "Video Courses Master Index: First 60 Days (Light Reference)",
     "description": "A reference for First 60 Days.",
     "card": "learning-track-first-60-days-reference-index-video-courses"
   },
@@ -986,8 +986,8 @@ export default {
     "card": "learning-track-first-60-days-reference-sales-books-canon"
   },
   "/learning-track/first-60-days/reference/sp500-vs-ilp-conviction": {
-    "title": "Why you should not just invest in S&P 500, the ILP conviction reference",
-    "description": "FC conviction reference for the 'DIY S&P 500 vs AIA ILP' conversation, the eight concrete arguments plus the data behind them",
+    "title": "Why you should not just invest in S&P 500: the ILP conviction reference",
+    "description": "FC conviction reference for the 'DIY S&P 500 vs AIA ILP' conversation: the eight concrete arguments plus the data behind them",
     "card": "learning-track-first-60-days-reference-sp500-vs-ilp-conviction"
   },
   "/learning-track/next-60-days": {
@@ -1295,11 +1295,6 @@ export default {
     "description": "Branding is how people think of you before they meet you. Positioning is how they think of you after.",
     "card": "learning-track-next-60-days-day-9"
   },
-  "/learning-track/post-rnf": {
-    "title": "Next 60 Days",
-    "description": "60 daily lessons for your first months as a licensed adviser.",
-    "card": "learning-track-post-rnf-next-60-days"
-  },
   "/learning-track/post-rnf/:itemId": {
     "title": "Next 60 Days",
     "description": "60 daily lessons for your first months as a licensed adviser.",
@@ -1541,7 +1536,7 @@ export default {
     "card": "learning-track-pre-rnf-worksheets"
   },
   "/learning-track/pre-rnf/worksheets/business-plan": {
-    "title": "Business Plan, Your First Five Years",
+    "title": "Business Plan: Your First Five Years",
     "description": "Your plan: goals, strengths, lead generation, weekly timetable, calling system, first three prospects, KPIs, income goal, and the accountability stakes you",
     "card": "learning-track-pre-rnf-worksheets-business-plan"
   },
@@ -1556,177 +1551,177 @@ export default {
     "card": "learning-track-product-mastery"
   },
   "/learning-track/product-mastery/day/1": {
-    "title": "Day 1: Pro Achiever 3.0, APA Foundations, Client Pain Points + Product Knowledge",
+    "title": "Day 1: Pro Achiever 3.0: APA Foundations: Client Pain Points + Product Knowledge",
     "description": "Day 1 of 35 in Product Mastery. About 45 minutes.",
     "card": "learning-track-product-mastery-day-1"
   },
   "/learning-track/product-mastery/day/10": {
-    "title": "Day 10: Pro Lifetime Protector, Compliance + Close, ILP Disclosures, Budget-Choice Close, Retention",
+    "title": "Day 10: Pro Lifetime Protector: Compliance + Close: ILP Disclosures, Budget-Choice Close, Retention",
     "description": "Day 10 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-10"
   },
   "/learning-track/product-mastery/day/11": {
-    "title": "Day 11: Guaranteed Protect Plus, GPP Foundations, What It Is + The Rocket-Ship Diagram",
+    "title": "Day 11: Guaranteed Protect Plus: GPP Foundations: What It Is + The Rocket-Ship Diagram",
     "description": "Day 11 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-11"
   },
   "/learning-track/product-mastery/day/12": {
-    "title": "Day 12: Guaranteed Protect Plus, Run the Meeting, Fact-Find + 6-Phase Pitch Flow",
+    "title": "Day 12: Guaranteed Protect Plus: Run the Meeting: Fact-Find + 6-Phase Pitch Flow",
     "description": "Day 12 of 35 in Product Mastery. About 60 minutes.",
     "card": "learning-track-product-mastery-day-12"
   },
   "/learning-track/product-mastery/day/13": {
-    "title": "Day 13: Guaranteed Protect Plus, The Math + The Q&A, Numbers, Charges, Top 5 Client Questions",
+    "title": "Day 13: Guaranteed Protect Plus: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions",
     "description": "Day 13 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-13"
   },
   "/learning-track/product-mastery/day/14": {
-    "title": "Day 14: Guaranteed Protect Plus, Defence + Expansion, Top 5 Objections + Cross-sell",
+    "title": "Day 14: Guaranteed Protect Plus: Defence + Expansion: Top 5 Objections + Cross-sell",
     "description": "Day 14 of 35 in Product Mastery. About 65 minutes.",
     "card": "learning-track-product-mastery-day-14"
   },
   "/learning-track/product-mastery/day/15": {
-    "title": "Day 15: Guaranteed Protect Plus, Compliance + Close, Disclosures, Four-Hoops Close, Paperwork, Delivery",
+    "title": "Day 15: Guaranteed Protect Plus: Compliance + Close: Disclosures, Four-Hoops Close, Paperwork, Delivery",
     "description": "Day 15 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-15"
   },
   "/learning-track/product-mastery/day/16": {
-    "title": "Day 16: Ultimate Critical Cover, UCC Foundations, Pure-CI Distinction + Multi-Claim Staircase",
+    "title": "Day 16: Ultimate Critical Cover: UCC Foundations: Pure-CI Distinction + Multi-Claim Staircase",
     "description": "Day 16 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-16"
   },
   "/learning-track/product-mastery/day/17": {
-    "title": "Day 17: Ultimate Critical Cover, Run the Meeting, 5 Power Questions + 5-Phase Pitch Flow",
+    "title": "Day 17: Ultimate Critical Cover: Run the Meeting: 5 Power Questions + 5-Phase Pitch Flow",
     "description": "Day 17 of 35 in Product Mastery. About 60 minutes.",
     "card": "learning-track-product-mastery-day-17"
   },
   "/learning-track/product-mastery/day/18": {
-    "title": "Day 18: Ultimate Critical Cover, The Math + The Q&A, Caps, Enhancer Mechanics, Top 5 Questions",
+    "title": "Day 18: Ultimate Critical Cover: The Math + The Q&A: Caps, Enhancer Mechanics, Top 5 Questions",
     "description": "Day 18 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-18"
   },
   "/learning-track/product-mastery/day/19": {
-    "title": "Day 19: Ultimate Critical Cover, Defence + Expansion, 5 Objections + GPP+UCC Canonical Pair",
+    "title": "Day 19: Ultimate Critical Cover: Defence + Expansion: 5 Objections + GPP+UCC Canonical Pair",
     "description": "Day 19 of 35 in Product Mastery. About 65 minutes.",
     "card": "learning-track-product-mastery-day-19"
   },
   "/learning-track/product-mastery/day/2": {
-    "title": "Day 2: Pro Achiever 3.0, The Appointment Flow, Phase 0 Phase 5B",
+    "title": "Day 2: Pro Achiever 3.0: The Appointment Flow: Phase 0 Phase 5B",
     "description": "Day 2 of 35 in Product Mastery. About 60 minutes.",
     "card": "learning-track-product-mastery-day-2"
   },
   "/learning-track/product-mastery/day/20": {
-    "title": "Day 20: Ultimate Critical Cover, Compliance + Close, 6 Compliance Pillars + Term-Then-Rider Close",
+    "title": "Day 20: Ultimate Critical Cover: Compliance + Close: 6 Compliance Pillars + Term-Then-Rider Close",
     "description": "Day 20 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-20"
   },
   "/learning-track/product-mastery/day/21": {
-    "title": "Day 21: HealthShield Gold Max, HSGM Foundations, What It Is + First-Line-of-Defence + Travel Package",
+    "title": "Day 21: HealthShield Gold Max: HSGM Foundations: What It Is + First-Line-of-Defence + Travel Package",
     "description": "Day 21 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-21"
   },
   "/learning-track/product-mastery/day/22": {
-    "title": "Day 22: HealthShield Gold Max, Run the Meeting, Fact-Find + 8-Phase Pitch Flow",
+    "title": "Day 22: HealthShield Gold Max: Run the Meeting: Fact-Find + 8-Phase Pitch Flow",
     "description": "Day 22 of 35 in Product Mastery. About 60 minutes.",
     "card": "learning-track-product-mastery-day-22"
   },
   "/learning-track/product-mastery/day/23": {
-    "title": "Day 23: HealthShield Gold Max, The Math + The Q&A, Numbers, Charges, Top 5 Client Questions",
+    "title": "Day 23: HealthShield Gold Max: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions",
     "description": "Day 23 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-23"
   },
   "/learning-track/product-mastery/day/24": {
-    "title": "Day 24: HealthShield Gold Max, Defence + Expansion, Top 5 Objections + Cross-sell",
+    "title": "Day 24: HealthShield Gold Max: Defence + Expansion: Top 5 Objections + Cross-sell",
     "description": "Day 24 of 35 in Product Mastery. About 65 minutes.",
     "card": "learning-track-product-mastery-day-24"
   },
   "/learning-track/product-mastery/day/25": {
-    "title": "Day 25: HealthShield Gold Max, Compliance + Close, Disclosures, Two-Option Close, Paperwork, Delivery",
+    "title": "Day 25: HealthShield Gold Max: Compliance + Close: Disclosures, Two-Option Close, Paperwork, Delivery",
     "description": "Day 25 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-25"
   },
   "/learning-track/product-mastery/day/26": {
-    "title": "Day 26: Solitaire PA, Solitaire PA Foundations, Universal-Fit + Partial-Disability Gap",
+    "title": "Day 26: Solitaire PA: Solitaire PA Foundations: Universal-Fit + Partial-Disability Gap",
     "description": "Day 26 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-26"
   },
   "/learning-track/product-mastery/day/27": {
-    "title": "Day 27: Solitaire PA, Run the Meeting, Fact-Find + 7-Phase Pitch Flow",
+    "title": "Day 27: Solitaire PA: Run the Meeting: Fact-Find + 7-Phase Pitch Flow",
     "description": "Day 27 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-27"
   },
   "/learning-track/product-mastery/day/28": {
-    "title": "Day 28: Solitaire PA, The Math + The Q&A, 4 Plans 8 Benefits + Top 5 Questions",
+    "title": "Day 28: Solitaire PA: The Math + The Q&A: 4 Plans 8 Benefits + Top 5 Questions",
     "description": "Day 28 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-28"
   },
   "/learning-track/product-mastery/day/29": {
-    "title": "Day 29: Solitaire PA, Defence + Expansion, Top 5 Objections + Total Wealth Bucket 4",
+    "title": "Day 29: Solitaire PA: Defence + Expansion: Top 5 Objections + Total Wealth Bucket 4",
     "description": "Day 29 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-29"
   },
   "/learning-track/product-mastery/day/3": {
-    "title": "Day 3: Pro Achiever 3.0, The Math + The Q&A, Numbers, Charges, Top 5 Client Questions",
+    "title": "Day 3: Pro Achiever 3.0: The Math + The Q&A: Numbers, Charges, Top 5 Client Questions",
     "description": "Day 3 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-3"
   },
   "/learning-track/product-mastery/day/30": {
-    "title": "Day 30: Solitaire PA, Compliance + Close, Disclosures, Direct Close, Self-Claim Handoff",
+    "title": "Day 30: Solitaire PA: Compliance + Close: Disclosures, Direct Close, Self-Claim Handoff",
     "description": "Day 30 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-30"
   },
   "/learning-track/product-mastery/day/31": {
-    "title": "Day 31: Platinum Wealth Venture, PWV Foundations, 5-Min Intro + THE Drawing Concept",
+    "title": "Day 31: Platinum Wealth Venture: PWV Foundations: 5-Min Intro + THE Drawing Concept",
     "description": "Day 31 of 35 in Product Mastery. About 70 minutes.",
     "card": "learning-track-product-mastery-day-31"
   },
   "/learning-track/product-mastery/day/32": {
-    "title": "Day 32: Platinum Wealth Venture, Run the Meeting, 16-Point Discovery + 7-Phase Pitch Flow",
+    "title": "Day 32: Platinum Wealth Venture: Run the Meeting: 16-Point Discovery + 7-Phase Pitch Flow",
     "description": "Day 32 of 35 in Product Mastery. About 65 minutes.",
     "card": "learning-track-product-mastery-day-32"
   },
   "/learning-track/product-mastery/day/33": {
-    "title": "Day 33: Platinum Wealth Venture, The Math + The Q&A, Healthcare Cost Angle, Color-Coded Review, Top 5 Questions",
+    "title": "Day 33: Platinum Wealth Venture: The Math + The Q&A: Healthcare Cost Angle, Color-Coded Review, Top 5 Questions",
     "description": "Day 33 of 35 in Product Mastery. About 60 minutes.",
     "card": "learning-track-product-mastery-day-33"
   },
   "/learning-track/product-mastery/day/34": {
-    "title": "Day 34: Platinum Wealth Venture, Defence + Expansion, Top 5 Objections + APA PWV Restructure",
+    "title": "Day 34: Platinum Wealth Venture: Defence + Expansion: Top 5 Objections + APA PWV Restructure",
     "description": "Day 34 of 35 in Product Mastery. About 65 minutes.",
     "card": "learning-track-product-mastery-day-34"
   },
   "/learning-track/product-mastery/day/35": {
-    "title": "Day 35: Platinum Wealth Venture, Compliance + Close, ILP Disclosures + Gentle Close + 12-Item Execution Checklist",
+    "title": "Day 35: Platinum Wealth Venture: Compliance + Close: ILP Disclosures + Gentle Close + 12-Item Execution Checklist",
     "description": "Day 35 of 35 in Product Mastery. About 65 minutes.",
     "card": "learning-track-product-mastery-day-35"
   },
   "/learning-track/product-mastery/day/4": {
-    "title": "Day 4: Pro Achiever 3.0, Defence, Top 5 Cross-Shop Objections + Risk Disclosure Reframes",
+    "title": "Day 4: Pro Achiever 3.0: Defence: Top 5 Cross-Shop Objections + Risk Disclosure Reframes",
     "description": "Day 4 of 35 in Product Mastery. About 65 minutes.",
     "card": "learning-track-product-mastery-day-4"
   },
   "/learning-track/product-mastery/day/5": {
-    "title": "Day 5: Pro Achiever 3.0, Competitor Analysis + Restructure Plays, Attack, Defend, Convert",
+    "title": "Day 5: Pro Achiever 3.0: Competitor Analysis + Restructure Plays: Attack, Defend, Convert",
     "description": "Day 5 of 35 in Product Mastery. About 50 minutes.",
     "card": "learning-track-product-mastery-day-5"
   },
   "/learning-track/product-mastery/day/6": {
-    "title": "Day 6: Pro Lifetime Protector, PLP Foundations, Two-in-One Plan + Lifeboat-on-the-Ship",
+    "title": "Day 6: Pro Lifetime Protector: PLP Foundations: Two-in-One Plan + Lifeboat-on-the-Ship",
     "description": "Day 6 of 35 in Product Mastery. About 55 minutes.",
     "card": "learning-track-product-mastery-day-6"
   },
   "/learning-track/product-mastery/day/7": {
-    "title": "Day 7: Pro Lifetime Protector, Run the Meeting, Fact-Find + 5-Step Pitch Flow",
+    "title": "Day 7: Pro Lifetime Protector: Run the Meeting: Fact-Find + 5-Step Pitch Flow",
     "description": "Day 7 of 35 in Product Mastery. About 60 minutes.",
     "card": "learning-track-product-mastery-day-7"
   },
   "/learning-track/product-mastery/day/8": {
-    "title": "Day 8: Pro Lifetime Protector, The Math + The Q&A, Premium Charges, LCC, Top 5 Questions",
+    "title": "Day 8: Pro Lifetime Protector: The Math + The Q&A: Premium Charges, LCC, Top 5 Questions",
     "description": "Day 8 of 35 in Product Mastery. About 60 minutes.",
     "card": "learning-track-product-mastery-day-8"
   },
   "/learning-track/product-mastery/day/9": {
-    "title": "Day 9: Pro Lifetime Protector, Defence + Expansion, PLP-vs-GPP/APA/Term + Cross-sell",
+    "title": "Day 9: Pro Lifetime Protector: Defence + Expansion: PLP-vs-GPP/APA/Term + Cross-sell",
     "description": "Day 9 of 35 in Product Mastery. About 65 minutes.",
     "card": "learning-track-product-mastery-day-9"
   },
