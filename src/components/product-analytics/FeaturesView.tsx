@@ -120,7 +120,8 @@ export function FeaturesView({ days }: { days: number }) {
                         <TableCell className="py-2">
                           <div className="flex items-center gap-2 min-w-0">
                             {isOpen ? <ChevronUp className="w-3.5 h-3.5 shrink-0 text-muted-foreground" /> : <ChevronDown className="w-3.5 h-3.5 shrink-0 text-muted-foreground" />}
-                            <span className="font-medium truncate">{featureLabel(r.feature)}</span>
+                            {/* Wraps on a phone: one unwrapped name set the column width and pushed every number off the card. */}
+                            <span className="font-medium break-normal sm:truncate">{featureLabel(r.feature)}</span>
                             <Badge variant="outline" className="text-[10px] px-1.5 py-0 shrink-0 hidden sm:inline-flex">
                               {featureArea(r.feature)}
                             </Badge>
@@ -128,7 +129,7 @@ export function FeaturesView({ days }: { days: number }) {
                         </TableCell>
                         <TableCell className="text-right py-2">
                           <div className="flex items-center justify-end gap-2">
-                            <span className="tabular-nums font-semibold">{pct(r.users, activeUsers)}%</span>
+                            <span className="tabular-nums font-semibold whitespace-nowrap">{pct(r.users, activeUsers)}%</span>
                             <span className="text-[11px] text-muted-foreground tabular-nums w-8 text-right">{r.users}</span>
                           </div>
                         </TableCell>

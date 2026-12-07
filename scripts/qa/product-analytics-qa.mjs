@@ -324,6 +324,25 @@ try {
     await owner.page.waitForTimeout(1500);
     const o = await owner.page.evaluate(() => ({ doc: document.documentElement.scrollWidth, win: window.innerWidth }));
     check(o.doc <= o.win + 1, `${view} fits 390px`, JSON.stringify(o));
+    // The page fitting is not enough: until 7 Dec 2026 the feature names filled the card and every number sat off to the right.
+    if (view === 'features') {
+      const reach = await owner.page.evaluate(() => {
+        const td = document.querySelector('[data-testid="feature-adoption"] tbody tr td:nth-child(2)');
+        const card = document.querySelector('[data-testid="feature-adoption"]');
+        const share = td?.querySelector('span');
+        return td && card ? { td: Math.round(td.getBoundingClientRect().right), card: Math.round(card.getBoundingClientRect().right), lines: share?.getClientRects().length } : null;
+      });
+      check(reach && reach.td <= reach.card && reach.lines === 1, 'on a phone the Features table shows Reach on one line without a sideways scroll', JSON.stringify(reach));
+    }
+    if (view === 'events') {
+      const ev = await owner.page.evaluate(() => {
+        const card = document.querySelector('[data-testid="all-events"]').getBoundingClientRect().right;
+        const off = [...document.querySelectorAll('[data-testid="all-events"] thead th')].filter((th) => th.offsetParent && th.getBoundingClientRect().right > card + 1);
+        return { lines: document.querySelector('tbody code')?.getClientRects().length ?? 0, off: off.map((th) => th.innerText.trim()) };
+      });
+      check(ev.lines === 1, 'on a phone an event name stays on one line', `${ev.lines} lines`);
+      check(ev.off.length === 0, 'on a phone every Events column, vs prior included, sits on the card', ev.off.join(', '));
+    }
     await shot(owner.page, `${view}-390`);
   }
   await owner.ctx.close();

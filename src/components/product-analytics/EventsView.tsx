@@ -17,6 +17,9 @@ import { useEventVolume, type EventVolumeRow } from './useProductAnalytics'
 
 const isError = (event: string) => /error|fail|blocked/i.test(event)
 
+// Half the cell padding on a phone: at 390px the default p-4 pushed vs prior 30px off the card.
+const PHONE_CELLS = '[&_td]:px-2 [&_th]:px-2 sm:[&_td]:px-4 sm:[&_th]:px-4'
+
 /** What fires the event, so a quiet row can be blamed on the right thing. */
 function sourceOf(event: string): string {
   if (event.startsWith('tg_')) return 'Telegram'
@@ -59,7 +62,7 @@ export function EventsView({ days }: { days: number }) {
 
       {errors.length > 0 && (
         <SectionCard testId="error-events" title="Error events" hint="A rise here is bad news, so these deltas are read the other way up.">
-          <Table>
+          <Table className={PHONE_CELLS}>
             <TableHeader>
               <TableRow>
                 <TableHead>Event</TableHead>
@@ -101,7 +104,7 @@ export function EventsView({ days }: { days: number }) {
           <Empty>{q ? `No event matches "${q}".` : 'No events recorded in this window.'}</Empty>
         ) : (
           <div className="overflow-x-auto" style={{ opacity: volume.isFetching ? 0.6 : 1 }}>
-            <Table>
+            <Table className={PHONE_CELLS}>
               <TableHeader>
                 <TableRow>
                   <TableHead className="sm:min-w-[9rem]">Event</TableHead>
@@ -136,7 +139,7 @@ function EventRow({
   return (
     <TableRow>
       <TableCell className="py-2 font-medium">
-        <code className="text-xs">{row.event}</code>
+        <code className="text-xs whitespace-nowrap">{row.event}</code>
       </TableCell>
       {showSource && (
         <TableCell className="py-2 hidden sm:table-cell text-xs text-muted-foreground">{sourceOf(row.event)}</TableCell>
