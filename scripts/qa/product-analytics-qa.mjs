@@ -191,10 +191,24 @@ try {
     await page.waitForURL(/\/auth/, { timeout: 60_000 });
     const pw = page.locator('input[placeholder="Enter your password"]');
     await pw.waitFor({ timeout: 60_000 });
-    const form = page.locator('form', { has: pw });
-    await form.locator('input[type="email"]').fill(LEARNER.email);
-    await pw.fill(LEARNER.password);
-    await form.locator('button[type="submit"]').click();
+    if (LEARNER.password) {
+      const form = page.locator('form', { has: pw });
+      await form.locator('input[type="email"]').fill(LEARNER.email);
+      await pw.fill(LEARNER.password);
+      await form.locator('button[type="submit"]').click();
+    } else {
+      // No keychain password on this machine (the Mac Studio, Dec 2026): the form is skipped, not the
+      // property. A minted session lands on /auth the way the form's would, in the same page load.
+      console.log('  ..   DEMO_PASSWORD unset: signing in with a minted session instead of the form');
+      const s = await mintSession(LEARNER.email);
+      await page.evaluate(([ref, sess]) => {
+        localStorage.setItem(`sb-${ref}-auth-token`, JSON.stringify({
+          access_token: sess.access_token, refresh_token: sess.refresh_token,
+          expires_at: Math.floor(Date.now() / 1000) + 3000, expires_in: 3000, token_type: 'bearer', user: sess.user,
+        }));
+        window.dispatchEvent(new Event('visibilitychange')); // supabase-js re-reads storage and emits SIGNED_IN
+      }, [REF, s]);
+    }
     await page.waitForURL(/\/leaderboard/, { timeout: 60_000 }).catch(() => {});
     const [{ id: learnerId }] = await sql(`select id from auth.users where email='${LEARNER.email}'`);
     touched.add(learnerId);
