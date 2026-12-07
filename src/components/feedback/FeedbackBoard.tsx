@@ -19,7 +19,7 @@
  * Every app's copy is an exact copy. Change it there, then run scripts/sync-dock.mjs.
  */
 
-import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 
 // ---------- types ----------
 
@@ -190,12 +190,9 @@ function paragraphs(body: string): Block[] {
   return blocks;
 }
 
-/** The first letter of the first two words. A bracketed tag is not part of a name, so
- *  "Warren (VA)" reads W, not W(, and a quote in front of a word is skipped. */
-export function initials(name: string | null) {
-  const words = (name ?? "").replace(/\([^)]*\)|\[[^\]]*\]/g, " ").trim().split(/\s+/);
-  const letters = words.map((w) => w.match(/[\p{L}\p{N}]/u)?.[0] ?? "").filter(Boolean);
-  return letters.slice(0, 2).join("").toUpperCase() || "?";
+function initials(name: string | null) {
+  if (!name) return "?";
+  return name.trim().split(/\s+/).slice(0, 2).map((p) => p[0]?.toUpperCase() ?? "").join("") || "?";
 }
 
 function hue(seed: string | null) {
@@ -290,8 +287,6 @@ class Api {
         "X-Voter": this.voter,
         ...(init?.headers ?? {}),
       },
-    }).catch(() => {
-      throw new Error("Could not reach us. Check your connection and try again.");
     });
     const data = (await res.json().catch(() => ({}))) as { error?: string } & T;
     if (!res.ok) throw new Error(data.error || "Something went wrong. Try again.");
@@ -354,35 +349,12 @@ class Api {
 
 const btn = {
   primary:
-    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md bg-primary px-3.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex h-9 items-center justify-center gap-2 rounded-md bg-primary px-3.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:pointer-events-none disabled:opacity-50",
   outline:
-    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md border border-border bg-background px-3.5 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex h-9 items-center justify-center gap-2 rounded-md border border-border bg-background px-3.5 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
   ghost:
-    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex h-9 items-center justify-center gap-2 rounded-md px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
 };
-
-/**
- * What one app may change about how the board looks, from the props on its mount. Each
- * default is the board every other app has, so a look one app asked for never reaches the
- * rest. Touch targets are mostly classes that apply only under the root's
- * data-touch-targets attribute (see FeedbackBoard's props); `touch` is for the one that
- * must hold in a Tailwind 3 app too. `heading` is the level of the page's own title.
- */
-type Look = {
-  hints: boolean;
-  initials: (name: string | null) => string;
-  touch: boolean;
-  heading: "h1" | "h2";
-  shareOrigin?: string;
-};
-const LookContext = createContext<Look>({ hints: true, initials, touch: false, heading: "h1" });
-const useLook = () => useContext(LookContext);
-
-/** The page's own title: an h1, or the level the host asked for. */
-function PageH1(props: React.HTMLAttributes<HTMLHeadingElement>) {
-  const Tag = useLook().heading;
-  return <Tag {...props} />;
-}
 
 const input =
   "w-full rounded-md border border-border bg-background px-3 py-2 text-base placeholder:text-muted-foreground md:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
@@ -442,7 +414,6 @@ function MakerBadge() {
 }
 
 function Avatar({ name, size = 20 }: { name: string | null; size?: number }) {
-  const look = useLook();
   const h = hue(name);
   return (
     <span
@@ -450,7 +421,7 @@ function Avatar({ name, size = 20 }: { name: string | null; size?: number }) {
       className="inline-flex shrink-0 items-center justify-center rounded-full font-semibold"
       style={{ width: size, height: size, fontSize: size * 0.42, background: `hsl(${h} 45% 88%)`, color: `hsl(${h} 45% 30%)` }}
     >
-      {look.initials(name)}
+      {initials(name)}
     </span>
   );
 }
@@ -528,16 +499,7 @@ function Menu({
 
   return (
     <div className="relative" ref={box}>
-      <button
-        type="button"
-        aria-haspopup="menu"
-        aria-expanded={open}
-        aria-label={label}
-        onClick={() => setOpen((o) => !o)}
-        // inline-flex is also the token a host's own touch CSS keys on (Catalyst Hiring grows
-        // button.inline-flex to 44px where the pointer is coarse).
-        className="inline-flex items-center in-data-[touch-targets]:pointer-coarse:flex in-data-[touch-targets]:pointer-coarse:min-h-11"
-      >
+      <button type="button" aria-haspopup="menu" aria-expanded={open} aria-label={label} onClick={() => setOpen((o) => !o)}>
         {trigger(open)}
       </button>
       {open ? (
@@ -564,7 +526,7 @@ function MenuItem({ active, onClick, children }: { active?: boolean; onClick: ()
       type="button"
       role="menuitem"
       onClick={onClick}
-      className={`flex w-full items-center justify-between gap-3 px-3 py-2 in-data-[touch-targets]:pointer-coarse:min-h-11 text-left text-[13px] transition-colors hover:bg-accent hover:text-accent-foreground ${
+      className={`flex w-full items-center justify-between gap-3 px-3 py-2 text-left text-[13px] transition-colors hover:bg-accent hover:text-accent-foreground ${
         active ? "font-medium text-foreground" : "text-muted-foreground"
       }`}
     >
@@ -601,13 +563,11 @@ function VotePill({
   api,
   post,
   size = "md",
-  align = "start",
   onChange,
 }: {
   api: Api;
   post: Post;
   size?: "md" | "lg";
-  align?: "start" | "end";
   onChange?: (next: { voted: boolean; count: number }) => void;
 }) {
   const [state, setState] = useState({ voted: post.voted, count: post.vote_count });
@@ -616,12 +576,6 @@ function VotePill({
   // Fast clicks fire overlapping requests whose replies can land out of order; only the
   // newest click is allowed to write the server's answer into state.
   const seq = useRef(0);
-
-  useEffect(() => {
-    if (!error) return;
-    const t = window.setTimeout(() => setError(null), 6000);
-    return () => window.clearTimeout(t);
-  }, [error]);
 
   // The server snapshot is required in the Next.js apps that render this board on the server.
   const echo = useSyncExternalStore(subscribeVotes, () => voteEcho.get(post.number), () => undefined);
@@ -641,7 +595,6 @@ function VotePill({
     const ticket = ++seq.current;
     setState(next);
     publishVote(post.number, next);
-    onChange?.(next);
     setError(null);
     if (next.voted) {
       setPop(true);
@@ -657,7 +610,6 @@ function VotePill({
       if (ticket !== seq.current) return;
       setState(before);
       publishVote(post.number, before);
-      onChange?.(before);
       setError(err instanceof Error ? err.message : "Could not vote.");
     }
   }
@@ -672,7 +624,7 @@ function VotePill({
         aria-label={`${shown.voted ? "Remove your vote from" : "Vote for"} this post. ${shown.count} ${shown.count === 1 ? "vote" : "votes"} so far.`}
         title={shown.voted ? "Remove your vote" : "Vote for this"}
         className={`flex flex-col items-center justify-center gap-0.5 rounded-md border transition-all active:scale-[0.96] ${
-          lg ? "w-14 py-2" : "w-9 py-1 in-data-[touch-targets]:pointer-coarse:w-11"
+          lg ? "w-14 py-2" : "w-9 py-1"
         } ${
           shown.voted
             ? "border-primary bg-primary/10 text-foreground"
@@ -688,7 +640,7 @@ function VotePill({
         </span>
       </button>
       {error ? (
-        <p className={`absolute top-full z-10 mt-1 w-40 rounded-md border border-destructive/40 bg-background px-2 py-1 text-[11px] text-destructive ${align === "end" ? "right-0 text-right" : "left-0 text-left"}`}>{error}</p>
+        <p className="absolute left-1/2 top-full z-10 mt-1 w-40 -translate-x-1/2 rounded-md bg-destructive/15 px-2 py-1 text-center text-[11px] text-destructive">{error}</p>
       ) : null}
     </div>
   );
@@ -717,7 +669,6 @@ function TopBar({
   onSearch: () => void;
   onContact: () => void;
 }) {
-  const { touch } = useLook();
   const tabs: { key: Tab; label: string; icon: string }[] = [
     { key: "roadmap", label: "Roadmap", icon: ICONS.map },
     { key: "feedback", label: "Feedback", icon: ICONS.bulb },
@@ -726,7 +677,7 @@ function TopBar({
   return (
     <header className="border-b border-border">
       {brand ? (
-        <div className="mx-auto flex w-full max-w-[960px] items-center gap-3 px-4 md:h-[59px] lg:px-0 py-3 md:py-0">
+        <div className="mx-auto flex w-full max-w-[960px] items-center gap-3 px-4 md:h-[59px] md:px-0 py-3 md:py-0">
           {(() => {
             const mark = (
               <>
@@ -737,7 +688,7 @@ function TopBar({
               </>
             );
             return homeUrl ? (
-              <a href={homeUrl} className="flex min-w-0 items-center gap-2.5 in-data-[touch-targets]:pointer-coarse:min-h-11" aria-label={`Back to ${appName}`}>
+              <a href={homeUrl} className="flex min-w-0 items-center gap-2.5" aria-label={`Back to ${appName}`}>
                 {mark}
               </a>
             ) : (
@@ -751,27 +702,25 @@ function TopBar({
                 <span className="max-w-[10rem] truncate">{identity.name || identity.email}</span>
               </span>
             ) : null}
-            <button type="button" onClick={onContact} className={`${btn.outline} ${touch ? "h-9 xl:h-8" : "h-8"} px-3`}>
+            <button type="button" onClick={onContact} className={`${btn.outline} h-8 px-3`}>
               Contact us
             </button>
           </div>
         </div>
       ) : null}
-      <div className={`mx-auto flex w-full max-w-[960px] items-center gap-1 px-2 sm:gap-5 sm:px-4 md:h-[42px] ${brand ? "lg:px-0" : "md:px-0"}`}>
-        {/* Narrower than the three tabs need (a 320px phone, a host's side panel), the tabs
-            drop their icons so every label still shows without scrolling the row. */}
-        <nav aria-label="Sections" className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto [container-type:inline-size] [scrollbar-width:none] sm:gap-5">
+      <div className="mx-auto flex w-full max-w-[960px] items-center gap-1 px-2 sm:gap-5 sm:px-4 md:h-[42px] md:px-0">
+        <nav aria-label="Sections" className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto [scrollbar-width:none] sm:gap-5">
           {tabs.map((t) => (
             <button
               key={t.key}
               type="button"
               aria-current={tab === t.key ? "page" : undefined}
               onClick={() => onTab(t.key)}
-              className={`relative -mb-px flex h-full items-center gap-1.5 whitespace-nowrap px-2 py-2.5 text-[13px] font-medium transition-colors in-data-[touch-targets]:pointer-coarse:min-h-11 md:py-0 sm:text-[14px] ${
+              className={`relative -mb-px flex h-full items-center gap-1.5 whitespace-nowrap px-2 py-2.5 text-[13px] font-medium transition-colors md:py-0 sm:text-[14px] ${
                 tab === t.key ? "text-primary" : "text-muted-foreground hover:text-foreground"
               }`}
             >
-              <Icon path={t.icon} className="h-4 w-4 [@container(max-width:307px)]:hidden" />
+              <Icon path={t.icon} className="h-4 w-4" />
               {t.label}
               {tab === t.key ? <span className="absolute inset-x-1 -bottom-px h-0.5 rounded-full bg-primary" /> : null}
             </button>
@@ -781,9 +730,9 @@ function TopBar({
             // switching the view; it is never the current one.
             <a
               href={helpUrl}
-              className="relative -mb-px flex h-full items-center gap-1.5 whitespace-nowrap px-2 py-2.5 text-[13px] font-medium text-muted-foreground transition-colors hover:text-foreground in-data-[touch-targets]:pointer-coarse:min-h-11 md:py-0 sm:text-[14px]"
+              className="relative -mb-px flex h-full items-center gap-1.5 whitespace-nowrap px-2 py-2.5 text-[13px] font-medium text-muted-foreground transition-colors hover:text-foreground md:py-0 sm:text-[14px]"
             >
-              <Icon path={ICONS.book} className="h-4 w-4 [@container(max-width:307px)]:hidden" />
+              <Icon path={ICONS.book} className="h-4 w-4" />
               Help
             </a>
           ) : null}
@@ -792,7 +741,7 @@ function TopBar({
           type="button"
           onClick={onSearch}
           aria-label="Search"
-          className="flex h-full shrink-0 items-center justify-center gap-1.5 px-2 py-2.5 text-[13px] font-medium text-muted-foreground transition-colors hover:text-foreground in-data-[touch-targets]:pointer-coarse:min-h-11 in-data-[touch-targets]:pointer-coarse:min-w-11 md:py-0 sm:text-[14px]"
+          className="flex h-full shrink-0 items-center gap-1.5 px-2 py-2.5 text-[13px] font-medium text-muted-foreground transition-colors hover:text-foreground md:py-0 sm:text-[14px]"
         >
           <Icon path={ICONS.search} className="h-4 w-4" />
           <span className="hidden sm:inline">Search</span>
@@ -810,7 +759,6 @@ function TopBar({
  * job, not the card's, so the same card also sits in a plain row on the roadmap.
  */
 function IdeaCard({ onRequest, row = false }: { onRequest: () => void; row?: boolean }) {
-  const { hints } = useLook();
   if (row) {
     return (
       <div className="flex flex-col gap-3 rounded-xl border border-border bg-card p-4 sm:flex-row sm:items-center sm:justify-between">
@@ -820,7 +768,7 @@ function IdeaCard({ onRequest, row = false }: { onRequest: () => void; row?: boo
           </span>
           <div>
             <p className="text-[15px] font-semibold">Got an idea?</p>
-            {hints ? <p className="text-[13px] text-muted-foreground">Ask for it here, and vote on what gets built next.</p> : null}
+            <p className="text-[13px] text-muted-foreground">Ask for it here, and vote on what gets built next.</p>
           </div>
         </div>
         <button type="button" onClick={onRequest} className={`${btn.primary} shrink-0`}>
@@ -835,80 +783,13 @@ function IdeaCard({ onRequest, row = false }: { onRequest: () => void; row?: boo
         <Icon path={ICONS.bulb} className="h-5 w-5" />
       </span>
       <h3 className="mt-3 text-[15px] font-semibold">Got an idea?</h3>
-      {hints ? <p className="mt-1 text-[13px] leading-snug text-muted-foreground">Ask for it here, and vote on what gets built next.</p> : null}
+      <p className="mt-1 text-[13px] leading-snug text-muted-foreground">Ask for it here, and vote on what gets built next.</p>
       <button type="button" onClick={onRequest} className={`${btn.primary} mt-4 w-full`}>
         Request a feature
       </button>
     </div>
   );
 }
-
-/** What both dialogs share: Escape closes, Tab stays inside the panel, the page behind holds
- *  still, and focus goes back to whatever opened the dialog once it closes. */
-function useModal(panelRef: { current: HTMLElement | null }, onClose: () => void) {
-  const opener = useRef(typeof document === "undefined" ? null : document.activeElement);
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        onClose();
-        return;
-      }
-      if (e.key !== "Tab") return;
-      const panel = panelRef.current;
-      if (!panel) return;
-      const focusable = Array.from(
-        panel.querySelectorAll<HTMLElement>(
-          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
-        ),
-      ).filter((el) => el.offsetParent !== null || el === document.activeElement);
-      if (focusable.length === 0) {
-        e.preventDefault();
-        return;
-      }
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      const active = document.activeElement as HTMLElement | null;
-      if (!active || !panel.contains(active)) {
-        e.preventDefault();
-        (e.shiftKey ? last : first).focus();
-      } else if (e.shiftKey && active === first) {
-        e.preventDefault();
-        last.focus();
-      } else if (!e.shiftKey && active === last) {
-        e.preventDefault();
-        first.focus();
-      }
-    };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [panelRef, onClose]);
-  useEffect(() => {
-    // html as well as body: in a host whose html clips sideways (ActivityTracker) the
-    // viewport scrolls from html, so hiding body's overflow alone held nothing still.
-    const html = document.documentElement;
-    const body = document.body;
-    const prev = { html: html.style.overflow, body: body.style.overflow, gutter: html.style.scrollbarGutter };
-    if (window.innerWidth > html.clientWidth) html.style.scrollbarGutter = "stable";
-    html.style.overflow = "hidden";
-    body.style.overflow = "hidden";
-    const from = opener.current;
-    return () => {
-      html.style.overflow = prev.html;
-      html.style.scrollbarGutter = prev.gutter;
-      body.style.overflow = prev.body;
-      const now = document.activeElement;
-      if (from instanceof HTMLElement && from.isConnected && (!now || now === document.body)) from.focus();
-    };
-  }, []);
-}
-
-/** Closes on a press on the dim backdrop itself; preventDefault keeps that press from taking
- *  focus first, so it can go back to the opener. */
-const closeOnBackdrop = (onClose: () => void) => (e: React.MouseEvent) => {
-  if (e.target !== e.currentTarget) return;
-  e.preventDefault();
-  onClose();
-};
 
 /** The same create card the feedback tab shows, in a dialog, so a reader on the changelog
  *  or the roadmap can ask without leaving the page. The draft survives a close. */
@@ -931,14 +812,21 @@ function RequestDialog({
   onCreated: (n: number) => void;
   onOpenPost: (n: number) => void;
 }) {
-  const panelRef = useRef<HTMLDivElement | null>(null);
-  useModal(panelRef, onClose);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onClose]);
   return (
     <div
       className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/60 p-4 backdrop-blur-sm sm:p-6"
-      onMouseDown={closeOnBackdrop(onClose)}
+      onMouseDown={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
     >
-      <div ref={panelRef} role="dialog" aria-modal="true" aria-label="Request a feature" className="my-auto w-full max-w-xl rounded-xl border border-border bg-background text-foreground shadow-2xl">
+      <div role="dialog" aria-modal="true" aria-label="Request a feature" className="my-auto w-full max-w-xl rounded-xl border border-border bg-background text-foreground shadow-2xl">
         <header className="flex items-center justify-between gap-4 border-b border-border px-5 py-4">
           <h2 className="text-[15px] font-semibold">Request a feature</h2>
           <button type="button" onClick={onClose} aria-label="Close" className="rounded p-1 text-muted-foreground hover:bg-accent hover:text-foreground">
@@ -980,7 +868,6 @@ function RoadmapTab({
   onCategory: (c: Category) => void;
   onRequest: () => void;
 }) {
-  const { hints } = useLook();
   const [posts, setPosts] = useState<Post[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -1026,7 +913,6 @@ function RoadmapTab({
 
   return (
     <>
-      <PageH1 className="sr-only">Roadmap</PageH1>
       <div className="mb-6">
         <IdeaCard onRequest={onRequest} row />
       </div>
@@ -1035,7 +921,7 @@ function RoadmapTab({
           has one board, not because the row should stretch. */}
       {withPosts.length > 0 ? (
         <>
-          <h2 className="text-[16px] font-bold">Boards</h2>
+          <h1 className="text-[16px] font-bold">Boards</h1>
           <div className="mt-3 flex flex-wrap gap-4">
             {withPosts.map((c) => (
               <button
@@ -1094,22 +980,11 @@ function RoadmapTab({
             </div>
           ))}
         </div>
-      ) : shown.length === 0 && posts.length > 0 ? (
-        <div className="mt-4 rounded-[10px] border border-border">
-          <Empty
-            title="Nothing matches these filters"
-            action={
-              <button type="button" className={btn.outline} onClick={() => setHidden(new Set())}>
-                Show all categories
-              </button>
-            }
-          />
-        </div>
       ) : shown.length === 0 ? (
         <div className="mt-4 rounded-[10px] border border-border">
           <Empty
             title="Nothing is on the roadmap yet"
-            body={hints ? `Once a request gets picked up it shows here, on its way from under review to being built. Ask for something and it starts in the Feedback tab.` : undefined}
+            body={`Once a request gets picked up it shows here, on its way from under review to being built. Ask for something and it starts in the Feedback tab.`}
             action={
               <button type="button" className={btn.primary} onClick={onRequest}>
                 Ask for something
@@ -1140,12 +1015,12 @@ function RoadmapTab({
                   <ul className="flex-1 space-y-4 overflow-y-auto p-4">
                     {items.map((p) => (
                       <li key={p.id} className="relative flex items-start gap-4">
-                        <div className="relative z-10 has-[p]:z-20">
+                        <div className="relative z-10">
                           <VotePill api={api} post={p} />
                         </div>
                         <div className="min-w-0 flex-1">
-                          <h4 className="text-[16px] leading-snug [overflow-wrap:anywhere]">
-                            <button type="button" onClick={() => onOpen(p.number)} className="text-left [overflow-wrap:anywhere] after:absolute after:inset-0 hover:underline">
+                          <h4 className="text-[16px] leading-snug">
+                            <button type="button" onClick={() => onOpen(p.number)} className="text-left after:absolute after:inset-0 hover:underline">
                               {p.title}
                             </button>
                           </h4>
@@ -1226,15 +1101,8 @@ function CreateCard({
   const hasIdentity = !!identity?.id;
 
   // A typed draft survives a closed tab; nobody loses an idea to a stray click.
-  const savedDraft = useRef(false);
   useEffect(() => {
-    if (draft.title || draft.body) {
-      storage(draftKey, JSON.stringify(draft));
-      savedDraft.current = true;
-    } else if (savedDraft.current) {
-      storage(draftKey, null);
-      savedDraft.current = false;
-    }
+    if (draft.title || draft.body) storage(draftKey, JSON.stringify(draft));
   }, [draft, draftKey]);
 
   // Picking a category in the rail should pre-set the kind of post being written. React
@@ -1483,8 +1351,7 @@ function FeedbackTab({
   status: ListStatus;
   category: Category | "all";
   q: string;
-  /** Typed by shape: React 18 and React 19 type useRef(null) differently, and this file is in both. */
-  searchRef: { readonly current: HTMLInputElement | null };
+  searchRef: React.RefObject<HTMLInputElement | null>;
   onSort: (s: Sort) => void;
   onStatus: (s: ListStatus) => void;
   onCategory: (c: Category | "all") => void;
@@ -1493,16 +1360,12 @@ function FeedbackTab({
   reloadKey: number;
   onReload: () => void;
 }) {
-  const { hints } = useLook();
   const [posts, setPosts] = useState<Post[] | null>(null);
   const [hasMore, setHasMore] = useState(false);
   const [total, setTotal] = useState(0);
   const [offset, setOffset] = useState(0);
   const [loadingMore, setLoadingMore] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  // A failed "Load more" keeps the posts already read on screen (Content Studio).
-  const [moreError, setMoreError] = useState(false);
-  const [moreTry, setMoreTry] = useState(0);
 
   // Any change to the query starts the list again from the top. Adjusting both pieces of
   // state here, while rendering, keeps the fetch effect below down to one run per query.
@@ -1512,7 +1375,6 @@ function FeedbackTab({
     setSeenQuery(queryKey);
     setOffset(0);
     setPosts(null);
-    setMoreError(false);
   }
 
   useEffect(() => {
@@ -1529,9 +1391,7 @@ function FeedbackTab({
           setError(null);
         })
         .catch((e) => {
-          if (cancelled) return;
-          if (first) setError(e instanceof Error ? e.message : "Could not load the feedback.");
-          else setMoreError(true);
+          if (!cancelled) setError(e instanceof Error ? e.message : "Could not load the feedback.");
         })
         .finally(() => {
           if (!cancelled) setLoadingMore(false);
@@ -1541,7 +1401,7 @@ function FeedbackTab({
       cancelled = true;
       window.clearTimeout(t);
     };
-  }, [api, sort, status, category, q, offset, reloadKey, moreTry]);
+  }, [api, sort, status, category, q, offset, reloadKey]);
 
   const sortLabel = sort === "trending" ? "Trending" : sort === "top" ? "Top" : "New";
   const statusLabel = LIST_FILTERS.find((f) => f.value === status)?.label ?? "All posts";
@@ -1561,7 +1421,7 @@ function FeedbackTab({
               }`}
             >
               All posts
-              {summary ? <span className="tabular-nums text-[12px] text-muted-foreground">{summary.total}</span> : null}
+              <span className="tabular-nums text-[12px] text-muted-foreground">{summary?.total ?? 0}</span>
             </button>
           </li>
           {CATEGORIES.map((c) => (
@@ -1574,7 +1434,7 @@ function FeedbackTab({
                 }`}
               >
                 <span className="truncate">{c.plural}</span>
-                {summary ? <span className="tabular-nums text-[12px] text-muted-foreground">{summary.counts[c.value] ?? 0}</span> : null}
+                <span className="tabular-nums text-[12px] text-muted-foreground">{summary?.counts[c.value] ?? 0}</span>
               </button>
             </li>
           ))}
@@ -1582,12 +1442,10 @@ function FeedbackTab({
       </aside>
 
       <div className="min-w-0">
-        <PageH1 className="text-[16px] font-semibold">{category === "all" ? "Feedback" : CATEGORIES.find((c) => c.value === category)?.plural}</PageH1>
-        {board?.tagline || hints ? (
-          <p className="mt-1 text-[14px] text-muted-foreground">
-            {board?.tagline ?? `Ask for what you need in ${appName}, see what everyone else has asked for, and vote so the most wanted work goes first.`}
-          </p>
-        ) : null}
+        <h1 className="text-[16px] font-semibold">{category === "all" ? "Feedback" : CATEGORIES.find((c) => c.value === category)?.plural}</h1>
+        <p className="mt-1 text-[14px] text-muted-foreground">
+          {board?.tagline ?? `Ask for what you need in ${appName}, see what everyone else has asked for, and vote so the most wanted work goes first.`}
+        </p>
 
         <div className="mt-4">
           <CreateCard
@@ -1674,6 +1532,7 @@ function FeedbackTab({
             filtered ? (
               <Empty
                 title="Nothing matches that"
+                body="Try another filter or a different search term."
                 action={
                   <button
                     type="button"
@@ -1689,7 +1548,7 @@ function FeedbackTab({
                 }
               />
             ) : (
-              <Empty title="Nothing here yet" />
+              <Empty title="Nothing here yet" body={`Be the first to say what ${appName} should do next. It takes about twenty seconds.`} />
             )
           ) : (
             <>
@@ -1697,8 +1556,8 @@ function FeedbackTab({
                 {posts.map((p) => (
                   <li key={p.id} className="relative flex items-start gap-4 px-4 py-4 transition-colors hover:bg-muted/30">
                     <div className="min-w-0 flex-1">
-                      <h3 className="text-[14px] font-semibold leading-snug [overflow-wrap:anywhere]">
-                        <button type="button" onClick={() => onOpen(p.number)} className="text-left [overflow-wrap:anywhere] after:absolute after:inset-0 hover:underline">
+                      <h3 className="text-[14px] font-semibold leading-snug">
+                        <button type="button" onClick={() => onOpen(p.number)} className="text-left after:absolute after:inset-0 hover:underline">
                           {p.pinned ? (
                             <span aria-label="Pinned" title="Pinned" className="mr-1.5 align-middle text-primary">
                               &#9679;
@@ -1707,7 +1566,7 @@ function FeedbackTab({
                           {p.title}
                         </button>
                       </h3>
-                      {p.body ? <p className="mt-1 line-clamp-2 text-[14px] leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">{p.body}</p> : null}
+                      {p.body ? <p className="mt-1 line-clamp-2 text-[14px] leading-relaxed text-muted-foreground">{p.body}</p> : null}
                       <div className="mt-2 flex flex-wrap items-center gap-2 text-[12px] text-muted-foreground">
                         <span className="inline-flex items-center gap-1">
                           <Icon path={ICONS.comment} className="h-3.5 w-3.5" />
@@ -1727,8 +1586,8 @@ function FeedbackTab({
                         ) : null}
                       </div>
                     </div>
-                    <div className="relative z-10 has-[p]:z-20">
-                      <VotePill api={api} post={p} align="end" />
+                    <div className="relative z-10">
+                      <VotePill api={api} post={p} />
                     </div>
                   </li>
                 ))}
@@ -1737,22 +1596,7 @@ function FeedbackTab({
                 <span className="tabular-nums">
                   {posts.length} of {total} {total === 1 ? "post" : "posts"}
                 </span>
-                {moreError && !loadingMore ? (
-                  <span className="flex items-center gap-2 text-destructive">
-                    More didn't load.
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setMoreError(false);
-                        setLoadingMore(true);
-                        setMoreTry((n) => n + 1);
-                      }}
-                      className="font-medium underline underline-offset-2"
-                    >
-                      Try again
-                    </button>
-                  </span>
-                ) : hasMore ? (
+                {hasMore ? (
                   <button
                     type="button"
                     disabled={loadingMore}
@@ -1894,11 +1738,11 @@ function PostView({
           <div className="flex gap-3">
             <Avatar name={c.author_name} size={24} />
             <div className="min-w-0 flex-1">
-              <p className="text-[13px] font-semibold [overflow-wrap:anywhere]">
+              <p className="text-[13px] font-semibold">
                 {c.author_name || "Anonymous"}
                 {c.is_official ? <span className="ml-2 align-middle"><MakerBadge /></span> : null}
               </p>
-              <p className="mt-1 whitespace-pre-wrap text-[14px] leading-relaxed [overflow-wrap:anywhere]">{c.body}</p>
+              <p className="mt-1 whitespace-pre-wrap text-[14px] leading-relaxed">{c.body}</p>
               <p className="mt-1.5 flex items-center gap-2 text-[12px] text-muted-foreground">
                 <time dateTime={c.created_at}>{shortDate(c.created_at)}</time>
                 <span aria-hidden>&middot;</span>
@@ -1946,9 +1790,9 @@ function PostView({
               <p className="text-[13px] text-muted-foreground">
                 <span className="font-semibold text-foreground">{appName}</span> merged in a post:
               </p>
-              <div className="mt-2 rounded-lg border border-border p-3 [overflow-wrap:anywhere]">
-                <p className="text-[14px] font-medium [overflow-wrap:anywhere]">{d.title}</p>
-                {d.body ? <p className="mt-1 line-clamp-3 text-[13px] leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">{d.body}</p> : null}
+              <div className="mt-2 rounded-lg border border-border p-3">
+                <p className="text-[14px] font-medium">{d.title}</p>
+                {d.body ? <p className="mt-1 line-clamp-3 text-[13px] leading-relaxed text-muted-foreground">{d.body}</p> : null}
                 <p className="mt-2 flex items-center gap-2 text-[12px] text-muted-foreground">
                   <Avatar name={d.author_name} size={18} />
                   {d.author_name || "Anonymous"}
@@ -2016,7 +1860,7 @@ function PostView({
                 onChange={(r) => setData((d) => (d ? { ...d, post: { ...d.post, voted: r.voted, vote_count: r.count }, voters: { ...d.voters, votes: r.count } } : d))}
               />
               <div className="min-w-0 flex-1">
-                <PageH1 className="text-[20px] font-semibold leading-snug tracking-tight [overflow-wrap:anywhere]">{data.post.title}</PageH1>
+                <h1 className="text-[20px] font-semibold leading-snug tracking-tight">{data.post.title}</h1>
                 <p className="mt-1.5 flex flex-wrap items-center gap-2 text-[12px] font-semibold uppercase tracking-wide" style={{ color: STATUS_TONE[data.post.status].dot }}>
                   {STATUS_LABEL[data.post.status]}
                   <span className="font-normal normal-case tracking-normal text-muted-foreground">
@@ -2025,10 +1869,10 @@ function PostView({
                 </p>
                 <div className="mt-4 flex items-center gap-2 text-[13px]">
                   <Avatar name={data.post.author_name} size={24} />
-                  <span className="font-semibold [overflow-wrap:anywhere]">{data.post.author_name || "Anonymous"}</span>
+                  <span className="font-semibold">{data.post.author_name || "Anonymous"}</span>
                   {data.post.is_official ? <MakerBadge /> : null}
                 </div>
-                {data.post.body ? <div className="mt-3 whitespace-pre-wrap text-[15px] leading-7 [overflow-wrap:anywhere]">{data.post.body}</div> : null}
+                {data.post.body ? <div className="mt-3 whitespace-pre-wrap text-[15px] leading-7">{data.post.body}</div> : null}
                 <p className="mt-4 text-[12px] text-muted-foreground">{shortDate(data.post.created_at)}</p>
               </div>
             </article>
@@ -2112,7 +1956,7 @@ function PostView({
                 </div>
               </div>
               {feed.length === 0 ? (
-                <p className="py-8 text-center text-[13px] text-muted-foreground">Nothing has happened here yet.</p>
+                <p className="py-8 text-center text-[13px] text-muted-foreground">Nothing has happened here yet. Say something and it will.</p>
               ) : (
                 <ul className="mt-4 space-y-6">
                   {feed.map((row) => (
@@ -2151,7 +1995,6 @@ function ChangelogTab({
   onOpenEntry: (slug: string | null) => void;
   onRequest: () => void;
 }) {
-  const { hints } = useLook();
   const [items, setItems] = useState<ChangelogItem[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -2162,7 +2005,6 @@ function ChangelogTab({
   const [subEmail, setSubEmail] = useState("");
   const [subDone, setSubDone] = useState(false);
   const [subError, setSubError] = useState<string | null>(null);
-  const [subBusy, setSubBusy] = useState(false);
   const [collapsed, setCollapsed] = useState<Set<string>>(new Set());
 
   useEffect(() => {
@@ -2187,57 +2029,12 @@ function ChangelogTab({
     };
   }, [api, type, q, attempt]);
 
-  const entryAt = entryId && items ? items.findIndex((i) => i.id === entryId) : -1;
-  const entryHidden = entryAt >= shown;
-  const landedOn = useRef<string | null>(null);
-
   // A link straight to one entry should land on it, not at the top of the list.
-  useBrowserLayoutEffect(() => {
-    if (!entryId || !items || landedOn.current === entryId) return;
-    if (entryHidden) {
-      setShown(Math.ceil((entryAt + 1) / PAGE) * PAGE);
-      return;
-    }
+  useEffect(() => {
+    if (!entryId || !items) return;
     const el = document.getElementById(entryId);
-    if (!el) return;
-    landedOn.current = entryId;
-    el.scrollIntoView({ block: "center" });
-    const observer = new ResizeObserver(() => el.scrollIntoView({ block: "center" }));
-    observer.observe(document.body);
-    const events = ["wheel", "touchstart", "keydown", "pointerdown"];
-    const release = () => {
-      observer.disconnect();
-      window.clearTimeout(stop);
-      for (const evt of events) window.removeEventListener(evt, release);
-    };
-    const stop = window.setTimeout(release, 5000);
-    for (const evt of events) window.addEventListener(evt, release, { passive: true });
-    return release;
-  }, [entryId, items, entryAt, entryHidden]);
-
-  const pendingMonth = useRef<string | null>(null);
-  const [jumpTick, setJumpTick] = useState(0);
-  useBrowserLayoutEffect(() => {
-    const key = pendingMonth.current;
-    if (!key) return;
-    pendingMonth.current = null;
-    const el = document.getElementById(`month-${key}`);
-    if (!el) return;
-    el.scrollIntoView({ block: "start" });
-    const observer = new ResizeObserver(() => el.scrollIntoView({ block: "start" }));
-    observer.observe(document.body);
-    // Pictures above the month can load seconds later on a slow line, so the pin holds for
-    // 10s or until the reader does anything (Catalyst Tracker T-13370).
-    const events = ["wheel", "touchstart", "keydown", "pointerdown"];
-    const release = () => {
-      observer.disconnect();
-      window.clearTimeout(stop);
-      for (const evt of events) window.removeEventListener(evt, release);
-    };
-    const stop = window.setTimeout(release, 10000);
-    for (const evt of events) window.addEventListener(evt, release, { passive: true });
-    return release;
-  }, [jumpTick]);
+    if (el) el.scrollIntoView({ block: "center" });
+  }, [entryId, items]);
 
   const retry = useCallback(() => {
     setError(null);
@@ -2250,7 +2047,6 @@ function ChangelogTab({
       setSubError("That email address does not look right.");
       return;
     }
-    setSubBusy(true);
     const website = String(new FormData(e.currentTarget).get("website") ?? "");
     try {
       await api.subscribe(subEmail, website);
@@ -2258,8 +2054,6 @@ function ChangelogTab({
       setSubError(null);
     } catch (err) {
       setSubError(err instanceof Error ? err.message : "Could not sign you up.");
-    } finally {
-      setSubBusy(false);
     }
   }
 
@@ -2297,9 +2091,8 @@ function ChangelogTab({
     return acc;
   }, []);
   function jump(m: { key: string; first: number }) {
-    pendingMonth.current = m.key;
     if (m.first >= shown) setShown(Math.ceil((m.first + 1) / PAGE) * PAGE);
-    setJumpTick((t) => t + 1);
+    window.setTimeout(() => document.getElementById(`month-${m.key}`)?.scrollIntoView({ block: "start", behavior: "smooth" }), 60);
   }
 
   // One entry, on its own, at its own address.
@@ -2334,7 +2127,7 @@ function ChangelogTab({
   }
 
   const rail = (
-    <aside className="mt-10 flex flex-col gap-4 lg:col-start-1 lg:row-start-1 lg:mt-0 lg:sticky lg:top-[var(--fb-sticky-top,1rem)] lg:-mx-1 lg:max-h-[calc(100dvh_-_var(--fb-sticky-top,1rem)_-_1rem)] lg:overflow-y-auto lg:px-1 lg:pb-1">
+    <aside className="flex flex-col gap-4 lg:sticky lg:top-4">
       <div className="lg:hidden">
         <IdeaCard onRequest={onRequest} row />
       </div>
@@ -2386,7 +2179,7 @@ function ChangelogTab({
       ) : null}
 
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2 lg:flex-col lg:items-start">
-        <a href={api.rssUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-6 items-center gap-1.5 text-[13px] font-medium text-muted-foreground hover:text-foreground">
+        <a href={api.rssUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-[13px] font-medium text-muted-foreground hover:text-foreground">
           <Icon path={ICONS.link} className="h-3.5 w-3.5" />
           RSS
         </a>
@@ -2421,8 +2214,8 @@ function ChangelogTab({
                   className={`${input} h-9 flex-1`}
                 />
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="absolute -left-[9999px] h-0 w-0" />
-                <button type="submit" disabled={subBusy} className={btn.primary}>
-                  {subBusy ? "Subscribing..." : "Subscribe"}
+                <button type="submit" className={btn.primary}>
+                  Subscribe
                 </button>
               </div>
               {subError ? (
@@ -2439,12 +2232,13 @@ function ChangelogTab({
 
   return (
     <div>
-      <PageH1 className="text-[32px] font-bold tracking-tight">Changelog</PageH1>
+      <h1 className="text-[32px] font-bold tracking-tight">Changelog</h1>
+      <p className="mt-1 text-[14px] text-muted-foreground">Follow up on the latest improvements and updates in {appName}.</p>
 
-      {/* The entries come first, so a phone opens on the latest updates with the filters,
-          RSS, email and request below them; from lg the grid puts the rail back on the left. */}
       <div className="mt-6 lg:grid lg:grid-cols-[240px_minmax(0,1fr)] lg:items-start lg:gap-8">
-        <div className="min-w-0 lg:col-start-2 lg:row-start-1">
+        {rail}
+
+        <div className="mt-6 min-w-0 lg:mt-0">
           {error ? (
             <ErrorNote message={error} onRetry={retry} />
           ) : !items ? (
@@ -2452,13 +2246,13 @@ function ChangelogTab({
           ) : page.length === 0 ? (
             <Empty
               title={q || type !== "all" ? "Nothing matches that" : "Nothing has shipped here yet"}
-              body={q || type !== "all" || !hints ? undefined : `When something changes in ${appName}, it lands here with the date.`}
+              body={q || type !== "all" ? "Try another filter or search term." : `When something changes in ${appName}, it lands here with the date.`}
             />
           ) : (
             <>
               {groups.map((g) => (
                 <section key={g.key} className="mb-8 last:mb-0">
-                  <h2 id={`month-${g.key}`} className="scroll-mt-[var(--fb-sticky-top,1rem)] text-[18px] font-bold tracking-tight">
+                  <h2 id={`month-${g.key}`} className="scroll-mt-4 text-[18px] font-bold tracking-tight">
                     {g.label}
                   </h2>
                   <ul className="mt-3 divide-y divide-border">
@@ -2474,7 +2268,7 @@ function ChangelogTab({
                                   {longDate(item.date)}
                                 </time>
                               </div>
-                              <h3 className="mt-2 text-[20px] font-semibold leading-snug [overflow-wrap:anywhere]">
+                              <h3 className="mt-2 text-[20px] font-semibold leading-snug">
                                 {item.slug ? (
                                   <button type="button" onClick={() => onOpenEntry(item.slug)} className="text-left hover:underline">
                                     {item.title}
@@ -2501,7 +2295,7 @@ function ChangelogTab({
                             </button>
                           </div>
 
-                          {!isCollapsed ? <EntryMedia item={item} className="mt-3" onOpenPicture={item.slug ? () => onOpenEntry(item.slug) : undefined} /> : null}
+                          {!isCollapsed ? <EntryMedia item={item} className="mt-3" onOpenPicture={() => onOpenEntry(item.slug)} /> : null}
 
                           {!isCollapsed && (item.body || item.docs || item.postNumber) ? (
                             <div className="mt-4">
@@ -2528,8 +2322,6 @@ function ChangelogTab({
             </>
           )}
         </div>
-
-        {rail}
       </div>
     </div>
   );
@@ -2552,11 +2344,12 @@ function EntryMedia({ item, className = "", onOpenPicture }: { item: ChangelogIt
   const poster = item.video?.poster ?? item.image.url;
   const square = Boolean(item.video?.poster);
   const frame = square ? "mx-auto aspect-square w-full max-w-md" : "w-full";
+  // eslint-disable-next-line @next/next/no-img-element
   const picture = (
     <img
-      loading="lazy"
       src={poster}
       alt={item.image.alt}
+      loading="lazy"
       className={`object-cover ${square ? "h-full w-full" : "w-full"}`}
     />
   );
@@ -2599,7 +2392,7 @@ function EntryMedia({ item, className = "", onOpenPicture }: { item: ChangelogIt
 
 function EntryBody({ item, onOpen }: { item: ChangelogItem; onOpen: (n: number) => void }) {
   return (
-    <div className="space-y-[15px] text-[14px] leading-[1.6] [overflow-wrap:anywhere]">
+    <div className="space-y-[15px] text-[14px] leading-[1.6]">
       {paragraphs(item.body).map((b, i) =>
         b.kind === "p" ? (
           <p key={i}>{b.text}</p>
@@ -2632,7 +2425,6 @@ function EntryBody({ item, onOpen }: { item: ChangelogItem; onOpen: (n: number) 
 /** Likes on the left, the three share buttons on the right, as the reference draws them. */
 function EntryFooter({ item, onLike, social = true }: { item: ChangelogItem; onLike: (i: ChangelogItem) => void; social?: boolean }) {
   const [copied, setCopied] = useState(false);
-  const { shareOrigin } = useLook();
   const square =
     // 6px stated outright: rounded-md follows each app's --radius, which is 10px in some.
     "inline-flex h-8 w-8 items-center justify-center rounded-[6px] border border-border bg-background text-muted-foreground transition-colors hover:text-foreground";
@@ -2641,9 +2433,7 @@ function EntryFooter({ item, onLike, social = true }: { item: ChangelogItem; onL
     // A standalone link can go to Facebook or X, so it carries only the board's own keys and
     // never a token the page arrived with. Embedded, the host's params are what reopen its
     // section, and there is no public share to leak them through.
-    // shareOrigin: an app in a native shell, whose own origin (capacitor://) opens nowhere else.
-    const page = (shareOrigin ?? window.location.origin) + window.location.pathname;
-    const url = new URL(social ? page : page + window.location.search + window.location.hash);
+    const url = new URL(social ? window.location.origin + window.location.pathname : window.location.href);
     ["post", "status", "category", "entry"].forEach((k) => url.searchParams.delete(k));
     url.searchParams.set("tab", "changelog");
     if (item.slug) url.searchParams.set("entry", item.slug);
@@ -2750,7 +2540,7 @@ function ChangelogArticle({
 
       <article className="min-w-0">
         <TypePill type={item.type} />
-        <PageH1 className="mt-2 text-[20px] font-semibold leading-snug [overflow-wrap:anywhere]">{item.title}</PageH1>
+        <h1 className="mt-2 text-[20px] font-semibold leading-snug">{item.title}</h1>
 
         <EntryMedia item={item} className="mt-2" />
 
@@ -2783,7 +2573,6 @@ function ContactDialog({
   identity?: FeedbackIdentity;
   onClose: () => void;
 }) {
-  const { hints } = useLook();
   const remembered = useMemo(() => {
     if (identity?.id) return { name: identity.name ?? "", email: identity.email ?? "" };
     try {
@@ -2800,8 +2589,19 @@ function ContactDialog({
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const panelRef = useRef<HTMLDivElement | null>(null);
-  useModal(panelRef, onClose);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    document.addEventListener("keydown", onKey);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prev;
+    };
+  }, [onClose]);
 
   useEffect(() => {
     storage("fb_support_draft", message || null);
@@ -2831,9 +2631,11 @@ function ContactDialog({
   return (
     <div
       className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/60 p-4 backdrop-blur-sm sm:p-6"
-      onMouseDown={closeOnBackdrop(onClose)}
+      onMouseDown={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
     >
-      <div ref={panelRef} role="dialog" aria-modal="true" aria-label={`Contact the ${appName} team`} className="my-auto w-full max-w-lg rounded-xl border border-border bg-background text-foreground shadow-2xl">
+      <div role="dialog" aria-modal="true" aria-label={`Contact the ${appName} team`} className="my-auto w-full max-w-lg rounded-xl border border-border bg-background text-foreground shadow-2xl">
         {done ? (
           <div className="p-6 text-center">
             <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-800 dark:text-emerald-300">
@@ -2853,7 +2655,7 @@ function ContactDialog({
               <div>
                 <h2 className="text-[15px] font-semibold">Contact us</h2>
                 <p className="mt-0.5 text-[13px] text-muted-foreground">
-                  {hints ? "Tell us what happened or what you need. " : ""}A person reads every message.
+                  Tell us what happened or what you need. A person reads every message.
                   {board?.assistant ? " The assistant in the app answers faster for anything it already knows." : ""}
                 </p>
               </div>
@@ -2914,14 +2716,6 @@ export function FeedbackBoard({
   helpUrl,
   chrome = true,
   className = "",
-  hints = true,
-  touchTargets = false,
-  initialsOf = initials,
-  heading = "h1",
-  tabs = true,
-  shareOrigin,
-  contactOpen: contactOpenProp,
-  onContactOpenChange,
 }: {
   apiUrl: string;
   boardKey: string;
@@ -2934,25 +2728,6 @@ export function FeedbackBoard({
   /** False when the host app already draws a header around this. */
   chrome?: boolean;
   className?: string;
-  /** False drops the one-line explanations under headings, empty states and the contact
-   *  form's title, for an app that keeps labels bare (SearchBlueprint). */
-  hints?: boolean;
-  /** True makes buttons, menus and votes 44px on a touch screen (Tailwind 4.1 and later). */
-  touchTargets?: boolean;
-  /** The app's own initials for avatars, so the board matches the rest of the app. */
-  initialsOf?: (name: string | null) => string;
-  /** The level of the page's own title (Feedback, Changelog, a post's or an entry's title):
-   *  h2 for a host whose page already has an h1 above the board (Content Studio). */
-  heading?: "h1" | "h2";
-  /** False for a host that draws its own Roadmap, Feedback and Changelog tabs, so the
-   *  board shows no tab row of its own (Content Studio). */
-  tabs?: boolean;
-  /** The origin an entry's share link points at, for an app in a native shell whose own
-   *  origin opens nowhere else (ActivityTracker's capacitor://). Defaults to the page's. */
-  shareOrigin?: string;
-  /** Controls the contact dialog from the host, for an app whose own header opens it. */
-  contactOpen?: boolean;
-  onContactOpenChange?: (open: boolean) => void;
 }) {
   const api = useMemo(() => new Api(apiUrl.replace(/\/$/, ""), boardKey, voterId(identity)), [apiUrl, boardKey, identity?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -2964,28 +2739,12 @@ export function FeedbackBoard({
   const [category, setCategory] = useState<Category | "all">("all");
   const [q, setQ] = useState("");
   const [reloadKey, setReloadKey] = useState(0);
-  const [contactOpenState, setContactOpenState] = useState(false);
-  const contactOpen = contactOpenProp ?? contactOpenState;
-  const setContactOpen = onContactOpenChange ?? setContactOpenState;
+  const [contactOpen, setContactOpen] = useState(false);
   const [entryId, setEntryId] = useState<string | null>(null);
   const [entrySlug, setEntrySlug] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
   const searchRef = useRef<HTMLInputElement>(null);
-  const look = useMemo<Look>(
-    () => ({ hints, initials: initialsOf, touch: touchTargets, heading, shareOrigin }),
-    [hints, initialsOf, touchTargets, heading, shareOrigin],
-  );
-  // Under a host's header the host's page holds the one main landmark; a host page with no
-  // main of its own gets it from the board body instead, so the page never has none.
-  const Main = chrome ? "main" : "div";
-  const [hostMain, setHostMain] = useState(true);
-  const bodyRef = useCallback((el: HTMLElement | null) => {
-    if (el) setHostMain(!!el.parentElement?.closest("main"));
-  }, []);
-  const lastViewKeyRef = useRef<string | null>(null);
-  const fromPopRef = useRef(false);
-  const replaceNextRef = useRef(false);
-  const backAtRef = useRef(0);
+  const replaceNext = useRef(true);
 
   // Take the tab, post, filters and entry anchor out of the URL once, before the first
   // paint, so a shared link opens on what it points at without a visible jump.
@@ -3043,6 +2802,8 @@ export function FeedbackBoard({
   useEffect(() => {
     if (typeof window === "undefined" || !ready) return;
     const url = new URL(window.location.href);
+    const place = (u: URL) => ["post", "tab", "entry"].map((k) => u.searchParams.get(k)).join("|");
+    const was = place(url);
     url.searchParams.delete("post");
     url.searchParams.delete("tab");
     url.searchParams.delete("status");
@@ -3057,30 +2818,23 @@ export function FeedbackBoard({
         if (category !== "all") url.searchParams.set("category", category);
       }
     }
-    const key = view.kind === "post" ? `post:${view.number}` : view.kind === "changelog" ? `changelog:${entrySlug ?? ""}` : view.kind;
-    const from = lastViewKeyRef.current;
-    const push = chrome && from !== null && from !== key && !fromPopRef.current && !replaceNextRef.current;
-    lastViewKeyRef.current = key;
-    fromPopRef.current = false;
-    replaceNextRef.current = false;
-    if (push) window.history.pushState({ ...window.history.state, fbFrom: from }, "", url.toString());
+    const push = chrome && !replaceNext.current && place(url) !== was;
+    replaceNext.current = false;
+    if (push) window.history.pushState(window.history.state, "", url.toString());
     else window.history.replaceState(window.history.state, "", url.toString());
   }, [view, status, category, entrySlug, ready, chrome]);
 
   useEffect(() => {
-    if (!chrome || typeof window === "undefined") return;
+    if (typeof window === "undefined" || !chrome) return;
     const path = window.location.pathname;
     const onPop = () => {
-      backAtRef.current = 0;
       if (window.location.pathname !== path) return;
       const url = readUrl();
       if (!url) return;
-      fromPopRef.current = true;
+      replaceNext.current = true;
       setView(url.view);
-      if (url.view.kind === "feedback") {
-        setStatus(url.status);
-        setCategory(url.category);
-      }
+      setStatus(url.status);
+      setCategory(url.category);
       setEntryId(url.entryId);
       setEntrySlug(url.entrySlug);
     };
@@ -3090,27 +2844,14 @@ export function FeedbackBoard({
 
   const openPost = useCallback((n: number) => setView({ kind: "post", number: n }), []);
   const redirectPost = useCallback((n: number) => {
-    replaceNextRef.current = true;
+    replaceNext.current = true;
     setView({ kind: "post", number: n });
   }, []);
-  const leaveTo = useCallback(
-    (key: string, apply: () => void) => {
-      if (chrome && window.history.state?.fbFrom === key) {
-        if (Date.now() - backAtRef.current < 1000) return;
-        backAtRef.current = Date.now();
-        window.history.back();
-      } else {
-        replaceNextRef.current = true;
-        apply();
-      }
-    },
-    [chrome],
-  );
   const backToList = useCallback(() => {
-    leaveTo("feedback", () => setView({ kind: "feedback" }));
+    setView({ kind: "feedback" });
     clearVoteEcho();
     setReloadKey((k) => k + 1);
-  }, [leaveTo]);
+  }, []);
   const reload = useCallback(() => {
     clearVoteEcho();
     setReloadKey((k) => k + 1);
@@ -3153,27 +2894,24 @@ export function FeedbackBoard({
     };
   }, []);
 
-  const page = (
-    <div data-touch-targets={touchTargets || undefined} className={`min-h-full bg-background text-foreground ${className}`}>
-      {tabs ? (
-        <TopBar
-          appName={appName}
-          tab={tab}
-          identity={identity}
-          homeUrl={homeUrl}
-          helpUrl={helpUrl}
-          brand={chrome}
-          onTab={(t) => {
-            setEntrySlug(null);
-            setEntryId(null);
-            setView({ kind: t });
-          }}
-          onSearch={goSearch}
-          onContact={() => setContactOpen(true)}
-        />
-      ) : null}
+  return (
+    <div className={`min-h-full bg-background text-foreground ${className}`}>
+      <TopBar
+        appName={appName}
+        tab={tab}
+        identity={identity}
+        homeUrl={homeUrl}
+        helpUrl={helpUrl}
+        brand={chrome}
+        onTab={(t) => {
+          setEntrySlug(null);
+          setView({ kind: t });
+        }}
+        onSearch={goSearch}
+        onContact={() => setContactOpen(true)}
+      />
 
-      <Main ref={bodyRef} role={chrome || hostMain ? undefined : "main"} data-board-body className={`mx-auto w-full max-w-[960px] px-4 py-8 ${chrome ? "lg:px-0" : "md:px-0"}`}>
+      <main className="mx-auto w-full max-w-[960px] px-4 py-8 md:px-0">
         {view.kind === "post" ? (
           <PostView key={view.number} api={api} appName={appName} number={view.number} identity={identity} onBack={backToList} onRedirect={redirectPost} />
         ) : view.kind === "roadmap" ? (
@@ -3188,8 +2926,7 @@ export function FeedbackBoard({
             openSlug={entrySlug}
             chrome={chrome}
             onOpenEntry={(slug) => {
-              if (slug) setEntrySlug(slug);
-              else leaveTo("changelog:", () => setEntrySlug(null));
+              setEntrySlug(slug);
               window.scrollTo({ top: 0 });
             }}
             onRequest={() => setRequestOpen(true)}
@@ -3216,7 +2953,7 @@ export function FeedbackBoard({
             onReload={reload}
           />
         )}
-      </Main>
+      </main>
 
       {contactOpen ? <ContactDialog api={api} appName={appName} board={board} identity={identity} onClose={() => setContactOpen(false)} /> : null}
       {requestOpen ? (
@@ -3233,7 +2970,6 @@ export function FeedbackBoard({
       ) : null}
     </div>
   );
-  return <LookContext.Provider value={look}>{page}</LookContext.Provider>;
 }
 
 export default FeedbackBoard;
