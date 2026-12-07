@@ -294,6 +294,29 @@ try {
   check(featureRows.some((r) => r.includes('Retired')) === adoption.some((f) => f.feature in RETIRED_LABELS), 'retired redirect keys show as Retired with a readable label');
   await shot(owner.page, 'features-1440');
 
+  // Week 1 return at 90 days, the window where screens have enough newcomers: every cell against the SQL.
+  const w1 = await sqlAs(`select * from public.app_feature_week1_return('academy', 90)`);
+  const W1_MIN = 5; // WEEK1_MIN in src/components/product-analytics/changes.ts
+  const w1Want = new Map(w1.filter((r) => live.has(r.feature)).map((r) => [r.feature, Number(r.eligible) >= W1_MIN
+    ? `${Math.round((Number(r.returned) / Number(r.eligible)) * 100)}%${r.returned}/${r.eligible}` : '-']));
+  await owner.page.goto(`${PROD}/admin?tab=product&view=features&days=90`, { waitUntil: 'domcontentloaded' });
+  await waitText(owner.page, /Waiting for first data/);
+  await owner.page.waitForTimeout(1500);
+  const w1Seen = new Map(await owner.page.evaluate(() =>
+    [...document.querySelectorAll('[data-testid^="week1-"]')].map((td) => [td.dataset.testid.slice(6), td.textContent.trim()])));
+  const w1Read = [...w1Want.values()].some((v) => v !== '-');
+  const w1Bad = [...w1Want].filter(([k, v]) => w1Read && v !== '-' && w1Seen.get(k) !== v)
+    .concat([...w1Seen].filter(([k, v]) => v !== (live.has(k) ? (w1Want.get(k) ?? '-') : ''))); // a retired key's cell stays empty
+  check(w1Seen.size > 0 === w1Read && w1Bad.length === 0, 'Week 1 return at 90d shows the SQL share for every screen with 5+ newcomers, a dash below',
+    `${w1Seen.size} cells; ${w1Bad.map(([k, v]) => `${k} screen ${w1Seen.get(k)} sql ${w1Want.get(k) ?? '-'} (${v})`).join(', ')}`);
+  const w1Off = await owner.page.evaluate(() => {
+    const card = document.querySelector('[data-testid="feature-adoption"]').getBoundingClientRect().right;
+    const ths = [...document.querySelectorAll('[data-testid="feature-adoption"] thead th')];
+    return ths.filter((th) => th.getBoundingClientRect().right > card + 1).map((th) => th.innerText.trim());
+  });
+  check(w1Off.length === 0, 'at 1440 the 90d Features table keeps every column, Week 1 and Last seen included, on the card', w1Off.join(', '));
+  await shot(owner.page, 'features-90d-1440');
+
   // Retention: every cell against the SQL, a finished empty week as 0%, the running week as a dash.
   await owner.page.goto(`${PROD}/admin?tab=product&view=retention&days=30`, { waitUntil: 'domcontentloaded' });
   await waitText(owner.page, /Joined/);
@@ -369,6 +392,9 @@ try {
   check(!/Product analytics/.test(clientBody) && (await client.page.getByRole('tab', { name: 'Product' }).count()) === 0, 'the master admin never sees the Product tab', client.page.url());
   const [asClient] = await sql(`${claims(client.uid)} select active_users, events from public.app_usage_overview('academy', 30)`);
   check(Number(asClient.active_users) === 0 && Number(asClient.events) === 0, 'the RPCs give the master admin zero rows', JSON.stringify(asClient));
+  // A count, because the API echoes the set_config row when the last statement returns nothing.
+  const [w1Client] = await sql(`${claims(client.uid)} select count(*)::int as n from public.app_feature_week1_return('academy', 90)`);
+  check(w1Client?.n === 0, 'Week 1 return gives the master admin zero rows', JSON.stringify(w1Client));
   await client.ctx.close();
 } catch (e) {
   fail += 1;

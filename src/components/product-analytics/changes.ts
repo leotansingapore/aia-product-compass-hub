@@ -5,7 +5,7 @@
 // met most of these on sparse data first.
 
 import { RESCOPED, isKnownFeature } from '@/lib/featureCatalog'
-import type { DailyActiveRow, EventVolumeRow, FeatureAdoptionRow } from './useProductAnalytics'
+import type { DailyActiveRow, EventVolumeRow, FeatureAdoptionRow, FeatureWeek1Row } from './useProductAnalytics'
 
 const DAY = 86_400_000
 
@@ -167,4 +167,18 @@ export function weekState(cohortWeek: string, offset: number, now: number): Week
   const start = Date.parse(`${cohortWeek}T00:00:00Z`) + offset * 7 * DAY
   if (start + 7 * DAY <= now) return 'done'
   return start <= now ? 'running' : 'future'
+}
+
+/** Fewer newcomers than this and one person swings Week 1 return by 20 points or more. */
+export const WEEK1_MIN = 5
+
+/**
+ * Share of the people new to a screen who opened it again within their first
+ * week, out of those newcomers (never out of everyone who used the screen), or
+ * null when too few have had a full week. Retired keys get null: a redirect is
+ * never opened twice.
+ */
+export function week1Share(row: FeatureWeek1Row | undefined): number | null {
+  if (!row || !isKnownFeature(row.feature) || row.eligible < WEEK1_MIN) return null
+  return row.returned / row.eligible
 }

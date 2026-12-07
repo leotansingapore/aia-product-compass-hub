@@ -22,10 +22,10 @@ import { cn } from '@/lib/utils'
 import { FEATURE_CATALOG, UNTRACKED, featureArea, featureLabel, isKnownFeature } from '@/lib/featureCatalog'
 import { Delta, Empty, Loading, MiniBar, SectionCard } from './parts'
 import { nf, pct, sinceLabel } from './format'
-import { pickNamed } from './changes'
-import { useFeatureAdoption, useFeatureDetail, useUsageOverview, type FeatureAdoptionRow } from './useProductAnalytics'
+import { WEEK1_MIN, pickNamed, week1Share } from './changes'
+import { useFeatureAdoption, useFeatureDetail, useFeatureWeek1Return, useUsageOverview, type FeatureAdoptionRow, type FeatureWeek1Row } from './useProductAnalytics'
 
-type SortKey = 'feature' | 'users' | 'opens' | 'depth' | 'repeat' | 'trend'
+type SortKey = 'feature' | 'users' | 'opens' | 'depth' | 'repeat' | 'week1' | 'trend'
 
 const median = (xs: number[]): number => {
   if (xs.length === 0) return 0
@@ -48,11 +48,15 @@ const tooltipStyle = {
 export function FeaturesView({ days }: { days: number }) {
   const adoption = useFeatureAdoption(days)
   const overview = useUsageOverview(days)
+  const week1 = useFeatureWeek1Return(days)
   const [sort, setSort] = useState<SortKey>('users')
   const [open, setOpen] = useState<string | null>(null)
 
   const activeUsers = overview.data?.active_users ?? 0
   const rows = useMemo(() => adoption.data ?? [], [adoption.data])
+  const w1 = useMemo(() => new Map((week1.data ?? []).map((r) => [r.feature, r])), [week1.data])
+  // A column of dashes says nothing: it appears once any screen has enough newcomers to read.
+  const showWeek1 = rows.some((r) => week1Share(w1.get(r.feature)) !== null)
 
   const sorted = useMemo(() => {
     const by: Record<SortKey, (r: FeatureAdoptionRow) => number | string> = {
@@ -61,6 +65,7 @@ export function FeaturesView({ days }: { days: number }) {
       opens: (r) => r.opens,
       depth: depthOf,
       repeat: (r) => (r.users > 0 ? r.repeat_users / r.users : 0),
+      week1: (r) => week1Share(w1.get(r.feature)) ?? -1,
       trend: trendOf,
     }
     const pick = by[sort]
@@ -69,7 +74,7 @@ export function FeaturesView({ days }: { days: number }) {
       const bv = pick(b)
       return typeof av === 'string' ? av.localeCompare(bv as string) : (bv as number) - av
     })
-  }, [rows, sort])
+  }, [rows, sort, w1])
 
   const maxOpens = Math.max(1, ...rows.map((r) => r.opens))
 
@@ -88,7 +93,11 @@ export function FeaturesView({ days }: { days: number }) {
       <SectionCard
         testId="feature-adoption"
         title="Feature adoption"
-        hint={`Reach is the share of the ${nf.format(activeUsers)} people active in this window. Depth is days used per person who used it. Click a row for its daily shape.`}
+        hint={`Reach is the share of the ${nf.format(activeUsers)} people active in this window. Depth is days used per person who used it. ${
+          showWeek1
+            ? 'Week 1 is the share of people new to a screen who opened it again within 7 days.'
+            : week1.isError ? '' : `Week 1 return appears once ${WEEK1_MIN} people new to a screen have had a full week${days < 90 ? ': try 90d' : ''}.`
+        } Click a row for its daily shape.`}
       >
         {adoption.isLoading && rows.length === 0 ? (
           <Loading className="h-64" />
@@ -103,6 +112,7 @@ export function FeaturesView({ days }: { days: number }) {
                   <SortHead label="Reach" k="users" sort={sort} onSort={setSort} align="right" />
                   <SortHead label="Depth" k="depth" sort={sort} onSort={setSort} align="right" />
                   <SortHead label="Came back" k="repeat" sort={sort} onSort={setSort} align="right" />
+                  {showWeek1 && <SortHead label="Week 1" k="week1" sort={sort} onSort={setSort} align="right" />}
                   <SortHead label="Opens" k="opens" sort={sort} onSort={setSort} align="right" />
                   <SortHead label="vs prior" k="trend" sort={sort} onSort={setSort} align="right" />
                   <TableHead className="text-right whitespace-nowrap">Last seen</TableHead>
@@ -120,8 +130,9 @@ export function FeaturesView({ days }: { days: number }) {
                         <TableCell className="py-2">
                           <div className="flex items-center gap-2 min-w-0">
                             {isOpen ? <ChevronUp className="w-3.5 h-3.5 shrink-0 text-muted-foreground" /> : <ChevronDown className="w-3.5 h-3.5 shrink-0 text-muted-foreground" />}
-                            {/* Wraps on a phone: one unwrapped name set the column width and pushed every number off the card. */}
-                            <span className="font-medium break-normal sm:truncate">{featureLabel(r.feature)}</span>
+                            {/* Wraps on a phone: one unwrapped name set the column width and pushed every number off the card.
+                                Capped above that: the longest name otherwise pushed Last seen off the card at 1440 once Week 1 showed. */}
+                            <span className="font-medium break-normal sm:truncate sm:max-w-[14rem]" title={featureLabel(r.feature)}>{featureLabel(r.feature)}</span>
                             <Badge variant="outline" className="text-[10px] px-1.5 py-0 shrink-0 hidden sm:inline-flex">
                               {featureArea(r.feature)}
                             </Badge>
@@ -137,6 +148,7 @@ export function FeaturesView({ days }: { days: number }) {
                         <TableCell className="text-right py-2 tabular-nums">
                           {r.users > 0 ? `${pct(r.repeat_users, r.users)}%` : '-'}
                         </TableCell>
+                        {showWeek1 && <Week1Cell feature={r.feature} row={w1.get(r.feature)} />}
                         <TableCell className="py-2">
                           <div className="flex items-center gap-2 justify-end">
                             <div className="w-16 hidden sm:block">
@@ -155,7 +167,7 @@ export function FeaturesView({ days }: { days: number }) {
                       </TableRow>
                       {isOpen && (
                         <TableRow className="hover:bg-transparent">
-                          <TableCell colSpan={7} className="bg-muted/30 p-4">
+                          <TableCell colSpan={showWeek1 ? 8 : 7} className="bg-muted/30 p-4">
                             <FeatureDetail feature={r.feature} row={r} days={days} />
                           </TableCell>
                         </TableRow>
@@ -210,6 +222,22 @@ export function FeaturesView({ days }: { days: number }) {
         </SectionCard>
       </div>
     </div>
+  )
+}
+
+function Week1Cell({ feature, row }: { feature: string; row: FeatureWeek1Row | undefined }) {
+  const share = week1Share(row)
+  return (
+    <TableCell className="text-right py-2" data-testid={`week1-${feature}`}>
+      {share !== null && row ? (
+        <div className="flex items-center justify-end gap-2" title={`${row.returned} of ${row.eligible} people new to it came back within a week`}>
+          <span className="tabular-nums whitespace-nowrap">{Math.round(share * 100)}%</span>
+          <span className="text-[11px] text-muted-foreground tabular-nums w-8 text-right">{row.returned}/{row.eligible}</span>
+        </div>
+      ) : isKnownFeature(feature) ? (
+        <span className="text-muted-foreground" title={`Fewer than ${WEEK1_MIN} people new to it have had a full week`}>-</span>
+      ) : null}
+    </TableCell>
   )
 }
 

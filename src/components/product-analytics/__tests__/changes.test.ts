@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { pickNamed, priorCoverage, weekState, wholeDays, type ScatterPoint } from '../changes'
+import { WEEK1_MIN, pickNamed, priorCoverage, week1Share, weekState, wholeDays, type ScatterPoint } from '../changes'
 import type { DailyActiveRow } from '../useProductAnalytics'
 
 const row = (day: string, users: number): DailyActiveRow => ({ day, users, events: users, feature_opens: users })
@@ -92,5 +92,18 @@ describe('pickNamed', () => {
     expect(named.has('lt_first_14_days')).toBe(true)
     expect(named.size).toBeGreaterThan(2)
     expect(named.size).toBeLessThanOrEqual(5)
+  })
+})
+
+describe('week1Share', () => {
+  it('divides by the newcomers who had a full week, so a right answer and its complement differ', () => {
+    expect(week1Share({ feature: 'home', eligible: 8, returned: 6 })).toBe(0.75)
+  })
+
+  it('reads nothing below the floor, a real 0% at it, and nothing for a retired key', () => {
+    expect(week1Share({ feature: 'home', eligible: WEEK1_MIN - 1, returned: 4 })).toBeNull()
+    expect(week1Share({ feature: 'home', eligible: WEEK1_MIN, returned: 0 })).toBe(0)
+    expect(week1Share({ feature: 'lt_home', eligible: 10, returned: 0 })).toBeNull()
+    expect(week1Share(undefined)).toBeNull()
   })
 })

@@ -39,6 +39,13 @@ export interface FeatureAdoptionRow {
   last_seen: string | null
 }
 
+/** People new to a screen with a full week behind them, and how many opened it again that week. */
+export interface FeatureWeek1Row {
+  feature: string
+  eligible: number
+  returned: number
+}
+
 export interface DailyActiveRow {
   day: string
   users: number
@@ -137,6 +144,17 @@ export function useFeatureAdoption(days: number): UseQueryResult<FeatureAdoption
         first_seen: (r.first_seen as string) ?? null,
         last_seen: (r.last_seen as string) ?? null,
       }))
+    },
+  })
+}
+
+export function useFeatureWeek1Return(days: number): UseQueryResult<FeatureWeek1Row[]> {
+  return useQuery({
+    queryKey: ['app_feature_week1_return', days],
+    ...shared,
+    queryFn: async () => {
+      const rows = await call<Record<string, unknown>>('app_feature_week1_return', { p_app: APP, p_days: days })
+      return rows.map((r) => ({ feature: String(r.feature ?? 'unknown'), eligible: num(r.eligible), returned: num(r.returned) }))
     },
   })
 }

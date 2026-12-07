@@ -145,6 +145,35 @@ describe('FeaturesView', () => {
     expect(within(row).getByText('never')).toBeTruthy()
     expect(within(row).queryByText(/100%/)).toBeNull()
   })
+
+  it('reads Week 1 return out of the newcomers, not out of everyone who used the screen', async () => {
+    responses.set('app_feature_adoption', { data: adoption, error: null })
+    responses.set('app_usage_overview', { data: [{ active_users: 40 }], error: null })
+    // 6 of 8 newcomers came back: 75%. Out of the 20 users it would read 30%; the wrong way up, 25%.
+    responses.set('app_feature_week1_return', {
+      data: [{ feature: 'library_products', eligible: 8, returned: 6 }, { feature: 'roleplay', eligible: 4, returned: 4 }],
+      error: null,
+    })
+    wrap(<FeaturesView days={90} />)
+
+    expect((await screen.findByTestId('week1-library_products')).textContent).toBe('75%6/8')
+    // Four newcomers are too few to read: a dash, never 100%.
+    expect(screen.getByTestId('week1-roleplay').textContent).toBe('-')
+    expect(within(screen.getByTestId('feature-adoption')).getByText('Week 1')).toBeTruthy()
+  })
+
+  it('leaves Week 1 out, and says when it will appear, while no screen has enough newcomers', async () => {
+    responses.set('app_feature_adoption', { data: adoption, error: null })
+    responses.set('app_usage_overview', { data: [{ active_users: 40 }], error: null })
+    responses.set('app_feature_week1_return', { data: [{ feature: 'library_products', eligible: 3, returned: 3 }], error: null })
+    wrap(<FeaturesView days={30} />)
+
+    const table = await screen.findByTestId('feature-adoption')
+    await within(table).findByText('Library: products')
+    await screen.findByText(/Week 1 return appears once 5 people new to a screen have had a full week: try 90d\./)
+    expect(within(table).queryByText('Week 1')).toBeNull()
+    expect(screen.queryByTestId('week1-library_products')).toBeNull()
+  })
 })
 
 describe('EventsView', () => {
