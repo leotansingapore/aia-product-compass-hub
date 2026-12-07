@@ -261,6 +261,10 @@ try {
   const wantRows = wantDays.map((d) => [dayLabel(d), String(byDay.get(d) ?? 0)]);
   check(JSON.stringify(tableRows) === JSON.stringify(wantRows), 'the daily table is 30 whole days and matches app_daily_active, quiet days as 0', `${JSON.stringify(tableRows.slice(0, 4))} vs ${JSON.stringify(wantRows.slice(0, 4))}`);
   check(wantRows.some((r) => r[1] === '0'), 'the window holds at least one quiet day to prove the fill', 'no zero day in 30d');
+  // Stickiness averages the days the chart draws; it skipped quiet days until 7 Dec 2026 and read 27% high.
+  const chartMean = Math.round((wantRows.reduce((s, r) => s + Number(r[1]), 0) / wantRows.length) * 10) / 10;
+  const stickyDaily = body.match(/([\d.]+) daily,/)?.[1];
+  check(Number(stickyDaily) === chartMean && Number(truth.dau_avg) === chartMean, 'the stickiness tile averages the daily chart, quiet days as 0', `tile ${stickyDaily} sql ${truth.dau_avg} chart ${chartMean}`);
   await owner.page.getByRole('button', { name: 'Chart', exact: true }).first().click();
 
   // Features: every screen anyone opened in the window, with its head count.
