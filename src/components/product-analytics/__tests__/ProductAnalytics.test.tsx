@@ -160,6 +160,9 @@ describe('FeaturesView', () => {
     // Four newcomers are too few to read: a dash, never 100%.
     expect(screen.getByTestId('week1-roleplay').textContent).toBe('-')
     expect(within(screen.getByTestId('feature-adoption')).getByText('Week 1')).toBeTruthy()
+    // The definition lives in the tip beside the column, not in the card's hint.
+    expect(screen.getByRole('button', { name: 'About Week 1' })).toBeTruthy()
+    expect(screen.queryByText(/Week 1 is the share/)).toBeNull()
   })
 
   it('leaves Week 1 out, and says when it will appear, while no screen has enough newcomers', async () => {

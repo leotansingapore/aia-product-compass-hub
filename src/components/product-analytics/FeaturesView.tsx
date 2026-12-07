@@ -10,12 +10,13 @@
 //      screens that report nothing at all - so an absence in the table is
 //      never mistaken for an absence of users.
 
-import { Fragment, useMemo, useState } from 'react'
+import { Fragment, useMemo, useState, type ReactNode } from 'react'
 import {
   CartesianGrid, Line, LineChart, ReferenceLine, ResponsiveContainer,
   Scatter, ScatterChart, Tooltip, XAxis, YAxis,
 } from 'recharts'
 import { ChevronDown, ChevronUp, EyeOff, Moon } from 'lucide-react'
+import { InfoTip } from '@/components/InfoTip'
 import { Badge } from '@/components/ui/badge'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import { cn } from '@/lib/utils'
@@ -94,9 +95,7 @@ export function FeaturesView({ days }: { days: number }) {
         testId="feature-adoption"
         title="Feature adoption"
         hint={`Reach is the share of the ${nf.format(activeUsers)} people active in this window. Depth is days used per person who used it. ${
-          showWeek1
-            ? 'Week 1 is the share of people new to a screen who opened it again within 7 days.'
-            : week1.isError ? '' : `Week 1 return appears once ${WEEK1_MIN} people new to a screen have had a full week${days < 90 ? ': try 90d' : ''}.`
+          showWeek1 || week1.isError ? '' : `Week 1 return appears once ${WEEK1_MIN} people new to a screen have had a full week${days < 90 ? ': try 90d' : ''}.`
         } Click a row for its daily shape.`}
       >
         {adoption.isLoading && rows.length === 0 ? (
@@ -112,7 +111,12 @@ export function FeaturesView({ days }: { days: number }) {
                   <SortHead label="Reach" k="users" sort={sort} onSort={setSort} align="right" />
                   <SortHead label="Depth" k="depth" sort={sort} onSort={setSort} align="right" />
                   <SortHead label="Came back" k="repeat" sort={sort} onSort={setSort} align="right" />
-                  {showWeek1 && <SortHead label="Week 1" k="week1" sort={sort} onSort={setSort} align="right" />}
+                  {showWeek1 && (
+                    <SortHead
+                      label="Week 1" k="week1" sort={sort} onSort={setSort} align="right"
+                      tip={<InfoTip label="About Week 1" className="-my-1 -ml-1 -mr-2">Share of first-time users who opened the screen again within 7 days.</InfoTip>}
+                    />
+                  )}
                   <SortHead label="Opens" k="opens" sort={sort} onSort={setSort} align="right" />
                   <SortHead label="vs prior" k="trend" sort={sort} onSort={setSort} align="right" />
                   <TableHead className="text-right whitespace-nowrap">Last seen</TableHead>
@@ -242,7 +246,7 @@ function Week1Cell({ feature, row }: { feature: string; row: FeatureWeek1Row | u
 }
 
 function SortHead({
-  label, k, sort, onSort, align = 'left', className,
+  label, k, sort, onSort, align = 'left', className, tip,
 }: {
   label: string
   k: SortKey
@@ -250,10 +254,12 @@ function SortHead({
   onSort: (k: SortKey) => void
   align?: 'left' | 'right'
   className?: string
+  /** An InfoTip, kept outside the sort button so it never joins the button's name. */
+  tip?: ReactNode
 }) {
   const active = sort === k
   return (
-    <TableHead className={cn(align === 'right' && 'text-right', className)}>
+    <TableHead className={cn('whitespace-nowrap', align === 'right' && 'text-right', className)}>
       <button
         type="button"
         onClick={() => onSort(k)}
@@ -266,6 +272,7 @@ function SortHead({
         {label}
         {active && <ChevronDown className="w-3 h-3" aria-hidden />}
       </button>
+      {tip}
     </TableHead>
   )
 }
