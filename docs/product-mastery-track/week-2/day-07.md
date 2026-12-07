@@ -29,7 +29,7 @@ PLP is an ILP. The first 10 years carry the No-Lapse Privilege but require the f
 
 The script:
 
-> *"This plan needs at least 10 years. The reason: in years 1-4, a chunk of your premium goes to charges. From year 5, it's 100% allocated. From year 10, it's 102% with the bonus. If you pull out before year 10, you take a hit. Before we go further, can you commit 10 years to this?"*
+> *"This plan needs at least 10 years. The reason: in year 1, 80% of your premium goes to charges, then 55% in year 2, 50% in year 3 and 8% in year 4. From year 5, it's 100% allocated. From year 10, it's 102% with the bonus. If you pull out before year 10, you take a hit. Before we go further, can you commit 10 years to this?"*
 
 If "no", pivot to APA (lower minimum commitment) or term/GPP (no investment risk).
 
@@ -43,7 +43,7 @@ The script:
 
 If gaps exist, acknowledge:
 
-> *"Let's address the foundation first. PLP is a permanent floor. You'd want HSGM and at least basic CI in place before we layer this. We can talk PLP today as a plan, but we should book a separate appointment for HSGM first."*
+> *"Let's address the foundation first. PLP is long-term cover, guaranteed not to lapse for the first 10 years only if every premium is paid and nothing is withdrawn. You'd want HSGM and at least basic CI in place before we layer this. We can talk PLP today as a plan, but we should book a separate appointment for HSGM first."*
 
 ### Condition 3: Financial picture clear
 
@@ -85,6 +85,8 @@ When the prospect asks "how much should I cover?":
 | S$300/month | S$150,000 |
 | S$400/month | S$200,000 |
 
+This is a rough check before you run iPOS. Cover per dollar depends on age: the 20-year-old examples below get S$200,000 for S$200/month.
+
 [Video 5]
 
 This is a pre-iPOS sense-check. iPOS quote will refine.
@@ -106,7 +108,7 @@ If any of these apply:
 
 When you DO recommend PLP, frame the features as benefits the prospect would value:
 
-> *"Would you like a plan that gives your family 10 years of income security if you're gone, that you can pause if life happens, and that grows even after you stop paying?"* [Video 14]
+> *"Would you like a plan that pays your family a lump sum if you're gone, that cannot lapse in the first 10 years as long as every premium is paid, and whose value can keep growing after you stop paying, although that growth is not guaranteed?"* [Video 14]
 
 This is a single sentence that touches three differentiating features (cover, pause, post-payment growth) and ties them to outcomes the prospect cares about.
 
@@ -138,7 +140,7 @@ If any are missing, the close fumbles. Go back and ask.
 
 # Part 2: The 5-Step Pitch Flow
 
-> **The one idea for Part 2:** Anchor → Juxtapose → Illustrator → Linearise → Choose. The linearisation step is the one most FCs skip, and it's the conversion lever. "$7.8 million at age 100" is too distant to feel real. "$1,445 every month for the rest of your life" lands.
+> **The one idea for Part 2:** Anchor → Juxtapose → Illustrator → Linearise → Choose. The linearisation step is the one most FCs skip, and it's the conversion lever. "$7.8 million at age 100" is too distant to feel real. "$1,445 a month of projected gain, averaged over 45 years, if the illustrated non-guaranteed return is achieved" lands.
 
 By the end of Part 2 you should be able to: deliver the 5 steps in sequence, run the linearisation math live with the prospect's calculator, deploy the GPP-vs-PLP juxtaposition, and close on two budget options.
 
@@ -158,9 +160,9 @@ Anchor   →  Juxtapose     →  Illustrator   →  Linearise   →   Choose
 | 1. Anchor on goal (25X / legacy / freedom) | 4 min | Goal expressed in dollars |
 | 2. Juxtapose vs inferior alternative | 4 min | "I see why PLP is different" |
 | 3. iResource illustrator (3 scenarios) | 6 min | "The numbers look real" |
-| 4. Linearise into monthly profit | 4 min | "$1,400/month, that's real income" |
+| 4. Linearise into monthly profit | 4 min | "$1,400/month of projected gain on average, not guaranteed" |
 | 5. Two-budget-option close | 3 min | Budget picked |
-| **Total** | **~25 min** | **Plan locked** |
+| **Total** | **~21 min** | **Plan locked** |
 
 ## Phase 1: Anchor on the goal
 
@@ -186,7 +188,7 @@ The script for the savings-plan juxtaposition:
 
 The script for the GPP + APA juxtaposition (high-net-worth prospect):
 
-> *"You could buy ProAchiever at $200/month plus GPP at $200/month, same total premium as PLP at $400. APA gets you ~$4.4M at age 100, GPP gets you ~$324K of cash value, total ~$4.7M. PLP at the same premium gets you ~$7M. Different mechanic, different result."* [Video 8, sample numbers]
+> *"You could buy ProAchiever at $200/month plus GPP at $200/month, same total premium as PLP at $400. At the illustrated rates, APA projects ~$4.4M at age 100 and GPP ~$324K of cash value, total ~$4.7M. PLP at the same premium projects ~$7M. None of these projections are guaranteed, and the plans carry different risks. Different mechanic, different result."* [Video 8, sample numbers]
 
 Don't bash the alternative. Show the trade.
 
@@ -201,13 +203,13 @@ Walk three scenarios, in this order:
 
 The structural script:
 
-> *"Mr. Prospect, this is how much you get at age 100. Total premiums paid: ~$28,000. Total returns: ~$7.8 million. And you have all these features: pause for several years with minimal impact, withdraw for car / education / travel, regular withdrawal of $5,000/month from age 65, short-term payment minimum 10 years, lifelong coverage, lifelong returns."* [Video 5]
+> *"Mr. Prospect, this is what the illustration projects at age 100 at the higher illustrated rate. Total premiums paid: ~$28,000. Projected value: ~$7.8 million. None of this is guaranteed; it depends on fund performance. And you have all these features: pause premiums if needed (this ends the 10-year No Lapse Privilege, charges keep being deducted, and a S$50 monthly charge applies in the first 2 years), withdraw for car / education / travel from the 3rd policy year, regular withdrawals from age 65 if the policy value can support them, the option to stop premiums once the policy value can cover the charges, cover to age 100 while the policy value pays the charges, and potential, non-guaranteed investment returns."* [Video 5]
 
 ## Phase 4: Linearise into monthly profit
 
 This is the move most FCs skip. The script:
 
-> *"Take out your calculator. Put in 942,800. Minus 162,000. What's your profit? $780,000. Divide by 45 years, $17,333/year. Divide by 12, that's $1,445 per month. By putting in just $300/month, you're earning $1,400+ every single month in the long term."* [Video 14]
+> *"Take out your calculator. Put in 942,800. Minus 162,000. What's your profit? $780,800. Divide by 45 years, about $17,351/year. Divide by 12, that's $1,445 per month. By putting in $300/month, the illustration projects an average gain of about $1,400 a month over 45 years. That projection is not guaranteed and depends on how the funds perform."* [Video 14]
 
 The formula:
 
@@ -243,13 +245,13 @@ For comparison (juxtaposition):
 
 For prospects who say "let me think":
 
-> *"If you start now versus 10 years from now: pricing is cheaper today, you accumulate more cash value over time, age-related premium increases are avoided."* [Video 11]
+> *"If you start now versus 10 years from now: your money has 10 more years to potentially grow, though returns are not guaranteed, and you apply while you are younger and healthier, when standard terms are more likely."* [Video 11]
 
 Three reasons to start now, all numerical, no emotional pressure.
 
 ## The pacing rule
 
-If you're approaching the 30-minute mark and still in Phase 4 (linearisation), you're losing them. Compress to one budget option, lock the principle, book delivery for next session. **Better to close in two visits than to lose in one.**
+If you're approaching the 30-minute mark and still in Phase 4 (linearisation), you're losing them. Compress to the two budget options, lock the principle, book delivery for next session. **Better to close in two visits than to lose in one.**
 
 ---
 
@@ -294,7 +296,7 @@ If you're approaching the 30-minute mark and still in Phase 4 (linearisation), y
 
 **Why:** The pre-iPOS sense-check: $200 → $100K, $300 → $150K, $400 → $200K [Video 5].
 
-6. **The linearisation example: $942,800 - $162,000 = $780,000, divided over 45 years and 12 months equals what monthly profit?**
+6. **The linearisation example: $942,800 - $162,000 = $780,800, divided over 45 years and 12 months equals what monthly profit?**
 - A) $445/month
 - B) $945/month
 - C) $1,445/month ✓
@@ -312,7 +314,7 @@ If you're approaching the 30-minute mark and still in Phase 4 (linearisation), y
 
 8. **A prospect says "Let me think about it." What is the urgency framing from Video 11?**
 - A) Pressure them with a fake deadline that the price increases tomorrow
-- B) Three numerical reasons: pricing is cheaper today, more cash value accumulates over time, age-related premium increases are avoided ✓
+- B) Three reasons: more years for the money to potentially grow (not guaranteed), cover starts while younger and healthier, and standard underwriting terms are more likely ✓
 - C) Tell them PLP will be discontinued next quarter
 - D) Offer to waive the Year-1 premium charge
 

@@ -47,11 +47,11 @@ The drawings below are the ones that close cases consistently across hundreds of
 
    !Hand-drawn BTIR comparison: one whole-life box doing two jobs badly versus two boxes (Term + APA) each doing one job well
 
-6. **The Term vs Life comparison**: Term pays less, savings reinvested grow to a number that exceeds the life plan's cash value
+6. **The Term vs Life comparison**: Term costs less, and if the difference is invested, the projected value may exceed the life plan's cash value, depending on returns, which are not guaranteed
 
    !Hand-drawn Term vs Life comparison: lower term premium, the savings reinvested compound to a figure above the life plan's cash value
 
-7. **The AIA-vs-S&P-500 / DIY structural list**: no dividend tax, no estate tax, no FX risk, secondary insured, capital-guaranteed floor, multi-fund stewardship
+7. **The AIA-vs-S&P-500 / DIY structural list**: no US estate tax, SGD policy, secondary insured, death benefit of at least premiums paid less withdrawals (not a capital guarantee), multi-fund stewardship
 
    !Hand-drawn AIA-vs-S&P-500 structural advantages list: no dividend tax, no estate tax, no FX risk, secondary insured, capital-guaranteed floor, multi-fund stewardship
 
@@ -65,7 +65,7 @@ The drawings below are the ones that close cases consistently across hundreds of
 
    !Hand-drawn critical illness pit: a downward dip in income during CI recovery, with the CI plan filling the gap
 
-10. **The before / after restructure**. Left side: current policies and total cover/value, right side: new structure with the deltas circled. Mirrors the layout of the [Total Wealth Concept Executive Summary builder](https://growing-age-compass.vercel.app/total-wealth-concept/policy-summary-builder/summaries/executive-summary): Death/TPD, Early CI, CI, and Annual Premium rows with circled gains showing "same budget, more cover."
+10. **The before / after restructure**. Left side: current policies and total cover/value, right side: new structure with the deltas circled, plus the switching costs: surrender losses, benefits given up, new waiting periods and new underwriting. Mirrors the layout of the [Total Wealth Concept Executive Summary builder](https://growing-age-compass.vercel.app/total-wealth-concept/policy-summary-builder/summaries/executive-summary): Death/TPD, Early CI, CI, and Annual Premium rows with circled gains showing "same budget, more cover."
 
     !Hand-drawn whiteboard: left column CURRENT with Death/TPD $500k, Early CI $200k, CI $300k, Annual Premium $8,400. Right column NEW STRUCTURE with the upgraded values and red-circled deltas (+$700k Death, +$300k Early CI, +$400k CI multi-claim, -$1,200 premium). Footer reads SAME BUDGET, MORE COVER.
 
@@ -282,7 +282,7 @@ Numbers to drop here:
 - Singapore inflation: roughly 2.8% p.a.
 - **Net real loss: ~2.75% per year**
 
-> *"That means after 10 years, you've lost 27.5% of your wealth just by keeping it in the bank."*
+> *"That means after 10 years, your bank savings buy about 24% less than they do today."*
 
 ### Risk profile (quick read)
 
@@ -345,7 +345,7 @@ Today: $3,000/month
 At 65: ~$10,000/month   (2.5% inflation × 40 years)
 ```
 
-> *"Roughly $10K a month, just to keep the same lifestyle you have today."*
+> *"Roughly $10K a month at 3% inflation, just to keep the same lifestyle you have today."*
 
 **Step 3: Multiply by the retirement window (have them calculate)**
 
@@ -375,7 +375,7 @@ Let them work it out:
 $2,400,000 ÷ 40 ÷ 12 = $5,400/month in bank savings
 ```
 
-> *"$5,400 a month in cash savings. Mr Prospect, what's your current income? What are your expenses? Is $5,400/month of pure savings even realistic?"*
+> *"$5,000 a month in cash savings. Mr Prospect, what's your current income? What are your expenses? Is $5,400/month of pure savings even realistic?"*
 
 It almost never is. Sit with that for a moment. Then defuse with humour. Agreeability climbs when they laugh:
 
@@ -453,7 +453,7 @@ Wait for the answer. Most arrive at "leave it inside." Confirm with the math:
 
 The 5% dividend yield reveal:
 
-> *"At about a 5% dividend yield on $2.4M, the plan pays you roughly $10K/month, exactly the income you wanted. AND the capital doesn't drop. It stays at $2.4M while you're drawing the $10K/month. Like a cake you keep eating that never gets smaller."*
+> *"At about a 5% dividend yield on $2.4M, the plan pays you roughly $10K/month, exactly the income you wanted. The fund aims to pay 4 to 5% a year, but the payout and the capital are not guaranteed. Payouts can come out of capital and reduce the unit price, so the capital can fall."*
 
 The three-birds-one-stone close:
 
@@ -461,7 +461,7 @@ The three-birds-one-stone close:
 >
 > *One, you get the $10K/month retirement income for life.*
 >
-> *Two, the $2.4M capital is preserved. Lifelong. Not depleting.*
+> *Two, you draw the income without selling down the plan on a fixed schedule, though the capital value is not guaranteed and can fall.*
 >
 > *Three, when you pass on, that $2.4M becomes the inheritance for your kids and loved ones. It's not 'either income or legacy'. It's both."*
 
@@ -546,7 +546,7 @@ Surface the layered cost:
 ### AIA's proven track record (cite verifiable sources)
 
 Bring up the Investing [Success & Track Record deck ](https://docs.google.com/presentation/d/1-sPSsB7zH_-e3PnagGKjwr2toHfkrAkWWO7w2-NiBH4/edit?slide=id.g3e2f672db71_0_0#slide=id.g3e2f672db71_0_0)
-Explain how AIA has been showing superior performance compared to other companies, show some good track record and how the funds have even been beating the market.
+Show the funds' published performance from AIA's fund factsheets, with dates and the comparison benchmark, and say clearly that past performance is not necessarily indicative of future performance.
 
 !Pasted image 20260518162033.png
 
@@ -564,13 +564,13 @@ The conceptual sell is done in Phase 3. Phase 4 is where you show the projected 
 
 Pull up the illustrator on the agreed monthly amount (from the Phase 2 whiteboard, that was $1,000/mo). Walk the prospect through the projected values year by year, anchoring the 5% dividend yield assumption.
 
-> *"Here's what $1,000/month looks like in the illustrator. Total premium going in over 40 years: $480,000. Projected fund value at 65: about $2.4 million. At a 5% dividend yield, that pays you the $10K/mo we worked out earlier, while the $2.4M capital stays intact."*
+> *"Here's what $1,000/month looks like in the illustrator. Total premium going in: about $468,000. Projected policy value at 65 at the illustrated 8% return: about $2.1 million. If the fund paid 5% a year on $2.1M, that would be close to $9K a month. The fund aims for 4 to 5%, and neither the dividends nor the capital are guaranteed."*
 
 ### Cost-of-delay shock (anchor the urgency on illustrator numbers)
 
 > *"The math at $1,000/month works because you're starting now. What do you think happens if you wait 5 or 10 years? How many percent do you think it will reduce by?" (let them guess a little bit here)
 
-The real answer: the returns actually drop by around 50% 
+The real answer: a 5-year delay cuts the projected value at 65 by roughly 30%, and a 10-year delay by around half. Show both in the illustrator.
 
 If $1,000/mo is too high right now, you can change it to be a more reasonable number, based on the client's budget. 
 
@@ -582,10 +582,10 @@ Then, ask them how much do they prefer for retirement.
 
 You can demonstrate how flexible the plan is by playing around with the illustrator:
 
-- **Premium holidays**: *"Pay for 10 years only ($60K in), let it compound inside the plan, value at 65 is around $654,000. Even if life happens and you stop paying after 10 years, you still get a 10x return."*
-- **Regular withdrawals at retirement**: *"You don't have to take it as a lump sum. You can draw $7,500/month till you're 80+, or $10,000/month till 75. So $500/mo of savings now turns into $10K/mo of retirement income later."*
+- **Premium holidays**: *"Pay at least 11 years so the 10-year IIP ends, then stop. The illustrator shows the projected value at 65 at the assumed return, and you should show the 4% projection too. Neither is guaranteed. Stop after only 10 premiums and the IIP charges keep applying."*
+- **Regular withdrawals at retirement**: *"You don't have to take it as a lump sum. At the illustrated 8% return, the illustrator shows draws of about $7,500/month to past 80, or $10,000/month to 75. These are projections, not guarantees, so show the 4% figures as well."*
 - **Ad-hoc withdrawals**: *"Life happens. Age 35: $50K for house downpayment. Age 45: $50K for car. Age 55: $100K for kids' education. Returns are slightly lower but still substantial."*
-- **Payment pauses**: *"If you have a hard year, pause 1-2 years, resume when ready. The plan allows you to activate premium holidays, for 1 year after the 5th year, or you can pause indefinitely after the 10th year"* - you can close bigger cases if you just frame it as a plan that you can stop paying after the 10th year.
+- **Payment pauses**: *"If you have a hard year, pause 1-2 years, resume when ready. The plan gives you a Premium Pass after every 5th annual premium (one pass on a 10-year IIP, up to 12 months) with no premium holiday charge. Once the IIP ends, after the 11th annual premium, a pause has no premium holiday charge, but other charges keep coming out of the policy value, the Special Bonus stops, and the policy lapses if the value reaches zero"* - be clear that this is a regular premium plan meant to be paid for the full term. Premium Pass and premium holidays are a safety net for a hard year, not a reason to commit to a premium the client cannot sustain.
 
 ### Dividend mode: the post-IIP mechanic
 
@@ -593,7 +593,7 @@ Once the **IIP ends** (year 11 onwards on a 10-year IIP; dividends are reinveste
 
 - Dividends pay out quarterly
 - Capital stays invested
-- The plan keeps paying for the rest of the client's life
+- The plan can keep paying while the policy is in force, but the dividend rate and frequency are not guaranteed and dividends may be paid out of capital
 - The death benefit transfers to the next generation
 
 However, it would be more fruitful for the client to only withdraw the dividends eventually at retirement, once the policy value has accumulated to a sizeable amount.  The more they delay dividends, the higher the monthly dividends become. 
@@ -611,7 +611,7 @@ Then walk through the five reframes. Have the prospect's actual DIY setup in you
 
 !Pasted image 20260518163344.png
 
-#### 1. No currency risk (SGD-denominated, fund-level hedging)
+#### 1. Less personal currency hassle (SGD policy; check each fund's own currency exposure and hedging in the fund summary)
 
 > *"If you're buying S&P 500 or any US-listed ETF, you're holding USD exposure. USD has been weakening recently. Over 40 years, currency movement on $2.4M is not small. That's where 20-30% of your wealth can quietly disappear if SGD strengthens against USD long-term.*
 >
@@ -623,21 +623,21 @@ Then walk through the five reframes. Have the prospect's actual DIY setup in you
 >
 > *Run the math on the retirement number we just calculated. $10K/month × 12 × 20 years of retirement = $2.4M in lifetime dividends. 30% of that is $720K, gone to US tax, before you spend a cent.*
 >
-> *APA's dividend stream is in SGD, paid from a Singapore-domiciled plan. Zero dividend withholding."*
+> *Payouts reach you in SGD with no withholding at your end, though US dividends inside the underlying funds may still be taxed at fund level, which shows up in the fund's returns. For your own tax position, check with a tax adviser."*
 
 #### 3. No US estate taxes
 
 > *"If you hold US-situs assets (US-listed stocks, ETFs, real estate) and you pass on, the US imposes estate tax above $60,000. Brackets run up to 40%. On a $2.4M US-asset portfolio, your estate could lose $700K+ before your family sees it.*
 >
-> *APA is a Singapore policy. No US estate tax exposure. The full policy value transfers to your nominated beneficiaries."*
+> *APA is a Singapore policy, so US estate tax on US-situs assets does not apply to it. The policy passes to your nominated beneficiaries, or, if you appoint a secondary insured instead, to that person. You cannot have both on the same policy."*
 
 #### 4. Secondary insured: inherit a managed policy, not a pile of cash
 
 > *"Here's the part most people don't think about. If you pass on tomorrow and your wife inherits your Moomoo / IBKR / crypto wallet / robo-advisor account, does she know how to manage it? Most spouses don't. What happens next is predictable: she cashes everything out, sits on the money in the bank, maybe buys something she shouldn't. The portfolio is gone within 2-3 years.*
 >
-> *APA has a feature called the secondary insured. You name your spouse, child, or family member as a secondary insured at signup. When you pass on, the policy doesn't liquidate. It continues. AIA keeps managing it. Your wife inherits a managed plan that's still paying out, not a cash lump sum she has to figure out.*
+> *APA has a feature called the secondary insured. You can name your spouse, or a child below age 16, as the secondary insured, at application or later while you are alive. When you pass on, subject to AIA's approval, the secondary insured becomes the new insured and the policy continues instead of paying out. Riders end and premiums still need to be paid. Your wife inherits a managed plan, not a cash lump sum she has to figure out.*
 >
-> *That's worth a lot more than the 1% fund management fee. That's a guarantee your $2.4M doesn't get mismanaged by people who don't have the skills to run it."*
+> *That's worth a lot more than the 1% fund management fee. That helps protect your plan from being cashed out or mismanaged by people who don't have the skills to run it, though its value still moves with the funds."*
 
 #### 5. S&P 500 isn't always the safest: global diversification across cycles
 
@@ -665,7 +665,7 @@ Goal of Phase 4: get the option close, get buy-in on a monthly amount, confirm t
 
 ### Reinforce with the long-term loyalty bonuses (Welcome + Special)
 
-Once the prospect picks a tier, sweeten the decision by surfacing the two bonus mechanics. APA layers them ON TOP of the projected fund returns. Most prospects don't know this, and most cross-shopped competitors don't have anything equivalent.
+Once the prospect picks a tier, sweeten the decision by surfacing the two bonus mechanics. These bonuses are paid into your policy as extra units, and they are already included in the projected values you just saw. Most prospects don't know this, and most cross-shopped competitors don't have anything equivalent.
 
    !Hand-drawn Welcome + Loyalty bonus stack: 15%/18%/20% Y1–3 then 5% Y10–20, 8% Y21+, with the dollar receipts circled at the bottom
 
@@ -688,7 +688,7 @@ For a $12,000/year premium (illustrative, verify exact tier in iPOS):
 
 After the Welcome Bonus, the loyalty bonuses kick in:
 
-> *"Then from Year 10 onwards, every single year, AIA gives you a 5% Special Bonus on your annualised premium. And from Year 21 onwards, that steps up to 8% per year, for the rest of the policy."*
+> *"Then from Year 10 onwards, every single year, AIA gives you a 5% Special Bonus on your annualised premium. And from the 21st annual premium onwards, that steps up to 8% of each premium you pay, for as long as you keep paying premiums."*
 
 #### The "make a guess" close
 
@@ -698,7 +698,7 @@ This is the move that lands the bonus structure emotionally:
 
 Let them guess. Most pick the $6,360 because it's the bigger upfront number. Then reveal:
 
-> *"Actually, the recurring one is bigger. If you hold this to 60+, the Special Bonus alone adds up to about $45,000 in your lifetime, on this tier. And here's the part most people don't see: if your spouse is named as the secondary insured, the policy continues to your kids' generation, another 40+ years of those bonuses landing in their account. So it's not $45K once. It's $45K + another $45K for the next generation. That's $90K of bonuses on a single policy."*
+> *"Actually, the recurring one is bigger. If you keep paying premiums to 65, the Special Bonus alone adds up to about $25,800 on this tier. And here's the part most people don't see: if you appoint a secondary insured, the policy can continue after you pass on, up to the original maturity date, and the Special Bonus keeps being paid only as long as premiums keep being paid. So it's not $45K once. It's $45K + another $45K for the next generation. That's $90K of bonuses on a single policy."*
 
 > *"That bonus stack is what DIY platforms structurally can't replicate. Plus the dividend $10K/month we already worked out. Plus the $2.4M capital being preserved. All on the same plan."*
 
@@ -708,9 +708,9 @@ This is the value-stack moment, not a re-pitch. It reinforces the choice they ju
 
 If the prospect raises *"but doesn't APA have higher charges than [competitor]?"*, surface the fees curve:
 
-> *"In APA's first few years, the supplementary charge runs at 3.9%, but it drops to 0% after Year 10. Meanwhile, the Welcome Bonus is sitting on top of your premium, so on net, the early-year charge is more than offset by the bonus.*
+> *"For the first 10 years, until the 11th annual premium is paid, a supplementary charge of 3.9% a year of the regular premium policy value applies, and it stops after that. The Welcome Bonus helps early on but does not offset this charge, so check the total in the illustration.*
 >
-> *Competitors? They typically have lower charges in the first 10 years, but a perpetual platform fee (around 1% per year) that NEVER stops. On a $1M portfolio that's $10K/year. Over 60 years of holding the plan, that's hundreds of thousands of dollars of charges. APA's curve flips: high-ish early, zero from Year 11 onwards. Their curve flips the other way: low-ish early, escalating in absolute terms for life."*
+> *Competitors? They typically have lower charges in the first 10 years, but a perpetual platform fee (around 1% per year) that NEVER stops. On a $1M portfolio that's $10K/year. Over 60 years of holding the plan, that's hundreds of thousands of dollars of charges. APA's curve: the supplementary charge stops once the 11th annual premium is paid, but the fund management charge and any benefit charge continue for as long as you hold the plan. Their curve flips the other way: low-ish early, escalating in absolute terms for life."*
 
 Don't bring this up unless they probe it. Leading with charges shifts the conversation away from value.
 
@@ -754,7 +754,7 @@ Caveat to state honestly: *"This assumes you hold to age 65 and invest long-term
 
 !Pasted image 20260518165658.png
 
-> *"The surrender value number is AFTER all fees and charges. No hidden fees. No hidden charges. What you see is what you get."*
+> *"The surrender value in the illustration is after all current fees and charges. It is a projection at the illustrated rates of return, not a guarantee, and AIA can revise the fees with notice."*
 
 Walk through the actual distribution cost:
 
@@ -769,7 +769,7 @@ Transparency builds the trust that handles the close. Show value vs alternatives
 
 ### Closing the quotation walkthrough
 
-> *"So based on these numbers, you invest $400/mo, you get $1.2M at retirement, after all the fees and charges"*
+> *"So based on these projections at the illustrated rate, $440/mo could grow to about $1.2M at retirement, after all current fees and charges. At the lower illustrated rate it is much less, and neither is guaranteed"*
 
 ---
 
@@ -789,7 +789,7 @@ Use the slides [here](https://docs.google.com/presentation/d/1i9Gves7TCONvLmuD4j
 | Route | Monthly cost |
 |---|---|
 | Private investment consultant | $3,000-4,000/month for ONE person |
-| **AIA via APA** | $38/month total, full professional team |
+| **AIA via APA** | About $26/month of distribution cost, plus the plan charges shown in the illustration, for a full professional team |
 
 Why AIA can do it so cheaply: **scale**. 1M+ policyholders, hundreds of consultants, hundreds of millions to billions under management. The cost spreads across the volume.
 
@@ -816,7 +816,7 @@ vs APA: **unlimited free fund switching.** Switch US → Healthcare → China �
 
 The first two circles are quantitative. This one is qualitative, and usually the most decisive.
 
-> *"I have friends who, once the market opens at 10pm, become very blackface afterwards if they lost money."*
+> *"I have friends who, once the market opens at 10pm, become very moody afterwards if they lost money."*
 
 The DIY emotional cycle:
 
@@ -845,7 +845,7 @@ Personal-life callback (use their actual hobby from Phase 1):
 
 #### Circle 4: Cost of Hiring a Personal Financial Planner
 
-> *"If you hired your own investment consultant, you'd pay a lot. Over here, it's FREE."*
+> *"If you hired your own investment consultant, you'd pay a lot separately. Here, my advice and reviews are paid for out of the distribution cost you saw in the illustration, with no extra fee on top."*
 
 What the FC actually delivers, included:
 
@@ -867,17 +867,17 @@ Frame the decision as a binary, not a yes/no on a product:
 | Option A | Option B |
 |---|---|
 | Learn everything yourself | Hire expert to manage it |
-| Waste money + time learning | Negligible fees ($38/mo all-in) |
+| Waste money + time learning | Low distribution cost (about $26/mo) |
 | Emotional stress | Proven AIA track record |
 | High DIY fees | Free advisor support (me) |
 | Trial-and-error | Peace of mind |
 
 > *"Most people choose B. There's nothing wrong with A. It's just that B is a good starting point. If you become very confident at investing later, you can always do A on the side. But for now, B is the cleanest way to get started."*
 
-### The Zero-Fees structure (anchor the affordability)
+### The fee structure (anchor the affordability)
 !Pasted image 20260518171708.png
 
-APA has none of the friction items most ILPs charge:
+APA has none of these friction items that many ILPs charge. It does have charges, and you show them too: a 3.9% a year supplementary charge until the 11th annual premium, the fund management charge, a 5% charge on top-ups, and surrender, withdrawal, premium holiday and premium reduction charges during the IIP.
 
 | Charge | APA |
 |---|---|
@@ -908,7 +908,7 @@ This reinforce the close even further
 
 **1. Start early**
 
-> *"I have clients who started at 45, putting in $1,000/month. Seems high, right? But they're only getting back $500K. You're starting at 25, putting in just $600/month, and getting back $1.4 million."*
+> *"I have clients who started at 45, putting in $1,000/month. Seems high, right? But they're only getting back $500K. You're starting at 25, putting in $600/month, and at the illustrated rate the projection is about $1.4 million, though that is not guaranteed."*
 
 **2. Save first, spend later**
 
@@ -933,7 +933,7 @@ By this point in the appointment, the prospect has said yes 8-10 times in micro-
 - *"Outsourcing makes sense"* (Phase 3)
 - *"Monthly is fine"* (Phase 4)
 - *"Option B sounds smarter"* (Phase 5B Option A/B)
-- *"DBS is my bank"* (Phase 1, used at Phase 7)
+- *"DBS is my bank"* (Phase 5B)
 - *"$600 a month works"* (Phase 4 option close)
 
 The Phase 5B close isn't asking for the sale. It's collecting these into the formal close. You're confirming a decision they've already made.  Send them the remote authentication if its a zoom closing, or sign on the application
@@ -961,7 +961,7 @@ Done. The case is closed.
 
 3. **The Phase 2 Retirement Lifestyle Calculator shocks the prospect with what number?**
 - A) The cost of inflation only
-- B) Roughly $6,858/month of bank savings needed to retire at 65 with $3.29M (working from a $4K-today retirement income inflated at 2.5% over 20 years) ✓
+- B) Roughly $6,858/month of bank savings needed to retire at 65 with $3.29M (working from a $4K-today retirement income inflated at 2.5% for 40 years to age 65, then drawn for 20 years) ✓
 - C) The supplementary charge of 3.9%
 - D) The cost of a private investment consultant
 
@@ -977,15 +977,15 @@ Done. The case is closed.
 
 5. **In Phase 4, the cost-of-delay math says a 5-year delay costs the prospect roughly how much?**
 - A) $200K total
-- B) $1M of projected ending value = $200K/year = $16,667/month of future wealth forfeited ✓
+- B) Roughly 30% of the projected value at 65, about $600K on the $1,000/mo illustration ✓
 - C) $50K
 - D) Nothing, they can always catch up
 
-**Why:** Start at 25 → $3M. Wait 5 yrs → only $2M. The $1M gap = $200K/yr = $16,667/mo of forfeited future wealth.
+**Why:** Compounding does most of its work in the last years, so losing the first 5 cuts roughly 30% off the projected value at 65 (about $2.1M down to about $1.5M on the $1,000/mo illustration), and losing 10 cuts about half. Show it in the illustrator; neither figure is guaranteed.
 
 6. **What is the Phase 4 option-close structure?**
 - A) Take it or leave it
-- B) Three tiers: $500 ("you'll need to top up later") · $600 ("sweet spot") · $700 ("set-and-forget"). Anchor below $500 as "probably not effective." ✓
+- B) Three tiers: $500 ("starting point; the regular premium cannot be increased later") · $600 ("sweet spot") · $700 ("set-and-forget"). Anchor below $500 as "probably not effective." ✓
 - C) One option only
 - D) Five options
 
@@ -993,31 +993,31 @@ Done. The case is closed.
 
 7. **What is the Phase 5 Interactive Calculation Technique?**
 - A) Show them the spreadsheet you've prepared
-- B) Hand the prospect the calculator and walk them through 3 steps yourself: $1,416,700 − $288,000 → ÷ 40 yrs → ÷ 12 mo = $2,351/mo. **The impact is 10x stronger when they calculate it themselves** ✓
+- B) Hand the prospect the calculator and walk them through 3 steps yourself: $1,250,100 − $211,200 → ÷ 40 yrs → ÷ 12 mo = about $2,164/mo. **The impact is 10x stronger when they calculate it themselves** ✓
 - C) Skip the math entirely
 - D) Quote the projected value only
 
 **Why:** When the FC computes it, the prospect listens. When the prospect computes it, they own it. The 10x impact difference is the difference between "interesting" and "I want this".
 
-8. **In Phase 5, the distribution cost of APA works out to roughly how much per month?**
+8. **In Phase 5, the distribution cost on the $440/month quote works out to roughly how much per month?**
 - A) $200/month
-- B) $38.75/month all-in ($18,583 over 40 years ÷ 40 ÷ 12), vs $200-500/month for a private investment advisor ✓
+- B) About $26/month of distribution cost ($12,583 over 40 years ÷ 40 ÷ 12), vs $3,000-4,000/month for a private investment consultant ✓
 - C) $500/month
 - D) $1,000/month
 
-**Why:** $18,583 ÷ 40 yrs ÷ 12 mo = $38.75/mo. The transparency-and-comparison move is what unlocks the value-prop in Phase 5B.
+**Why:** $12,583 ÷ 40 yrs ÷ 12 mo = about $26/mo. That is the distribution cost only; the plan's other charges are in the illustration. The transparency-and-comparison move is what unlocks the value-prop in Phase 5B.
 
-9. **The Phase 5B Three Cost Circles framework compares APA against what three real-world alternatives?**
+9. **The Phase 5B Four Cost Circles framework compares APA against what four real-world costs?**
 - A) Term life, whole life, ILP
-- B) Cost of professional management ($3-4K/mo vs $38), DIY trading fees ($200-300/mo vs $0), and time + emotions (4-6 hrs/day vs automated) ✓
+- B) Professional management ($3-4K/mo vs about $26 of distribution cost), DIY trading fees ($200-300/mo vs free fund switching), time + emotions (4-6 hrs/day vs automated), and hiring a personal financial planner (included) ✓
 - C) AIA, Prudential, Great Eastern
 - D) Cash, stocks, bonds
 
-**Why:** Two quantitative circles + one qualitative circle (time and emotional cost). Use the prospect's actual hobby from Phase 1 to make Circle 3 hit personally.
+**Why:** Two quantitative circles, one qualitative circle (time and emotional cost), and the planning service the client gets included. Use the prospect's actual hobby from Phase 1 to make Circle 3 hit personally.
 
 10. **The Phase 5B final close is structured as Option A vs Option B. What's Option B?**
 - A) "Buy the cheapest plan"
-- B) Hire expert to manage it: negligible fees ($38/mo), proven track record, free advisor support, peace of mind ✓
+- B) Hire expert to manage it: low distribution cost (about $26/mo), proven track record, free advisor support, peace of mind ✓
 - C) "Wait and think about it"
 - D) "Buy multiple plans"
 

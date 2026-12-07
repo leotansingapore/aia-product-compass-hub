@@ -9,7 +9,7 @@ tags: [product-mastery-track, week-6, solitaire-pa]
 ---
 # Day 1: Solitaire PA Foundations: Universal-Fit + Partial-Disability Gap
 
-> **Today's frame:** Solitaire PA sits between the hospital plan and the life/CI cover. It's universally suitable. Almost every prospect has a gap here. The signature pitch is the partial-disability gap diagram: TPD claims trigger only on lose-two-of-any. The Schedule of Indemnity pays on lose-one (single finger, single eye, single ear, fracture-with-non-union).
+> **Today's frame:** Solitaire PA sits between the hospital plan and the life/CI cover. It suits most prospects aged 16 to 70. Almost every prospect has a gap here. The signature pitch is the partial-disability gap diagram: TPD claims need a double loss or total and permanent inability to work. The Schedule of Indemnity pays on lose-one (single finger, single eye, single ear, fracture-with-non-union).
 
 ---
 
@@ -23,7 +23,7 @@ By the end of Part 1 you should be able to describe Solitaire PA in two sentence
 
 ## What Solitaire PA actually is
 
-A SGD-denominated, **yearly-renewable Personal Accident plan** issued by AIA. Covers death, dismemberment, partial disability, accident medical reimbursement, TCM, and various accident-specific benefits. **No medical underwriting**, guaranteed issue.
+A SGD-denominated, **yearly-renewable Personal Accident plan** issued by AIA. Covers death, dismemberment, partial disability, accident medical reimbursement, TCM, and various accident-specific benefits. **No medical check-up required**, but every application is still subject to AIA's underwriting and acceptance, and yearly renewal is not guaranteed.
 
 Definition of "accident", memorise:
 
@@ -46,11 +46,11 @@ Specific exposures **policy-extended in**:
 
 Don't lead with a slogan. Open with a discovery question that surfaces the prospect's own thinking:
 
-> *"Out of curiosity, if your kid sliced their hand chopping veg and needed stitches at KK Hospital tomorrow, do you know if any of your existing policies actually pay for that?"*
+> *"Out of curiosity, if you sliced your hand chopping veg and needed stitches at the polyclinic tomorrow, do you know if any of your existing policies actually pay for that?"*
 
 Most prospects pause. Then bridge:
 
-> *"That's the gap Solitaire PA fills: outpatient injury, food poisoning, insect bites, partial-disability events. Your hospital plan only kicks in if you're warded six hours or have surgery. Your life and CI only trigger on the catastrophic stuff. Everything in between sits in this product."*
+> *"That's the gap Solitaire PA fills: outpatient injury, food poisoning, insect bites, partial-disability events. Your hospital plan only kicks in if you're warded six hours or have surgery. Your life and CI only trigger on the catastrophic stuff. Accident costs in between, from stitches to partial disability, are what this product is built for."*
 
 The brochure framings (use sparingly, as flavour):
 
@@ -78,7 +78,7 @@ The brochure framings (use sparingly, as flavour):
 | 1 | **S$0.62/day** | Plan 1 daily cost (Class 1-2, age 16-65, 9% GST) [Brochure p.1, p.3] |
 | 2 | **Up to S$2.25M** | Plan 4 max payout for serious disability/dismemberment [Brochure p.2, PS p.1] |
 | 3 | **24/7 worldwide** | Coverage scope [Brochure p.1] |
-| 4 | **No medical underwriting** | Guaranteed issue [Brochure p.1, Video 8] |
+| 4 | **No medical check-up** | Applications still subject to AIA's underwriting and acceptance [Brochure p.1, p.4] |
 
 Plus the issue ages: **16–70 last birthday** for new entries, renewals to age 79, terminates at age 80 [PS p.2, p.13].
 
@@ -92,8 +92,8 @@ Every prospect:
 - Office worker (Class 1-2): low-risk but still needs cover for weekend activities, commute, food poisoning
 - Manual labour (Class 3-4): higher claim probability, the loaded premium is justified
 - Active lifestyle (cycling, sports): essential
-- Parents of young children: one stitches event = S$280 you'd pay out of pocket
-- Pre-retirees: cover steps down at 75, get it now while still cheap
+- Parents: you're the earner the household leans on, and for children under 16 AIA Star Protector Plus is 10% off when you hold Solitaire PA Plan 2 and above
+- Pre-retirees: new entry closes at 70 and basic cover halves at 75, so the window to start is limited; premiums are reviewed and move to the age 66 to 79 rate at 66
 - Frequent travellers: 24/7 worldwide, covers overseas accidents
 
 ## Who this plan is NOT for
@@ -157,7 +157,7 @@ Aggregate cap: **125% of insured amount per accident** [PS p.4].
 
 ## The verbatim scripts
 
-> *"Death coverage: you have to lose two legs, two arms, or two eyes. Accident plan: just one finger."* [Video 3]
+> *"TPD coverage: you have to lose two legs, two arms, or two eyes. Accident plan: just one finger."* [Video 3]
 
 > *"Your term plan covers total permanent disability. That means losing two arms, two legs, or two eyes. But what happens if you fracture a bone or lose just one finger? That won't trigger your TPD coverage, but it still impacts your life and income. That's where accident coverage becomes essential."* [Video 5]
 
@@ -187,7 +187,7 @@ This is the live demo move. Using **Plan 4 Benefit 4 insured amount = S$750,000*
 
 The script:
 
-> *"Let me show you the math live. Plan 4: your Benefit 4 insured amount is S$750,000. If you lose just ONE finger phalanx, that's a 5% payout. S$37,500 to you. None of your existing covers pay for this."*
+> *"Let me show you the math live. Plan 4: your Benefit 4 insured amount is S$750,000. If you lose just ONE finger phalanx, that's a 5% payout. S$37,500 to you. Unless you already hold an accident plan, your life and TPD cover won't pay for this, so let's check what you have."*
 
 Pull up the calculator if needed. The number lands.
 
@@ -195,7 +195,7 @@ Pull up the calculator if needed. The number lands.
 
 The signature concept reframes Solitaire PA from "cheap minor cover" into the only place a partial-disability event is paid out at meaningful sums.
 
-> *"Most pre-retirees I sit with end up paying hundreds a month for death and TPD cover that almost never triggers, and nothing for the partial-disability cover that's actually the most likely to trigger. Solitaire PA fixes that inversion."*
+> *"Most pre-retirees I sit with already pay for death and TPD cover, and have nothing for partial disability from accidents. Solitaire PA adds that layer on top of the death and TPD cover you already have."*
 
 ## When NOT to pull out the gap diagram
 
@@ -206,7 +206,7 @@ The signature concept reframes Solitaire PA from "cheap minor cover" into the on
 ---
 
 ## Quiz
-1. **According to Day 1, what makes Solitaire PA universally suitable for every prospect?**
+1. **According to Day 1, why does Solitaire PA fit most prospects?**
 - A) It pays a death benefit larger than any term plan
 - B) It fills the outpatient gap and the partial-disability gap that hospital plans and life/CI plans both miss ✓
 - C) It is a Medisave-approved policy
@@ -244,7 +244,7 @@ The signature concept reframes Solitaire PA from "cheap minor cover" into the on
 - C) S$371.82 per year, S$1.02/day
 - D) S$595.93 per year, S$1.63/day
 
-**Why:** Brochure p.3 lists Plan 1 basic at S$224.11/year for Class 1-2 ages 16-65, which divides to approximately S$0.62/day.
+**Why:** Brochure p.3 lists Plan 1 basic at S$224.11/year for Class 1-2 ages 16-65, which AIA's brochure quotes as from S$0.62 a day.
 
 6. **At Plan 4 with Benefit 4 (Accidental Dismemberment and Burns) insured amount of S$750,000, what is the payout for the loss of one finger phalanx (5%)?**
 - A) S$7,500
@@ -276,7 +276,7 @@ The signature concept reframes Solitaire PA from "cheap minor cover" into the on
 - C) To disclose the policy's exclusions
 - D) To request a referral
 
-**Why:** The closing line "Want me to show you what Plan 1 to Plan 4 look like side by side?" elicits a yes and transitions into Phase 4 of the pitch flow.
+**Why:** The closing line "Mind if I sketch out what Plan 1 and Plan 4 look like side by side?" elicits a yes and transitions into Phase 4 of the pitch flow.
 
 10. **Scenario: a 34-year-old office worker (Class 1) cycles to work, plays weekend football, and has two children. He has HSGM and a term life plan but no PA. Based on Day 1, what is the most accurate framing?**
 - A) He doesn't need PA because his hospital plan covers all medical events

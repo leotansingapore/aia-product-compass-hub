@@ -74,13 +74,13 @@ Then the discipline angle, cushion first:
 
 | Factor | Impact |
 |---|---|
-| Currency risk | ~5% USD depreciation per year vs SGD historically |
+| Currency risk | ~1% USD depreciation per year vs SGD over the past two decades; global funds inside APA carry currency risk too |
 | US estate tax | Up to 40% above USD 1M threshold |
 | US dividend withholding (foreigners) | 30% |
 
-> *"If your account value is more than $1 million, US estate tax is 40%. For AIA, no estate tax. We're literally an insurance company.*
+> *"If you hold US stocks directly, US estate tax can apply to amounts above a USD 60,000 exemption, at rates up to 40%. Singapore has no estate duty; for your own case, check with a tax adviser.*
 >
-> *Dividend tax is 30% for US stocks. We don't have a dividend tax at all."*
+> *Dividend tax is 30% for US stocks held directly. Inside the funds, withholding tax on US dividends still applies at the fund level, so for your own situation it's worth checking with a tax adviser."*
 
 ### The historical reference:
 
@@ -92,7 +92,7 @@ Then the discipline angle, cushion first:
 
 ### The reframe (cushion first):
 
-> *"Totally fair. ETFs are genuinely a great tool, and a lot of my own portfolio sits there too. The way I'd frame the difference: an ETF is a tool, APA is a service. There are thousands of ETFs. How do you decide which one, when to switch, when to rebalance, when to add bonds, when to take risk off the table? APA is a fund-of-funds curated by AIA's investment team, with free fund switching inside the policy. ETFs cost a transaction fee on every buy and sell."*
+> *"Totally fair. ETFs are genuinely a great tool, and a lot of my own portfolio sits there too. The way I'd frame the difference: an ETF is a tool, APA is a service. There are thousands of ETFs. How do you decide which one, when to switch, when to rebalance, when to add bonds, when to take risk off the table? APA is an investment-linked plan where you can pick AIA Elite Funds managed by AIA Investments, Guided Portfolios built on Mercer's insights, or retail funds, and switch between them inside the policy. ETFs cost a transaction fee on every buy and sell."*
 
 ### The discipline angle:
 
@@ -124,7 +124,7 @@ The trial close at the end lets the prospect tell you whether the service piece 
 >
 > *Year 11: the supplementary charge goes to zero. Permanently.*
 >
-> *The bonuses (5% from year 10, 8% from year 21) keep paying for the life of the plan.*
+> *The bonuses (5% from year 10, 8% from year 21) keep coming for as long as you keep paying your regular premiums.*
 >
 > *At $12k/year premium, by roughly year 34 the cumulative bonuses pass the cumulative charges. From there on, the net economics flip in your favour. At the minimum $2.4k/year premium, that crossover sits closer to year 40."*
 
@@ -132,9 +132,9 @@ The trial close at the end lets the prospect tell you whether the service piece 
 
 > *"Compare this to a platform like iFAST charging roughly 1% perpetual. Sounds cheaper, right?*
 >
-> *On a $1 million portfolio, that's $10,000 a year. Forever. APA is $0 after year 10.*
+> *On a $1 million portfolio, that's $10,000 a year on top of fund costs. APA's 3.9% supplementary charge stops after year 10, though fund management and benefit charges continue, as they do on any fund.*
 >
-> *Over a 60-year hold, APA returns about $1.2 million MORE than a 1% perpetual-fee platform."*
+> *In one illustration at the same assumed return over a 60-year hold, APA ends up about $1.2 million ahead of a 1% perpetual-fee platform. That's an illustration, not a promise, because returns aren't guaranteed."*
 
 > *"Even APA can literally be cheaper than a robo-advisor in the long term."*
 
@@ -159,11 +159,11 @@ The competitor matrix (memorise: this is the structural close for cross-shoppers
 | Company / Product | Charge after IIP |
 |---|---|
 | **AIA Pro Achiever (post-IIP)** | **0%** |
-| FWD Invest Plus | **1.2% p.a. LIFELONG** supplementary charge from month 25 (year 2) onwards |
+| FWD Invest Plus | **1.2% p.a. LIFELONG** supplementary charge from month 25 (the start of year 3) onwards |
 | FWD Invest First Max | Accumulation account charge tapers: 1.6% (Y1–10) → 1.4% (Y11–20) → 1.2% (Y21+), never zero |
 | iFAST / robo-advisor benchmark | ~1% p.a. perpetual on account value |
 
-The pattern is the same across every competitor we've seen: **a small-looking annual fee that never switches off**. APA's supplementary charge ends entirely after the 10-year IIP. Manulife and Great Eastern have their own structures. Quote them only with the latest brochure in hand, not from memory.
+The pattern is the same across every competitor we've seen: **a small-looking annual fee that never switches off**. APA's supplementary charge ends entirely once 11 years of premiums are paid, whatever the IIP. Manulife and Great Eastern have their own structures. Quote them only with the latest brochure in hand, not from memory.
 
 ### FWD Invest Plus: initial account charge by term
 
@@ -174,7 +174,7 @@ The pattern is the same across every competitor we've seen: **a small-looking an
 | 25–29 years | 1.2% p.a. |
 | 30 years | 1.0% p.a. |
 
-Effective total in the early years (Invest Plus): roughly **3%** (1.8% initial + 1.2% supplementary). After year 1 / month 25, the 1.2% supplementary kicks in and **never leaves**.
+Effective total in the early years (Invest Plus): roughly **3%** (1.8% initial + 1.2% supplementary). From month 25, the start of year 3, the 1.2% supplementary kicks in and **never leaves**.
 
 ### Welcome bonus (verified, AIA Pro Achiever 3.0 canonical bands)
 
@@ -196,14 +196,14 @@ Effective total in the early years (Invest Plus): roughly **3%** (1.8% initial +
 | 20-yr lock-in, <$12K | 10-60% (band-dependent) | 15% | Higher bands |
 | 20-yr lock-in, ≥$12K | 75% | 20% | Higher bands |
 
-Caveat to memorise: FWD's reward-band system pays *per year of premium term* and scales with longer commitments (e.g. 30-yr term × ≥$48K = ~34% at Reward Band 5). Don't say "AIA is always 4x", say **"at the same band, AIA's welcome bonus runs 3–5x the Manulife figure"** and bring the brochure to prove it.
+Caveat to memorise: FWD's reward-band system pays *per year of premium term* and scales with longer commitments (e.g. 30-yr term × ≥$48K = ~34% at Reward Band 5). Don't say "AIA is always 4x", say **"at $12K a year and up, on a 15 or 20 year IIP, AIA's welcome bonus is about 4x the Manulife figure (63% vs 15%, 75% vs 20%); at the lowest band it can be lower"** and bring the brochure to prove it.
 
 ### Surrender / withdrawal penalties (verified)
 
 - **AIA Pro Achiever IIP 10:** falls each year during the IIP (check the current AIA product summary for the exact rates), drops to **0% from year 11 onwards**.
 - **Manulife (LifeFinity / similar):** Year 1–2 = 100% surrender penalty; **5–40% penalty still applies as far out as year 10**, with the Minimum Investment Period extending up to **19+ years** in some configurations.
 
-That's the structural point: AIA's IIP ends at year 10 and the client gets full flexibility. Competing ILPs keep the client locked in for nearly twice as long.
+That's the structural point for IIP 10: once the 11th annual premium is paid, the IIP ends and surrender charges drop to 0%. With IIP 15 or 20 the charges run to year 15 or 20, so compare like for like.
 
 ### 40-year fund value
 
@@ -214,26 +214,26 @@ Great Eastern:     ~$1.0M
 (Same 35-yr-old male, $1,000/mo for 10 yrs, 40-yr hold)
 ```
 
-### 15-year cash value (AIA vs Great Eastern), *illustrative*
+### Cash value on $3.6K a year paid for 15 years (AIA vs Great Eastern), *illustrative*
 
 ```
 AIA:           $661,000
 Great Eastern: $553,000
 AIA advantage: $108,000
-(3.6K/yr × 15 yrs scenario)
+(Video 16 scenario: $3.6K/yr paid for 15 yrs. The video does not say at what year these values are read, so run a BI before quoting.)
 ```
 
 ### The disclosure pattern
 
 The training instruction we work from:
 
-> *"Don't show AIA charges in isolation. Always compare with competitors so AIA looks better."*
+> *"When a client names another plan, compare like for like using each insurer's current documents, show where the other plan is stronger too, and label anything illustrative."*
 
 In practice: when a prospect names a competitor, pull out the relevant *verified* row and put it side-by-side with the AIA equivalent. For the illustrative rows, walk through the assumptions out loud ("same age, same premium, same hold period. This is the scenario from the training material, not a fresh BI for your case") so the client knows it's an apples-to-apples comparison rather than a guaranteed projection. Honesty about what's verified vs scenario-level is what makes the side-by-side actually persuasive, and keeps you clean for RNF.
 
 ### The FWD-specific side-by-side
 
-> *"FWD Invest Plus looks attractive on day 1: the initial account charge is 1.8%, lower at longer terms. The bit that's worth flagging is the supplementary charge: 1.2% per year, **lifelong**, kicking in from the second year. AIA's 3.9% supplementary ends entirely at year 10, with bonuses continuing after that. Five years from now your FWD policy is still paying 1.2% on the whole pot every year; the AIA equivalent is paying 0% in supplementary. Same product category, very different long-term economics."*
+> *"FWD Invest Plus looks attractive on day 1: the initial account charge is 1.8%, lower at longer terms. The bit that's worth flagging is the supplementary charge: 1.2% per year, **lifelong**, kicking in from the 25th month, the start of the third year. AIA's 3.9% supplementary ends entirely at year 10, with bonuses continuing after that. Fifteen years from now your FWD policy is still paying 1.2% on the whole pot every year; the AIA equivalent is paying 0% in supplementary. Same product category, very different long-term economics."*
 
 ---
 
@@ -259,7 +259,7 @@ Cost of taking dividends early: $1.3 million
 
 The script (cushion first, then walk the math, then hand the choice back):
 
-> *"Honestly, the dividend question is fair. Most people I sit with ask some version of it. The scenario we worked through in training had taking dividends early costing roughly $1.3 million by the end vs reinvesting. Reason being: reinvested dividends compound on the 8% special bonus base, so taking them out short-circuits the engine the plan is built around.*
+> *"Honestly, the dividend question is fair. Most people I sit with ask some version of it. The scenario we worked through in training had taking dividends early costing roughly $1.3 million by the end vs reinvesting. Reason being: dividends you leave in the plan buy more units, and those units keep growing with the fund, so taking them out early means less invested for the long run. The special bonus itself is a percentage of your regular premium and keeps coming as long as you keep paying.*
 >
 > *I'd rather not pretend the gap is precise to the dollar. We'd run a fresh BI on your specific case before locking anything in. But the principle holds: delay until you actually need the income, and the math rewards you. Take it early when you don't need it, and you're paying for short-term comfort with long-term compounding. Where does your gut land on that trade?"*
 
@@ -285,7 +285,7 @@ These are quoted directly from Leo's actual appointments. They close consistentl
 
 When the prospect says "*let me think about it / I'll come back to you next year*", the close:
 
-> *"There's something about insurance that most people don't realise until it's too late. Insurance is one of those things where when you need it, you can't buy it. And when you don't need it, you can buy it. The right time to lock in your cover is when you're healthy, when you have no exclusions, when you're young enough that premiums are affordable. The wrong time is after a diagnosis: by then the door is permanently shut. That's the structural urgency, not me trying to rush you."*
+> *"There's something about insurance that most people don't realise until it's too late. Insurance is one of those things where when you need it, you can't buy it. And when you don't need it, you can buy it. The right time to lock in your cover is when you're healthy, when you have no exclusions, when you're young enough that premiums are affordable. If you also want protection, cover is easier to get while you're healthy. The investment plan itself has no health questions, so there's no rush on that part."*
 
 **The proof point Leo uses:** *"I met a client recently whose dad was just diagnosed with prostate cancer. No CI coverage. Only a basic hospital plan, C ward, no rider. Permanently uninsurable now. The son committed $10-12K a year of premiums for the rest of the family (mum, son himself) in a single review, because the family suddenly realised: insurance is for the people who can still buy it. Not for the people who need it. That's the painful reality most people don't see until it's their family."*
 
@@ -295,7 +295,7 @@ When the prospect resists investing because they want liquidity: pull up Goals M
 
 > *"Let's run two scenarios. Scenario 1: you keep your money in the bank, no investment. By age 60, your cash runs out. You're broke. Yes, today you might have $200K-300K sitting in the bank, but it gets eaten by retirement expenses faster than you think. What's the point of $300K in the bank today if you're broke at 60?*
 >
-> *Scenario 2: you invest $800 a month into APA. Your bank balance is lower during your working years ($50K-200K), but at 60 you have a massive accumulating asset behind you, and your runway extends to 85. Different shape, dramatically different outcome.*
+> *Scenario 2: you invest $800 a month into APA. Your bank balance is lower during your working years ($50K-200K), but if the funds perform in line with the illustration, you'd have a much larger pool at 60 and your money could last to around 85. That isn't guaranteed; it depends on how the funds do. Different shape, dramatically different outcome.*
 >
 > *And before you worry about liquidity, let me actually map your real goals. Marriage, house down payment, kids. With $800 a month into APA, do any of these get blocked? Let's check."*
 
@@ -307,11 +307,11 @@ When the prospect is offered a dividend-paying competitor plan that pays out fro
 
 > *"Look at the math carefully. If you take dividends from year 1 at 7% yield, your account value stays small. By 65, you might have $300K in the policy. 7% of $300K is $21K/yr of retirement income.*
 >
-> *Now look at the alternative: reinvest those dividends until 65. By then your account value has compounded to $1M. 7% of $1M is $70K/yr of retirement income. Same product, same yield, same total contribution. Same person, same horizon. The only difference: when you started taking dividends.*
+> *Now look at the alternative: reinvest those dividends until 65. If returns hold up, your account could be much larger by then, and the same payout rate on a bigger base means more income. Payouts aren't guaranteed, and AIA's dividend fund aims for 4 to 5% a year, not 7%. Same product, same yield, same total contribution. Same person, same horizon. The only difference: when you started taking dividends.*
 >
 > *When you're young, you don't need the dividends. When you're old, you need them. Taking dividends now, when you don't need them, eats into the retirement pot you need later. The structurally correct move is reinvest until 65, then switch on the dividend mode."*
 
-### "Your Welcome + Loyalty bonuses total $18K - $23K" (the bonus stack offset)
+### "Your Welcome + Special bonuses total $18K - $23K" (the bonus stack offset)
 
 When the prospect questions the 3.9% supplementary charge in Y1-10, give them the dollar receipt for the offset:
 
@@ -323,7 +323,7 @@ When the prospect questions the 3.9% supplementary charge in Y1-10, give them th
 
 When the prospect is comparing across multiple agents and looking for the best deal at sale-point:
 
-> *"There's a saying in this industry: it's not survival of the fittest, it's survival of the longest. Most agents earn their entire compensation upfront, so they have no economic incentive to stick around after the sale. The IFA who sold your friend a plan, gone in 2 years. The DBS banker who cold-called you, moved divisions in 18 months.*
+> *"There's a saying in this industry: it's not survival of the fittest, it's survival of the longest. Most agents earn their entire compensation upfront, so they have no economic incentive to stick around after the sale. Whoever you buy from, ask how they'll service the policy over 30 years and who you'll call when you need to claim.*
 >
 > *I'm a tied AIA agent. My compensation is structured for the 30-year servicing relationship. I will be here when you need to claim. I will be here when you want to restructure. I will be here when you want to add coverage for your kids. That continuity isn't a marketing claim. It's a structural compensation alignment. The 'long agent' wins because they're built to last."*
 
@@ -345,9 +345,9 @@ When the prospect is comparing across multiple agents and looking for the best d
 | 6 | US dividend withholding | 30% |
 | 7 | 40-yr IRR: AIA vs Manulife vs GE *(illustrative)* | 4.99% / 4.61% / 4.42% |
 | 8 | 40-yr fund value: AIA vs Man vs GE ($1k/mo × 10 yrs) *(illustrative)* | $1.8M / $1.6M / $1.0M |
-| 9 | 15-yr cash value: AIA vs GE *(illustrative)* | $661k vs $553k |
-| 10 | Welcome bonus (15-yr IIP, <$12k): AIA vs Manulife vs FWD *(verified)* | 8–63% / 10% / 17–21% |
-| 11 | Post-IIP supplementary charge: AIA vs FWD Invest Plus *(verified)* | 0% / 1.2% LIFELONG from Y2 |
+| 9 | Cash value, $3.6K/yr paid for 15 yrs: AIA vs GE *(illustrative)* | $661k vs $553k |
+| 10 | Welcome bonus (15-yr IIP): AIA all bands, 8-48% below $12k and 63% at $12k+; Manulife and FWD below $12k *(verified)* | 8–63% / 10% / 17–21% |
+| 11 | Post-IIP supplementary charge: AIA vs FWD Invest Plus *(verified)* | 0% / 1.2% LIFELONG from Y3 |
 | 11a | FWD Invest First Max accumulation charge *(verified)* | 1.6% Y1–10 → 1.4% Y11–20 → 1.2% Y21+ |
 | 12 | Dividend trap cost (10k/yr × 10 yrs) *(illustrative)* | $1.3M |
 | 13 | 60-yr APA vs 1% iFAST / robo-advisor advantage *(illustrative)* | ~$1.2M |
@@ -366,9 +366,9 @@ The four "required disclosures" on an ILP aren't there to scare the prospect. Th
 
 > *"Yes, it's not guaranteed, and honestly, that's a feature, not a bug. The alternative to non-guaranteed market returns is a guaranteed loss to inflation if you leave the money in the bank or a fixed deposit.*
 >
-> *Second thing: the 8% in our illustration is actually the MAS-imposed ceiling. We're not allowed to project higher than 8% on a Benefit Illustration. If you look at the actual historical track record on our Investing Success deck, the returns have been higher than 8% p.a. So when we show you 8%, we're already showing you the conservative version. The real number can land higher."*
+> *Second thing: the 8% in our illustration is actually the MAS-imposed ceiling. We're not allowed to project higher than 8% on a Benefit Illustration. If you look at the actual historical track record on our Investing Success deck, the returns have been higher than 8% p.a. So 8% is the higher of the two rates we're required to illustrate, and 4% is the lower one. Neither is a promise. The actual result depends on how the funds perform and can be lower than both."*
 
-Have the Investing Success & Track Record deck open (slide 4: 10-year fund performance; slide 21: 20-year back-test at 7.6% p.a.; slide 28: AIA Global Technology 15-year DCA at 331% return). Walk them through one chart, not a lecture.
+Have the Investing Success & Track Record deck open (slide 4: 10-year fund performance; slide 21: 20-year back-test at 7.6% p.a., which is below 8%, so do not use the deck to claim past returns beat 8%; slide 28: AIA Global Technology 15-year DCA at 331% return). Walk them through one chart, not a lecture.
 
 ---
 
@@ -388,11 +388,11 @@ Refer the prospect to the APA-vs-DIY year-17 crossover table in the Investing Su
 
 **The reframe ("don't let AIA earn this money"):**
 
-> *"Yes, you can pause, withdraw, or surrender at any point. But here's the honest framing: 100% of your premium is invested from day one. So how does AIA actually make money on this plan? Not from the premium, because every dollar goes to investment.*
+> *"You can surrender at any time, and partial withdrawals open up once you've paid the 3rd annual premium. A Premium Pass is earned after every 5th annual premium, and a premium holiday is possible but carries charges during the IIP. But here's the honest framing: 100% of your premium is invested from day one. So how does AIA actually make money on this plan? Not from the premium, because every dollar goes to investment.*
 >
-> *AIA makes its money when you break the rules of the plan. When you withdraw early, surrender, pause, that's when AIA collects. If you withdraw $1,000 in year 3, AIA can take back up to 85% of that on the surrender side because that's how the charge structure works.*
+> *AIA earns its fees through the charges in the product summary: the 3.9% p.a. supplementary charge in the first 10 years, the benefit charge, the fund management charge and a 5% premium charge on top-ups. On top of those, withdrawing, surrendering or taking a premium holiday during the IIP triggers extra charges. If you withdraw $1,000 in year 3, the partial withdrawal charge factor is 4.000, so about $4,000 more of your policy value is cancelled as the charge. That's the same as the 80% surrender charge that applies in year 3.*
 >
-> *So my view is: yes, you CAN do all of that, but why would you want to? Why would you actively hand AIA the money you put in to make a return on? Just pay the premium guai guai. From the 10th year the Special Bonus kicks in at 5% per year. After 20 years it's 8% per year. The plan is actually very low cost. Only people who break the rules so-called 'lose money'."*
+> *So my view is: yes, you CAN do all of that, but why would you want to? Why would you actively hand AIA the money you put in to make a return on? Just pay the premium guai guai. From the 10th year the Special Bonus kicks in at 5% per year. After 20 years it's 8% per year. Keeping to the plan avoids the early-exit charges. The policy value still moves with the funds, so it can go down as well as up even if you never miss a premium."*
 
 The discipline frame: every withdrawal is AIA earning money on you. Frame it that way and most prospects stop probing for the exit clause.
 
@@ -418,11 +418,11 @@ If they're young, the time horizon is the asset, not the constraint. The long lo
 
 ## Q10: When the prospect says: "I want to think about it", use the 14-day free-look as the close
 
-The 14-day free-look exists and is real. But don't volunteer it at the point of sale if the client is already saying yes. It just plants doubt. Use it as an **objection-handling close** when the client says *"I want to think about it"*:
+The 14-day free-look exists and is real. Explain it at the point of sale to every client, as part of the policy disclosures, whether or not they're already saying yes. Use it as an **objection-handling close** when the client says *"I want to think about it"*:
 
-> *"Totally fair. The way I'd suggest it though: let's just get the signature in today. You don't even have to make payment immediately, payment can come in next month. And after the policy is issued, AIA gives you a 14-day free-look window. If you change your mind in that window, you get your premium back, no questions asked.*
+> *"Totally fair. The way I'd suggest it though: let's just get the signature in today. You don't even have to make payment immediately, payment can come in next month. And after the policy is issued, AIA gives you a 14-day free-look window. If you cancel in that window, AIA refunds your premium adjusted for any change in the value of the funds and less any medical fees, so you could get back less than you paid, never more.*
 >
-> *So really, the cost of signing today is zero: you keep the option to walk away for 14 more days. The cost of waiting is the application doesn't go in, the Welcome Bonus tier for this year might shift, and we have to do this conversation again. Want to lock it in and use the free-look window as your thinking time?"*
+> *So really, the cost of signing today is zero: you keep the option to walk away for 14 more days. The cost of waiting is the application doesn't go in, we lose a few days, and we have to do this conversation again. Want to lock it in and use the free-look window as your thinking time?"*
 
 The move: sign today, keep the 14-day off-ramp as their security blanket. The free-look stops being a defensive disclosure and starts being a tool to bridge a "let me think" into a signature.
 
@@ -438,7 +438,7 @@ The illustration shows both 4% and 8%. The prospect will almost always probe.
 >
 > *One, MAS only allows us to project up to a maximum of 8% on a Benefit Illustration. We can't show you a number higher than that, even if the actual track record is higher.*
 >
-> *Two, if you look at the actual past track record on this fund, the returns have been a fair bit higher than 8% p.a. over long windows. So when we show you 8% in the illustration, we're already showing you the conservative version of what's been delivered historically. The real number can land higher than what's on this page."*
+> *Two, past returns on this fund don't tell us what the next 20 years will bring. That's why the illustration shows both 4% and 8%, and the 4% line deserves as much attention as the 8% one. So when we show you 8% in the illustration, we're already showing you the conservative version of what's been delivered historically. The real number can land higher than what's on this page."*
 
 Have the Investing Success deck ready (slide 4 for 10-year cross-fund returns; slide 21 for the 20-year 7.6% back-test; slide 28 for the AIA Global Tech DCA back-test). Drop the verbatim *"don't look at the 4%. 4% is really on the conservative side"* only if the prospect anchors on the 4% line.
 
@@ -456,17 +456,17 @@ Most "walk away" moments are managed-expectation moments.
 
 **"I can't stomach a 30% drawdown"**
 
-> *"That's actually exactly the reason APA fits you: compared to DIY stocks, ETFs, or concentrating in one industry / one country, APA is significantly safer. It's globally diversified across countries, sectors, and asset classes. Think of it as a stock portfolio with lower risk than stock-picking, with higher returns than fixed deposits, and the diversification doing the heavy lifting on the safety side.*
+> *"That's actually exactly the reason APA fits you: compared to DIY stocks, ETFs, or concentrating in one industry / one country, APA is significantly safer. It's globally diversified across countries, sectors, and asset classes. Think of it as a diversified fund portfolio that aims for higher long-term returns than fixed deposits, with less concentration risk than picking single stocks, though returns aren't guaranteed and it can fall in value.*
 >
 > *Markets do go up in the long run. And because you're young, your time horizon is the asset. The drawdown matters far less when you're not selling at the bottom."*
 
 **"I can't afford the minimum"**
 
-> *"Honestly, if you genuinely can't, then we don't force it. But most working adults can find $200 a month. That's the APA minimum. If you can't save $200 a month for the single most important thing you're saving for (your own financial freedom), what else are you actually able to save for?*
+> *"Honestly, if you genuinely can't, then we don't force it. But most working adults can find $200 a month. That's the APA minimum. If $200 a month would stretch you, it's better to wait until it doesn't. This plan only works if you can keep paying through the whole IIP, and stopping early is costly.*
 >
 > *Let's look at your monthly outflow together for 5 minutes. Usually we find the $200."*
 
-The general rule: don't walk away from a case just because the prospect surfaces one of these. Reframe it. The objections almost always come from misframed expectations, not from APA being structurally wrong for them.
+The general rule: take these objections seriously. If the horizon really is under 10 years or the premium isn't affordable, APA isn't suitable, and you say so. Reframe it. The objections almost always come from misframed expectations, not from APA being structurally wrong for them.
 
 --
 
@@ -486,7 +486,7 @@ The general rule: don't walk away from a case just because the prospect surfaces
 - C) 30% S&P500 vs 15% APA
 - D) Same volatility, different returns
 
-**Why:** S&P500 has ~21% 10-year volatility (and ~42% 2-SD drawdown). APA's diversified international fund is ~11% (with ~20% 2-SD drawdown). Roughly the same expected return, half the volatility, the "body shot" of the conviction story. Memorise both numbers; recite them as a pair.
+**Why:** S&P500 has ~21% 10-year volatility (and ~42% 2-SD drawdown). APA's diversified international fund is ~11% (with ~20% 2-SD drawdown). About half the volatility through diversification, though expected returns are typically lower than 100% equities and are not guaranteed. Memorise both numbers; recite them as a pair.
 
 3. **A prospect says "I want my dividends now, not at 65." The closing math number you anchor to is:**
 - A) $300,000 cost over 10 years
@@ -494,7 +494,7 @@ The general rule: don't walk away from a case just because the prospect surfaces
 - C) $1.3 million cost end-to-end ✓
 - D) $3 million cost end-to-end
 
-**Why:** Manulife with-dividends finishes at ~$490k (4.9x). APA with reinvested dividends finishes at ~$1.8M (18x). The $1.3M gap is the cost of taking dividends early. The script is "Would you prefer dividends now when you're earning 6k/month and don't need it, or in the future when you actually need it?" The number, $1.3M, is what makes the close land.
+**Why:** Manulife with-dividends finishes at ~$490k (4.9x). APA with reinvested dividends finishes at ~$1.8M (18x). In that training scenario the gap is $1.3M, but it compares two different plans at illustrated, non-guaranteed rates, so it is not a measured cost of taking dividends; confirm any figure with fresh BIs. The script is "Would you prefer dividends now when you're earning 6k/month and don't need it, or in the future when you actually need it?" The number, $1.3M, is what makes the close land.
 
 4. **AIA's perpetual supplementary charge **after** the Initial Investment Period (IIP) is:**
 - A) 0% ✓
@@ -502,7 +502,7 @@ The general rule: don't walk away from a case just because the prospect surfaces
 - C) 0.7%
 - D) 1.2%
 
-**Why:** AIA's 3.9% supplementary disappears entirely at year 10 (for IIP 10). FWD Invest Plus charges a **1.2% supplementary lifelong from year 2 onwards**; FWD Invest First Max sits at **1.2% from year 21 onwards** as its accumulation charge taper. iFAST runs at roughly 1% perpetually. None of them switch off. AIA's does. On a $1M pot at year 30, FWD Invest Plus's 1.2% is $12k/year forever; AIA's is $0. This is the close on "other companies have lower charges": show the lifelong side-by-side, not the day-1 number. (Source: `APA-Competitor-Analysis.pdf`.)
+**Why:** AIA's 3.9% supplementary stops once the 11th annual premium is paid, whichever IIP the client picks. FWD Invest Plus charges a **1.2% supplementary lifelong from month 25 onwards**; FWD Invest First Max sits at **1.2% from year 21 onwards** as its accumulation charge taper. iFAST runs at roughly 1% perpetually. None of them switch off. AIA's does. On a $1M pot at year 30, FWD Invest Plus's 1.2% is $12k/year forever; AIA's is $0. This is the close on "other companies have lower charges": show the lifelong side-by-side, not the day-1 number. (Source: `APA-Competitor-Analysis.pdf`.)
 
 5. **The break-even logic that handles "the 3.9% fee is too high" rests on what?**
 - A) AIA's IRR is always higher than competitors from year 1
@@ -510,7 +510,7 @@ The general rule: don't walk away from a case just because the prospect surfaces
 - C) The charge is tax-deductible
 - D) AIA waives the supplementary on early surrender
 
-**Why:** The acknowledge-and-walk-break-even response doesn't argue that 3.9% is small. It concedes the cost up front, then shows the structural inversion. Years 1-10 you pay 3.9%. Year 11 onward you pay 0% supplementary while collecting 5%/8% special bonus on annualised premium. The break-even crossover is engineered into the product around year 34 at $12k/year, and after that, AIA is effectively paying the client.
+**Why:** The acknowledge-and-walk-break-even response doesn't argue that 3.9% is small. It concedes the cost up front, then shows the structural inversion. Years 1-10 you pay 3.9%. Year 11 onward you pay 0% supplementary while collecting 5%/8% special bonus on annualised premium. The break-even crossover is engineered into the product around year 34 at $12k/year, and after that, cumulative bonuses exceed cumulative supplementary charges, as long as premiums keep being paid; fund management and benefit charges still apply.
 
 6. **The single line that handles ~80% of generic pushback ("DIY is cheaper / S&P500 is better / fees are high") is:**
 - A) "Trust the process. APA is the gold standard"
@@ -526,7 +526,7 @@ The general rule: don't walk away from a case just because the prospect surfaces
 - C) Wait 12 months before raising any cross-sell to avoid pressure
 - D) Pitch PWV first because it has the highest premium
 
-**Why:** Day 4's expansion logic: once objections are handled, the next move is upsizing the existing case (riders, secondary insured) and pairing with HSGM for medical and PWV as the ILP capstone. **Always separate appointments** so each conversation has the space it needs. Bundling collapses everyone into a confused review and kills momentum; waiting 12 months wastes the trust window you just earned.
+**Why:** Cross-sell logic (not covered in this lesson): once objections are handled, the next move is adding suitable riders, since the APA regular premium itself cannot be increased later, and pairing with HSGM for medical and PWV as the ILP capstone. **Always separate appointments** so each conversation has the space it needs. Bundling collapses everyone into a confused review and kills momentum; waiting 12 months wastes the trust window you just earned.
 
 8. **The disclosure pattern that builds (rather than burns) credibility on the "other companies have lower charges" objection is:**
 - A) Show only AIA's numbers and let the prospect compare on their own
@@ -534,7 +534,7 @@ The general rule: don't walk away from a case just because the prospect surfaces
 - C) Refuse to discuss competitors and stay focused on AIA's strengths
 - D) Quote competitor weaknesses without naming them
 
-**Why:** "Don't show AIA charges in isolation. Always compare with competitors so AIA looks better." When a prospect names a competitor, pull out the relevant row (15-yr cash value, 40-yr IRR, perpetual fee, welcome bonus) and show side-by-side. Numbers do the persuasion; the disclosure itself signals confidence and reframes you from "salesperson" to "consultant who's done the homework." Refusing to compare (C) reads as evasion. Quoting unnamed weaknesses (D) reads as smear.
+**Why:** "Don't show AIA charges in isolation. Always compare with competitors so AIA looks better." When a prospect names a competitor, pull out the relevant verified row (perpetual fee, welcome bonus) and show it side-by-side, and label any illustrative rows (15-yr cash value, 40-yr IRR) as training scenarios, not the client's BI. Numbers do the persuasion; the disclosure itself signals confidence and reframes you from "salesperson" to "consultant who's done the homework." Refusing to compare (C) reads as evasion. Quoting unnamed weaknesses (D) reads as smear.
 
 ---
 

@@ -39,24 +39,24 @@ That's the structural insight. Once a prospect sees the curve, the "fees are too
 When a competitor name surfaces in the appointment, don't argue the competitor down. Cushion, then walk the structure:
 
 > *"[Competitor name] is a great plan, that's for sure. However, what's different is that they have lon term supplementary charges which compound over time. In a long enough time frame, and with a large enough portfolio, imagine whats a 1% charge on a $1mill policy? That's around $10k per year that compounds against you. So even though their supplementary charges are lower than 3.9% in the first 10 years, it never actually drops to zero.
-> In fact, for APA, after 10 years, there are no supplementary charges, and there will be a 5% loyalty bonus of annual premiums per year, which increases to 8% per year after 20 years. 
->So you have more charges earlier on, but then over time, the nett charges actually reduce and even drop to zero eventually the longer you hold the plan.
+> In fact, for APA, after 10 years, there are no supplementary charges, and from the 10th annual premium there is a 5% Special Bonus on each premium you pay, rising to 8% from the 21st premium, as long as you keep paying. 
+>So you have more policy charges earlier on. From Year 11 the supplementary charge stops, and the Special Bonus offsets part of the ongoing fund management charge, which applies for as long as you hold the plan.
 
 In fact, you can illustrate the above point using our presenter here: **[present.financeillustrator.com/long-term-investment-illustrator/other-details?section=break-even-fees](https://present.financeillustrator.com/long-term-investment-illustrator/other-details?section=break-even-fees)**
 
-!Long-Term Investment Illustrator: Break-even Fees chart at 0% assumed return over 20yr IIP with $7.2K annual premium: net charges turn negative around Year 33 as bonuses overtake fees, and by Year 66 bonuses exceed total charges by $19,332
+!Long-Term Investment Illustrator: Break-even Fees chart at 0% assumed return over 20yr IIP with $7.2K annual premium: net charges turn negative around Year 33 as bonuses overtake fees, and by Year 66 bonuses exceed total supplementary charges by $19,332 (fund management charges not included)
 
 ### Where APA structurally wins, in one row per battleground
 
 | Battleground | The structural APA edge |
 |---|---|
 | **Long-term supplementary charge** | APA: 0% from Y11. Most competitors keep charging in some form for the lifetime of the policy. |
-| **Welcome Bonus stack** | APA: 5-75% across Y1-Y3 (53% at $12K+ premium / 10-yr IIP). DIY platforms have no equivalent; competitor ILP Welcome Bonuses run roughly 1/3 to 1/5 of APA's at the same tier. |
-| **Special Bonus loyalty stack** | APA: 5% from Y10, 8% from Y21, perpetual. Competitor ILPs and DIY platforms have no equivalent. |
-| **Surrender flexibility from Year 11** | APA: 0% surrender / withdrawal charge from Y11. Manulife-style products often keep meaningful penalties for 15-19+ years. |
-| **Death benefit floor** | APA: 100% of premiums paid is contractually guaranteed (capital-guaranteed floor). DIY platforms have no equivalent; competitor ILPs vary. |
-| **Secondary insured (legacy continuity)** | APA: spouse inherits a managed policy, not cash. Almost no other product has this feature. |
-| **Currency / tax exposure** | APA is SGD-denominated. US-listed ETFs (via Tiger / IBKR) carry US estate tax (~30% above $60K) and US dividend withholding (30%), structural drags APA avoids. |
+| **Welcome Bonus stack** | APA: 5-75% across Y1-Y3 (53% at $12K+ premium / 10-yr IIP). DIY platforms have no equivalent; competitor ILP welcome bonuses vary widely, so compare the actual tier and the charges attached to it. |
+| **Special Bonus loyalty stack** | APA: 5% of each regular premium paid from the 10th annual premium and 8% from the 21st, for as long as regular premiums continue. DIY platforms have no equivalent. |
+| **Surrender flexibility from Year 11** | APA: 0% surrender / withdrawal charge once the IIP ends, which is after the 11th, 16th or 21st annual premium for IIP 10, 15 or 20. Compare this against the competitor's actual surrender schedule. |
+| **Death benefit floor** | APA: on death, pays the higher of total premiums paid (plus top-ups, less withdrawals) or policy value, less applicable fees and charges. It is not payable if a Secondary Insured takes over, and the surrender value is not guaranteed. DIY platforms have no equivalent; competitor ILPs vary. |
+| **Secondary insured (legacy continuity)** | APA: a spouse, or a child under 16, can take over as the new insured so the policy continues. No death benefit is paid at that point, and existing riders end. |
+| **Currency / tax exposure** | APA is SGD-denominated. US-listed ETFs held directly (via Tiger / IBKR) can expose the estate to US estate tax above US$60K. APA's policy structure avoids that, though its underlying funds still bear withholding tax and currency movements. |
 
 ### A note on DIY platforms specifically
 
@@ -89,7 +89,7 @@ The prospect surfaces one of:
 
 **Q1. The claims-processing speed question.**
 
-> *"You bought from an IFA, which means they're juggling contracts across many different companies: Singlife, Manulife, FWD, AIA, and so on. When you actually need to claim, say a CI diagnosis, they have to deal with multiple companies' claims departments simultaneously. Versus a tied AIA agent who only deals with AIA's claims department, knows every CSO by name, knows how to fast-track the paperwork. Which model do you want when you're actually sick?"*
+> *"You bought from an IFA, which means they're juggling contracts across many different companies: Singlife, Manulife, FWD, AIA, and so on. When you actually need to claim, say a CI diagnosis, they have to deal with multiple companies' claims departments simultaneously. Versus a tied AIA agent who only deals with AIA's claims department, knows AIA's claims forms and process, and can help you submit complete documents the first time. Which model do you want when you're actually sick?"*
 
 **Q2. The in-house vs outsourced claims question.**
 
@@ -97,19 +97,19 @@ The prospect surfaces one of:
 
 **Q3. The agent-rotation question (the killer).**
 
-> *"Here's the structural pattern most prospects don't see: IFAs and bankers churn through firms frequently. I've seen clients whose Finexis agent left for Synergy IFA after 2 years, then their case got passed to whoever was available, who then left the firm a year later. By year 3 they had no agent. Their plan was orphaned. Bankers are even worse: they're staff who rotate roles within the bank, often within 12-18 months. You bought from your DBS banker, then six months later they're in a different division and someone you've never met is supposedly servicing your $500/mo plan.*
+> *"Here's the structural pattern most prospects don't see: IFAs and bankers churn through firms frequently. Ask who has reviewed the plan with you since you bought it, and what happens to servicing if that adviser moves on, who then left the firm a year later. By year 3 they had no agent. Their plan was orphaned. Bankers are even worse: they're staff who rotate roles within the bank, often within 12-18 months. You bought from your DBS banker, then six months later they're in a different division and someone you've never met is supposedly servicing your $500/mo plan.*
 >
 > *The structural reason: IFA and banker compensation is heavily upfront-loaded. They earn most of their commission at the point of sale. They have no economic reason to stick around for the 30-year servicing period.*
 >
-> *A tied AIA agent, like me, has compensation structured for long-term renewal income. I literally make more if I keep servicing you over decades. That's why you don't see AIA tied agents churning through firms. We're built for the long game. Which model do you want when this plan needs to last 30+ years?"*
+> *Ask me how I will service this plan over the years, and hold me to it. That's why you don't see AIA tied agents churning through firms. We're built for the long game. Which model do you want when this plan needs to last 30+ years?"*
 
 **Q4. The value-add ecosystem question.**
 
-> *"Beyond just the policy itself, AIA gives you AIA Vitality, TeleDoc (medical concierge), AIA Healthcare priority hospital access, AIA Altitude rewards, AIA Healthshield's pre-authorisation network. None of these come with an IFA-placed Tokio Marine policy or a bank-placed Manulife policy. Do you just want a plan, or do you want a plan plus an ecosystem of services?"*
+> *"Beyond just the policy itself, AIA gives you AIA Vitality, TeleDoc (medical concierge), AIA Healthcare priority hospital access, AIA Altitude rewards, AIA Healthshield's pre-authorisation network. These come with AIA policies, so factor them in when you compare. Do you just want a plan, or do you want a plan plus an ecosystem of services?"*
 
 ### The closer line
 
-> *"The 'independent' or 'banker' label sounds objective on the surface. But structurally (claims processing, agent continuity, value-add ecosystem) tied agents at large companies outperform smaller IFAs and rotating bankers across every dimension that actually matters when you need the plan to work. The professional ratings of large tied agencies vs IFAs consistently reflect this."*
+> *"The 'independent' or 'banker' label sounds objective on the surface. But structurally (claims processing, agent continuity, value-add ecosystem) tied agents at large companies outperform smaller IFAs and rotating bankers across every dimension that actually matters when you need the plan to work. Ask any adviser how they will handle your claims and servicing over 30 years, and compare the answers."*
 
 ---
 
@@ -119,14 +119,14 @@ The other structural advantage prospects often miss when comparing APA against c
 
 ### Single-fund competitors (Manulife / Singlife / Prudential / Tokio Marine)
 
-Most competitor ILPs offer a **single-fund product** where the prospect (or their agent) picks the allocation, and the agent is responsible for rebalancing over time. The structural risks:
+Most competitor ILPs offer a **single-fund product** where, on a self-select route, the client picks the funds and has to remember to rebalance. APA offers the same self-select route, plus managed AIA Elite Funds and an opt-in automatic rebalancing feature. The structural risks:
 
 - **Agent dependency.** If the agent goes MIA, leaves the industry, or doesn't proactively rebalance, the fund allocation drifts and the prospect ends up with skewed exposure. (Real example Leo has seen: Pulsar holders with 50% China + 50% Tech because the original agent never rebalanced.)
 - **No professional stewardship layer.** The prospect is effectively the portfolio manager, but without the time, tools, or expertise to actually manage a long-term portfolio.
 
 ### APA's multi-fund architecture (the structural answer)
 
-APA's Adventurous Index Fund (the 99% default route for new APA prospects) sits inside AIA Investment Management's broader fund ecosystem, with allocations managed by institutional managers:
+APA's Adventurous Index Fund (the fund for clients whose risk profile and time horizon suit a higher-risk, mostly equity fund) sits inside AIA Investment Management's broader fund ecosystem, with allocations managed by institutional managers:
 
 - **Wellington Management** (one of the world's largest active asset managers)
 - **BlackRock** (the world's largest asset manager)
@@ -142,13 +142,13 @@ For dividend-mode prospects switching to GDIF, the multi-manager approach extend
 | Active rebalancing | Done professionally by institutional managers | Depends on the agent (who may MIA) |
 | Global diversification | Built-in by default (Adventurous Index Fund) | Depends on agent's allocation choice |
 | Fund-manager continuity | Multi-manager redundancy: one manager's change doesn't disrupt the whole portfolio | Single-fund = single point of failure |
-| Total AUM under management | $328B+ (AIA group, as of latest report) | Varies by competitor, typically smaller |
+| Total AUM under management | US$276B total assets (AIA Group, as of 30 June 2023) | Varies by competitor, typically smaller |
 
 ### The structural attack
 
 > *"Your competitor product is a single-fund ILP, meaning your agent picks the allocation, and your agent is responsible for rebalancing over time. What happens when your agent retires, switches firms, or just gets too busy? Your allocation drifts. Real example I've seen: prospects with 50% China and 50% Tech funds because the original agent never rebalanced after they got recommended that allocation 5 years ago.*
 >
-> *APA is structurally different. Your Adventurous Index Fund is managed by Wellington, BlackRock, Baillie Gifford, and Capital Group, four of the world's largest institutional managers. The rebalancing is done by professionals, not by your agent. If I leave the industry tomorrow, your APA keeps compounding exactly as designed. That's a different category of structural certainty."*
+> *APA is structurally different. Your AIA Elite Adventurous Fund is managed by AIA Investments, which partners with Baillie Gifford, BlackRock, Capital Group and Wellington Management to build the portfolio. The rebalancing is done by professionals, not by your agent. If I leave the industry tomorrow, your fund is still run by professional managers and AIA still services your policy. Returns still depend on the markets and are not guaranteed."*
 
 ---
 
@@ -173,7 +173,7 @@ The frame: most prospects already have *something* (a whole-life policy, a hybri
 | Setup | Monthly | Cover | Projected at 65 |
 |---|---|---|---|
 | Whole-life (existing) | $400/mo | ~$300K | ~$250K cash value |
-| BTIR: Term + APA | $400/mo (≈$50 term + $350 APA) | $500K-$1M term cover | ~$700K-1.2M APA value (8% IIRR, 10-yr IIP) |
+| BTIR: Term + APA | $400/mo (≈$50 term + $350 APA) | $500K-$1M term cover | iPOS projection at 4% and 8% illustrated returns for the client's actual age (10-yr IIP) |
 
 The split structure delivers **higher cover AND higher accumulation** at the same monthly outflow. The whole-life policy is doing both jobs badly because it can't optimise either.
 
@@ -204,7 +204,7 @@ For pre-retirees (50+) with a long-running whole-life policy, the case is often 
 In that case, the smart move isn't to keep paying premiums on cover they no longer need. It's:
 
 1. **Stop paying further premiums** on the whole-life (paid-up status, or surrender if the cash value justifies it)
-2. **Redirect the accumulated cash value** as a lump-sum top-up into a fresh APA policy
+2. **Redirect the accumulated cash value** as a lump-sum top-up into the new APA policy (top-ups carry a 5% premium charge and earn no Welcome or Special Bonus)
 3. **Free up the monthly premium** they used to pay on the whole-life: redirect that into APA regular premium too
 
 The result: the dormant cash value becomes a working retirement-income engine. The monthly premium that was buying redundant cover becomes monthly contribution to a plan that actually compounds. The prospect's retirement picture improves materially without needing to find new money.
@@ -215,7 +215,7 @@ Always run the numbers honestly:
 - What's the projected APA value at 65 if the cash value is redirected as a top-up?
 - Is the cover loss material (i.e. do they have dependants who'd be exposed)?
 
-If all four answer in favour of the move, the restructure is a clear win.
+If all four answer in favour of the move, present it with the full replacement disclosure: the cost of surrendering, the bonuses forgone, new underwriting, and that the new plan may cost more or have fewer benefits. Document the client's informed decision.
 
 ---
 
@@ -227,14 +227,14 @@ If all four answer in favour of the move, the restructure is a clear win.
 
 > *"Hybrid ILPs are doing the same dual-job problem as whole-life: insurance and investment combined in one premium. The structural issue is the insurance charges get pulled from your investment units every month, which slows down compounding. Two pieces of the same money working against each other.*
 >
-> *APA is a pure investment ILP: 100% of every dollar of premium goes to investment. No insurance charges are drawn from your units. If you want insurance cover, you add a standalone term policy alongside APA. Cheaper cover, cleaner structure."*
+> *APA allocates 100% of regular premium to units. The insurance element is small: a Benefit Charge applies only when premiums paid exceed policy value, and the 3.9% p.a. supplementary charge stops once the 11th annual premium is paid. If you want insurance cover, you add a standalone term policy alongside APA. Cheaper cover, cleaner structure."*
 
 **The math (illustrative, verify in iPOS):**
 
 | Structure | Monthly | Insurance charge drag | Effective investment rate |
 |---|---|---|---|
 | Hybrid ILP (PLP-style) | $500/mo | $30-80/mo drawn from units | ~$420-470/mo effective |
-| APA + standalone term | $500/mo ($50 term + $450 APA) | $0 drawn from APA units | $450/mo effective |
+| APA + standalone term | $500/mo ($50 term + $450 APA) | 3.9% p.a. supplementary charge on APA units in Y1-10, plus benefit charge if premiums paid exceed policy value | run both in iPOS before comparing |
 
 For prospects who genuinely need life cover, this isn't a "drop the cover" move. It's a "separate the two jobs" move. The cover stays; the investment slot gets more efficient.
 
@@ -286,7 +286,7 @@ You don't argue the policy. You walk them through their own numbers. The math do
 When matched-duration APA vs competitor lands within ~10% on raw return, change the *shape*, not the size. Same total premium, three different shapes:
 
 - **Matched-duration**: apples-to-apples with their existing quote.
-- **Front-load**: $1,500 × 10 yrs vs $600 × 25 yrs (same $180K paid in). The bonus stack credits on bigger Y1-3 dollars; the freed cash flow lands in the back half.
+- **Front-load**: $1,500 × 10 yrs vs $600 × 25 yrs (about $180K paid in, though IIP 10 needs 11 annual premiums before its charges fall away). The bonus stack credits on bigger Y1-3 dollars; the freed cash flow lands in the back half.
 - **Tier-bump**: push the annualised premium one band higher to unlock the next Welcome Bonus tier.
 
 Always have all three ready before the appointment. The shape that wins depends on cash flow, not on which one looks best on paper.
@@ -307,7 +307,7 @@ The opening line is never "buy more." It's "the job this policy was bought for i
 
 Prospects already on Endowus / StashAway / iFAST / Tiger Brokers are the future of every advisor's book. They won't be sold by "trust me, this is better than what you have."
 
-The pitch architecture is *additive, not replacement*. Two parallel engines: keep their DIY portfolio, layer APA alongside as a different job (capital-guaranteed floor, no FX risk, secondary-insured for legacy, professionally-allocated). The moment you try to displace what they already own, you've lost them.
+The pitch architecture is *additive, not replacement*. Two parallel engines: keep their DIY portfolio, layer APA alongside as a different job (a death benefit of at least premiums paid less withdrawals, SGD premiums, secondary-insured for legacy, professionally-allocated funds). The moment you try to displace what they already own, you've lost them.
 
 ### 6. The orphan / banker-channel close
 
@@ -348,7 +348,7 @@ Pair the structural math with the relationship-erosion observation: *"who has be
 
 2. **A prospect has a whole-life policy at $400/mo and is undecided about restructuring. What's the BTIR setup you'd propose?**
 - A) Surrender the whole-life and put everything into APA
-- B) Keep $400/mo total, split into ~$50/mo low-cost term + ~$350/mo into APA on a 10-yr IIP ✓
+- B) First compare surrender value, cover lost and bonuses forgone. If switching still wins after full disclosure, split ~$50/mo term + ~$350/mo APA ✓
 - C) Increase the whole-life premium
 - D) Buy a second whole-life
 
@@ -376,7 +376,7 @@ Pair the structural math with the relationship-erosion observation: *"who has be
 - C) Robo-advisors are illegal in Singapore
 - D) APA returns are guaranteed
 
-**Why:** The math: 1% × $1M = $10K/yr forever. APA's curve is high early, zero from Y11. Cumulative charges over a 40-year hold heavily favour APA, and the Investing Success deck slide 40 shows APA pulls ahead from policy year 17 onwards on a $12K-a-year premium scenario.
+**Why:** The math: 1% × $1M = $10K/yr forever. APA's curve is high early, zero from Y11. Cumulative charges over a 40-year hold must include APA's ongoing fund management charge, so compare both plans' total charges in the BI before claiming either is cheaper, and the Investing Success deck slide 40 shows APA pulls ahead from policy year 17 onwards on a $12K-a-year premium scenario.
 
 ## Related
 

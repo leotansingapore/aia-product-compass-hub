@@ -17,7 +17,7 @@ tags: [product-mastery-track, week-1, pro-achiever]
 
 Part 1 is structured as Q&A pairs: each question is something a Pro Achiever FC needs to answer cold, either to a probing prospect or to themselves. The answer is the canonical response with the supporting math and reframes.
 
-The frame: APA is *deliberately* structured to look bad in years 1-10 and great from year 11 onward. The 3.9% supplementary charge ends at year 10. The 5% / 8% bonuses pay forever. The break-even crossover is around year 34 at $12K/year premium, and after that, AIA is effectively paying the client. Once you can draw this curve, the "fees are too high" objection collapses.
+The frame: APA is *deliberately* structured to look bad in years 1-10 and great from year 11 onward. The 3.9% supplementary charge ends at year 10. The 5% / 8% bonuses pay forever. The break-even crossover is around year 38 at $12K/year premium on the 8% illustration (around year 34 at 4%), and after that, the cumulative bonuses exceed the cumulative supplementary charges. Once you can draw this curve, the "fees are too high" objection collapses.
 
 > **Note on the worked numbers:** examples use a 25-year-old prospect at $12K/year premium on a 10-year IIP with an 8% IIRR projection on the Self-Select Adventurous Index Fund. **Verify in iPOS at quote time** for the specific prospect's age, premium tier, and risk profile.
 
@@ -39,7 +39,7 @@ Year 11+:      Charges: 0%           Bonuses: 5% special perpetual
 Year 21+:      Charges: 0%           Bonuses: 8% special perpetual
 ```
 
-If a prospect surfaces a sub-10-year worry, don't walk. Reframe: this is the long-term bucket, not the emergency fund. The plan is doing its job from day 1; the 10-year horizon is about cash-value optics, not the plan's actual function.
+If a prospect surfaces a sub-10-year worry, take it seriously. Surrender charges take 100% of the regular premium policy value in years 1 and 2 and still apply until the 11th annual premium, so money that may be needed within 10 years does not belong in this plan.
 
 ---
 
@@ -66,19 +66,19 @@ The script that prevents the most common confusion:
 
 > *"5% of your annualized premium, not 5% of the account value. Please take note, there's a difference."*
 
-Most prospects assume "5%" means 5% of their pot. It doesn't. It means 5% of their *annual premium*, added to the pot. On a $12K/year premium that's an extra $600/year from Year 10 onward. Forever.
+Most prospects assume "5%" means 5% of their pot. It doesn't. It means 5% of their *annual premium*, added to the pot. On a $12K/year premium that's an extra $600/year from the 10th to the 20th annual premium, then $960/year from the 21st, for as long as you keep paying premiums.
 
 ---
 
 ### Q4: What is the supplementary charge, and how do I explain it without sounding defensive?
 
-**A:** The supplementary charge is the only meaningful early-year cost on the plan.
+**A:** The supplementary charge is the biggest plan-level charge in the early years, on top of the fund management charge (about 1.45% a year on the Adventurous fund) and a small benefit charge for the death cover.
 
 | Detail | Value |
 |---|---|
 | Rate | **3.9% per annum** of the regular premium policy value |
 | Frequency | Monthly deduction |
-| Duration | First 10 policy years only (10-yr IIP). Drops to 0% from Year 11 |
+| Duration | Until the 11th annual premium is paid (normally the first 10 policy years; longer if premiums are missed). Then 0% |
 | What it covers | Distribution costs (commission), ongoing servicing, AIA admin |
 
 The disclosure that builds trust is to surface the charge yourself, before the prospect probes it:
@@ -93,15 +93,15 @@ Naming the cost yourself flips the prospect's read of you from "selling" to "exp
 
 **A:** AIA's iPOS+ Benefit Illustrator shows two projection rates: 4% and 8%. MAS requires both. Your discipline:
 
-- **Anchor on 8%**: that's the historical average for the Adventurous portfolio
-- **Show 4% as the conservative floor**: never present it as the headline
+- **Present both rates side by side**: 8% is the higher illustrated rate, not a forecast or a track record
+- **Show 4% with the same weight as 8%**: neither rate is a floor or a promise, and the policy value can fall below the premiums paid
 - **Never present 8% as guaranteed**, always disclose: "It's not guaranteed; the actual return depends on actual fund performance"
 
 The exact phrasing:
 
-> *"Don't look at the 4%. 4% is really on the conservative side. Most of the time our portfolio has grown roughly 8%. It's not guaranteed 8%, it can be higher, it can be lower."*
+> *"The illustration shows two rates, 4% and 8%. Neither is a promise. What you actually get depends on how the fund performs, and it can be lower than 4% or even negative. It's not guaranteed 8%, it can be higher, it can be lower."*
 
-The 4% number stays in the illustration as compliance protection. Your job is to direct attention to 8% while making the disclosure honestly. (The fuller reframe, "MAS caps the projection at 8%; actual track record has run higher", sits in Day 5 Phase 1 Disclosure 1.)
+The 4% number stays in the illustration as compliance protection. Your job is to direct attention to 8% while making the disclosure honestly. (The fuller reframe, "The illustration uses 4% and 8% under industry rules; neither is a forecast, and past performance does not predict future returns", sits in Day 5 Phase 1 Disclosure 1.)
 
 ---
 
@@ -112,17 +112,17 @@ The 4% number stays in the illustration as compliance protection. Your job is to
 **Worked example** (age 20, $200/month, Elite Adventurous, 8% projected):
 
 ```
-Total premium paid over 45 years:    $96,000
+Total premium paid over 45 years:    $108,000
 Projected value at age 65:           $411,600
-Net gain:                            $315,600
-$315,600 ÷ 45 yrs ÷ 12 mo =          ~$584/month
+Net gain:                            $303,600
+$303,600 ÷ 45 yrs ÷ 12 mo =          ~$562/month
 ```
 
 The script:
 
-> *"For every $200 you put in, you're effectively earning back $584 a month in the long run. That's much more impactful than quoting a lump sum 40 years away."*
+> *"At the 8% illustrated rate, which is not guaranteed, the projected gain averages roughly $562 a month over 45 years. At 4% it is much lower, and it is growth inside the policy, not money paid to you each month. That's much more impactful than quoting a lump sum 40 years away."*
 
-A 22-year-old can't picture $411,600. They CAN picture $584/month of passive income for life. Always linearise.
+A 22-year-old can't picture $411,600. They CAN picture a monthly average, as long as you say it is a non-guaranteed projection and not a payout. Always linearise.
 
 ---
 
@@ -130,13 +130,13 @@ A 22-year-old can't picture $411,600. They CAN picture $584/month of passive inc
 
 **A:** When the prospect probes total fees, the disclosure that wins is the absolute number divided by months:
 
-> *"Total cost over the 45 years is $6,194. Divide that by 45 years: every month is actually just about $11. Very cheap."*
+> *"The supplementary charge over the first 10 years totals $6,194, about $11 a month if you spread it over 45 years. On top of that the fund deducts its management charge every year, about 1.45% for this fund, which the projection already includes."*
 
 Then the reframe:
 
 > *"You're hiring an investment consultant for $11 a month."*
 
-This is the honesty-as-credibility move: show the absolute number, then make it feel sane. (Day 2 Phase 5 has the deeper $38.75/month version on a $12K premium. Verify which figure matches the prospect's actual quote.)
+This is the honesty-as-credibility move: show the absolute number, then make it feel sane. (Day 2 Phase 5 runs the same reframe on a $440/month quote: $12,583 over 40 years, about $26 a month. Verify which figure matches the prospect's actual quote.)
 
 ---
 
@@ -151,7 +151,7 @@ This is the honesty-as-credibility move: show the absolute number, then make it 
 
 The script (cushion first, then walk the math):
 
-> *"Honestly, fair concern. The 3.9% is real, I'm not going to dress that up. The bit that's easy to miss is the structure: at $12K/year premium, by year 34 the cumulative bonuses are bigger than the cumulative charges. From that point on, the net economics flip: the bonuses are effectively paying you. Which is also why this plan only works if you can hold past break-even. Does the long-hold piece line up with how you've been thinking about this money?"*
+> *"Honestly, fair concern. The 3.9% is real, I'm not going to dress that up. The bit that's easy to miss is the structure: at $12K/year premium, by about year 38 at the 8% illustrated rate (about year 34 at 4%) the cumulative bonuses are bigger than the cumulative charges. From that point on, the bonuses you have received add up to more than the supplementary charges you paid, though the fund management charge continues every year and the bonuses only come while you keep paying premiums. Which is also why this plan only works if you can hold past break-even. Does the long-hold piece line up with how you've been thinking about this money?"*
 
 The trial close at the end hands the conversation back. If they hesitate on the long-hold piece, you've found the real objection.
 
@@ -165,15 +165,15 @@ The trial close at the end hands the conversation back. If they hesitate on the 
 
 | Year | Charge |
 |---|---|
-| 1-10 | Falls each year (check the current AIA product summary for the exact rates) |
+| 1-10 | 100% in years 1 and 2, then 80%, 70%, 60%, 50%, 45%, 35%, 20% and 5% in year 10, of the regular premium policy value |
 | **11+** | **0%** |
 
 **Partial withdrawal:**
 - Min withdrawal: $1,000
 - Min remaining policy value: $10,000
 - Blocked in Years 1–2 entirely
-- Charge factor on the regular premium value withdrawn (10-year IIP): 70% with 3 annual premiums paid
-- Falls 10 points per annual premium paid, to 10% with 9 paid
+- Charge factor on the regular premium policy value withdrawn (10-year IIP): 4.000 with 3 annual premiums paid, 2.333 with 4, 1.500 with 5 and 1.000 with 6
+- Then 0.818 with 7 paid, 0.539 with 8, 0.250 with 9 and 0.053 with 10
 - After Year 10: drops to 0%
 
 **Premium Pass:**
@@ -183,8 +183,8 @@ The trial close at the end hands the conversation back. If they hesitate on the 
 
 **Premium reduction charge:**
 - Only allowed after the 4th annual premium is paid
-- 10-year IIP: 60% of reduction value with 4 annual premiums paid, falling to 10% with 9 paid and 0% from 10 paid
-- (You almost never need this. Most clients increase, not decrease.)
+- 10-year IIP: 70% of the premium reduction policy value with 4 annual premiums paid, falling to 20% with 9 paid, 5% with 10 paid and 0% from 11 paid
+- (You almost never need this. Note the regular premium can never be increased on this plan; extra money goes in as an ad-hoc top-up, minimum $1,000, with a 5% premium charge.)
 
 ---
 
@@ -225,11 +225,11 @@ In the first 2 policy years, accidental death pays an additional 100% of total r
 | 9   | Premium pass                                                    | 1 per 5 yrs paid, 12 mo pause                            |
 | 10  | Policy term                                                     | Whole life                                               |
 | 11  | Free-look                                                       | 14 days                                                  |
-| 12  | How much does an age 20 earn investing $200/mo till age 65?     | $96k in → $411,600 → $584/mo                             |
+| 12  | How much does an age 20 earn investing $200/mo till age 65?     | $108k in → $411,600 → about $562/mo                             |
 | 13  | Monthly Distribution cost for a $200/mth plan                   | ~$11/month over 45 yrs                                   |
 | 14  | Break-even year where bonuses = supplementary charges ($12k/yr) | ~Year 34                                                 |
 | 15  | FMC of default funds                                            | Conservative ~1.05%, Balanced ~1.25%, Adventurous ~1.45% |
-| 16  | Default funds for most cases                                    | Adventurous Index Fund                                   |
+| 16  | Common choice for long-horizon, high risk tolerance clients only                                    | Adventurous Index Fund                                   |
 
 ---
 
@@ -264,7 +264,7 @@ The "is there a piece you'd want me to dig into" tail invites the real question 
 
 The verbatim AIA framing on the no-insurance-charge point, for when a prospect probes whether part of their premium goes to insurance:
 
-> *"It's a pure investment plan: none of the fees go into the insurance part. There's no insurance charges. It's 100% investment, the full amount is being invested."*
+> *"100% of your regular premium is invested from day one. There is a small monthly benefit charge for the death cover, only when total premiums paid are above your policy value, plus the supplementary and fund charges."*
 
 ---
 
@@ -272,7 +272,7 @@ The verbatim AIA framing on the no-insurance-charge point, for when a prospect p
 
 Cushion, give the honest answer (technically yes), then the recommendation (don't), then a soft check on the emergency fund:
 
-> *"Honestly, fair to ask. Most people want to know what their exits look like. Technically yes, partial withdrawal is allowed. The design is for long-term hold though: withdraw in the first 10 years and there's a charge, after year 10 it's zero. Minimum withdrawal is $1,000 and you need to keep at least $10,000 in the plan.*
+> *"Honestly, fair to ask. Most people want to know what their exits look like. Technically yes, partial withdrawal is allowed once your 3rd annual premium is paid; before that you can't withdraw at all. The design is for long-term hold though: withdraw before your 11th annual premium and there's a charge, after that it's zero. Minimum withdrawal is $1,000 and you need to keep at least $10,000 in the plan.*
 >
 > *My job is to actually tell you not to use this as your liquidity bucket. Every early withdrawal is AIA earning a fee from you and your compounding getting clipped. Better to treat APA like your retirement account, and have a separate emergency fund that handles the unexpected stuff.*
 >
@@ -284,7 +284,7 @@ The verbatim source:
 
 > *"You can withdraw, but try not to withdraw in the first 10 years. There will be some charges."*
 >
-> *"Just to make things simple, I just tell them you're not supposed to pause the plan in that 10 years."*
+> *"Just to make things simple, I tell them they can pause with a Premium Pass once 5 annual premiums are paid, but any other missed premium in those 10 years means premium holiday charges."*
 >
 > *"Best is don't even cancel or withdraw anything at all because there will be some charges."*
 
@@ -302,7 +302,7 @@ Cushion (this is usually the most sensitive of the five: people don't enjoy aski
 
 The closing question is a quiet pivot into the paperwork. If they've never done a nomination, this is also where you earn trust: most people haven't, and helping them get it right matters more than the APA close itself.
 
-> *"No matter how low the portfolio goes, you at least get the full amount that you put in. There's some capital guarantee in case of market downturn."*
+> *"If you pass away, your beneficiary gets at least the premiums you put in, less withdrawals, even if the market is down. That floor is for death only; if you surrender, you get the policy value, which can be less than you paid."*
 
 ---
 
@@ -324,11 +324,11 @@ The open-ended question at the end is real intel. If they flag a possible career
 
 Cushion, give the technical "yes", then run the math reframe, then hand the choice back:
 
-> *"Honestly, fair question. Most people I sit down with ask some version of this. Technically yes: from year 10 or 11 you can switch into dividend mode using GDIF (Global Dynamic Income Fund). Yield is roughly 5-7% per year on account value.*
+> *"Honestly, fair question. Most people I sit down with ask some version of this. Not during the Initial Investment Period: any dividends are reinvested automatically until it ends. After that, which for a 10-year IIP means once your 11th annual premium is paid, you can take cash dividends from GDIF (Global Dynamic Income Fund). AIA aims to pay out about 4 to 5% a year, quarterly, and that payout is not guaranteed.*
 >
-> *Here's the bit that catches most people though. On a $30,000 balance at year 10, 5–7% is about $1,500 a year, call it $100 a month. You're earning $6k a month right now. Would $100 a month change anything material for you today?*
+> *Here's the bit that catches most people though. On a $30,000 balance at year 10, a 5% payout is about $1,500 a year, call it $125 a month. You're earning $6k a month right now. Would $125 a month change anything material for you today?*
 >
-> *Most clients say not really. Which is why the smarter setup is usually: let it compound now, switch on dividend mode later when the balance is doing real work. But it's your money and your call. Would you rather have dividends landing now, or compounded into a meaningfully bigger payout later?"*
+> *Most clients say not really. Which is why the smarter setup is usually: let it compound now, switch on dividend mode later when the balance is doing real work. But it's your money and your call. Would you rather let it compound through the investment period and switch on cash dividends once it ends, knowing neither the growth nor the dividends are guaranteed?"*
 
 The verbatim source line we're drawing on:
 
@@ -346,7 +346,7 @@ The two-option close at the end works because you've already given them permissi
 |---|---|---|
 | GDIF (Global Dynamic Income Fund) | ~5% p.a. | ~$500 |
 
-GDIF is the canonical dividend-mode fund for APA at retirement. Yield approximates the post-fee distribution rate (verify in iPOS / fund factsheet at quote time). Use the $50/month reframe to make the case that taking dividends pre-retirement is mathematically pointless on a small balance.
+GDIF is the canonical dividend-mode fund for APA at retirement. Yield approximates the post-fee distribution rate (verify in iPOS / fund factsheet at quote time). Use the roughly $40/month reframe to make the case that taking dividends pre-retirement is mathematically pointless on a small balance.
 
 ---
 
@@ -369,15 +369,15 @@ Verify both in iPOS+ at quote time for the specific prospect: pricing varies wit
 
 ### Restructure plays the Term Rider unlocks
 
-When a prospect already owns one of the legacy structures below, APA + Term Rider (+ UCC where CI is needed) is usually the **higher-return, more flexible** replacement at the same outlay. The three scenarios that come up most often:
+When a prospect already owns one of the legacy structures below, treat it as a review, not a replacement pitch: any switch needs a full comparison and the switching disclosure (surrender losses, lost bonuses, new underwriting, higher cost at an older age), and APA returns are not guaranteed. The three scenarios that come up most often:
 
 1. **Whole life policy → APA + Term Rider + UCC (Ultimate Critical Cover).** Whole life bundles death / TPD with CI / ECI into one expensive policy, and any CI / ECI claim **accelerates or terminates** the death / TPD payout, so a single illness wipes out the family's death-benefit protection AND any investing upside. Decoupling into APA (investment) + Term Rider (death / TPD) + UCC (multi-claim CI / ECI) keeps each layer independent: a CI claim on UCC pays out without touching the death / TPD or the APA growth. Net result at age 65, same premium: higher projected returns + multi-claim CI cover instead of single-claim acceleration.
-2. **Hybrid ILP → APA + Term Rider + UCC.** Same concept as the whole life case. Most hybrid ILPs bundle insurance charges that bleed the policy value and cap the long-term upside. Decoupling lets the investment leg compound on the lower APA charge curve while the protection leg sits on a cleaner term structure.
-3. **Endowment + standalone term → APA + Term Rider.** Endowments cap upside at the participating bonus rate; APA's projection at 8% IIRR on the Self-Select Adventurous Index Fund typically outruns a like-for-like endowment over a 30-40 year horizon. Combine that with a Term Rider (cheaper than the existing standalone term) and the prospect ends up with better returns at the same total outflow.
+2. **Hybrid ILP → APA + Term Rider + UCC.** Same concept as the whole life case. Hybrid ILPs deduct insurance charges from the policy value to pay for their cover, so compare the client's actual charges and benefits before suggesting any change. Decoupling lets the investment leg compound on the lower APA charge curve while the protection leg sits on a cleaner term structure.
+3. **Endowment + standalone term → APA + Term Rider.** Endowments cap upside at the participating bonus rate; APA's projection at 8% IIRR on the Self-Select Adventurous Index Fund typically outruns a like-for-like endowment over a 30-40 year horizon. Combine that with a Term Rider and the projected value may be higher at the same outlay, but APA returns are not guaranteed, the endowment has guaranteed values, and surrendering it early can lose money.
 
 The seed-plant line (use this even when the prospect doesn't ask, during the answer to Question 3):
 
-> *"Speaking of protection, APA also has 6 optional riders we can layer on. The two that come up most often are the Term Rider (if you want a $1M death / TPD layer it's usually cheaper as a rider on APA than as a standalone term plan) and ECPWP, Enhanced Critical Payor Waiver, which means if you get a major critical illness or become disabled, AIA waives your future premiums but the plan keeps growing. If you already own a whole life or a hybrid ILP, there's also a restructure conversation worth having on the next visit."*
+> *"Speaking of protection, APA also has 6 optional riders we can layer on. The two that come up most often are the Term Rider (if you want a $1M death / TPD layer it's usually cheaper as a rider on APA than as a standalone term plan) and ECPWP, the Early Critical Protector Waiver of Premium (II), which means if you are diagnosed with one of the covered critical illnesses, AIA waives your future premiums and the plan stays invested. If you already own a whole life or a hybrid ILP, there's also a restructure conversation worth having on the next visit."*
 
 ---
 
@@ -438,7 +438,7 @@ Those are sitting one rung deeper. They need the conviction stories from Day 4, 
 - C) The plan loses money for the first 30 years
 - D) Bonuses are taken back at maturity
 
-**Why:** Years 1–10 charge 3.9% with the welcome bonus in years 1-3; year 11+ charges 0% with perpetual 5%/8% bonuses, engineered for long-hold clients.
+**Why:** Years 1–10 charge 3.9% with the welcome bonus in years 1-3; year 11+ has no supplementary charge (fund management charges continue), with the 5% special bonus from year 10 and 8% from year 21, engineered for long-hold clients.
 
 4. **What is "linearization" of policy returns?**
 - A) Showing the gain as a single lump sum at maturity
@@ -446,7 +446,7 @@ Those are sitting one rung deeper. They need the conviction stories from Day 4, 
 - C) Smoothing the projection to remove volatility
 - D) Converting SGD returns to USD
 
-**Why:** Linearization makes a 45-year projection feel real to a 22-year-old: they CAN picture $584/mo for life.
+**Why:** Linearization makes a 45-year projection feel real to a 22-year-old: they CAN picture a non-guaranteed average of about $562/mo.
 
 5. **On a 10-year IIP, what is the surrender charge from policy year 11?**
 - A) 50%
@@ -462,7 +462,7 @@ Those are sitting one rung deeper. They need the conviction stories from Day 4, 
 - C) $2,000 min withdrawal / $20,000 min remaining
 - D) No minimums
 
-**Why:** Min withdrawal $1,000, min remaining policy value $10,000; charges apply in years 3–9, drops to 0% after year 10.
+**Why:** Min withdrawal $1,000, min remaining policy value $10,000; charges apply in years 3–10, drops to 0% once the 11th annual premium is paid.
 
 7. **The Premium Pass feature gives how many passes for a 15-year IIP?**
 - A) 1 pass
@@ -490,11 +490,11 @@ Those are sitting one rung deeper. They need the conviction stories from Day 4, 
 
 10. **A prospect with $10k in dividend mode asks "Can I take dividends now?" They earn $6k/month. Best response?**
 - A) "Yes, take them, that's 5–7% yield"
-- B) "On $10k that's about $600/year, $50/month. Is $50/month meaningful when you're earning $6k/month? Better to reinvest and compound." ✓
+- B) "On $10k that's about $400 to $500/year, roughly $40/month, and not guaranteed. Is $40/month meaningful when you're earning $6k/month? Better to reinvest and compound." ✓
 - C) "Dividends are not allowed before year 20"
 - D) "We need to switch funds first"
 
-**Why:** The $600/year on $10k math (5–7% yield) makes "$50/month" feel insignificant; the reframe closes the dividend objection in seconds.
+**Why:** About $500/year on $10k at GDIF's ~5% yield, roughly $40/month, feels insignificant to someone earning $6k/month; the reframe closes the dividend objection in seconds.
 
 ## Related
 

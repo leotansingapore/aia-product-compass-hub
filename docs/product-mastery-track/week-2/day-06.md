@@ -31,7 +31,7 @@ Open with a question, not a claim:
 
 Then the contrast:
 
-> *"Two ways to do this. Buy term and invest the rest separately. Or PLP: one premium splits between protection and investment, and the cover stays on to 100 even after you stop paying in."*
+> *"Two ways to do this. Buy term and invest the rest separately. Or PLP: one premium buys units, and the cover is paid for out of them. If you stop paying later, the cover can continue while the policy value can still pay the charges, but that is not guaranteed."*
 
 The training-video frames for when they ask how it actually works:
 
@@ -51,19 +51,19 @@ This is the most important structural decision a PLP prospect makes, and it **ca
 
 | Feature | Plus | Max |
 |---|---|---|
-| Death benefit calculation | Insured Amount **+** Policy Value | **Higher** of Insured Amount or Policy Value |
+| Death benefit calculation | Insured Amount **+** Policy Value | **Higher** of (Insured Amount + total top-ups - total withdrawals) or Policy Value |
 | Sum-at-Risk over time | Constant | Decreases as policy value grows |
-| Insurance charges over time | Stay constant | Drop to zero when Policy Value > Insured Amount |
+| Insurance charges over time | Rise with age (same Sum-at-Risk, higher rate each year) | Drop to zero when Policy Value > Insured Amount |
 | Total payout at death | Insured + accumulated value | Whichever is bigger (no double-pay) |
 | Best for | Maximum legacy / death benefit | Self-funding insurance + retirement income |
 
-The default recommendation is **Max** for most prospects: once policy value crosses the Insured Amount, insurance is essentially free.
+Choose Plus or Max from the client's needs. On Max, if the policy value grows past the Insured Amount (plus top-ups, less withdrawals), no death Benefit Charge is deducted in those months. That depends on non-guaranteed fund performance, and riders such as Lifetime Critical Cover and Relapse Benefit keep charging on their own insured amount.
 
 The verbatim:
 
 > *"For Max, the death benefit is the higher of insured amount or cash value. Once your policy value crosses beyond $100,000, you're not paying for any insurance anymore."* [Video 6]
 
-> *"It's lifelong coverage. Until 100 years old. So in fact, after 65, the insurance is essentially free."* [Video 9]
+> *"It's lifelong coverage. Until 100 years old. After 65 the Benefit Charge rate climbs every year. On Max it stops only if the policy value has grown past the Sum-at-Risk, and that depends on non-guaranteed fund performance."* [Video 9]
 
 ## The protection-to-retirement evolution
 
@@ -86,7 +86,7 @@ Drill these till they fall out of your mouth. The point isn't passing a test. It
 
 ## The brochure's headline framing
 
-> *"Get started from as low as S$7/day."* (illustrated as 30-yr-old male non-smoker, S$100k coverage, with TDA + LCC + Relapse, Pro Balanced) [Brochure p.1]
+> *"Get started from as low as S$7/day."* (illustrated as 30-yr-old male non-smoker, Max option, S$100k coverage, with TDA (II) + LCC + Relapse, Pro Balanced) [Brochure p.1]
 
 This is the price-anchor headline, but verify in iPOS at quote time. The illustrative profile is narrow.
 
@@ -118,15 +118,15 @@ Then permission:
 
 ### Talk-track when they ask "so how does it actually work?"
 
-> *"Three things. One. Two-in-one: protection and investment in one premium. Two. After 10 years, you can stop paying. Policy keeps growing, cover stays on, all the way to 100. Three. The cover gets cheaper as your money grows. On Max, once policy value crosses your insured amount, insurance charge effectively zeroes out."*
+> *"Three things. One. Two-in-one: protection and investment in one premium. Two. After 10 years you can take a premium holiday. The cover continues as long as the policy value can pay the charges, and that value is not guaranteed, so it could run out before 100. Three. On Max, as your policy value grows it reduces the amount at risk, which keeps the insurance charge down, though the rate per dollar rises with age. On Max, once policy value crosses your insured amount, insurance charge effectively zeroes out."*
 >
-> *"Two structural choices inside: Plus or Max for the death benefit shape, and one of three Mercer-guided portfolios. We match them to the life stage."*
+> *"Two structural choices inside: Plus or Max for the death benefit shape, and either one of three Guided Portfolios (built by AIA, with Mercer advising on asset allocation) or your own choice of funds. We match them to the life stage."*
 
 ---
 
 # Part 2: The Signature Pitch Concept: Limited-Pay Permanent Asset (Lifeboat-on-the-Ship)
 
-> **The one idea for Part 2:** A ship needs a lifeboat. Investment alone is the ship; PLP welds the lifeboat in. This is the only AIA plan that lets you pay 10 years, then walk away. The policy keeps compounding and keeps protecting to age 100.
+> **The one idea for Part 2:** A ship needs a lifeboat. Investment alone is the ship; PLP welds the lifeboat in. Premiums are regular, but after the first 10 years you can take a premium holiday. The policy then stays in force only while its non-guaranteed policy value can pay the charges.
 
 By the end of Part 2 you should be able to: deploy the lifeboat-on-the-ship analogy from memory, draw the limited-pay permanent-asset structure on paper, recite the No-Lapse Privilege mechanics, and walk a prospect through the post-Year-10 stop-paying scenario.
 
@@ -140,13 +140,13 @@ This is the verbatim from Video 14:
 
 > *"It's not just an investment plan, but it gives you protection as well. So it's not just a ship, but a lifeboat. A ship has to contain a lifeboat. A ship without a lifeboat is not secure."* [Video 14]
 
-This lands for high-net-worth prospects who think of investments as ships and worry about catastrophic events that sink them. The lifeboat = the death/CI cover that pays out regardless of investment performance.
+This lands for high-net-worth prospects who think of investments as ships and worry about catastrophic events that sink them. The lifeboat = the death cover, plus CI cover if a CI rider is added, which pays the insured amount whatever the funds do while the policy is in force. For the first 10 years the No Lapse Privilege keeps it in force if all premiums are paid and no withdrawals are made.
 
 ## The limited-pay permanent-asset structure
 
 The killer feature for PLP (pay short, own forever):
 
-> *"You only have to pay for insurance for a limited period, maybe just 10 years. From now until age 30, you pay, then you stop. After that, you let the policy run on its own. Your coverage continues even after you stop paying, and you still get a pretty decent return. Put in $24k over 10 years, and you're looking at getting back about $1.8 million."* [Video 6]
+> *"You only have to pay for insurance for a limited period, maybe just 10 years. From now until age 30, you pay, then you stop. After that, you let the policy run on its own. Your coverage continues even after you stop paying, and you still get a pretty decent return. Put in $24k over 10 years and, depending on how the funds perform, the policy value could grow over the long term. Show the client the benefit illustration at the illustrated rates; none of it is guaranteed."* [Video 6]
 
 > *"Pay for 10 years, then you don't pay anymore. You stop paying, and you just let the policy go. Your coverage actually is continuing even after you stop paying and you still get a pretty decent amount."* [Video 6]
 
@@ -159,7 +159,7 @@ The mechanic that backs the limited-pay claim:
 
 > *"Within the first 10 policy years, the policy will not lapse even if policy value is insufficient to pay all charges, provided all regular premiums are paid and no withdrawals made."* [PS p.7, Brochure footnote 8]
 
-Even in a market crash during years 1-10, the policy survives as long as premiums are paid. After year 10, the prospect chooses: continue paying (compound faster) or stop (No-Lapse expires; policy continues to be supported by accumulated policy value).
+Even in a market crash during years 1-10, the policy survives as long as premiums are paid. After year 10, the No Lapse Privilege ends either way. The prospect can keep paying or take a premium holiday. On a holiday, charges keep being deducted and the policy lapses if the policy value runs out.
 
 ## The premium charge schedule (the foundation of the math)
 
@@ -175,15 +175,15 @@ This is the single most important numeric sequence in PLP. Memorise:
 
 [Product Summary p.3]
 
-After 10 years, **102% of premium** flows in (100% + 2% special bonus) [Brochure p.3, PS p.2].
+From the 10th annual premium onwards, **102% of premium** flows in (100% + 2% special bonus) [Brochure p.3, PS p.2].
 
 The "laptop" analogy that explains it:
 
-> *"First year there's a very high charge of 80%, so $8,000 of $10,000 will be paid to insurance. Second year 55%, third year 50%, fourth year 8%, and fifth year onwards it's all paid to the plan. Think of it like buying a laptop: upfront there will be a lot of costs, but beyond that the charges drop to zero."* [Video 1]
+> *"First year there's a very high charge of 80%, so $8,000 of $10,000 will be paid to insurance. Second year 55%, third year 50%, fourth year 8%, and fifth year onwards it's all paid to the plan. Think of it like buying a laptop: the premium charge is high upfront, then from Year 5 it drops to zero. The monthly policy fee, Benefit Charges and fund management charges still apply."* [Video 1]
 
 > *"After 10 years, we give you an extra 2% special bonus. After 6 years it's 100% allocation versus the previous plan which was only 95%."* [Video 1]
 
-> **Note:** The product summary and brochure confirm 100% allocation from **Year 5** (premium charge drops to 0% in Year 5); "after 6 years" in the video refers to clearing the Year 5 mark. The canonical figure to quote is Year 5. [PS p.3, Brochure p.3]
+> **Note:** The product summary and brochure confirm 100% allocation from **Year 5** (premium charge drops to 0% in Year 5); "after 6 years" in the video is wrong: the premium charge is 0% from the 5th annual premium, so do not repeat it. The canonical figure to quote is Year 5. [PS p.3, Brochure p.3]
 
 This explains why the cash value looks LOW in the first 4 years, and why this is a feature, not a bug. The front-loading is the price of permanent + flexibility.
 
@@ -191,9 +191,9 @@ This explains why the cash value looks LOW in the first 4 years, and why this is
 
 For estate-planning prospects, the structural cost-saving vs term:
 
-> *"It's lifelong coverage. Until 100 years old. So in fact, after 65, the insurance is essentially free."* [Video 9]
+> *"It's lifelong coverage. Until 100 years old. After 65 the Benefit Charge rate climbs every year. On Max it stops only if the policy value has grown past the Sum-at-Risk, and that depends on non-guaranteed fund performance."* [Video 9]
 
-Pair this with the SFT comparison from Day 4: extending term coverage from 65 to 95 at $500K cover costs ~$21,000/year. PLP doesn't pay that. It's already built in.
+Pair this with the SFT comparison from Day 4: extending term coverage from 65 to 95 at $500K cover costs ~$21,000/year. PLP also deducts Benefit Charges for that cover at attained-age rates that rise each year, unless, on Max, the policy value has grown past the Sum-at-Risk.
 
 ## Sum-assured discounts on Death Benefit Charge
 
@@ -234,12 +234,12 @@ Pair this with the SFT comparison from Day 4: extending term coverage from 65 to
 - C) Charges convert to a flat $50/month policy fee
 - D) Charges continue at the original Year-1 rate
 
-**Why:** When Sum-at-Risk is zero or negative, no Benefit Charge is payable for that month. Insurance is essentially free [Video 6, PS p.4].
+**Why:** When Sum-at-Risk is zero or negative, no death Benefit Charge is payable for that month, because the death benefit is then the policy value itself. Riders such as Lifetime Critical Cover still charge [Video 6, PS p.4].
 
 4. **What is the lifeboat-on-the-ship signature analogy meant to convey?**
 - A) That investment alone is sufficient as long as returns exceed 7%
 - B) That PLP is purely an investment plan, not insurance
-- C) That investment is the ship and PLP welds in the lifeboat: protection that pays regardless of investment performance ✓
+- C) That investment is the ship and PLP welds in the lifeboat: protection that pays the insured amount while the policy stays in force, whatever the funds do ✓
 - D) That clients should only buy PLP if they sail or work near water
 
 **Why:** Investment alone is the ship; PLP welds in the lifeboat: death/CI cover that pays regardless of investment performance [Video 14].
@@ -270,7 +270,7 @@ Pair this with the SFT comparison from Day 4: extending term coverage from 65 to
 
 8. **A prospect says: "I want pure investment with no insurance. Can I just put my money in PLP?" What is the right response?**
 - A) Yes, PLP is fine for pure investment because the cover is small
-- B) PLP isn't right for pure-investment-only prospects; APA is the right plan ✓
+- B) PLP isn't right for pure-investment-only prospects; do a fact-find and look at investment-focused options that fit their needs ✓
 - C) Yes, but only if they choose Pro Adventurous
 - D) Yes, but only after a 14-day cooling period
 
@@ -278,7 +278,7 @@ Pair this with the SFT comparison from Day 4: extending term coverage from 65 to
 
 9. **A prospect asks: "If I pay $10K in Year 1, why does my account look so low?" Which is the correct framing?**
 - A) AIA charges hidden management fees that are not disclosed
-- B) The first-year premium charge is 80%, so most of Year 1's premium funds the cover; allocation rises to 100% by Year 5: like buying a laptop, upfront cost, then drops to zero ✓
+- B) The first-year premium charge is 80%, so only 20% of Year 1's premium buys units, and the cover is paid separately from units through monthly Benefit Charges; allocation rises to 100% by Year 5: like buying a laptop, upfront cost, then drops to zero ✓
 - C) The market dropped because of inflation
 - D) The prospect should surrender immediately and try again next year
 
@@ -290,7 +290,7 @@ Pair this with the SFT comparison from Day 4: extending term coverage from 65 to
 - C) Qualify protection foundation first (HSGM, accident, base CI), confirm 10+ year horizon and non-guaranteed-returns tolerance, then recommend PLP, likely Max for self-funding insurance ✓
 - D) Recommend PLP single-premium top-up of $1M immediately
 
-**Why:** PLP requires a 10+ year horizon, non-guaranteed-returns tolerance, and the protection foundation mapped before layering. Max is the default for most prospects so the policy can self-fund insurance over time [Day 1 Part 1, Video 6].
+**Why:** PLP requires a 10+ year horizon, non-guaranteed-returns tolerance, and the protection foundation mapped before layering. Plus or Max should follow the client's needs; on Max the Benefit Charge only falls as the non-guaranteed policy value grows toward the Insured Amount [Day 1 Part 1, Video 6].
 
 ## Related
 
