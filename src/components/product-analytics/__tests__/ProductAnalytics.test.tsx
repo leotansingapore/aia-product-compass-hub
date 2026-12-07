@@ -131,6 +131,20 @@ describe('FeaturesView', () => {
     expect(within(row).getByText('never')).toBeTruthy()
     expect(within(row).getByText(/100%/)).toBeTruthy() // the fall against 8 prior users
   })
+
+  it('never paints a retired key as a fall: its tracking stopped, not its learners', async () => {
+    responses.set('app_feature_adoption', {
+      data: [{ ...adoption[1], feature: 'lt_home', users: 0, opens: 0, user_days: 0, repeat_users: 0, prior_users: 8, last_seen: null }],
+      error: null,
+    })
+    responses.set('app_usage_overview', { data: [{ active_users: 40 }], error: null })
+    wrap(<FeaturesView days={30} />)
+
+    const table = await screen.findByTestId('feature-adoption')
+    const row = (await within(table).findByText('Track: home (a redirect)')).closest('tr')!
+    expect(within(row).getByText('never')).toBeTruthy()
+    expect(within(row).queryByText(/100%/)).toBeNull()
+  })
 })
 
 describe('EventsView', () => {

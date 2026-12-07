@@ -146,7 +146,8 @@ export function FeaturesView({ days }: { days: number }) {
                           </div>
                         </TableCell>
                         <TableCell className="text-right py-2">
-                          <Delta now={r.users} prior={r.prior_users} />
+                          {/* A retired key stopped being tracked, nobody stopped coming: never a red loss. */}
+                          {isKnownFeature(r.feature) && <Delta now={r.users} prior={r.prior_users} />}
                         </TableCell>
                         <TableCell className="text-right py-2 text-[11px] text-muted-foreground whitespace-nowrap">
                           {sinceLabel(r.last_seen)}
