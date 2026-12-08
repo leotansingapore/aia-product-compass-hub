@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import {
@@ -18,6 +18,7 @@ import {
   getAllWeeks as getF60Weeks,
   TOTAL_DAYS as F60_TOTAL_DAYS,
 } from "@/features/first-60-days/content";
+import { useCmfasPassed } from "@/hooks/useCmfasPassed";
 import { useFirst60DaysProgress } from "@/hooks/first-60-days/useFirst60DaysProgress";
 import { loadAllAssignments } from "@/features/first-60-days/assignments";
 import {
@@ -48,27 +49,6 @@ type Row = {
    *  must mark off by hand). */
   onToggle?: () => void;
 };
-
-const CMFAS_PASSED_KEY = (userId: string) => `cmfas-exams-passed-${userId}`;
-
-function readCmfasPassed(userId: string | undefined): Set<string> {
-  if (!userId || typeof window === "undefined") return new Set();
-  try {
-    const raw = localStorage.getItem(CMFAS_PASSED_KEY(userId));
-    const arr = raw ? (JSON.parse(raw) as unknown) : [];
-    return new Set(Array.isArray(arr) ? arr.map(String) : []);
-  } catch {
-    return new Set();
-  }
-}
-
-function writeCmfasPassed(userId: string, set: Set<string>) {
-  try {
-    localStorage.setItem(CMFAS_PASSED_KEY(userId), JSON.stringify([...set]));
-  } catch {
-    // Quota / private-mode failures are non-fatal.
-  }
-}
 
 function useAssignmentSubmissionKeys(userId: string | undefined) {
   return useQuery({
@@ -290,20 +270,7 @@ export default function StudentProgressChecklist() {
   }, [pmWeeks, pmProgress]);
 
   // --- CMFAS Exams (passed at an external test centre → student self-ticks) ---
-  const [cmfasPassed, setCmfasPassed] = useState<Set<string>>(() => readCmfasPassed(userId));
-  // Re-hydrate once auth resolves (userId starts undefined on first render).
-  useEffect(() => {
-    setCmfasPassed(readCmfasPassed(userId));
-  }, [userId]);
-  const toggleCmfas = (moduleId: string) => {
-    setCmfasPassed((prev) => {
-      const next = new Set(prev);
-      if (next.has(moduleId)) next.delete(moduleId);
-      else next.add(moduleId);
-      if (userId) writeCmfasPassed(userId, next);
-      return next;
-    });
-  };
+  const { passed: cmfasPassed, toggle: toggleCmfas } = useCmfasPassed(userId);
   const cmfas = useMemo(() => {
     const rows: Row[] = CMFAS_EXAMS.map((e) => ({
       key: `cmfas-${e.moduleId}`,

@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { getAllWeeks as getF60Weeks } from "@/features/first-60-days/content";
+import { useCmfasPassed } from "@/hooks/useCmfasPassed";
 import { useFirst60DaysProgress } from "@/hooks/first-60-days/useFirst60DaysProgress";
 import { loadAllAssignments } from "@/features/first-60-days/assignments";
 import {
@@ -65,17 +66,6 @@ const KIND_META: Record<StepKind, { label: string; icon: typeof CalendarDays; ch
     chip: "bg-violet-500/10 text-violet-600 dark:text-violet-400",
   },
 };
-
-function readCmfasPassed(userId: string | undefined): Set<string> {
-  if (!userId || typeof window === "undefined") return new Set();
-  try {
-    const raw = localStorage.getItem(`cmfas-exams-passed-${userId}`);
-    const arr = raw ? (JSON.parse(raw) as unknown) : [];
-    return new Set(Array.isArray(arr) ? arr.map(String) : []);
-  } catch {
-    return new Set();
-  }
-}
 
 function useSubmittedKeys(userId: string | undefined) {
   return useQuery({
@@ -321,7 +311,7 @@ export function useRecommendedSteps(): Step[] {
 
   const weeks = useMemo(() => getF60Weeks(), []);
   const pmWeeks = useMemo(() => getPMWeeks(), []);
-  const cmfasPassed = useMemo(() => readCmfasPassed(userId), [userId]);
+  const { passed: cmfasPassed } = useCmfasPassed(userId);
 
   return useMemo(() => {
     if (!assignments) return [];
