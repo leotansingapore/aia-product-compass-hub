@@ -1,14 +1,12 @@
 import { describe, expect, it } from 'vitest'
-import { CURATED_OBJECTIONS } from '@/data/curatedObjections'
-import { CASES } from '@/data/caseVault'
 import {
-  dealByKind,
-  BOX_DAYS, DAY_MS, buildFeed, grade, insertAfter, otherCards, parseTopics, questionFilter,
+  dealByKind, keepCard, lessonQuestionCard, productCards, productsToLoad, PRODUCT_TOPICS,
+  BOX_DAYS, DAY_MS, buildFeed, grade, insertAfter, parseTopics, questionFilter,
   type Boxes, type FeedCard, type QuestionCard,
 } from './feed'
 
 const q = (id: string): QuestionCard => ({
-  kind: 'question', key: `q:${id}`, id, question: id, options: ['a', 'b'], correct: 0, explanation: '', category: 'product-facts', product: 'X',
+  kind: 'question', key: `q:${id}`, id, question: id, options: ['a', 'b'], correct: 0, explanation: '', tag: '', source: '', product: 'X',
 })
 const idea = (n: number): FeedCard => ({ kind: 'idea', key: `i:${n}`, title: '', idea: '', href: '' })
 const seq = () => { let s = 1; return () => ((s = (s * 16807) % 2147483647) / 2147483647) }
@@ -35,8 +33,8 @@ describe('buildFeed', () => {
 
 describe('dealByKind', () => {
   it('deals the kinds in turn, so a big pile does not bury a small one', () => {
-    const cases = Array.from({ length: 10 }, (_, n): FeedCard => ({ kind: 'case', key: `c:${n}`, caseId: '', product: '', headline: '', prospect: '', anchor: '' }))
-    const dealt = dealByKind([...cases, idea(1), idea(2)], seq())
+    const facts = Array.from({ length: 10 }, (_, n): FeedCard => ({ kind: 'fact', key: `f:x:${n}`, product: '', front: '', back: '' }))
+    const dealt = dealByKind([...facts, idea(1), idea(2)], seq())
     expect(dealt).toHaveLength(12)
     expect(dealt.slice(0, 4).filter((c) => c.kind === 'idea')).toHaveLength(2)
   })
@@ -60,24 +58,60 @@ describe('insertAfter', () => {
 })
 
 describe('topics', () => {
-  it('keeps known topics once, in order', () => {
-    expect(parseTopics('gpp,nope,objections,gpp')).toEqual(['gpp', 'objections'])
+  const apa = PRODUCT_TOPICS.find((t) => t.id === 'apa')!
+  const gpp = PRODUCT_TOPICS.find((t) => t.id === 'gpp')!
+
+  it('keeps known product topics once, in order, and drops the retired ones', () => {
+    expect(parseTopics('gpp,nope,objections,gpp,saved')).toEqual(['gpp', 'saved'])
     expect(parseTopics(null)).toEqual([])
+    expect(apa.week).toBe(1)
+    expect(gpp.week).toBe(3)
   })
 
-  it('maps products to slugs, skills to categories, and saved to ids', () => {
-    expect(questionFilter(['gpp', 'compliance', 'saved'], ['id1'])).toEqual({
-      slugs: ['guaranteed-protect-plus'], categories: ['compliance', 'suitability'], ids: ['id1'],
-    })
-    expect(questionFilter(['gpp'], ['id1']).ids).toEqual([])
+  it('queries the study bank by product slug and saved bank id, never by a lesson question id', () => {
+    const saved = ['q:id1', 'q:pm-apa-3-1', 'f:apa:Entry age']
+    expect(questionFilter(['gpp', 'saved'], saved)).toEqual({ slugs: ['guaranteed-protect-plus'], ids: ['id1'] })
+    expect(questionFilter(['gpp'], saved).ids).toEqual([])
   })
 
-  it('pulls a product\'s cases, objections only for the objections topic, and saved cards', () => {
-    const src = { objections: CURATED_OBJECTIONS, cases: CASES, sheets: [] }
-    const apa = otherCards(['apa'], src, [])
-    expect(apa.length).toBeGreaterThan(0)
-    expect(apa.every((c) => c.kind === 'case' && c.product.startsWith('Pro Achiever'))).toBe(true)
-    expect(otherCards(['objections'], src, []).every((c) => c.kind === 'objection')).toBe(true)
-    expect(otherCards(['saved'], src, [`o:${CURATED_OBJECTIONS[0].id}`]).map((c) => c.key)).toEqual([`o:${CURATED_OBJECTIONS[0].id}`])
+  it('loads a saved card\'s product, but keeps only the saved card from it', () => {
+    const saved = ['f:apa:Entry age']
+    expect(productsToLoad(['gpp', 'saved'], saved).map((t) => t.id)).toEqual(['apa', 'gpp'])
+    expect(productsToLoad(['gpp'], saved).map((t) => t.id)).toEqual(['gpp'])
+    const fact = (key: string): FeedCard => ({ kind: 'fact', key, product: '', front: '', back: '' })
+    expect(keepCard(fact('f:apa:Entry age'), ['gpp', 'saved'], saved)).toBe(true)
+    expect(keepCard(fact('f:apa:Free-look'), ['gpp', 'saved'], saved)).toBe(false)
+    expect(keepCard(fact('f:gpp:Free-look'), ['gpp', 'saved'], saved)).toBe(true)
+  })
+})
+
+describe('cards from the Product Mastery track', () => {
+  const apa = PRODUCT_TOPICS.find((t) => t.id === 'apa')!
+
+  it('turns a lesson quiz question into a question card keyed by product, day and place', () => {
+    const card = lessonQuestionCard({ index: 2, question: 'Q?', options: [{ key: 'A', text: 'a', correct: false }, { key: 'B', text: 'b', correct: true }] }, 3, apa)
+    expect(card).toMatchObject({ key: 'q:pm-apa-3-2', id: 'pm-apa-3-2', options: ['a', 'b'], correct: 1, tag: 'Day 3', product: 'Pro Achiever 3.0' })
+  })
+
+  it('makes the one idea, then a guess-then-reveal card per spec row and per number', () => {
+    const body = [
+      '## Key specs / mechanics', '', '| Item | Value |', '|---|---|', '| Entry age | 1 month to 70 |', '| Free-look | 14 days |', '',
+      '## Numbers worth memorising', '',
+      '1. Break-even at $12K premium: **Year 34**',
+      '2. Death-benefit floor: 100% of premiums paid',
+      '3. **Medical inflation 2004-2024: +55.8%** [Brochure p.1]',
+      '4. No number here', '',
+      '## Common pitch failure modes', '| Not | a spec |',
+    ].join('\n')
+    const cards = productCards(apa, { description: 'The idea.', body }, '/x')
+    expect(cards.map((c) => (c.kind === 'fact' ? [c.front, c.back] : c.kind))).toEqual([
+      'idea',
+      ['Entry age?', '1 month to 70'],
+      ['Free-look?', '14 days'],
+      ['Break-even at $12K premium: ___', 'Break-even at $12K premium: **Year 34**'],
+      ['Death-benefit floor: ___', 'Death-benefit floor: 100% of premiums paid'],
+      ['Medical inflation 2004-2024: ___', '**Medical inflation 2004-2024: +55.8%**'],
+    ])
+    expect(cards[1].key).toBe('f:apa:Entry age')
   })
 })
