@@ -88,6 +88,7 @@ const CaseDetail = lazyWithRetry(() => import("./pages/CaseDetail"));
 const DrawingsPlaybook = lazyWithRetry(() => import("./pages/DrawingsPlaybook"));
 const AssignDrawings = lazyWithRetry(() => import("./pages/AssignDrawings"));
 const ProductExam = lazyWithRetry(() => import("./pages/ProductExam"));
+const ProductStudyRoute = lazyWithRetry(() => import("./pages/ProductStudyRoute"));
 const QuestionBanks = lazyWithRetry(() => import("./pages/QuestionBanks"));
 const ReviewBank = lazyWithRetry(() => import("./pages/ReviewBank"));
 const ReviewAll = lazyWithRetry(() => import("./pages/ReviewAll"));
@@ -134,13 +135,6 @@ const LearningTrackAdminFirst60Days = lazyWithRetry(() => import("./pages/learni
 const LearningTrackAdminAssignments = lazyWithRetry(() => import("./pages/learning-track/admin/AdminAssignments"));
 const LearningTrackAdminQuestionBanks = lazyWithRetry(() => import("./pages/learning-track/admin/AdminQuestionBanks"));
 const LearningTrackAdminRoleplay = lazyWithRetry(() => import("./pages/learning-track/admin/AdminRoleplay"));
-const ProAchieverStudy = lazyWithRetry(() => import("./pages/ProAchieverStudy"));
-const PlatinumWealthVentureStudy = lazyWithRetry(() => import("./pages/PlatinumWealthVentureStudy"));
-const HealthshieldGoldMaxStudy = lazyWithRetry(() => import("./pages/HealthshieldGoldMaxStudy"));
-const ProLifetimeProtectorStudy = lazyWithRetry(() => import("./pages/ProLifetimeProtectorStudy"));
-const SolitairePaStudy = lazyWithRetry(() => import("./pages/SolitairePaStudy"));
-const UltimateCriticalCoverStudy = lazyWithRetry(() => import("./pages/UltimateCriticalCoverStudy"));
-const GuaranteedProtectPlusStudy = lazyWithRetry(() => import("./pages/GuaranteedProtectPlusStudy"));
 
 // A bare Post-RNF link opens the tab the learner used last (PostRnf.tsx saves it).
 function PostRnfLastView() {
@@ -314,13 +308,7 @@ const App = () => (
                         <Route path="recruit/:userId" element={<Navigate to="/learning-track/admin/first-60-days" replace />} />
                       </Route>
                     </Route>
-                    <Route path="/product/pro-achiever/study" element={<RequireAuth><RequireTier feature="question-banks"><ProAchieverStudy /></RequireTier></RequireAuth>} />
-                    <Route path="/product/platinum-wealth-venture/study" element={<RequireAuth><RequireTier feature="question-banks"><PlatinumWealthVentureStudy /></RequireTier></RequireAuth>} />
-                    <Route path="/product/healthshield-gold-max/study" element={<RequireAuth><RequireTier feature="question-banks"><HealthshieldGoldMaxStudy /></RequireTier></RequireAuth>} />
-                    <Route path="/product/pro-lifetime-protector/study" element={<RequireAuth><RequireTier feature="question-banks"><ProLifetimeProtectorStudy /></RequireTier></RequireAuth>} />
-                    <Route path="/product/solitaire-pa/study" element={<RequireAuth><RequireTier feature="question-banks"><SolitairePaStudy /></RequireTier></RequireAuth>} />
-                    <Route path="/product/ultimate-critical-cover/study" element={<RequireAuth><RequireTier feature="question-banks"><UltimateCriticalCoverStudy /></RequireTier></RequireAuth>} />
-                    <Route path="/product/guaranteed-protect-plus/study" element={<RequireAuth><RequireTier feature="question-banks"><GuaranteedProtectPlusStudy /></RequireTier></RequireAuth>} />
+                    <Route path="/product/:productSlugOrId/study" element={<RequireAuth><RequireTier feature="question-banks"><ProductStudyRoute /></RequireTier></RequireAuth>} />
                     {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
                     <Route path="*" element={<NotFound />} />
                   </Routes>

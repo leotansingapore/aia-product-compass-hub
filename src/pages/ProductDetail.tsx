@@ -36,23 +36,8 @@ import { useAdmin } from "@/hooks/useAdmin";
 import type { TrainingVideo } from "@/hooks/useProducts";
 import { getVideoSlug } from "@/utils/slugUtils";
 import { countUsefulLinks } from "@/lib/useful-links";
+import { PRODUCT_SLUGS } from "@/types/questionBank";
 
-const PRODUCTS_WITH_EXAMS = new Set([
-  'pro-achiever', 'core-pro-achiever',
-  'platinum-wealth-venture', 'core-platinum-wealth-venture',
-  'healthshield-gold-max', 'core-healthshield-gold-max',
-  'pro-lifetime-protector', 'core-pro-lifetime-protector',
-  'solitaire-pa', 'core-solitaire-pa',
-  'ultimate-critical-cover', 'core-ultimate-critical-cover',
-]);
-const PRODUCTS_WITH_STUDY = new Set([
-  'pro-achiever', 'core-pro-achiever',
-  'platinum-wealth-venture', 'core-platinum-wealth-venture',
-  'healthshield-gold-max', 'core-healthshield-gold-max',
-  'pro-lifetime-protector', 'core-pro-lifetime-protector',
-  'solitaire-pa', 'core-solitaire-pa',
-  'ultimate-critical-cover', 'core-ultimate-critical-cover',
-]);
 
 // Map core product IDs to their original slug for study/exam routes
 const getOriginalSlug = (id: string) => id.replace(/^core-/, '');
@@ -261,8 +246,9 @@ export default function ProductDetail() {
     );
   }
 
-  const hasStudyProduct = PRODUCTS_WITH_STUDY.has(product.id);
-  const hasExamProduct = PRODUCTS_WITH_EXAMS.has(product.id);
+  // Every bank has a study and an exam half.
+  const hasStudyProduct = (PRODUCT_SLUGS as readonly string[]).includes(getOriginalSlug(product.id));
+  const hasExamProduct = hasStudyProduct;
   const showContinueLearning = hasStudyProduct || hasExamProduct;
   const continueOriginalSlug = getOriginalSlug(product.id);
   const setEditing = (on: boolean) =>

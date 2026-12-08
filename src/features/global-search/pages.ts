@@ -1,4 +1,5 @@
 import { FEATURES, type FeatureKey, type TierLevel } from "@/lib/tiers";
+import { PRODUCT_LABELS, PRODUCT_SLUGS } from "@/types/questionBank";
 
 /**
  * Every navigable destination in the hub, with the synonyms people actually
@@ -277,13 +278,8 @@ export function searchablePages(
   });
 }
 
-/** The 7 Product Mastery study/exam surfaces (question-banks gated). */
-export const PRODUCT_STUDY_PAGES: { slug: string; title: string }[] = [
-  { slug: "pro-achiever", title: "Pro Achiever 3.0" },
-  { slug: "platinum-wealth-venture", title: "Platinum Wealth Venture" },
-  { slug: "healthshield-gold-max", title: "HealthShield Gold Max" },
-  { slug: "pro-lifetime-protector", title: "Pro Lifetime Protector" },
-  { slug: "solitaire-pa", title: "Solitaire Personal Accident" },
-  { slug: "ultimate-critical-cover", title: "Ultimate Critical Cover" },
-  { slug: "guaranteed-protect-plus", title: "Guaranteed Protect Plus" },
-];
+/** Every product with a question bank has a study and an exam page (question-banks gated). */
+export const PRODUCT_STUDY_PAGES: { slug: string; title: string }[] = PRODUCT_SLUGS.map((slug) => ({
+  slug,
+  title: PRODUCT_LABELS[slug],
+}));
