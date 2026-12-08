@@ -14,15 +14,16 @@ Area: Cards
 
 ## What the academy has today
 
-- Nothing in the feed. Objection cards show one script (`ObjectionView` in `src/pages/ScrollPage.tsx`); there is no copy button and no follow-up.
+- Nothing in the feed. Idea cards (`IdeaView` in `src/pages/ScrollPage.tsx`) show a product's one idea from its cheat sheet and an "Open the cheat sheet" link; there is no copy button and no follow-up.
+- The idea text is cut at 240 characters by `extractDescription` (`src/features/cheat-sheets/content.ts`), which cuts 6 of the 7 product lines short today (see card-idea).
 - Scripts live elsewhere in the app at `/scripts` and `/objections` (`src/pages/ScriptsDatabase.tsx`).
 
 ## What to build
 
-1. Add a "Use it today" button to objection cards in `ScrollPage.tsx`. It copies the script line to the clipboard (with a toast after the copy succeeds) and stores `{ key, line, day }` in `localStorage` key `scroll.today-lines`.
+1. Add a "Use it today" button to idea cards in `ScrollPage.tsx`. It copies the full one-idea line, not the 240-character cut, to the clipboard (with a toast after the copy succeeds) and stores `{ key, line, day }` in `localStorage` key `scroll.today-lines`.
 2. On the next day's first feed open, if there are lines from yesterday, show one card first: "Did you use this line yesterday?" with Yes and Not yet. Yes clears it; Not yet keeps it one more day, then drops it.
 3. Count uses with `trackEvent` (`src/lib/analytics.ts`, widen the `EventName` union) so they show on Admin, Product. No migration for the local version. Moving it to the account later: Needs a migration.
-4. Any script text shown here follows `docs/_voice-canon-scripts.md`; the button copies the line as written.
+4. Any line shown or copied here follows `docs/_voice-canon-scripts.md`; the button copies the line as written in the cheat sheet.
 
 ## Done when
 

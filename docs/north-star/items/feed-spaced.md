@@ -17,14 +17,14 @@ Area: The feed
 
 ## What the academy has today
 
-- The prototype keeps a box per question in `localStorage` key `scroll.boxes` (`useLocalStorage` in `src/pages/ScrollPage.tsx`). `grade()` and `BOX_DAYS = [1, 3, 7, 14, 30]` live in `src/features/scroll/feed.ts`; `buildFeed` serves due questions first. This browser only.
+- The prototype keeps a box per question (a study bank uuid, or a lesson question id `pm-<product>-<day>-<index>`) in `localStorage` key `scroll.boxes` (`useLocalStorage` in `src/pages/ScrollPage.tsx`). `grade()` and `BOX_DAYS = [1, 3, 7, 14, 30]` live in `src/features/scroll/feed.ts`; `buildFeed` serves due questions first. This browser only.
 - Question banks keep a separate mistakes list: `src/pages/ReviewBank.tsx` with `useReviewBank` from `src/lib/questionBankStore.ts`. It writes `localStorage` first and mirrors to `qb_review_bank` and `qb_attempts` (created in `supabase/migrations/20260722095223_question_bank_history.sql`), so it does follow the user across devices, but it has no schedule.
-- `user_question_progress` (created in `supabase/migrations/20260414151730_d4df8caa-acd3-4cf3-a339-0a4d47fa6c6f.sql`) holds per user and question: `consecutive_correct`, `mastered`, `total_attempts`, `total_correct`, `last_correct`, `last_answered_at`. No box, no due date.
+- `user_question_progress` (created in `supabase/migrations/20260414151730_d4df8caa-acd3-4cf3-a339-0a4d47fa6c6f.sql`) holds per user and question: `consecutive_correct`, `mastered`, `total_attempts`, `total_correct`, `last_correct`, `last_answered_at`. No box, no due date. Its `question_id` references `question_bank_questions`, so the Product Mastery lesson questions in the feed cannot have a row.
 - SM-2 exists only for concept cards: `src/hooks/useSpacedRepetition.ts`.
 
 ## What to build
 
-1. Add `leitner_box smallint` and `due_at timestamptz` to `user_question_progress`, with an index on `(user_id, due_at)`. Needs a migration. Regenerate `src/integrations/supabase/types.ts`.
+1. Add `leitner_box smallint` and `due_at timestamptz` to `user_question_progress`, with an index on `(user_id, due_at)`, and give lesson questions a home in the same migration (a text `card_key` column or a separate table keyed by user and card key). Needs a migration. Regenerate `src/integrations/supabase/types.ts`.
 2. In `ScrollPage.tsx`, when topics are applied, read the user's rows for the questions in the pool (one query, chunked so the `.in()` list stays short) and build `Boxes` from them instead of `scroll.boxes`.
 3. On answer, upsert the row with the new box and due date from `grade()`, plus the counters from `computeNextQuestionProgress` in `src/hooks/useQuestionProgress.tsx`. Update local state only after the write confirms, per the repo's write rule.
 4. One-time: on first load, merge any `scroll.boxes` entries into the table, then stop reading the key.

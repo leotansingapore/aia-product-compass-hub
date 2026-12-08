@@ -15,19 +15,20 @@ Area: Cards
 
 ## What the academy has today
 
-- Objection cards (`objectionCard` in `src/features/scroll/feed.ts`, `ObjectionView` in `src/pages/ScrollPage.tsx`) show the model approach and one script only. Nothing follows them.
-- `question_bank_questions` has `roleplay` and `objection-handling` rows (category values in `src/types/questionBank.ts`); the feed already pulls them for the Objections and Advisory topics through `SKILL_TOPICS`. The northStar line gives 424 and 294 study rows; this pass did not recount them in the live database.
-- Each curated objection has a `family` (push-away, have-policies, have-advisor, format, cost-of-delay, format-recruitment, product) in `src/data/curatedObjections.ts`. Question rows have no family.
+- The feed is product only since Leo's 2026-12-08 note: each product's Product Mastery lesson questions, its study bank rows and its cheat-sheet idea and fact cards.
+- A product's `objection-handling` and `roleplay` study rows (category values in `src/types/questionBank.ts`) already reach the feed as ordinary question cards: the study query in `src/pages/ScrollPage.tsx` filters by product slug and `bank_type = 'study'` only, not by category. They arrive shuffled, tagged "Objection Handling" or "Roleplay", with nothing before them. A typical row: "Client says: 'GPP is too expensive compared to a term plan I saw online.' What is the strongest first response?"
+- In the repo's study bank source files (`src/data/*StudyBank.ts`, one per core product) there are 171 objection-handling rows (22 to 25 a product) and 136 roleplay rows. The live table holds more (424 objection-handling and 294 roleplay rows across all 27 products, counted 2026-12-08), but the feed only asks for the 7 core products.
+- `questionCard` in `src/features/scroll/feed.ts` keeps the product label and the category label (`tag`) but not `product_slug` or `category`, and the study bank label ("Pro Achiever") differs from the product topic label ("Pro Achiever 3.0").
 
 ## What to build
 
-1. Map each objection-handling question to an objection family. Either keep a hand-filled map from question id to family in a file under `src/data/`, or add `objection_family text` to `question_bank_questions`. The column option: Needs a migration. The file option does not.
-2. In `buildFeed`, after an objection card, place one objection-handling question of the same family as the next answerable card ("Your turn: the client says ...").
+1. Carry `productSlug` and `category` on study bank question cards in `questionCard`, so the pairing matches on the slug, not the label.
+2. In `buildFeed`, right after a product's idea card (`i:<product>`), place one of that product's unseen objection-handling study rows as the next card, with a "Your turn" kicker. Take it out of the shuffled pool so it is not asked twice.
 3. Grade it like any question, so a miss returns 5 cards later (feed-retry) and joins the Leitner schedule.
-4. Unit test the pairing. Any new or edited reply text follows `docs/_voice-canon-scripts.md`.
+4. Unit test the pairing. Any new or edited reply text follows `docs/_voice-canon-scripts.md`. No migration needed.
 
 ## Done when
 
-- Every objection card with a mapped family is followed within 2 cards by a question of that family.
-- A family with no mapped question shows no "your turn" card rather than an unrelated one.
+- Every product idea card is followed by an objection-handling question of the same product, marked "Your turn".
+- A product with no objection-handling row left shows no "Your turn" card rather than another product's.
 - The unit test covers both.

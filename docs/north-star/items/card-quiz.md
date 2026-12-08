@@ -17,16 +17,16 @@ Area: Cards
 
 ## What the academy has today
 
-- `questionCard` in `src/features/scroll/feed.ts` turns a `question_bank_questions` row (`supabase/migrations/20260414220000_question_bank_questions.sql`) into a card: question, `options`, `correct_answer`, `explanation`, category and product label.
-- `QuestionView` in `src/pages/ScrollPage.tsx`: one tap picks an option, the right option turns green, a wrong pick turns red, and the explanation shows on the card. The footer names the source ("<product> study bank").
+- Two kinds of question card, both built in `src/features/scroll/feed.ts`: `questionCard` turns a `question_bank_questions` row (`supabase/migrations/20260414220000_question_bank_questions.sql`) into a card (question, `options`, `correct_answer`, `explanation`, category and product label), and `lessonQuestionCard` turns a Product Mastery lesson's quiz question (`QuizQuestion`, loaded with `loadDay`) into the same card, tagged "Day N".
+- `QuestionView` in `src/pages/ScrollPage.tsx`: one tap picks an option, the right option turns green, a wrong pick turns red, and the explanation shows on the card. A miss says "Not quite. This one comes back in a few cards."; a right answer says "Right.", or "Right. N in a row." from 2 in a row. The footer names the source ("<product> study bank" or "Product Mastery, day N").
 - Only `bank_type = 'study'` rows are used.
 
 ## What to build
 
 1. Nothing for phase 1.
-2. Rows with an empty `explanation` show only green and red. Count them with a query on `question_bank_questions` and fill the gaps in the study bank source files, so every card shows a why.
+2. Cards with an empty explanation show only green and red. Count the study rows with a query on `question_bank_questions` and the lesson questions with no explanation in their markdown, then fill the gaps in the study bank source files and the lesson days, so every card shows a why.
 
 ## Done when
 
-- Every study row in the feed has a non-empty explanation (a query returns 0 rows with an empty one).
+- Every study row and lesson question in the feed has a non-empty explanation (a query and a markdown check both find 0 empty).
 - Tapping an option shows green, red and the why in one step, with no extra tap.

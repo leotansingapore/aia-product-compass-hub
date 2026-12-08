@@ -6,7 +6,7 @@ The page reads its filters from the URL (`?area=`, `?status=`, `?phase=`) and gi
 
 ## Files
 
-- `src/data/northStar.ts`: the source of truth. The thesis (`NS_THESIS`), the 5 phases (`NS_PHASES`), the 6 areas (`NS_AREAS`) and the 33 items (`NS_ITEMS`). Each item has an id, area, phase, status (have, partial or missing), title, ref, theirs, ours and build line. The page renders this file and nothing else.
+- `src/data/northStar.ts`: the source of truth. The thesis (`NS_THESIS`), the 5 phases (`NS_PHASES`), the 6 areas (`NS_AREAS`) and the 31 items (`NS_ITEMS`). Each item has an id, area, phase, status (have, partial or missing), title, ref, theirs, ours and build line. The page renders this file and nothing else.
 - `docs/north-star/items/<id>.md`: one builder spec per item. What the reference does, with sources. What the academy has today, with file paths. What to build, step by step. When it is done.
 - `docs/north-star/research/reference-apps.md`: the 26 reference apps and what each does, with sources.
 - `docs/north-star/research/attention-and-learning-science.md`: the attention and learning research behind the thesis, with sources.
@@ -32,13 +32,11 @@ The page reads its filters from the URL (`?area=`, `?status=`, `?phase=`) and gi
 | [feed-mix](items/feed-mix.md) | have | Never get more than two read-only cards in a row before something to answer |
 | [feed-retry](items/feed-retry.md) | have | A question I got wrong comes back a few cards later |
 | [card-quiz](items/card-quiz.md) | have | Answer a question in one tap and see the right answer and why straight away |
-| [card-objection](items/card-objection.md) | have | See a client objection, think of my reply, then flip to the approach and script |
 | [card-idea](items/card-idea.md) | have | Read one key idea per card in under 10 seconds |
-| [card-case](items/card-case.md) | have | Read a real client case in one card: who, what they needed, what was sold |
 | [card-source](items/card-source.md) | partial | See where each product fact comes from and when it was checked |
 | [topic-pick](items/topic-pick.md) | have | Pick the topics I want in one screen and see the first card straight away |
 | [topic-switch](items/topic-switch.md) | have | Change my topics without leaving the feed |
-| [topic-sources](items/topic-sources.md) | partial | Each topic also pulls in lesson quiz questions and real case stories, not just product questions |
+| [topic-sources](items/topic-sources.md) | have | Each product pulls in its Product Mastery lesson questions and cheat-sheet facts, not just study-bank questions |
 | [habit-goal](items/habit-goal.md) | have | See today's goal fill up as I swipe |
 | [habit-done](items/habit-done.md) | have | Get a clear 'done for today' card with my score, with the option to keep going |
 | [app-links](items/app-links.md) | have | A link opens the feed on my chosen topics |
@@ -59,7 +57,7 @@ The page reads its filters from the URL (`?area=`, `?status=`, `?phase=`) and gi
 | [feed-adapt](items/feed-adapt.md) | missing | The feed shows more of the topics I engage with and less of what I skip |
 | [feed-level](items/feed-level.md) | missing | Questions get harder when I keep getting them right |
 | [feed-threads](items/feed-threads.md) | missing | A concept arrives as a short run of 3 to 5 cards instead of random jumps |
-| [card-predict](items/card-predict.md) | missing | Guess a product fact before the card teaches it |
+| [card-predict](items/card-predict.md) | partial | Guess a product fact before the card teaches it |
 | [card-your-turn](items/card-your-turn.md) | missing | Pick the best reply to a client after seeing a model reply |
 | [card-drawing](items/card-drawing.md) | missing | See the hand-drawn concept drawing that explains an idea |
 
@@ -82,4 +80,4 @@ The page reads its filters from the URL (`?area=`, `?status=`, `?phase=`) and gi
 | [app-open](items/app-open.md) | missing | Every learner can use the feed, not just the owner |
 | [app-measure](items/app-measure.md) | missing | The academy owner sees answers, sessions and return rate for the feed |
 
-Total: 12 have, 4 partial, 17 missing, out of 33.
+Total: 11 have, 4 partial, 16 missing, out of 31.

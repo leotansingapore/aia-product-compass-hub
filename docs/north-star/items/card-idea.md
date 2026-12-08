@@ -15,18 +15,17 @@ Area: Cards
 
 ## What the academy has today
 
-- `ideaCard` in `src/features/scroll/feed.ts` builds a card from each cheat sheet returned by `getAllSheets` (`src/features/cheat-sheets/content.ts`), linking to `/cheat-sheets/<section>/<slug>` (route in `src/App.tsx`, page `src/pages/CheatSheetDetail.tsx`).
-- The idea text is the sheet's `description`, which `extractDescription` takes from the `> **The one idea:**` line.
-- There are 33 sheets under `docs/cheat-sheets/` (core-training 6, first-60-days 10, next-60-days 10, product-mastery 7). 32 have the one-idea line. `docs/cheat-sheets/core-training/appointment-setting.md` does not, so its card shows the first paragraph instead.
-- No length check: nothing stops an idea line from running past 40 words.
+- One idea card per product. `productCards` in `src/features/scroll/feed.ts` turns the product's Product Mastery cheat sheet (`docs/cheat-sheets/product-mastery/week-0N.md`, loaded with `getSheet` in `src/features/cheat-sheets/content.ts`) into an idea card keyed `i:<product>`, linking to `/cheat-sheets/product-mastery/<slug>` (route in `src/App.tsx`, page `src/pages/CheatSheetDetail.tsx`). `IdeaView` in `src/pages/ScrollPage.tsx` shows it under "The one idea | <product>" with an "Open the cheat sheet" link.
+- `dealByKind` deals the idea and the fact cards in turn, so a product's many fact cards cannot bury its one idea.
+- The idea text is the whole `> **The one idea:**` line, read from the sheet body by `productCards`. The sheet's `description` (cut at 240 characters by `extractDescription` for the library list) is only the fallback when a sheet has no such line. A unit test in `src/features/scroll/feed.test.ts` checks a long line stays whole.
+- No length check: 5 of the 7 lines run past 40 words (week-02, 03, 05, 06 and 07, from 42 to 54 words; the other two are 40).
 
 ## What to build
 
-1. Add a `> **The one idea:**` line to `docs/cheat-sheets/core-training/appointment-setting.md`.
-2. Add a unit test beside `src/features/cheat-sheets/content.ts` that fails when any sheet has no one-idea line or the line is over 40 words.
-3. No migration needed.
+1. Rewrite the one-idea line in the 5 long product-mastery sheets to 40 words or less, keeping the product facts as they are.
+2. Add a unit test beside `src/features/cheat-sheets/content.ts` that fails when a product-mastery sheet has no one-idea line or the line is over 40 words. No migration needed.
 
 ## Done when
 
-- All 33 sheets have a one-idea line of 40 words or less, enforced by the test.
-- The idea card for appointment setting shows the one-idea line, not the first paragraph.
+- All 7 product-mastery one-idea lines are 40 words or less, enforced by the test.
+- The test fails when a product-mastery sheet loses its one-idea line.

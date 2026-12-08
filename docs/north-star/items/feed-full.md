@@ -17,7 +17,7 @@ Area: The feed
 
 - Route `/scroll` in `src/App.tsx`, page `src/pages/ScrollPage.tsx`, wrapped in `LeoOnly` (`src/components/LeoOnly.tsx`, ids in `src/lib/leoOnly.ts`).
 - The feed is a `snap-y snap-mandatory` scroll container; each card is `snap-start snap-always` and fills the height. Arrow keys and j/k move one card.
-- All cards for the chosen topics load once when the topics are applied: one `useQuery` reads `question_bank_questions` (study rows only) through `fetchAllRows` (`src/lib/fetchAllRows.ts`); objections, cases and cheat-sheet ideas come from bundled data. Answering never rebuilds or refetches the feed.
+- All cards for the chosen topics load once when the topics are applied: one `useQuery` reads `question_bank_questions` (study rows only) through `fetchAllRows` (`src/lib/fetchAllRows.ts`), and a second (`loadProduct`, `staleTime: Infinity`) loads each picked product's 5 Product Mastery days (`loadDay`) and its cheat sheet (`getSheet`) from lazy-loaded markdown. Answering never rebuilds or refetches the feed.
 - Cards render in pages (`PAGE`, `setLimit`), so a long feed does not mount every card at once.
 
 ## What to build

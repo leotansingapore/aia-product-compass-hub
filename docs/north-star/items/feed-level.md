@@ -17,12 +17,13 @@ Area: The feed
 
 - `question_bank_questions` (`supabase/migrations/20260414220000_question_bank_questions.sql`) has no difficulty column. It has `bank_type` (`study` or `exam`), and the feed reads only `study` rows (`.eq('bank_type', 'study')` in `src/pages/ScrollPage.tsx`).
 - Exam rows exist per product (for example `src/data/proAchieverExamQuestions.ts` beside `src/data/proAchieverStudyBank.ts`).
+- The feed's other questions, the Product Mastery lesson quizzes (`lessonQuestionCard` in `src/features/scroll/feed.ts`), have no level either.
 
 ## What to build
 
 1. Treat `exam` rows as the harder level. In `ScrollPage.tsx`, fetch `bank_type in (study, exam)` for the chosen products.
 2. Per topic, compute accuracy over the last 20 answers (from `user_question_progress` once feed-spaced ships, or from `scroll.boxes` until then).
-3. In `feed.ts`, add a pure filter: under 85% serve study rows only; at or above 85% mix in exam rows; above 95% serve exam rows first; under 70% drop back to study rows. Unit test the thresholds.
+3. In `feed.ts`, add a pure filter on the study bank part of the pool: under 85% serve study rows only; at or above 85% mix in exam rows; above 95% serve exam rows first; under 70% drop back to study rows. Lesson questions stay in at every level. Unit test the thresholds.
 4. No migration needed.
 
 ## Done when

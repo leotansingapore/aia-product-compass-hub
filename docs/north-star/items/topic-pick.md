@@ -15,16 +15,16 @@ Area: Topics
 
 ## What the academy has today
 
-- `TopicPicker` in `src/pages/ScrollPage.tsx`: one screen, "What do you want to learn?", chips under Products (`PRODUCT_TOPICS`, the 7 Case Vault codes) and Selling skills (`SKILL_TOPICS`: Objections, Closing, Compliance and suitability, Advisory skills, Big ideas), plus Saved. Topic ids are in `src/features/scroll/feed.ts`.
+- `TopicPicker` in `src/pages/ScrollPage.tsx`: one screen, "Which product do you want to learn?", with one chip per core product under Products (`PRODUCT_TOPICS` in `src/features/scroll/feed.ts`, the 7 products of the Product Mastery track) and, once something is saved, a "Your saved cards (N)" chip. The selling-skill topics were removed on 2026-12-08 so the feed stays on product mastery.
 - Start is disabled until one topic is picked ("Pick a topic to start"); Start builds the feed and shows the first card.
 - The last picks are kept in `localStorage` key `scroll.topics`, and the picks ride in the URL (`?topics=`, parsed by `parseTopics`), listed in `docs/deep-links.md`.
 
 ## What to build
 
 1. Nothing for phase 1.
-2. When topic-sources adds lesson quizzes, keep the picker to one screen: lesson questions join the existing product and skill chips, not new chips.
+2. Keep the picker to one screen and one chip per product: new sources for a product (card-your-turn, card-drawing) join that product's existing chip.
 
 ## Done when
 
 - From `/scroll` with no saved picks, a learner reaches the first card in two taps (one chip, Start).
-- `/scroll?topics=gpp,objections` opens straight on the feed.
+- `/scroll?topics=gpp,ucc` opens straight on the feed.

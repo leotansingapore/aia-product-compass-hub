@@ -5,7 +5,7 @@
 //
 // Built from two research digests in docs/north-star/research/ (26 learning-feed
 // apps; the attention and learning-science evidence) against origin/main
-// e5e849d8. The 33 gaps were ranked with Jev before any card was written.
+// e5e849d8. The 33 gaps were ranked with Jev before any card was written; the case and objection cards were dropped on 2026-12-08 at Leo's ask, leaving 31.
 //
 // Keep it current: when work ships, flip the item's `status` and `ours` line in
 // the same commit. Ids are URL anchors (/north-star#feed-retry): never rename one.
@@ -131,7 +131,7 @@ export const NS_ITEMS: NsItem[] = [
     title: 'Read one key idea per card in under 10 seconds',
     ref: 'Deepstash, reading-speed research',
     theirs: 'Deepstash (103K ratings) serves one idea per card. A mobile post gets about 1.7 seconds; reading runs about 4 words a second, so a body of 40 words or less.',
-    ours: 'One idea card per product: the "one idea" line from its Product Mastery cheat sheet, linking to the sheet.',
+    ours: 'One idea card per product: the whole "one idea" line from its Product Mastery cheat sheet (40 to 54 words), linking to the sheet.',
     build: 'Done in the prototype.',
   },
   {
@@ -155,7 +155,7 @@ export const NS_ITEMS: NsItem[] = [
     title: 'Pick the best reply to a client after seeing a model reply',
     ref: 'Worked-example and fading research',
     theirs: 'A worked example followed by a similar problem to solve beats solving alone for novices.',
-    ours: 'Not in the feed, which is product questions only since Leo\'s 2026-12-08 note. The roleplay and objection-handling study rows exist (424 and 294).',
+    ours: 'A product\'s roleplay and objection-handling study rows already reach the feed, but as ordinary multiple-choice questions shuffled in with the rest. Nothing asks the learner to say their own answer first.',
     build: 'After a product\'s idea card, serve one of its objection-handling study rows as the learner\'s turn.',
   },
   {

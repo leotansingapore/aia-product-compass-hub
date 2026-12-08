@@ -14,12 +14,12 @@ Area: The team
 
 ## What the academy has today
 
-- Topic links work: `/scroll?topics=gpp,objections` (`parseTopics` in `src/features/scroll/feed.ts`, listed in `docs/deep-links.md`).
-- A single card has no link. Case and idea cards link out to `/case-vault/<id>` and `/cheat-sheets/<section>/<slug>`, which are the full pages, not the card in the feed.
+- Topic links work: `/scroll?topics=gpp,ucc` (`parseTopics` in `src/features/scroll/feed.ts`, listed in `docs/deep-links.md`).
+- A single card has no link. Idea cards link out to `/cheat-sheets/product-mastery/<slug>`, which is the full sheet, not the card in the feed.
 
 ## What to build
 
-1. Accept `?card=<key>` on `/scroll` (keys as today: `q:<uuid>`, `o:<id>`, `c:<id>`, `i:<section>/<slug>`). When present, build the feed with that card first, then the feed for the given topics (or the card's own topic when none is given). Validate the key against `ALL_TOPICS` sources and ignore unknown keys.
+1. Accept `?card=<key>` on `/scroll` (keys as today: `q:<uuid>` for a study bank row, `q:pm-<product>-<day>-<index>` for a lesson question, `f:<product>:<front>` for a fact, `i:<product>` for an idea; URL-encode the key). When present, build the feed with that card first, then the feed for the given topics (or the card's own product when none is given). A lesson, fact or idea key must name a product in `PRODUCT_TOPICS`; a study bank id must return a row. Ignore anything else.
 2. A Share button in `CardFooter` (`src/pages/ScrollPage.tsx`) uses the Web Share API where present and falls back to copying the link, with the toast after the copy succeeds.
 3. A shared question card opens unanswered for the receiver.
 4. Add the parameter to `docs/deep-links.md` in the same change. No migration needed.

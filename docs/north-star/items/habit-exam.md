@@ -22,7 +22,7 @@ Area: Coming back
 
 1. Source first: a CMFAS question set per module (M9, M9A, HI, RES5), checked by someone licensed, loaded into `question_bank_questions` with a CMFAS `product_slug` per module, or into a new table. A new table needs a migration; rows in the existing table need only a data load.
 2. Add `cmfas_exam_date date` and `cmfas_module text` to `profiles` and add both to the client `GRANT UPDATE` column list. Needs a migration.
-3. Add a CMFAS topic per module to `SKILL_TOPICS` in `src/features/scroll/feed.ts`.
+3. Add a CMFAS topic per module beside `PRODUCT_TOPICS` in `src/features/scroll/feed.ts`, with its slug in `questionFilter`. The feed is product only since 2026-12-08, so these would be its only non-product topics: confirm with Leo before they ship.
 4. In `buildFeed`, when an exam date is set and under 30 days away, cap the Leitner gaps for that module at about a quarter of the days left (inside Cepeda's band) and put that module's due reviews first. Unit test the cap.
 
 ## Done when

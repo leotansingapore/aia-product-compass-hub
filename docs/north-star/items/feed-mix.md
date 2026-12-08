@@ -16,17 +16,18 @@ Area: The feed
 
 ## What the academy has today
 
-- `buildFeed` in `src/features/scroll/feed.ts` orders questions (due reviews, then unseen, then not yet due) and deals read-only cards between them one, then two, at a time. `dealByKind` rotates objections, cases and ideas so 258 real cases cannot bury 27 objections.
+- `buildFeed` in `src/features/scroll/feed.ts` orders questions (due reviews, then unseen, then not yet due) and deals the other cards between them one, then two, at a time. Questions are a product's Product Mastery lesson questions and its study bank rows; the other cards are its cheat-sheet fact and idea cards. `dealByKind` deals facts and ideas in turn, so a product's many fact cards cannot bury its one idea.
+- A fact card asks for a guess in the head ("Say your answer in your head, then check") but records nothing, so `buildFeed` counts it as read-only.
 - Covered by `src/features/scroll/feed.test.ts`.
-- Limit: the rule holds only while questions last. A topic choice with no questions (for example Big ideas alone, or Saved with only read-only cards) gives a feed of read-only cards.
+- Limit: the rule holds only while questions last. Every product topic brings questions, but Saved alone with only fact and idea cards saved gives a feed with no answer card.
 
 ## What to build
 
 1. Nothing required for phase 1.
-2. Optional: when the question pool runs out, end the feed with the done card or prompt the learner to add a question topic, instead of serving read-only cards with no answer card.
-3. When feed-predict and card-your-turn add new answerable kinds, count them as questions in `buildFeed` so the cadence holds.
+2. Optional: when the question pool runs out, end the feed with the done card or prompt the learner to add a product, instead of serving read-only cards with no answer card.
+3. When card-predict and card-your-turn add new answerable kinds, count them as questions in `buildFeed` so the cadence holds.
 
 ## Done when
 
 - The unit test asserts no run of more than two read-only cards while questions remain.
-- A Big ideas only feed either includes questions or tells the learner it has none.
+- A Saved only feed of fact and idea cards either includes questions or tells the learner it has none.

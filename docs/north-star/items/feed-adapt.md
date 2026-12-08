@@ -17,7 +17,7 @@ Area: The feed
 
 ## What the academy has today
 
-- Nothing. `buildFeed` in `src/features/scroll/feed.ts` shuffles within the chosen topics and does not look at behaviour.
+- Nothing. `buildFeed` in `src/features/scroll/feed.ts` shuffles the chosen products' questions, and `dealByKind` shuffles their fact and idea cards; neither looks at behaviour.
 
 ## What to build
 
@@ -28,6 +28,6 @@ Area: The feed
 
 ## Done when
 
-- Fast-skipping every case card for a session lowers the share of case cards in the next build.
+- Fast-skipping every fact card for a session lowers the share of fact cards in the next build.
 - No picked topic drops to zero cards.
 - Unit test proves the 10% explore share over a seeded random run.

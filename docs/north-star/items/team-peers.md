@@ -18,7 +18,7 @@ Area: The team
 
 ## What to build
 
-1. Create `question_option_counts (question_id uuid, option_index smallint, n integer, primary key (question_id, option_index))`, readable by signed-in users, writable only through a security-definer function `record_answer(p_question_id uuid, p_option smallint)` that increments one row. Needs a migration.
+1. Create `question_option_counts (question_id uuid, option_index smallint, n integer, primary key (question_id, option_index))`, readable by signed-in users, writable only through a security-definer function `record_answer(p_question_id uuid, p_option smallint)` that increments one row. Needs a migration. This covers study bank rows; the Product Mastery lesson questions in the feed (ids `pm-<product>-<day>-<index>`) are not uuids, so they show no split unless the key becomes text.
 2. Count only a learner's first answer per question (check `user_question_progress.total_attempts = 0` inside the function), so retries and re-asks do not inflate the split.
 3. In `QuestionView` (`src/pages/ScrollPage.tsx`), after the answer, fetch the counts for that question and show the share per option ("41% picked this"). Hide the split until at least 20 answers exist.
 4. Never show counts before the learner answers.

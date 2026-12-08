@@ -15,8 +15,8 @@ Area: Coming back
 
 ## What the academy has today
 
-- `CardFooter` in `src/pages/ScrollPage.tsx` has a Save button on every card. Saved card keys (`q:<id>`, `o:<id>`, `c:<id>`, `i:<section>/<slug>`) are kept in `localStorage` key `scroll.saved`, in this browser only.
-- The picker has a Saved topic (`SAVED_TOPIC` in `src/features/scroll/feed.ts`) that builds a feed from saved keys. Saved question ids ride in the question query.
+- `CardFooter` in `src/pages/ScrollPage.tsx` has a Save button on every card. Saved card keys (`q:<uuid>` for a study bank row, `q:pm-<product>-<day>-<index>` for a lesson question, `f:<product>:<front>` for a fact, `i:<product>` for an idea) are kept in `localStorage` key `scroll.saved`, in this browser only.
+- The picker has a Saved topic (`SAVED_TOPIC` in `src/features/scroll/feed.ts`) that builds a feed from saved keys, shown on the picker as "Your saved cards (N)" once something is saved. Saved study bank ids ride in the question query (`savedBankIds`); a saved lesson, fact or idea card loads its product and keeps only that card (`productsToLoad`, `keepCard`).
 - `user_bookmarks` holds `product_id` only (`src/hooks/useBookmarks.tsx`), so it cannot hold a card. Explorer cannot use `BOOKMARKS` (`src/lib/tiers.ts`).
 
 ## What to build
@@ -29,5 +29,5 @@ Area: Coming back
 ## Done when
 
 - A card saved on the phone shows under Saved on the laptop.
-- Unsave of a row RLS blocks shows an error, not a false success.
+- Unsave of a row RLS blocks shows an error message and leaves the button on Saved.
 - No `scroll.saved` read remains after the merge.

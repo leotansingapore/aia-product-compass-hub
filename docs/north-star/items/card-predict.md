@@ -1,6 +1,6 @@
 # Guess a product fact before the card teaches it
 
-Status: missing
+Status: partial
 
 Phase: 3 (It teaches, not only tests)
 
@@ -16,18 +16,19 @@ Area: Cards
 
 ## What the academy has today
 
-- Nothing. Every question card in `src/features/scroll/feed.ts` is a test of something the learner may already have read; there is no fact card that follows a guess.
-- The raw material exists: `question_bank_questions` rows with `category = 'product-facts'` have the fact in `explanation`.
+- Guess-then-reveal fact cards. `productCards` in `src/features/scroll/feed.ts` turns each product's cheat sheet (`docs/cheat-sheets/product-mastery/week-0N.md`) into fact cards: one per row of the "Key specs" table (the item as the question, ending in a question mark, with the value hidden) and one per line of the "Numbers worth memorising" list (the bold part, or the part after the colon, blanked as `___`; a line with more than two blanks is skipped). Unit tested in `src/features/scroll/feed.test.ts`.
+- `FactView` in `src/pages/ScrollPage.tsx` shows the front under "Quick check | <product>" with "Say your answer in your head, then check." and a "Show me" button that reveals the answer.
+- What is missing: the guess happens in the head, so nothing records it, and a fact card is never graded or scheduled. The product-facts study rows (`category = 'product-facts'`) reach the feed as ordinary questions in shuffled order, with no link to the fact card that answers them.
 
 ## What to build
 
-1. Add a card kind `guess` and a kind `fact` to `FeedCard` in `src/features/scroll/feed.ts`. A `guess` is a product-facts row shown with "Guess first" and no penalty; a `fact` card shows the `explanation` as the one idea, with the product label.
-2. In `buildFeed`, for unseen product-facts questions (no box yet), place the `guess` card, then the matching `fact` card two cards later. Do not grade the guess into the Leitner box; the first graded ask comes on the next review.
-3. Render both in `src/pages/ScrollPage.tsx` (`GuessView` reusing `QuestionView` styles, `FactView` like `IdeaView`).
-4. Unit test in `src/features/scroll/feed.test.ts`: each guess is followed by its own fact card two cards later. No migration needed.
+1. Pair each fact card with the product-facts study row that asks about it. Nothing links them today (fact keys are `f:<product>:<front>`, study rows are uuids), so keep a hand-filled map from fact key to question id per product in a file under `src/data/`, filled from the cheat sheet and the product's study bank source file.
+2. In `buildFeed`, for an unseen paired question (no box yet), place the question as a guess ("Guess first"), then its fact card two cards later. Do not grade the guess into the Leitner box; the first graded ask comes on the next review.
+3. Render the guess with `QuestionView` and a "Guess first" kicker; a miss shows the answer without "This one comes back in a few cards".
+4. Unit test in `src/features/scroll/feed.test.ts`: each paired guess is followed by its own fact card two cards later. No migration needed.
 
 ## Done when
 
-- An unseen product-facts row appears first as a guess, then as a fact card two cards later.
+- An unseen paired product-facts row appears first as a guess, then its fact card two cards later.
 - A wrong guess does not drop a box.
 - The unit test covers the pairing.

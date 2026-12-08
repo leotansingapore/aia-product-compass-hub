@@ -16,19 +16,19 @@ Area: The feed
 
 ## What the academy has today
 
-- Lessons run in order in the tracks: First 60 Days (`docs/first-60-days/`, route `/learning-track/first-60-days`) and Product Mastery (`docs/product-mastery-track/`, route `/learning-track/product-mastery`).
-- The feed deals cards one by one: `buildFeed` and `dealByKind` in `src/features/scroll/feed.ts` shuffle every kind and topic together.
-- Question rows carry `product_slug` and `category`; cases carry `product` and `drawings`. These are enough to group a run.
+- Lessons run in order in the Product Mastery track (`docs/product-mastery-track/`, route `/learning-track/product-mastery`): one product a week, 5 days each.
+- The feed deals cards one by one: `buildFeed` in `src/features/scroll/feed.ts` shuffles the questions of every picked product together, and `dealByKind` shuffles the fact and idea cards.
+- What a card carries to group a run: a lesson question its product and day (key `q:pm-<product>-<day>-<index>`, tag "Day N"); a study bank question its product label and category label (`tag`), though `questionCard` drops the raw `product_slug` and `category`; a fact card its product label. These are enough to group a run.
 
 ## What to build
 
-1. In `feed.ts`, add a pure `threads(questions, others)` that groups new cards by `product_slug` plus `category` (and a case with its product's questions), cut into runs of 3 to 5.
+1. In `feed.ts`, add a pure `threads(questions, others)` that groups new cards by product plus Product Mastery day (lesson questions) or category (study bank rows), with the product's fact cards beside its questions, cut into runs of 3 to 5.
 2. In `buildFeed`, place due reviews first as today, interleaved across products, then the new cards run by run. Keep the two-read-only-cards rule inside each run.
-3. Show the run on the card ("Pro Achiever, product facts, 2 of 4").
+3. Show the run on the card ("Pro Achiever 3.0, day 2, 2 of 4").
 4. Unit test: no run mixes two products; reviews still come first. No migration needed.
 
 ## Done when
 
-- New cards arrive in runs of 3 to 5 on one product and category.
+- New cards arrive in runs of 3 to 5 on one product and one day or category.
 - Due reviews still mix products.
 - The unit test covers both.

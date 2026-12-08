@@ -19,6 +19,7 @@ Area: Coming back
 - `profiles.streak_days` and `last_active_date` move only inside `apply_gamification_xp` (`supabase/migrations/20260802120000_server_side_xp_award.sql`): +1 when the last active day was yesterday, reset to 1 after a gap, unchanged on the same day. No freezes.
 - `apply_gamification_xp` is revoked from clients. It runs only through `award_quiz_xp` and `award_page_visit_xp`, called from `src/hooks/useGamification.tsx`, whose only callers are `src/components/video-learning/VideoLearningInterface.tsx` (quiz completion) and `src/hooks/useProductDetail.ts` (page visit).
 - The feed awards no XP, so a feed-only day does not move the streak.
+- The feed's "Right. N in a row." line (`combo` in `src/pages/ScrollPage.tsx`) counts right answers in a row within one feed and resets on a miss or a new topic choice. It is not stored and is not a daily streak.
 
 ## What to build
 

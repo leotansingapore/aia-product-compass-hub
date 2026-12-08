@@ -21,10 +21,10 @@ Area: Coming back
 
 ## What to build
 
-1. In `answer()` in `ScrollPage.tsx`, for study bank questions (keys `q:<uuid>`), upsert `user_question_progress` with the counters from `computeNextQuestionProgress` and `product_slug` from the row. This is the same write as feed-spaced step 3; build them together.
+1. In `answer()` in `ScrollPage.tsx`, for study bank questions (keys `q:<uuid>`), upsert `user_question_progress` with the counters from `computeNextQuestionProgress` and `product_slug` from the row (carry it on the card: `questionCard` in `src/features/scroll/feed.ts` keeps only the product label today). This is the same write as feed-spaced step 3; build them together.
 2. Show a short line on the done card: "Today's right answers count on the leaderboard."
 3. No leaderboard change and no migration for this item; the leaderboard picks up the rows as they are.
-4. Lesson quiz questions (topic-sources) have no `question_id`, so they do not count until that item's storage lands.
+4. The Product Mastery lesson questions in the feed (keys `q:pm-<product>-<day>-<index>`) have no `question_id`, so they do not count until feed-spaced gives them storage.
 
 ## Done when
 
