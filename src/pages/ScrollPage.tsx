@@ -338,10 +338,7 @@ function FactView({ card, open, onOpen }: { card: Extract<FeedCard, { kind: 'fac
       <Kicker>Quick check | {card.product}</Kicker>
       <h2 className="text-2xl font-bold leading-snug">{card.front}</h2>
       {!open ? (
-        <>
-          <p className="text-sm text-muted-foreground">Say your answer in your head, then check.</p>
-          <Button onClick={onOpen} className="h-12 self-start">Show me</Button>
-        </>
+        <Button onClick={onOpen} className="h-12 self-start">Show me</Button>
       ) : (
         <p role="status" className="rounded-xl bg-muted/60 p-4 text-lg leading-snug"><Bolded text={card.back} /></p>
       )}
@@ -364,7 +361,7 @@ function DoneView({ card, onNext, onTopics }: { card: Extract<FeedCard, { kind: 
     <div className="flex flex-col items-center gap-4 text-center" data-testid="scroll-done">
       <Kicker>Done for today</Kicker>
       <h2 className="text-3xl font-bold">{card.right} of {card.answered} right</h2>
-      <p className="text-sm text-muted-foreground">That is today's {DAILY_GOAL}. Missed ones come back tomorrow. You can stop here, or keep going.</p>
+      <p className="text-sm text-muted-foreground">Missed ones come back tomorrow.</p>
       <Button onClick={onNext} className="h-12 w-full max-w-xs">Keep going</Button>
       <button type="button" onClick={onTopics} className="min-h-[44px] text-sm font-semibold text-primary hover:underline">Change topics</button>
     </div>
