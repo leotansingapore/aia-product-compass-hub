@@ -15,7 +15,7 @@ form_fields:
   - "Business line + WhatsApp Business set up|check|A dedicated business number with WhatsApp Business on the same phone - ideally a second phone to dial two lines at once."
   - "Cold leads requested from Leo|check|Unlimited for your first 3 months - just ask. Don't ration them."
   - "SMA checklist done + prospecting doc pinned|check|SMA checklist complete before you run any ads, and the prospecting doc pinned to your Lark sidebar."
-  - "Daily tracking set up|check|track.themoneybees.co/dashboard bookmarked, and you know how to log a day."
+  - "Daily tracking set up|check|activity-tracker.io bookmarked, and you know how to log a day."
   - "Anything still blocking you? (optional)|textarea|Only if something's stuck - what's left, or who you need to chase. Leave blank if you're all set.|3"
 ---
 
@@ -33,7 +33,7 @@ This is a one-time setup. Do it before your first cold-calling block.
 
 4. Pin the [prospecting doc](https://nsgukkz32942.sg.larksuite.com/wiki/OTW3wipXSi0y8nkU5l3llk3Vgrb) to your Lark sidebar so it's one click away while you dial.
 
-5. Set up daily tracking. Bookmark [track.themoneybees.co/dashboard](https://track.themoneybees.co/dashboard) and log your numbers every day. A number you don't track tends to slip without you noticing.
+5. Set up daily tracking. Bookmark [activity-tracker.io](https://activity-tracker.io) and log your numbers every day. A number you don't track tends to slip without you noticing.
 
 Full walkthrough: [Leo's prospecting daily Loom](https://www.loom.com/share/744a0b57822a464dbf6f98301ef1b6fb).
 

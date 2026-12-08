@@ -128,7 +128,7 @@ The week you're tempted to skip the review because "next week isn't that busy an
 
 ## Team operations: log your numbers daily
 
-The target list is your input log. The team activity tracker is your output log, and it feeds the Friday review. Log CAR daily at [track.themoneybees.co/dashboard](https://track.themoneybees.co/dashboard), because the daily habit keeps the numbers honest in a way end-of-week batching can't. If you're on EPS (Entrepreneur Partnership Scheme), the tracker numbers feed your monthly reviews of targets and of attendance at BTS, AIA's training programme.
+The target list is your input log. The team activity tracker is your output log, and it feeds the Friday review. Log CAR daily at [activity-tracker.io](https://activity-tracker.io), because the daily habit keeps the numbers honest in a way end-of-week batching can't. If you're on EPS (Entrepreneur Partnership Scheme), the tracker numbers feed your monthly reviews of targets and of attendance at BTS, AIA's training programme.
 
 ## Cold-call KPI ratios: the numbers behind one closed case
 

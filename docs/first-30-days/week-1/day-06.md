@@ -79,7 +79,7 @@ Ensure you've completed reading the entire **appointment setting module** within
 - Have a call with Leo to go through scripts/texting scripts/calling scripts
 - Ask Leo for **cold leads** to call (incoming consultants have unlimited cold leads for the first 3 months)
 - Complete the [SMA checklist](https://nsgukkz32942.sg.larksuite.com/wiki/WZiRwAtHgipbzfklv0ClplaMgzb) before running any ads
-- **Track your numbers** on the [activity tracker](https://track.themoneybees.co/dashboard)
+- **Track your numbers** on the [activity tracker](https://activity-tracker.io)
 - Facebook lead generation will start for RNF'ed consultants
 
 > **Deadline:** Complete all of the above in the next 7 days so you can kickstart prospecting even before your RNF.

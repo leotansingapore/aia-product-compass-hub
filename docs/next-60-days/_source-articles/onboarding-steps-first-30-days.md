@@ -167,7 +167,7 @@ Also read the full appointment-setting module (1–2 hrs): [Skool classroom](htt
 5. 1-1 with Leo on scripts (calling + texting).
 6. Ask Leo for cold leads — **unlimited cold leads** for your first 3 months.
 7. Complete the [SMA checklist](https://nsgukkz32942.sg.larksuite.com/wiki/WZiRwAtHgipbzfklv0ClplaMgzb) before running any ads.
-8. Log numbers daily on [the activity tracker](https://track.themoneybees.co/dashboard).
+8. Log numbers daily on [the activity tracker](https://activity-tracker.io).
 9. Facebook lead-gen unlocks post-RNF.
 
 **Deadline:** all of the above within 7 days — kickstart prospecting **before** RNF.
