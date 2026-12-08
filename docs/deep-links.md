@@ -57,3 +57,4 @@ Found by the deep-links audit on 2026-10-16. Values are whatever the page code a
 | First 60 Days | `/learning-track/first-60-days/day/:dayNumber` | `tab` (`reflection`, `quiz`; none = Read). A day with a video shows it above the tabs, so `video` opens Read; it is a tab only on days still waiting for one |
 | Worksheets | `/learning-track/pre-rnf/worksheets/:slug` | `user` |
 | AIA training directory | `/learning-track/post-rnf/aia-training/:view/:itemId` | `section`, `day`, `month`, plus the courses filters `q`, `stage`, `sort`, `mandatory`, `essential`, `new`, `upcoming` |
+| Learn by scrolling (Leo only) | `/scroll` | `topics` (comma list of product slugs and skill keys; none = the topic picker) |

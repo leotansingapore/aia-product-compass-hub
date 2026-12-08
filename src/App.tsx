@@ -83,6 +83,8 @@ const PublicPlaybookView = lazyWithRetry(() => import("./pages/PublicPlaybookVie
 const AIAssistant = lazyWithRetry(() => import("./pages/AIAssistant"));
 const ConceptCards = lazyWithRetry(() => import("./pages/ConceptCards"));
 const CaseVault = lazyWithRetry(() => import("./pages/CaseVault"));
+const NorthStar = lazyWithRetry(() => import("./pages/NorthStar"));
+const ScrollPage = lazyWithRetry(() => import("./pages/ScrollPage"));
 const AppointmentFlows = lazyWithRetry(() => import("./pages/Flows"));
 const CaseDetail = lazyWithRetry(() => import("./pages/CaseDetail"));
 const DrawingsPlaybook = lazyWithRetry(() => import("./pages/DrawingsPlaybook"));
@@ -309,6 +311,8 @@ const App = () => (
                       </Route>
                     </Route>
                     <Route path="/product/:productSlugOrId/study" element={<RequireAuth><RequireTier feature="question-banks"><ProductStudyRoute /></RequireTier></RequireAuth>} />
+                    <Route path="/scroll" element={<RequireAuth><ScrollPage /></RequireAuth>} />
+                    <Route path="/north-star" element={<RequireAuth><NorthStar /></RequireAuth>} />
                     {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
                     <Route path="*" element={<NotFound />} />
                   </Routes>

@@ -91,6 +91,7 @@ export const FEATURE_CATALOG: FeatureDef[] = [
   { key: 'playbooks', label: 'Playbooks', area: 'Sales', match: at('/playbooks', '/drawings-playbook') },
   { key: 'roleplay', label: 'Roleplay', area: 'Sales', match: at('/roleplay') },
   { key: 'case_vault', label: 'Case vault', area: 'Sales', match: at('/case-vault') },
+  { key: 'scroll_feed', label: 'Scroll feed', area: 'Library', match: at('/scroll') },
 
   // --- Community and account ----------------------------------------------------------
   { key: 'leaderboard', label: 'Leaderboard', area: 'Community', match: at('/leaderboard') },
@@ -113,6 +114,7 @@ export const UNTRACKED: { prefix: string; why: string }[] = [
   { prefix: '/tools', why: 'Redirects to the library' },
   { prefix: '/learning-track/explorer', why: 'Redirects to the first 14 days' },
   { prefix: '/playbooks/share', why: 'A public share link; viewers are usually not signed in' },
+  { prefix: '/north-star', why: "The owner's build spec, Leo's sign-ins only" },
 ]
 
 /**

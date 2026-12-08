@@ -117,7 +117,8 @@ const CMFAS_MODULES = [
 ];
 
 // Routes nobody shares, or that must never carry a page's words.
-export const IGNORED = ['/force-password', '/reset-password', '/oauth/authorize', '/*'];
+// /scroll and /north-star are Leo-only for now; give /scroll a card when it opens to learners.
+export const IGNORED = ['/force-password', '/reset-password', '/oauth/authorize', '/*', '/scroll', '/north-star'];
 
 const TRACKS = [
   { dir: 'first-14-days', base: '/learning-track/first-14-days', name: 'First 14 Days' },
