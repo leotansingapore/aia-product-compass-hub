@@ -114,4 +114,11 @@ describe('cards from the Product Mastery track', () => {
     ])
     expect(cards[1].key).toBe('f:apa:Entry age')
   })
+
+  it('shows the whole one-idea line, not the 240-character list preview', () => {
+    const line = `APA is ${'a long idea '.repeat(30)}end.`
+    const cards = productCards(apa, { description: line.slice(0, 240), body: `# APA\n\n> **The one idea:** **${line}**\n` }, '/x')
+    expect(cards[0]).toMatchObject({ kind: 'idea', idea: line })
+    expect(productCards(apa, { description: 'Fallback.', body: '# APA' }, '/x')[0]).toMatchObject({ idea: 'Fallback.' })
+  })
 })

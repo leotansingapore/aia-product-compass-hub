@@ -101,7 +101,9 @@ const section = (body: string, title: string) => {
  */
 export function productCards(topic: Topic, sheet: { description: string; body: string }, href: string): FeedCard[] {
   const out: FeedCard[] = []
-  if (sheet.description) out.push({ kind: 'idea', key: `i:${topic.id}`, title: topic.label, idea: sheet.description, href })
+  // The loader's description is cut at 240 characters for list previews; the card shows the whole line.
+  const idea = sheet.body.match(/^>\s*\*\*The one idea:\*\*\s*(.+)/m)?.[1].replace(/<[^>]+>|\*+/g, '').trim() || sheet.description
+  if (idea) out.push({ kind: 'idea', key: `i:${topic.id}`, title: topic.label, idea, href })
   const rows = section(sheet.body, 'Key specs').filter((l) => l.startsWith('|') && !/^\|\s*:?-/.test(l)).slice(1)
   for (const row of rows) {
     const [front, back] = row.split('|').slice(1, 3).map((s) => s.trim())
