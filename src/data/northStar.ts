@@ -46,7 +46,7 @@ export const NS_AREAS: Record<NsArea, { label: string; hint: string }> = {
 export const NS_THESIS = [
   'Short feeds hold attention because the next thing starts at once, fills the screen and asks for no decision. Scrolling alone teaches little: people forget what they watched. What turns a feed into learning is answering, a one-tap question every few cards, the right answer and the reason straight after, and the misses coming back a few cards later, then tomorrow, then next week.',
   'The apps that keep learners at scale (Imprint, Nibble, Headway, Deepstash, Duolingo) are not endless feeds. They pair short cards with a quiz inside the flow, a daily goal and a streak. The pure doom-scroll learning apps of 2025 and 2026 have 1 to 88 ratings each. So our feed scrolls like TikTok and stops like Duolingo: a goal for today, a clear done card, and the option to keep going.',
-  'The academy already holds the cards. About 2,800 checked study questions across 27 products, 27 objections with approaches and scripts, 293 real cases and a one-line idea on each of 33 cheat sheets. Nothing has to be written to start: the work is the order they arrive in, and what happens after each answer.',
+  'The academy already holds the cards. About 2,800 checked study questions across 27 products, 27 objections with approaches and scripts, 293 real cases and a one-line idea on 32 of the 33 cheat sheets. Nothing has to be written to start: the work is the order they arrive in, and what happens after each answer.',
   'What no learning feed does and ours can: put the missed product fact back in the feed, show where each fact comes from, let an adviser practise the reply to a client, aim the feed at a CMFAS exam date, and rank a team against itself, not strangers.',
 ]
 
@@ -73,7 +73,7 @@ export const NS_ITEMS: NsItem[] = [
     title: 'Never get more than two read-only cards in a row before something to answer',
     ref: 'Testing-effect research',
     theirs: 'Interpolated questions every few minutes of a lecture cut mind wandering and raised recall (Szpunar 2013). The research rule: a one-tap answer card every 3 to 5 cards, about every 45 to 60 seconds.',
-    ours: 'The feed builder (src/features/scroll/feed.ts) puts a question after at most two idea or case cards.',
+    ours: 'The feed builder (src/features/scroll/feed.ts) puts a question after at most two idea or case cards, while questions are left. A choice with no questions, such as Big ideas alone, is all read-only cards.',
     build: 'Done in the prototype, covered by its unit test.',
   },
   {
@@ -139,7 +139,7 @@ export const NS_ITEMS: NsItem[] = [
     title: 'Read one key idea per card in under 10 seconds',
     ref: 'Deepstash, reading-speed research',
     theirs: 'Deepstash (103K ratings) serves one idea per card. A mobile post gets about 1.7 seconds; reading runs about 4 words a second, so a body of 40 words or less.',
-    ours: 'Idea cards from the "one idea" line on each of the 33 cheat sheets, linking to the sheet.',
+    ours: 'Idea cards from the 33 cheat sheets, linking to the sheet: 32 give their "one idea" line, appointment setting gives its first paragraph.',
     build: 'Done in the prototype.',
   },
   {
@@ -213,7 +213,7 @@ export const NS_ITEMS: NsItem[] = [
     title: 'Each topic also pulls in lesson quiz questions and real case stories, not just product questions',
     ref: 'The academy\'s own content',
     theirs: 'A topic in Headway or Imprint is one course. Ours can draw on every place a topic is taught.',
-    ours: 'A product topic pulls its study questions, its cases and its cheat-sheet idea. The 1,187 lesson quiz questions are not in yet.',
+    ours: 'A product topic pulls its study questions and its cases. Cheat-sheet ideas come only from the Big ideas topic. The 1,187 lesson quiz questions are not in yet.',
     build: 'Tag lesson quiz questions by product from their day tags and add them to the pool.',
   },
   {
