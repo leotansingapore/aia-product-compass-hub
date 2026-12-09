@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect } from "react";
+import { useState, useMemo, useEffect, useLayoutEffect, useRef } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import {
   Home,
@@ -53,32 +53,84 @@ function useTyping() {
   return typing;
 }
 
-/** Tucks the bar away while reading down a page; any scroll up, the top and the end of the page bring it back. */
+/**
+ * Tucks the bar away while reading down a page; any scroll up, the top and the end of the page bring it back.
+ * Only scrolls that follow a swipe, wheel or key count, so a restored scroll position never hides it.
+ */
 function useTuckOnScroll(resetKey: string) {
   const [tucked, setTucked] = useState(false);
-  useEffect(() => setTucked(false), [resetKey]);
+  const armed = useRef(false);
+  useEffect(() => {
+    setTucked(false);
+    armed.current = false;
+  }, [resetKey]);
   useEffect(() => {
     let lastY = window.scrollY;
     let frame = 0;
+    const arm = () => (armed.current = true);
     const onScroll = () => {
       if (frame) return;
       frame = requestAnimationFrame(() => {
         frame = 0;
         const y = window.scrollY;
         const atEnd = y + window.innerHeight >= document.documentElement.scrollHeight - 2;
-        if (y < 64 || atEnd || lastY - y > 8) setTucked(false);
-        else if (y - lastY > 8) setTucked(true);
-        else return; // small moves add up until they pass 8px
+        if (y < 64 || atEnd || (armed.current && lastY - y > 8)) setTucked(false);
+        else if (armed.current && y - lastY > 8) setTucked(true);
+        else if (armed.current) return; // small moves add up until they pass 8px
         lastY = y;
       });
     };
     window.addEventListener("scroll", onScroll, { passive: true });
+    for (const t of ["touchmove", "wheel", "keydown"]) window.addEventListener(t, arm, { passive: true });
     return () => {
       window.removeEventListener("scroll", onScroll);
+      for (const t of ["touchmove", "wheel", "keydown"]) window.removeEventListener(t, arm);
       cancelAnimationFrame(frame);
     };
   }, []);
   return [tucked, setTucked] as const;
+}
+
+type TabMemory = Record<string, { url: string; y: number }>;
+
+/**
+ * Remembers where each tab was left (its URL and scroll) so switching back lands there.
+ * URL state stays the source of truth; this only adds the scroll position on top.
+ * shortcut: memory lives for the browser tab session only, reload starts every tab fresh.
+ */
+function useTabMemory(activeTab: string | null, url: string) {
+  const memory = useRef<TabMemory>({});
+  // Layout effect: the old listener must be gone before the next page's height clamps scrollY.
+  useLayoutEffect(() => {
+    if (!activeTab) return;
+    const save = () => (memory.current[activeTab] = { url, y: window.scrollY });
+    save();
+    window.addEventListener("scroll", save, { passive: true });
+    return () => window.removeEventListener("scroll", save);
+  }, [activeTab, url]);
+  return memory;
+}
+
+/** After a tab switch, scrolls back to the remembered spot once the page is tall enough (up to 1s, or until the user touches). */
+function useRestoreTabScroll(key: string, y: number | undefined) {
+  useEffect(() => {
+    if (!y) return;
+    let frame = 0;
+    let tries = 0;
+    const stop = () => cancelAnimationFrame(frame);
+    const go = () => {
+      window.scrollTo(0, y);
+      if (Math.abs(window.scrollY - y) > 2 && ++tries < 60) frame = requestAnimationFrame(go);
+    };
+    frame = requestAnimationFrame(go);
+    window.addEventListener("touchstart", stop, { passive: true, once: true });
+    window.addEventListener("wheel", stop, { passive: true, once: true });
+    return () => {
+      stop();
+      window.removeEventListener("touchstart", stop);
+      window.removeEventListener("wheel", stop);
+    };
+  }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
 }
 
 /** Icon pop plus a 10ms buzz on tap. Vibrate exists on Android Chrome only; both stay off under Reduce Motion. */
@@ -207,7 +259,7 @@ export function MobileBottomNav() {
   const taskFocus = useFocusModeByTask();
   const typing = useTyping();
   const hidden = taskFocus || typing;
-  const [tucked, setTucked] = useTuckOnScroll(location.pathname);
+  const [tucked, setTucked] = useTuckOnScroll(location.key);
   const away = hidden || tucked;
   // Buttons parked above the bar (.bottom-above-nav) drop down with it.
   useEffect(() => {
@@ -242,6 +294,8 @@ export function MobileBottomNav() {
     return location.pathname.startsWith(item.href);
   };
   const activeIndex = visiblePrimary.findIndex(isTabActive);
+  const tabMemory = useTabMemory(activeIndex >= 0 ? visiblePrimary[activeIndex].name : null, location.pathname + location.search + location.hash);
+  useRestoreTabScroll(location.key, (location.state as { tabScrollY?: number } | null)?.tabScrollY);
   // More lights up while its sheet is open, or on a page that only More links to ("/" would match every path).
   const inMore =
     activeIndex < 0 &&
@@ -283,15 +337,23 @@ export function MobileBottomNav() {
           />
           {visiblePrimary.map((item, i) => {
             const isActive = i === activeIndex;
+            const saved = isActive ? undefined : tabMemory.current[item.name];
             return (
               <Link
                 key={item.name}
-                to={item.href}
+                to={saved?.url ?? item.href}
                 aria-current={isActive ? "page" : undefined}
                 {...prefetchHandlers(item.href)}
                 onClick={(e) => {
                   tapFeedback(e.currentTarget);
-                  if (!isActive) return;
+                  if (!isActive) {
+                    // Back to where this tab was left; the scroll is read now, not at render.
+                    const last = tabMemory.current[item.name];
+                    if (!last) return;
+                    e.preventDefault();
+                    navigate(last.url, { state: { tabScrollY: last.y } });
+                    return;
+                  }
                   // Active tab: first tap scrolls to the top, the next returns to the tab's first screen.
                   e.preventDefault();
                   if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "auto" : "smooth" });
