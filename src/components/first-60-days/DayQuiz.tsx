@@ -122,7 +122,7 @@ export function DayQuiz({ dayNumber, questions, progress: externalProgress, base
     recordedRef.current = true;
     recordQuiz(dayNumber, correctCount, correctCount === total);
   }, [finished, correctCount, total, dayNumber, recordQuiz]);
-  useHideAssistantWhile(total > 0 && !finished);
+  useHideAssistantWhile(total > 0 && !finished, true);
 
   if (total === 0) {
     // Day has no quiz. Two sub-cases:

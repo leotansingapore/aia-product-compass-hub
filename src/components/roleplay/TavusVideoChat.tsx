@@ -43,7 +43,7 @@ interface TavusVideoChatProps {
 
 export function TavusVideoChat({ scenario }: TavusVideoChatProps) {
   const [isConnected, setIsConnected] = useState(false);
-  useHideAssistantWhile(isConnected);
+  useHideAssistantWhile(isConnected, true);
   const [isLoading, setIsLoading] = useState(false);
   const [isRecording, setIsRecording] = useState(false);
   const [sessionDuration, setSessionDuration] = useState(0);

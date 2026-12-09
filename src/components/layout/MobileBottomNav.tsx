@@ -1,4 +1,4 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import {
   Home,
@@ -27,6 +27,31 @@ import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { FEATURES } from "@/lib/tiers";
 import { prefetchHandlers, prefetchRoute } from "@/utils/routePrefetch";
 import { prefersReducedMotion } from "@/lib/accessibility-utils";
+import { useFocusModeByTask } from "@/components/assistant/assistantVisibility";
+
+const TEXT_INPUT = /^(text|search|email|url|tel|password|number|date|datetime-local|month|time|week)$/;
+
+/** True while a text field has focus: the phone keyboard is up and the bar would only take space above it. */
+function useTyping() {
+  const [typing, setTyping] = useState(false);
+  useEffect(() => {
+    const check = () => {
+      const el = document.activeElement;
+      setTyping(
+        el instanceof HTMLTextAreaElement ||
+          (el instanceof HTMLInputElement && TEXT_INPUT.test(el.type)) ||
+          (el instanceof HTMLElement && el.isContentEditable),
+      );
+    };
+    document.addEventListener("focusin", check);
+    document.addEventListener("focusout", check);
+    return () => {
+      document.removeEventListener("focusin", check);
+      document.removeEventListener("focusout", check);
+    };
+  }, []);
+  return typing;
+}
 
 /** Icon pop plus a 10ms buzz on tap. Vibrate exists on Android Chrome only; both stay off under Reduce Motion. */
 function tapFeedback(el: HTMLElement) {
@@ -145,6 +170,10 @@ export function MobileBottomNav() {
   const { isViewingAsUser } = useViewMode();
   const { canAny, isAdminBypass } = useFeatureAccess();
   const showAdmin = isAdmin && !isViewingAsUser;
+  // Focus mode: quizzes, exam simulations, live roleplay calls and typing get the whole screen.
+  const taskFocus = useFocusModeByTask();
+  const typing = useTyping();
+  const hidden = taskFocus || typing;
 
   const visiblePrimary = useMemo(() => {
     return PRIMARY_ITEMS.filter((item) => {
@@ -192,7 +221,11 @@ export function MobileBottomNav() {
     <>
       <nav
         aria-label="Main"
-        className="pointer-events-none fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(env(safe-area-inset-bottom),0.5rem)]"
+        className={cn(
+          "pointer-events-none fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(env(safe-area-inset-bottom),0.5rem)]",
+          "transition-[transform,opacity,visibility] duration-300 ease-out",
+          hidden && "invisible translate-y-full opacity-0",
+        )}
       >
         <div className="pointer-events-auto relative mx-auto flex max-w-md rounded-[28px] border border-border/70 bg-background/80 p-1.5 shadow-lg shadow-black/10 backdrop-blur-xl dark:shadow-black/40">
           {/* One lozenge slides between tabs instead of each tab fading its own highlight in. */}

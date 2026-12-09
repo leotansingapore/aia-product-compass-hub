@@ -196,7 +196,7 @@ export function StudyQuiz({
   const cardRef = useRef<HTMLDivElement>(null);
   const [resumed] = useState(() => !!(productSlug && loadSession(productSlug, bankType, questions)));
   useScrollStepIntoView(cardRef, showSummary ? 'summary' : currentIdx, !resumed);
-  useHideAssistantWhile(!showSummary && !finished);
+  useHideAssistantWhile(!showSummary && !finished, true);
 
   const q = questions[currentIdx];
   const map = shuffleMaps[currentIdx];

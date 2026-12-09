@@ -138,7 +138,7 @@ export function SimulationQuiz({
     Math.max(0, Math.round((endsAt.current - Date.now()) / 1000)),
   );
   const [phase, setPhase] = useState<'running' | 'results'>('running');
-  useHideAssistantWhile(phase === 'running');
+  useHideAssistantWhile(phase === 'running', true);
   const questionLabelId = useId();
   const [timeAnnouncement, setTimeAnnouncement] = useState('');
   const announcedThresholds = useRef<Set<number>>(new Set());
