@@ -398,7 +398,7 @@ export function MobileBottomNav() {
 
       {/* Quick Links Sheet */}
       <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
-        <SheetContent side="bottom" className="rounded-t-2xl pb-10">
+        <SheetContent side="bottom" className="rounded-t-2xl pb-10 data-[state=open]:duration-300">
           <SheetHeader className="pb-4">
             <SheetTitle className="text-base">Quick Links</SheetTitle>
           </SheetHeader>
