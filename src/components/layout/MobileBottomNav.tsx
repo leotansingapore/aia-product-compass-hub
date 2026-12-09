@@ -29,6 +29,7 @@ import { FEATURES } from "@/lib/tiers";
 import { prefetchHandlers, prefetchRoute } from "@/utils/routePrefetch";
 import { prefersReducedMotion } from "@/lib/accessibility-utils";
 import { useFocusModeByTask } from "@/components/assistant/assistantVisibility";
+import { CountBadge, useAdminNeedsYou } from "@/components/admin/NeedsYouStrip";
 
 const TEXT_INPUT = /^(text|search|email|url|tel|password|number|date|datetime-local|month|time|week)$/;
 
@@ -256,6 +257,9 @@ export function MobileBottomNav() {
   const { isViewingAsUser } = useViewMode();
   const { canAny, isAdminBypass } = useFeatureAccess();
   const showAdmin = isAdmin && !isViewingAsUser;
+  // Tier requests and feedback waiting on an admin: a dot on More, the count on Admin Dashboard inside it.
+  const needsYou = useAdminNeedsYou(showAdmin);
+  const pending = showAdmin ? needsYou.tierRequests + needsYou.feedback : 0;
   // Focus mode: quizzes, exam simulations, live roleplay calls and typing get the whole screen.
   const taskFocus = useFocusModeByTask();
   const typing = useTyping();
@@ -378,8 +382,16 @@ export function MobileBottomNav() {
             aria-expanded={sheetOpen}
             className={tabClass(moreActive)}
           >
-            <Grid3X3 className="h-5 w-5" strokeWidth={moreActive ? 2.25 : 1.75} aria-hidden />
-            <span className={cn("text-[11px] leading-none", moreActive ? "font-semibold" : "font-medium")}>More</span>
+            <span className="relative">
+              <Grid3X3 className="h-5 w-5" strokeWidth={moreActive ? 2.25 : 1.75} aria-hidden />
+              {pending > 0 && (
+                <span aria-hidden className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-amber-700 ring-2 ring-background" />
+              )}
+            </span>
+            <span className={cn("text-[11px] leading-none", moreActive ? "font-semibold" : "font-medium")}>
+              More
+              {pending > 0 && <span className="sr-only">, {pending} pending</span>}
+            </span>
           </button>
         </div>
       </nav>
@@ -414,12 +426,21 @@ export function MobileBottomNav() {
                 className="flex flex-col items-center gap-2 group active:scale-95 transition-transform"
               >
                 <div className={cn(
-                  "h-12 w-12 rounded-2xl flex items-center justify-center transition-transform group-hover:scale-105",
+                  "relative h-12 w-12 rounded-2xl flex items-center justify-center transition-transform group-hover:scale-105",
                   item.bg
                 )}>
                   <item.icon className={cn("h-5 w-5", item.color)} />
+                  {item.href === "/admin" && (
+                    // Read after the name instead, so it is "Admin Dashboard, 6 pending".
+                    <span aria-hidden className="absolute -right-2.5 -top-1.5">
+                      <CountBadge count={pending} />
+                    </span>
+                  )}
                 </div>
-                <span className="text-[11px] font-medium text-foreground text-center leading-tight">{item.name}</span>
+                <span className="text-[11px] font-medium text-foreground text-center leading-tight">
+                  {item.name}
+                  {item.href === "/admin" && pending > 0 && <span className="sr-only">, {pending} pending</span>}
+                </span>
               </button>
             ))}
           </div>
