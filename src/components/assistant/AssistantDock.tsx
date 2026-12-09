@@ -320,7 +320,7 @@ export function AssistantDock() {
       aria-label={open ? "Close AI assistant" : "Open AI assistant"}
       aria-expanded={open}
       className={cn(
-        "fixed z-40 flex items-center justify-center rounded-full shadow-lg transition-all duration-300",
+        "fixed z-40 flex items-center justify-center rounded-full shadow-lg transition-all duration-300 md:duration-150",
         "bg-primary text-primary-foreground hover:brightness-110 focus:outline-none",
         "focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2",
         "h-14 w-14 right-4 md:right-6",
