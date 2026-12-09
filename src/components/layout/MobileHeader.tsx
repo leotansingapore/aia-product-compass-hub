@@ -107,8 +107,9 @@ export function MobileHeader({
     // Sales Playbooks hub tabs — all siblings of each other
     '/scripts', '/servicing', '/objections', '/playbooks', '/flows',
     '/concept-cards', '/case-vault', '/drawings-playbook', '/appointment-flows',
-    // Where the Learning tab lands for each tier
-    '/learning-track/first-14-days', '/learning-track/pre-rnf/assignments', '/learning-track/post-rnf',
+    // Where the Learning tab and its in-page track tabs land (/post-rnf redirects to its last view)
+    '/learning-track/first-14-days', '/learning-track/pre-rnf/assignments',
+    '/learning-track/post-rnf/next-60-days', '/learning-track/post-rnf/assignments',
   ];
   // Library and Leaderboard sub-tabs (/library/products, /leaderboard/weekly) are siblings too.
   const isTopLevel =
