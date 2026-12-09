@@ -1,11 +1,12 @@
 import { useState, useMemo } from "react";
-import { NavLink, useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import {
   Home,
   GraduationCap,
   Brain,
   BookOpen,
   CalendarDays,
+  ClipboardCheck,
   Grid3X3,
   Bookmark,
   MessageCircle,
@@ -51,6 +52,8 @@ const SALES_PLAYBOOK_ROUTES = [
   "/drawings-playbook",
 ];
 
+// Four tabs plus More keeps the bar at five slots. Exams lives in More: papers-takers
+// also reach it from "Your exams" on the Learning page, and post-RNF consultants are past it.
 const PRIMARY_ITEMS: MobileNavItem[] = [
   {
     name: "Learning",
@@ -59,7 +62,6 @@ const PRIMARY_ITEMS: MobileNavItem[] = [
     features: [FEATURES.EXPLORER_TRACK, FEATURES.PRE_RNF_TRACK, FEATURES.POST_RNF_TRACK],
   },
   { name: "Library", href: "/library", icon: BookOpen, features: [FEATURES.PRODUCTS, FEATURES.QUESTION_BANKS] },
-  { name: "Exams", href: "/cmfas-exams", icon: GraduationCap, features: [FEATURES.CMFAS] },
   // Sales Playbooks — daily-use for both pre-RNF and post-RNF FCs. Lands on
   // the hub at /library/playbooks where the FC picks a section (scripts /
   // servicing / objections / playbooks / flows / concept-cards / case-vault).
@@ -86,6 +88,7 @@ const QUICK_LINKS: QuickLink[] = [
   // this a learner who has no Library tab below could reach them only through
   // Search. Hidden when the Library tab is already in the bottom bar.
   { name: "Library", href: "/library", icon: BookOpen, color: "text-primary", bg: "bg-primary/10" },
+  { name: "Exams", href: "/cmfas-exams", icon: ClipboardCheck, color: "text-sky-600", bg: "bg-sky-50 dark:bg-sky-950/30", features: [FEATURES.CMFAS] },
   // Daily-use learning surfaces — direct deep-links so mobile FCs reach the
   // current curriculum in 1 tap instead of bouncing through /learning-track →
   // /pre-rnf/assignments → card click. Desktop has these in the sidebar.
@@ -150,57 +153,72 @@ export function MobileBottomNav() {
     return showAdmin ? [...filtered, ...ADMIN_LINKS] : filtered;
   }, [canAny, isAdminBypass, showAdmin, visiblePrimary]);
 
+  // Sales owns /library/playbooks and its sub-routes; Library lights up there only when Sales is hidden.
+  const inSales = SALES_PLAYBOOK_ROUTES.some((r) => location.pathname.startsWith(r));
+  const hasSales = visiblePrimary.some((i) => i.name === "Sales");
+  const isTabActive = (item: MobileNavItem) => {
+    if (item.name === "Sales") return inSales;
+    if (inSales && hasSales) return false;
+    return location.pathname.startsWith(item.href);
+  };
+  const activeIndex = visiblePrimary.findIndex(isTabActive);
+  // More lights up while its sheet is open, or on a page that only More links to ("/" would match every path).
+  const inMore =
+    activeIndex < 0 &&
+    visibleQuickLinks.some((l) => l.href !== FEEDBACK_HREF && (l.href === "/" ? location.pathname === "/" : location.pathname.startsWith(l.href)));
+  const moreActive = sheetOpen || inMore;
+  const slots = visiblePrimary.length + 1;
+  const indicatorIndex = sheetOpen ? slots - 1 : activeIndex >= 0 ? activeIndex : moreActive ? slots - 1 : -1;
+
+  const tabClass = (active: boolean) =>
+    cn(
+      "relative z-10 flex min-h-[48px] flex-1 flex-col items-center justify-center gap-1 rounded-[22px] px-1 transition-colors duration-200",
+      "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+      active ? "text-primary" : "text-muted-foreground active:text-foreground",
+    );
+
   return (
     <>
-      <nav className="fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-md border-t border-border z-40 safe-area-pb">
-        <div className="flex items-stretch justify-around">
-          {visiblePrimary.map((item) => {
-            // Sales tab is active on the hub or any Sales Playbooks sub-route.
-            const isSales = item.name === "Sales";
-            const effectiveHref = item.href;
-            const inSales = SALES_PLAYBOOK_ROUTES.some((r) => location.pathname.startsWith(r));
-            const isActive = (() => {
-              if (isSales) return inSales;
-              // /library/playbooks belongs to the Sales tab; Library lights up there only when Sales is hidden.
-              if (inSales && visiblePrimary.some((i) => i.name === "Sales")) return false;
-              if (item.href === "/") return location.pathname === "/";
-              return location.pathname.startsWith(item.href);
-            })();
-
+      <nav
+        aria-label="Main"
+        className="pointer-events-none fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(env(safe-area-inset-bottom),0.5rem)]"
+      >
+        <div className="pointer-events-auto relative mx-auto flex max-w-md rounded-[28px] border border-border/70 bg-background/80 p-1.5 shadow-lg shadow-black/10 backdrop-blur-xl dark:shadow-black/40">
+          {/* One lozenge slides between tabs instead of each tab fading its own highlight in. */}
+          <span
+            aria-hidden
+            className="absolute inset-y-1.5 left-1.5 rounded-[22px] bg-primary/10 transition-[transform,opacity] duration-300 ease-out"
+            style={{
+              width: `calc((100% - 0.75rem) / ${slots})`,
+              transform: `translateX(${Math.max(indicatorIndex, 0) * 100}%)`,
+              opacity: indicatorIndex < 0 ? 0 : 1,
+            }}
+          />
+          {visiblePrimary.map((item, i) => {
+            const isActive = i === activeIndex;
             return (
-              <NavLink
+              <Link
                 key={item.name}
-                to={effectiveHref}
-                {...prefetchHandlers(effectiveHref)}
-                className={cn(
-                  "relative flex flex-col items-center justify-center px-1 py-2 min-h-[56px] flex-1 transition-colors",
-                  isActive ? "text-primary" : "text-muted-foreground hover:text-foreground"
-                )}
+                to={item.href}
+                aria-current={isActive ? "page" : undefined}
+                {...prefetchHandlers(item.href)}
+                className={tabClass(isActive)}
               >
-                {isActive && (
-                  <span className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-0.5 rounded-full bg-primary" />
-                )}
-                <item.icon className={cn("h-5 w-5 mb-0.5 transition-all duration-200", isActive && "scale-110 drop-shadow-sm")} />
-                <span className={cn("text-[10px] font-medium leading-none transition-all duration-200", isActive ? "font-semibold" : "")}>
-                  {item.name}
-                </span>
-              </NavLink>
+                <item.icon className="h-5 w-5" strokeWidth={isActive ? 2.25 : 1.75} aria-hidden />
+                <span className={cn("text-[11px] leading-none", isActive ? "font-semibold" : "font-medium")}>{item.name}</span>
+              </Link>
             );
           })}
 
-          {/* More tab */}
           <button
+            type="button"
             onClick={() => setSheetOpen(true)}
-            className={cn(
-              "relative flex flex-col items-center justify-center px-1 py-2 min-h-[56px] flex-1 transition-colors",
-              sheetOpen ? "text-primary" : "text-muted-foreground hover:text-foreground"
-            )}
+            aria-haspopup="dialog"
+            aria-expanded={sheetOpen}
+            className={tabClass(moreActive)}
           >
-            {sheetOpen && (
-              <span className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-0.5 rounded-full bg-primary" />
-            )}
-            <Grid3X3 className="h-5 w-5 mb-0.5" />
-            <span className="text-[10px] font-medium leading-none">More</span>
+            <Grid3X3 className="h-5 w-5" strokeWidth={moreActive ? 2.25 : 1.75} aria-hidden />
+            <span className={cn("text-[11px] leading-none", moreActive ? "font-semibold" : "font-medium")}>More</span>
           </button>
         </div>
       </nav>

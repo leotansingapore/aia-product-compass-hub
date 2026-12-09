@@ -184,8 +184,9 @@
     --sidebar-border: 232 22% 89%;
     --sidebar-ring: 211 75% 33%;
 
-    /* Mobile navigation */
-    --mobile-bottom-nav-height: 64px;
+    /* Mobile navigation: the floating tab pill (62px) plus the gap under it, not counting the safe area.
+       The pill sits max(safe area, 8px) from the bottom, so the gap only counts where the safe area is under 8px. */
+    --mobile-bottom-nav-height: calc(62px + max(0px, 8px - env(safe-area-inset-bottom)));
   }
 
   .dark {
@@ -273,6 +274,11 @@
   /* Mobile app specific styles */
   .safe-area-pb {
     padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* Floating buttons and sticky bars on phones sit just above the tab pill. */
+  .bottom-above-nav {
+    bottom: calc(var(--mobile-bottom-nav-height) + env(safe-area-inset-bottom) + 0.75rem);
   }
 
   /* Accessibility: Screen reader only content */

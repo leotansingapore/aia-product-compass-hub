@@ -326,7 +326,7 @@ export function AssistantDock() {
         "h-14 w-14 right-4 md:right-6",
         // Mobile always clears MobileBottomNav. The CMFAS tutor hides this button
         // on its pages (useHideAssistantWhile), so the corner never holds two.
-        "bottom-24 md:bottom-6",
+        "bottom-above-nav md:bottom-6",
       )}
     >
       {open ? <X className="h-6 w-6" /> : <Bot className="h-6 w-6" />}

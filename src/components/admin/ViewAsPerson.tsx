@@ -48,7 +48,7 @@ export function ViewingAsBar({ state }: { state: ViewAsPerson }) {
     // z above the onboarding tour (10000): the way back must show over anything they see.
     <div
       role="status"
-      className="fixed bottom-[4.75rem] md:bottom-36 left-2 sm:left-4 z-[10001] flex max-w-[calc(100vw-1rem)] items-center gap-2 rounded-full bg-destructive py-1 pl-3 pr-1 text-sm text-destructive-foreground shadow-lg"
+      className="fixed bottom-above-nav md:bottom-36 left-2 sm:left-4 z-[10001] flex max-w-[calc(100vw-1rem)] items-center gap-2 rounded-full bg-destructive py-1 pl-3 pr-1 text-sm text-destructive-foreground shadow-lg"
     >
       <Eye className="h-4 w-4 shrink-0" aria-hidden />
       <span className="min-w-0 truncate">

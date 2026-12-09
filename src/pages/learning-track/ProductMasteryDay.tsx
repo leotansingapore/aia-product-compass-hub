@@ -417,7 +417,7 @@ export default function ProductMasteryDay() {
           keeps its button out from under the AI launcher below lg. */}
       {showStickyQuiz && (
         <div
-          className="pointer-events-none fixed inset-x-0 bottom-16 z-30 pl-3 pr-20 sm:pl-4 md:bottom-4 md:pr-24 lg:pr-4"
+          className="pointer-events-none fixed inset-x-0 bottom-above-nav z-30 pl-3 pr-20 sm:pl-4 md:bottom-4 md:pr-24 lg:pr-4"
           aria-live="polite"
         >
           <div className="pointer-events-auto mx-auto max-w-3xl">

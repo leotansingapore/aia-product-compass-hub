@@ -120,7 +120,7 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
               }
             />
           )}
-          <main className="flex-1 pb-20">
+          <main className="flex-1 pb-32">
             {children}
           </main>
           <MobileBottomNav />
