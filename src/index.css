@@ -279,6 +279,10 @@
   /* Floating buttons and sticky bars on phones sit just above the tab pill. */
   .bottom-above-nav {
     bottom: calc(var(--mobile-bottom-nav-height) + env(safe-area-inset-bottom) + 0.75rem);
+    transition: transform 300ms ease-out;
+  }
+  html[data-nav-away] .bottom-above-nav {
+    transform: translateY(var(--mobile-bottom-nav-height));
   }
 
   /* Accessibility: Screen reader only content */

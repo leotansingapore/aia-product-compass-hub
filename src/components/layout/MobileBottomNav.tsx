@@ -53,6 +53,34 @@ function useTyping() {
   return typing;
 }
 
+/** Tucks the bar away while reading down a page; any scroll up, the top and the end of the page bring it back. */
+function useTuckOnScroll(resetKey: string) {
+  const [tucked, setTucked] = useState(false);
+  useEffect(() => setTucked(false), [resetKey]);
+  useEffect(() => {
+    let lastY = window.scrollY;
+    let frame = 0;
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const y = window.scrollY;
+        const atEnd = y + window.innerHeight >= document.documentElement.scrollHeight - 2;
+        if (y < 64 || atEnd || lastY - y > 8) setTucked(false);
+        else if (y - lastY > 8) setTucked(true);
+        else return; // small moves add up until they pass 8px
+        lastY = y;
+      });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      cancelAnimationFrame(frame);
+    };
+  }, []);
+  return [tucked, setTucked] as const;
+}
+
 /** Icon pop plus a 10ms buzz on tap. Vibrate exists on Android Chrome only; both stay off under Reduce Motion. */
 function tapFeedback(el: HTMLElement) {
   if (prefersReducedMotion()) return;
@@ -174,6 +202,13 @@ export function MobileBottomNav() {
   const taskFocus = useFocusModeByTask();
   const typing = useTyping();
   const hidden = taskFocus || typing;
+  const [tucked, setTucked] = useTuckOnScroll(location.pathname);
+  const away = hidden || tucked;
+  // Buttons parked above the bar (.bottom-above-nav) drop down with it.
+  useEffect(() => {
+    document.documentElement.toggleAttribute("data-nav-away", away);
+    return () => document.documentElement.removeAttribute("data-nav-away");
+  }, [away]);
 
   const visiblePrimary = useMemo(() => {
     return PRIMARY_ITEMS.filter((item) => {
@@ -224,8 +259,11 @@ export function MobileBottomNav() {
         className={cn(
           "pointer-events-none fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(env(safe-area-inset-bottom),0.5rem)]",
           "transition-[transform,opacity,visibility] duration-300 ease-out",
-          hidden && "invisible translate-y-full opacity-0",
+          away && "translate-y-full opacity-0",
+          // Tucked stays focusable and comes back on focus; focus mode takes it out of the tab order.
+          hidden && "invisible",
         )}
+        onFocus={() => setTucked(false)}
       >
         <div className="pointer-events-auto relative mx-auto flex max-w-md rounded-[28px] border border-border/70 bg-background/80 p-1.5 shadow-lg shadow-black/10 backdrop-blur-xl dark:shadow-black/40">
           {/* One lozenge slides between tabs instead of each tab fading its own highlight in. */}
