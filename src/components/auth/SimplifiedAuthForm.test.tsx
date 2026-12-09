@@ -18,6 +18,14 @@ describe('SimplifiedAuthForm', () => {
   beforeEach(() => {
     signIn.mockReset().mockResolvedValue(undefined);
     signInWithOtp.mockReset().mockResolvedValue({ error: null });
+    window.history.replaceState(null, '', '/auth');
+  });
+
+  it('shows no password field or Forgot password link by default', () => {
+    render(<SimplifiedAuthForm />);
+    expect(screen.queryByLabelText(/Password/)).toBeNull();
+    expect(screen.queryByText('Forgot password?')).toBeNull();
+    expect(screen.getByRole('button', { name: 'Email me a sign-in link' })).toBeInTheDocument();
   });
 
   it('a blank password emails a sign-in link to existing accounts only', async () => {
@@ -32,7 +40,8 @@ describe('SimplifiedAuthForm', () => {
     expect(signIn).not.toHaveBeenCalled();
   });
 
-  it('a typed password signs in with it and sends no link', async () => {
+  it('on /auth?password a typed password signs in with it and sends no link', async () => {
+    window.history.replaceState(null, '', '/auth?password');
     render(<SimplifiedAuthForm />);
     fireEvent.change(screen.getByLabelText('Email'), { target: { value: 'a@b.co' } });
     fireEvent.change(screen.getByLabelText(/Password/), { target: { value: 'secret123' } });

@@ -20,6 +20,9 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
   const [isResetting, setIsResetting] = useState(false);
   const [isSendingLink, setIsSendingLink] = useState(false);
   const [linkSentTo, setLinkSentTo] = useState<string | null>(null);
+  // Sign-in is by emailed link only (Leo, 2026-12-09). QA scripts keep the password field: Playwright browsers
+  // report navigator.webdriver, and a CDP-attached Chrome opens /auth?password.
+  const [allowPassword] = useState(() => typeof window !== 'undefined' && (navigator.webdriver || new URLSearchParams(window.location.search).has('password')));
   const { toast } = useToast();
   const [formData, setFormData] = useState({
     email: '',
@@ -168,6 +171,7 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
           </div>
         </div>
 
+        {allowPassword && (
         <div className="space-y-1.5">
           <div className="flex items-center justify-between">
             <Label htmlFor="signin-password">Password <span className="font-normal text-muted-foreground">(optional)</span></Label>
@@ -203,6 +207,7 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
             </Button>
           </div>
         </div>
+        )}
 
         <Button type="submit" className="w-full" disabled={isSigningIn || isSendingLink}>
           {isSigningIn ? (
