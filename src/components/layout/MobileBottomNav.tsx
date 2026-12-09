@@ -192,7 +192,12 @@ const ADMIN_LINKS: QuickLink[] = [
 export function MobileBottomNav() {
   const location = useLocation();
   const navigate = useNavigate();
-  const [sheetOpen, setSheetOpen] = useState(false);
+  // The More sheet is its own history entry, so phone and browser Back close it before leaving the page.
+  const sheetOpen = !!(location.state as { moreSheet?: boolean } | null)?.moreSheet;
+  const setSheetOpen = (open: boolean) => {
+    if (open && !sheetOpen) navigate(location, { state: { ...(location.state as object | null), moreSheet: true } });
+    else if (!open && sheetOpen) navigate(-1);
+  };
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const { isAdmin } = useAdmin();
   const { isViewingAsUser } = useViewMode();
@@ -335,8 +340,9 @@ export function MobileBottomNav() {
                     setSheetOpen(false);
                     return;
                   }
-                  navigate(item.href);
-                  setSheetOpen(false);
+                  // Replacing the sheet's entry keeps Back from reopening it; replace skips the app's scroll reset.
+                  navigate(item.href, { replace: true });
+                  window.scrollTo(0, 0);
                 }}
                 className="flex flex-col items-center gap-2 group active:scale-95 transition-transform"
               >
