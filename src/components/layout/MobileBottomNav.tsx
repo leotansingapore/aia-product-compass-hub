@@ -221,7 +221,7 @@ const QUICK_LINKS: QuickLink[] = [
   { name: "Question Banks", href: "/library/question-banks", icon: Brain, color: "text-indigo-500", bg: "bg-indigo-50 dark:bg-indigo-950/30", features: [FEATURES.QUESTION_BANKS] },
   { name: "Roleplay", href: "/roleplay", icon: MessageCircle, color: "text-purple-500", bg: "bg-purple-50 dark:bg-purple-950/30", features: [FEATURES.ROLEPLAY] },
   { name: "Bookmarks", href: "/bookmarks", icon: Bookmark, color: "text-rose-500", bg: "bg-rose-50 dark:bg-rose-950/30", features: [FEATURES.BOOKMARKS] },
-  { name: "Feedback", href: FEEDBACK_HREF, icon: MessageSquarePlus, color: "text-slate-600", bg: "bg-slate-100 dark:bg-slate-900/40" },
+  { name: "Feedback", href: FEEDBACK_HREF, icon: MessageSquarePlus, color: "text-muted-foreground", bg: "bg-muted" },
 ];
 
 const ADMIN_LINKS: QuickLink[] = [
