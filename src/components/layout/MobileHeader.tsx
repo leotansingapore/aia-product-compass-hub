@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, User } from "lucide-react";
@@ -6,6 +7,48 @@ import { GlobalSearchTrigger } from "@/components/GlobalSearch";
 import { AvatarWithProgress } from "@/components/profile/AvatarWithProgress";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useMyName } from "@/hooks/useMyName";
+import { cn } from "@/lib/utils";
+
+const HEADER_HEIGHT = 56; // h-14
+
+/**
+ * The page's own h1: its text becomes the header title, and while a visible one sits below the header the header
+ * title stays out of the way, so it slides in only once the big heading scrolls under it.
+ * Headings below the first screen (a section deep in a long page) do not count.
+ */
+function usePageHeading(pathname: string) {
+  const [text, setText] = useState<string | null>(null);
+  const [onScreen, setOnScreen] = useState(false);
+  useEffect(() => {
+    const main = document.querySelector("main");
+    if (!main) return;
+    let frame = 0;
+    const check = () => {
+      frame = 0;
+      const h1 = main.querySelector("h1");
+      const rect = h1?.getBoundingClientRect();
+      // sr-only headings are 1px boxes: they name the page but never scroll into view.
+      const shown = !!rect && rect.height > 1;
+      const counts = !!h1 && (!shown || rect!.top + window.scrollY < window.innerHeight);
+      setText(counts ? h1!.textContent?.trim() || null : null);
+      setOnScreen(counts && shown && rect!.bottom > HEADER_HEIGHT);
+    };
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(check);
+    };
+    schedule();
+    // Pages render their heading after data loads, so watch the page as well as the scroll.
+    const observer = new MutationObserver(schedule);
+    observer.observe(main, { childList: true, subtree: true });
+    window.addEventListener("scroll", schedule, { passive: true });
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", schedule);
+      cancelAnimationFrame(frame);
+    };
+  }, [pathname]);
+  return { text, onScreen };
+}
 
 interface MobileHeaderProps {
   title?: string;
@@ -30,9 +73,13 @@ export function MobileHeader({
     user = auth.user;
   } catch {}
   const { initial } = useMyName();
+  const heading = usePageHeading(location.pathname);
+  // A fixed title is not the page's heading, so it never steps aside for it.
+  const collapsed = !title && heading.onScreen;
 
   const getPageTitle = () => {
     if (title) return title;
+    if (heading.text) return heading.text;
     const path = location.pathname;
     if (path === "/") return "Home";
     if (path === "/search") return "Search";
@@ -45,6 +92,7 @@ export function MobileHeader({
     }
     if (path.startsWith("/category/")) return "Products";
     if (path.startsWith("/product/")) return "Product Details";
+    if (path.startsWith("/learning-track")) return "Learning";
     return "FINternship";
   };
 
@@ -59,10 +107,16 @@ export function MobileHeader({
     // Sales Playbooks hub tabs — all siblings of each other
     '/scripts', '/servicing', '/objections', '/playbooks', '/flows',
     '/concept-cards', '/case-vault', '/drawings-playbook', '/appointment-flows',
+    // Where the Learning tab lands for each tier
+    '/learning-track/first-14-days', '/learning-track/pre-rnf/assignments', '/learning-track/post-rnf',
   ];
-  const isTopLevel = location.pathname === '/' || topLevelPages.some(p => location.pathname === p);
-  const isHomePage = location.pathname === '/';
+  // Library and Leaderboard sub-tabs (/library/products, /leaderboard/weekly) are siblings too.
+  const isTopLevel =
+    location.pathname === '/' ||
+    topLevelPages.includes(location.pathname) ||
+    /^\/(library|leaderboard)\/[^/]+$/.test(location.pathname);
 
+  // Tab roots get no back arrow: the bottom bar is the way between them, and Back would only mean "home".
   const handleBack = () => {
     // `location.key` is the literal string "default" only for the very first
     // entry of a session, i.e. the page was opened cold — deep link, bookmark,
@@ -71,7 +125,7 @@ export function MobileHeader({
     // consultant out of the app entirely. (Observed: Back on /objections landed
     // on the public marketing page.) Go home instead — it is the one
     // destination that is always correct.
-    if (isTopLevel || location.key === 'default') {
+    if (location.key === 'default') {
       navigate('/');
     } else {
       window.history.back();
@@ -82,12 +136,20 @@ export function MobileHeader({
     <header className="sticky top-0 z-40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b">
       <div className="flex h-14 items-center justify-between px-4">
         <div className="flex items-center gap-3 flex-1 min-w-0">
-          {showBackButton && !isHomePage && (
+          {showBackButton && !isTopLevel && (
             <Button variant="ghost" size="icon" onClick={handleBack} className="shrink-0" aria-label="Go back">
               <ArrowLeft className="h-5 w-5" />
             </Button>
           )}
-          <h1 className="font-semibold text-sm sm:text-base truncate">{getPageTitle()}</h1>
+          <h1
+            aria-hidden={collapsed || undefined}
+            className={cn(
+              "font-semibold text-sm sm:text-base truncate transition-[opacity,transform] duration-200 ease-out",
+              collapsed && "translate-y-1 opacity-0",
+            )}
+          >
+            {getPageTitle()}
+          </h1>
         </div>
 
         <div className="flex items-center gap-2">
