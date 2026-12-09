@@ -21,6 +21,7 @@ import {
 import { cn } from "@/lib/utils";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { FeedbackModal } from "@/components/FeedbackButton";
+import { GlobalSearchTrigger } from "@/components/GlobalSearch";
 import { useAdmin } from "@/hooks/useAdmin";
 import { useViewMode } from "@/components/admin/AdminViewSwitcher";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
@@ -389,6 +390,10 @@ export function MobileBottomNav() {
           <SheetHeader className="pb-4">
             <SheetTitle className="text-base">Quick Links</SheetTitle>
           </SheetHeader>
+          {/* Search within thumb reach; the click bubbles here after it opens search, so the sheet steps aside. */}
+          <div className="mb-4" onClick={() => setSheetOpen(false)}>
+            <GlobalSearchTrigger variant="bar" />
+          </div>
           <div className="grid grid-cols-4 gap-3">
             {visibleQuickLinks.map((item) => (
               <button
