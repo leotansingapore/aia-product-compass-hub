@@ -26,6 +26,17 @@ import { useViewMode } from "@/components/admin/AdminViewSwitcher";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { FEATURES } from "@/lib/tiers";
 import { prefetchHandlers, prefetchRoute } from "@/utils/routePrefetch";
+import { prefersReducedMotion } from "@/lib/accessibility-utils";
+
+/** Icon pop plus a 10ms buzz on tap. Vibrate exists on Android Chrome only; both stay off under Reduce Motion. */
+function tapFeedback(el: HTMLElement) {
+  if (prefersReducedMotion()) return;
+  el.querySelector("svg")?.animate(
+    [{ transform: "scale(1)" }, { transform: "scale(1.18)" }, { transform: "scale(1)" }],
+    { duration: 240, easing: "ease-out" },
+  );
+  if ("vibrate" in navigator) navigator.vibrate(10);
+}
 
 const FEEDBACK_HREF = "__feedback__" as const;
 
@@ -202,6 +213,9 @@ export function MobileBottomNav() {
                 to={item.href}
                 aria-current={isActive ? "page" : undefined}
                 {...prefetchHandlers(item.href)}
+                onClick={(e) => {
+                  tapFeedback(e.currentTarget);
+                }}
                 className={tabClass(isActive)}
               >
                 <item.icon className="h-5 w-5" strokeWidth={isActive ? 2.25 : 1.75} aria-hidden />
@@ -212,7 +226,10 @@ export function MobileBottomNav() {
 
           <button
             type="button"
-            onClick={() => setSheetOpen(true)}
+            onClick={(e) => {
+              tapFeedback(e.currentTarget);
+              setSheetOpen(true);
+            }}
             aria-haspopup="dialog"
             aria-expanded={sheetOpen}
             className={tabClass(moreActive)}
