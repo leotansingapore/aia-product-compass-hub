@@ -20,6 +20,9 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
   const [isResetting, setIsResetting] = useState(false);
   const [isSendingLink, setIsSendingLink] = useState(false);
   const [linkSentTo, setLinkSentTo] = useState<string | null>(null);
+  const [code, setCode] = useState('');
+  const [codeError, setCodeError] = useState('');
+  const [codeBusy, setCodeBusy] = useState(false);
   // Sign-in is by emailed link only (Leo, 2026-12-09). QA scripts keep the password field: Playwright browsers
   // report navigator.webdriver, and a CDP-attached Chrome opens /auth?password.
   const [allowPassword] = useState(() => typeof window !== 'undefined' && (navigator.webdriver || new URLSearchParams(window.location.search).has('password')));
@@ -76,10 +79,31 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
         });
         return;
       }
+      // a new email voids the last code
+      setCode('');
+      setCodeError('');
       setLinkSentTo(email);
     } finally {
       setIsSendingLink(false);
     }
+  };
+
+  // The 6-digit code in the same email (Leo, 2026-12-09): signs in here, then SimplifiedAuth redirects as for a link.
+  const handleCode = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!linkSentTo) return;
+    setCodeBusy(true);
+    setCodeError('');
+    const { error } = await supabase.auth.verifyOtp({ email: linkSentTo, token: code, type: 'email' });
+    if (error) {
+      setCodeError(
+        error.status === 429
+          ? 'Too many tries. Wait a few minutes, then try again.'
+          : 'That code is wrong or has expired. Check the newest email, or send a new one.',
+      );
+      setCodeBusy(false);
+    }
+    // success stays busy: the redirect unmounts the form
   };
 
   const switchToForgotPassword = () => {
@@ -94,8 +118,37 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
       <div className="space-y-6">
         <h2 className="text-2xl font-bold text-foreground font-sans">Check your email</h2>
         <div role="status" className="rounded-lg border bg-muted/40 p-4 text-sm text-foreground" data-testid="link-sent">
-          If {linkSentTo} has an account, a sign-in link is on its way.
+          If {linkSentTo} has an account, a sign-in link and a 6-digit code are on their way. Tap the link, or type the code here.
         </div>
+        <form onSubmit={handleCode} className="space-y-4">
+          <div className="space-y-1.5">
+            <Label htmlFor="signin-code">6-digit code from the email</Label>
+            <Input
+              id="signin-code"
+              inputMode="numeric"
+              autoComplete="one-time-code"
+              pattern="[0-9]*"
+              autoFocus
+              className="h-12 text-center text-2xl font-semibold tracking-[0.3em]"
+              value={code}
+              // a paste may carry spaces or words around the digits: keep the digits
+              onChange={(e) => {
+                setCode(e.target.value.replace(/\D/g, '').slice(0, 6));
+                setCodeError('');
+              }}
+              aria-invalid={!!codeError}
+              aria-describedby={codeError ? 'signin-code-error' : undefined}
+            />
+            {codeError && (
+              <p id="signin-code-error" role="alert" className="text-sm text-destructive">
+                {codeError}
+              </p>
+            )}
+          </div>
+          <Button type="submit" className="w-full" disabled={codeBusy || code.length < 6}>
+            {codeBusy ? 'Signing in...' : 'Sign in'}
+          </Button>
+        </form>
         <Button type="button" variant="outline" className="w-full" onClick={() => setLinkSentTo(null)}>
           Back to sign in
         </Button>
