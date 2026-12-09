@@ -215,6 +215,11 @@ export function MobileBottomNav() {
                 {...prefetchHandlers(item.href)}
                 onClick={(e) => {
                   tapFeedback(e.currentTarget);
+                  if (!isActive) return;
+                  // Active tab: first tap scrolls to the top, the next returns to the tab's first screen.
+                  e.preventDefault();
+                  if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "auto" : "smooth" });
+                  else navigate(item.href, { replace: true });
                 }}
                 className={tabClass(isActive)}
               >
