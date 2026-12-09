@@ -253,6 +253,7 @@ export function MobileBottomNav() {
     else if (!open && sheetOpen) navigate(-1);
   };
   const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const moreRef = useRef<HTMLButtonElement>(null);
   const { isAdmin } = useAdmin();
   const { isViewingAsUser } = useViewMode();
   const { canAny, isAdminBypass } = useFeatureAccess();
@@ -378,8 +379,10 @@ export function MobileBottomNav() {
               tapFeedback(e.currentTarget);
               setSheetOpen(true);
             }}
+            ref={moreRef}
             aria-haspopup="dialog"
             aria-expanded={sheetOpen}
+            aria-current={inMore ? "page" : undefined}
             className={tabClass(moreActive)}
           >
             <span className="relative">
@@ -398,7 +401,15 @@ export function MobileBottomNav() {
 
       {/* Quick Links Sheet */}
       <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
-        <SheetContent side="bottom" className="rounded-t-2xl pb-10 data-[state=open]:duration-300">
+        <SheetContent
+          side="bottom"
+          className="rounded-t-2xl pb-10 data-[state=open]:duration-300"
+          // No Radix trigger, so hand focus back to More ourselves, unless search or a new page already took it.
+          onCloseAutoFocus={(e) => {
+            e.preventDefault();
+            if (document.activeElement === document.body) moreRef.current?.focus();
+          }}
+        >
           <SheetHeader className="pb-4">
             <SheetTitle className="text-base">Quick Links</SheetTitle>
           </SheetHeader>
