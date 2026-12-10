@@ -15,6 +15,7 @@ import ReactMarkdown from 'react-markdown';
 import { useScriptFlows, type FlowNode, type FlowEdge } from '@/hooks/useScriptFlows';
 import { fromReactFlowNodes, fromReactFlowEdges } from '@/utils/flowDataBridge';
 import { useScripts } from '@/hooks/useScripts';
+import { useBackCloses } from '@/hooks/useBackCloses';
 // ReactFlow + cytoscape (~430 KB combined) only matter once a learner opens
 // a specific flow. Defer the canvas so the flows list page paints fast.
 import type { FlowCanvasControls } from '@/components/flows/ReactFlowCanvas';
@@ -262,6 +263,7 @@ export default function ScriptFlows() {
   const [showAIWizard, setShowAIWizard] = useState(false);
   // Mobile preview sheet
   const [mobilePreviewOpen, setMobilePreviewOpen] = useState(false);
+  useBackCloses(mobilePreviewOpen, () => setMobilePreviewOpen(false));
   // Unsaved changes confirmation dialog
   const [showLeaveDialog, setShowLeaveDialog] = useState(false);
   // Which flow id local state (localNodes/localEdges/title) currently mirrors.

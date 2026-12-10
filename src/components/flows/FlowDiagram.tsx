@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
 import DOMPurify from "dompurify";
 import { TransformComponent, TransformWrapper } from "react-zoom-pan-pinch";
 import { Maximize2, Minus, Plus, RotateCcw } from "lucide-react";
@@ -157,7 +158,18 @@ export function FlowDiagram({ flow }: Props) {
   const [svg, setSvg] = useState<string | null>(null);
   const [isDark, setIsDark] = useState(() => detectDark());
   const [openBranch, setOpenBranch] = useState<FlowBranch | null>(null);
+  useBackCloses(!!openBranch, () => setOpenBranch(null));
+  const navigate = useNavigate();
   const [modalOpen, setModalOpen] = useState(false);
+  useBackCloses(modalOpen, () => setModalOpen(false));
+  // A branch sheet on top closes itself on Escape; the diagram waits for the next one. Capture, so the
+  // listener re-added as that sheet closes mid-event does not also catch the same key on its way up.
+  useEffect(() => {
+    if (!modalOpen || openBranch) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setModalOpen(false); };
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
+  }, [modalOpen, openBranch]);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const modalRef = useRef<HTMLDivElement | null>(null);
 
@@ -396,7 +408,14 @@ export function FlowDiagram({ flow }: Props) {
                           key={cid}
                           to={`/case-vault/${cid}`}
                           className="text-[11px] px-2 py-0.5 rounded-md border bg-muted/40 hover:bg-muted hover:border-primary/40 transition-colors font-mono"
-                          onClick={() => setOpenBranch(null)}
+                          onClick={(e) => {
+                            if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+                            e.preventDefault();
+                            // Close first; once the sheet's Back entry pops, take the diagram's entry if it was open.
+                            window.addEventListener("popstate", () => leaveOverlay(navigate, `/case-vault/${cid}`), { once: true });
+                            setOpenBranch(null);
+                            setModalOpen(false);
+                          }}
                         >
                           {cid}
                         </Link>
