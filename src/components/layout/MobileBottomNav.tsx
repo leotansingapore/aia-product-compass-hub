@@ -252,6 +252,10 @@ export function MobileBottomNav() {
     if (open && !sheetOpen) navigate(location, { state: { ...(location.state as object | null), moreSheet: true } });
     else if (!open && sheetOpen) navigate(-1);
   };
+  // Rotating past the breakpoint unmounts the bar with the sheet open; drop its entry so the next Back is not a dead step.
+  useEffect(() => () => {
+    if ((history.state?.usr as { moreSheet?: boolean } | null)?.moreSheet) history.back();
+  }, []);
   // Search and Feedback push their own Back entry, so they open once the sheet's entry is gone.
   const closeSheetThen = (next: () => void) => {
     window.addEventListener("popstate", () => next(), { once: true });
