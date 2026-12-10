@@ -7,7 +7,7 @@
 // Spec and build order: /north-star (src/data/northStar.ts).
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import { Bookmark, BookmarkCheck, ChevronUp, Loader2, SlidersHorizontal, X } from 'lucide-react'
 import { supabase } from '@/integrations/supabase/client'
@@ -53,7 +53,6 @@ export default function ScrollPageGate() {
 function ScrollPage() {
   useHideAssistantWhile(true)
   const navigate = useNavigate()
-  const location = useLocation()
   const [params, setParams] = useSearchParams()
   const topics = parseTopics(params.get('topics'))
   const topicsKey = topics.join(',')
@@ -144,7 +143,8 @@ function ScrollPage() {
     return () => window.removeEventListener('keydown', onKey)
   }, [picking])
 
-  const close = () => (location.key !== 'default' ? navigate(-1) : navigate('/'))
+  // idx, not location.key: the topics write and the sign-in redirect replace the entry, which changes the key but leaves nothing to go back to.
+  const close = () => (window.history.state?.idx > 0 ? navigate(-1) : navigate('/'))
 
   const applyTopics = (next: string[]) => {
     setLastTopics(next)

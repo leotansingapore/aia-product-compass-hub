@@ -126,7 +126,10 @@ export function MobileHeader({
     // consultant out of the app entirely. (Observed: Back on /objections landed
     // on the public marketing page.) Go home instead — it is the one
     // destination that is always correct.
-    if (location.key === 'default') {
+    // The key stops being "default" after any replace (sign-in redirect, a
+    // ?param write) while there is still nothing behind it; React Router's
+    // history.state.idx stays 0 on the tab's first app entry, so check that.
+    if (!(window.history.state?.idx > 0)) {
       navigate('/');
     } else {
       window.history.back();
