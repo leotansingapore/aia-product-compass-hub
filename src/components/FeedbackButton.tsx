@@ -118,8 +118,7 @@ export function FeedbackModal({ open, onOpenChange }: FeedbackModalProps) {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
               </svg>
             </div>
-            <p className="font-semibold text-sm">Thank you!</p>
-            <p className="text-muted-foreground text-xs">Your feedback has been submitted.</p>
+            <p className="font-semibold text-sm">Your feedback has been submitted.</p>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="p-4 space-y-3">
