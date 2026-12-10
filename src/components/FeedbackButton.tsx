@@ -32,14 +32,15 @@ export function FeedbackModal({ open, onOpenChange }: FeedbackModalProps) {
   const [success, setSuccess] = useState(false);
 
   useEffect(() => {
-    if (!open) {
-      setTitle('');
-      setDescription('');
-      setType('feedback');
-      setSuccess(false);
-      setTypeOpen(false);
-    }
-  }, [open]);
+    if (open) return;
+    setTypeOpen(false);
+    // Back, the backdrop and X keep a typed draft; only a sent report starts the next one empty.
+    if (!success) return;
+    setTitle('');
+    setDescription('');
+    setType('feedback');
+    setSuccess(false);
+  }, [open, success]);
 
   useBackCloses(open, () => onOpenChange(false));
   useEffect(() => {
