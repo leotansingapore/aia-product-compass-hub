@@ -7,6 +7,8 @@
 // We pass through the byte stream with Content-Type rewritten to `video/mp4`
 // and Content-Disposition set to `inline`.
 
+import { capRange } from "./range.ts";
+
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers":
@@ -108,7 +110,7 @@ Deno.serve(async (req) => {
   const target = wantVtt ? asset.vtt! : asset.video;
 
   const upstreamHeaders: HeadersInit = {};
-  const range = req.headers.get("range");
+  const range = capRange(req.headers.get("range"));
   if (range && !wantVtt) upstreamHeaders["range"] = range;
 
   const upstream = await fetch(target, {
