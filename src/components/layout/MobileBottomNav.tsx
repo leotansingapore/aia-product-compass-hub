@@ -22,6 +22,7 @@ import { cn } from "@/lib/utils";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { FeedbackModal } from "@/components/FeedbackButton";
 import { GlobalSearchTrigger, openGlobalSearch } from "@/components/GlobalSearch";
+import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useAdmin } from "@/hooks/useAdmin";
 import { useViewMode } from "@/components/admin/AdminViewSwitcher";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
@@ -262,6 +263,8 @@ export function MobileBottomNav() {
     setSheetOpen(false);
   };
   const [feedbackOpen, setFeedbackOpen] = useState(false);
+  // Signed-out visitors get the bar on public pages, but search and Feedback only work signed in.
+  const { user } = useSimplifiedAuth();
   const moreRef = useRef<HTMLButtonElement>(null);
   const { isAdmin } = useAdmin();
   const { isViewingAsUser } = useViewMode();
@@ -293,12 +296,13 @@ export function MobileBottomNav() {
   const visibleQuickLinks = useMemo(() => {
     const filtered = QUICK_LINKS.filter((item) => {
       if (item.href === "/library" && visiblePrimary.some((p) => p.href === "/library")) return false;
+      if (item.href === FEEDBACK_HREF && !user) return false;
       if (!item.features) return true;
       if (isAdminBypass) return true;
       return canAny(item.features as any);
     });
     return showAdmin ? [...filtered, ...ADMIN_LINKS] : filtered;
-  }, [canAny, isAdminBypass, showAdmin, visiblePrimary]);
+  }, [canAny, isAdminBypass, showAdmin, visiblePrimary, user]);
 
   // Sales owns /library/playbooks and its sub-routes; Library lights up there only when Sales is hidden.
   const inSales = SALES_PLAYBOOK_ROUTES.some((r) => location.pathname.startsWith(r));
@@ -432,15 +436,17 @@ export function MobileBottomNav() {
             <SheetTitle className="text-base">Quick Links</SheetTitle>
           </SheetHeader>
           {/* Search within thumb reach; the sheet steps aside first, then search opens. */}
-          <div
-            className="mb-4"
-            onClickCapture={(e) => {
-              e.stopPropagation();
-              closeSheetThen(openGlobalSearch);
-            }}
-          >
-            <GlobalSearchTrigger variant="bar" />
-          </div>
+          {user && (
+            <div
+              className="mb-4"
+              onClickCapture={(e) => {
+                e.stopPropagation();
+                closeSheetThen(openGlobalSearch);
+              }}
+            >
+              <GlobalSearchTrigger variant="bar" />
+            </div>
+          )}
           <div className="grid grid-cols-4 gap-3">
             {visibleQuickLinks.map((item) => (
               <button
