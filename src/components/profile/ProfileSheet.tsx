@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo, lazy, Suspense } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { myProfileKey, useMyProfile } from "@/hooks/useMyName";
 import { getDisplayName } from "@/utils/userUtils";
@@ -23,12 +23,7 @@ import { ProfileForm } from "@/components/account/ProfileForm";
 import { useToast } from "@/hooks/use-toast";
 import { useOnboarding } from "@/hooks/useOnboarding";
 import { clearAnimatedTourSeen } from "@/components/onboarding/tourStorage";
-// Lazy — only loads when the user actually clicks "Platform Tour".
-const AnimatedOnboardingTour = lazy(() =>
-  import("@/components/onboarding/AnimatedOnboardingTour").then(m => ({
-    default: m.AnimatedOnboardingTour,
-  }))
-);
+import { openPlatformTour } from "@/components/onboarding/AnimatedOnboardingTourController";
 import { useUserTier } from "@/hooks/useUserTier";
 import { useLearningTrackPhases } from "@/hooks/learning-track/useLearningTrackPhases";
 import { useLearningTrackProgress } from "@/hooks/learning-track/useLearningTrackProgress";
@@ -175,7 +170,6 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
 
   const [editing, setEditing] = useState(false);
   const [changingPassword, setChangingPassword] = useState(false);
-  const [tourOpen, setTourOpen] = useState(false);
   const [quizCount, setQuizCount] = useState(0);
   const [roleplayCount, setRoleplayCount] = useState(0);
   const [avgQuizScore, setAvgQuizScore] = useState<number | null>(null);
@@ -488,7 +482,8 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
                   className="w-full justify-start gap-3 h-10"
                   onClick={() => {
                     clearAnimatedTourSeen(user?.id);
-                    setTourOpen(true);
+                    // The tour pushes its own Back entry, so it opens once the sheet's entry is gone.
+                    window.addEventListener("popstate", openPlatformTour, { once: true });
                     onOpenChange(false);
                   }}
                 >
@@ -532,14 +527,6 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
         </div>
       </SheetContent>
     </Sheet>
-    {tourOpen && (
-      <Suspense fallback={null}>
-        <AnimatedOnboardingTour
-          open={tourOpen}
-          onClose={() => setTourOpen(false)}
-        />
-      </Suspense>
-    )}
     </>
   );
 }
