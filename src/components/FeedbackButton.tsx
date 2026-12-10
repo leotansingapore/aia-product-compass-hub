@@ -8,6 +8,7 @@ import { Label } from '@/components/ui/label';
 import { useFeedback, FeedbackType } from '@/hooks/useFeedback';
 import { useSimplifiedAuth } from '@/hooks/useSimplifiedAuth';
 import { cn } from '@/lib/utils';
+import { useBackCloses } from '@/hooks/useBackCloses';
 
 const TYPES: { value: FeedbackType; label: string; icon: React.ReactNode; color: string }[] = [
   { value: 'bug', label: 'Bug Report', icon: <Bug className="h-4 w-4" />, color: 'text-destructive' },
@@ -39,6 +40,19 @@ export function FeedbackModal({ open, onOpenChange }: FeedbackModalProps) {
       setTypeOpen(false);
     }
   }, [open]);
+
+  useBackCloses(open, () => onOpenChange(false));
+  useEffect(() => {
+    if (!open) return;
+    // Capture and stop: Escape closes this one, not the AI panel it may sit on.
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      e.stopPropagation();
+      onOpenChange(false);
+    };
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  }, [open, onOpenChange]);
 
   if (!user) return null;
 

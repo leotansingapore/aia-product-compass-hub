@@ -3,6 +3,7 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { myProfileKey, useMyProfile } from "@/hooks/useMyName";
 import { getDisplayName } from "@/utils/userUtils";
 import { useNavigate } from "react-router-dom";
+import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
@@ -80,6 +81,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
   const { user, signOut } = useAuth();
   const { isAdmin: isAdminUser } = useAdmin();
   const navigate = useNavigate();
+  useBackCloses(open, () => onOpenChange(false));
   const { toast } = useToast();
   const { startOnboarding } = useOnboarding();
   const { tier } = useUserTier();
@@ -260,8 +262,8 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
   };
 
   const goTo = (path: string) => {
+    leaveOverlay(navigate, path);
     onOpenChange(false);
-    navigate(path);
   };
 
   const displayName = getDisplayName({ email: user?.email ?? '', profile }) || 'User';

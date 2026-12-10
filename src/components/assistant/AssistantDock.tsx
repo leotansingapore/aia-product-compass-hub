@@ -26,6 +26,7 @@ import { useMyName } from "@/hooks/useMyName";
 import { parseDoors, stripDoors } from "@/lib/feedbackDoors";
 import { DoorCards } from "@/components/feedback/DoorCards";
 import { isAssistantHiddenRoute, useAssistantHiddenByTask } from "./assistantVisibility";
+import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
 
 type ModeId = "ask" | "lessons" | "objections" | "product" | "roleplay";
 
@@ -191,6 +192,7 @@ export function AssistantDock() {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
+  useBackCloses(open, () => setOpen(false));
 
   useEffect(() => () => abortRef.current?.abort(), []);
 
@@ -287,8 +289,8 @@ export function AssistantDock() {
       // Leave external links, mailto/tel and modified clicks (new tab) alone.
       if (!href.startsWith("/") || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
       e.preventDefault();
+      leaveOverlay(navigate, href);
       setOpen(false);
-      navigate(href);
     },
     [navigate],
   );
@@ -412,8 +414,8 @@ export function AssistantDock() {
           </p>
           <Button
             onClick={() => {
+              leaveOverlay(navigate, "/roleplay");
               setOpen(false);
-              navigate("/roleplay");
             }}
           >
             Open roleplay
@@ -494,7 +496,7 @@ export function AssistantDock() {
                               doors={doors}
                               scope={`${mode}:${i}:${doors.map((d) => (d.kind === "feedback" ? d.title : d.message)).join("|").slice(0, 80)}`}
                               identity={{ id: user.id, name: userName, email: user.email ?? null }}
-                              onNavigate={(href) => { setOpen(false); navigate(href); }}
+                              onNavigate={(href) => { leaveOverlay(navigate, href); setOpen(false); }}
                             />
                           ) : null;
                         })()}

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
 import {
   ArrowRight,
   BookOpenCheck,
@@ -713,8 +714,8 @@ export function GlobalSearchDialog({
   const go = useCallback(
     (entry: SearchEntry) => {
       saveRecent(query);
+      leaveOverlay(navigate, entry.href);
       onOpenChange(false);
-      navigate(entry.href);
     },
     [navigate, onOpenChange, query],
   );
@@ -726,6 +727,7 @@ export function GlobalSearchDialog({
     },
     [onOpenChange],
   );
+  useBackCloses(open, () => handleOpenChange(false));
 
   const hasQuery = query.trim().length > 0;
 

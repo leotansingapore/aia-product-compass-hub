@@ -21,7 +21,7 @@ import {
 import { cn } from "@/lib/utils";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { FeedbackModal } from "@/components/FeedbackButton";
-import { GlobalSearchTrigger } from "@/components/GlobalSearch";
+import { GlobalSearchTrigger, openGlobalSearch } from "@/components/GlobalSearch";
 import { useAdmin } from "@/hooks/useAdmin";
 import { useViewMode } from "@/components/admin/AdminViewSwitcher";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
@@ -252,6 +252,11 @@ export function MobileBottomNav() {
     if (open && !sheetOpen) navigate(location, { state: { ...(location.state as object | null), moreSheet: true } });
     else if (!open && sheetOpen) navigate(-1);
   };
+  // Search and Feedback push their own Back entry, so they open once the sheet's entry is gone.
+  const closeSheetThen = (next: () => void) => {
+    window.addEventListener("popstate", () => next(), { once: true });
+    setSheetOpen(false);
+  };
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const moreRef = useRef<HTMLButtonElement>(null);
   const { isAdmin } = useAdmin();
@@ -413,8 +418,14 @@ export function MobileBottomNav() {
           <SheetHeader className="pb-4">
             <SheetTitle className="text-base">Quick Links</SheetTitle>
           </SheetHeader>
-          {/* Search within thumb reach; the click bubbles here after it opens search, so the sheet steps aside. */}
-          <div className="mb-4" onClick={() => setSheetOpen(false)}>
+          {/* Search within thumb reach; the sheet steps aside first, then search opens. */}
+          <div
+            className="mb-4"
+            onClickCapture={(e) => {
+              e.stopPropagation();
+              closeSheetThen(openGlobalSearch);
+            }}
+          >
             <GlobalSearchTrigger variant="bar" />
           </div>
           <div className="grid grid-cols-4 gap-3">
@@ -426,8 +437,7 @@ export function MobileBottomNav() {
                 onTouchStart={() => item.href !== FEEDBACK_HREF && prefetchRoute(item.href)}
                 onClick={() => {
                   if (item.href === FEEDBACK_HREF) {
-                    setFeedbackOpen(true);
-                    setSheetOpen(false);
+                    closeSheetThen(() => setFeedbackOpen(true));
                     return;
                   }
                   // Replacing the sheet's entry keeps Back from reopening it; replace skips the app's scroll reset.
