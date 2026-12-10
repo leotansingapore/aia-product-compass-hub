@@ -16,7 +16,8 @@ export function NewVersionBanner() {
   if (!updateAvailable || changes === null) return null;
 
   return (
-    <div className="fixed bottom-40 md:bottom-4 left-1/2 -translate-x-1/2 z-[9999] w-[calc(100%-2rem)] max-w-md">
+    // z-30: under the AI panel, sheets and dialogs, so it never covers an open menu or the message box.
+    <div className="fixed bottom-40 md:bottom-4 left-1/2 -translate-x-1/2 z-30 w-[calc(100%-2rem)] max-w-md">
       <div className="flex items-start gap-3 rounded-xl border border-border bg-popover px-4 py-3 shadow-lg">
         <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-primary/10">
           <RefreshCw className="h-4 w-4 text-primary" />
