@@ -265,7 +265,7 @@ export function MobileBottomNav() {
   const moreRef = useRef<HTMLButtonElement>(null);
   const { isAdmin } = useAdmin();
   const { isViewingAsUser } = useViewMode();
-  const { canAny, isAdminBypass } = useFeatureAccess();
+  const { canAny, isAdminBypass, permissionsLoading } = useFeatureAccess();
   const showAdmin = isAdmin && !isViewingAsUser;
   // Tier requests and feedback waiting on an admin: a dot on More, the count on Admin Dashboard inside it.
   const needsYou = useAdminNeedsYou(showAdmin);
@@ -336,12 +336,16 @@ export function MobileBottomNav() {
           away && "translate-y-full opacity-0",
           // Tucked stays focusable and comes back on focus; focus mode takes it out of the tab order.
           hidden && "invisible",
+          // First sign-in on a device: no remembered tier yet, so wait for it instead of showing Explorer's 3 tabs and re-laying to 5.
+          permissionsLoading && "invisible",
         )}
         onFocus={() => setTucked(false)}
       >
         <div className="pointer-events-auto relative mx-auto flex max-w-md rounded-[28px] border border-border/70 bg-background/80 p-1.5 shadow-lg shadow-black/10 backdrop-blur-xl dark:shadow-black/40">
           {/* One lozenge slides between tabs instead of each tab fading its own highlight in. */}
           <span
+            // A new tab count changes the slot width, so start in place rather than slide across the bar.
+            key={slots}
             aria-hidden
             className="absolute inset-y-1.5 left-1.5 rounded-[22px] bg-primary/10 transition-[transform,opacity] duration-300 ease-out"
             style={{
