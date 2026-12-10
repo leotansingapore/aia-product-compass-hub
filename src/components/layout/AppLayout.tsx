@@ -157,8 +157,8 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
         <MobileHeader onAvatarClick={() => setProfileOpen(true)} />
 
         {/* pb-40 clears the bottom nav plus the floating AI launcher above it, so the last row of every page can scroll out from under both.
-            The CMFAS tutor chat sizes itself to the screen and hides the launcher, so the room would only be a blank band. */}
-        <main className={cn("flex-1 page-transition", location.pathname.startsWith("/cmfas/chat") ? "" : "pb-40")}>
+            The CMFAS tutor and product AI chats size themselves to the screen and hide the launcher, so the room would only be a blank band. */}
+        <main className={cn("flex-1 page-transition", /^\/(cmfas\/chat|product\/[^/]+\/ai-assistant)/.test(location.pathname) ? "" : "pb-40")}>
           {children}
         </main>
         

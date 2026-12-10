@@ -8,10 +8,13 @@ import { PageLoadError } from '@/components/PageLoadError';
 import { Button } from '@/components/ui/button';
 import { BrandedPageHeader, BreadcrumbItem } from '@/components/layout/BrandedPageHeader';
 import { ProductKnowledgeChat } from '@/components/product-detail/ProductKnowledgeChat';
+import { useHideAssistantWhile } from '@/components/assistant/assistantVisibility';
 
 export default function AIAssistant() {
   const { productId } = useParams<{ productId: string }>();
   const navigate = useNavigate();
+  // This page is the product's AI chat; the floating launcher would only sit on its Send button.
+  useHideAssistantWhile(true);
 
   // Fetch product data for context
   const { data: product, isLoading, isFetching, isError, refetch } = useQuery({
@@ -90,7 +93,7 @@ export default function AIAssistant() {
       <PageLayout
         title={`AI Assistant - ${product.title} | FINternship`}
         description={`Chat with AI assistant about ${product.title}. Get instant answers about features, benefits, sales tips, and more.`}
-        className="h-screen overflow-hidden bg-background"
+        className="h-[calc(100dvh_-_3.5rem_-_1px_-_var(--mobile-bottom-nav-height)_-_env(safe-area-inset-bottom))] md:h-screen overflow-hidden bg-background"
       >
         <div className="flex flex-col h-full">
           <BrandedPageHeader
