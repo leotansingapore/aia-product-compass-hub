@@ -297,6 +297,13 @@
     }
   }
 
+  /* The admin "View as" pill floats over the sidebar's lowest rows on short screens; this room lets the last link scroll out from under it. */
+  @media (min-width: 768px) {
+    html:has([data-view-as-pill]) [data-sidebar="content"] {
+      padding-bottom: 4.5rem;
+    }
+  }
+
   /* Accessibility: Screen reader only content */
   .sr-only {
     position: absolute;

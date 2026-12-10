@@ -131,7 +131,7 @@ export function AdminViewSwitcher() {
   // tall). At md:bottom-16 the pill landed exactly on the account row and hid
   // the signed-in email and role badge on every page an admin opened.
   return (
-    <div className="fixed bottom-above-nav md:bottom-36 left-2 sm:left-4 z-40">
+    <div data-view-as-pill className="fixed bottom-above-nav md:bottom-36 left-2 sm:left-4 z-40">
       <DropdownMenu open={open} onOpenChange={setOpen}>
         <DropdownMenuTrigger asChild>
           <Button
