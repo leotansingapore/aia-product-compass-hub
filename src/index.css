@@ -285,6 +285,18 @@
     transform: translateY(var(--mobile-bottom-nav-height));
   }
 
+  /* Toasts on phones sit over the AI launcher (3.5rem) parked above the tab pill, not over the tabs, and drop with them.
+     Sonner's own phone rule pins them 20px from the bottom. */
+  @media (max-width: 767px) {
+    html:has(nav[aria-label="Main"]) [data-sonner-toaster][data-y-position="bottom"] {
+      bottom: calc(var(--mobile-bottom-nav-height) + env(safe-area-inset-bottom) + 5rem);
+      transition: transform 300ms ease-out;
+    }
+    html[data-nav-away]:has(nav[aria-label="Main"]) [data-sonner-toaster][data-y-position="bottom"] {
+      transform: translateY(var(--mobile-bottom-nav-height));
+    }
+  }
+
   /* Accessibility: Screen reader only content */
   .sr-only {
     position: absolute;
