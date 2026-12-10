@@ -90,7 +90,8 @@ export function FeedbackModal({ open, onOpenChange }: FeedbackModalProps) {
 
       <div
         className={cn(
-          'relative pointer-events-auto',
+          // Capped and scrollable so large text on a small phone cannot push the title and X above the screen.
+          'relative pointer-events-auto max-h-[90dvh] overflow-y-auto',
           'w-full sm:w-[380px]',
           'mb-0 sm:mb-8 sm:mr-6',
           'rounded-t-2xl sm:rounded-2xl',
