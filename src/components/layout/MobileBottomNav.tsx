@@ -317,7 +317,7 @@ export function MobileBottomNav() {
 
   const tabClass = (active: boolean) =>
     cn(
-      "relative z-10 flex min-h-[48px] flex-1 flex-col items-center justify-center gap-1 rounded-[22px] px-1 transition-colors duration-200",
+      "relative z-10 flex min-h-[48px] min-w-0 flex-1 flex-col items-center justify-center gap-1 rounded-[22px] px-1 transition-colors duration-200",
       "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
       active ? "text-primary" : "text-muted-foreground active:text-foreground",
     );
@@ -373,7 +373,7 @@ export function MobileBottomNav() {
                 className={tabClass(isActive)}
               >
                 <item.icon className="h-5 w-5" strokeWidth={isActive ? 2.25 : 1.75} aria-hidden />
-                <span className={cn("text-[11px] leading-none", isActive ? "font-semibold" : "font-medium")}>{item.name}</span>
+                <span className={cn("whitespace-nowrap text-[11px] leading-none", isActive ? "font-semibold" : "font-medium")}>{item.name}</span>
               </Link>
             );
           })}
@@ -396,7 +396,7 @@ export function MobileBottomNav() {
                 <span aria-hidden className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-amber-700 ring-2 ring-background" />
               )}
             </span>
-            <span className={cn("text-[11px] leading-none", moreActive ? "font-semibold" : "font-medium")}>
+            <span className={cn("whitespace-nowrap text-[11px] leading-none", moreActive ? "font-semibold" : "font-medium")}>
               More
               {pending > 0 && <span className="sr-only">, {pending} pending</span>}
             </span>
@@ -408,7 +408,8 @@ export function MobileBottomNav() {
       <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
         <SheetContent
           side="bottom"
-          className="rounded-t-2xl pb-10 data-[state=open]:duration-300"
+          // With large text on a small phone the sheet outgrows the screen; it scrolls instead of losing its title and close.
+          className="max-h-[90dvh] overflow-y-auto rounded-t-2xl pb-10 data-[state=open]:duration-300"
           // No Radix trigger, so hand focus back to More ourselves, unless search or a new page already took it.
           onCloseAutoFocus={(e) => {
             e.preventDefault();
@@ -458,7 +459,8 @@ export function MobileBottomNav() {
                     </span>
                   )}
                 </div>
-                <span className="text-[11px] font-medium text-foreground text-center leading-tight">
+                {/* break-normal: the app-wide span rule would split "Dashboard" mid-word in a narrow cell. */}
+                <span className="break-normal text-[11px] font-medium text-foreground text-center leading-tight">
                   {item.name}
                   {item.href === "/admin" && pending > 0 && <span className="sr-only">, {pending} pending</span>}
                 </span>
