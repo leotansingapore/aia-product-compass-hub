@@ -1,5 +1,5 @@
 import { memo, useMemo } from "react";
-import { NavLink, useLocation } from "react-router-dom";
+import { Link, NavLink, matchPath, useLocation } from "react-router-dom";
 import {
   BookOpen,
   GraduationCap,
@@ -134,22 +134,24 @@ export const TopNav = memo(function TopNav({
       {/* Nav links — horizontal scroll if over-full at narrow md widths so
           labels stay on one line instead of wrapping. */}
       <div className="flex min-w-0 flex-1 items-center xl:gap-0.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        {visibleItems.map((item) => (
-          <NavLink
-            key={item.title}
-            to={item.url}
-            end={item.url === "/"}
-            title={item.title}
-            className={({ isActive }) =>
-              cn(LINK_BASE, isItemActive(item, isActive) && LINK_ACTIVE)
-            }
-          >
-            <item.icon className="h-4 w-4 shrink-0" />
-            {/* Icons alone left iPad learners guessing (two share the cap icon), so every width shows a word. */}
-            <span className="hidden xl:inline">{item.title}</span>
-            <span className="text-[11px] leading-tight xl:hidden">{item.short ?? item.title}</span>
-          </NavLink>
-        ))}
+        {visibleItems.map((item) => {
+          // Own match, not NavLink's: its prefix match had Library and Sales Playbooks both announce current page.
+          const lit = isItemActive(item, !!matchPath({ path: item.url, end: item.url === "/" }, location.pathname));
+          return (
+            <Link
+              key={item.title}
+              to={item.url}
+              title={item.title}
+              aria-current={lit ? "page" : undefined}
+              className={cn(LINK_BASE, lit && LINK_ACTIVE)}
+            >
+              <item.icon className="h-4 w-4 shrink-0" />
+              {/* Icons alone left iPad learners guessing (two share the cap icon), so every width shows a word. */}
+              <span className="hidden xl:inline">{item.title}</span>
+              <span className="text-[11px] leading-tight xl:hidden">{item.short ?? item.title}</span>
+            </Link>
+          );
+        })}
       </div>
 
       {/* Right side */}
