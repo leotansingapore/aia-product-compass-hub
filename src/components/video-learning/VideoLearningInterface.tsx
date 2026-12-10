@@ -382,7 +382,7 @@ export const VideoLearningInterface = memo(function VideoLearningInterface({
             <div className="flex items-center gap-2">
 
               {/* Back */}
-              <Button variant="ghost" size="icon" onClick={onClose} className="flex-shrink-0 h-9 w-9">
+              <Button variant="ghost" size="icon" onClick={onClose} className="flex-shrink-0 h-9 w-9" aria-label="Go back">
                 <ChevronLeft className="h-5 w-5" />
               </Button>
 
