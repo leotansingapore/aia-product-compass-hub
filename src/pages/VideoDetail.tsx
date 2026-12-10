@@ -66,7 +66,7 @@ export default function VideoDetail() {
         <div className="min-h-screen bg-background flex items-center justify-center">
           <div className="text-center">
             <h1 className="text-2xl font-bold mb-4">Video Not Found</h1>
-            <Button onClick={() => navigate(-1)}>Go Back</Button>
+            <Button onClick={() => (window.history.state?.idx > 0 ? navigate(-1) : navigate(product ? `/product/${productSlugOrId}` : '/library/products'))}>Go Back</Button>
           </div>
         </div>
       </PageLayout>

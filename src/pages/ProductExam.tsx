@@ -79,6 +79,8 @@ export default function ProductExam() {
   const location = useLocation();
   const { user } = useAuth();
   const cameFromQuestionBank = location.state?.from === 'question-banks';
+  // A shared link or home-screen launch has nothing in the app behind it, so Go Back lands on the exam list.
+  const goBack = () => (window.history.state?.idx > 0 ? navigate(-1) : navigate('/question-banks'));
   const [mode, setMode] = useState<'intro' | 'simulation' | 'practice'>('intro');
   // Remount key for the simulation — see onRetake below.
   const [attemptKey, setAttemptKey] = useState(0);
@@ -110,7 +112,7 @@ export default function ProductExam() {
           <div className="text-center">
             <h1 className="text-2xl font-bold mb-4">Exam Not Found</h1>
             <p className="text-muted-foreground mb-4">No exam is available for this product yet.</p>
-            <Button onClick={() => navigate(-1)}>Go Back</Button>
+            <Button onClick={goBack}>Go Back</Button>
           </div>
         </div>
       </PageLayout>
@@ -136,7 +138,7 @@ export default function ProductExam() {
             <p className="text-muted-foreground mb-4">
               {error ? 'Failed to load exam questions.' : 'No questions have been added to this exam yet.'}
             </p>
-            <Button onClick={() => navigate(-1)}>Go Back</Button>
+            <Button onClick={goBack}>Go Back</Button>
           </div>
         </div>
       </PageLayout>

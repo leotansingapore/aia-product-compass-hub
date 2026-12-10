@@ -217,7 +217,7 @@ export default function CaseDetailPage() {
           <Button
             variant="ghost"
             size="sm"
-            onClick={() => navigate(-1)}
+            onClick={() => (window.history.state?.idx > 0 ? navigate(-1) : navigate('/case-vault'))}
             className="gap-1.5 -ml-2"
           >
             <ArrowLeft className="h-4 w-4" />
