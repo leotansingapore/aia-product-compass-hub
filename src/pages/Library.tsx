@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useLayoutEffect, useMemo, useRef } from "react";
 import { Navigate, NavLink, Outlet, useLocation, useMatch } from "react-router-dom";
 import { BookOpen, Brain, FileText, TrendingUp, Wrench } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -101,13 +101,25 @@ function LibraryTabBar() {
   // guaranteed redirects.
   const { can } = useFeatureAccess();
   const tabs = visibleLibraryTabs(can);
+  const { pathname } = useLocation();
+  const stripRef = useRef<HTMLDivElement>(null);
+
+  // Center the lit section in the strip (the phone Sales tab opens Sales Playbooks, the last one, off screen).
+  // Moves the strip only; scrollIntoView would also scroll the page and undo the tab's restored position.
+  useLayoutEffect(() => {
+    const strip = stripRef.current;
+    const lit = strip?.querySelector<HTMLElement>('[aria-current="page"]');
+    if (!strip || !lit) return;
+    const s = strip.getBoundingClientRect(), l = lit.getBoundingClientRect();
+    strip.scrollLeft += l.left + l.width / 2 - (s.left + s.width / 2);
+  }, [pathname, tabs.length]);
 
   return (
     <nav
       aria-label="Library sections"
       className="-mx-2 sm:mx-0 border-b"
     >
-      <div className="flex w-full flex-nowrap items-center gap-1 overflow-x-auto px-2 sm:gap-2 sm:px-0 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div ref={stripRef} className="flex w-full flex-nowrap items-center gap-1 overflow-x-auto px-2 sm:gap-2 sm:px-0 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {tabs.map((tab) => {
           const Icon = tab.icon;
           return (
