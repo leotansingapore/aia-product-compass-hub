@@ -93,7 +93,7 @@ export default function AIAssistant() {
       <PageLayout
         title={`AI Assistant - ${product.title} | FINternship`}
         description={`Chat with AI assistant about ${product.title}. Get instant answers about features, benefits, sales tips, and more.`}
-        className="h-[calc(100dvh_-_3.5rem_-_1px_-_var(--mobile-bottom-nav-height)_-_env(safe-area-inset-bottom))] md:h-screen overflow-hidden bg-background"
+        className="h-[calc(100dvh_-_3.5rem_-_1px_-_var(--mobile-bottom-nav-height)_-_env(safe-area-inset-bottom))] md:h-[calc(100dvh_-_3.5rem)] overflow-hidden bg-background"
       >
         <div className="flex flex-col h-full">
           <BrandedPageHeader
