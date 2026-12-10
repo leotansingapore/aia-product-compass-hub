@@ -9,6 +9,7 @@ import { ChevronLeft, ChevronRight, Check, FileText, ChevronDown, Link2, SquareP
 import { useVideoProgress } from '@/hooks/useVideoProgress';
 import { VideosByCategory } from '@/components/video-editing/VideosByCategory';
 import { useIsMobile } from '@/hooks/use-mobile';
+import { useTabTrap } from '@/hooks/useTabTrap';
 import type { TrainingVideo } from '@/hooks/useProducts';
 import { getVideoSlug } from '@/utils/slugUtils';
 import { useParams, useNavigate } from 'react-router-dom';
@@ -95,6 +96,9 @@ export const VideoLearningInterface = memo(function VideoLearningInterface({
   const [shouldAutoplay, setShouldAutoplay] = useState(false);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const miniNavRef = useRef<HTMLDivElement>(null);
+  // The lesson covers the app header, sidebar and tab bar, so Tab must not wander into them.
+  const viewRef = useRef<HTMLDivElement>(null);
+  useTabTrap(viewRef);
   const isMobile = useIsMobile();
   const { productSlugOrId } = useParams();
   const navigate = useNavigate();
@@ -369,7 +373,7 @@ export const VideoLearningInterface = memo(function VideoLearningInterface({
   );
 
   return (
-    <div className="fixed inset-0 bg-background z-50 overflow-auto">
+    <div ref={viewRef} className="fixed inset-0 bg-background z-50 overflow-auto">
       <div className="min-h-screen">
 
         {/* ── Sticky Header ── */}

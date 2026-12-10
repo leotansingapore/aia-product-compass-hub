@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
+import { useTabTrap } from "@/hooks/useTabTrap";
 import DOMPurify from "dompurify";
 import { TransformComponent, TransformWrapper } from "react-zoom-pan-pinch";
 import { Maximize2, Minus, Plus, RotateCcw } from "lucide-react";
@@ -162,6 +163,8 @@ export function FlowDiagram({ flow }: Props) {
   const navigate = useNavigate();
   const [modalOpen, setModalOpen] = useState(false);
   useBackCloses(modalOpen, () => setModalOpen(false));
+  const modalShellRef = useRef<HTMLDivElement | null>(null);
+  useTabTrap(modalShellRef, modalOpen);
   // A branch sheet on top closes itself on Escape; the diagram waits for the next one. Capture, so the
   // listener re-added as that sheet closes mid-event does not also catch the same key on its way up.
   useEffect(() => {
@@ -278,6 +281,7 @@ export function FlowDiagram({ flow }: Props) {
       {/* Fullscreen modal with pan/zoom */}
       {modalOpen && (
         <div
+          ref={modalShellRef}
           className="fixed inset-0 z-50 bg-background/95 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
