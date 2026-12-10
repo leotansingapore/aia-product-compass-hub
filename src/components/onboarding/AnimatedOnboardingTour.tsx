@@ -48,6 +48,7 @@ export {
   clearAnimatedTourSeen,
 } from "./tourStorage";
 import { markAnimatedTourSeen } from "./tourStorage";
+import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
 
 interface AnimatedOnboardingTourProps {
   open: boolean;
@@ -150,6 +151,8 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
     onFinish?.();
     onClose();
   }, [user?.id, onClose, onFinish]);
+  // Phone Back skips the tour like Escape does, instead of leaving it over the previous page.
+  useBackCloses(open, finish);
 
   const next = useCallback(() => {
     if (isLast) {
@@ -424,7 +427,7 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
                 onClick={() => {
                   markAnimatedTourSeen(user?.id);
                   onClose();
-                  navigate("/learning-track");
+                  leaveOverlay(navigate, "/learning-track");
                 }}
                 className="min-h-[44px] justify-center border border-white/20 bg-white/10 text-white backdrop-blur hover:bg-white/20"
               >
