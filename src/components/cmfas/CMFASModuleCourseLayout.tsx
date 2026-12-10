@@ -29,6 +29,7 @@ import { areSameVideoEmbedSource, detectVideoEmbed } from "@/lib/video-embed-uti
 import { VideoEmbed } from "@/lib/video-embed";
 import { cn, cleanTranscript } from "@/lib/utils";
 import { useIsTabletOrMobile } from "@/hooks/use-mobile";
+import { useBackCloses } from "@/hooks/useBackCloses";
 
 const OUTLINE_SHEET_ID = "cmf-course-outline";
 
@@ -65,6 +66,7 @@ export function CMFASModuleCourseLayout({
   const isTabletOrMobile = useIsTabletOrMobile();
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
   const [outlineOpen, setOutlineOpen] = useState(false);
+  useBackCloses(outlineOpen, () => setOutlineOpen(false));
   const [videoError, setVideoError] = useState(false);
   const [shouldAutoplay, setShouldAutoplay] = useState(false);
   const iframeRef = useRef<HTMLIFrameElement>(null);

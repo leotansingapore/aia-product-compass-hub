@@ -37,6 +37,7 @@ const LessonRichMarkdown = lazy(() =>
 import { cn, cleanTranscript } from "@/lib/utils";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useIsTabletOrMobile } from "@/hooks/use-mobile";
+import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
 
 const OUTLINE_SHEET_ID = "product-course-outline";
 
@@ -214,6 +215,7 @@ export function ProductModuleCourseLayout({
   const [notesPanelOpen, setNotesPanelOpen] = useState(false);
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
   const [outlineOpen, setOutlineOpen] = useState(false);
+  useBackCloses(outlineOpen, () => setOutlineOpen(false));
   const [videoError, setVideoError] = useState(false);
   const [shouldAutoplay, setShouldAutoplay] = useState(false);
   const iframeRef = useRef<HTMLIFrameElement>(null);
@@ -398,10 +400,15 @@ export function ProductModuleCourseLayout({
     setCurrentVideoIndex(index);
     setVideoError(false);
     setShouldAutoplay(true);
-    setOutlineOpen(false);
     const picked = processedVideos[index];
-    if (picked?.title) onActiveLessonChange?.(getVideoSlug(picked.title));
-  }, [processedVideos, onActiveLessonChange]);
+    if (picked?.title) {
+      const slug = getVideoSlug(picked.title);
+      // From the open sheet, let its Back entry pop first so the lesson URL still replaces in place.
+      if (outlineOpen) window.addEventListener("popstate", () => onActiveLessonChange?.(slug), { once: true });
+      else onActiveLessonChange?.(slug);
+    }
+    setOutlineOpen(false);
+  }, [processedVideos, onActiveLessonChange, outlineOpen]);
 
   /** "Mark complete (if needed) and jump to the next lesson" — shared by the
    *  Up next button AND the Shift+Enter keyboard shortcut. */
@@ -547,7 +554,7 @@ export function ProductModuleCourseLayout({
           <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">Next steps</p>
           {hasStudy && (
             <button
-              onClick={() => navigate(`/product/${originalSlug}/study`)}
+              onClick={() => leaveOverlay(navigate, `/product/${originalSlug}/study`)}
               className="flex w-full items-center gap-2.5 rounded-lg border px-3 py-2.5 text-left transition-colors hover:bg-muted/50"
             >
               <BookOpen className="h-4 w-4 text-muted-foreground shrink-0" />
@@ -559,7 +566,7 @@ export function ProductModuleCourseLayout({
           )}
           {hasExam && (
             <button
-              onClick={() => navigate(`/product/${originalSlug}/exam`)}
+              onClick={() => leaveOverlay(navigate, `/product/${originalSlug}/exam`)}
               className="flex w-full items-center gap-2.5 rounded-lg border px-3 py-2.5 text-left transition-colors hover:bg-muted/50"
             >
               <Brain className="h-4 w-4 text-muted-foreground shrink-0" />
