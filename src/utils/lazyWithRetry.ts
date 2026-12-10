@@ -36,6 +36,8 @@ export function lazyWithRetry<T extends ComponentType<any>>(
       // `recoverFromStaleChunk` (a `window.location.replace`) when the
       // chunk really is gone.
       try {
+        // Offline (a tab tapped in a lift): keep the skeleton up and load once the connection is back.
+        if (!navigator.onLine) await new Promise((resolve) => window.addEventListener("online", resolve, { once: true }));
         await new Promise((resolve) => setTimeout(resolve, 600));
         return await factory();
       } catch (retryError) {

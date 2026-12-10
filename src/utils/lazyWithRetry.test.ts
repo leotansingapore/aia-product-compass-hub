@@ -103,6 +103,35 @@ describe("lazyWithRetry recovery path", () => {
 
     expect(calls).toBe(2);
   });
+
+  it("offline, waits for the connection instead of reloading, then loads", async () => {
+    const onLine = vi.spyOn(navigator, "onLine", "get").mockReturnValue(false);
+    const { lazyWithRetry } = await import("./lazyWithRetry");
+    const Component = () => null;
+    let calls = 0;
+    const factory = () => {
+      calls += 1;
+      return calls === 1
+        ? Promise.reject(new TypeError("Failed to fetch dynamically imported module: /assets/x.js"))
+        : Promise.resolve({ default: Component });
+    };
+    const Lazy = lazyWithRetry(factory) as unknown as { _payload: unknown; _init: (p: unknown) => unknown };
+    let pending: Promise<unknown> | undefined;
+    try {
+      Lazy._init(Lazy._payload);
+    } catch (thenable) {
+      pending = thenable as Promise<unknown>;
+    }
+    await new Promise((r) => setTimeout(r, 900));
+    expect(calls).toBe(1); // still waiting, and no reload spent
+    expect(sessionStorage.getItem("stale-chunk-reload-attempts")).toBeNull();
+
+    onLine.mockReturnValue(true);
+    window.dispatchEvent(new Event("online"));
+    await pending;
+    expect(calls).toBe(2);
+    expect(Lazy._init(Lazy._payload)).toBe(Component);
+  });
 });
 
 /**

@@ -88,6 +88,9 @@ let reloadPending = false;
 /** `force` is for a reload the user asked for, which ignores the cap. */
 export function recoverFromStaleChunk(force = false): boolean {
   if (typeof window === "undefined") return false;
+  // Offline, a reload only swaps the app for the browser's offline page; lazyWithRetry loads the chunk once back online.
+  // shortcut: a connection that reports online but reaches nothing still reloads; probe the server first if that shows up.
+  if (!navigator.onLine && !force) return false;
   if (reloadPending) return true;
 
   const attempts = Number(sessionStorage.getItem(STALE_CHUNK_RELOAD_KEY) ?? "0");

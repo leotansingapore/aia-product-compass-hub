@@ -62,6 +62,14 @@ describe("stale chunk reload cap", () => {
     expect(m.recoverFromStaleChunk()).toBe(false);
     expect(m.recoverFromStaleChunk(true)).toBe(true); // the user's own Refresh still works
   });
+
+  it("offline, it does not reload into the browser's offline page and spends no attempt", async () => {
+    vi.spyOn(navigator, "onLine", "get").mockReturnValue(false);
+    const m = await boot("/learning-track");
+    expect(m.recoverFromStaleChunk()).toBe(false);
+    expect(sessionStorage.getItem(KEY)).toBeNull();
+    expect(m.recoverFromStaleChunk(true)).toBe(true); // the user's own Refresh still works
+  });
 });
 
 describe("blocked analytics chunk", () => {
