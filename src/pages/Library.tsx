@@ -129,10 +129,12 @@ function LibraryTabBar() {
               className={({ isActive }) =>
                 cn(
                   "inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap border-b-2 border-transparent px-3 py-2.5 text-sm font-medium transition-colors",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+                  // Inside the tab, or the strip's scroll box clips the focus ring (and the high-contrast outline) to one edge.
+                  "focus-visible:outline-none focus-visible:-outline-offset-2 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring",
                   isActive
                     ? "border-primary text-foreground"
-                    : "text-muted-foreground hover:text-foreground",
+                    : // High-contrast mode paints transparent borders, so closed tabs take the page color and only the open one keeps its line.
+                      "text-muted-foreground hover:text-foreground forced-colors:border-[Canvas]",
                 )
               }
             >

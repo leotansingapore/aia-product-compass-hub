@@ -65,7 +65,9 @@ const ALL_NAV_ITEMS: NavItem[] = [
 // At lg the full titles ran 156px past the row and hid Bookmarks behind a sideways scroll.
 const LINK_BASE =
   "shrink-0 inline-flex flex-col xl:flex-row items-center gap-0.5 xl:gap-1.5 px-1.5 xl:px-3 py-1 xl:py-1.5 rounded-lg text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground whitespace-nowrap";
-const LINK_ACTIVE = "bg-primary/10 text-primary font-semibold";
+// High-contrast mode drops the tint, so the open item fills with Highlight (no text backplate on its label), as the phone bar does.
+const LINK_ACTIVE =
+  "bg-primary/10 text-primary font-semibold forced-colors:bg-[Highlight] forced-colors:text-[HighlightText] [&_span]:forced-color-adjust-none";
 
 // Routes that should light up the "Sales Playbooks" TopNav entry. Mirrors
 // the matching logic in AppSidebar.tsx so the desktop top-nav stays in sync
