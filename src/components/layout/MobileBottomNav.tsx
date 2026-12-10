@@ -319,11 +319,14 @@ export function MobileBottomNav() {
   const slots = visiblePrimary.length + 1;
   const indicatorIndex = sheetOpen ? slots - 1 : activeIndex >= 0 ? activeIndex : moreActive ? slots - 1 : -1;
 
-  const tabClass = (active: boolean) =>
+  // lit: the lozenge sits under this tab (on More while the sheet is open, not on the page's own tab).
+  const tabClass = (active: boolean, lit: boolean) =>
     cn(
       "relative z-10 flex min-h-[48px] min-w-0 flex-1 flex-col items-center justify-center gap-1 rounded-[22px] px-1 transition-colors duration-200",
       "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
       active ? "text-primary" : "text-muted-foreground active:text-foreground",
+      // No text backplate on the lit label, or high-contrast mode paints a block over it.
+      lit && "forced-colors:text-[HighlightText] [&_span]:forced-color-adjust-none",
     );
 
   return (
@@ -347,7 +350,8 @@ export function MobileBottomNav() {
             // A new tab count changes the slot width, so start in place rather than slide across the bar.
             key={slots}
             aria-hidden
-            className="absolute inset-y-1.5 left-1.5 rounded-[22px] bg-primary/10 transition-[transform,opacity] duration-300 ease-out"
+            // High-contrast mode drops author backgrounds; a system-colour fill keeps it, and rings stay for focus.
+            className="absolute inset-y-1.5 left-1.5 rounded-[22px] bg-primary/10 transition-[transform,opacity] duration-300 ease-out forced-colors:bg-[Highlight]"
             style={{
               width: `calc((100% - 0.75rem) / ${slots})`,
               transform: `translateX(${Math.max(indicatorIndex, 0) * 100}%)`,
@@ -378,7 +382,7 @@ export function MobileBottomNav() {
                   if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "auto" : "smooth" });
                   else navigate(item.href, { replace: true });
                 }}
-                className={tabClass(isActive)}
+                className={tabClass(isActive, i === indicatorIndex)}
               >
                 <item.icon className="h-5 w-5" strokeWidth={isActive ? 2.25 : 1.75} aria-hidden />
                 <span className={cn("whitespace-nowrap text-[11px] leading-none", isActive ? "font-semibold" : "font-medium")}>{item.name}</span>
@@ -396,12 +400,12 @@ export function MobileBottomNav() {
             aria-haspopup="dialog"
             aria-expanded={sheetOpen}
             aria-current={inMore ? "page" : undefined}
-            className={tabClass(moreActive)}
+            className={tabClass(moreActive, indicatorIndex === slots - 1)}
           >
             <span className="relative">
               <Grid3X3 className="h-5 w-5" strokeWidth={moreActive ? 2.25 : 1.75} aria-hidden />
               {pending > 0 && (
-                <span aria-hidden className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-amber-700 ring-2 ring-background" />
+                <span aria-hidden className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-amber-700 ring-2 ring-background forced-colors:bg-[CanvasText]" />
               )}
             </span>
             <span className={cn("whitespace-nowrap text-[11px] leading-none", moreActive ? "font-semibold" : "font-medium")}>
