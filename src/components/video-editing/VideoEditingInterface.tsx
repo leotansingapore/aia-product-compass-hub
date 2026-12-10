@@ -346,7 +346,7 @@ export function VideoEditingInterface({
         />
         
         {(videoOrderChanges.hasPendingChanges || hasContentChanges) && (
-          <div className="fixed left-0 right-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 border-t bottom-[calc(var(--mobile-bottom-nav-height)+env(safe-area-inset-bottom))] md:bottom-0">
+          <div className="fixed left-0 right-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 border-t bottom-[calc(var(--mobile-bottom-nav-height)+env(safe-area-inset-bottom))] transition-transform duration-300 ease-out [html[data-nav-away]_&]:translate-y-[var(--mobile-bottom-nav-height)] md:bottom-0">
             <div className="max-w-[1600px] mx-auto px-6 py-4">
               <VideoEditingActions
                 saving={saving || videoOrderChanges.isSaving}
