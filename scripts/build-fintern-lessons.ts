@@ -49,7 +49,8 @@ export const READMES: Record<string, Record<string, string>> = ${block(readmes)}
 `;
 }
 
-if (import.meta.main) {
+// import.meta.main is Bun-only, so tsc needs the cast.
+if ((import.meta as ImportMeta & { main?: boolean }).main) {
   writeFileSync(OUT, buildLessons());
   console.log(`wrote ${OUT}`);
 }
