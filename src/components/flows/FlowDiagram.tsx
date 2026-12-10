@@ -197,6 +197,8 @@ export function FlowDiagram({ flow }: Props) {
       if (!root) return;
       const branchNodes = Array.from(root.querySelectorAll(".branchNode")) as HTMLElement[];
       branchNodes.forEach((node) => {
+        if (node.dataset.branchWired) return;
+        node.dataset.branchWired = "1";
         const flowchartId = node.id;
         const match = flow.branches.find((b) =>
           flowchartId.includes(b.id.replace(/[^a-zA-Z0-9_]/g, "_")),
@@ -220,8 +222,9 @@ export function FlowDiagram({ flow }: Props) {
       });
     };
     wire(containerRef.current);
+    // The full-screen copy only mounts once opened, so wire it then.
     wire(modalRef.current);
-  }, [svg, flow]);
+  }, [svg, flow, modalOpen]);
 
   if (!svg) {
     return (
