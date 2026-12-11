@@ -98,7 +98,7 @@ function GoalColumn({
       <div className="space-y-1">
         <Label className="text-xs font-medium">Life Cases (auto)</Label>
         <div className="flex h-9 items-center justify-center rounded-md border bg-muted text-sm font-bold">
-          {cases ?? "—"}
+          {cases ?? "–"}
         </div>
       </div>
       <div className="space-y-1">
