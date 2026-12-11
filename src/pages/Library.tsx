@@ -70,9 +70,11 @@ export default function Library() {
     return <Navigate to={firstTab.path} replace />;
   }
 
+  const openTab = LIBRARY_TABS.find((t) => location.pathname.startsWith(t.path));
+
   return (
     <PageLayout
-      title="Library | FINternship"
+      title={openTab ? `${openTab.label} | Library | FINternship` : "Library | FINternship"}
       description="Product categories, question banks, cheat sheets, and the sales playbooks hub, all in one place."
     >
       <BrandedPageHeader

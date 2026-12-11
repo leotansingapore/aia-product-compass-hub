@@ -8,7 +8,7 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { queryClient } from "@/lib/queryClient";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { FeatureTracking } from "@/hooks/useFeatureTracking";
-import { HelmetProvider } from "react-helmet-async";
+import { Helmet, HelmetProvider } from "react-helmet-async";
 import { SimplifiedAuthProvider } from "@/hooks/useSimplifiedAuth";
 import { ViewModeProvider, AdminViewSwitcher } from "@/components/admin/AdminViewSwitcher";
 import { AdminProvider } from "@/hooks/useAdmin";
@@ -150,6 +150,8 @@ function PostRnfLastView() {
 const App = () => (
   <QueryClientProvider client={queryClient}>
   <HelmetProvider>
+      {/* A page that sets no title falls back to this; without it the tab kept the previous page's title. */}
+      <Helmet defaultTitle="FINternship Learning Platform - Financial Advisory Training & Education" />
       <SimplifiedAuthProvider>
         <ViewModeProvider>
           <AdminProvider>

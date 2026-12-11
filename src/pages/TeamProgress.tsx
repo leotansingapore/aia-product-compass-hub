@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Link, useSearchParams } from "react-router-dom";
 import {
   Loader2,
@@ -329,6 +330,9 @@ export default function TeamProgress() {
 
   return (
     <div className="mx-auto max-w-6xl space-y-4 p-4 sm:p-6">
+      <Helmet>
+        <title>Team Progress | FINternship</title>
+      </Helmet>
       <div className="overflow-hidden rounded-xl border bg-gradient-to-br from-primary/5 via-background to-background p-5">
         <div className="flex items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/15 ring-1 ring-primary/20">

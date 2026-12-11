@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import {
   Crown,
   Medal,
@@ -563,6 +564,9 @@ export default function Leaderboard() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-5 p-4 sm:p-6">
+      <Helmet>
+        <title>Leaderboard | FINternship</title>
+      </Helmet>
       <div className="overflow-hidden rounded-xl border bg-gradient-to-br from-amber-50 via-background to-background p-5 dark:from-amber-950/20">
         <div className="flex flex-wrap items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-amber-500/15 ring-1 ring-amber-500/20">
