@@ -186,7 +186,7 @@ export default function WorksheetForm({
             return (
               <p
                 key={block.id}
-                className="rounded-lg border-l-4 border-primary/70 bg-primary/5 px-4 py-3 text-sm text-foreground/80"
+                className="rounded-lg bg-primary/5 px-4 py-3 text-sm text-foreground/80"
               >
                 {block.text}
               </p>

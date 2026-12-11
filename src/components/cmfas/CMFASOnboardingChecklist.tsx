@@ -212,7 +212,7 @@ Start with 20-30 questions in learning mode to get comfortable with the system.`
                       />
                       
                       {/* Expandable details section */}
-                      <div className="border-l-4 border-primary pl-6 bg-muted/30 p-4 rounded-lg">
+                      <div className="bg-muted/30 p-4 rounded-lg">
                         <EditableText
                           value={itemData.detailsTitle}
                           onSave={(value) => handleItemUpdate(item.id, 'detailsTitle', value)}

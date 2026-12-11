@@ -316,7 +316,7 @@ export const markdownComponents: Components = {
     const text = typeof children === 'string' ? children : (Array.isArray(children) ? children.join('') : '');
     if (!text.trim()) return null;
     return (
-      <blockquote className="border-l-4 border-primary/50 pl-4 py-2 my-3 italic bg-muted/30 rounded-r text-foreground">
+      <blockquote className="rounded-lg bg-muted/60 px-4 py-3 my-3 italic text-foreground">
         {children}
       </blockquote>
     );

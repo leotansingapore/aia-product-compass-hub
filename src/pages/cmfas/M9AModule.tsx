@@ -268,7 +268,7 @@ export default function M9AModule({ embedded = false }: { embedded?: boolean } =
                 </div>
                 <h2 className="text-2xl font-bold">For whom</h2>
               </div>
-              <div className="bg-muted/50 rounded-xl p-6 border-l-4 border-green-500">
+              <div className="bg-muted/50 rounded-xl p-6">
                 <p className="text-muted-foreground leading-relaxed">
                   The M9A is intended for new or existing representatives of financial advisers who need to comply with
                   the MAS requirement to possess the requisite knowledge to advise others and/or arrange

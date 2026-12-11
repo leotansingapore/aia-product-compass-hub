@@ -286,7 +286,7 @@ export default function M9Module({ embedded = false }: { embedded?: boolean } = 
                 </div>
                 <h2 className="text-2xl font-bold">For whom</h2>
               </div>
-              <div className="bg-muted/50 rounded-xl p-6 border-l-4 border-primary">
+              <div className="bg-muted/50 rounded-xl p-6">
                 <p className="text-muted-foreground leading-relaxed">
                   The M9 exam is intended for those who are looking to provide advice on and/or arrange life insurance
                   policies (whether or not including investment-linked policies). You are required to pass this module,

@@ -275,7 +275,7 @@ export default function First14DaysDay() {
             </h1>
 
             {day.frontmatter.big_idea && (
-              <blockquote className="border-l-4 border-primary/60 pl-4 py-1 italic text-sm text-muted-foreground leading-relaxed">
+              <blockquote className="rounded-lg bg-muted/60 px-4 py-3 italic text-sm text-muted-foreground leading-relaxed">
                 {day.frontmatter.big_idea}
               </blockquote>
             )}

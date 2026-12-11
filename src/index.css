@@ -577,7 +577,7 @@
 
   /* Blockquotes */
   .rich-content-editor .ProseMirror blockquote {
-    @apply border-l-4 border-primary/50 pl-4 py-2 my-3 italic bg-muted/30 rounded-r;
+    @apply rounded-lg bg-muted/60 px-4 py-3 my-3 italic;
   }
 
   /* Code */

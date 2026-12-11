@@ -616,7 +616,7 @@ Click "Complete Step" and start your first practice session!`
                         li: ({ children }) => <li className="flex items-start space-x-2 text-foreground"><span className="text-primary mt-1">•</span><span>{children}</span></li>,
                         strong: ({ children }) => <strong className="font-semibold text-primary">{children}</strong>,
                         em: ({ children }) => <em className="italic text-foreground">{children}</em>,
-                        blockquote: ({ children }) => <blockquote className="border-l-4 border-primary/30 pl-4 italic text-muted-foreground mb-4">{children}</blockquote>,
+                        blockquote: ({ children }) => <blockquote className="rounded-lg bg-muted/60 px-4 py-3 italic text-muted-foreground mb-4">{children}</blockquote>,
                         a: ({ children, href }) => <a href={href} className="text-blue-600 underline hover:text-blue-800" target="_blank" rel="noopener noreferrer">{children}</a>
                       }}
                     >
