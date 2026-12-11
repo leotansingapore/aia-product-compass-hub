@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
+import { Skeleton } from '@/components/ui/skeleton';
 import { PageLayout } from '@/components/layout/PageLayout';
 import { supabase } from '@/integrations/supabase/client';
 import { fetchAllRows } from '@/lib/fetchAllRows';
@@ -61,7 +62,7 @@ function useBankCounts() {
 export default function QuestionBanks() {
   const navigate = useNavigate();
   const { data: counts = {}, isLoading } = useBankCounts();
-  const { data: mastery = {} } = useStudyMasteryBySlug();
+  const { data: mastery = {}, isLoading: masteryLoading } = useStudyMasteryBySlug();
   const attempts = useBankAttempts();
   const reviewBank = useReviewBank();
 
@@ -82,7 +83,7 @@ export default function QuestionBanks() {
 
   const statCards = [
     { label: 'Products', value: PRODUCT_SLUGS.length, icon: LibraryIcon },
-    { label: 'Questions mastered', value: stats.masteredTotal, icon: Brain },
+    { label: 'Questions mastered', value: masteryLoading ? <Skeleton className="h-8 w-10" /> : stats.masteredTotal, icon: Brain },
     { label: 'Exam-ready', value: `${stats.examReady}/${PRODUCT_SLUGS.length}`, icon: GraduationCap },
     { label: 'Avg exam score', value: stats.avgExam === null ? 'None yet' : `${stats.avgExam}%`, icon: Trophy },
   ];
@@ -112,7 +113,7 @@ export default function QuestionBanks() {
                   <Icon className="h-4 w-4" />
                   <span className="text-xs">{label}</span>
                 </div>
-                <p className="text-2xl font-bold tabular-nums">{value}</p>
+                <div className="text-2xl font-bold tabular-nums">{value}</div>
               </CardContent>
             </Card>
           ))}

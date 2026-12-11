@@ -4336,7 +4336,7 @@ export default function ScriptsDatabase() {
                       <SelectValue placeholder="All categories" />
                     </SelectTrigger>
                     <SelectContent className="bg-popover z-50">
-                      <SelectItem value="all">All ({counts.all})</SelectItem>
+                      <SelectItem value="all">{loading ? "All" : `All (${counts.all})`}</SelectItem>
                       {allCategoriesWithData.map((key) => (
                         <div key={key} className="flex items-center">
                           <SelectItem value={key} className="flex-1">
@@ -4448,7 +4448,7 @@ export default function ScriptsDatabase() {
                     <SelectValue placeholder="All categories" />
                   </SelectTrigger>
                   <SelectContent className="bg-popover z-50">
-                    <SelectItem value="all">All ({counts.all})</SelectItem>
+                    <SelectItem value="all">{loading ? "All" : `All (${counts.all})`}</SelectItem>
                     {allCategoriesWithData.map((key) => (
                       <div key={key} className="flex items-center">
                         <SelectItem value={key} className="flex-1">
@@ -4591,7 +4591,7 @@ export default function ScriptsDatabase() {
             {/* aria-live: filtering happens away from the list for screen
                 reader users — announce what each change did to the results. */}
             <div className="text-xs text-muted-foreground" aria-live="polite" data-testid="scripts-result-count">
-              {filteredScripts.length === totalOnPageScripts
+              {loading ? null : filteredScripts.length === totalOnPageScripts
                 ? `${filteredScripts.length} script${filteredScripts.length !== 1 ? "s" : ""} found`
                 : `${filteredScripts.length} of ${totalOnPageScripts} scripts found`}
             </div>

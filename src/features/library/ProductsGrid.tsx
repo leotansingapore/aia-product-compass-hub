@@ -117,13 +117,15 @@ export function ProductsGrid() {
   return (
     <div className="animate-fade-in">
       <p className="text-sm text-muted-foreground mb-4 sm:mb-6 max-w-3xl">
-        <span className="font-medium text-foreground">
-          {topLevel.length} categor{topLevel.length !== 1 ? "ies" : "y"}
-        </span>
+        {!categoriesLoading && (
+          <span className="font-medium text-foreground">
+            {topLevel.length} categor{topLevel.length !== 1 ? "ies" : "y"}
+          </span>
+        )}
         {!loading && totalProducts > 0 ? (
           <> · {totalProducts} product{totalProducts !== 1 ? "s" : ""} in the catalog</>
         ) : loading ? (
-          <> · loading catalog…</>
+          <>{categoriesLoading ? "Loading catalog…" : " · loading catalog…"}</>
         ) : null}
       </p>
 

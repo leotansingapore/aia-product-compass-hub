@@ -938,7 +938,7 @@ export default function ServicingPage() {
                   <SelectValue placeholder="All categories" />
                 </SelectTrigger>
                 <SelectContent className="bg-popover z-50">
-                  <SelectItem value="all">All ({categoryCounts.all})</SelectItem>
+                  <SelectItem value="all">{loading ? "All" : `All (${categoryCounts.all})`}</SelectItem>
                   {activeCategoriesWithData.map(key => (
                     <SelectItem key={key} value={key}>
                       {slugToLabel(key)} ({categoryCounts[key] ?? 0})
@@ -1050,7 +1050,7 @@ export default function ServicingPage() {
         )}
 
         {/* Count */}
-        <p className="text-xs text-muted-foreground mb-3">{filteredScripts.length} template{filteredScripts.length !== 1 ? "s" : ""}</p>
+        {!loading && <p className="text-xs text-muted-foreground mb-3">{filteredScripts.length} template{filteredScripts.length !== 1 ? "s" : ""}</p>}
 
         {/* Scripts list */}
         {loading ? (
