@@ -31,7 +31,9 @@ function TextInput({
         <span className="pointer-events-none absolute left-2.5 text-xs text-muted-foreground">{prefix}</span>
       )}
       <Input
+        id={`pledge-${id}`}
         type="number"
+        inputMode="decimal"
         value={v}
         readOnly={readOnly}
         onChange={(e) => onChange?.(id, e.target.value)}
@@ -52,8 +54,9 @@ function Area({
 }: Props & { id: string; label: string; placeholder?: string }) {
   return (
     <div className="space-y-1">
-      <Label className="text-xs font-medium">{label}</Label>
+      <Label htmlFor={`pledge-${id}`} className="text-xs font-medium">{label}</Label>
       <Textarea
+        id={`pledge-${id}`}
         value={values[id] ?? ""}
         readOnly={readOnly}
         onChange={(e) => onChange?.(id, e.target.value)}
@@ -85,11 +88,11 @@ function GoalColumn({
         {variant === "stretch" ? "Stretched Goals" : "Minimum Goals"}
       </h4>
       <div className="space-y-1">
-        <Label className="text-xs font-medium">Life FYC</Label>
+        <Label htmlFor={`pledge-${p}_fyc`} className="text-xs font-medium">Life FYC</Label>
         <TextInput id={`${p}_fyc`} values={values} onChange={onChange} readOnly={readOnly} prefix="S$" placeholder={variant === "stretch" ? "e.g. 100000" : "e.g. 60000"} />
       </div>
       <div className="space-y-1">
-        <Label className="text-xs font-medium">Avg Case Size</Label>
+        <Label htmlFor={`pledge-${p}_case_size`} className="text-xs font-medium">Avg Case Size</Label>
         <TextInput id={`${p}_case_size`} values={values} onChange={onChange} readOnly={readOnly} prefix="S$" placeholder="e.g. 3000" />
       </div>
       <div className="space-y-1">
@@ -99,8 +102,9 @@ function GoalColumn({
         </div>
       </div>
       <div className="space-y-1">
-        <Label className="text-xs font-medium">Recognition Goals (Clubs / MDRT)</Label>
+        <Label htmlFor={`pledge-${p}_clubs`} className="text-xs font-medium">Recognition Goals (Clubs / MDRT)</Label>
         <Textarea
+          id={`pledge-${p}_clubs`}
           value={values[`${p}_clubs`] ?? ""}
           readOnly={readOnly}
           onChange={(e) => onChange?.(`${p}_clubs`, e.target.value)}
@@ -115,6 +119,7 @@ function GoalColumn({
 function FunnelRow({
   lead,
   rateId,
+  rateLabel,
   ratePlaceholder,
   hint,
   result,
@@ -126,6 +131,7 @@ function FunnelRow({
 }: Props & {
   lead: string;
   rateId?: string;
+  rateLabel?: string;
   ratePlaceholder?: string;
   hint?: string;
   result: number;
@@ -139,6 +145,8 @@ function FunnelRow({
         {rateId && (
           <Input
             type="number"
+            inputMode="decimal"
+            aria-label={rateLabel}
             value={values[rateId] ?? ""}
             readOnly={readOnly}
             onChange={(e) => onChange?.(rateId, e.target.value)}
@@ -234,6 +242,7 @@ export default function PledgeSheetCalculator({ values, onChange, readOnly = fal
                       value={values[`${kind}_goal_${i}`] ?? ""}
                       readOnly={readOnly}
                       onChange={(e) => onChange?.(`${kind}_goal_${i}`, e.target.value)}
+                      aria-label={`${kind === "business" ? "Business" : "Personal"} goal ${i}`}
                       placeholder={`${kind === "business" ? "Business" : "Personal"} goal ${i}`}
                       className={cn("h-9 text-sm", readOnly && "bg-muted/40")}
                     />
@@ -257,7 +266,7 @@ export default function PledgeSheetCalculator({ values, onChange, readOnly = fal
           <CardContent>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
               <div className="space-y-1">
-                <Label className="text-xs font-medium">FYC Goal</Label>
+                <Label htmlFor="pledge-fyc_goal" className="text-xs font-medium">FYC Goal</Label>
                 <TextInput id="fyc_goal" values={values} onChange={onChange} readOnly={readOnly} prefix="S$" placeholder="e.g. 60000" className="text-left" />
                 {(minFyc > 0 || stretchFyc > 0) && !readOnly && (
                   <div className="mt-1 flex gap-1">
@@ -275,12 +284,13 @@ export default function PledgeSheetCalculator({ values, onChange, readOnly = fal
                 )}
               </div>
               <div className="space-y-1">
-                <Label className="text-xs font-medium">Avg Case Size (FYC)</Label>
+                <Label htmlFor="pledge-avg_case_size" className="text-xs font-medium">Avg Case Size (FYC)</Label>
                 <TextInput id="avg_case_size" values={values} onChange={onChange} readOnly={readOnly} prefix="S$" placeholder="e.g. 3000" className="text-left" />
               </div>
               <div className="space-y-1">
-                <Label className="text-xs font-medium">Planning Period</Label>
+                <Label htmlFor="pledge-months" className="text-xs font-medium">Planning Period</Label>
                 <select
+                  id="pledge-months"
                   value={String(d.months)}
                   disabled={readOnly}
                   onChange={(e) => setMonths(e.target.value)}
@@ -306,9 +316,9 @@ export default function PledgeSheetCalculator({ values, onChange, readOnly = fal
           </CardHeader>
           <CardContent className="px-0 pb-0">
             <FunnelRow lead="Based on my Avg Case Size, I must close" result={d.annual.cases} resultLabel="Life Cases" hasGoal={d.hasGoal} values={values} onChange={onChange} readOnly={readOnly} />
-            <FunnelRow lead="Based on ONE Sale from" rateId="closing_rate" ratePlaceholder={String(PLEDGE_DEFAULTS.closing_rate)} hint="Closing Interviews (New FC: 3, Club FC: 2)" result={d.annual.closings} resultLabel="Closing Appts" hasGoal={d.hasGoal} values={values} onChange={onChange} readOnly={readOnly} />
-            <FunnelRow lead="Based on ONE Closing from" rateId="opening_to_closing_rate" ratePlaceholder={String(PLEDGE_DEFAULTS.opening_to_closing_rate)} hint="Opening Interviews (New FC: 2.5, Club FC: 2)" result={d.annual.openings} resultLabel="Opening Appts" hasGoal={d.hasGoal} values={values} onChange={onChange} readOnly={readOnly} />
-            <FunnelRow lead="Based on ONE Opening from" rateId="set_to_opening_rate" ratePlaceholder={String(PLEDGE_DEFAULTS.set_to_opening_rate)} hint="Set Appointments (Cold Leads: 5, New FC: 3, Club FC: 1.5)" result={d.annual.sets} resultLabel="Appt Sets" hasGoal={d.hasGoal} values={values} onChange={onChange} readOnly={readOnly} />
+            <FunnelRow lead="Based on ONE Sale from" rateId="closing_rate" rateLabel="Closing interviews per sale" ratePlaceholder={String(PLEDGE_DEFAULTS.closing_rate)} hint="Closing Interviews (New FC: 3, Club FC: 2)" result={d.annual.closings} resultLabel="Closing Appts" hasGoal={d.hasGoal} values={values} onChange={onChange} readOnly={readOnly} />
+            <FunnelRow lead="Based on ONE Closing from" rateId="opening_to_closing_rate" rateLabel="Opening interviews per closing" ratePlaceholder={String(PLEDGE_DEFAULTS.opening_to_closing_rate)} hint="Opening Interviews (New FC: 2.5, Club FC: 2)" result={d.annual.openings} resultLabel="Opening Appts" hasGoal={d.hasGoal} values={values} onChange={onChange} readOnly={readOnly} />
+            <FunnelRow lead="Based on ONE Opening from" rateId="set_to_opening_rate" rateLabel="Appointments set per opening" ratePlaceholder={String(PLEDGE_DEFAULTS.set_to_opening_rate)} hint="Set Appointments (Cold Leads: 5, New FC: 3, Club FC: 1.5)" result={d.annual.sets} resultLabel="Appt Sets" hasGoal={d.hasGoal} values={values} onChange={onChange} readOnly={readOnly} />
             <div className="px-4 py-3 sm:px-6">
               <p className="text-xs italic text-muted-foreground">Edit the numbers inline to match your own conversion rates.</p>
             </div>

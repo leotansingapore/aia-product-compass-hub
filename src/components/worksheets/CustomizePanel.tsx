@@ -42,8 +42,9 @@ export default function CustomizePanel({
       </div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div className="space-y-1.5">
-          <Label className="text-xs font-medium">Your name</Label>
+          <Label htmlFor="worksheet-name" className="text-xs font-medium">Your name</Label>
           <Input
+            id="worksheet-name"
             value={values[NAME_KEY] ?? ""}
             readOnly={readOnly}
             onChange={(e) => onChange?.(NAME_KEY, e.target.value)}
@@ -53,8 +54,9 @@ export default function CustomizePanel({
         </div>
         {showHeadline && (
           <div className="space-y-1.5">
-            <Label className="text-xs font-medium">Headline (optional)</Label>
+            <Label htmlFor="worksheet-headline" className="text-xs font-medium">Headline (optional)</Label>
             <Input
+              id="worksheet-headline"
               value={values[HEADLINE_KEY] ?? ""}
               readOnly={readOnly}
               onChange={(e) => onChange?.(HEADLINE_KEY, e.target.value)}
@@ -227,6 +229,7 @@ export default function CustomizePanel({
           </div>
           <div className="pt-1.5">
             <Input
+              aria-label="Contact line for the cover (optional)"
               value={values._contact ?? ""}
               readOnly={readOnly}
               onChange={(e) => onChange?.("_contact", e.target.value)}
