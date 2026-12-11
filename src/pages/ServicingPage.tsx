@@ -779,6 +779,7 @@ export default function ServicingPage() {
   }, [servicingBase, activeCategory, activeAudience, activeRole, activeTag, searchQuery]);
 
   const hasActiveFilters = activeCategory !== "all" || activeAudience !== "all" || activeRole !== "all" || activeTag !== "all" || !!searchQuery;
+  const clearAllFilters = () => { setActiveCategory("all"); setActiveAudience("all"); setActiveRole("all"); setActiveTag("all"); setSearchQuery(""); };
 
   const scriptsRef = useRef<ScriptEntry[]>([]);
   scriptsRef.current = dbScripts;
@@ -1041,7 +1042,7 @@ export default function ServicingPage() {
               </Badge>
             )}
             <button
-              onClick={() => { setActiveCategory("all"); setActiveAudience("all"); setActiveRole("all"); setActiveTag("all"); setSearchQuery(""); }}
+              onClick={clearAllFilters}
               className="text-[10px] text-muted-foreground hover:text-foreground underline ml-1"
             >
               Clear all
@@ -1063,8 +1064,15 @@ export default function ServicingPage() {
           </div>
         ) : filteredScripts.length === 0 ? (
           <div className="text-center py-12 text-muted-foreground">
-            <p className="text-sm">No servicing templates found.</p>
-            {isAdmin && <p className="text-xs mt-1">Click "Add Template" to create one.</p>}
+            <p className="text-sm">
+              {searchQuery.trim()
+                ? `No servicing templates match "${searchQuery.trim()}".`
+                : hasActiveFilters ? "No servicing templates match these filters." : "No servicing templates found."}
+            </p>
+            {searchQuery.trim() && <p className="text-xs mt-1">Check the spelling or try a shorter word.</p>}
+            {hasActiveFilters ? (
+              <Button variant="outline" size="sm" className="mt-3" onClick={clearAllFilters}>Show all templates</Button>
+            ) : isAdmin && <p className="text-xs mt-1">Click "Add Template" to create one.</p>}
           </div>
         ) : (
           <div className="space-y-3">
