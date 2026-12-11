@@ -286,8 +286,22 @@ export default function CaseVaultPage() {
         {filtered.length === 0 ? (
           <div className="rounded-2xl border border-dashed border-border/60 bg-muted/20 p-10 text-center">
             <p className="text-sm text-muted-foreground">
-              No cases match the current filters.
+              {search.trim() ? `No cases match "${search.trim()}".` : "No cases match the current filters."}
             </p>
+            {(search || filterProduct !== "All" || filterPlay !== "All") && (
+              <Button
+                variant="outline"
+                size="sm"
+                className="mt-3"
+                onClick={() => {
+                  if (search) return setSearch("");
+                  setFilterProduct("All");
+                  setFilterPlay("All");
+                }}
+              >
+                {search ? "Clear search" : "Clear filters"}
+              </Button>
+            )}
           </div>
         ) : (
           <div

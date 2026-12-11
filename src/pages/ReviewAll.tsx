@@ -221,7 +221,16 @@ export default function ReviewAll() {
               </section>
             ))}
             {filtered.length === 0 && (
-              <p className="text-sm text-muted-foreground text-center py-12">No questions match your filters.</p>
+              <div className="text-center py-12 space-y-3">
+                <p className="text-sm text-muted-foreground">
+                  {search.trim() ? `No questions match "${search.trim()}".` : 'No questions match your filters.'}
+                </p>
+                {search && (
+                  <Button variant="outline" size="sm" onClick={() => setSearch('')}>
+                    Clear search
+                  </Button>
+                )}
+              </div>
             )}
           </div>
         )}

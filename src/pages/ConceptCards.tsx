@@ -676,8 +676,15 @@ export default function ConceptCardsPage() {
                 ? 'No concept cards yet'
                 : showReviewOnly
                   ? 'No cards marked for review'
-                  : 'No cards match your filters'}
+                  : search.trim()
+                    ? `No cards match "${search.trim()}".`
+                    : 'No cards match your filters'}
             </p>
+            {search && cards.length > 0 && !showReviewOnly && (
+              <Button variant="outline" size="sm" onClick={() => setSearch('')}>
+                Clear search
+              </Button>
+            )}
             {isAdmin && cards.length === 0 && (
               <Button onClick={() => setUploadOpen(true)} variant="outline">
                 <Plus className="h-4 w-4 mr-1.5" /> Add the first card

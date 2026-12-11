@@ -112,7 +112,9 @@ export default function Resources() {
       {filtered.length === 0 ? (
         <div className="rounded-lg border border-dashed p-8 text-center">
           <Search className="h-8 w-8 mx-auto text-muted-foreground/40 mb-2" />
-          <p className="text-sm text-muted-foreground">No resources match your search.</p>
+          <p className="text-sm text-muted-foreground">
+            {search.trim() ? `No resources match "${search.trim()}".` : "No resources of this type yet."}
+          </p>
           {search && (
             <button onClick={() => setSearch("")} className="mt-2 text-xs text-primary hover:underline">
               Clear search
