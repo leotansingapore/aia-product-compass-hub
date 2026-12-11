@@ -160,7 +160,7 @@ export default function First60Days() {
                 </div>
               </CardHeader>
               <CardContent className="p-4 pt-3 sm:p-5 sm:pt-4 flex flex-col gap-3">
-                <ul className="space-y-1.5">
+                <ul className="sm:space-y-1.5">
                   {week.days.map((d) => {
                     const done = isDayComplete(d.dayNumber);
                     const unlocked = isUnlocked(d.dayNumber);
@@ -200,7 +200,7 @@ export default function First60Days() {
                           onMouseEnter={() => warmDay(d.dayNumber)}
                           onFocus={() => warmDay(d.dayNumber)}
                           onTouchStart={() => warmDay(d.dayNumber)}
-                          className={cn("hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
+                          className={cn("flex-1 py-3 sm:py-0 hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
                         >
                           <span className="text-muted-foreground tabular-nums mr-2">
                             Day {d.dayNumber}
@@ -218,7 +218,7 @@ export default function First60Days() {
                       {anyUnlocked ? (
                         <Link
                           to={`/learning-track/first-60-days/recap/${week.weekNumber}`}
-                          className="hover:text-primary transition-colors line-clamp-1"
+                          className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
                         >
                           <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
                             Recap
@@ -226,7 +226,7 @@ export default function First60Days() {
                           <span className="font-medium">Week {week.weekNumber} Recap</span>
                         </Link>
                       ) : (
-                        <span className="line-clamp-1 text-muted-foreground/60">
+                        <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground/60">
                           <span className="tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
                             Recap
                           </span>
@@ -242,7 +242,7 @@ export default function First60Days() {
                       href={`/first-60-days/weeks/week-${String(week.weekNumber).padStart(2, "0")}.webp`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:text-primary transition-colors line-clamp-1"
+                      className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
                     >
                       <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
                         Overview

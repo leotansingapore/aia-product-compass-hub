@@ -73,7 +73,7 @@ export default function Next60Days() {
                 </div>
               </CardHeader>
               <CardContent className="p-4 pt-3 sm:p-5 sm:pt-4 flex flex-col gap-3">
-                <ul className="space-y-1.5">
+                <ul className="sm:space-y-1.5">
                   {week.days.map((d) => {
                     const done = isDayComplete(d.dayNumber);
                     const unlocked = isUnlocked(d.dayNumber);
@@ -90,7 +90,7 @@ export default function Next60Days() {
                         <Link
                           to={`/learning-track/next-60-days/day/${d.dayNumber}`}
                           {...prefetchHandlers(`/learning-track/next-60-days/day/${d.dayNumber}`)}
-                          className={cn("hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
+                          className={cn("flex-1 py-3 sm:py-0 hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
                         >
                           <span className="text-muted-foreground tabular-nums mr-2">
                             Day {d.dayNumber}

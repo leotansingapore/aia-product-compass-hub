@@ -224,7 +224,7 @@ export default function ProductMasteryHub() {
                   </div>
                 )}
 
-                <ul className="space-y-1.5">
+                <ul className="sm:space-y-1.5">
                   {week.days.map((d) => {
                     const done = isDayComplete(d.dayNumber);
                     const dayUnlocked = isUnlocked(d.dayNumber);
@@ -245,7 +245,7 @@ export default function ProductMasteryHub() {
                             onMouseEnter={() => warmDay(d.dayNumber)}
                             onFocus={() => warmDay(d.dayNumber)}
                             onTouchStart={() => warmDay(d.dayNumber)}
-                            className="hover:text-primary transition-colors line-clamp-1"
+                            className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
                           >
                             <span className="text-muted-foreground tabular-nums mr-2">
                               Day {d.dayInWeek}
@@ -255,7 +255,7 @@ export default function ProductMasteryHub() {
                             </span>
                           </Link>
                         ) : (
-                          <span className="line-clamp-1 text-muted-foreground/60">
+                          <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground/60">
                             <span className="tabular-nums mr-2">Day {d.dayInWeek}</span>
                             <span>{dayTitle}</span>
                           </span>
