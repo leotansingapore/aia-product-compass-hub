@@ -146,7 +146,7 @@ const OnboardingModule = () => {
                     ].map((resource, index) => (
                       <div
                         key={index}
-                        className="p-4 bg-gradient-to-r from-muted/80 to-muted/40 rounded-xl border hover:shadow-md transition-all duration-200"
+                        className="p-4 bg-gradient-to-r from-muted/80 to-muted/40 rounded-xl border"
                       >
                         <div className="flex items-center gap-3">
                           <div className="text-2xl">{resource.icon}</div>
@@ -193,7 +193,7 @@ const OnboardingModule = () => {
                 ].map((step, index) => (
                   <div
                     key={index}
-                    className="p-4 bg-gradient-to-r from-muted/80 to-muted/40 rounded-xl border hover:shadow-md transition-all duration-200"
+                    className="p-4 bg-gradient-to-r from-muted/80 to-muted/40 rounded-xl border"
                   >
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 bg-cyan-500 rounded-lg flex items-center justify-center text-xl">
