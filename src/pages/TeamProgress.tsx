@@ -338,14 +338,15 @@ export default function TeamProgress() {
             <h1 className="font-serif text-2xl font-bold tracking-tight">Team Progress</h1>
           </div>
         </div>
-        <div className="mt-3 flex flex-wrap gap-1.5">
+        {/* Phones: one scrolling row of 44px chips; nine wrapped chips pushed the roster five rows down. */}
+        <div className="mt-3 flex gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap">
           {QUICK_LINKS.map(({ label, to, icon: Icon }) => (
             <Button
               key={to}
               asChild
               variant="outline"
               size="sm"
-              className="h-7 gap-1.5 px-2.5 text-xs"
+              className="h-11 shrink-0 gap-1.5 px-2.5 text-xs sm:h-7"
             >
               <Link to={to}>
                 <Icon className="h-3.5 w-3.5" />
