@@ -34,7 +34,8 @@ import {
   MessageSquarePlus,
 } from "lucide-react";
 import { feedbackIsNew } from "@/components/feedback/config";
-import { NavLink, useLocation, useNavigate } from "react-router-dom";
+import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
+import { SALES_PLAYBOOK_ROUTES, inSection } from "./navRoutes";
 import { prefetchHandlers } from "@/utils/routePrefetch";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import {
@@ -197,15 +198,16 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
   const isCollapsed = state === "collapsed";
   const currentPath = location.pathname;
 
-  const salesPlaybookRoutes = ['/library/playbooks', '/sales-playbooks', '/scripts', '/servicing', '/objections', '/playbooks', '/flows', '/concept-cards', '/case-vault', '/drawings-playbook'];
   const isActive = useMemo(() => (path: string) => {
     if (path === "/") return currentPath === "/";
     // "Sales Playbooks" lights up on the hub or any of its sub-routes.
-    if (path === "/library/playbooks") return salesPlaybookRoutes.some(r => currentPath.startsWith(r));
+    if (path === "/library/playbooks") return SALES_PLAYBOOK_ROUTES.some(r => currentPath.startsWith(r));
     // Keep "Library" from also highlighting on the Sales Playbooks sub-route.
-    if (path === "/library") return currentPath.startsWith("/library") && !currentPath.startsWith("/library/playbooks");
+    if (path === "/library") return inSection("/library", currentPath) && !currentPath.startsWith("/library/playbooks");
     // Match on the path alone, so an entry that opens a tab (?tab=) still lights up.
-    return currentPath.startsWith(path.split("?")[0]);
+    // Team Progress has its own entry here, so it does not also light Admin Dashboard.
+    if (path === "/admin") return currentPath.startsWith("/admin");
+    return inSection(path.split("?")[0], currentPath);
   }, [currentPath]);
 
   const getNavClassName = useMemo(() => (path: string) => {
@@ -369,16 +371,18 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
               <SidebarMenu>
                 {mainNavItems.map((item) => {
                   const navLink = (
-                    <NavLink
+                    <Link
                       to={item.url}
                       {...prefetchHandlers(item.url)}
+                      // Own match, not NavLink's: its prefix match missed pages like /question-banks and doubled up on /library/playbooks.
+                      aria-current={isActive(item.url) ? "page" : undefined}
                       className={getNavClassName(item.url)}
                       {...(item.dataAttr && { 'data-onboarding': item.dataAttr })}
                     >
                       <item.icon className="h-4 w-4" />
                       {!isCollapsed && <span>{item.title}</span>}
                       {!isCollapsed && item.sectionId === "learning-track" && <LtBadge />}
-                    </NavLink>
+                    </Link>
                   );
 
                   // Library nav shows a tab-preview from two triggers:
@@ -447,13 +451,13 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
                 {resourceItems.map((item) => (
                   <SidebarMenuItem key={item.title}>
                     <SidebarMenuButton asChild tooltip={isCollapsed ? item.title : undefined}>
-                      <NavLink to={item.url} {...prefetchHandlers(item.url)} className={getNavClassName(item.url)}>
+                      <Link to={item.url} {...prefetchHandlers(item.url)} aria-current={isActive(item.url) ? "page" : undefined} className={getNavClassName(item.url)}>
                         <item.icon className="h-4 w-4" />
                         {!isCollapsed && <span>{item.title}</span>}
                         {!isCollapsed && item.url === "/feedback" && feedbackIsNew() && (
                           <span className="ml-auto rounded-full bg-primary/15 px-1.5 py-0.5 text-[10px] font-semibold text-primary">New</span>
                         )}
-                      </NavLink>
+                      </Link>
                     </SidebarMenuButton>
                   </SidebarMenuItem>
                 ))}

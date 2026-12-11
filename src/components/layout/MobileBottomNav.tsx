@@ -1,5 +1,6 @@
 import { useState, useMemo, useEffect, useLayoutEffect, useRef } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { SALES_PLAYBOOK_ROUTES, inSection } from "./navRoutes";
 import {
   Home,
   GraduationCap,
@@ -157,19 +158,7 @@ interface MobileNavItem {
 
 // Sales Playbooks lands on the hub at /library/playbooks. The hub shows all
 // seven section cards (scripts / servicing / objections / playbooks / flows /
-// concept-cards / case-vault); the FC picks which one to open.
-const SALES_PLAYBOOK_ROUTES = [
-  "/library/playbooks",
-  "/sales-playbooks",
-  "/scripts",
-  "/servicing",
-  "/objections",
-  "/playbooks",
-  "/flows",
-  "/concept-cards",
-  "/case-vault",
-  "/drawings-playbook",
-];
+// concept-cards / case-vault); the FC picks which one to open. Its routes: navRoutes.ts.
 
 // Four tabs plus More keeps the bar at five slots. Exams lives in More: papers-takers
 // also reach it from "Your exams" on the Learning page, and post-RNF consultants are past it.
@@ -310,7 +299,7 @@ export function MobileBottomNav() {
   const isTabActive = (item: MobileNavItem) => {
     if (item.name === "Sales") return inSales;
     if (inSales && hasSales) return false;
-    return location.pathname.startsWith(item.href);
+    return inSection(item.href, location.pathname);
   };
   const activeIndex = visiblePrimary.findIndex(isTabActive);
   const tabMemory = useTabMemory(activeIndex >= 0 ? visiblePrimary[activeIndex].name : null, location.pathname + location.search + location.hash);
@@ -318,7 +307,7 @@ export function MobileBottomNav() {
   // More lights up while its sheet is open, or on a page that only More links to ("/" would match every path).
   const inMore =
     activeIndex < 0 &&
-    visibleQuickLinks.some((l) => l.href !== FEEDBACK_HREF && (l.href === "/" ? location.pathname === "/" : location.pathname.startsWith(l.href)));
+    visibleQuickLinks.some((l) => l.href !== FEEDBACK_HREF && (l.href === "/" ? location.pathname === "/" : inSection(l.href, location.pathname)));
   const moreActive = sheetOpen || inMore;
   const slots = visiblePrimary.length + 1;
   const indicatorIndex = sheetOpen ? slots - 1 : activeIndex >= 0 ? activeIndex : moreActive ? slots - 1 : -1;

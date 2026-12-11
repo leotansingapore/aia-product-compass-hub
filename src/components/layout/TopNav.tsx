@@ -1,5 +1,6 @@
 import { memo, useMemo } from "react";
 import { Link, NavLink, matchPath, useLocation } from "react-router-dom";
+import { SALES_PLAYBOOK_ROUTES, inSection } from "./navRoutes";
 import {
   BookOpen,
   GraduationCap,
@@ -69,23 +70,6 @@ const LINK_BASE =
 const LINK_ACTIVE =
   "bg-primary/10 text-primary font-semibold forced-colors:bg-[Highlight] forced-colors:text-[HighlightText] [&_span]:forced-color-adjust-none";
 
-// Routes that should light up the "Sales Playbooks" TopNav entry. Mirrors
-// the matching logic in AppSidebar.tsx so the desktop top-nav stays in sync
-// with the sidebar — opening /scripts or /case-vault from anywhere highlights
-// the Sales Playbooks parent entry instead of showing no active item.
-const SALES_PLAYBOOK_ROUTES = [
-  "/library/playbooks",
-  "/sales-playbooks",
-  "/scripts",
-  "/servicing",
-  "/objections",
-  "/playbooks",
-  "/flows",
-  "/concept-cards",
-  "/case-vault",
-  "/drawings-playbook",
-];
-
 export const TopNav = memo(function TopNav({
   onProfileClick,
 }: {
@@ -113,7 +97,7 @@ export const TopNav = memo(function TopNav({
     if (item.url === "/library/playbooks") return inSales;
     // /library/playbooks belongs to Sales Playbooks; Library lights up there only when that entry is hidden.
     if (item.url === "/library" && inSales && visibleItems.some((i) => i.url === "/library/playbooks")) return false;
-    return defaultActive;
+    return defaultActive || inSection(item.url, location.pathname);
   };
 
   return (
