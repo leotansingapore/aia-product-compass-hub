@@ -600,9 +600,22 @@ export default function OutreachBuilder() {
     );
   };
 
+  // Deletes act at once and Undo puts the prospect back, once, where it was.
   const deleteProspect = (id: string) => {
+    const index = prospects.findIndex((p) => p.id === id);
+    if (index < 0) return;
+    const removed = prospects[index];
     setProspects((prev) => prev.filter((p) => p.id !== id));
     if (editing?.id === id) setEditing(null);
+    toast.success(`Deleted ${removed.name || "prospect"}`, {
+      action: {
+        label: "Undo",
+        onClick: () =>
+          setProspects((prev) =>
+            prev.some((p) => p.id === id) ? prev : [...prev.slice(0, index), removed, ...prev.slice(index)],
+          ),
+      },
+    });
   };
 
   const copyMessage = async (p: Prospect) => {
@@ -655,9 +668,16 @@ export default function OutreachBuilder() {
   };
 
   const clearAll = () => {
-    if (!confirm("Delete every prospect from your account? Your Project 1000 sheet is unaffected.")) return;
+    const before = prospects;
     setProspects([]);
-    toast.success("Cleared.");
+    setEditing(null);
+    toast.success(`Cleared ${before.length} prospect${before.length === 1 ? "" : "s"}. Your Project 1000 sheet is unaffected.`, {
+      action: {
+        label: "Undo",
+        // Keeps anything added since; restores each cleared prospect once.
+        onClick: () => setProspects((prev) => [...before.filter((b) => !prev.some((p) => p.id === b.id)), ...prev]),
+      },
+    });
   };
 
   return (

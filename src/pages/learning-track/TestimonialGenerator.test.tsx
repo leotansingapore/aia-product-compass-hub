@@ -1,6 +1,8 @@
 import { describe, it, expect, beforeEach, vi } from "vitest";
 import { render, screen, fireEvent, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
+import { act } from "react";
+import { toast } from "sonner";
 import TestimonialGenerator from "./TestimonialGenerator";
 
 vi.mock("@/hooks/useSimplifiedAuth", () => ({
@@ -21,6 +23,39 @@ function renderTool() {
 describe("TestimonialGenerator", () => {
   beforeEach(() => {
     localStorage.clear();
+    vi.mocked(toast.success).mockClear();
+  });
+
+  const lastUndo = () => {
+    const opts = vi.mocked(toast.success).mock.calls.at(-1)?.[1] as { action?: { label: string; onClick: () => void } };
+    expect(opts?.action?.label).toBe("Undo");
+    return opts.action!.onClick;
+  };
+  const values = () =>
+    screen.getAllByLabelText("Include this statement").map((box) => (box.nextElementSibling as HTMLInputElement).value);
+
+  it("removes a statement at once and Undo puts it back once, in its place", () => {
+    renderTool();
+    const before = values();
+    fireEvent.click(screen.getAllByRole("button", { name: "Remove statement" })[1]);
+    expect(values()).toHaveLength(before.length - 1);
+    const undo = lastUndo();
+    act(() => { undo(); undo(); });
+    expect(values()).toEqual(before);
+  });
+
+  it("resets to starters without a blocking confirm and Undo brings the custom bank back", () => {
+    const confirmSpy = vi.spyOn(window, "confirm");
+    renderTool();
+    const input = screen.getByPlaceholderText(/Add your own statement/i);
+    fireEvent.change(input, { target: { value: "Custom line." } });
+    fireEvent.click(screen.getByRole("button", { name: /^Add$/i }));
+    fireEvent.click(screen.getByRole("button", { name: /Reset to starters/i }));
+    expect(confirmSpy).not.toHaveBeenCalled();
+    expect(screen.queryByDisplayValue("Custom line.")).not.toBeInTheDocument();
+    act(() => lastUndo()());
+    expect(screen.getByDisplayValue("Custom line.")).toBeInTheDocument();
+    confirmSpy.mockRestore();
   });
 
   it("seeds the starter statement bank on first load", () => {

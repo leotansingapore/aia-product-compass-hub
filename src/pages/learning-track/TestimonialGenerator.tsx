@@ -125,12 +125,28 @@ export default function TestimonialGenerator() {
   const toggleIncluded = (id: string) =>
     setStatements((prev) => prev.map((s) => (s.id === id ? { ...s, included: !s.included } : s)));
 
+  // Deletes act at once and Undo puts the statement back, once, where it was.
   const remove = (id: string) => {
+    const index = statements.findIndex((s) => s.id === id);
+    if (index < 0) return;
+    const removed = statements[index];
+    const wasPicked = previewChecked.has(id);
     setStatements((prev) => prev.filter((s) => s.id !== id));
     setPreviewChecked((prev) => {
       const next = new Set(prev);
       next.delete(id);
       return next;
+    });
+    toast.success("Statement removed", {
+      action: {
+        label: "Undo",
+        onClick: () => {
+          setStatements((prev) =>
+            prev.some((s) => s.id === id) ? prev : [...prev.slice(0, index), removed, ...prev.slice(index)],
+          );
+          if (wasPicked) setPreviewChecked((prev) => new Set(prev).add(id));
+        },
+      },
     });
   };
 
@@ -156,9 +172,21 @@ export default function TestimonialGenerator() {
   };
 
   const resetStarters = () => {
-    if (!confirm("Reset to the starter statements? Your custom edits will be replaced.")) return;
+    const before = { statements, picked: previewChecked };
+    let undone = false;
     setStatements(seed());
     setPreviewChecked(new Set());
+    toast.success("Back to the starter statements", {
+      action: {
+        label: "Undo",
+        onClick: () => {
+          if (undone) return;
+          undone = true;
+          setStatements(before.statements);
+          setPreviewChecked(before.picked);
+        },
+      },
+    });
   };
 
   return (
