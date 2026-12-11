@@ -17,7 +17,7 @@ export const SALES_PLAYBOOK_ROUTES = [
 
 /** Pages with no nav entry of their own light the entry they are opened from. */
 const SECTION_PAGES: Record<string, string[]> = {
-  "/library": ["/question-banks", "/review-bank", "/review-all"],
+  "/library": ["/question-banks", "/review-bank", "/review-all", "/category/", "/product/", "/cheat-sheets/"],
   "/cmfas-exams": ["/cmfas/"],
   "/admin": ["/team-progress"],
 };
