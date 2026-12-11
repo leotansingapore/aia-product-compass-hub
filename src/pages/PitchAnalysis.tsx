@@ -526,6 +526,7 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                     <Button
                       onClick={() => handleSubmit()}
                       disabled={submitting || (!videoUrl.trim() && manualTranscript.trim().split(/\s+/).filter(Boolean).length < 20)}
+                      aria-describedby={!submitting && !videoUrl.trim() && manualTranscript.trim().split(/\s+/).filter(Boolean).length < 20 ? "analyse-reason" : undefined}
                       className="w-full sm:w-auto"
                     >
                       {submitting ? (
@@ -534,6 +535,9 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                         <><Sparkles className="h-4 w-4 mr-2" /> Analyse Pitch <ArrowRight className="h-4 w-4 ml-1" /></>
                       )}
                     </Button>
+                    {!submitting && !videoUrl.trim() && manualTranscript.trim().split(/\s+/).filter(Boolean).length < 20 && (
+                      <p id="analyse-reason" className="text-xs text-muted-foreground">Add a video URL or paste at least 20 words of transcript to analyse.</p>
+                    )}
                   </CardContent>
                 </Card>
               </div>
