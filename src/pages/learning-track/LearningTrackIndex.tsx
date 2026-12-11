@@ -1,6 +1,7 @@
 import { Navigate } from "react-router-dom";
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { FEATURES } from "@/lib/tiers";
+import { SkeletonLoader } from "@/components/SkeletonLoader";
 
 /**
  * Default landing for `/learning-track`. Picks the first track the current
@@ -14,7 +15,7 @@ export default function LearningTrackIndex() {
 
   // Until the tier loads, `can()` answers for Explorer, which would send a
   // Papers-taker to the Explorer track.
-  if (permissionsLoading) return null;
+  if (permissionsLoading) return <SkeletonLoader type="page" />;
 
   if (isAdminBypass || can(FEATURES.PRE_RNF_TRACK)) {
     return <Navigate to="/learning-track/pre-rnf" replace />;
