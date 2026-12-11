@@ -202,7 +202,10 @@ export default function CaseVaultPage() {
           <div className="relative min-w-0">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
             <Input
+              type="search"
+              enterKeyHint="search"
               placeholder="Search by prospect, product, headline, drawing used..."
+              aria-label="Search cases"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               className="pl-9"

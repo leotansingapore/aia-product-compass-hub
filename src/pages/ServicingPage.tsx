@@ -906,14 +906,16 @@ export default function ServicingPage() {
           <div className="flex-1 relative">
             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
             <Input
-              type="text"
+              type="search"
+              enterKeyHint="search"
               placeholder="Search servicing templates..."
+              aria-label="Search servicing templates"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="pl-10 pr-10 h-10 text-sm border-2 focus:border-primary transition-colors"
+              className="pl-10 pr-10 h-10 text-sm border-2 focus:border-primary transition-colors [&::-webkit-search-cancel-button]:hidden"
             />
             {searchQuery && (
-              <button onClick={() => setSearchQuery("")} className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground">
+              <button onClick={() => setSearchQuery("")} aria-label="Clear search" className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground">
                 <X className="h-4 w-4" />
               </button>
             )}

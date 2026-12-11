@@ -252,6 +252,9 @@ export function UserManagementSection() {
             <div className="relative flex-1 min-w-[150px] sm:min-w-[200px]">
               <Search className="absolute left-2 sm:left-3 top-2.5 sm:top-3 h-3 w-3 sm:h-4 sm:w-4 text-muted-foreground" />
               <Input
+                type="search"
+                enterKeyHint="search"
+                aria-label="Search users"
                 placeholder="Search users..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}

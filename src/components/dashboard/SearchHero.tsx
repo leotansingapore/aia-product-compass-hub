@@ -78,6 +78,8 @@ export function SearchHero({ onSearch, variant = "default" }: SearchHeroProps) {
         }
         break;
       case 'Escape':
+        // type=search clears on Escape; the first press only closes the list.
+        e.preventDefault();
         setShowSuggestions(false);
         setSelectedIndex(-1);
         break;
@@ -105,7 +107,10 @@ export function SearchHero({ onSearch, variant = "default" }: SearchHeroProps) {
             onChange={(e) => handleInputChange(e.target.value)}
             onKeyDown={handleKeyDown}
             onFocus={() => setShowSuggestions(query.length >= 2)}
+            type="search"
+            enterKeyHint="search"
             placeholder="Search products and scripts"
+            aria-label="Search products and scripts"
             className={variant === "compact" ? "pl-10 h-10 text-base bg-card text-foreground" : "pl-10 h-12 text-base bg-card text-foreground"}
             autoComplete="off"
           />

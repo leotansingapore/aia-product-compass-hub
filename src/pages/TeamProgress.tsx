@@ -398,6 +398,9 @@ export default function TeamProgress() {
 
           <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
             <Input
+              type="search"
+              enterKeyHint="search"
+              aria-label="Search learners by name or email"
               placeholder="Search by name or email…"
               value={search}
               onChange={(e) => setSearch(e.target.value)}

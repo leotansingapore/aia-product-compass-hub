@@ -894,7 +894,7 @@ export default function PlaybookDetail() {
                     </div>
                     <div className="relative mb-2">
                       <Search className="absolute left-2.5 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-muted-foreground" />
-                      <Input placeholder="Search by name or email…" value={collaboratorSearch} onChange={e => handleUserSearch(e.target.value)} className="h-8 pl-8 text-xs" />
+                      <Input type="search" enterKeyHint="search" aria-label="Search people to add" placeholder="Search by name or email…" value={collaboratorSearch} onChange={e => handleUserSearch(e.target.value)} className="h-8 pl-8 text-xs" />
                     </div>
                     {searchResults.length > 0 && (
                       <div className="border rounded-md overflow-hidden mb-2">

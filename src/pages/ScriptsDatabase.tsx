@@ -3987,9 +3987,11 @@ export default function ScriptsDatabase() {
         setShowSuggestions(false);
       }
     } else if (e.key === "Escape") {
+      // type=search clears on Escape; while the list is open the first press only closes it.
+      if (showSuggestions && suggestions.length > 0) e.preventDefault();
       setShowSuggestions(false);
     }
-  }, [suggestions, selectedSuggestion, searchInput, handleSearchSelect]);
+  }, [suggestions, selectedSuggestion, searchInput, handleSearchSelect, showSuggestions]);
 
   // Helper: apply all filters EXCEPT a given dimension. Delegates to the
   // shared pipeline so its search predicate can never drift from the list's —
@@ -4188,7 +4190,8 @@ export default function ScriptsDatabase() {
               <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
               <Input
                 ref={searchInputRef}
-                type="text"
+                type="search"
+                enterKeyHint="search"
                 placeholder="Search scripts..."
                 value={searchInput}
                 // Screen readers had no way to know a suggestion list appeared
@@ -4212,7 +4215,7 @@ export default function ScriptsDatabase() {
                 onFocus={() => setShowSuggestions(searchInput.length >= 2)}
                 onBlur={() => setTimeout(() => setShowSuggestions(false), 200)}
                 onKeyDown={handleSearchKeyDown}
-                className="pl-10 pr-10 h-10 text-sm border-2 focus:border-primary transition-colors"
+                className="pl-10 pr-10 h-10 text-sm border-2 focus:border-primary transition-colors [&::-webkit-search-cancel-button]:hidden"
               />
               {searchInput ? (
                 <button

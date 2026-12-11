@@ -201,10 +201,11 @@ function DrawingsQuickJump({ ready }: { ready: boolean }) {
           }}
           onFocus={() => setOpen(true)}
           placeholder={`Jump to a drawing, ${headings.filter((h) => h.level === 2).length} sections`}
+          enterKeyHint="search"
           aria-label="Search the playbook and jump to a drawing"
           aria-expanded={open}
           aria-controls="drawings-jump-list"
-          className="pl-10 pr-10 h-11"
+          className="pl-10 pr-10 h-11 [&::-webkit-search-cancel-button]:hidden"
         />
         {query ? (
           <button

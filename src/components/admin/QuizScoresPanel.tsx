@@ -439,13 +439,16 @@ export function QuizScoresPanel() {
         <div className="relative flex-1 min-w-[12rem]">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
           <Input
+            type="search"
+            enterKeyHint="search"
+            aria-label="Search users"
             placeholder="Search users…"
             value={search}
             onChange={e => setSearch(e.target.value)}
             className="pl-9"
           />
         </div>
-        <Button variant="outline" size="icon" onClick={refetch} className="shrink-0">
+        <Button variant="outline" size="icon" onClick={refetch} className="shrink-0" aria-label="Refresh">
           <RefreshCw className="h-4 w-4" />
         </Button>
         <StaffAccountsSwitch checked={showStaff} onCheckedChange={setShowStaff} className="shrink-0" />

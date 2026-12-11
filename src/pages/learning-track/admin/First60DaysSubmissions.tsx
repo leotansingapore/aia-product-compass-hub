@@ -155,6 +155,9 @@ export default function First60DaysSubmissions() {
       <Card>
         <CardContent className="space-y-2 p-3 sm:flex sm:flex-wrap sm:items-center sm:gap-3 sm:space-y-0">
           <Input
+            type="search"
+            enterKeyHint="search"
+            aria-label="Search submissions by name or email"
             placeholder="Search by name or email…"
             value={userFilter}
             onChange={(e) => setUserFilter(e.target.value)}

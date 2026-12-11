@@ -466,7 +466,10 @@ export default function ConceptCardsPage() {
           <div className="relative flex-1 min-w-0">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
             <Input
+              type="search"
+              enterKeyHint="search"
               placeholder="Search concept cards..."
+              aria-label="Search concept cards"
               value={search}
               onChange={e => setSearch(e.target.value)}
               className="pl-9"
