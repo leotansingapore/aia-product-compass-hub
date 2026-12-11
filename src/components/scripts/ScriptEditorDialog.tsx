@@ -429,6 +429,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
   const [isCheckingDuplicates, setIsCheckingDuplicates] = useState(false);
   const [isMerging, setIsMerging] = useState(false);
   const [showOverrideConfirm, setShowOverrideConfirm] = useState(false);
+  const [confirmDiscard, setConfirmDiscard] = useState(false);
   const [highestSimilarityTier, setHighestSimilarityTier] = useState<SimilarityTier>("none");
 
   // Servicing category override state
@@ -809,9 +810,15 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
   const addVersion = () => setVersions(prev => [...prev, { author: userName, content: "" }]);
   const removeVersion = (index: number) => setVersions(prev => prev.filter((_, i) => i !== index));
 
+  // Typed work that Escape, a scrim tap, X or Cancel would throw away
+  const hasTypedWork = script
+    ? stage !== script.stage || JSON.stringify(versions) !== JSON.stringify(script.versions.length > 0 ? script.versions : [{ author: "", content: "" }])
+    : !!(pasteContent.trim() || pasteImages.length || pastePdfs.length || stage.trim() || versions.some(v => v.content.trim()));
+  const requestClose = () => (hasTypedWork && !saving ? setConfirmDiscard(true) : onClose());
+
   return (
     <>
-      <Dialog open={open} onOpenChange={(o) => !o && onClose()}>
+      <Dialog open={open} onOpenChange={(o) => !o && requestClose()}>
         <DialogContent className="max-w-2xl max-h-[85vh] overflow-y-auto">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2">
@@ -1553,7 +1560,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
               )}
             </div>
             <div className="flex gap-2">
-              <Button variant="outline" onClick={onClose}>Cancel</Button>
+              <Button variant="outline" onClick={requestClose}>Cancel</Button>
               {step === "paste" ? (
                 <Button onClick={handleClassify} disabled={isClassifying || (!pasteContent.trim() && pasteImages.length === 0)} className="gap-1.5">
                   {isClassifying ? (
@@ -1581,6 +1588,24 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
           </DialogFooter>
         </DialogContent>
       </Dialog>
+
+      <AlertDialog open={confirmDiscard} onOpenChange={setConfirmDiscard}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>{isEditing ? "Discard your edits?" : "Discard this script?"}</AlertDialogTitle>
+            <AlertDialogDescription>What you typed here is not saved yet.</AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>Keep editing</AlertDialogCancel>
+            <AlertDialogAction
+              onClick={() => { setConfirmDiscard(false); onClose(); }}
+              className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
+            >
+              {isEditing ? "Discard edits" : "Discard script"}
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
 
       {/* Override confirmation for near-identical scripts */}
       <AlertDialog open={showOverrideConfirm} onOpenChange={setShowOverrideConfirm}>
