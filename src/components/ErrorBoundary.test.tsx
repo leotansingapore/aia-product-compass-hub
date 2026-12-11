@@ -79,7 +79,9 @@ describe("ErrorBoundary (DOM template)", () => {
       </ErrorBoundary>,
     );
     expect(screen.getByText("Something went wrong")).toBeInTheDocument();
-    expect(screen.getByText("Kaboom from the child")).toBeInTheDocument();
+    // Plain line on the card; the raw message sits behind Technical details.
+    expect(screen.getByText(/Something here stopped working/)).toBeInTheDocument();
+    expect(screen.getByText("Kaboom from the child").closest("details")).not.toBeNull();
     expect(screen.getByRole("button", { name: /try again/i })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /reload page/i })).toBeInTheDocument();
     // The broken subtree must be gone, not left half-rendered.
@@ -104,7 +106,8 @@ describe("ErrorBoundary (DOM template)", () => {
         <Silent />
       </ErrorBoundary>,
     );
-    expect(screen.getByText("An unexpected error occurred.")).toBeInTheDocument();
+    expect(screen.getByText(/Something here stopped working/)).toBeInTheDocument();
+    expect(screen.queryByText("Technical details")).not.toBeInTheDocument();
   });
 
   it("Try again re-renders the children once the underlying cause is gone", () => {

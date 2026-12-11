@@ -116,34 +116,37 @@ function OverlayCard({ error }: { error: Error | string }) {
           Something went wrong
         </h2>
         <p style={{ marginTop: 8, fontSize: 14, color: "#475569" }}>
-          The app hit a runtime error. This often happens right after a new version is deployed and your browser is still
-          holding the previous chunks. Reload to fetch the latest build.
+          This page stopped working. Reloading usually fixes it, especially just after an update.
         </p>
-        <pre
-          style={{
-            marginTop: 12,
-            padding: 10,
-            background: "#f8fafc",
-            borderRadius: 8,
-            fontSize: 12,
-            color: "#b91c1c",
-            whiteSpace: "pre-wrap",
-            wordBreak: "break-word",
-            maxHeight: 140,
-            overflow: "auto",
-          }}
-        >
-          {message}
-        </pre>
-        <div style={{ marginTop: 12, fontSize: 12, color: "#64748b" }}>
-          Build: <code style={{ fontFamily: "ui-monospace, SFMono-Regular, monospace" }}>{info.buildId}</code>
-          {info.builtAt && (
-            <>
-              {" · "}
-              <span>{new Date(info.builtAt).toLocaleString()}</span>
-            </>
-          )}
-        </div>
+        {/* The raw message stays one tap away for support screenshots, not on the card itself. */}
+        <details style={{ marginTop: 12, fontSize: 12, color: "#64748b" }}>
+          <summary style={{ cursor: "pointer" }}>Technical details</summary>
+          <pre
+            style={{
+              marginTop: 12,
+              padding: 10,
+              background: "#f8fafc",
+              borderRadius: 8,
+              fontSize: 12,
+              color: "#b91c1c",
+              whiteSpace: "pre-wrap",
+              wordBreak: "break-word",
+              maxHeight: 140,
+              overflow: "auto",
+            }}
+          >
+            {message}
+          </pre>
+          <div style={{ marginTop: 12, fontSize: 12, color: "#64748b" }}>
+            Build: <code style={{ fontFamily: "ui-monospace, SFMono-Regular, monospace" }}>{info.buildId}</code>
+            {info.builtAt && (
+              <>
+                {" · "}
+                <span>{new Date(info.builtAt).toLocaleString()}</span>
+              </>
+            )}
+          </div>
+        </details>
         <div style={{ marginTop: 16, display: "flex", gap: 8, justifyContent: "flex-end" }}>
           <button
             onClick={() => window.history.back()}

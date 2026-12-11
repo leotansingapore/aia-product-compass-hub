@@ -58,7 +58,13 @@ export class ErrorBoundary extends Component<Props, State> {
               {section ? `Error in ${section}` : 'Something went wrong'}
             </AlertTitle>
             <AlertDescription>
-              {this.state.error?.message || 'An unexpected error occurred.'}
+              Something here stopped working. Try again, or reload the page.
+              {this.state.error?.message && (
+                <details className="mt-2 text-xs opacity-80">
+                  <summary className="cursor-pointer">Technical details</summary>
+                  <p className="mt-1 break-words">{this.state.error.message}</p>
+                </details>
+              )}
             </AlertDescription>
           </Alert>
           <div className="flex gap-2">
