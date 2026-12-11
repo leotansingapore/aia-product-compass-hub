@@ -85,7 +85,7 @@ export function ThisWeekCard({
   return (
     <Card>
       <CardHeader className="pb-2">
-        <CardTitle className="flex items-center gap-2 text-base">
+        <CardTitle className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-base">
           <CalendarDays className="h-4 w-4 text-primary" />
           This week
           <span className="text-xs font-normal text-muted-foreground">
