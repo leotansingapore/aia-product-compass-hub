@@ -247,7 +247,7 @@ export default function AiaTrainingCalendar({
             onChange={(e) => onQuery(e.target.value)}
             placeholder="Search, like FTS or HNW"
             aria-label="Search the calendar"
-            className="pl-9 pr-9"
+            className="pl-9 pr-9 [&::-webkit-search-cancel-button]:hidden"
           />
           {query && (
             <button

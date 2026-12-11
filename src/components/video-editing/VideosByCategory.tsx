@@ -232,7 +232,7 @@ export const VideosByCategory = memo(function VideosByCategory({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={`Search ${videos.length} lessons…`}
-            className="w-full rounded-md border border-input bg-background py-1.5 pl-8 pr-8 text-xs placeholder:text-muted-foreground/70 focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/40"
+            className="w-full rounded-md border border-input bg-background py-1.5 pl-8 pr-8 text-xs placeholder:text-muted-foreground/70 focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/40 [&::-webkit-search-cancel-button]:hidden"
             aria-label="Search lessons"
           />
           {query && (

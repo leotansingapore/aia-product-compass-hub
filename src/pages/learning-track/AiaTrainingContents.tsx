@@ -260,7 +260,7 @@ export default function AiaTrainingContents({
             onChange={(e) => set({ query: e.target.value })}
             placeholder="Search by course, topic or skill"
             aria-label="Search the training directory"
-            className="pl-9 pr-9"
+            className="pl-9 pr-9 [&::-webkit-search-cancel-button]:hidden"
           />
           {filters.query && (
             <button

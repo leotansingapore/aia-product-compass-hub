@@ -812,7 +812,7 @@ export default function OutreachBuilder() {
                 type="search"
                 aria-label="Search prospects"
                 placeholder="Search name, hook, referrer, notes…"
-                className="h-8 pl-8 text-sm"
+                className="h-8 pl-8 text-sm [&::-webkit-search-cancel-button]:hidden"
               />
               {search && (
                 <button

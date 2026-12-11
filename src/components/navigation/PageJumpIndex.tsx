@@ -156,6 +156,7 @@ export function PageJumpIndex({
         <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground pointer-events-none" />
         <Input
           type="search"
+          enterKeyHint="search"
           value={query}
           onChange={(e) => {
             setQuery(e.target.value);
@@ -166,7 +167,7 @@ export function PageJumpIndex({
           aria-label={`Search this page and jump to ${label}`}
           aria-expanded={open}
           aria-controls="page-jump-list"
-          className="pl-10 pr-10 h-11"
+          className="pl-10 pr-10 h-11 [&::-webkit-search-cancel-button]:hidden"
         />
         {query ? (
           <button
