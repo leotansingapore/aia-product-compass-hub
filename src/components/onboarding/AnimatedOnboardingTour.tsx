@@ -266,33 +266,6 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
                 s.bg
               )}
             >
-              {/* Ambient blobs */}
-              <div className="absolute inset-0 opacity-60" aria-hidden>
-                <div
-                  className="absolute -top-40 -left-40 h-[42rem] w-[42rem] rounded-full bg-white/10 blur-3xl animate-tour-blob"
-                  style={{ animationDelay: `${i * 0.4}s` }}
-                />
-                <div
-                  className="absolute -bottom-40 -right-40 h-[38rem] w-[38rem] rounded-full bg-white/10 blur-3xl animate-tour-blob-slow"
-                  style={{ animationDelay: `${1.5 + i * 0.3}s` }}
-                />
-                <div
-                  className="absolute top-1/3 left-1/2 h-[28rem] w-[28rem] -translate-x-1/2 rounded-full bg-white/5 blur-3xl animate-tour-blob"
-                  style={{ animationDelay: `${0.7 + i * 0.3}s` }}
-                />
-              </div>
-
-              {/* Dot grid */}
-              <div
-                className="pointer-events-none absolute inset-0 opacity-[0.07]"
-                aria-hidden
-                style={{
-                  backgroundImage:
-                    "radial-gradient(circle at 1px 1px, white 1px, transparent 0)",
-                  backgroundSize: "24px 24px",
-                }}
-              />
-
               {/* Parallax floating text + visual */}
               <div className="relative z-10 flex h-full flex-col overflow-y-auto overscroll-contain px-4 pb-32 sm:px-6 md:px-16 md:pb-0">
                 <div className="flex items-center gap-3 pt-4 sm:pt-5 md:pt-8">
@@ -463,15 +436,6 @@ export function AnimatedOnboardingTour({ open, onClose, onFinish }: AnimatedOnbo
 }
 
 const TOUR_KEYFRAMES = `
-@keyframes tour-blob {
-  0%, 100% { transform: translate(0,0) scale(1); }
-  33% { transform: translate(40px,-30px) scale(1.08); }
-  66% { transform: translate(-30px,40px) scale(0.94); }
-}
-@keyframes tour-blob-slow {
-  0%, 100% { transform: translate(0,0) scale(1); }
-  50% { transform: translate(-40px,30px) scale(1.12); }
-}
 @keyframes tour-in-left {
   0% { opacity: 0; transform: translate3d(-24px,0,0); filter: blur(6px); }
   100% { opacity: 1; transform: translate3d(0,0,0); filter: blur(0); }
@@ -512,8 +476,6 @@ const TOUR_KEYFRAMES = `
   0% { background-position: -100% 0; }
   100% { background-position: 200% 0; }
 }
-.animate-tour-blob { animation: tour-blob 12s ease-in-out infinite; }
-.animate-tour-blob-slow { animation: tour-blob-slow 16s ease-in-out infinite; }
 .animate-tour-in-left { animation: tour-in-left 0.7s cubic-bezier(0.22,1,0.36,1) both; }
 .animate-tour-in-right { animation: tour-in-right 0.7s cubic-bezier(0.22,1,0.36,1) both; }
 .animate-tour-rise { animation: tour-rise 0.6s cubic-bezier(0.22,1,0.36,1) both; }

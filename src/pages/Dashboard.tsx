@@ -50,10 +50,6 @@ const Dashboard = memo(() => {
     >
       {/* Hero — warm greeting + learning progress + search */}
       <div className="relative overflow-hidden">
-        {/* Decorative gradient orb */}
-        <div className="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-gradient-to-br from-primary/15 to-accent/15 blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-10 -left-16 w-48 h-48 rounded-full bg-gradient-to-tr from-accent/10 to-primary/10 blur-3xl pointer-events-none" />
-
         <div className="relative px-4 sm:px-6 md:px-8 py-6 sm:py-8 md:py-10 min-w-0">
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-serif tracking-tight mb-6 break-words">
             Welcome back{greeting && `, ${greeting}`}

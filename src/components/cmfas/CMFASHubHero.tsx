@@ -36,41 +36,6 @@ export function CMFASStudyRoomBackdrop() {
       {/* Deep room base + tour-aligned amber wash */}
       <div className={cn("absolute inset-0 bg-gradient-to-br", CMFAS_GRADIENT)} />
       <div className="absolute inset-0 bg-gradient-to-b from-[#0c0a08]/40 via-transparent to-[#0a0805]/80" />
-      {/* “Desk lamp” pool — top-left, like a study corner */}
-      <div
-        className="absolute -left-1/4 -top-1/4 h-[85%] w-[70%] rounded-full opacity-80 blur-3xl"
-        style={{
-          background:
-            "radial-gradient(closest-side, rgba(251, 191, 36, 0.14) 0%, rgba(120, 53, 15, 0.08) 45%, transparent 70%)",
-        }}
-      />
-      {/* Secondary fill — center-right, exam focus */}
-      <div
-        className="absolute right-0 top-1/4 h-2/3 w-1/2 opacity-60 blur-3xl"
-        style={{
-          background:
-            "radial-gradient(closest-side, rgba(245, 158, 11, 0.1) 0%, transparent 65%)",
-        }}
-      />
-      {/* Dot grid (paper / blueprint) */}
-      <div
-        className="absolute inset-0 opacity-[0.2]"
-        style={{
-          backgroundImage: "radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px)",
-          backgroundSize: "18px 18px",
-        }}
-      />
-      {/* Fine line grid (subtle) */}
-      <div
-        className="absolute inset-0 opacity-[0.08]"
-        style={{
-          backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px)
-          `,
-          backgroundSize: "24px 24px, 24px 24px",
-        }}
-      />
       {/* Edge vignette */}
       <div
         className="absolute inset-0 shadow-[inset_0_0_100px_rgba(0,0,0,0.45)]"
@@ -416,18 +381,6 @@ function CMFASRegionBackdrop({ className }: { className?: string }) {
       aria-hidden
     >
       <div className={cn("absolute inset-0 bg-gradient-to-br", CMFAS_GRADIENT_MODULE)} />
-      <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-amber-400/15 blur-3xl" />
-      <div className="absolute -bottom-20 left-1/3 h-56 w-56 rounded-full bg-amber-900/30 blur-3xl" />
-      <div
-        className="absolute inset-0 opacity-[0.12]"
-        style={{
-          backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.07) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px)
-          `,
-          backgroundSize: "20px 20px, 20px 20px",
-        }}
-      />
     </div>
   );
 }

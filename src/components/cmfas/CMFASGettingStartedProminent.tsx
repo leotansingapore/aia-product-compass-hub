@@ -42,10 +42,6 @@ export const CMFASGettingStartedProminent = memo(function CMFASGettingStartedPro
         "backdrop-blur-sm",
       )}
     >
-      <div
-        className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-amber-400/10 blur-3xl"
-        aria-hidden
-      />
       <div className="relative flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
         <div className="min-w-0 flex-1 space-y-2">
           <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-200/30 bg-amber-500/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-amber-200">

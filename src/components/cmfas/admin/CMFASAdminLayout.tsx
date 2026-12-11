@@ -51,10 +51,6 @@ export function CMFASAdminLayout() {
           'bg-gradient-hero text-white border-b border-white/20',
         )}
       >
-        <div
-          className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-white/10 blur-3xl"
-          aria-hidden
-        />
         <div className="relative mx-auto w-full max-w-[min(100%,80rem)] px-4 pb-0 pt-8 sm:px-6 md:px-10 md:pt-10">
           {/* Breadcrumbs */}
           <nav className="flex items-center gap-1.5 text-sm opacity-90" aria-label="Breadcrumb">
