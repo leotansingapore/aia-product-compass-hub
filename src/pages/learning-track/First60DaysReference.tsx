@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Link, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -83,6 +84,7 @@ export default function First60DaysReference() {
         <div className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-primary mb-2">
           <BookOpen className="h-3 w-3" /> Reference doc
         </div>
+        <Helmet><title>{`${doc.title} | First 60 Days`}</title></Helmet>
         <h1 className="font-serif text-xl sm:text-3xl font-semibold leading-tight tracking-tight">
           {doc.title}
         </h1>

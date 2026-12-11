@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Copy, CheckCircle2, Plus, Trash2, FileSpreadsheet, MessageSquare, Sparkles, Edit3, X, Send, Bell, Search, Loader2 } from "lucide-react";
@@ -711,6 +712,7 @@ export default function OutreachBuilder() {
         <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary mb-1">
           <Sparkles className="h-3 w-3" /> Outreach builder
         </div>
+        <Helmet><title>Outreach Builder | Pre-RNF Training</title></Helmet>
         <h1 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight">Generate first-message templates per prospect</h1>
         <p className="mt-2 text-muted-foreground text-sm sm:text-base">
           Paste rows from your Project 1000 sheet (or add prospects one at a time). The tool generates a starter message per row based on temperature and channel. Edit before sending, then one-tap copy to WhatsApp / Telegram / wherever.

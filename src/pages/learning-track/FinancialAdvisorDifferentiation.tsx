@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from "react";
+import { Helmet } from "react-helmet-async";
 import { useNavigate, useParams, Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -1413,6 +1414,7 @@ export default function FinancialAdvisorDifferentiation() {
         <div className="mb-6">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
             <div className="min-w-0">
+              <Helmet><title>F.A.D.S. | Pre-RNF Training</title></Helmet>
               <h1 className="text-2xl sm:text-3xl font-bold text-foreground">F.A.D.S.</h1>
               <p className="text-base sm:text-lg text-muted-foreground">Financial Advisor Differentiation Stack</p>
               <p className="mt-2 max-w-2xl text-sm text-muted-foreground">

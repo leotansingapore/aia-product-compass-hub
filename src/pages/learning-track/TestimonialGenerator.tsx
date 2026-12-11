@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import {
   ArrowLeft,
@@ -213,6 +214,7 @@ export default function TestimonialGenerator() {
             <Quote className="h-5 w-5 sm:h-7 sm:w-7" />
           </div>
           <div className="min-w-0 space-y-2">
+            <Helmet><title>Testimonial Generator | Pre-RNF Training</title></Helmet>
             <h1 className="text-xl sm:text-3xl font-serif font-bold leading-tight">Testimonial Generator</h1>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Clients don't know what to write, so let them <strong>pick</strong>, not write. Build your bank of

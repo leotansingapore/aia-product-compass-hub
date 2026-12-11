@@ -1,4 +1,5 @@
 import { Suspense, useEffect, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Link, useParams, useNavigate, useSearchParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -268,6 +269,7 @@ export default function First14DaysDay() {
               <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
               <span>{readMinutes(lessonMarkdown)} min read</span>
             </div>
+            <Helmet><title>{`${day.title} | Your First 14 Days`}</title></Helmet>
             <h1 className="font-serif text-[1.625rem] font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
               {day.title}
             </h1>

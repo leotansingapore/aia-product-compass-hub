@@ -51,12 +51,13 @@ export default function LearningTrack() {
     : location.pathname.includes("/product-mastery") ? "Product Mastery Track"
     : location.pathname.includes("/admin") ? "Admin"
     : "Learning Track";
+  const pageTitle = trackName === "Learning Track" ? trackName : `${trackName} | Learning Track`;
 
   // ---- Admin: keep tab navigation ----
   if (isAdmin) {
     const phase = deriveActiveKeyFromPath(location.pathname);
     return (
-      <PageLayout title={`${trackName} | Learning Track`} description="Your learning journey.">
+      <PageLayout title={pageTitle} description="Your learning journey.">
         <BrandedPageHeader
           tone="dark"
           showOnMobile
@@ -90,7 +91,7 @@ export default function LearningTrack() {
   // ---- Learner: journey path ----
 
   return (
-    <PageLayout title="Learning Track" description="Your learning journey.">
+    <PageLayout title={pageTitle} description="Your learning journey.">
       {/* Journey path bar — always shown so Explorer-only learners still see
           a roadmap of future phases (Papers-taker, Post-RNF) as locked steps. */}
       {/* On a phone a lesson page opens on its own breadcrumb and progress; the bar pushed the lesson below the fold. */}

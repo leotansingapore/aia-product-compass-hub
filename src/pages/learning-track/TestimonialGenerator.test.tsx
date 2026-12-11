@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeEach, vi } from "vitest";
 import { render, screen, fireEvent, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
+import { HelmetProvider } from "react-helmet-async";
 import { act } from "react";
 import { toast } from "sonner";
 import TestimonialGenerator from "./TestimonialGenerator";
@@ -14,9 +15,11 @@ vi.mock("sonner", () => ({
 
 function renderTool() {
   return render(
-    <MemoryRouter>
-      <TestimonialGenerator />
-    </MemoryRouter>,
+    <HelmetProvider>
+      <MemoryRouter>
+        <TestimonialGenerator />
+      </MemoryRouter>
+    </HelmetProvider>,
   );
 }
 

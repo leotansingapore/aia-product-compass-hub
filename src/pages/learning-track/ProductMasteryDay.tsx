@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Link, useParams, useNavigate } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -252,6 +253,7 @@ export default function ProductMasteryDay() {
               <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
               <span>{readMinutes(day.markdown)} min read</span>
             </div>
+            <Helmet><title>{`${day.title} | Product Mastery Track`}</title></Helmet>
             <h1 className="font-serif text-[1.4rem] font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
               {day.title}
             </h1>

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Link, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -130,6 +131,7 @@ export default function First60DaysWeekRecap() {
           <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-primary/20 bg-primary/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-primary">
             <Film className="h-3 w-3" /> Week {weekNumber} wrap-up
           </span>
+          <Helmet><title>{`Week ${weekNumber} Recap | First 60 Days`}</title></Helmet>
           <h1 className="text-balance font-serif text-3xl font-bold tracking-tight sm:text-4xl">
             Week {weekNumber} Recap - {meta.title}
           </h1>

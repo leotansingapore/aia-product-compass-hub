@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -809,6 +810,7 @@ export default function CompetitorProductsReference() {
         <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-muted-foreground">
           <BookOpen className="h-3 w-3" /> Reference
         </div>
+        <Helmet><title>Competitor Product Inventory | Learning Track</title></Helmet>
         <h1 className="text-xl sm:text-2xl font-semibold leading-tight">Singapore Competitor Product Inventory</h1>
         <p className="text-xs sm:text-sm text-muted-foreground max-w-3xl">
           Current retail life and health policies sold by the major insurers in Singapore.
