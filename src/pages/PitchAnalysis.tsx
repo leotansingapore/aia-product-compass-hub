@@ -476,8 +476,11 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                   </CardHeader>
                   <CardContent className="space-y-4">
                     <div className="space-y-2">
-                      <label className="text-sm font-medium">Video URL <span className="text-muted-foreground font-normal">(Loom or YouTube)</span></label>
+                      <label htmlFor="pitch-video-url" className="text-sm font-medium">Video URL <span className="text-muted-foreground font-normal">(Loom or YouTube)</span></label>
                       <Input
+                        id="pitch-video-url"
+                        type="url"
+                        inputMode="url"
                         placeholder="https://www.loom.com/share/... or https://youtu.be/..."
                         value={videoUrl}
                         onChange={e => setVideoUrl(e.target.value)}
@@ -485,8 +488,9 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                     </div>
 
                     <div className="space-y-2">
-                      <label className="text-sm font-medium">Session Title <span className="text-muted-foreground font-normal">(optional)</span></label>
+                      <label htmlFor="pitch-title" className="text-sm font-medium">Session Title <span className="text-muted-foreground font-normal">(optional)</span></label>
                       <Input
+                        id="pitch-title"
                         placeholder="e.g. John Doe, Pro Achiever pitch attempt 1"
                         value={videoTitle}
                         onChange={e => setVideoTitle(e.target.value)}
@@ -494,10 +498,11 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                     </div>
 
                     <div className="space-y-2">
-                      <label className="text-sm font-medium">
+                      <label htmlFor="pitch-transcript" className="text-sm font-medium">
                         Transcript <span className="text-muted-foreground font-normal">(paste from Loom / YouTube)</span>
                       </label>
                       <Textarea
+                        id="pitch-transcript"
                         placeholder="Paste your transcript here… (Open Loom → Transcript tab → Copy all → Paste here)"
                         value={manualTranscript}
                         onChange={e => setManualTranscript(e.target.value)}

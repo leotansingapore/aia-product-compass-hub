@@ -476,7 +476,7 @@ export default function ConceptCardsPage() {
             />
           </div>
           {isAdmin && (
-            <Button onClick={() => setUploadOpen(true)} className="shrink-0">
+            <Button onClick={() => setUploadOpen(true)} className="shrink-0" aria-label="Add card">
               <Plus className="h-4 w-4 sm:mr-1.5" />
               <span className="hidden sm:inline">Add Card</span>
             </Button>

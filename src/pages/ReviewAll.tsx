@@ -117,18 +117,18 @@ export default function ReviewAll() {
 
           {/* Filters (dropdowns only — the search box is pinned below) */}
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 mb-2">
-            <select value={productFilter} onChange={(e) => setProductFilter(e.target.value)} className="rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px]">
+            <select aria-label="Product" value={productFilter} onChange={(e) => setProductFilter(e.target.value)} className="rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px]">
               <option value="all">All products</option>
               {PRODUCT_SLUGS.map((s) => (
                 <option key={s} value={s}>{PRODUCT_LABELS[s]}</option>
               ))}
             </select>
-            <select value={bankFilter} onChange={(e) => setBankFilter(e.target.value as typeof bankFilter)} className="rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px]">
+            <select aria-label="Question bank" value={bankFilter} onChange={(e) => setBankFilter(e.target.value as typeof bankFilter)} className="rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px]">
               <option value="all">Study + Exam</option>
               <option value="study">Study only</option>
               <option value="exam">Exam only</option>
             </select>
-            <select value={categoryFilter} onChange={(e) => setCategoryFilter(e.target.value as typeof categoryFilter)} className="rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px]">
+            <select aria-label="Category" value={categoryFilter} onChange={(e) => setCategoryFilter(e.target.value as typeof categoryFilter)} className="rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px]">
               <option value="all">All categories</option>
               {(Object.keys(CATEGORY_LABELS) as QuestionCategory[]).map((c) => (
                 <option key={c} value={c}>{CATEGORY_LABELS[c]}</option>

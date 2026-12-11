@@ -920,7 +920,7 @@ export default function ServicingPage() {
               </button>
             )}
           </div>
-          <Button onClick={() => { setEditingScript(null); setEditorOpen(true); }} size="sm" className="gap-1.5 shrink-0 h-10">
+          <Button onClick={() => { setEditingScript(null); setEditorOpen(true); }} size="sm" className="gap-1.5 shrink-0 h-10" aria-label="Add template">
             <Plus className="h-4 w-4" /> <span className="hidden sm:inline">Add Template</span>
           </Button>
         </div>

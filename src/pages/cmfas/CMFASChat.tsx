@@ -48,6 +48,7 @@ export default function CMFASChat() {
             variant="ghost" 
             size="icon" 
             onClick={handleBack}
+            aria-label="Back"
             className="shrink-0 mobile-touch-target"
           >
             <ArrowLeft className="h-5 w-5" />

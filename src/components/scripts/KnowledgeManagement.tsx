@@ -77,8 +77,10 @@ export function KnowledgeManagement() {
           <div className="flex items-center gap-2 text-sm font-medium">
             <Upload className="h-4 w-4" /> Upload Knowledge Document
           </div>
+          <label htmlFor="knowledge-doc-title" className="block text-sm">Document title</label>
           <Input
-            placeholder="Document title (e.g. 'AIA Product Guide 2025')"
+            id="knowledge-doc-title"
+            placeholder="e.g. AIA Product Guide 2025"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
           />
