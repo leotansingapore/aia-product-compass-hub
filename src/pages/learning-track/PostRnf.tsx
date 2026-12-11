@@ -26,7 +26,7 @@ export default function PostRnfTrack() {
 
   const tabClass = (isActive: boolean) =>
     cn(
-      "rounded-full px-4 py-1.5 transition-colors",
+      "inline-flex min-h-11 items-center rounded-full px-4 py-1.5 transition-colors sm:min-h-0",
       isActive ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground",
     );
 
