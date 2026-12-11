@@ -32,7 +32,7 @@ describe("TestimonialGenerator", () => {
     return opts.action!.onClick;
   };
   const values = () =>
-    screen.getAllByLabelText("Include this statement").map((box) => (box.nextElementSibling as HTMLInputElement).value);
+    screen.getAllByLabelText(/^Statement \d+$/).map((field) => (field as HTMLTextAreaElement).value);
 
   it("removes a statement at once and Undo puts it back once, in its place", () => {
     renderTool();
@@ -80,7 +80,7 @@ describe("TestimonialGenerator", () => {
 
   it("untick reduces the included count", () => {
     renderTool();
-    const firstToggle = screen.getAllByLabelText("Include this statement")[0];
+    const firstToggle = screen.getAllByLabelText(/^Include statement \d+$/)[0];
     fireEvent.click(firstToggle);
     expect(screen.getByText(/15 included/i)).toBeInTheDocument();
   });

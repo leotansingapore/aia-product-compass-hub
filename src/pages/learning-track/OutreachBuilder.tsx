@@ -719,7 +719,7 @@ export default function OutreachBuilder() {
 
       <Card>
         <CardHeader className="pb-3">
-          <CardTitle className="text-base">Your name (used in every message)</CardTitle>
+          <CardTitle id="ob-advisor-name-label" className="text-base">Your name (used in every message)</CardTitle>
           <CardDescription className="text-xs">Saved to your account. Syncs across your devices.</CardDescription>
         </CardHeader>
         <CardContent>
@@ -727,6 +727,7 @@ export default function OutreachBuilder() {
             value={advisorName}
             onChange={(e) => setAdvisorName(e.target.value)}
             placeholder="e.g. Leo"
+            aria-labelledby="ob-advisor-name-label"
             className="max-w-sm"
           />
         </CardContent>
@@ -767,6 +768,7 @@ export default function OutreachBuilder() {
               onChange={(e) => setCsvText(e.target.value)}
               placeholder={"Name\tTemperature\tHook\tChannel\nJohn Tan\tsemi-warm\tjust had a baby\twhatsapp\nMei Lin\thot\tsaw she got promoted\ttelegram"}
               rows={6}
+              aria-label="Rows from your sheet"
               className="font-mono text-xs"
             />
             <div className="flex justify-end gap-2">
@@ -807,6 +809,8 @@ export default function OutreachBuilder() {
               <Input
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
+                type="search"
+                aria-label="Search prospects"
                 placeholder="Search name, hook, referrer, notes…"
                 className="h-8 pl-8 text-sm"
               />

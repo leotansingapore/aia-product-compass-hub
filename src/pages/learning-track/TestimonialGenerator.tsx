@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { toast } from "sonner";
@@ -26,6 +27,14 @@ const STORAGE_PREFIX = "testimonial-generator-v1";
 // Experience-based starter statements (service, trust, clarity — never product
 // performance or returns). FCs edit these into their own voice, add their own,
 // and drop the chosen ones into a Google Form for clients to pick from.
+// Grow a statement field to fit its text so nothing is cut off on a phone.
+// shortcut: refits on mount and typing only, not on rotation; use CSS field-sizing once iOS Safari has it.
+const fitHeight = (el: HTMLTextAreaElement | null) => {
+  if (!el) return;
+  el.style.height = "auto";
+  el.style.height = `${el.scrollHeight}px`;
+};
+
 const STARTERS: string[] = [
   "Took the time to fully explain my options and guide me in the right direction.",
   "Never felt pressured or treated like a sales target - more like talking to a trusted friend.",
@@ -233,7 +242,7 @@ export default function TestimonialGenerator() {
           </div>
         </CardHeader>
         <CardContent className="space-y-2.5">
-          {statements.map((s) => (
+          {statements.map((s, i) => (
             <div
               key={s.id}
               className={cn(
@@ -241,17 +250,26 @@ export default function TestimonialGenerator() {
                 s.included ? "bg-background" : "bg-muted/40 opacity-60",
               )}
             >
-              <input
-                type="checkbox"
-                checked={s.included}
-                onChange={() => toggleIncluded(s.id)}
-                aria-label="Include this statement"
-                className="mt-2 h-4 w-4 shrink-0 accent-[hsl(var(--primary))]"
-              />
-              <Input
+              <label className="-mx-2 -mb-2 -mt-1 grid h-11 w-11 shrink-0 cursor-pointer place-items-center">
+                <input
+                  type="checkbox"
+                  checked={s.included}
+                  onChange={() => toggleIncluded(s.id)}
+                  aria-label={`Include statement ${i + 1}`}
+                  className="h-4 w-4 accent-[hsl(var(--primary))]"
+                />
+              </label>
+              <Textarea
+                ref={fitHeight}
+                rows={1}
                 value={s.text}
-                onChange={(e) => updateText(s.id, e.target.value)}
-                className="flex-1 border-0 bg-transparent focus-visible:ring-1"
+                onChange={(e) => {
+                  updateText(s.id, e.target.value);
+                  fitHeight(e.target);
+                }}
+                onKeyDown={(e) => e.key === "Enter" && e.preventDefault()}
+                aria-label={`Statement ${i + 1}`}
+                className="min-h-0 flex-1 resize-none overflow-hidden border-0 bg-transparent focus-visible:ring-1"
               />
               <Button
                 variant="ghost"
@@ -271,6 +289,7 @@ export default function TestimonialGenerator() {
               onChange={(e) => setDraft(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && addStatement()}
               placeholder="Add your own statement, in a client's voice…"
+              aria-label="New statement"
               className="flex-1"
             />
             <Button onClick={addStatement} className="gap-1.5 shrink-0">

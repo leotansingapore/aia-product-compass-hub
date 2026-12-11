@@ -267,6 +267,8 @@ export default function AdminRoleplay() {
 
       <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
         <Input
+          type="search"
+          aria-label="Filter learners by name or email"
           placeholder="Filter by name or email…"
           value={filter}
           onChange={(e) => setFilter(e.target.value)}

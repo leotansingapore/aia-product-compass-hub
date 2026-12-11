@@ -316,6 +316,8 @@ export default function AdminAssignments() {
       </Card>
 
       <Input
+        type="search"
+        aria-label="Filter learners by name or email"
         placeholder="Filter by name or email…"
         value={filter}
         onChange={(e) => setFilter(e.target.value)}
