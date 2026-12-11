@@ -459,18 +459,18 @@ export const ProductCard = memo(function ProductCard({
       <AlertDialog open={showDeleteDialog} onOpenChange={setShowDeleteDialog}>
         <AlertDialogContent onClick={(e) => e.stopPropagation()}>
           <AlertDialogHeader>
-            <AlertDialogTitle>Are you sure?</AlertDialogTitle>
+            <AlertDialogTitle>Delete &quot;{title}&quot;?</AlertDialogTitle>
             <AlertDialogDescription>
-              This will permanently delete &quot;{title}&quot;. This action cannot be undone.
+              It is deleted for good and cannot be undone.
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogCancel>Cancel</AlertDialogCancel>
+            <AlertDialogCancel>Keep module</AlertDialogCancel>
             <AlertDialogAction
               onClick={handleDeleteConfirm}
               className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
             >
-              Delete
+              Delete module
             </AlertDialogAction>
           </AlertDialogFooter>
         </AlertDialogContent>

@@ -1588,7 +1588,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
           <AlertDialogHeader>
             <AlertDialogTitle className="flex items-center gap-2">
               <ShieldAlert className="h-5 w-5 text-destructive" />
-              Are you sure?
+              Add this script anyway?
             </AlertDialogTitle>
             <AlertDialogDescription>
               This script is very similar to "<span className="font-medium">{similarScripts[0]?.stage}</span>" ({similarScripts[0]?.overlapPercent}% match).
@@ -1606,7 +1606,7 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
               }}
               className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
             >
-              Add Anyway
+              Add script anyway
             </AlertDialogAction>
           </AlertDialogFooter>
         </AlertDialogContent>
