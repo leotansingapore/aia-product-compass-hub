@@ -41,9 +41,6 @@ export default function Next60Days() {
           return (
             <Card
               key={week.weekNumber}
-              className={cn(
-                "transition-all duration-200 hover:border-primary/30 hover:shadow-md",
-              )}
             >
               <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0 space-y-3">
                 <div className="flex items-start justify-between gap-3">

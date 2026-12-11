@@ -41,15 +41,15 @@ export const RoleplayScenarioCard = memo(function RoleplayScenarioCard({ scenari
   const CategoryIcon = scenarioIcons[scenario.id] || categoryIcons[scenario.category];
   
   return (
-    <Card className="min-w-0 overflow-hidden hover:shadow-md transition-shadow flex flex-col group border-border/50">
+    <Card className="min-w-0 overflow-hidden flex flex-col border-border/50">
       <CardContent className="p-4 sm:p-5 md:p-6 flex flex-col flex-1 min-w-0 gap-0">
         {/* Top row: icon + title + badges */}
         <div className="flex items-start gap-3 sm:gap-3.5">
-          <div className="p-1.5 sm:p-2.5 rounded-lg bg-primary/10 group-hover:bg-primary/20 transition-colors shrink-0">
+          <div className="p-1.5 sm:p-2.5 rounded-lg bg-primary/10 shrink-0">
             <CategoryIcon className="h-4 w-4 sm:h-6 sm:w-6 text-primary" />
           </div>
           <div className="min-w-0 flex-1 space-y-0.5">
-            <h3 className="text-sm sm:text-base font-semibold group-hover:text-primary transition-colors leading-snug line-clamp-2 sm:line-clamp-1">
+            <h3 className="text-sm sm:text-base font-semibold leading-snug line-clamp-2 sm:line-clamp-1">
               {scenario.title}
             </h3>
             {/* Stack on narrow widths so duration never clips outside the card */}
