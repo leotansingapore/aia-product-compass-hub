@@ -237,9 +237,9 @@ export function TodayView({ onOpenCountdown }: { onOpenCountdown: () => void }) 
       {/* Secondary strip: countdown + stats */}
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-4">
         <CountdownStat onOpen={onOpenCountdown} daysUntil={daysUntil} date={date} isoDate={isoDate} />
-        <StatCard icon={<Flame className="h-4 w-4" />} label="Streak" value={streak > 0 ? `${streak} d` : '—'} />
-        <StatCard icon={<Timer className="h-4 w-4" />} label="Minutes today" value={minutes > 0 ? `${minutes} min` : '—'} />
-        <StatCard icon={<Target className="h-4 w-4" />} label="Pomodoros" value={sessionsToday > 0 ? `${sessionsToday}` : '—'} />
+        <StatCard icon={<Flame className="h-4 w-4" />} label="Streak" value={`${streak} d`} />
+        <StatCard icon={<Timer className="h-4 w-4" />} label="Minutes today" value={`${minutes} min`} />
+        <StatCard icon={<Target className="h-4 w-4" />} label="Pomodoros" value={`${sessionsToday}`} />
       </div>
     </div>
   );

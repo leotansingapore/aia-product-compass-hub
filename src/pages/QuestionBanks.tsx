@@ -84,7 +84,7 @@ export default function QuestionBanks() {
     { label: 'Products', value: PRODUCT_SLUGS.length, icon: LibraryIcon },
     { label: 'Questions mastered', value: stats.masteredTotal, icon: Brain },
     { label: 'Exam-ready', value: `${stats.examReady}/${PRODUCT_SLUGS.length}`, icon: GraduationCap },
-    { label: 'Avg exam score', value: stats.avgExam === null ? '—' : `${stats.avgExam}%`, icon: Trophy },
+    { label: 'Avg exam score', value: stats.avgExam === null ? 'None yet' : `${stats.avgExam}%`, icon: Trophy },
   ];
 
   return (
