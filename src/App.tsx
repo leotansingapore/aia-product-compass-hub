@@ -20,6 +20,7 @@ import { CMFASStudyProvider } from "@/components/cmfas/CMFASStudyProvider";
 // the app-shell bundle for non-CMFAS sessions.
 const PomodoroDock = lazyWithRetry(() => import("@/components/cmfas/PomodoroDock").then(m => ({ default: m.PomodoroDock })));
 import { AppLayout } from "@/components/layout/AppLayout";
+import { RouteAnnouncer } from "@/components/layout/RouteAnnouncer";
 import { ProtectedPage } from "@/components/ProtectedPage";
 import { ProtectedAdminPage } from "@/components/ProtectedAdminPage";
 import { RequireAuth } from "@/components/RequireAuth";
@@ -156,6 +157,7 @@ const App = () => (
             <Toaster />
             <Sonner />
             <BrowserRouter>
+              <RouteAnnouncer />
               <FeatureTracking />
               <OnboardingProvider>
                 <ChecklistProvider>
