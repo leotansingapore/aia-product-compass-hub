@@ -373,7 +373,8 @@ function SubmissionPanel({
     setFile(null);
   }, [submission?.id, assignment.slug, isFormMode]);
 
-  const MAX_MB = 500;
+  // Matches the `assignment-files` bucket's server-side file_size_limit (50 MB), as First 60 Days does.
+  const MAX_MB = 50;
 
   if (submission && !editing) {
     const formValuesSnapshot = parseFormValues(submission.submission_text);
