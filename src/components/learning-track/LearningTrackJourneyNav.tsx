@@ -43,7 +43,7 @@ const isPathUnder = (pathname: string, base: string) =>
  *  `/product-mastery`, `/resources`, `/cmfas-exams`) that should still
  *  highlight Papers-taker in the rail. Same for Post-RNF + `/next-60-days`.
  *  Returns `undefined` if the path doesn't belong to any track. */
-function deriveActiveKeyFromPath(pathname: string): JourneyStep["key"] | undefined {
+export function deriveActiveKeyFromPath(pathname: string): JourneyStep["key"] | undefined {
   if (
     isPathUnder(pathname, "/learning-track/first-14-days") ||
     isPathUnder(pathname, "/learning-track/explorer")

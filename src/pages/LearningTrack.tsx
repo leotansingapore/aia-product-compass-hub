@@ -1,4 +1,4 @@
-import { NavLink, Outlet, useLocation } from "react-router-dom";
+import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { useAdmin } from "@/hooks/useAdmin";
@@ -9,7 +9,7 @@ import { migrateLocalProgress } from "@/lib/learning-track/migrateLocalProgress"
 import { isLessonPage } from "@/lib/learning-track/isLessonPage";
 import { BrandedPageHeader } from "@/components/layout/BrandedPageHeader";
 import { PageLayout } from "@/components/layout/PageLayout";
-import { LearningTrackJourneyNav } from "@/components/learning-track/LearningTrackJourneyNav";
+import { LearningTrackJourneyNav, deriveActiveKeyFromPath } from "@/components/learning-track/LearningTrackJourneyNav";
 
 /** Admin tabs — kept for admin/master_admin only */
 const LT_TAB_NAV_CLASS =
@@ -54,6 +54,7 @@ export default function LearningTrack() {
 
   // ---- Admin: keep tab navigation ----
   if (isAdmin) {
+    const phase = deriveActiveKeyFromPath(location.pathname);
     return (
       <PageLayout title={`${trackName} | Learning Track`} description="Your learning journey.">
         <BrandedPageHeader
@@ -64,14 +65,15 @@ export default function LearningTrack() {
           brandLogoSrc={null}
           headerTabs={
             <nav className={LT_TAB_NAV_CLASS} aria-label="Learning track sections">
+              {/* Phase tabs light on every page of their phase (First 60 Days, Resources...), as the learner rail does. */}
               {showExplorerTab && (
-                <NavLink to="/learning-track/first-14-days" className={({ isActive }) => cn(LT_TAB_LINK_CLASS, isActive && LT_TAB_ACTIVE_CLASS)}>Your First 14 Days</NavLink>
+                <Link to="/learning-track/first-14-days" aria-current={phase === "explorer" ? "page" : undefined} className={cn(LT_TAB_LINK_CLASS, phase === "explorer" && LT_TAB_ACTIVE_CLASS)}>Your First 14 Days</Link>
               )}
               {showPreRnfTab && (
-                <NavLink to="/learning-track/pre-rnf" className={({ isActive }) => cn(LT_TAB_LINK_CLASS, isActive && LT_TAB_ACTIVE_CLASS)}>Pre-RNF Training</NavLink>
+                <Link to="/learning-track/pre-rnf" aria-current={phase === "papers_taker" ? "page" : undefined} className={cn(LT_TAB_LINK_CLASS, phase === "papers_taker" && LT_TAB_ACTIVE_CLASS)}>Pre-RNF Training</Link>
               )}
               {showPostRnfTab && (
-                <NavLink to="/learning-track/post-rnf" className={({ isActive }) => cn(LT_TAB_LINK_CLASS, isActive && LT_TAB_ACTIVE_CLASS)}>Post-RNF Training</NavLink>
+                <Link to="/learning-track/post-rnf" aria-current={phase === "post_rnf" ? "page" : undefined} className={cn(LT_TAB_LINK_CLASS, phase === "post_rnf" && LT_TAB_ACTIVE_CLASS)}>Post-RNF Training</Link>
               )}
               <NavLink to="/cmfas-exams" className={({ isActive }) => cn(LT_TAB_LINK_CLASS, isActive && LT_TAB_ACTIVE_CLASS)}>CMFAS Exams</NavLink>
               <NavLink to="/learning-track/admin" className={({ isActive }) => cn(LT_TAB_LINK_CLASS, isActive && LT_TAB_ACTIVE_CLASS)}>Admin</NavLink>
