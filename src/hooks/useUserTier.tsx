@@ -60,6 +60,8 @@ export function useUserTier() {
     // below invalidates this query immediately on any update.
     staleTime: 15 * 60_000,
     gcTime: 30 * 60_000,
+    // A sleeping tab misses the realtime event; once stale, coming back re-reads the tier.
+    refetchOnWindowFocus: true,
   });
 
   // Realtime: when the admin flips this user's tier (approve flow, manual
