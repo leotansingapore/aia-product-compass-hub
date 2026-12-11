@@ -15,6 +15,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { PageLoadError } from "@/components/PageLoadError";
 import { getCategorySlug } from "@/utils/slugUtils";
 import {
   invalidateCategoriesCache,
@@ -68,7 +69,13 @@ function getVisual(name: string): CategoryVisual {
 
 export function ProductsGrid() {
   const navigate = useNavigate();
-  const { categories, loading: categoriesLoading, refetch: refetchCategories } = useCategories();
+  const {
+    categories,
+    loading: categoriesLoading,
+    fetching: categoriesFetching,
+    error: categoriesError,
+    refetch: refetchCategories,
+  } = useCategories();
   // Previously this called `useAllProducts()` which selects `*` from products —
   // including the heavy `training_videos` JSONB blob (rich content + transcripts
   // for every video) just to compute category badge counts. Swapping to
@@ -113,6 +120,17 @@ export function ProductsGrid() {
   // have given, but derived from the slim counts map.
   const totalProducts = Object.values(countsByCategory).reduce((s, n) => s + n, 0);
   const loading = categoriesLoading || productsLoading;
+
+  if (categoriesError && topLevel.length === 0) {
+    return (
+      <PageLoadError
+        inline
+        title="Couldn't load the product catalog. Check your connection and try again."
+        retrying={categoriesFetching}
+        onRetry={() => void refetchCategories()}
+      />
+    );
+  }
 
   return (
     <div className="animate-fade-in">
