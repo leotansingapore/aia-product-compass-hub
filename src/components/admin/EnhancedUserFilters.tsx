@@ -62,8 +62,8 @@ export function EnhancedUserFilters({
   return (
     <div className="space-y-4">
       {/* Search and Primary Filters */}
-      <div className="flex flex-col sm:flex-row gap-3">
-        <div className="relative flex-1">
+      <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
+        <div className="relative flex-1 sm:min-w-[12rem]">
           <Search className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
           <Input
             type="search"
@@ -76,7 +76,7 @@ export function EnhancedUserFilters({
           />
         </div>
         
-        <div className="flex flex-col sm:flex-row gap-2 sm:gap-3">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap gap-2 sm:gap-3">
           <Select value={filters.status} onValueChange={(value) => updateFilter('status', value)}>
             <SelectTrigger className="w-full sm:w-48">
               <Filter className="h-4 w-4 mr-2 flex-shrink-0" />
