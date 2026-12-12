@@ -115,7 +115,7 @@ export default function ScriptsCourse() {
 
       <div className="mx-auto px-3 md:px-6 py-4 md:py-8 max-w-5xl">
         {loading ? (
-          <div className="flex items-center justify-center py-16">
+          <div className="flex items-center justify-center py-16 animate-in fade-in fill-mode-both [animation-delay:250ms]">
             <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
           </div>
         ) : scriptsError ? (

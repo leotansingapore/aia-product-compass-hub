@@ -43,7 +43,7 @@ export function RequireTier({ feature, children, redirectTo = '/', lockedHeading
   // upgraded since their last visit would otherwise see a false "locked" screen.
   if (permissionsLoading || (accessFromCache && !allowed)) {
     return (
-      <div className="flex min-h-[40vh] items-center justify-center py-12" aria-busy="true" aria-label="Loading access">
+      <div className="flex min-h-[40vh] items-center justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]" aria-busy="true" aria-label="Loading access">
         <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
       </div>
     );

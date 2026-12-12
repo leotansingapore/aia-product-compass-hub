@@ -248,7 +248,7 @@ function PublicPlaybookViewInner() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-background">
+      <div className="min-h-screen flex items-center justify-center bg-background animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
       </div>
     );

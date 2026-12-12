@@ -648,7 +648,7 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                 />
               </div>
             ) : historyLoading ? (
-              <div className="flex items-center gap-3 py-12 justify-center text-muted-foreground">
+              <div className="flex items-center gap-3 py-12 justify-center text-muted-foreground animate-in fade-in fill-mode-both [animation-delay:250ms]">
                 <Loader2 className="h-5 w-5 animate-spin" />
                 <span className="text-sm">Loading history…</span>
               </div>

@@ -112,7 +112,7 @@ export default function OAuthConsentPage() {
               This authorization link is missing required parameters. Start the connection again from your app.
             </p>
           ) : session === "loading" ? (
-            <div className="flex justify-center py-6"><Loader2 className="w-6 h-6 animate-spin text-muted-foreground" /></div>
+            <div className="flex justify-center py-6 animate-in fade-in fill-mode-both [animation-delay:250ms]"><Loader2 className="w-6 h-6 animate-spin text-muted-foreground" /></div>
           ) : session === "signed-out" ? (
             <div className="text-center space-y-4">
               <p className="text-sm text-muted-foreground">Sign in to your Compass Hub account to continue.</p>

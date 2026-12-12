@@ -124,7 +124,7 @@ export default function ProductExam() {
   if (isLoading) {
     return (
       <PageLayout title={`${title} Exam | FINternship`} description="Loading exam questions...">
-        <div className="min-h-screen flex items-center justify-center">
+        <div className="min-h-screen flex items-center justify-center animate-in fade-in fill-mode-both [animation-delay:250ms]">
           <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
         </div>
       </PageLayout>

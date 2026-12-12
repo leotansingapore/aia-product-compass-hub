@@ -523,7 +523,7 @@ export default function Leaderboard() {
   const rows = query.data ?? [];
 
   const rankings = query.isLoading ? (
-    <div className="flex items-center justify-center py-20">
+    <div className="flex items-center justify-center py-20 animate-in fade-in fill-mode-both [animation-delay:250ms]">
       <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
     </div>
   ) : query.error ? (

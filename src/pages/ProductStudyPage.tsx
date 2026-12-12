@@ -267,7 +267,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
   if (isLoading) {
     return (
       <PageLayout title={`${productTitle} Study Bank | FINternship`} description="Loading study questions...">
-        <div className="min-h-screen flex items-center justify-center">
+        <div className="min-h-screen flex items-center justify-center animate-in fade-in fill-mode-both [animation-delay:250ms]">
           <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
         </div>
       </PageLayout>

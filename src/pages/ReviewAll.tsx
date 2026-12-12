@@ -167,7 +167,7 @@ export default function ReviewAll() {
         </div>
 
         {isLoading ? (
-          <div className="flex justify-center py-12"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" /></div>
+          <div className="flex justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" /></div>
         ) : (
           <div className="space-y-8">
             {Array.from(grouped.entries()).map(([slug, banks]) => (

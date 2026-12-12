@@ -52,7 +52,7 @@ export function RequireProductTier({
   if (permissionsLoading) {
     return (
       <div
-        className="flex min-h-[40vh] items-center justify-center py-12"
+        className="flex min-h-[40vh] items-center justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]"
         aria-busy="true"
         aria-label="Loading access"
       >

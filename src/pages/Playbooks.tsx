@@ -222,7 +222,7 @@ export default function Playbooks() {
   if (isLoading) {
     return (
       <PageLayout title="Script Playbooks" description="Curated collections of scripts">
-        <div className="flex items-center justify-center py-20">
+        <div className="flex items-center justify-center py-20 animate-in fade-in fill-mode-both [animation-delay:250ms]">
           <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
         </div>
       </PageLayout>

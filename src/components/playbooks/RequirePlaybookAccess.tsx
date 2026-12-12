@@ -37,7 +37,7 @@ export function RequirePlaybookAccess({ children }: { children: React.ReactNode 
   // Don't let RequireTier redirect before the collaborator check settles.
   if (user && playbookId && isLoading) {
     return (
-      <div className="flex min-h-[40vh] items-center justify-center py-12" aria-busy="true" aria-label="Loading access">
+      <div className="flex min-h-[40vh] items-center justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]" aria-busy="true" aria-label="Loading access">
         <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
       </div>
     );

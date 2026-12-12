@@ -56,7 +56,7 @@ export default function Roleplay() {
           <RoleplayDiagnostics scenario={selectedScenario} />
           <Suspense
             fallback={
-              <div className="flex items-center justify-center py-12">
+              <div className="flex items-center justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]">
                 <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
               </div>
             }

@@ -838,7 +838,7 @@ export default function PlaybookDetail() {
   if (!playbook && playbooksLoading) {
     return (
       <PageLayout title="Playbook" description="Loading playbook">
-        <div className="flex justify-center py-20"><Loader2 className="h-8 w-8 animate-spin text-muted-foreground" /></div>
+        <div className="flex justify-center py-20 animate-in fade-in fill-mode-both [animation-delay:250ms]"><Loader2 className="h-8 w-8 animate-spin text-muted-foreground" /></div>
       </PageLayout>
     );
   }
@@ -1153,7 +1153,7 @@ export default function PlaybookDetail() {
 
         {/* Items */}
         {isLoading || scriptsLoading || objectionsLoading ? (
-          <div className="flex justify-center py-12"><Loader2 className="h-8 w-8 animate-spin text-muted-foreground" /></div>
+          <div className="flex justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]"><Loader2 className="h-8 w-8 animate-spin text-muted-foreground" /></div>
         ) : itemsWithData.length === 0 ? (
           <Card className="text-center py-12 border-dashed">
             <CardContent>
