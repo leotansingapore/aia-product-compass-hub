@@ -2087,7 +2087,7 @@ function ScriptCard({ script, isAdmin, showCategory = true, onEdit, onDelete, is
                   onClick={(e) => { e.stopPropagation(); onTapSelect?.(script.id); }}
                 >
                   <GripVertical className="h-4 w-4" />
-                  <span className="text-[9px] font-medium leading-none opacity-0 group-hover:opacity-100 touch:opacity-100 transition-opacity">merge</span>
+                  <span className={`text-[9px] font-medium leading-none opacity-0 group-hover:opacity-100 touch:opacity-100 transition-opacity ${mergeSourceId === script.id && tapSelectMode ? "" : "text-muted-foreground group-hover:text-primary"}`}>merge</span>
                 </div>
               )}
               <cat.icon className="h-4 w-4 sm:h-5 sm:w-5 text-muted-foreground shrink-0 mt-0.5 sm:mt-0" />
