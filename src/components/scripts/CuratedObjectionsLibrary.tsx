@@ -480,10 +480,10 @@ export function CuratedObjectionsLibrary({
   }, []);
 
   return (
-    <Card className="mb-6 border border-border/60">
+    <section className="mb-6">
       <Collapsible open={open} onOpenChange={setOpen}>
         <CollapsibleTrigger asChild>
-          <CardHeader className="cursor-pointer hover:bg-muted/30 transition-colors py-4">
+          <CardHeader className="cursor-pointer rounded-lg hover:bg-muted/30 transition-colors px-1 py-4">
             <CardTitle className="flex items-center gap-3 text-base sm:text-lg font-serif">
               <BookMarked className="h-5 w-5 text-primary shrink-0" />
               <div className="flex-1 min-w-0">
@@ -501,7 +501,7 @@ export function CuratedObjectionsLibrary({
           </CardHeader>
         </CollapsibleTrigger>
         <CollapsibleContent>
-          <CardContent className="space-y-3 pt-0">
+          <CardContent className="space-y-3 px-0 pt-0">
             {/* Mastery progress bar + random drill */}
             <div className="rounded-xl border border-border/60 bg-gradient-to-br from-primary/5 via-card to-card p-3 sm:p-4 flex flex-wrap items-center gap-3">
               <div className="flex items-center gap-2.5 flex-1 min-w-0">
@@ -553,7 +553,7 @@ export function CuratedObjectionsLibrary({
                 screens, so re-searching from the middle otherwise meant scrolling
                 back to the top. It unpins where the library ends, which is the
                 right boundary: below that is a different section. */}
-            <div ref={searchBarRef} className="sticky top-[57px] md:top-12 z-20 -mx-3 sm:-mx-6 px-3 sm:px-6 py-2 bg-card">
+            <div ref={searchBarRef} className="sticky top-[57px] md:top-12 z-20 -mx-3 sm:-mx-6 px-3 sm:px-6 py-2 bg-background">
               {/* Inner wrapper carries `relative` for the icon and clear button —
                   it can't share a class list with `sticky`. */}
               <div className="relative">
@@ -680,6 +680,6 @@ export function CuratedObjectionsLibrary({
           </CardContent>
         </CollapsibleContent>
       </Collapsible>
-    </Card>
+    </section>
   );
 }
