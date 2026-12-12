@@ -188,7 +188,7 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
                       <h4 className="font-serif text-base sm:text-lg font-semibold text-foreground leading-tight">
                         "{obj.title}"
                       </h4>
-                      <Badge variant="outline" className={`text-[10px] uppercase tracking-wider ${FRAMEWORK_BADGE_STYLES[obj.framework]}`}>
+                      <Badge variant="outline" className={`text-xs ${FRAMEWORK_BADGE_STYLES[obj.framework]}`}>
                         {obj.framework === "skip-q" ? "Skip-Q" : `Framework ${obj.framework}`}
                       </Badge>
                       {isMastered && (
@@ -251,7 +251,7 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
 
             {drillMode && !revealed && (
               <div className="rounded-lg border-2 border-dashed border-primary/40 bg-primary/[0.02] p-4 sm:p-5 space-y-2">
-                <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-primary">
+                <div className="text-xs font-semibold text-primary">
                   Your turn: say it out loud
                 </div>
                 <p className="text-sm text-foreground/80">
@@ -270,14 +270,14 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
             {showScripts && (
               <>
                 <div className="rounded-lg bg-muted/40 border border-border/40 p-3">
-                  <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground mb-1">
+                  <div className="text-xs font-semibold text-muted-foreground mb-1">
                     Approach: {FRAMEWORK_NAMES[obj.framework]}
                   </div>
                   <p className="text-sm leading-relaxed text-foreground/85">{obj.approach}</p>
                 </div>
 
                 <div className="space-y-3">
-                  <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground flex items-center gap-1.5">
+                  <div className="text-xs font-semibold text-muted-foreground flex items-center gap-1.5">
                     <MessageSquare className="h-3 w-3" />
                     Scripts
                   </div>
@@ -286,7 +286,7 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
                     return (
                       <div key={id} className="rounded-lg border border-border/60 bg-card p-3 sm:p-4 space-y-2">
                         <div className="flex items-start justify-between gap-2">
-                          <div className="text-xs font-semibold text-primary uppercase tracking-wider">{s.label}</div>
+                          <div className="text-xs font-semibold text-primary">{s.label}</div>
                           <Button
                             size="sm"
                             variant="ghost"
@@ -316,7 +316,7 @@ function ObjectionCard({ obj, isMastered, onToggleMastered, drillSummon, searchS
                   <div className="rounded-lg border border-amber-500/40 bg-amber-500/5 p-3 flex gap-2.5">
                     <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
                     <div>
-                      <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-amber-700 dark:text-amber-300 mb-1">
+                      <div className="text-xs font-semibold text-amber-700 dark:text-amber-300 mb-1">
                         Watch out
                       </div>
                       <p className="text-sm leading-relaxed text-foreground/85">{obj.watchOut}</p>
