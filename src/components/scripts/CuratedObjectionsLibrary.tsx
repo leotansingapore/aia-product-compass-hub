@@ -27,6 +27,7 @@ import {
 import { Link, useNavigate } from "react-router-dom";
 import { CURATED_OBJECTIONS, FRAMEWORK_NAMES, type CuratedObjection } from "@/data/curatedObjections";
 import { useToast } from "@/hooks/use-toast";
+import { RollingNumber } from "@/components/RollingNumber";
 
 const MASTERY_KEY = "objections_mastered_v1";
 
@@ -507,12 +508,12 @@ export function CuratedObjectionsLibrary({
                 <div className="relative h-9 w-9 shrink-0">
                   <Sparkles className="h-9 w-9 text-primary/30" />
                   <div className="absolute inset-0 flex items-center justify-center text-[10px] font-bold tabular-nums text-primary">
-                    {masteredPct}%
+                    <RollingNumber value={masteredPct} />%
                   </div>
                 </div>
                 <div className="min-w-0">
                   <div className="text-sm font-semibold leading-tight">
-                    {masteredCount} / {total} mastered
+                    <RollingNumber value={masteredCount} /> / {total} mastered
                   </div>
                   <div className="text-[11px] text-muted-foreground leading-tight">
                     {masteredCount === total

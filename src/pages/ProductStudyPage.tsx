@@ -19,6 +19,7 @@ import type { QuizQuestion, QuestionCategory } from '@/types/questionBank';
 import { CATEGORY_LABELS } from '@/types/questionBank';
 import { useQuestionProgress, QUESTION_MASTERY_STREAK } from '@/hooks/useQuestionProgress';
 import type { StudyMode } from '@/components/study/StudyModePicker';
+import { RollingNumber } from "@/components/RollingNumber";
 type QuizSize = 10 | 25 | 50 | 100;
 
 function uniqueQuizPresets(poolLength: number): Array<{ preset: QuizSize; actual: number }> {
@@ -485,7 +486,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
                   <div className="flex items-center gap-1.5 text-sm">
                     <Trophy className="h-4 w-4 text-amber-500" aria-hidden />
                     <span className="tabular-nums text-muted-foreground">
-                      {studyBankMastery.masteredInBank} / {studyBank.length} mastered
+                      <RollingNumber value={studyBankMastery.masteredInBank} /> / {studyBank.length} mastered
                     </span>
                   </div>
                   <span className="text-sm font-semibold tabular-nums">

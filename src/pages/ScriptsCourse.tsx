@@ -19,6 +19,7 @@ import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { getReadLessonIds, markLessonRead } from "@/lib/scriptsCourseProgress";
 import { recordScriptVersionSnapshot } from "@/lib/scriptVersionHistory";
 import { cn } from "@/lib/utils";
+import { RollingNumber } from "@/components/RollingNumber";
 
 const ScriptEditorDialog = lazy(() =>
   import("@/components/scripts/ScriptEditorDialog").then((m) => ({ default: m.ScriptEditorDialog })),
@@ -137,7 +138,7 @@ export default function ScriptsCourse() {
                 <p className="text-sm font-medium">
                   {allRead ? "Course complete" : `Lesson ${activeIndex + 1} of ${lessons.length}`}
                 </p>
-                <p className="text-xs text-muted-foreground">{readCount}/{lessons.length} read</p>
+                <p className="text-xs text-muted-foreground"><RollingNumber value={readCount} />/{lessons.length} read</p>
               </div>
               <Progress value={(readCount / lessons.length) * 100} className="h-1.5" />
             </div>

@@ -86,12 +86,13 @@ function LtBadge() {
   const { data } = useLearningTrackOverallProgress(user?.id);
   const pct = data?.combinedPct ?? 0;
   if (pct === 0 || pct === 100) return null;
-  return <span className="ml-auto text-xs text-muted-foreground">{pct}%</span>;
+  return <span className="ml-auto text-xs text-muted-foreground"><RollingNumber value={pct} />%</span>;
 }
 import { useAdmin } from "@/hooks/useAdmin";
 import { useViewMode } from "@/components/admin/AdminViewSwitcher";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "@/hooks/use-toast";
+import { RollingNumber } from "@/components/RollingNumber";
 
 
 const allResourceItems = [

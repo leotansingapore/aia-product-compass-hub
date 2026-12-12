@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { useVideoProgress } from "@/hooks/useVideoProgress";
+import { RollingNumber } from "@/components/RollingNumber";
 
 interface LessonProgressChipProps {
   productId: string;
@@ -54,7 +55,7 @@ export function LessonProgressChip({ productId, totalLessons, onDarkSurface }: L
       <span className="whitespace-nowrap tabular-nums">
         {completed}/{totalLessons}
         <span className={onDarkSurface ? "ml-1 text-white/70" : "ml-1 text-muted-foreground"}>
-          · {pct}%
+          · <RollingNumber value={pct} />%
         </span>
       </span>
     </div>

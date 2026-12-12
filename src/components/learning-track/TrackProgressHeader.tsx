@@ -3,6 +3,7 @@ import { useLearningTrackProgress } from "@/hooks/learning-track/useLearningTrac
 import { cn } from "@/lib/utils";
 import { isModuleFolder } from "@/lib/learning-track/moduleGrouping";
 import type { LearningTrackPhase, Track } from "@/types/learning-track";
+import { RollingNumber } from "@/components/RollingNumber";
 
 interface Props {
   track: Track;
@@ -39,7 +40,7 @@ export function TrackProgressHeader({ track, phases }: Props) {
             pct === 0 ? "text-muted-foreground" : "font-semibold"
           )}
         >
-          {pct === 0 ? "Not started" : `${pct}% complete`}
+          {pct === 0 ? "Not started" : <><RollingNumber value={pct} />% complete</>}
         </span>
       </div>
       <div className="relative h-2.5 w-full overflow-hidden rounded-full bg-muted">
