@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
 import {
@@ -182,6 +182,7 @@ export function GlobalSearchDialog({
   const navigate = useNavigate();
   const [query, setQuery] = useState("");
   const debouncedQuery = useDebounced(query, 200);
+  const returnTo = useRef<HTMLElement | null>(null);
 
   const { can, isAdminBypass, lowestTierFor } = useFeatureAccess();
   const { isAdmin } = useAdmin();
@@ -734,7 +735,19 @@ export function GlobalSearchDialog({
   return (
     <Dialog open={open} onOpenChange={handleOpenChange}>
       {/* The built-in close button becomes a full-height square at the end of the search row, so it no longer sits on the field. */}
-      <DialogContent className="max-w-2xl overflow-hidden p-0 shadow-lg [&>button]:right-0 [&>button]:top-0 [&>button]:flex [&>button]:h-12 [&>button]:w-12 [&>button]:items-center [&>button]:justify-center">
+      <DialogContent
+        className="max-w-2xl overflow-hidden p-0 shadow-lg [&>button]:right-0 [&>button]:top-0 [&>button]:flex [&>button]:h-12 [&>button]:w-12 [&>button]:items-center [&>button]:justify-center"
+        // Runs before focus moves in, so this is what had focus when Cmd+K or a search button opened the palette.
+        onOpenAutoFocus={() => {
+          returnTo.current = document.activeElement as HTMLElement | null;
+        }}
+        // No Radix trigger, so hand focus back ourselves, unless something else already took it or the opener left the page.
+        onCloseAutoFocus={(e) => {
+          e.preventDefault();
+          const el = returnTo.current;
+          if (document.activeElement === document.body && el?.isConnected) el.focus();
+        }}
+      >
         <DialogTitle className="sr-only">Search everything</DialogTitle>
         <Command
           shouldFilter={false}
