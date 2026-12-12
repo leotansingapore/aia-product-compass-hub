@@ -4,7 +4,9 @@ import { AdminLayout } from '@/components/layout/AdminLayout';
 import { PlatformControls } from '@/components/admin/PlatformControls';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Button } from '@/components/ui/button';
-import { Pencil, ArrowRight } from 'lucide-react';
+import { Pencil, ArrowRight, ChevronRight } from 'lucide-react';
+import { cn } from '@/lib/utils';
+import { useTabScrollHints } from '@/hooks/useTabScrollHints';
 import { NeedsYouStrip, CountBadge, useAdminNeedsYou } from '@/components/admin/NeedsYouStrip';
 
 // Each admin panel is heavy (data tables, charts, mutations). The dashboard
@@ -40,7 +42,7 @@ export default function AdminDashboard() {
   const [tab, setTab] = useStickyTab('tab', 'admin-tab', ADMIN_TABS, 'users');
   const needsYou = useAdminNeedsYou();
   const tabListRef = useRef<HTMLDivElement>(null);
-  // The tab row scrolls sideways on a phone, so a link to a later tab (?tab=feedback) opened with it out of sight.
+  // The tab row scrolls sideways when it does not fit, so a link to a later tab (?tab=feedback) opened with it out of sight.
   useEffect(() => {
     const list = tabListRef.current;
     const active = list?.querySelector<HTMLElement>('[data-state="active"]');
@@ -51,6 +53,7 @@ export default function AdminDashboard() {
   // for it, and the SQL behind it answers only the same account.
   const { user } = useSimplifiedAuth();
   const showProduct = isProductAnalyticsAdmin(user?.id);
+  const { canScrollRight, maskClass } = useTabScrollHints(tabListRef, showProduct);
 
   return (
     <AdminLayout
@@ -102,7 +105,7 @@ export default function AdminDashboard() {
       </div>
       <Tabs value={tab} onValueChange={setTab}>
         <div className="relative -mx-1 sm:mx-0 mb-4 sm:mb-6">
-          <TabsList ref={tabListRef} className="w-full h-auto gap-0 !bg-transparent !p-0 border-b border-border rounded-none justify-start flex overflow-x-auto sm:flex-wrap scrollbar-none px-1 sm:px-0">
+          <TabsList ref={tabListRef} className={cn("w-full h-auto gap-0 !bg-transparent !p-0 border-b border-border rounded-none justify-start flex overflow-x-auto scrollbar-none px-1 sm:px-0", maskClass)}>
           <TabsTrigger
             value="users"
             className="flex items-center gap-1.5 flex-none rounded-none whitespace-nowrap border-b-2 border-transparent bg-transparent px-4 py-2.5 text-muted-foreground shadow-none data-[state=active]:border-primary data-[state=active]:bg-transparent data-[state=active]:text-primary data-[state=active]:shadow-none hover:text-foreground"
@@ -171,10 +174,16 @@ export default function AdminDashboard() {
             </TabsTrigger>
           )}
           </TabsList>
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-background to-transparent sm:hidden"
-          />
+          {canScrollRight && (
+            <button
+              type="button"
+              aria-label="Scroll tabs right"
+              onClick={() => tabListRef.current?.scrollBy({ left: 200, behavior: 'smooth' })}
+              className="absolute right-0 top-0 flex h-11 w-11 items-center justify-center bg-background/90 backdrop-blur-sm text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset"
+            >
+              <ChevronRight className="h-4 w-4" aria-hidden />
+            </button>
+          )}
         </div>
 
         <TabsContent value="users">
