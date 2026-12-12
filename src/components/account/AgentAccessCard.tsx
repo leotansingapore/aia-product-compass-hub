@@ -88,7 +88,7 @@ export function AgentAccessCard() {
 
   async function revokeApp(id: string, name: string) {
     const { error } = await db.rpc("oauth_revoke_token", { p_id: id });
-    if (error) { toast.error(error.message); return; }
+    if (error) { console.error(error); toast.error(`Couldn't disconnect "${name}". Check your connection and try again.`); return; }
     toast.success(`Disconnected "${name}"`);
     load();
   }
@@ -105,7 +105,7 @@ export function AgentAccessCard() {
       p_expires_in_days: expiryDays === "never" ? null : Number(expiryDays),
     });
     setCreating(false);
-    if (error) { toast.error(error.message); return; }
+    if (error) { console.error(error); toast.error("Couldn't create the key. Check your connection and try again."); return; }
     const row = Array.isArray(data) ? data[0] : data;
     setFreshKey(row?.raw_key ?? null);
     setNewName("");
@@ -117,7 +117,7 @@ export function AgentAccessCard() {
 
   async function revokeKey(id: string, name: string) {
     const { error } = await db.rpc("api_revoke_key", { p_id: id });
-    if (error) { toast.error(error.message); return; }
+    if (error) { console.error(error); toast.error(`Couldn't revoke "${name}". Check your connection and try again.`); return; }
     toast.success(`Revoked "${name}"`);
     load();
   }

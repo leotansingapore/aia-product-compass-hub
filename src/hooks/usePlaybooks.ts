@@ -205,7 +205,8 @@ export function usePlaybookItems(playbookId: string | null) {
         } as any);
       if (error) {
         if (error.code === '23505') throw new Error('Item already in playbook');
-        throw error;
+        console.error(error);
+        throw new Error("Couldn't add it to the playbook. Check your connection and try again.");
       }
     },
     onSuccess: () => {

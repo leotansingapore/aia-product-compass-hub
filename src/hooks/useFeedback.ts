@@ -67,7 +67,8 @@ export function useFeedback() {
 
       return true;
     } catch (e: any) {
-      toast({ title: 'Submission failed', description: e.message, variant: 'destructive' });
+      console.error('Feedback submit failed:', e);
+      toast({ title: "Couldn't send your feedback", description: 'Check your connection and try again.', variant: 'destructive' });
       return false;
     } finally {
       setSubmitting(false);

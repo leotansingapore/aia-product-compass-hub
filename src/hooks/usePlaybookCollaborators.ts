@@ -87,7 +87,8 @@ export function usePlaybookCollaborators(playbookId: string | null | undefined) 
         .insert({ playbook_id: playbookId, user_id: targetUserId, granted_by: user.id });
       if (error) {
         if (error.code === '23505') throw new Error('User already has edit access');
-        throw error;
+        console.error(error);
+        throw new Error("Couldn't grant access. Check your connection and try again.");
       }
     },
     onSuccess: () => {
@@ -147,7 +148,8 @@ export function usePlaybookCollaborators(playbookId: string | null | undefined) 
         });
       if (error) {
         if (error.code === '23505') throw new Error('You have already requested access');
-        throw error;
+        console.error(error);
+        throw new Error("Couldn't send the request. Check your connection and try again.");
       }
     },
     onSuccess: () => {

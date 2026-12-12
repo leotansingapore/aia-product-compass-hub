@@ -367,7 +367,8 @@ export default function PeerSubmissionsGallery({
       .select("id");
     setBusyId(null);
     if (error || !updated?.length) {
-      toast.error(`Couldn't update: ${error?.message ?? "you may not have permission"}`);
+      if (error) console.error(error);
+      toast.error(error ? "Couldn't update. Check your connection and try again." : "Couldn't update: you may not have permission");
       return;
     }
     toast.success(next ? "Hidden from cohort" : "Shown to cohort");

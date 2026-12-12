@@ -182,7 +182,8 @@ export default function InlineAssignment({
       toast.success('Assignment submitted successfully');
       onComplete();
     } catch (err: any) {
-      toast.error(err.message ?? 'Failed to submit assignment');
+      console.error('Assignment submit failed:', err);
+      toast.error("Couldn't submit your assignment. Check your connection and try again.");
     } finally {
       setIsSubmitting(false);
     }
