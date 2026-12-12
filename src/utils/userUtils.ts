@@ -11,6 +11,13 @@ export const getDisplayName = (user: NamedUser) => {
     user.email.split('@')[0];
 };
 
+/** Avatar initial: the first letter or digit, whole even outside the basic plane (charAt(0) halves an emoji or 𠮷),
+ *  so "🌸 Rachel" reads R; a name with no letter keeps its first character. */
+export const nameInitial = (name?: string | null) => {
+  const s = name?.trim() ?? '';
+  return (s.match(/[\p{L}\p{N}]/u)?.[0] ?? [...s][0] ?? '').toUpperCase();
+};
+
 export const formatDate = (dateString: string) => {
   return new Date(dateString).toLocaleDateString('en-US', {
     month: 'short',

@@ -11,6 +11,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import { AVATAR_ALLOWED_MIME_TYPES, validateAvatarFile } from "@/lib/avatarUpload";
+import { nameInitial } from "@/utils/userUtils";
 import { Upload, Save, X } from "lucide-react";
 
 const profileSchema = z.object({
@@ -183,7 +184,7 @@ export function ProfileForm({ profile, onSave, onCancel }: ProfileFormProps) {
           <Avatar className="h-20 w-20">
             <AvatarImage src={profile?.avatar_url || undefined} />
             <AvatarFallback className="text-lg">
-              {profile?.display_name?.charAt(0)?.toUpperCase() || 'U'}
+              {nameInitial(profile?.display_name) || 'U'}
             </AvatarFallback>
           </Avatar>
           <div>

@@ -1,7 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
-import { getDisplayName } from "@/utils/userUtils";
+import { getDisplayName, nameInitial } from "@/utils/userUtils";
 
 /** Both profile caches sit under this prefix, so `setQueriesData({ queryKey: myProfileKey(id) }, row)` after a save updates the sheet, /account and every header at once. */
 export const myProfileKey = (id?: string) => ["my-profile", id];
@@ -44,5 +44,5 @@ export function useMyName() {
   // A profile name is shown as typed; only the email fallback gets a capital first letter.
   const local = user.email?.split("@")[0] ?? "";
   const name = getDisplayName({ email: "", profile }) || local.charAt(0).toUpperCase() + local.slice(1);
-  return { name, initial: (name.charAt(0) || "U").toUpperCase() };
+  return { name, initial: nameInitial(name) || "U" };
 }

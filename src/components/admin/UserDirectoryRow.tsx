@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 import type { UnifiedUser } from "@/hooks/useUserManagement";
 import { SendEmailDialog } from "./SendEmailDialog";
-import { getDisplayName, getRoleBadgeVariant } from "@/utils/userUtils";
+import { getDisplayName, getRoleBadgeVariant, nameInitial } from "@/utils/userUtils";
 import { TierBadge } from "@/components/tier/TierBadge";
 import { TierControl } from "@/components/admin/TierControl";
 
@@ -281,7 +281,7 @@ export function UserDirectoryRow({ user, isSelected, onSelect, onUpdate }: UserD
       <Avatar className="h-10 w-10">
         <AvatarImage src={user.profile?.avatar_url || undefined} />
         <AvatarFallback>
-          {displayName.charAt(0).toUpperCase()}
+          {nameInitial(displayName)}
         </AvatarFallback>
       </Avatar>
       

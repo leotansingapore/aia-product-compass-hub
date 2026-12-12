@@ -49,13 +49,14 @@ const tierConfig = [
 ];
 
 function initialsOf(name: string): string {
+  // Whole letters per word, so a leading emoji or a character like 𠮷 is never cut in half.
   return (
     name
       .split(" ")
-      .map((n) => n[0])
+      .map((n) => n.match(/[\p{L}\p{N}]/u)?.[0])
       .filter(Boolean)
-      .join("")
       .slice(0, 2)
+      .join("")
       .toUpperCase() || "?"
   );
 }

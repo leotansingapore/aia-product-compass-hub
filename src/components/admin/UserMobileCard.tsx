@@ -25,7 +25,7 @@ import {
 } from "lucide-react";
 import { UnifiedUser } from '@/hooks/useUserManagement';
 import { useUserActions } from '@/hooks/useUserActions';
-import { getDisplayName, getStatusConfig, getRoleBadgeVariant, AVAILABLE_STATUSES, AVAILABLE_ADMIN_ROLES, STATUS_ACTION_LABELS } from '@/utils/userUtils';
+import { getDisplayName, nameInitial, getStatusConfig, getRoleBadgeVariant, AVAILABLE_STATUSES, AVAILABLE_ADMIN_ROLES, STATUS_ACTION_LABELS } from '@/utils/userUtils';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from '@/hooks/use-toast';
 import { TierBadge } from '@/components/tier/TierBadge';
@@ -144,7 +144,7 @@ export const UserMobileCard = memo(function UserMobileCard({
           <Avatar className="h-10 w-10 flex-shrink-0">
             <AvatarImage src={user.profile?.avatar_url || undefined} />
             <AvatarFallback className="text-sm">
-              {getDisplayName(user).charAt(0).toUpperCase()}
+              {nameInitial(getDisplayName(user))}
             </AvatarFallback>
           </Avatar>
           

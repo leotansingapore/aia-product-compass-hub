@@ -9,7 +9,7 @@ import { useState } from "react";
 import { TierBadge } from "@/components/tier/TierBadge";
 import { TierControl } from "@/components/admin/TierControl";
 import { normalizeTier } from "@/lib/tiers";
-import { getDisplayName } from "@/utils/userUtils";
+import { getDisplayName, nameInitial } from "@/utils/userUtils";
 
 interface User {
   id: string;
@@ -143,7 +143,7 @@ export function UserCard({ user, onRoleUpdate }: UserCardProps) {
       <Avatar className="h-10 w-10 sm:h-12 sm:w-12 flex-shrink-0">
         <AvatarImage src={user.profile?.avatar_url || undefined} />
         <AvatarFallback>
-          {displayName.charAt(0).toUpperCase()}
+          {nameInitial(displayName)}
         </AvatarFallback>
       </Avatar>
 

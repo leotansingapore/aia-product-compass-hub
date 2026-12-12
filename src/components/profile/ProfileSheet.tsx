@@ -1,7 +1,7 @@
 import { useState, useEffect, useMemo } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { myProfileKey, useMyProfile } from "@/hooks/useMyName";
-import { getDisplayName } from "@/utils/userUtils";
+import { getDisplayName, nameInitial } from "@/utils/userUtils";
 import { useNavigate } from "react-router-dom";
 import { leaveOverlay, useBackCloses } from "@/hooks/useBackCloses";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
@@ -261,7 +261,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
   };
 
   const displayName = getDisplayName({ email: user?.email ?? '', profile }) || 'User';
-  const initials = displayName.charAt(0).toUpperCase();
+  const initials = nameInitial(displayName);
 
   const tierComplete = tierStats.total > 0 && tierStats.done === tierStats.total;
 

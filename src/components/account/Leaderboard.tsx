@@ -5,6 +5,7 @@ import { Trophy, Medal, Award } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { cn } from "@/lib/utils";
+import { nameInitial } from "@/utils/userUtils";
 
 interface LeaderboardEntry {
   user_id: string;
@@ -107,7 +108,7 @@ export function Leaderboard() {
                 <Avatar className="h-8 w-8 shrink-0">
                   <AvatarImage src={entry.avatar_url || undefined} />
                   <AvatarFallback className="text-xs font-semibold bg-primary/10 text-primary">
-                    {entry.display_name.charAt(0).toUpperCase()}
+                    {nameInitial(entry.display_name)}
                   </AvatarFallback>
                 </Avatar>
 

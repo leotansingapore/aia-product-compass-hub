@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { Badge } from '@/components/ui/badge';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
-import { getDisplayName } from '@/utils/userUtils';
+import { getDisplayName, nameInitial } from '@/utils/userUtils';
 import {
   Dialog,
   DialogContent,
@@ -159,7 +159,7 @@ function RequestRow({ request, evidence }: { request: TierUpgradeRequestWithProf
   const { approve, reject, isPending } = useAdminTierRequests(request.status);
 
   const name = displayName(request);
-  const initial = name.charAt(0).toUpperCase();
+  const initial = nameInitial(name);
   const isPendingStatus = request.status === 'pending';
   // Approve waits for the learner's progress, and stays off when the learner has already moved off the request's starting tier.
   const canApprove = evidence.kind === 'ready' && !outOfDateTier(request.from_tier, evidence.evidence.progress?.tier);
