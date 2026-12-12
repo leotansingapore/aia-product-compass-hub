@@ -351,7 +351,7 @@ export function FlowDiagram({ flow }: Props) {
 
       {/* Branch detail sheet — opens when a branch node is clicked */}
       <Sheet open={!!openBranch} onOpenChange={(o) => !o && setOpenBranch(null)}>
-        <SheetContent side="right" className="w-full sm:max-w-lg overflow-y-auto">
+        <SheetContent side="right" className="w-full sm:max-w-lg overflow-y-auto data-[state=open]:duration-300">
           {openBranch && (
             <>
               <SheetHeader>

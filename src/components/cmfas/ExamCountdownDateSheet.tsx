@@ -43,7 +43,7 @@ export function ExamCountdownDateSheet({ open, onOpenChange }: ExamCountdownDate
 
   return (
     <Sheet open={open} onOpenChange={onOpenChange}>
-      <SheetContent side="right" className="sm:max-w-md">
+      <SheetContent side="right" className="sm:max-w-md data-[state=open]:duration-300">
         <SheetHeader>
           <SheetTitle>Target exam date</SheetTitle>
           <SheetDescription>

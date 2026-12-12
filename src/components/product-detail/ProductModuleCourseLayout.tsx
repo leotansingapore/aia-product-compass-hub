@@ -1216,7 +1216,7 @@ export function ProductModuleCourseLayout({
           <SheetContent
             ref={outlineSheetRef}
             side="right"
-            className="flex h-full w-full max-w-[100vw] flex-col gap-0 overflow-y-auto p-4 pt-6 sm:max-w-md sm:p-6"
+            className="flex h-full w-full max-w-[100vw] flex-col gap-0 overflow-y-auto p-4 pt-6 sm:max-w-md sm:p-6 data-[state=open]:duration-300"
             id={OUTLINE_SHEET_ID}
             onOpenAutoFocus={(e) => {
               // Open on the current lesson, not the search box: a focused search

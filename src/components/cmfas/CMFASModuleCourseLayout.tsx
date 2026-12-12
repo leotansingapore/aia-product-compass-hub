@@ -625,7 +625,7 @@ export function CMFASModuleCourseLayout({
         <Sheet open={outlineOpen} onOpenChange={setOutlineOpen}>
           <SheetContent
             side="right"
-            className="flex h-full w-full max-w-[100vw] flex-col gap-0 overflow-y-auto p-4 pt-6 sm:max-w-md sm:p-6"
+            className="flex h-full w-full max-w-[100vw] flex-col gap-0 overflow-y-auto p-4 pt-6 sm:max-w-md sm:p-6 data-[state=open]:duration-300"
             id={OUTLINE_SHEET_ID}
           >
             <SheetHeader>

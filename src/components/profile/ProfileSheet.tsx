@@ -268,7 +268,7 @@ export function ProfileSheet({ open, onOpenChange }: ProfileSheetProps) {
   return (
     <>
     <Sheet open={open} onOpenChange={onOpenChange}>
-      <SheetContent side="right" className="w-full sm:max-w-md overflow-y-auto p-0">
+      <SheetContent side="right" className="w-full sm:max-w-md overflow-y-auto p-0 data-[state=open]:duration-300">
         <SheetHeader className="p-6 pb-4">
           <SheetTitle>My Profile</SheetTitle>
         </SheetHeader>

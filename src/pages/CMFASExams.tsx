@@ -431,7 +431,7 @@ export default function CMFASExams() {
           <Sheet open={createModuleOpen} onOpenChange={setCreateModuleOpen}>
             <SheetContent
               side="right"
-              className="flex w-full flex-col gap-0 overflow-y-auto sm:max-w-md"
+              className="flex w-full flex-col gap-0 overflow-y-auto sm:max-w-md data-[state=open]:duration-300"
             >
               <SheetHeader className="text-left">
                 <SheetTitle>Create new module</SheetTitle>

@@ -874,7 +874,7 @@ export default function ScriptFlows() {
 
           {/* Mobile Script Preview Sheet */}
           <Sheet open={mobilePreviewOpen} onOpenChange={setMobilePreviewOpen}>
-            <SheetContent side="bottom" className="h-[60vh] flex flex-col p-0 rounded-t-2xl">
+            <SheetContent side="bottom" className="h-[60vh] flex flex-col p-0 rounded-t-2xl data-[state=open]:duration-300">
               <SheetHeader className="sr-only">
                 <SheetTitle>Node Preview</SheetTitle>
               </SheetHeader>

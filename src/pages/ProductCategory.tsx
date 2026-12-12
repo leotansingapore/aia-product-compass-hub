@@ -611,7 +611,7 @@ export default function ProductCategory() {
           <Sheet open={createModuleOpen} onOpenChange={setCreateModuleOpen}>
             <SheetContent
               side="right"
-              className="flex w-full flex-col gap-0 sm:max-w-md overflow-y-auto"
+              className="flex w-full flex-col gap-0 sm:max-w-md overflow-y-auto data-[state=open]:duration-300"
             >
               <SheetHeader className="text-left">
                 <SheetTitle>Create new module</SheetTitle>
