@@ -3645,9 +3645,11 @@ export default function ScriptsDatabase() {
         toast.error('Failed to add script');
       }
     } else {
-      toast.success('Script added to playbook');
+      toast.success('Script added to playbook', {
+        action: { label: 'Open playbook', onClick: () => navigate(`/playbooks/${playbookId}`) },
+      });
     }
-  }, []);
+  }, [navigate]);
 
   const handleCreatePlaybookAndAdd = useCallback(async (title: string, scriptId: string) => {
     createPlaybook.mutate({ title }, {
@@ -3659,12 +3661,14 @@ export default function ScriptsDatabase() {
           if (error) {
             toast.error('Playbook created but failed to add script');
           } else {
-            toast.success(`Created "${title}" and added script`);
+            toast.success(`Created "${title}" and added script`, {
+              action: { label: 'Open playbook', onClick: () => navigate(`/playbooks/${data.id}`) },
+            });
           }
         }
       }
     });
-  }, [createPlaybook]);
+  }, [createPlaybook, navigate]);
   
   const [editorOpen, setEditorOpen] = useState(false);
   const [editingScript, setEditingScript] = useState<ScriptEntry | null>(null);
