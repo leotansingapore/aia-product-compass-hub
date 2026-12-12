@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { useState, useMemo } from "react";
 import {
   ArrowLeft,
@@ -143,7 +144,7 @@ export function AdminTrackView({
                     <DropdownMenuSeparator />
                     <DropdownMenuItem
                       className="text-destructive focus:text-destructive"
-                      onClick={() => { if (confirm(`Delete "${phase.title}"? This will delete all modules and lessons inside.`)) deletePhaseTop.mutate(phase.id); }}
+                      onClick={async () => { if (await confirmAction({ title: `Delete "${phase.title}"?`, description: "Every module and lesson inside it is deleted too.", confirmLabel: "Delete" })) deletePhaseTop.mutate(phase.id); }}
                     >
                       <Trash2 className="h-3.5 w-3.5 mr-2" /> Delete
                     </DropdownMenuItem>
@@ -464,7 +465,7 @@ function CourseEditor({
                   {isPublished ? <ArchiveRestore className="h-3.5 w-3.5 mr-2" /> : <Globe className="h-3.5 w-3.5 mr-2" />}
                   {isPublished ? "Unpublish" : "Publish"}
                 </DropdownMenuItem>
-                <DropdownMenuItem className="text-destructive focus:text-destructive" onClick={() => { if (confirm(`Delete "${phase.title}"?`)) deletePhase.mutate(phase.id, { onSuccess: onBack }); }}>
+                <DropdownMenuItem className="text-destructive focus:text-destructive" onClick={async () => { if (await confirmAction({ title: `Delete "${phase.title}"?`, description: "This cannot be undone.", confirmLabel: "Delete track" })) deletePhase.mutate(phase.id, { onSuccess: onBack }); }}>
                   <Trash2 className="h-3.5 w-3.5 mr-2" /> Delete track
                 </DropdownMenuItem>
               </DropdownMenuContent>
@@ -583,7 +584,7 @@ function CourseEditor({
                     {isPublished ? <ArchiveRestore className="h-3.5 w-3.5 mr-2" /> : <Globe className="h-3.5 w-3.5 mr-2" />}
                     {isPublished ? "Unpublish" : "Publish"}
                   </DropdownMenuItem>
-                  <DropdownMenuItem className="text-destructive focus:text-destructive" onClick={() => { if (confirm(`Delete "${phase.title}"?`)) deletePhase.mutate(phase.id, { onSuccess: onBack }); }}>
+                  <DropdownMenuItem className="text-destructive focus:text-destructive" onClick={async () => { if (await confirmAction({ title: `Delete "${phase.title}"?`, description: "This cannot be undone.", confirmLabel: "Delete track" })) deletePhase.mutate(phase.id, { onSuccess: onBack }); }}>
                     <Trash2 className="h-3.5 w-3.5 mr-2" /> Delete track
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -822,7 +823,7 @@ function SidebarModuleHeader({
           }}>
             <FileText className="h-3.5 w-3.5 mr-2" /> Convert to lesson
           </DropdownMenuItem>
-          <DropdownMenuItem className="text-destructive focus:text-destructive" onClick={() => { if (confirm(`Delete module "${item.title}" and all its lessons?`)) deleteItem.mutate(item.id); }}>
+          <DropdownMenuItem className="text-destructive focus:text-destructive" onClick={async () => { if (await confirmAction({ title: `Delete module "${item.title}"?`, description: "All its lessons are deleted too.", confirmLabel: "Delete module" })) deleteItem.mutate(item.id); }}>
             <Trash2 className="h-3.5 w-3.5 mr-2" /> Delete module
           </DropdownMenuItem>
         </DropdownMenuContent>
@@ -921,7 +922,7 @@ function SidebarLesson({
               <Folder className="h-3.5 w-3.5 mr-2" /> Convert to module
             </DropdownMenuItem>
           )}
-          <DropdownMenuItem className="text-destructive focus:text-destructive" onClick={() => { if (confirm(`Delete "${item.title}"?`)) deleteItem.mutate(item.id); }}>
+          <DropdownMenuItem className="text-destructive focus:text-destructive" onClick={async () => { if (await confirmAction({ title: `Delete "${item.title}"?`, description: "This cannot be undone.", confirmLabel: "Delete" })) deleteItem.mutate(item.id); }}>
             <Trash2 className="h-3.5 w-3.5 mr-2" /> Delete
           </DropdownMenuItem>
         </DropdownMenuContent>

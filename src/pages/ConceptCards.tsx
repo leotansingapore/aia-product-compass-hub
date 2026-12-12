@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { lazy, Suspense, useState, useMemo, useRef } from 'react';
 import { useUrlFilters } from '@/hooks/useUrlFilters';
 import { PageLayout } from '@/components/layout/PageLayout';
@@ -412,7 +413,7 @@ export default function ConceptCardsPage() {
     : filtered;
 
   const handleDelete = async (id: string) => {
-    if (!confirm('Delete this concept card?')) return;
+    if (!(await confirmAction({ title: "Delete this concept card?", description: "This cannot be undone.", confirmLabel: "Delete card" }))) return;
     const ok = await deleteCard(id);
     if (ok) refetch();
   };

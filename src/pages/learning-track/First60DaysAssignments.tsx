@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   ArrowLeft,
@@ -716,7 +717,7 @@ function SubmittedSummary({
 }) {
   const [deleting, setDeleting] = useState(false);
   const handleDelete = async () => {
-    if (!window.confirm("Delete this submission? This can't be undone.")) return;
+    if (!(await confirmAction({ title: "Delete this submission?", description: "This cannot be undone.", confirmLabel: "Delete submission" }))) return;
     setDeleting(true);
     try {
       // `.select("id")`: an RLS-blocked delete returns error === null with zero

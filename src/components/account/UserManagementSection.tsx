@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { useState, useEffect } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -182,9 +183,7 @@ export function UserManagementSection() {
       return;
     }
 
-    const confirmDelete = window.confirm(
-      `Are you sure you want to delete ${selectedUsers.size} user(s)? This action cannot be undone.`
-    );
+    const confirmDelete = await confirmAction({ title: `Delete ${selectedUsers.size} user(s)?`, description: "This cannot be undone.", confirmLabel: "Delete users" });
 
     if (!confirmDelete) return;
 

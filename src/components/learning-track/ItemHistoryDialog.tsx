@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { formatDistanceToNow } from "date-fns";
@@ -18,9 +19,9 @@ export function ItemHistoryDialog({ open, onClose, itemId, itemTitle }: Props) {
   const { data: revisions, isLoading } = useItemRevisions(itemId, open);
   const revert = useRevertItemRevision();
 
-  const handleRevert = (rev: ItemRevision) => {
+  const handleRevert = async (rev: ItemRevision) => {
     const when = formatDistanceToNow(new Date(rev.created_at), { addSuffix: true });
-    if (!confirm(`Revert "${itemTitle}" to the version from ${when}? Current state will be saved as a new revision.`))
+    if (!(await confirmAction({ title: `Revert "${itemTitle}" to the version from ${when}?`, description: "The current state is saved as a new revision first.", confirmLabel: "Revert", destructive: false })))
       return;
     revert.mutate(rev, { onSuccess: () => onClose() });
   };

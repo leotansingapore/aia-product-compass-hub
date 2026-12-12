@@ -1,4 +1,5 @@
-import type { ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { setConfirmHost, type ConfirmRequest } from "@/lib/confirmAction";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -52,14 +53,21 @@ export function ConfirmActionDialog({
   destructive = true,
   onConfirm,
 }: ConfirmActionDialogProps) {
+  const opener = useRef<HTMLElement | null>(null);
   const visible = items?.slice(0, MAX_VISIBLE_ITEMS) ?? [];
   const overflow = (items?.length ?? 0) - visible.length;
 
   return (
     <AlertDialog open={open} onOpenChange={onOpenChange}>
-      <AlertDialogContent>
+      <AlertDialogContent
+        // Opened from state, not an AlertDialogTrigger, so Radix has nothing to refocus: hand focus back to the opener.
+        onOpenAutoFocus={() => { opener.current = document.activeElement as HTMLElement | null; }}
+        onCloseAutoFocus={(e) => {
+          if (opener.current?.isConnected) { e.preventDefault(); opener.current.focus(); }
+        }}
+      >
         <AlertDialogHeader>
-          <AlertDialogTitle className="flex items-center gap-2">
+          <AlertDialogTitle className="flex items-center justify-center gap-2 sm:justify-start">
             <AlertCircle
               className={cn("h-5 w-5", destructive ? "text-destructive" : "text-amber-500")}
             />
@@ -100,5 +108,39 @@ export function ConfirmActionDialog({
         </AlertDialogFooter>
       </AlertDialogContent>
     </AlertDialog>
+  );
+}
+
+/** Shows the dialog for confirmAction(); mount once at the app root. */
+export function ConfirmActionHost() {
+  const [req, setReq] = useState<ConfirmRequest | null>(null);
+  const [open, setOpen] = useState(false);
+  const resolver = useRef<((ok: boolean) => void) | null>(null);
+
+  useEffect(() => {
+    setConfirmHost((next, resolve) => {
+      resolver.current?.(false); // a second ask replaces an unanswered one
+      resolver.current = resolve;
+      setReq(next);
+      setOpen(true);
+    });
+    return () => setConfirmHost(null);
+  }, []);
+
+  const settle = (ok: boolean) => {
+    resolver.current?.(ok);
+    resolver.current = null;
+    setOpen(false);
+  };
+
+  // req stays set after closing so the dialog keeps its text while it animates out.
+  if (!req) return null;
+  return (
+    <ConfirmActionDialog
+      {...req}
+      open={open}
+      onOpenChange={(o) => { if (!o) settle(false); }}
+      onConfirm={() => settle(true)}
+    />
   );
 }

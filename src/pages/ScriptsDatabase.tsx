@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef, useCallback } from "react";
 import { copyRichContent } from "@/lib/copy-rich-content";
 import { toScriptSlug, resolveScriptSlug } from "@/lib/scriptSlug";
@@ -1502,9 +1503,9 @@ function MobileVersionSelector({
     );
   };
 
-  const deleteActiveUv = () => {
+  const deleteActiveUv = async () => {
     if (!isUv || !activeUv) return;
-    if (!confirm(`Delete version "${activeUv.author_name}"? This cannot be undone.`)) return;
+    if (!(await confirmAction({ title: `Delete version "${activeUv.author_name}"?`, description: "This cannot be undone.", confirmLabel: "Delete version" }))) return;
     setActiveKey("0");
     deleteUserVersion.mutate(activeUv.id);
   };
@@ -1687,7 +1688,7 @@ function ScriptVersionHistory({ scriptId, onRollback }: { scriptId: string; onRo
   };
 
   const handleRollback = async (entry: any) => {
-    if (!confirm('Are you sure you want to rollback to this version? The current content will be saved to history first.')) return;
+    if (!(await confirmAction({ title: "Roll back to this version?", description: "The current content is saved to history first.", confirmLabel: "Roll back", destructive: false }))) return;
     setRollingBack(true);
     try {
       const versions = (entry.versions as unknown as ScriptVersion[]) || [];
@@ -2630,9 +2631,9 @@ function ScriptCard({ script, isAdmin, showCategory = true, onEdit, onDelete, is
                                 <ContextMenuSeparator />
                                 <ContextMenuItem
                                   className="text-destructive focus:text-destructive"
-                                  onClick={(e) => {
+                                  onClick={async (e) => {
                                     e.stopPropagation();
-                                    if (!confirm(`Delete version "${uv.author_name}"? This cannot be undone.`)) return;
+                                    if (!(await confirmAction({ title: `Delete version "${uv.author_name}"?`, description: "This cannot be undone.", confirmLabel: "Delete version" }))) return;
                                     if (activeVersionTab === `uv-${uv.id}`) {
                                       manualTabRef.current = "0";
                                       setActiveVersionTab("0");
@@ -2847,7 +2848,7 @@ function ScriptCard({ script, isAdmin, showCategory = true, onEdit, onDelete, is
                                  className="h-6 text-xs text-destructive hover:text-destructive px-2 ml-auto"
                                  onClick={async () => {
                                    const versionName = v.title || v.author || `Version ${i + 1}`;
-                                   if (!confirm(`Delete version "${versionName}"? This cannot be undone.`)) return;
+                                   if (!(await confirmAction({ title: `Delete version "${versionName}"?`, description: "This cannot be undone.", confirmLabel: "Delete version" }))) return;
                                    const newVersions = script.versions.filter((_, idx) => idx !== i);
                                    try {
                                      await onInlineSave(script.id, newVersions);
@@ -2986,8 +2987,8 @@ function ScriptCard({ script, isAdmin, showCategory = true, onEdit, onDelete, is
                              )}
                              {canEditUv && (
                                <Button variant="ghost" size="sm" className="h-6 text-xs text-destructive hover:text-destructive hover:bg-destructive/10 px-2 ml-auto"
-                                 onClick={() => {
-                                   if (!confirm(`Delete version "${uv.author_name}"? This cannot be undone.`)) return;
+                                 onClick={async () => {
+                                   if (!(await confirmAction({ title: `Delete version "${uv.author_name}"?`, description: "This cannot be undone.", confirmLabel: "Delete version" }))) return;
                                    // If we're deleting the currently-active tab, jump back to the
                                    // first official version so we don't end up on a ghost tab.
                                    if (activeVersionTab === `uv-${uv.id}`) {

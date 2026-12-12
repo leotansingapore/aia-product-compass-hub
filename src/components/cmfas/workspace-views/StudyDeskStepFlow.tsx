@@ -1,3 +1,4 @@
+import { toast } from 'sonner';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import {
@@ -235,7 +236,7 @@ function ScreenshotPicker({
     if (!file) return;
     if (file.size > 5 * 1024 * 1024) {
       // 5 MB cap.
-      alert('Screenshot must be 5 MB or smaller.');
+      toast.error('Screenshot must be 5 MB or smaller.');
       return;
     }
     onChange({ file });

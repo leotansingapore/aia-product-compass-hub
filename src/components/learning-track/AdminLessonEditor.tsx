@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { useState, useCallback, useRef, useEffect, forwardRef } from "react";
 import {
   ArrowLeft,
@@ -141,8 +142,8 @@ export function AdminLessonEditor({ item, trackPhases, onBack, hideBackButton }:
 
   const isPublished = !!item.published_at;
 
-  const handleDelete = () => {
-    if (!confirm(`Delete "${item.title}"? This cannot be undone.`)) return;
+  const handleDelete = async () => {
+    if (!(await confirmAction({ title: `Delete "${item.title}"?`, description: "This cannot be undone.", confirmLabel: "Delete lesson" }))) return;
     deleteItem.mutate(item.id, { onSuccess: onBack });
   };
 

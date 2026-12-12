@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import { ChevronDown, ChevronRight, CheckCircle2, Circle, Clock, Trash2, Copy, Bookmark, History, ArrowRightLeft, Lock } from "lucide-react";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
@@ -98,8 +99,8 @@ export function LearningItemRow({
     }
   }, [defaultExpanded]);
 
-  const handleDelete = () => {
-    if (!confirm(`Delete "${item.title}"? This cannot be undone.`)) return;
+  const handleDelete = async () => {
+    if (!(await confirmAction({ title: `Delete "${item.title}"?`, description: "This cannot be undone.", confirmLabel: "Delete" }))) return;
     deleteItem.mutate(item.id);
   };
 

@@ -32,6 +32,7 @@ import { RouteTracker } from "@/components/RouteTracker";
 import { QuestionBankSync } from "@/components/QuestionBankSync";
 import { PageErrorBoundary } from "@/components/PageErrorBoundary";
 import { PerfOverlay } from "@/components/PerfOverlay";
+import { ConfirmActionHost } from "@/components/admin/ConfirmActionDialog";
 
 const OnboardingTutorial = lazyWithRetry(() => import("@/components/onboarding/OnboardingTutorial").then(m => ({ default: m.OnboardingTutorial })));
 const OnboardingHelpButton = lazyWithRetry(() => import("@/components/onboarding/OnboardingHelpButton").then(m => ({ default: m.OnboardingHelpButton })));
@@ -161,6 +162,7 @@ const App = () => (
             <TooltipProvider>
             <Toaster />
             <Sonner />
+            <ConfirmActionHost />
             <BrowserRouter>
               <RouteAnnouncer />
               <FeatureTracking />

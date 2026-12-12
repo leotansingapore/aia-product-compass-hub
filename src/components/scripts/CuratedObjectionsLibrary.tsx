@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { useState, useMemo, useEffect, useCallback, useRef } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -472,8 +473,8 @@ export function CuratedObjectionsLibrary({
     });
   }, [mastered, toast, onQueryChange]);
 
-  const handleResetMastery = useCallback(() => {
-    if (typeof window !== "undefined" && !window.confirm("Reset all mastery progress? This cannot be undone.")) {
+  const handleResetMastery = useCallback(async () => {
+    if (!(await confirmAction({ title: "Reset all mastery progress?", description: "This cannot be undone.", confirmLabel: "Reset progress" }))) {
       return;
     }
     setMastered(new Set());

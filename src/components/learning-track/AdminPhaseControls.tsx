@@ -1,3 +1,4 @@
+import { confirmAction } from "@/lib/confirmAction";
 import { useState } from "react";
 import { Plus, Trash2, GripVertical, FileText, Copy, Upload, ChevronRight, Eye, EyeOff } from "lucide-react";
 import {
@@ -230,14 +231,14 @@ export default function AdminPhaseControls({
     setShowTemplates(false);
   };
 
-  const handleDeletePhase = () => {
-    if (!confirm(`Delete phase "${phase.title}" and all its items? This cannot be undone.`)) return;
+  const handleDeletePhase = async () => {
+    if (!(await confirmAction({ title: `Delete phase "${phase.title}"?`, description: "All its items are deleted too. This cannot be undone.", confirmLabel: "Delete phase" }))) return;
     deletePhase.mutate(phase.id);
   };
 
-  const handleCopyPhase = (targetTrack: Track) => {
+  const handleCopyPhase = async (targetTrack: Track) => {
     const trackLabel = targetTrack === "pre_rnf" ? "Pre-RNF" : "Post-RNF";
-    if (!confirm(`Copy "${phase.title}" and all items to ${trackLabel}?`)) return;
+    if (!(await confirmAction({ title: `Copy "${phase.title}" to ${trackLabel}?`, description: "All its items are copied with it.", confirmLabel: `Copy to ${trackLabel}`, destructive: false }))) return;
     duplicatePhase.mutate({ sourcePhaseId: phase.id, targetTrack });
   };
 
@@ -490,7 +491,7 @@ export default function AdminPhaseControls({
                             </button>
                             {custom && (
                               <button
-                                onClick={(e) => { e.stopPropagation(); if (!confirm(`Delete template "${t.label}"?`)) return; deleteCustomTemplate.mutate((t as unknown as { id: string }).id); }}
+                                onClick={async (e) => { e.stopPropagation(); if (!(await confirmAction({ title: `Delete template "${t.label}"?`, description: "This cannot be undone.", confirmLabel: "Delete template" }))) return; deleteCustomTemplate.mutate((t as unknown as { id: string }).id); }}
                                 className="absolute top-1 right-1 hidden group-hover:flex touch:flex h-5 w-5 items-center justify-center rounded text-destructive/70 hover:text-destructive hover:bg-destructive/10"
                                 aria-label="Delete template"
                               >
