@@ -127,7 +127,7 @@ const ConsultantLanding = () => {
           <div className="grid grid-cols-3 gap-6 sm:gap-8">
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="text-4xl font-bold text-primary mb-2">{stat.number}</div>
+                <div className="text-3xl sm:text-4xl font-bold text-primary mb-2">{stat.number}</div>
                 <div className="text-foreground">{stat.label}</div>
               </div>
             ))}
@@ -152,7 +152,7 @@ const ConsultantLanding = () => {
                   <div className="bg-gradient-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
                     <feature.icon className="h-6 w-6 text-primary" />
                   </div>
-                  <h3 className="text-xl font-semibold mb-3">{feature.title}</h3>
+                  <h3 className="text-lg sm:text-xl font-semibold mb-3">{feature.title}</h3>
                   <p className="text-foreground">{feature.description}</p>
                 </CardContent>
               </Card>
@@ -178,7 +178,7 @@ const ConsultantLanding = () => {
                   <h3 className="text-lg sm:text-xl font-semibold mb-2 sm:mb-3 text-foreground">{feature.title}</h3>
                   <p className="text-sm sm:text-base text-foreground mb-4">{feature.description}</p>
                   <div className="bg-muted/50 p-3 sm:p-4 rounded-lg">
-                    <p className="text-sm font-medium text-primary mb-2">Try this:</p>
+                    <p className="text-sm font-semibold text-primary mb-2">Try this:</p>
                     <p className="text-sm text-foreground italic">{feature.demo}</p>
                   </div>
                   <Link to="/">
@@ -206,7 +206,7 @@ const ConsultantLanding = () => {
             </div>
             
             <div className="max-w-md mx-auto">
-                <h3 className="text-xl sm:text-2xl font-semibold mb-4 sm:mb-6 flex items-center">
+                <h3 className="text-lg sm:text-2xl font-semibold mb-4 sm:mb-6 flex items-center">
                   <Trophy className="h-5 w-5 sm:h-6 sm:w-6 text-primary mr-2" />
                   Key Benefits
                 </h3>
