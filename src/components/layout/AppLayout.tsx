@@ -84,7 +84,7 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
   if (loading) {
     return (
       <div className="min-h-screen bg-background flex items-center justify-center">
-        <div className="text-center">
+        <div className="text-center animate-in fade-in fill-mode-both [animation-delay:250ms]">
           <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-primary mx-auto mb-4"></div>
           <p className="text-muted-foreground">Loading authentication...</p>
         </div>
