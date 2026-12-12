@@ -1,4 +1,4 @@
-import finternshipLogoTransparent from "@/assets/finternship-logo-transparent.png";
+import finternshipLogoTransparent from "@/assets/finternship-logo-transparent.webp";
 
 /** Full FINternship logo for dark headers — rendered white via CSS filter. */
 export const FINTERNSHIP_LOGO_WHITE = finternshipLogoTransparent;
