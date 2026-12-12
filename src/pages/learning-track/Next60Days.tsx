@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { CheckCircle2, ChevronRight, Lock } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
@@ -46,31 +45,18 @@ export default function Next60Days() {
               <Card
                 key={week.weekNumber}
               >
-                <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0 space-y-3">
-                  <div className="flex items-start justify-between gap-3">
-                    <Badge
-                      variant="secondary"
-                      className={cn(
-                        "px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white",
-                        allDone
-                          ? "bg-gradient-to-r from-green-500 to-emerald-600"
-                          : inProgress
-                            ? "bg-gradient-to-r from-blue-500 to-blue-600"
-                            : "bg-gradient-to-r from-amber-500 to-amber-600",
-                      )}
-                    >
-                      {isLocked ? "Locked" : allDone ? "Completed" : inProgress ? "In Progress" : `Week ${week.weekNumber}`}
-                    </Badge>
-                    {isLocked ? (
-                      <Lock className="h-4 w-4 text-muted-foreground shrink-0" />
-                    ) : allDone ? (
-                      <CheckCircle2 className="h-4 w-4 text-green-600 shrink-0" />
-                    ) : null}
-                  </div>
+                <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0">
                   <div className="space-y-1">
-                    <CardTitle className="text-lg font-bold font-serif leading-snug tracking-tight">
-                      {week.title}
-                    </CardTitle>
+                    <div className="flex items-start justify-between gap-3">
+                      <CardTitle className="text-lg font-bold font-serif leading-snug tracking-tight">
+                        Week {week.weekNumber}: {week.title}
+                      </CardTitle>
+                      {isLocked ? (
+                        <Lock className="mt-1 h-4 w-4 text-muted-foreground shrink-0" />
+                      ) : allDone ? (
+                        <CheckCircle2 className="mt-1 h-4 w-4 text-green-600 shrink-0" />
+                      ) : null}
+                    </div>
                     <CardDescription className="line-clamp-2 text-sm leading-relaxed">
                       {week.tagline}
                     </CardDescription>

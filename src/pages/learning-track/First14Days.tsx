@@ -49,10 +49,9 @@ export default function First14Days() {
         const weekDone = week.days.filter((d) => isDayComplete(d.dayNumber)).length;
         const totalDays = week.days.length;
         const allDone = totalDays > 0 && weekDone === totalDays;
-        const inProgress = weekDone > 0 && !allDone;
         const firstIncompleteInWeek = week.days.find((d) => !isDayComplete(d.dayNumber));
         const entryDay = firstIncompleteInWeek ?? week.days[0];
-        return { week, weekDone, totalDays, allDone, inProgress, entryDay };
+        return { week, weekDone, totalDays, allDone, entryDay };
       }),
     [weeks, isDayComplete],
   );
@@ -119,34 +118,21 @@ export default function First14Days() {
       {/* Week cards */}
       {!loadFailed && (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {weekStats.map(({ week, weekDone, totalDays, allDone, inProgress, entryDay }) => {
+          {weekStats.map(({ week, weekDone, totalDays, allDone, entryDay }) => {
             const weekLocked = !effectiveUnlocked(entryDay.dayNumber);
 
             return (
               <Card
                 key={week.weekNumber}
               >
-                <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0 space-y-3">
-                  <div className="flex items-start justify-between gap-3">
-                    <Badge
-                      variant="secondary"
-                      className={cn(
-                        "px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white",
-                        allDone
-                          ? "bg-gradient-to-r from-green-700 to-emerald-700"
-                          : inProgress
-                            ? "bg-gradient-to-r from-blue-600 to-blue-700"
-                            : "bg-gradient-to-r from-amber-700 to-amber-800",
-                      )}
-                    >
-                      {allDone ? "Completed" : inProgress ? "In Progress" : `Week ${week.weekNumber}`}
-                    </Badge>
-                    {allDone ? <CheckCircle2 className="h-4 w-4 text-green-600 shrink-0" /> : null}
-                  </div>
+                <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0">
                   <div className="space-y-1">
-                    <CardTitle className="text-lg font-bold font-serif leading-snug tracking-tight">
-                      Week {week.weekNumber}: {week.title}
-                    </CardTitle>
+                    <div className="flex items-start justify-between gap-3">
+                      <CardTitle className="text-lg font-bold font-serif leading-snug tracking-tight">
+                        Week {week.weekNumber}: {week.title}
+                      </CardTitle>
+                      {allDone ? <CheckCircle2 className="mt-1 h-4 w-4 text-green-600 shrink-0" /> : null}
+                    </div>
                     <CardDescription className="line-clamp-2 text-sm leading-relaxed">
                       {week.tagline}
                     </CardDescription>
