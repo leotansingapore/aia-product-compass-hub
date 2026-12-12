@@ -5,6 +5,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { ArrowLeft, BookOpen, Brain, ChevronDown, ChevronRight, ClipboardCheck, Download, ExternalLink, FileText, Filter, Globe, LayoutGrid, Loader2, Printer, RotateCcw, ScanSearch, Search, X } from "lucide-react";
 import { getProductLinks, type ProductLinks } from "@/data/competitorProductLinks";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 // Load competitor-products markdown via Vite glob ?raw (same pattern as assignments.ts).
 const rawLoaders = import.meta.glob<string>(
@@ -714,6 +715,7 @@ export default function CompetitorProductsReference() {
     setSelectedInsurers(new Set());
   };
 
+  const showLoader = useHeldLoading(!parsed);
   if (error) {
     return (
       <div className="rounded-lg border border-destructive/30 bg-destructive/5 p-6 text-sm text-destructive">
@@ -722,7 +724,7 @@ export default function CompetitorProductsReference() {
     );
   }
 
-  if (!parsed) {
+  if (showLoader || !parsed) {
     return (
       <div className="flex items-center justify-center py-10 animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { BrandedPageHeader, BreadcrumbItem } from '@/components/layout/BrandedPageHeader';
 import { ProductKnowledgeChat } from '@/components/product-detail/ProductKnowledgeChat';
 import { useHideAssistantWhile } from '@/components/assistant/assistantVisibility';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 export default function AIAssistant() {
   const { productId } = useParams<{ productId: string }>();
@@ -38,7 +39,8 @@ export default function AIAssistant() {
     navigate('/');
   };
 
-  if (isLoading) {
+  const showLoader = useHeldLoading(isLoading);
+  if (showLoader) {
     return <SkeletonLoader type="product" />;
   }
 

@@ -21,6 +21,7 @@ import { format } from "date-fns";
 import { ScriptsHubHeaderTabs } from "@/components/scripts/ScriptsTabBar";
 import { cn } from "@/lib/utils";
 import { Playbook } from "@/hooks/usePlaybooks";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 
 function PlaybookCard({
@@ -219,7 +220,8 @@ export default function Playbooks() {
     if (tab === "hidden" && !isLoading && !prefsLoading && hiddenPlaybooks.length === 0) setTab("mine");
   }, [tab, isLoading, prefsLoading, hiddenPlaybooks.length]);
 
-  if (isLoading) {
+  const showLoader = useHeldLoading(isLoading);
+  if (showLoader) {
     return (
       <PageLayout title="Script Playbooks" description="Curated collections of scripts">
         <div className="flex items-center justify-center py-20 animate-in fade-in fill-mode-both [animation-delay:250ms]">

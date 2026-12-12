@@ -24,6 +24,7 @@ import {
   CheckCircle2,
   Loader2,
 } from 'lucide-react';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const PASS_MARK = 70;
 
@@ -81,9 +82,11 @@ export default function QuestionBanks() {
     return m;
   }, [reviewBank]);
 
+  const showMasteryLoader = useHeldLoading(masteryLoading);
+  const showListLoader = useHeldLoading(isLoading);
   const statCards = [
     { label: 'Products', value: PRODUCT_SLUGS.length, icon: LibraryIcon },
-    { label: 'Questions mastered', value: masteryLoading ? <div className="animate-in fade-in fill-mode-both [animation-delay:250ms]"><Skeleton className="h-8 w-10" /></div> : stats.masteredTotal, icon: Brain },
+    { label: 'Questions mastered', value: showMasteryLoader ? <div className="animate-in fade-in fill-mode-both [animation-delay:250ms]"><Skeleton className="h-8 w-10" /></div> : stats.masteredTotal, icon: Brain },
     { label: 'Exam-ready', value: `${stats.examReady}/${PRODUCT_SLUGS.length}`, icon: GraduationCap },
     { label: 'Avg exam score', value: stats.avgExam === null ? 'None yet' : `${stats.avgExam}%`, icon: Trophy },
   ];
@@ -144,7 +147,7 @@ export default function QuestionBanks() {
         )}
 
         {/* Per-product cards */}
-        {isLoading ? (
+        {showListLoader ? (
           <div className="flex justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]">
             <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
           </div>

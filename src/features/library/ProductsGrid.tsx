@@ -26,6 +26,7 @@ import {
 import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { useAdmin } from "@/hooks/useAdmin";
 import { useSortOrderPersister } from "@/hooks/useSortOrderPersister";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 import { FEATURES } from "@/lib/tiers";
 import { SortableGrid, SortableItem } from "@/components/admin/SortableGrid";
 import { cn } from "@/lib/utils";
@@ -119,6 +120,7 @@ export function ProductsGrid() {
   // have given, but derived from the slim counts map.
   const totalProducts = Object.values(countsByCategory).reduce((s, n) => s + n, 0);
   const loading = categoriesLoading || productsLoading;
+  const showSkeleton = useHeldLoading(loading && topLevel.length === 0);
 
   if (categoriesError && topLevel.length === 0) {
     return (
@@ -146,14 +148,15 @@ export function ProductsGrid() {
         ) : null}
       </p>
 
-      {loading && topLevel.length === 0 && (
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+      {showSkeleton && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 animate-in fade-in fill-mode-both [animation-delay:250ms]">
           {Array.from({ length: 6 }).map((_, i) => (
             <div key={i} className="h-44 rounded-lg border bg-muted/30 animate-pulse" />
           ))}
         </div>
       )}
 
+      {!showSkeleton && (
       <SortableGrid
         orderedIds={topLevel.map((c) => c.id)}
         enabled={canReorder}
@@ -261,6 +264,7 @@ export function ProductsGrid() {
         })}
       </div>
       </SortableGrid>
+      )}
       {canReorder && topLevel.length > 1 && (
         <p className="mt-3 text-xs text-muted-foreground">
           Tip: long-press any category to reorder.

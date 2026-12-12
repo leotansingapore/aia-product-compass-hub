@@ -21,6 +21,7 @@ import {
   sectionUrl,
 } from "@/features/aia-training-directory/links";
 import { ROADMAP_META, roadmapTarget, splitTags, type Tag } from "@/features/aia-training-directory/roadmaps";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 function useDirectory() {
   return useQuery({
@@ -278,7 +279,8 @@ export default function AiaTrainingDirectory() {
   const stepCourse = (id: string) => navigate({ pathname: courseUrl(id), search }, { replace: true, state: location.state });
   const closeCourse = () => (openedFromContents ? navigate(-1) : navigate({ pathname: coursesUrl(), search }, { replace: true }));
 
-  if (isLoading) {
+  const showLoader = useHeldLoading(isLoading);
+  if (showLoader) {
     return (
       <div className="flex items-center justify-center py-10 animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

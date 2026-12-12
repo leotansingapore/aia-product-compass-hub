@@ -36,6 +36,7 @@ import {
   type AssignmentFormField,
 } from "@/features/next-60-days/assignments";
 import { notifyAssignmentSubmitted } from "@/lib/notifyAssignmentSubmitted";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const PRODUCT_ID = "next-60-days-assignments";
 
@@ -105,7 +106,8 @@ export default function Next60DaysAssignments() {
     return m;
   }, [submissions]);
 
-  if (isLoading || !assignments) {
+  const showLoader = useHeldLoading(isLoading || !assignments);
+  if (showLoader || !assignments) {
     return (
       <div className="flex items-center justify-center py-20 animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

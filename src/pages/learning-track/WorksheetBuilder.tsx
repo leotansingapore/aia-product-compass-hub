@@ -36,6 +36,7 @@ import {
   type WorksheetSlug,
   type WorksheetValues,
 } from "@/features/pre-rnf-worksheets/worksheets";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const draftKey = (userId: string, slug: string) => `worksheet-draft-${userId}-${slug}`;
 
@@ -627,6 +628,7 @@ export default function WorksheetBuilder() {
     }
   };
 
+  const showLoader = useHeldLoading(loaded.isLoading);
   if (!valid) return <WorksheetHub />;
 
   const meta = WORKSHEETS[slug as WorksheetSlug];
@@ -693,7 +695,7 @@ export default function WorksheetBuilder() {
           <p className="mt-1 text-sm text-muted-foreground">{meta.short}</p>
         </div>
 
-        {loaded.isLoading ? (
+        {showLoader ? (
           <div className="flex items-center justify-center py-16 animate-in fade-in fill-mode-both [animation-delay:250ms]">
             <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
           </div>

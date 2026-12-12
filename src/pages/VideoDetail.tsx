@@ -10,6 +10,7 @@ import { PageLoadError } from "@/components/PageLoadError";
 import { useProductBySlugOrId } from "@/hooks/useProducts";
 import { getVideoSlug, isVideoId } from "@/utils/slugUtils";
 import { FloatingAIChat } from "@/components/product-detail/FloatingAIChat";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 export default function VideoDetail() {
   const { productSlugOrId, videoId: videoSlugOrId } = useParams<{
@@ -32,7 +33,8 @@ export default function VideoDetail() {
     }
   }, [product, videoSlugOrId, productSlugOrId, navigate]);
 
-  if (loading) {
+  const showLoader = useHeldLoading(loading);
+  if (showLoader) {
     return <SkeletonLoader type="product" />;
   }
 

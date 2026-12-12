@@ -22,6 +22,7 @@ import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useMyName } from "@/hooks/useMyName";
 import { useVersionCheck } from "@/hooks/useVersionCheck";
 import { useNavigate, useLocation } from "react-router-dom";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 // Safe fallback to avoid crash if AdminProvider isn't mounted (e.g., during boot/HMR)
 const useAdminSafe = () => {
@@ -80,8 +81,9 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
 
   // Auto-sync disabled to improve performance
 
+  const showLoader = useHeldLoading(loading);
   // Show loading state while auth initializes
-  if (loading) {
+  if (showLoader) {
     return (
       <div className="min-h-screen bg-background flex items-center justify-center">
         <div className="text-center animate-in fade-in fill-mode-both [animation-delay:250ms]">

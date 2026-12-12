@@ -20,6 +20,7 @@ import { CATEGORY_LABELS } from '@/types/questionBank';
 import { useQuestionProgress, QUESTION_MASTERY_STREAK } from '@/hooks/useQuestionProgress';
 import type { StudyMode } from '@/components/study/StudyModePicker';
 import { RollingNumber } from "@/components/RollingNumber";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 type QuizSize = 10 | 25 | 50 | 100;
 
 function uniqueQuizPresets(poolLength: number): Array<{ preset: QuizSize; actual: number }> {
@@ -216,6 +217,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
     }
   }, [searchParams]);
 
+  const showLoader = useHeldLoading(isLoading);
   // Keep this below every hook: the first render runs while the bank is still
   // loading (no error), so an earlier return would change the hook count and crash.
   if (bankError) {
@@ -264,7 +266,7 @@ export function ProductStudyPage({ productSlug, productTitle, backRoute, backLab
     handleRestart();
   };
 
-  if (isLoading) {
+  if (showLoader) {
     return (
       <PageLayout title={`${productTitle} Study Bank | FINternship`} description="Loading study questions...">
         <div className="min-h-screen flex items-center justify-center animate-in fade-in fill-mode-both [animation-delay:250ms]">

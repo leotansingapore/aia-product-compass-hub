@@ -20,6 +20,7 @@ import { InfoTip } from "@/components/InfoTip";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { StaffAccountsSwitch, useStaffFilter } from "@/components/admin/StaffAccountsSwitch";
 import { TOTAL_DAYS } from "@/features/first-14-days/summaries";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 type ProgressRow = {
   user_id: string;
@@ -157,7 +158,8 @@ export default function AdminFirst14Days() {
     }
   };
 
-  if (query.isLoading || staffLoading) {
+  const showLoader = useHeldLoading(query.isLoading || staffLoading);
+  if (showLoader) {
     return (
       <div className="flex items-center justify-center py-10 animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

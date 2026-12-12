@@ -8,6 +8,7 @@ import { useFeatureAccess } from "@/hooks/useFeatureAccess";
 import { FEATURES, type FeatureKey } from "@/lib/tiers";
 import { cn } from "@/lib/utils";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 type LibraryTab = {
   slug: "products" | "question-banks" | "cheat-sheets" | "playbooks" | "tools";
@@ -59,6 +60,7 @@ export default function Library() {
     return slug ? `/library/${slug}` : null;
   }, [indexMatch, location.search]);
 
+  const showLoader = useHeldLoading(!!indexMatch && permissionsLoading);
   if (legacyQueryRedirect) {
     return <Navigate to={legacyQueryRedirect} replace />;
   }
@@ -66,7 +68,7 @@ export default function Library() {
   // Bare /library lands on the first tab this tier can actually open, so a
   // user without Products access doesn't get bounced straight back out.
   if (indexMatch) {
-    if (permissionsLoading) return <SkeletonLoader type="page" />;
+    if (showLoader) return <SkeletonLoader type="page" />;
     const firstTab = visibleLibraryTabs(can)[0] ?? LIBRARY_TABS[2];
     return <Navigate to={firstTab.path} replace />;
   }

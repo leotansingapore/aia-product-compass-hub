@@ -19,6 +19,7 @@ import {
 } from "@/hooks/first-60-days/useFirst60DaysDayMeta";
 import First60DaysSubmissions from "./First60DaysSubmissions";
 import First60DaysProgress from "./First60DaysProgress";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 type RowPatch = Partial<Omit<DayMeta, "day_number">>;
 
@@ -83,12 +84,13 @@ export default function First60DaysAdmin() {
     return byDay[dayNumber]?.[key];
   };
 
+  const showLoader = useHeldLoading(metaQuery.isLoading);
   // Without the saved day settings the Day URLs tab would show blank fields that look editable.
   if (metaQuery.error) {
     return <PageLoadError inline title="Couldn't load the day settings. Check your connection and try again." retrying={metaQuery.isFetching} onRetry={() => void metaQuery.refetch()} />;
   }
 
-  if (metaQuery.isLoading) {
+  if (showLoader) {
     return (
       <div className="flex items-center justify-center py-10 animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

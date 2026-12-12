@@ -52,6 +52,7 @@ import { TOTAL_DAYS as F14_TOTAL } from "@/features/first-14-days/summaries";
 import { TOTAL_DAYS as F60_TOTAL } from "@/features/first-60-days/summaries";
 import { TOTAL_DAYS as N60_TOTAL } from "@/features/next-60-days/summaries";
 import { TOTAL_DAYS as PM_TOTAL } from "@/features/product-mastery-track/summaries";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const SCOPED_TIERS: readonly TierLevel[] = ["explorer", "papers_taker", "post_rnf"];
 
@@ -328,6 +329,7 @@ export default function TeamProgress() {
     if (defsQuery.error) void defsQuery.refetch();
   };
 
+  const showLoader = useHeldLoading(loading);
   return (
     <div className="mx-auto max-w-6xl space-y-4 p-4 sm:p-6">
       <Helmet>
@@ -368,7 +370,7 @@ export default function TeamProgress() {
           retrying={teamQuery.isFetching || catalogQuery.isFetching || defsQuery.isFetching}
           onRetry={retry}
         />
-      ) : loading ? (
+      ) : showLoader ? (
         <div className="flex items-center justify-center py-20 animate-in fade-in fill-mode-both [animation-delay:250ms]">
           <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
         </div>

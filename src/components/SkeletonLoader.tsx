@@ -181,5 +181,5 @@ export function SkeletonLoader({ type, count = 1 }: SkeletonLoaderProps) {
     }
   };
 
-  return <div className="animate-fade-in">{renderSkeleton()}</div>;
+  return <div className="animate-in fade-in fill-mode-both [animation-delay:250ms]">{renderSkeleton()}</div>;
 }

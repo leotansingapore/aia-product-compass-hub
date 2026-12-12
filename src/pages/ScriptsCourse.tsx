@@ -20,6 +20,7 @@ import { getReadLessonIds, markLessonRead } from "@/lib/scriptsCourseProgress";
 import { recordScriptVersionSnapshot } from "@/lib/scriptVersionHistory";
 import { cn } from "@/lib/utils";
 import { RollingNumber } from "@/components/RollingNumber";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const ScriptEditorDialog = lazy(() =>
   import("@/components/scripts/ScriptEditorDialog").then((m) => ({ default: m.ScriptEditorDialog })),
@@ -96,6 +97,7 @@ export default function ScriptsCourse() {
 
   const content = activeLesson?.versions?.[0]?.content ?? "";
 
+  const showLoader = useHeldLoading(loading);
   return (
     <PageLayout
       title="Scripts Fundamentals - FINternship"
@@ -114,7 +116,7 @@ export default function ScriptsCourse() {
       />
 
       <div className="mx-auto px-3 md:px-6 py-4 md:py-8 max-w-5xl">
-        {loading ? (
+        {showLoader ? (
           <div className="flex items-center justify-center py-16 animate-in fade-in fill-mode-both [animation-delay:250ms]">
             <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
           </div>

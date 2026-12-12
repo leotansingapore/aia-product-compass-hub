@@ -55,6 +55,7 @@ import {
   arrayMove,
 } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -835,7 +836,9 @@ export default function PlaybookDetail() {
     return map;
   }, [groups]);
 
-  if (!playbook && playbooksLoading) {
+  const showPageLoader = useHeldLoading(!playbook && playbooksLoading);
+  const showListLoader = useHeldLoading(isLoading || scriptsLoading || objectionsLoading);
+  if (showPageLoader) {
     return (
       <PageLayout title="Playbook" description="Loading playbook">
         <div className="flex justify-center py-20 animate-in fade-in fill-mode-both [animation-delay:250ms]"><Loader2 className="h-8 w-8 animate-spin text-muted-foreground" /></div>
@@ -1152,7 +1155,7 @@ export default function PlaybookDetail() {
         )}
 
         {/* Items */}
-        {isLoading || scriptsLoading || objectionsLoading ? (
+        {showListLoader ? (
           <div className="flex justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]"><Loader2 className="h-8 w-8 animate-spin text-muted-foreground" /></div>
         ) : itemsWithData.length === 0 ? (
           <Card className="text-center py-12 border-dashed">

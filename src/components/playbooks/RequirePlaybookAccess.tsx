@@ -4,6 +4,7 @@ import { Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { RequireTier } from "@/components/RequireTier";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 /**
  * Route guard for /playbooks/:playbookId.
@@ -35,7 +36,8 @@ export function RequirePlaybookAccess({ children }: { children: React.ReactNode 
   });
 
   // Don't let RequireTier redirect before the collaborator check settles.
-  if (user && playbookId && isLoading) {
+  const showLoader = useHeldLoading(!!(user && playbookId && isLoading));
+  if (showLoader) {
     return (
       <div className="flex min-h-[40vh] items-center justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]" aria-busy="true" aria-label="Loading access">
         <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />

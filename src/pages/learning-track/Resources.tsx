@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useUrlFilters } from "@/hooks/useUrlFilters";
 import { BookOpen, Loader2, Search } from "lucide-react";
 import { buildResourceIndex, type IndexedResource, type ResourceKind } from "@/lib/learning-track/resourceIndex";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 // Static reference pages shipped with the app — surfaced as featured cards
 // above the indexed grid so FCs find them without needing to search.
@@ -53,7 +54,8 @@ export default function Resources() {
       );
   }, [index, filter, search]);
 
-  if (index === null) {
+  const showLoader = useHeldLoading(index === null);
+  if (showLoader || index === null) {
     return (
       <div className="flex items-center justify-center py-10 animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

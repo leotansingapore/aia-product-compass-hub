@@ -46,6 +46,7 @@ import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { toast } from "@/hooks/use-toast";
 // recharts moved into the lazy ScoreTrendChart chunk above.
 import { format } from "date-fns";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
@@ -377,6 +378,7 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
       "Communication": h.communication_score ?? 0,
     }));
 
+  const showHistoryLoader = useHeldLoading(historyLoading);
   // ── Render ─────────────────────────────────────────────────────────────────
   return (
     <>
@@ -647,7 +649,7 @@ export default function PitchAnalysisPage({ embedded = false }: { embedded?: boo
                   hideResetButton
                 />
               </div>
-            ) : historyLoading ? (
+            ) : showHistoryLoader ? (
               <div className="flex items-center gap-3 py-12 justify-center text-muted-foreground animate-in fade-in fill-mode-both [animation-delay:250ms]">
                 <Loader2 className="h-5 w-5 animate-spin" />
                 <span className="text-sm">Loading history…</span>

@@ -46,6 +46,7 @@ import {
 } from "@/hooks/useLearnerCompletedItems";
 import { FEATURES, TIER_FEATURE_MATRIX, TIER_LEVELS, TIER_META, type FeatureKey, type TierLevel } from "@/lib/tiers";
 import { HallOfFamePodium } from "@/components/leaderboard/HallOfFamePodium";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const RANK_GOLD = "#C4A24D";
 const RANK_SILVER = "#A8A8A8";
@@ -522,7 +523,8 @@ export default function Leaderboard() {
 
   const rows = query.data ?? [];
 
-  const rankings = query.isLoading ? (
+  const showLoader = useHeldLoading(query.isLoading);
+  const rankings = showLoader ? (
     <div className="flex items-center justify-center py-20 animate-in fade-in fill-mode-both [animation-delay:250ms]">
       <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
     </div>

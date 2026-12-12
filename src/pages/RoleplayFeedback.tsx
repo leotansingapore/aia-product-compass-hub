@@ -11,6 +11,7 @@ import { supabase } from '@/integrations/supabase/client';
 import { ArrowLeft, RefreshCw, Target, TrendingUp, MessageSquare, Volume2, ChevronDown, ChevronRight } from 'lucide-react';
 import { toast } from '@/hooks/use-toast';
 import { ConversationTranscript } from '@/components/ConversationTranscript';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 interface FeedbackData {
   id: string;
@@ -393,7 +394,8 @@ const RoleplayFeedback = () => {
     return 'Missed';
   };
 
-  if (loading) {
+  const showLoader = useHeldLoading(loading);
+  if (showLoader) {
     return (
       <div className="mx-auto px-1 sm:px-4 md:px-6 py-2 sm:py-6 space-y-3 sm:space-y-6">
         <Helmet>

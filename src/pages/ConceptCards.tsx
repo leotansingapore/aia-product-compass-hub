@@ -26,6 +26,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { toast } from 'sonner';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const AUDIENCE_OPTIONS = ['All', 'NSF / NS', 'Young Adults', 'Working Adults', 'Pre-Retirees (50-65)', 'Parents', 'General'];
 const PRODUCT_OPTIONS = ['All', 'Investment', 'Endowment', 'Whole Life', 'Term', 'Medical', 'Critical Illness', 'General'];
@@ -438,6 +439,7 @@ export default function ConceptCardsPage() {
     setShowReviewOnly(v => !v);
   };
 
+  const showLoader = useHeldLoading(loading);
   return (
     <PageLayout title="Concept Cards | FINternship" description="Visual concept flashcards for financial advisors">
       <BrandedPageHeader
@@ -654,7 +656,7 @@ export default function ConceptCardsPage() {
         </p>
 
         {/* Grid */}
-        {loading ? (
+        {showLoader ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 animate-in fade-in fill-mode-both [animation-delay:250ms]">
             {[...Array(6)].map((_, i) => (
               <div key={i} className="rounded-2xl border bg-card h-60 animate-pulse" />

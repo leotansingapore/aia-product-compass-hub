@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { useFeatureAccess } from '@/hooks/useFeatureAccess';
 import { TierLockedScreen } from '@/components/tier/TierLockedScreen';
 import { FEATURE_LABELS, type FeatureKey } from '@/lib/tiers';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 interface RequireTierProps {
   feature: FeatureKey;
@@ -41,7 +42,8 @@ export function RequireTier({ feature, children, redirectTo = '/', lockedHeading
 
   // A remembered tier or role may open a page early, never lock one: someone
   // upgraded since their last visit would otherwise see a false "locked" screen.
-  if (permissionsLoading || (accessFromCache && !allowed)) {
+  const showLoader = useHeldLoading(permissionsLoading || (accessFromCache && !allowed));
+  if (showLoader) {
     return (
       <div className="flex min-h-[40vh] items-center justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]" aria-busy="true" aria-label="Loading access">
         <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />

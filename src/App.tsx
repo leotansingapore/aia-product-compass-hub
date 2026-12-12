@@ -175,7 +175,7 @@ const App = () => (
                   <RouteTracker />
                   <QuestionBankSync />
                   <PageErrorBoundary>
-                  <Suspense fallback={<div className="animate-in fade-in fill-mode-both [animation-delay:250ms]"><SkeletonLoader type="page" /></div>}>
+                  <Suspense fallback={<SkeletonLoader type="page" />}>
                   <Routes>
                     {/* Public routes — no auth required */}
                     {/* Public: what people asked for, what is being built, what shipped. */}

@@ -11,6 +11,7 @@ import { useVideoManagement } from '@/hooks/useVideoManagement';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import type { TrainingVideo } from '@/hooks/useProducts';
 import { moduleIdToProductId, cmfasModuleVideos } from '@/data/cmfasModuleData';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 // CMFAS lesson products — the 5 modules map to these product IDs. Used to
 // surface the Action Steps editor only for CMFAS lessons, per plan scope.
@@ -74,7 +75,8 @@ export default function ManageProductVideos() {
     autoSelectedRef.done = true;
   }, [videoManagement.editVideos.length, videoManagement.editingIndex, videoManagement.setEditingIndex, autoSelectedRef]);
 
-  if (loading) {
+  const showLoader = useHeldLoading(loading);
+  if (showLoader) {
     return <SkeletonLoader type="product" />;
   }
 

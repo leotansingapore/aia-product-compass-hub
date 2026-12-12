@@ -66,6 +66,7 @@ function ExamPracticeQuiz({
   );
 }
 import { ArrowLeft, Brain, Target, Shield, Loader2, Clock, Timer, GraduationCap, BookOpen } from 'lucide-react';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const PASS_MARK = 70;
 const CATEGORY_ICONS: Record<string, typeof Brain> = {
@@ -107,6 +108,7 @@ export default function ProductExam() {
     else clearSimSession(productSlug); // stale question set — discard
   }, [mode, questions, productSlug]);
 
+  const showLoader = useHeldLoading(isLoading);
   if (!title) {
     return (
       <PageLayout title="Exam Not Found | FINternship" description="No exam available for this product.">
@@ -121,7 +123,7 @@ export default function ProductExam() {
     );
   }
 
-  if (isLoading) {
+  if (showLoader) {
     return (
       <PageLayout title={`${title} Exam | FINternship`} description="Loading exam questions...">
         <div className="min-h-screen flex items-center justify-center animate-in fade-in fill-mode-both [animation-delay:250ms]">

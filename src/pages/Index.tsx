@@ -5,6 +5,7 @@ import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { useAdmin } from "@/hooks/useAdmin";
 import { useUserTier } from "@/hooks/useUserTier";
 import { lazyWithRetry } from "@/utils/lazyWithRetry";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 // Dashboard is admin-only — learners redirect to their learning track before
 // it ever renders. Lazy-loading it keeps the admin-only chunk out of every
@@ -35,12 +36,13 @@ const Index = memo(() => {
     }
   }, [user, loading, navigate, hasRecoveryHash]);
 
+  const showLoader = useHeldLoading(loading || adminLoading || (!isAdmin && tierLoading));
   // Wait for BOTH auth and the async admin-role fetch. Redirecting on
   // `!isAdmin` while the role is still in flight sent admins to the learner
   // track on every fresh load of `/`.
   // Learners also wait for the tier: until it loads `tier` reads "explorer",
   // and redirecting on that sent Papers-takers to the Explorer track.
-  if (loading || adminLoading || (!isAdmin && tierLoading)) {
+  if (showLoader) {
     return <SkeletonLoader type="dashboard" />;
   }
 

@@ -16,6 +16,7 @@ import { markdownSanitizeSchema } from "@/lib/markdown-sanitize";
 import { markdownComponents } from "@/lib/markdown-config";
 import { resolveItemContent, buildEditedCustomContent, sectionAnchor } from "@/lib/playbookItemContent";
 import { toast } from "sonner";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 /** Bubble Enter/Space on a focusable non-button collapsible header to a click */
 function headerKeyToClick(e: React.KeyboardEvent<HTMLElement>) {
@@ -246,7 +247,8 @@ function PublicPlaybookViewInner() {
       }));
   }, [itemsWithData]);
 
-  if (isLoading) {
+  const showLoader = useHeldLoading(isLoading);
+  if (showLoader) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-background animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />

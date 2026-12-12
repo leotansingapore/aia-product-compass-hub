@@ -26,6 +26,7 @@ import {
   type AssignmentDraftBlob,
   type AssignmentDraftRow as DraftRow,
 } from "@/features/first-60-days/assignmentDrafts";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 const PRODUCT_ID = "first-60-days-assignments";
 
@@ -281,7 +282,8 @@ export default function AdminAssignments() {
     });
   };
 
-  if (query.isLoading) {
+  const showLoader = useHeldLoading(query.isLoading);
+  if (showLoader) {
     return (
       <div className="flex items-center justify-center py-10 animate-in fade-in fill-mode-both [animation-delay:250ms]">
         <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />

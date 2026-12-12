@@ -4,6 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Bot, Check, ShieldCheck, PencilLine, Eye, Loader2 } from "lucide-react";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 // Compass Hub's Supabase project (hardcoded — the client reads no VITE env).
 const SUPABASE_URL = "https://hgdbflprrficdoyxmdxe.supabase.co";
@@ -95,6 +96,7 @@ export default function OAuthConsentPage() {
 
   const deny = () => bounceBack({ error: "access_denied" });
 
+  const showLoader = useHeldLoading(session === "loading");
   return (
     <div className="min-h-screen flex items-center justify-center bg-background px-4 py-10">
       <Card className="w-full max-w-md shadow-lg">
@@ -111,7 +113,7 @@ export default function OAuthConsentPage() {
             <p className="text-sm text-destructive text-center">
               This authorization link is missing required parameters. Start the connection again from your app.
             </p>
-          ) : session === "loading" ? (
+          ) : showLoader || session === "loading" ? (
             <div className="flex justify-center py-6 animate-in fade-in fill-mode-both [animation-delay:250ms]"><Loader2 className="w-6 h-6 animate-spin text-muted-foreground" /></div>
           ) : session === "signed-out" ? (
             <div className="text-center space-y-4">

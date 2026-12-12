@@ -4,6 +4,7 @@ import { useFeatureAccess } from '@/hooks/useFeatureAccess';
 import { TierLockedScreen } from '@/components/tier/TierLockedScreen';
 import { passesProductTierGate } from '@/lib/productTierAccess';
 import { TIER_LEVELS, type TierLevel } from '@/lib/tiers';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 interface RequireProductTierProps {
   /** `products.visible_tiers` for the product being rendered. */
@@ -49,7 +50,8 @@ export function RequireProductTier({
       ? (TIER_LEVELS.find((level) => visibleTiers.includes(level)) ?? null)
       : null;
 
-  if (permissionsLoading) {
+  const showLoader = useHeldLoading(permissionsLoading);
+  if (showLoader) {
     return (
       <div
         className="flex min-h-[40vh] items-center justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]"

@@ -15,6 +15,7 @@ import {
   type QuestionCategory,
 } from '@/types/questionBank';
 import { ArrowLeft, Printer, Search, CheckCircle2, Loader2 } from 'lucide-react';
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 function useAllQuestions() {
   return useQuery({
@@ -100,6 +101,7 @@ export default function ReviewAll() {
     return byProduct;
   }, [filtered]);
 
+  const showLoader = useHeldLoading(isLoading);
   return (
     <PageLayout title="All Questions & Answers | FINternship" description="Every product-mastery question and answer in one place.">
       <div className="max-w-4xl mx-auto px-3 sm:px-6 py-4 sm:py-8 animate-fade-in">
@@ -166,7 +168,7 @@ export default function ReviewAll() {
           <p className="text-xs text-muted-foreground mt-1.5">Showing {filtered.length} of {all.length} questions</p>
         </div>
 
-        {isLoading ? (
+        {showLoader ? (
           <div className="flex justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" /></div>
         ) : (
           <div className="space-y-8">

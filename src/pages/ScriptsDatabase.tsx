@@ -64,6 +64,7 @@ import { getReadLessonIds } from "@/lib/scriptsCourseProgress";
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
 import { ObjectionHandlingDatabase } from "@/components/scripts/ObjectionHandlingDatabase";
 import { ScriptsHubHeaderTabs } from "@/components/scripts/ScriptsTabBar";
+import { useHeldLoading } from "@/hooks/useHeldLoading";
 
 type CategoryKey = "cold-calling" | "initial-text" | "post-call-text" | "callback" | "follow-up" | "ad-campaign" | "referral" | "confirmation" | "faq" | "fact-finding" | "tips" | "servicing" | "sales-scripts";
 
@@ -4162,6 +4163,7 @@ export default function ScriptsDatabase() {
     );
   }, [dbScripts, deletedCategories, counts, activeCategory]);
 
+  const showListLoader = useHeldLoading(loading);
   return (
     <PageLayout
       title="Scripts Database - FINternship"
@@ -4645,14 +4647,14 @@ export default function ScriptsDatabase() {
         </div>
 
         {/* Loading state */}
-        {loading && (
+        {showListLoader && (
           <div className="flex items-center justify-center py-12 animate-in fade-in fill-mode-both [animation-delay:250ms]">
             <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
           </div>
         )}
 
         {/* Fetch failed — say so instead of rendering placeholder content */}
-        {!loading && scriptsError && (
+        {!showListLoader && scriptsError && (
           <Card className="text-center py-12 border-dashed">
             <CardContent>
               <p className="font-medium mb-1">Couldn't load scripts</p>
@@ -4669,7 +4671,7 @@ export default function ScriptsDatabase() {
             restated the Category/Audience dropdowns already on screen. The
             chips themselves earn their place — one tap beats open-dropdown,
             scroll, tap — so they stay, and the explanation goes. */}
-        {!loading && !scriptsError && activeCategory === "all" && activeAudience === "all" && !searchQuery && !showFavouritesOnly && (
+        {!showListLoader && !scriptsError && activeCategory === "all" && activeAudience === "all" && !searchQuery && !showFavouritesOnly && (
           // One sideways-scrolling row on phones; wrapped, it stacked four rows above the first script.
           <div className="mb-3 flex items-center gap-1.5 overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible">
             <span className="text-[11px] text-muted-foreground mr-0.5 shrink-0">Jump to:</span>
@@ -4701,7 +4703,7 @@ export default function ScriptsDatabase() {
         )}
 
         {/* Scripts list */}
-        {!loading && !scriptsError && (
+        {!showListLoader && !scriptsError && (
           <div className="space-y-3">
             {filteredScripts.length > 0 ? (
               (() => {
