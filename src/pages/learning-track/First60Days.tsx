@@ -275,7 +275,7 @@ export default function First60Days() {
                           onFocus={() => warmDay(entryDay.dayNumber)}
                           onTouchStart={() => warmDay(entryDay.dayNumber)}
                         >
-                          {allDone ? "Review" : inProgress ? "Continue" : "Start"}
+                          {allDone ? "Review" : inProgress ? "Continue week" : "Start"}
                           <ChevronRight className="h-3.5 w-3.5" />
                         </Link>
                       </Button>

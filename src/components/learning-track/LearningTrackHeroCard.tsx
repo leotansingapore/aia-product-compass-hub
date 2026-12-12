@@ -50,7 +50,7 @@ export function LearningTrackHeroCard() {
       )}
       <div className="flex items-center gap-3">
         <Button size="lg" onClick={goNext} className="shadow-lg shadow-primary/20">
-          {data.combinedPct === 0 ? "Start Learning" : "Continue"}{" "}
+          {data.combinedPct === 0 ? "Start Learning" : "Continue learning"}{" "}
           <ArrowRight className="ml-1 h-4 w-4" />
         </Button>
       </div>

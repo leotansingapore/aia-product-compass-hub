@@ -25,7 +25,7 @@ describe("PreRnfTopCard (F129)", () => {
     expect(screen.getByRole("link", { name: "HI: Health Insurance" })).toBeTruthy();
     expect(screen.getByText("Next, step 3 of 4")).toBeTruthy();
     expect(screen.getByText("Assignment 1: Your why")).toBeTruthy();
-    expect(screen.getByRole("link", { name: /Continue/ }).getAttribute("href")).toBe("/to/a1");
+    expect(screen.getByRole("link", { name: /^Continue to step 3$/ }).getAttribute("href")).toBe("/to/a1");
   });
 
   it("says the path is finished when every step is done", () => {

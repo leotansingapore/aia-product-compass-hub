@@ -884,7 +884,7 @@ export function ProductModuleCourseLayout({
           onClick={() => void completeAndContinue()}
           className="shrink-0 gap-1.5"
         >
-          {isCurrentCompleted ? "Continue" : "Complete & continue"}
+          {isCurrentCompleted ? "Next lesson" : "Complete & continue"}
           <ChevronRight className="h-4 w-4" />
         </Button>
       </div>

@@ -198,7 +198,7 @@ export function FeedbackModal({ open, onOpenChange }: FeedbackModalProps) {
               disabled={submitting || !!missing}
               aria-describedby={!submitting && missing ? 'fb-submit-reason' : undefined}
             >
-              {submitting ? 'Submitting…' : 'Submit'}
+              {submitting ? 'Sending…' : 'Send feedback'}
             </Button>
             {!submitting && missing && (
               <p id="fb-submit-reason" className="text-xs text-muted-foreground text-center">Add {missing} to send.</p>

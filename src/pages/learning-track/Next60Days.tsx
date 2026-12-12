@@ -119,7 +119,7 @@ export default function Next60Days() {
                     ) : (
                       <Button asChild variant="outline" size="sm" className="gap-1.5 text-xs">
                         <Link to={href} {...prefetchHandlers(href)}>
-                          {allDone ? "Review" : inProgress ? "Continue" : "Start"}
+                          {allDone ? "Review" : inProgress ? "Continue week" : "Start"}
                           <ChevronRight className="h-3.5 w-3.5" />
                         </Link>
                       </Button>

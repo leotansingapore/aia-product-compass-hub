@@ -289,7 +289,7 @@ export function PreRnfTopCard({ steps }: { steps: Step[] }) {
         {next && (
           <Button asChild className="shrink-0 gap-2">
             <Link to={next.to}>
-              {steps.some((s) => s.done) ? "Continue" : "Start"}
+              {steps.some((s) => s.done) ? `Continue to step ${currentIdx + 1}` : "Start"}
               <ArrowRight className="h-4 w-4" />
             </Link>
           </Button>

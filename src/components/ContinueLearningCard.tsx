@@ -69,7 +69,7 @@ export const ContinueLearningCard = memo(function ContinueLearningCard({ product
             variant={hasStarted ? "default" : "outline"}
           >
             <Play className="h-4 w-4 mr-2" />
-            {isCompleted ? "Review" : hasStarted ? "Continue" : "Start Learning"}
+            {isCompleted ? "Review" : hasStarted ? "Continue learning" : "Start Learning"}
           </Button>
         </div>
       </CardContent>
