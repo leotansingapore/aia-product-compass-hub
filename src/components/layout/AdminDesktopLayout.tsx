@@ -4,12 +4,18 @@ import { AppSidebar } from "./AppSidebar";
 import { AvatarWithProgress } from "@/components/profile/AvatarWithProgress";
 import { GlobalSearchTrigger } from "@/components/GlobalSearch";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { MobileHeader } from "./MobileHeader";
+import { cn } from "@/lib/utils";
 
 interface AdminDesktopLayoutProps {
   children: ReactNode;
   sidebarDefaultOpen: boolean;
   userInitials: string;
   onProfileClick: () => void;
+  /** Phones get the mobile header and no sidebar, but the same tree around `main`, so the page is not
+   *  remounted (and typed text lost) when the window crosses the 768px line. */
+  isMobile?: boolean;
+  mainClassName?: string;
 }
 
 function AdminDesktopLayoutImpl({
@@ -17,15 +23,17 @@ function AdminDesktopLayoutImpl({
   sidebarDefaultOpen,
   userInitials,
   onProfileClick,
+  isMobile = false,
+  mainClassName = "min-h-0 flex-1 pb-24 page-transition",
 }: AdminDesktopLayoutProps) {
   return (
     <SidebarProvider defaultOpen={sidebarDefaultOpen}>
-      <div className="min-h-screen flex w-full">
-        <AppSidebar onProfileClick={onProfileClick} />
-        <ResizeHandle />
+      <div className={cn("min-h-screen flex w-full", isMobile && "overflow-x-clip")}>
+        {!isMobile && <AppSidebar onProfileClick={onProfileClick} />}
+        {!isMobile && <ResizeHandle />}
 
         <SidebarInset className="flex-1 min-w-0 flex flex-col">
-          <header className="sticky top-0 z-30 flex h-12 items-center justify-end gap-2 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 px-4">
+          {isMobile ? <MobileHeader onAvatarClick={onProfileClick} /> : <header className="sticky top-0 z-30 flex h-12 items-center justify-end gap-2 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 px-4">
             <GlobalSearchTrigger />
             <ThemeToggle />
             <button
@@ -35,9 +43,9 @@ function AdminDesktopLayoutImpl({
             >
               <AvatarWithProgress size={32} initials={userInitials} />
             </button>
-          </header>
+          </header>}
 
-          <main className="min-h-0 flex-1 pb-24 page-transition">{children}</main>
+          <main className={mainClassName}>{children}</main>
         </SidebarInset>
       </div>
     </SidebarProvider>

@@ -21,7 +21,9 @@ function usePageHeading(pathname: string) {
   const [text, setText] = useState<string | null>(null);
   const [onScreen, setOnScreen] = useState(false);
   useEffect(() => {
-    const main = document.querySelector("main");
+    // Innermost <main>: the admin shell's outer one (SidebarInset) also holds this header and its own h1.
+    const mains = document.querySelectorAll("main");
+    const main = mains[mains.length - 1];
     if (!main) return;
     let frame = 0;
     const check = () => {

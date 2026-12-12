@@ -152,7 +152,38 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
     );
   }
   
-  // Mobile Layout for authenticated users
+  // Admins / master admins get one tree at both widths (sidebar on desktop, mobile header and bottom nav on
+  // phones), so crossing 768px does not remount the page and lose what they typed.
+  if (isAdmin) {
+    return (
+      <>
+        <Suspense fallback={<div className="min-h-screen" aria-hidden />}>
+          <AdminDesktopLayout
+            sidebarDefaultOpen={sidebarDefaultOpen}
+            userInitials={initial}
+            onProfileClick={() => setProfileOpen(true)}
+            isMobile={isMobile}
+            mainClassName={isMobile ? cn("flex-1 page-transition", /^\/(cmfas\/chat|product\/[^/]+\/ai-assistant)/.test(location.pathname) ? "" : "pb-40") : undefined}
+          >
+            {children}
+          </AdminDesktopLayout>
+        </Suspense>
+        {isMobile && <MobileBottomNav />}
+
+        <GlobalSearchHost />
+        <Suspense fallback={null}>
+          <AssistantDock />
+        </Suspense>
+        {profileOpen && (
+          <Suspense fallback={null}>
+            <ProfileSheet open={profileOpen} onOpenChange={setProfileOpen} />
+          </Suspense>
+        )}
+      </>
+    );
+  }
+
+  // Mobile Layout for authenticated learners
   if (isMobile) {
     return (
       <div className="min-h-screen w-full overflow-x-clip">
@@ -179,35 +210,7 @@ const AppLayout = memo(function AppLayout({ children }: AppLayoutProps) {
     );
   }
 
-  // Desktop Layout for authenticated users
-  // Admins / master admins always get the sidebar; learners get the top nav
-  if (isAdmin) {
-    return (
-      <>
-        <Suspense fallback={<div className="min-h-screen" aria-hidden />}>
-          <AdminDesktopLayout
-            sidebarDefaultOpen={sidebarDefaultOpen}
-            userInitials={initial}
-            onProfileClick={() => setProfileOpen(true)}
-          >
-            {children}
-          </AdminDesktopLayout>
-        </Suspense>
-
-        <GlobalSearchHost />
-        <Suspense fallback={null}>
-          <AssistantDock />
-        </Suspense>
-        {profileOpen && (
-          <Suspense fallback={null}>
-            <ProfileSheet open={profileOpen} onOpenChange={setProfileOpen} />
-          </Suspense>
-        )}
-      </>
-    );
-  }
-
-  // Learner routes: top nav, full-width content, no sidebar
+  // Desktop learner routes: top nav, full-width content, no sidebar
   return (
     <div className="min-h-screen flex flex-col">
       <TopNav onProfileClick={() => setProfileOpen(true)} />
