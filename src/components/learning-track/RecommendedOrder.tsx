@@ -260,7 +260,7 @@ export function PreRnfTopCard({ steps }: { steps: Step[] }) {
   if (steps.length === 0) return null;
   return (
     <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-primary/5 to-transparent p-4 sm:p-5">
-      <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">Your exams</p>
+      <p className="text-xs font-semibold text-primary">Your exams</p>
       <ul className="mt-2 flex flex-wrap gap-2">
         {exams.map((e) => (
           <li key={e.key}>

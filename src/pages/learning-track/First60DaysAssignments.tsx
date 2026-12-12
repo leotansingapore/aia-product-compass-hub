@@ -242,7 +242,7 @@ export default function First60DaysAssignments() {
       <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-primary/5 to-transparent p-4 sm:p-6">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary mb-1.5">
+            <p className="text-xs font-semibold text-primary mb-1.5">
               First 60 Days · Assignments
             </p>
             <h1 className="text-xl sm:text-3xl font-serif font-bold leading-tight text-foreground">
@@ -253,7 +253,7 @@ export default function First60DaysAssignments() {
             <div className="text-2xl font-sans font-bold tabular-nums text-foreground">
               {completedCount}/{assignments.length}
             </div>
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+            <div className="text-xs font-semibold text-muted-foreground">
               Submitted
             </div>
           </div>
@@ -285,12 +285,12 @@ export default function First60DaysAssignments() {
                     <Icon className="h-5 w-5" />
                   </div>
                   {submitted ? (
-                    <Badge className="bg-gradient-to-r from-green-500 to-emerald-600 text-white text-[10px] font-semibold uppercase tracking-wide">
+                    <Badge className="bg-gradient-to-r from-green-500 to-emerald-600 text-white text-xs font-semibold">
                       <CheckCircle2 className="mr-1 h-3 w-3" />
                       Submitted
                     </Badge>
                   ) : (
-                    <Badge variant="secondary" className="text-[10px] font-semibold uppercase tracking-wide">
+                    <Badge variant="secondary" className="text-xs font-semibold">
                       Assignment {a.frontmatter.order}
                     </Badge>
                   )}
@@ -424,7 +424,7 @@ function AssignmentDetail({
               <Icon className="h-5 w-5 sm:h-7 sm:w-7" />
             </div>
             <div className="flex-1 min-w-0 space-y-2">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
+              <p className="text-xs font-semibold text-primary">
                 Assignment {assignment.frontmatter.order} of {totalCount}
               </p>
               <h1 className="text-xl sm:text-3xl font-serif font-bold leading-tight text-foreground">
@@ -458,7 +458,7 @@ function AssignmentDetail({
         )}
 
         <div className="p-4 sm:p-8 border-b space-y-3 sm:space-y-4">
-          <h2 className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-muted-foreground">
+          <h2 className="text-xs sm:text-sm font-semibold text-muted-foreground">
             Prep days linked in this assignment
           </h2>
           <div className="flex flex-wrap gap-2">
@@ -573,7 +573,7 @@ const RESOURCE_META: Record<
 function ResourceBar({ resources }: { resources: AssignmentResource[] }) {
   return (
     <div className="border-b bg-muted/20 p-4 sm:p-6">
-      <h2 className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+      <h2 className="mb-3 text-xs font-semibold text-muted-foreground">
         Templates, tutorials &amp; tools
       </h2>
       <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
@@ -792,7 +792,7 @@ function SubmittedSummary({
                 >
                   <FileText className="h-4 w-4 shrink-0 text-muted-foreground" />
                   <span className="min-w-0">
-                    <span className="block text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                    <span className="block text-xs font-semibold text-muted-foreground">
                       {field.label}
                     </span>
                     <span className="text-primary underline-offset-2 hover:underline">
@@ -804,7 +804,7 @@ function SubmittedSummary({
             }
             return (
               <div key={field.label} className="rounded-lg border bg-background p-4">
-                <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1.5">
+                <p className="text-xs font-semibold text-muted-foreground mb-1.5">
                   {field.label}
                 </p>
                 <p className="text-sm whitespace-pre-wrap leading-relaxed">{value}</p>

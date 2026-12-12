@@ -148,7 +148,7 @@ export default function Next60DaysAssignments() {
       <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-primary/5 to-transparent p-6">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary mb-1.5">
+            <p className="text-xs font-semibold text-primary mb-1.5">
               Next 60 Days · Assignments
             </p>
             <h1 className="text-2xl sm:text-3xl font-serif font-bold leading-tight text-foreground">
@@ -159,7 +159,7 @@ export default function Next60DaysAssignments() {
             <div className="text-2xl font-sans font-bold tabular-nums text-foreground">
               {completedCount}/{assignments.length}
             </div>
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+            <div className="text-xs font-semibold text-muted-foreground">
               Submitted
             </div>
           </div>
@@ -191,12 +191,12 @@ export default function Next60DaysAssignments() {
                     <Icon className="h-5 w-5" />
                   </div>
                   {submitted ? (
-                    <Badge className="bg-gradient-to-r from-green-500 to-emerald-600 text-white text-[10px] font-semibold uppercase tracking-wide">
+                    <Badge className="bg-gradient-to-r from-green-500 to-emerald-600 text-white text-xs font-semibold">
                       <CheckCircle2 className="mr-1 h-3 w-3" />
                       Submitted
                     </Badge>
                   ) : (
-                    <Badge variant="secondary" className="text-[10px] font-semibold uppercase tracking-wide">
+                    <Badge variant="secondary" className="text-xs font-semibold">
                       {a.frontmatter.order === 0 ? "Before you start" : `Assignment ${a.frontmatter.order}`}
                     </Badge>
                   )}
@@ -273,7 +273,7 @@ function AssignmentDetail({
               <Icon className="h-7 w-7" />
             </div>
             <div className="flex-1 min-w-0 space-y-2">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
+              <p className="text-xs font-semibold text-primary">
                 {assignment.frontmatter.order === 0
                   ? "Before you start"
                   : `Assignment ${assignment.frontmatter.order} of ${totalCount}`}
@@ -422,7 +422,7 @@ function SubmissionPanel({
               }
               return (
                 <div key={field.label} className="rounded-lg border bg-background p-4">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1.5">
+                  <p className="text-xs font-semibold text-muted-foreground mb-1.5">
                     {field.label}
                   </p>
                   <p className="text-sm whitespace-pre-wrap leading-relaxed">{value}</p>

@@ -83,7 +83,7 @@ export function LeaderboardRankCard({ className }: { className?: string }) {
           {me ? <RankIcon rank={me.rank} /> : <Trophy className="h-5 w-5 text-amber-500" />}
         </div>
         <div className="min-w-0 flex-1">
-          <div className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+          <div className="text-xs font-semibold text-muted-foreground">
             Leaderboard
           </div>
           {me ? (

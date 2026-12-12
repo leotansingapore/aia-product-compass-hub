@@ -101,7 +101,7 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
             if (!current) return null;
             return (
               <div className="mb-2 text-center sm:hidden">
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                <p className="text-xs font-semibold text-muted-foreground">
                   Current stage
                 </p>
                 <p className="text-sm font-semibold text-primary">
