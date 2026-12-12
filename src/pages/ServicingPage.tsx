@@ -381,7 +381,7 @@ function ServicingScriptCard({
               {(script.versions.length > 1 || userVersions.length > 0 || isAuthenticated) && (
                 <div className="flex items-center gap-2 flex-wrap mb-3 pb-3 border-b border-border/60">
                   <div className="flex items-center gap-1.5 shrink-0">
-                    <span className="text-[11px] font-semibold text-muted-foreground uppercase tracking-widest">Versions</span>
+                    <span className="text-xs font-semibold text-muted-foreground">Versions</span>
                     <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-primary/15 text-primary text-[10px] font-bold">
                       {script.versions.length + userVersions.length}
                     </span>
@@ -931,7 +931,7 @@ export default function ServicingPage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-3">
             {/* Category */}
             <div>
-              <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 flex items-center gap-1">
+              <span className="text-xs text-muted-foreground mb-1 flex items-center gap-1">
                 <Filter className="h-3 w-3" />Category
               </span>
               <Select value={activeCategory} onValueChange={setActiveCategory}>
@@ -951,7 +951,7 @@ export default function ServicingPage() {
 
             {/* Audience */}
             <div>
-              <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Audience</span>
+              <span className="text-xs text-muted-foreground mb-1 block">Audience</span>
               <Select value={activeAudience} onValueChange={setActiveAudience}>
                 <SelectTrigger className="h-9 text-xs bg-background">
                   <SelectValue placeholder="All audiences" />
@@ -969,7 +969,7 @@ export default function ServicingPage() {
 
             {/* Role */}
             <div>
-              <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Role</span>
+              <span className="text-xs text-muted-foreground mb-1 block">Role</span>
               <Select value={activeRole} onValueChange={setActiveRole}>
                 <SelectTrigger className="h-9 text-xs bg-background">
                   <SelectValue placeholder="All roles" />
@@ -988,7 +988,7 @@ export default function ServicingPage() {
             {/* Tag */}
             {allTags.length > 0 && (
               <div>
-                <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Tag</span>
+                <span className="text-xs text-muted-foreground mb-1 block">Tag</span>
                 <Select value={activeTag} onValueChange={setActiveTag}>
                   <SelectTrigger className="h-9 text-xs bg-background">
                     <SelectValue placeholder="All tags" />

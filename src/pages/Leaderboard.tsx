@@ -120,7 +120,7 @@ function CompletedItemsPanel({ userId }: { userId: string }) {
 
   return (
     <div className="mt-3 border-t pt-3">
-      <div className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+      <div className="text-xs font-semibold text-muted-foreground">
         Completed
       </div>
       {isLoading ? (
@@ -274,7 +274,7 @@ function LeaderboardTable({
               </button>
               {isOpen && (
                 <div className="border-t bg-muted/20 px-4 py-3">
-                  <div className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                  <div className="text-xs font-semibold text-muted-foreground">
                     Point breakdown
                   </div>
                   <div className="mt-2 flex flex-col gap-1.5">
@@ -335,7 +335,7 @@ function YourRankBanner({ rows, tier }: { rows: LeaderboardRow[]; tier: TierLeve
           {me.rank <= 3 ? <RankIcon rank={me.rank} /> : <Trophy className="h-5 w-5 text-muted-foreground" />}
         </div>
         <div className="min-w-0 flex-1">
-          <div className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+          <div className="text-xs font-semibold text-muted-foreground">
             Your rank
           </div>
           <div className="text-sm font-semibold">
@@ -466,10 +466,10 @@ function PointsReferenceTable({ tier }: { tier: TierLevel | null }) {
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
-                <TableHead className="w-full text-[11px] uppercase tracking-wider">
+                <TableHead className="w-full text-xs">
                   Activity
                 </TableHead>
-                <TableHead className="whitespace-nowrap text-right text-[11px] uppercase tracking-wider">
+                <TableHead className="whitespace-nowrap text-right text-xs">
                   Points
                 </TableHead>
               </TableRow>
@@ -540,8 +540,8 @@ export default function Leaderboard() {
         .map((r, i) => ({ ...r, rank: i + 1 }));
       return (
         <div className="space-y-3">
-          <div className="inline-flex rounded-md border bg-muted/40 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-            {TIER_META[scopedTier].label} Leaderboard
+          <div className="inline-flex rounded-md border bg-muted/40 px-3 py-1.5 text-xs font-semibold text-muted-foreground">
+            {TIER_META[scopedTier].label} leaderboard
           </div>
           <HallOfFamePodium rows={tierRows} />
           <YourRankBanner rows={rows} tier={scopedTier} />

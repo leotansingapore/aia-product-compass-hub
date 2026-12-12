@@ -122,7 +122,7 @@ export function ProAchieverLeaderboard() {
       ) : (
         <Card>
           <CardHeader className="pb-3 px-4 sm:px-6">
-            <CardTitle className="text-sm font-semibold text-muted-foreground uppercase tracking-wide">
+            <CardTitle className="text-sm font-semibold text-muted-foreground">
               Rankings
             </CardTitle>
           </CardHeader>

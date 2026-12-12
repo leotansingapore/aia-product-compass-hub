@@ -3280,7 +3280,7 @@ function ScriptCard({ script, isAdmin, showCategory = true, onEdit, onDelete, is
               if (children.length === 0) return null;
               return (
                 <div className="mt-4 pt-3 border-t">
-                  <p className="text-[10px] text-muted-foreground uppercase tracking-wider mb-1.5 flex items-center gap-1">
+                  <p className="text-xs text-muted-foreground mb-1.5 flex items-center gap-1">
                     <Link2 className="h-3 w-3" /> Follow-up scripts
                   </p>
                   <div className="space-y-1">
@@ -4333,7 +4333,7 @@ export default function ScriptsDatabase() {
               <div className="grid grid-cols-2 gap-2">
                 {/* Category dropdown */}
                 <div>
-                  <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">
+                  <span className="text-xs text-muted-foreground mb-1 block">
                     <Filter className="h-3 w-3 inline mr-1" />Category
                   </span>
                   <Select value={activeCategory} onValueChange={setCategoryFromControl}>
@@ -4365,7 +4365,7 @@ export default function ScriptsDatabase() {
 
                 {/* Audience dropdown */}
                 <div>
-                  <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Audience</span>
+                  <span className="text-xs text-muted-foreground mb-1 block">Audience</span>
                   <Select value={activeAudience} onValueChange={setAudienceFromControl}>
                     <SelectTrigger className="h-9 text-xs bg-background">
                       <SelectValue placeholder="All audiences" />
@@ -4402,7 +4402,7 @@ export default function ScriptsDatabase() {
                 <div className="grid grid-cols-2 gap-2">
                   {/* Role dropdown */}
                   <div>
-                    <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Role</span>
+                    <span className="text-xs text-muted-foreground mb-1 block">Role</span>
                     <Select value={activeRole} onValueChange={setRoleFromControl}>
                       <SelectTrigger className="h-9 text-xs bg-background">
                         <SelectValue placeholder="All roles" />
@@ -4423,7 +4423,7 @@ export default function ScriptsDatabase() {
                   {/* Tags dropdown */}
                   {allTags.length > 0 && (
                     <div>
-                      <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Tag</span>
+                      <span className="text-xs text-muted-foreground mb-1 block">Tag</span>
                       <Select value={activeTag} onValueChange={setTagFromControl}>
                         <SelectTrigger className="h-9 text-xs bg-background">
                           <SelectValue placeholder="All tags" />
@@ -4447,7 +4447,7 @@ export default function ScriptsDatabase() {
             <div className="grid grid-cols-2 xl:grid-cols-4 gap-3">
               {/* Category dropdown */}
               <div>
-                <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Category</span>
+                <span className="text-xs text-muted-foreground mb-1 block">Category</span>
                 <Select value={activeCategory} onValueChange={setCategoryFromControl}>
                   <SelectTrigger className="h-9 text-xs bg-background">
                     <SelectValue placeholder="All categories" />
@@ -4477,7 +4477,7 @@ export default function ScriptsDatabase() {
 
               {/* Audience dropdown */}
               <div>
-                <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Audience</span>
+                <span className="text-xs text-muted-foreground mb-1 block">Audience</span>
                 <Select value={activeAudience} onValueChange={setAudienceFromControl}>
                   <SelectTrigger className="h-9 text-xs bg-background">
                     <SelectValue placeholder="All audiences" />
@@ -4497,7 +4497,7 @@ export default function ScriptsDatabase() {
 
               {/* Role dropdown */}
               <div>
-                <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Role</span>
+                <span className="text-xs text-muted-foreground mb-1 block">Role</span>
                 <Select value={activeRole} onValueChange={setRoleFromControl}>
                   <SelectTrigger className="h-9 text-xs bg-background">
                     <SelectValue placeholder="All roles" />
@@ -4518,7 +4518,7 @@ export default function ScriptsDatabase() {
               {/* Tags dropdown */}
               {allTags.length > 0 && (
                 <div>
-                  <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wide mb-1 block">Tag</span>
+                  <span className="text-xs text-muted-foreground mb-1 block">Tag</span>
                   <Select value={activeTag} onValueChange={setTagFromControl}>
                     <SelectTrigger className="h-9 text-xs bg-background">
                       <SelectValue placeholder="All tags" />

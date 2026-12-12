@@ -115,20 +115,20 @@ const SimplifiedAuth = () => {
             <div className="grid grid-cols-3 gap-6 xl:gap-8 max-w-md">
               <div className="flex flex-col items-start gap-2.5">
                 <Waypoints className="h-7 w-7 text-white/95 shrink-0" strokeWidth={1.15} aria-hidden />
-                <span className="text-xs font-medium leading-snug text-white/80 tracking-wide uppercase">
-                  Curated Paths
+                <span className="text-sm leading-snug text-white/80">
+                  Curated paths
                 </span>
               </div>
               <div className="flex flex-col items-start gap-2.5">
                 <BrainCircuit className="h-7 w-7 text-white/95 shrink-0" strokeWidth={1.15} aria-hidden />
-                <span className="text-xs font-medium leading-snug text-white/80 tracking-wide uppercase">
-                  AI Coaching
+                <span className="text-sm leading-snug text-white/80">
+                  AI coaching
                 </span>
               </div>
               <div className="flex flex-col items-start gap-2.5">
                 <BarChart3 className="h-7 w-7 text-white/95 shrink-0" strokeWidth={1.15} aria-hidden />
-                <span className="text-xs font-medium leading-snug text-white/80 tracking-wide uppercase">
-                  Sales Insights
+                <span className="text-sm leading-snug text-white/80">
+                  Sales insights
                 </span>
               </div>
             </div>
