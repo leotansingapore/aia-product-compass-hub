@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { useUrlFilters } from "@/hooks/useUrlFilters";
 import { ChevronRight, FileText, Lock, Search } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -26,7 +27,9 @@ function stripCheatSheetSuffix(title: string): string {
 
 export function CheatSheetsList() {
   const [allSheets, setAllSheets] = useState<CheatSheetEntry[] | null>(null);
-  const [query, setQuery] = useState("");
+  const [params, setParams] = useUrlFilters();
+  const query = params.get("q") ?? "";
+  const setQuery = (v: string) => setParams({ q: v });
   const { can, lowestTierFor } = useFeatureAccess();
 
   useEffect(() => {

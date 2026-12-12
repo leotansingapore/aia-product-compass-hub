@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { useUrlFilters } from "@/hooks/useUrlFilters";
 import { BookOpen, Loader2, Search } from "lucide-react";
 import { buildResourceIndex, type IndexedResource, type ResourceKind } from "@/lib/learning-track/resourceIndex";
 
@@ -27,8 +28,11 @@ const KIND_LABELS: Record<ResourceKind | "all", string> = {
 
 export default function Resources() {
   const [index, setIndex] = useState<IndexedResource[] | null>(null);
-  const [filter, setFilter] = useState<ResourceKind | "all">("all");
-  const [search, setSearch] = useState("");
+  const [params, setParams] = useUrlFilters();
+  const filter = (params.get("kind") ?? "all") as ResourceKind | "all";
+  const search = params.get("q") ?? "";
+  const setFilter = (v: ResourceKind | "all") => setParams({ kind: v === "all" ? "" : v });
+  const setSearch = (v: string) => setParams({ q: v });
 
   useEffect(() => {
     let cancelled = false;

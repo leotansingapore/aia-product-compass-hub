@@ -1,5 +1,6 @@
 import { useState, useMemo, useEffect } from "react";
-import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { useUrlFilters } from "@/hooks/useUrlFilters";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { BrandedPageHeader } from "@/components/layout/BrandedPageHeader";
 import { ScriptsHubHeaderTabs } from "@/components/scripts/ScriptsTabBar";
@@ -128,11 +129,14 @@ function CaseCard({ entry }: { entry: CaseEntry }) {
 
 // ─── Page ───────────────────────────────────────────────────────────────
 export default function CaseVaultPage() {
-  const [search, setSearch] = useState("");
-  const [filterProduct, setFilterProduct] = useState<string>("All");
-  const [filterPlay, setFilterPlay] = useState<string>("All");
+  const [searchParams, setParams] = useUrlFilters();
+  const search = searchParams.get("q") ?? "";
+  const filterProduct = searchParams.get("product") ?? "All";
+  const filterPlay = searchParams.get("play") ?? "All";
+  const setSearch = (v: string) => setParams({ q: v });
+  const setFilterProduct = (v: string) => setParams({ product: v === "All" ? "" : v });
+  const setFilterPlay = (v: string) => setParams({ play: v === "All" ? "" : v });
   const [showReal, setShowReal] = useState(false);
-  const [searchParams] = useSearchParams();
   const navigate = useNavigate();
 
   // Backward-compat: legacy deep-links used `?case=<id>` to open the case in
@@ -248,11 +252,7 @@ export default function CaseVaultPage() {
                 variant="ghost"
                 size="sm"
                 className="h-9"
-                onClick={() => {
-                  setSearch("");
-                  setFilterProduct("All");
-                  setFilterPlay("All");
-                }}
+                onClick={() => setParams({ q: "", product: "", play: "" })}
               >
                 Clear
               </Button>
@@ -293,11 +293,7 @@ export default function CaseVaultPage() {
                 variant="outline"
                 size="sm"
                 className="mt-3"
-                onClick={() => {
-                  if (search) return setSearch("");
-                  setFilterProduct("All");
-                  setFilterPlay("All");
-                }}
+                onClick={() => setParams(search ? { q: "" } : { product: "", play: "" })}
               >
                 {search ? "Clear search" : "Clear filters"}
               </Button>

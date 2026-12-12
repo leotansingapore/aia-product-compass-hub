@@ -1,5 +1,5 @@
-import { lazy, Suspense, useState, useMemo, useEffect, useRef } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { lazy, Suspense, useState, useMemo, useRef } from 'react';
+import { useUrlFilters } from '@/hooks/useUrlFilters';
 import { PageLayout } from '@/components/layout/PageLayout';
 import { BrandedPageHeader } from '@/components/layout/BrandedPageHeader';
 import { ScriptsHubHeaderTabs } from '@/components/scripts/ScriptsTabBar';
@@ -369,16 +369,14 @@ export default function ConceptCardsPage() {
   const [viewCard, setViewCard] = useState<ConceptCard | null>(null);
   const [drawCard, setDrawCard] = useState<ConceptCard | null>(null);
   const [editCard, setEditCard] = useState<ConceptCard | null>(null);
-  const [search, setSearch] = useState('');
-  // Prefill search from `?q=` URL query — used when arriving from Case Vault
-  // dialog "drawings used" badges to land on the matching concept card.
-  const [searchParams] = useSearchParams();
-  useEffect(() => {
-    const q = searchParams.get('q');
-    if (q) setSearch(q);
-  }, [searchParams]);
-  const [filterAudience, setFilterAudience] = useState('All');
-  const [filterProduct, setFilterProduct] = useState('All');
+  // Search and filters live in the URL (Case Vault's "drawings used" badges link here with `?q=`).
+  const [searchParams, setParams] = useUrlFilters();
+  const search = searchParams.get('q') ?? '';
+  const filterAudience = searchParams.get('audience') ?? 'All';
+  const filterProduct = searchParams.get('product') ?? 'All';
+  const setSearch = (v: string) => setParams({ q: v });
+  const setFilterAudience = (v: string) => setParams({ audience: v === 'All' ? '' : v });
+  const setFilterProduct = (v: string) => setParams({ product: v === 'All' ? '' : v });
   const [quizMode, setQuizMode] = useState(false);
   const [knownIds, setKnownIds] = useState<Set<string>>(new Set());
   const [reviewIds, setReviewIds] = useState<Set<string>>(new Set());
