@@ -8,6 +8,7 @@ import { AvatarWithProgress } from "@/components/profile/AvatarWithProgress";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useMyName } from "@/hooks/useMyName";
 import { cn } from "@/lib/utils";
+import { logicalParent } from "./navRoutes";
 
 const HEADER_HEIGHT = 56; // h-14
 
@@ -124,13 +125,14 @@ export function MobileHeader({
     // refresh, or RouteTracker restoring the last route. There is no in-app
     // history behind it, so `history.back()` either does nothing or throws the
     // consultant out of the app entirely. (Observed: Back on /objections landed
-    // on the public marketing page.) Go home instead — it is the one
-    // destination that is always correct.
+    // on the public marketing page.) Go to the screen's parent instead (a script
+    // to Scripts, a lesson to its track); signed out, the parents need a sign-in,
+    // so home.
     // The key stops being "default" after any replace (sign-in redirect, a
     // ?param write) while there is still nothing behind it; React Router's
     // history.state.idx stays 0 on the tab's first app entry, so check that.
     if (!(window.history.state?.idx > 0)) {
-      navigate('/');
+      navigate(user ? logicalParent(location.pathname) : '/');
     } else {
       window.history.back();
     }
