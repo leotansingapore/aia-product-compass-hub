@@ -132,7 +132,7 @@ function parseProductLine(line: string): Product | null {
   if (!m) return null;
   const name = m[1].trim();
   const paren = m[2]?.trim();
-  const description = (m[3] ?? "").trim();
+  const description = (m[3] ?? "").replace(/\*/g, "").trim(); // renders as plain text, so inline emphasis would show raw
   const fullDesc = paren ? `${paren ? `(${paren}) ` : ""}${description}` : description;
   return { name, description: fullDesc };
 }

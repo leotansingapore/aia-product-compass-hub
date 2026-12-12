@@ -420,7 +420,7 @@ Legacy in-force only: VivaLink (158) · Ideal Plans · Income@Work.
 - **Manulife CI FlexiCare (Classic / Deluxe)**: standalone multi-stage CI; 126 conditions; terms to 65/75/85/99; up to 800% multi-claim; optional CoverMeAgain restart rider; ICU benefit. Deluxe is the current flagship. *Replaces Manulife Ready CompleteCare and Manulife Early CompleteCare.*
 
 **HNW / legacy**
-- **Signature Indexed Universal Life Select (III) — SIULS III**: USD IUL; first-in-market access to 5 indices (S&P 500, S&P PRISM, S&P GSCI Gold ER, Hang Seng, Euro Stoxx 50); 0% floor; 4.2% p.a. fixed account; penalty-free withdrawals from yr 11.
+- **Signature Indexed Universal Life Select (III) (SIULS III)**: USD IUL; first-in-market access to 5 indices (S&P 500, S&P PRISM, S&P GSCI Gold ER, Hang Seng, Euro Stoxx 50); 0% floor; 4.2% p.a. fixed account; penalty-free withdrawals from yr 11.
 - **Signature Legacy Harvest**: launched Jan 2026; USD par whole life for HNW legacy; Bonus Realisation lets owner harvest ad-hoc/yearly bonuses from policy year 5.
 - **Signature Income Series**: single-premium par whole life for multi-generational income/legacy.
 

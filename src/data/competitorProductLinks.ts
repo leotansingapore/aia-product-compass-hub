@@ -858,7 +858,7 @@ export const COMPETITOR_PRODUCT_LINKS: Record<string, Record<string, ProductLink
       website: "https://www.manulife.com.sg/en/solutions/health/critical-illness/CI-flexicare.html",
       brochure: "https://www.manulife.com.sg/content/dam/insurance/sg/solutions/our-solutions/health/critical-illness/ci-flexicare/CI_flexicare_ENG.pdf",
     },
-    "Signature Indexed Universal Life Select (III) — SIULS III": {
+    "Signature Indexed Universal Life Select (III) (SIULS III)": {
       website: "https://www.manulife.com.sg/en/solutions/signature/signature/Signature-Indexed-Universal-Life-Select.html",
       brochure: "https://www.manulife.com.sg/content/dam/insurance/sg/solutions/our-solutions/signature/signature-indexed-universal-life-select/Signature%20Indexed%20Universal%20Life%20Select_Brochure%20(English).pdf",
     },
