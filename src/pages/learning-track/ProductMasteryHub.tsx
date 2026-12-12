@@ -92,7 +92,7 @@ export default function ProductMasteryHub() {
             <GraduationCap className="h-5 w-5 sm:h-6 sm:w-6" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Required</p>
+            <p className="text-xs font-semibold text-primary">Required</p>
             <h3 className="text-sm sm:text-base font-bold font-serif leading-snug">CMFAS Exams</h3>
             <p className="text-xs text-muted-foreground line-clamp-1">Study modules, videos, and the AI tutor that prepare you to clear the papers.</p>
           </div>
@@ -107,7 +107,7 @@ export default function ProductMasteryHub() {
             <CalendarDays className="h-5 w-5 sm:h-6 sm:w-6" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Required</p>
+            <p className="text-xs font-semibold text-primary">Required</p>
             <h3 className="text-sm sm:text-base font-bold font-serif leading-snug">First 60 Days</h3>
             <p className="text-xs text-muted-foreground line-clamp-1">The day-by-day curriculum that builds your foundation as a financial consultant.</p>
           </div>
@@ -122,7 +122,7 @@ export default function ProductMasteryHub() {
             <Library className="h-5 w-5 sm:h-6 sm:w-6" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Required</p>
+            <p className="text-xs font-semibold text-primary">Required</p>
             <h3 className="text-sm sm:text-base font-bold font-serif leading-snug">Core Training</h3>
             <p className="text-xs text-muted-foreground line-clamp-1">Library of all AIA core-product training modules: deep dives, slides, and product videos.</p>
           </div>
@@ -131,7 +131,7 @@ export default function ProductMasteryHub() {
       </div>
 
       <div className="flex items-center justify-between gap-3 px-1">
-        <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        <p className="text-xs font-semibold text-muted-foreground">
           Product Mastery Track
         </p>
         <span className="text-xs text-muted-foreground tabular-nums">
@@ -180,7 +180,7 @@ export default function ProductMasteryHub() {
                     <div className="flex items-center gap-2 min-w-0 flex-1">
                       <PlayCircle className="h-4 w-4 text-primary shrink-0" />
                       <div className="min-w-0">
-                        <div className="text-[11px] font-semibold uppercase tracking-wider text-primary leading-none mb-0.5">
+                        <div className="text-xs font-semibold text-primary leading-none mb-0.5">
                           Watch first
                         </div>
                         <div className="text-[12px] text-muted-foreground line-clamp-1">
@@ -281,7 +281,7 @@ export default function ProductMasteryHub() {
                 </div>
                 {hasBank && (
                   <div className="border-t border-border/60 pt-3 space-y-2">
-                    <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                    <p className="text-xs font-semibold text-muted-foreground">
                       End-of-week practice
                     </p>
                     <div className="grid grid-cols-2 gap-2">

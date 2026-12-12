@@ -63,7 +63,7 @@ export default function First14Days() {
         <CardContent className="p-6 space-y-4">
           <div className="flex items-center gap-2">
             <Compass className="h-4 w-4 text-primary" />
-            <Badge variant="outline" className="text-[10px] font-semibold uppercase tracking-wider">
+            <Badge variant="outline" className="text-xs font-semibold">
               Your First 14 Days
             </Badge>
           </div>
@@ -93,7 +93,7 @@ export default function First14Days() {
               ) : (
                 <>
                   <div className="min-w-0">
-                    <p className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                    <p className="text-xs font-semibold text-primary">
                       {courseDone ? `All ${TOTAL_DAYS} days done` : `Today: Day ${firstIncomplete}`}
                     </p>
                     {!courseDone && todayTitle && <p className="mt-0.5 font-medium leading-snug">{todayTitle}</p>}

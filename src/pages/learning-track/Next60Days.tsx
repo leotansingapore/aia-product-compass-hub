@@ -18,7 +18,7 @@ export default function Next60Days() {
   return (
     <div className="space-y-4 max-w-3xl mx-auto" data-testid="next-60-days-hub">
       <div className="flex items-center justify-between gap-3 px-1">
-        <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        <p className="text-xs font-semibold text-muted-foreground">
           Your Next 60 Days
         </p>
         <span className="text-xs text-muted-foreground tabular-nums">

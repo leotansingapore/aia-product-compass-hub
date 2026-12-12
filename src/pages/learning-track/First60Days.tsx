@@ -77,7 +77,7 @@ export default function First60Days() {
             <GraduationCap className="h-5 w-5 sm:h-6 sm:w-6" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Required</p>
+            <p className="text-xs font-semibold text-primary">Required</p>
             <h3 className="text-sm sm:text-base font-bold font-serif leading-snug">CMFAS Exams</h3>
             <p className="text-xs text-muted-foreground line-clamp-1">Study modules, videos, and the AI tutor that prepare you to clear the papers.</p>
           </div>
@@ -92,7 +92,7 @@ export default function First60Days() {
             <ClipboardList className="h-5 w-5 sm:h-6 sm:w-6" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Required</p>
+            <p className="text-xs font-semibold text-primary">Required</p>
             <h3 className="text-sm sm:text-base font-bold font-serif leading-snug">Assignments</h3>
             <p className="text-xs text-muted-foreground line-clamp-1">Weekly deliverables that turn the lessons into real reps with real prospects.</p>
           </div>
@@ -107,7 +107,7 @@ export default function First60Days() {
             <Sparkles className="h-5 w-5 sm:h-6 sm:w-6" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">Optional</p>
+            <p className="text-xs font-semibold text-muted-foreground">Optional</p>
             <h3 className="text-sm sm:text-base font-bold font-serif leading-snug">Product Mastery Track</h3>
             <p className="text-xs text-muted-foreground line-clamp-1">7 weeks, one core product per week. Five days per product, 10-question quiz per day.</p>
           </div>
@@ -116,7 +116,7 @@ export default function First60Days() {
       </div>
 
       <div className="flex items-center justify-between gap-2 px-1">
-        <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        <p className="text-xs font-semibold text-muted-foreground">
           Your First 60 Days
         </p>
         <span className="text-[10px] sm:text-xs text-muted-foreground tabular-nums whitespace-nowrap">
@@ -213,14 +213,14 @@ export default function First60Days() {
                             to={`/learning-track/first-60-days/recap/${week.weekNumber}`}
                             className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
                           >
-                            <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
+                            <span className="text-primary/80 tabular-nums mr-2 text-xs font-semibold">
                               Recap
                             </span>
                             <span className="font-medium">Week {week.weekNumber} Recap</span>
                           </Link>
                         ) : (
                           <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground">
-                            <span className="tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
+                            <span className="tabular-nums mr-2 text-xs font-semibold">
                               Recap
                             </span>
                             <span>Week {week.weekNumber} Recap</span>
@@ -237,7 +237,7 @@ export default function First60Days() {
                         rel="noopener noreferrer"
                         className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
                       >
-                        <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
+                        <span className="text-primary/80 tabular-nums mr-2 text-xs font-semibold">
                           Overview
                         </span>
                         <span className="font-medium">Week {week.weekNumber} at a glance</span>
