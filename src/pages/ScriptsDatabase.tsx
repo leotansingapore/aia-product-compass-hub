@@ -1802,7 +1802,7 @@ function PlaybookDropdown({ myPlaybooks, scriptId, onAddToPlaybook, onCreatePlay
   );
 }
 
-function ScriptCard({ script, isAdmin, onEdit, onDelete, isOpenByUrl, onToggle, searchQuery = "", myPlaybooks, onAddToPlaybook, onCreatePlaybookAndAdd, isAuthenticated, userDisplayName, isFavourite, onToggleFavourite, isMobile, allScripts, onInlineSave, onMetadataSave, mergeSourceId, mergeOverId, tapSelectMode, onMergeDragStart, onMergeDragEnd, onMergeOver, onMergeLeave, onMergeDrop, onTapSelect, onTapTarget }: { script: ScriptEntry; isAdmin: boolean; onEdit: () => void; onDelete: () => void; isOpenByUrl: boolean; onToggle: (open: boolean) => void; searchQuery?: string; myPlaybooks?: { id: string; title: string }[]; onAddToPlaybook?: (playbookId: string, scriptId: string) => void; onCreatePlaybookAndAdd?: (title: string, scriptId: string) => void; isAuthenticated?: boolean; userDisplayName?: string; isFavourite?: boolean; onToggleFavourite?: () => void; isMobile?: boolean; allScripts?: ScriptEntry[]; onInlineSave?: (scriptId: string, versions: ScriptVersion[]) => Promise<void>; onMetadataSave?: (scriptId: string, updates: Partial<ScriptEntry>) => Promise<void>; mergeSourceId?: string | null; mergeOverId?: string | null; tapSelectMode?: boolean; onMergeDragStart?: (id: string) => void; onMergeDragEnd?: () => void; onMergeOver?: (id: string) => void; onMergeLeave?: () => void; onMergeDrop?: (targetId: string) => void; onTapSelect?: (id: string) => void; onTapTarget?: (id: string) => void; }) {
+function ScriptCard({ script, isAdmin, showCategory = true, onEdit, onDelete, isOpenByUrl, onToggle, searchQuery = "", myPlaybooks, onAddToPlaybook, onCreatePlaybookAndAdd, isAuthenticated, userDisplayName, isFavourite, onToggleFavourite, isMobile, allScripts, onInlineSave, onMetadataSave, mergeSourceId, mergeOverId, tapSelectMode, onMergeDragStart, onMergeDragEnd, onMergeOver, onMergeLeave, onMergeDrop, onTapSelect, onTapTarget }: { script: ScriptEntry; isAdmin: boolean; showCategory?: boolean; onEdit: () => void; onDelete: () => void; isOpenByUrl: boolean; onToggle: (open: boolean) => void; searchQuery?: string; myPlaybooks?: { id: string; title: string }[]; onAddToPlaybook?: (playbookId: string, scriptId: string) => void; onCreatePlaybookAndAdd?: (title: string, scriptId: string) => void; isAuthenticated?: boolean; userDisplayName?: string; isFavourite?: boolean; onToggleFavourite?: () => void; isMobile?: boolean; allScripts?: ScriptEntry[]; onInlineSave?: (scriptId: string, versions: ScriptVersion[]) => Promise<void>; onMetadataSave?: (scriptId: string, updates: Partial<ScriptEntry>) => Promise<void>; mergeSourceId?: string | null; mergeOverId?: string | null; tapSelectMode?: boolean; onMergeDragStart?: (id: string) => void; onMergeDragEnd?: () => void; onMergeOver?: (id: string) => void; onMergeLeave?: () => void; onMergeDrop?: (targetId: string) => void; onTapSelect?: (id: string) => void; onTapTarget?: (id: string) => void; }) {
   const [open, setOpen] = useState(isOpenByUrl);
   const [editingVersionIdx, setEditingVersionIdx] = useState<number | null>(null);
   const [editContent, setEditContent] = useState("");
@@ -2160,7 +2160,7 @@ function ScriptCard({ script, isAdmin, onEdit, onDelete, isOpenByUrl, onToggle, 
                         </SelectContent>
                       </Select>
                     </div>
-                  ) : (
+                  ) : (showCategory || (isAdmin && onMetadataSave)) && (
                     <Badge
                       variant="secondary"
                       className={`text-[10px] ${cat.color} ${isAdmin && onMetadataSave ? 'cursor-pointer hover:ring-1 ring-primary/40' : ''}`}
@@ -3371,6 +3371,7 @@ function FollowUpSubGroup({ subType, config, scripts, isAdmin, scriptId, searchQ
                 key={script.id}
                 script={script}
                 isAdmin={isAdmin}
+                showCategory={false}
                 isOpenByUrl={scriptId === script.id}
                 searchQuery={searchQuery}
                 myPlaybooks={myPlaybooks}
@@ -4756,6 +4757,8 @@ export default function ScriptsDatabase() {
                     <ScriptCard
                       script={script}
                       isAdmin={isAdmin}
+                      // the chip only says something in flat search results; grouped and filtered views name the category already
+                      showCategory={activeCategory === "all" && !!searchQuery.trim()}
                       isOpenByUrl={resolvedScriptId === script.id}
                       searchQuery={searchQuery}
                       myPlaybooks={myPlaybooks}
