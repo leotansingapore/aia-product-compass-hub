@@ -25,7 +25,7 @@ function BranchCard({ branch }: { branch: FlowBranch }) {
     <div className="rounded-xl border bg-card p-4">
       <div className="flex items-start justify-between gap-2 mb-2">
         <div>
-          <div className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground mb-1">
+          <div className="text-xs font-semibold text-muted-foreground mb-1">
             Branch · {branch.id.split("-")[0]}
           </div>
           <h4 className="font-semibold text-sm leading-snug">{branch.label}</h4>
@@ -50,7 +50,7 @@ function BranchCard({ branch }: { branch: FlowBranch }) {
       </div>
 
       <div className="rounded-lg bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/50 px-3 py-2 mb-3">
-        <div className="text-[9px] font-semibold text-emerald-700 dark:text-emerald-400 uppercase tracking-wide mb-0.5">
+        <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-0.5">
           Receipt pattern
         </div>
         <div className="text-xs text-emerald-900 dark:text-emerald-200 leading-snug">
@@ -66,7 +66,7 @@ function BranchCard({ branch }: { branch: FlowBranch }) {
 
       {branch.exampleCaseIds.length > 0 ? (
         <div className="border-t pt-3">
-          <div className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground mb-1.5">
+          <div className="text-xs font-semibold text-muted-foreground mb-1.5">
             Example cases ({branch.exampleCaseIds.length})
           </div>
           <div className="flex flex-wrap gap-1.5">
@@ -133,7 +133,7 @@ function FlowCard({ flow, defaultOpen }: { flow: AppointmentFlow; defaultOpen: b
             <TabsContent value="text" className="space-y-4 mt-0">
               {/* Anchor frame */}
               <div className="rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 px-4 py-3">
-                <div className="text-[10px] font-semibold text-amber-700 dark:text-amber-400 uppercase tracking-wide mb-1">
+                <div className="text-xs font-semibold text-amber-700 dark:text-amber-400 mb-1">
                   Anchor frame
                 </div>
                 <p className="text-sm italic text-amber-900 dark:text-amber-200">
@@ -143,7 +143,7 @@ function FlowCard({ flow, defaultOpen }: { flow: AppointmentFlow; defaultOpen: b
 
               {/* Discovery */}
               <div>
-                <div className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground mb-2">
+                <div className="text-xs font-semibold text-muted-foreground mb-2">
                   Discovery questions
                 </div>
                 <ul className="text-sm space-y-1 list-disc pl-5">
@@ -155,7 +155,7 @@ function FlowCard({ flow, defaultOpen }: { flow: AppointmentFlow; defaultOpen: b
 
               {/* Branches */}
               <div>
-                <div className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground mb-2">
+                <div className="text-xs font-semibold text-muted-foreground mb-2">
                   Decision branches ({flow.branches.length})
                 </div>
                 <div className={cn("grid gap-3", "grid-cols-1 md:grid-cols-2")}>
@@ -167,7 +167,7 @@ function FlowCard({ flow, defaultOpen }: { flow: AppointmentFlow; defaultOpen: b
 
               {/* Add-ons */}
               <div>
-                <div className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground mb-2">
+                <div className="text-xs font-semibold text-muted-foreground mb-2">
                   Add-ons across branches
                 </div>
                 <div className="flex flex-wrap gap-1.5">
@@ -223,7 +223,7 @@ export default function FlowsPage() {
       <div className="mx-auto px-3 md:px-6 py-3 md:py-8 max-w-6xl overflow-x-hidden">
         {/* Entry decision card */}
         <section className="rounded-2xl border bg-card shadow-sm p-4 md:p-5 mb-5">
-          <div className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground mb-2">
+          <div className="text-xs font-semibold text-muted-foreground mb-2">
             Track entry decision · first 3 minutes
           </div>
           <ol className="text-sm space-y-1 list-decimal pl-5 mb-3">

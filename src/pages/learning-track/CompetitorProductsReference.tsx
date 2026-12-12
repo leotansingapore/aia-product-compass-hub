@@ -382,7 +382,7 @@ function FlashcardsView({ insurers }: FlashcardsViewProps) {
   const filterChips = (
     <div className="rounded-lg border bg-card p-3 space-y-2">
       <div className="flex items-center justify-between gap-2">
-        <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Drill scope</p>
+        <p className="text-xs font-semibold text-muted-foreground">Drill scope</p>
         {anyFilter ? (
           <button onClick={clearFilters} className="text-xs text-muted-foreground hover:text-foreground">
             Reset to all ({fullDeck.length})
@@ -503,7 +503,7 @@ function FlashcardsView({ insurers }: FlashcardsViewProps) {
       {/* Card */}
       <div className="rounded-xl border-2 bg-card p-4 sm:p-8 shadow-sm space-y-5 min-h-[280px]">
         <div className="space-y-2">
-          <div className="text-xs uppercase tracking-wide text-muted-foreground">
+          <div className="text-xs text-muted-foreground">
             {mode === "category"
               ? "What category is this policy?"
               : "Which insurer sells this policy?"}
@@ -524,7 +524,7 @@ function FlashcardsView({ insurers }: FlashcardsViewProps) {
             </div>
           )}
           {card.product.subgroup && revealed && (
-            <div className="text-xs uppercase tracking-wide text-muted-foreground">
+            <div className="text-xs text-muted-foreground">
               Subgroup: {card.product.subgroup}
             </div>
           )}
@@ -809,7 +809,7 @@ export default function CompetitorProductsReference() {
       </div>
 
       <header className="space-y-2 sm:space-y-3">
-        <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-muted-foreground">
+        <div className="flex items-center gap-2 text-xs text-muted-foreground">
           <BookOpen className="h-3 w-3" /> Reference
         </div>
         <Helmet><title>Competitor Product Inventory | Learning Track</title></Helmet>
@@ -918,7 +918,7 @@ export default function CompetitorProductsReference() {
       {/* Always-visible brand-prefix lookup — the fastest tool in the doc. */}
       <div className="rounded-lg border bg-card overflow-hidden">
         <div className="px-3 sm:px-4 py-2.5 border-b bg-muted/40">
-          <p className="text-xs font-semibold uppercase tracking-wide">Brand-prefix lookup</p>
+          <p className="text-xs font-semibold">Brand-prefix lookup</p>
         </div>
         <table className="w-full text-sm">
           <thead className="text-xs text-muted-foreground bg-muted/20">
@@ -1167,7 +1167,7 @@ export default function CompetitorProductsReference() {
                                     </div>
                                   </div>
                                   {p.subgroup && (
-                                    <div className="text-[10px] uppercase tracking-wide text-muted-foreground/70">
+                                    <div className="text-xs text-muted-foreground">
                                       {p.subgroup}
                                     </div>
                                   )}
@@ -1180,7 +1180,7 @@ export default function CompetitorProductsReference() {
 
                                 {isExpanded && (
                                   <div className="border-t bg-muted/20 p-3 space-y-1.5">
-                                    <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground mb-1">
+                                    <p className="text-xs font-semibold text-muted-foreground mb-1">
                                       Official references
                                     </p>
                                     {!hasLinks && (

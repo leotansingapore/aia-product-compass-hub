@@ -43,7 +43,7 @@ export default function PostRnfTrack() {
             <Sparkles className="h-6 w-6" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Required</p>
+            <p className="text-xs font-semibold text-primary">Required</p>
             <h3 className="text-base font-bold font-serif leading-snug">Product Mastery Track</h3>
             <p className="text-xs text-muted-foreground line-clamp-1">7 weeks, one core product per week. Five days per product, 10-question quiz per day.</p>
           </div>

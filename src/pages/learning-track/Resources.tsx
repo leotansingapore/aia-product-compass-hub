@@ -67,7 +67,7 @@ export default function Resources() {
     <div className="space-y-4" data-testid="resources-page">
       {FEATURED_REFERENCES.length > 0 && (
         <div className="space-y-2">
-          <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Featured references</p>
+          <p className="text-xs font-semibold text-muted-foreground">Featured references</p>
           <div className="grid gap-2 sm:grid-cols-2">
             {FEATURED_REFERENCES.map((r) => (
               <Link
@@ -133,7 +133,7 @@ export default function Resources() {
             const isExternal = r.href.startsWith("http");
             const inner = (
               <>
-                <div className="text-xs uppercase text-muted-foreground">
+                <div className="text-xs text-muted-foreground">
                   {KIND_LABELS[r.kind]}
                 </div>
                 <div className="font-medium">{r.title}</div>
