@@ -575,14 +575,14 @@ Click "Complete Step" and start your first practice session!`
                           placeholder={`Enter ${mediaItem.type} URL...`}
                           value={mediaItem.url}
                           onChange={(e) => updateMediaItem(mediaItem.id, { url: e.target.value })}
-                          className="w-full px-3 py-2 border rounded-md text-sm"
+                          className="w-full px-3 py-2 border border-input rounded-md text-sm"
                         />
                         <input
                           type="text"
                           placeholder="Optional title..."
                           value={mediaItem.title || ''}
                           onChange={(e) => updateMediaItem(mediaItem.id, { title: e.target.value })}
-                          className="w-full px-3 py-2 border rounded-md text-sm"
+                          className="w-full px-3 py-2 border border-input rounded-md text-sm"
                         />
                       </div>
                     </div>

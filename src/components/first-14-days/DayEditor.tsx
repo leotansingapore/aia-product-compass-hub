@@ -106,7 +106,7 @@ export function DayEditor({ dayNumber, fileSource, onClose }: { dayNumber: numbe
           onChange={(e) => setText(e.target.value)}
           spellCheck
           className={cn(
-            "min-h-[60vh] w-full resize-y rounded-xl border bg-background p-3 font-mono text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-ring",
+            "min-h-[60vh] w-full resize-y rounded-xl border border-input bg-background p-3 font-mono text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-ring",
             tab === "preview" && "hidden md:block",
           )}
         />

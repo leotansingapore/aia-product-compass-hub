@@ -146,7 +146,7 @@ export function VideoEditingLayout({
                     }}
                     placeholder="Paste or type your transcript here..."
                     rows={6}
-                    className="w-full bg-muted/20 border border-border rounded-lg p-3 text-sm text-foreground resize-y focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary/50 placeholder:text-muted-foreground/50 break-words overflow-x-hidden"
+                    className="w-full bg-muted/20 border border-input rounded-lg p-3 text-sm text-foreground resize-y focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary/50 placeholder:text-muted-foreground/50 break-words overflow-x-hidden"
                   />
                   {sidebarSaveStatus === 'saved' ? (
                     <p className="text-xs text-primary/70">Saved</p>

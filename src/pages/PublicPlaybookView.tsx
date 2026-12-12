@@ -91,7 +91,7 @@ function InlineEditor({ initialValue, onSave, onCancel }: { initialValue: string
   return (
     <div className="space-y-2">
       <textarea
-        className="w-full min-h-[200px] p-3 rounded-lg border bg-background text-sm font-mono resize-y focus:outline-none focus:ring-2 focus:ring-primary/30"
+        className="w-full min-h-[200px] p-3 rounded-lg border border-input bg-background text-sm font-mono resize-y focus:outline-none focus:ring-2 focus:ring-primary/30"
         value={value}
         onChange={(e) => setValue(e.target.value)}
         autoFocus

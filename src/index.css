@@ -225,7 +225,7 @@
     --destructive-foreground: 232 61% 12%;
 
     --border: 232 28% 22%;
-    --input: 232 26% 28%;
+    --input: 232 20% 50%;
     --ring: 210 90% 70%;
 
     --gradient-card: linear-gradient(180deg, hsl(232 40% 14%), hsl(232 40% 12%));

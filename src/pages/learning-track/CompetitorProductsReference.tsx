@@ -971,7 +971,7 @@ export default function CompetitorProductsReference() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search product or description..."
-              className="w-full rounded border bg-background py-2 pl-9 pr-9 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 [&::-webkit-search-cancel-button]:hidden"
+              className="w-full rounded border border-input bg-background py-2 pl-9 pr-9 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 [&::-webkit-search-cancel-button]:hidden"
               aria-label="Search competitor products"
             />
             {search && (

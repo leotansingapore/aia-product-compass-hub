@@ -232,7 +232,7 @@ export function NavigableUserPreview({
           <select
             value={permissionType}
             onChange={(e) => updateSectionPermission(section.id, e.target.value)}
-            className="text-sm border rounded px-2 py-1 min-w-24"
+            className="text-sm border border-input rounded px-2 py-1 min-w-24"
           >
             <option value="view">Full</option>
             <option value="read_only">Read Only</option>
@@ -388,7 +388,7 @@ export function NavigableUserPreview({
                     <select
                       value={categoryPermissionType}
                       onChange={(e) => updateSectionPermission(`product-category-${category.id}`, e.target.value)}
-                      className="text-sm border rounded px-2 py-1 min-w-24"
+                      className="text-sm border border-input rounded px-2 py-1 min-w-24"
                     >
                       <option value="view">Full</option>
                       <option value="read_only">Read Only</option>

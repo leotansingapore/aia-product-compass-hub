@@ -160,7 +160,7 @@ export default function TimetableGrid({
               onChange={(e) => setNewLabel(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && addCategory()}
               placeholder="Add your own activity…"
-              className="h-7 w-40 rounded-md border px-2 text-xs"
+              className="h-7 w-40 rounded-md border border-input px-2 text-xs"
             />
             <button
               type="button"

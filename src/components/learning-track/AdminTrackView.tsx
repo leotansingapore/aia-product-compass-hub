@@ -496,7 +496,7 @@ function CourseEditor({
               value={courseTitleValue}
               onChange={(e) => setCourseTitleValue(e.target.value)}
               onKeyDown={(e) => { if (e.key === "Enter") handleSaveCourseTitle(); if (e.key === "Escape") { setCourseTitleValue(phase.title); setEditingCourseTitle(false); } }}
-              className="w-full bg-background border rounded px-2 py-1.5 text-sm outline-none focus:ring-1 focus:ring-primary/30"
+              className="w-full bg-background border border-input rounded px-2 py-1.5 text-sm outline-none focus:ring-1 focus:ring-primary/30"
               autoFocus
             />
             <div className="flex gap-2">
@@ -527,7 +527,7 @@ function CourseEditor({
                   onChange={(e) => setNewModuleTitle(e.target.value)}
                   onKeyDown={(e) => { if (e.key === "Enter") handleAddModule(); if (e.key === "Escape") { setAddingModule(false); setNewModuleTitle(""); } }}
                   placeholder="Module name..."
-                  className="w-full bg-background border rounded px-2.5 py-1.5 text-xs outline-none focus:ring-1 focus:ring-primary/30"
+                  className="w-full bg-background border border-input rounded px-2.5 py-1.5 text-xs outline-none focus:ring-1 focus:ring-primary/30"
                   autoFocus
                 />
                 <div className="flex gap-1">
@@ -554,7 +554,7 @@ function CourseEditor({
                   onChange={(e) => setCourseTitleValue(e.target.value)}
                   onBlur={handleSaveCourseTitle}
                   onKeyDown={(e) => { if (e.key === "Enter") handleSaveCourseTitle(); if (e.key === "Escape") { setCourseTitleValue(phase.title); setEditingCourseTitle(false); } }}
-                  className="flex-1 bg-background border rounded px-2 py-1 text-xs font-semibold outline-none focus:ring-1 focus:ring-primary/30"
+                  className="flex-1 bg-background border border-input rounded px-2 py-1 text-xs font-semibold outline-none focus:ring-1 focus:ring-primary/30"
                   autoFocus
                 />
               ) : (
@@ -790,7 +790,7 @@ function SidebarModuleHeader({
             onBlur={handleSave}
             onKeyDown={(e) => { if (e.key === "Enter") handleSave(); if (e.key === "Escape") { setTitleValue(item.title); setEditingTitle(false); } }}
             onClick={(e) => e.stopPropagation()}
-            className="flex-1 bg-background border rounded px-1.5 py-0.5 text-xs font-semibold outline-none focus:ring-1 focus:ring-primary/30 min-w-0"
+            className="flex-1 bg-background border border-input rounded px-1.5 py-0.5 text-xs font-semibold outline-none focus:ring-1 focus:ring-primary/30 min-w-0"
             autoFocus
           />
         ) : (

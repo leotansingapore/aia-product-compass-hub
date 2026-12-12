@@ -105,7 +105,7 @@ function PartEditor({
             if (e.key === "Escape") onCancel();
             if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) onDone();
           }}
-          className="w-full resize-y rounded-lg border bg-background p-2 font-mono text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-ring"
+          className="w-full resize-y rounded-lg border border-input bg-background p-2 font-mono text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-ring"
         />
       )}
       <div className="flex items-center justify-end gap-2">

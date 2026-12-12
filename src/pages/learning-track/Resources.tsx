@@ -95,14 +95,14 @@ export default function Resources() {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search resources..."
-            className="w-full rounded border bg-background py-2 pl-8 pr-2 text-sm"
+            className="w-full rounded border border-input bg-background py-2 pl-8 pr-2 text-sm"
             aria-label="Search resources"
           />
         </div>
         <select
           value={filter}
           onChange={(e) => setFilter(e.target.value as ResourceKind | "all")}
-          className="rounded border bg-background p-2 text-sm"
+          className="rounded border border-input bg-background p-2 text-sm"
           aria-label="Filter by resource type"
         >
           {Object.entries(KIND_LABELS).map(([key, label]) => (

@@ -143,7 +143,7 @@ export function SubmissionPanel({ itemId, userId, readOnly = false }: Props) {
               placeholder="Or paste a link (Loom, Drive, etc)"
               value={linkUrl}
               onChange={(e) => setLinkUrl(e.target.value)}
-              className="flex-1 rounded-md border border-border bg-background px-3 py-2 text-sm min-h-[44px]"
+              className="flex-1 rounded-md border border-input bg-background px-3 py-2 text-sm min-h-[44px]"
             />
             <Button size="sm" className="min-h-[44px] sm:min-h-0" onClick={handleAddLink} disabled={!linkUrl || !submission}>
               Add link

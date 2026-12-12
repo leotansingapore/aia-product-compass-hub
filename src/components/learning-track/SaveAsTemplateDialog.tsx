@@ -53,7 +53,7 @@ export function SaveAsTemplateDialog({ open, onClose, itemId, itemTitle }: Props
               value={label}
               onChange={(e) => setLabel(e.target.value)}
               placeholder="e.g. 90-second elevator pitch"
-              className="w-full mt-1 px-2 py-1.5 text-sm rounded border bg-background"
+              className="w-full mt-1 px-2 py-1.5 text-sm rounded border border-input bg-background"
               autoFocus
             />
           </div>
@@ -65,7 +65,7 @@ export function SaveAsTemplateDialog({ open, onClose, itemId, itemTitle }: Props
               value={hint}
               onChange={(e) => setHint(e.target.value)}
               placeholder="One line shown under the name"
-              className="w-full mt-1 px-2 py-1.5 text-sm rounded border bg-background"
+              className="w-full mt-1 px-2 py-1.5 text-sm rounded border border-input bg-background"
             />
           </div>
           <div>

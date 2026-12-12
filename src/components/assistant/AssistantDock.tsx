@@ -435,7 +435,7 @@ export function AssistantDock() {
                 id="assistant-product"
                 value={selectedProductId}
                 onChange={(e) => setSelectedProductId(e.target.value)}
-                className="mt-1 w-full rounded-md border bg-background px-2 py-1.5 text-xs"
+                className="mt-1 w-full rounded-md border border-input bg-background px-2 py-1.5 text-xs"
               >
                 <option value="">Select a product…</option>
                 {(allProducts ?? []).map((p) => (
@@ -530,7 +530,7 @@ export function AssistantDock() {
                 rows={1}
                 placeholder={`Ask the ${activeMode.label.toLowerCase()} assistant…`}
                 aria-label="Message the assistant"
-                className="max-h-28 min-h-[36px] flex-1 resize-none rounded-md border bg-background px-2.5 py-2 text-xs focus:outline-none focus:ring-1 focus:ring-primary"
+                className="max-h-28 min-h-[36px] flex-1 resize-none rounded-md border border-input bg-background px-2.5 py-2 text-xs focus:outline-none focus:ring-1 focus:ring-primary"
               />
               <Button
                 size="icon"

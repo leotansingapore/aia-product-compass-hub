@@ -367,7 +367,7 @@ export default function AdminPhaseControls({
                           if (e.key === "Escape") { setAddingItem(false); setNewItemTitle(""); }
                         }}
                         placeholder="Lesson title..."
-                        className="w-full bg-background border rounded-lg px-2.5 py-1.5 outline-none text-xs focus:ring-2 focus:ring-primary/30"
+                        className="w-full bg-background border border-input rounded-lg px-2.5 py-1.5 outline-none text-xs focus:ring-2 focus:ring-primary/30"
                         autoFocus
                       />
                       <div className="flex gap-1">
@@ -455,7 +455,7 @@ export default function AdminPhaseControls({
                   if (e.key === "Escape") { setAddingItem(false); setNewItemTitle(""); }
                 }}
                 placeholder="Lesson title..."
-                className="flex-1 bg-background border rounded-lg px-3 py-2 outline-none text-sm focus:ring-2 focus:ring-primary/30"
+                className="flex-1 bg-background border border-input rounded-lg px-3 py-2 outline-none text-sm focus:ring-2 focus:ring-primary/30"
                 autoFocus
               />
               <button onClick={handleAddItem} disabled={!newItemTitle.trim()} className="px-3 py-2 text-xs bg-primary text-primary-foreground rounded-lg font-medium disabled:opacity-40">Add</button>

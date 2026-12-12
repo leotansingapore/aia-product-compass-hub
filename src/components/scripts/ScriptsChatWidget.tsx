@@ -404,7 +404,7 @@ export function ScriptsChatWidget({ initialMode = "scripts" }: ScriptsChatWidget
                 }
               }}
               placeholder={cfg.placeholder}
-              className="flex-1 resize-none border rounded-lg px-3 py-2 text-sm bg-background focus:outline-none focus:ring-1 focus:ring-ring min-h-[36px] max-h-[100px]"
+              className="flex-1 resize-none border border-input rounded-lg px-3 py-2 text-sm bg-background focus:outline-none focus:ring-1 focus:ring-ring min-h-[36px] max-h-[100px]"
               rows={1}
             />
             <Button
