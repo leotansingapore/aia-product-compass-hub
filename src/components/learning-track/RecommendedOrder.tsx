@@ -48,7 +48,7 @@ const KIND_META: Record<StepKind, { label: string; icon: typeof CalendarDays; ch
   training: {
     label: "Week training",
     icon: CalendarDays,
-    chip: "bg-blue-500/10 text-blue-600 dark:text-blue-400",
+    chip: "bg-blue-500/10 text-blue-700 dark:text-blue-400",
   },
   assignment: {
     label: "Assignment",
@@ -58,12 +58,12 @@ const KIND_META: Record<StepKind, { label: string; icon: typeof CalendarDays; ch
   cmfas: {
     label: "CMFAS paper",
     icon: GraduationCap,
-    chip: "bg-amber-500/10 text-amber-600 dark:text-amber-400",
+    chip: "bg-amber-500/10 text-amber-800 dark:text-amber-400",
   },
   mastery: {
     label: "Product Mastery",
     icon: Sparkles,
-    chip: "bg-violet-500/10 text-violet-600 dark:text-violet-400",
+    chip: "bg-violet-500/10 text-violet-700 dark:text-violet-400",
   },
 };
 
