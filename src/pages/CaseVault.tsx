@@ -93,7 +93,7 @@ function CaseCard({ entry }: { entry: CaseEntry }) {
           </div>
         </div>
 
-        <div className="rounded-lg bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/50 px-2.5 py-1.5">
+        <div className="border-t border-emerald-200 dark:border-emerald-900/50 pt-2">
           <div className="text-[9px] font-semibold text-emerald-700 dark:text-emerald-400 uppercase tracking-wide mb-0.5">
             Receipt
           </div>
