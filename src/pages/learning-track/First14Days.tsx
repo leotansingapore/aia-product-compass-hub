@@ -96,7 +96,7 @@ export default function First14Days() {
                     <p className="text-xs font-semibold text-primary">
                       {courseDone ? `All ${TOTAL_DAYS} days done` : `Today: Day ${firstIncomplete}`}
                     </p>
-                    {!courseDone && todayTitle && <p className="mt-0.5 font-medium leading-snug">{todayTitle}</p>}
+                    {!courseDone && todayTitle && <p className="mt-0.5 font-semibold leading-snug">{todayTitle}</p>}
                     <p className="mt-1 text-xs text-muted-foreground tabular-nums">
                       {totalDone} of {TOTAL_DAYS} days done
                     </p>
@@ -174,7 +174,7 @@ export default function First14Days() {
                       {weekDone} of {totalDays} days
                     </span>
                     {weekLocked && (
-                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+                      <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
                         Opens after Day {entryDay.dayNumber - 1}
                         <Lock className="h-3.5 w-3.5" aria-hidden />
                       </span>

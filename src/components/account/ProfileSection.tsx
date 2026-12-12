@@ -177,8 +177,8 @@ function StatCard({ icon: Icon, label, value, color }: {
 function InfoField({ label, value }: { label: string; value: string | null }) {
   return (
     <div>
-      <span className="text-[10px] md:text-xs font-medium text-muted-foreground uppercase tracking-wider">{label}</span>
-      <p className="text-sm font-medium truncate">{value || '—'}</p>
+      <span className="text-[10px] md:text-xs text-muted-foreground uppercase tracking-wider">{label}</span>
+      <p className="text-sm font-semibold truncate">{value || '—'}</p>
     </div>
   );
 }

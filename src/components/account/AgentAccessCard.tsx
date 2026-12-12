@@ -151,7 +151,7 @@ export function AgentAccessCard() {
         {/* Existing keys */}
         <div className="space-y-3">
           <div className="flex items-center justify-between">
-            <h3 className="text-sm font-medium">Your keys</h3>
+            <h3 className="text-sm font-semibold">Your keys</h3>
             <Button size="sm" onClick={() => setCreateOpen(true)}>
               <Plus className="w-4 h-4 mr-1" /> New key
             </Button>
@@ -167,7 +167,7 @@ export function AgentAccessCard() {
                 <div key={k.id} className="flex items-center justify-between gap-3 rounded-lg border p-3">
                   <div className="min-w-0">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <span className="font-medium truncate">{k.name}</span>
+                      <span className="font-semibold truncate">{k.name}</span>
                       {k.scopes.map((s) => (
                         <Badge key={s} variant={s === "write" ? "default" : "secondary"} className="text-xs">{s}</Badge>
                       ))}
@@ -192,13 +192,13 @@ export function AgentAccessCard() {
         {/* Connected apps (OAuth) */}
         {apps.length > 0 && (
           <div className="space-y-3">
-            <h3 className="text-sm font-medium">Connected apps</h3>
+            <h3 className="text-sm font-semibold">Connected apps</h3>
             <div className="space-y-2">
               {apps.map((a) => (
                 <div key={a.id} className="flex items-center justify-between gap-3 rounded-lg border p-3">
                   <div className="min-w-0">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <span className="font-medium truncate">{a.client_name || "MCP client"}</span>
+                      <span className="font-semibold truncate">{a.client_name || "MCP client"}</span>
                       {a.scope.split(/\s+/).filter(Boolean).map((s) => (
                         <Badge key={s} variant={s === "write" ? "default" : "secondary"} className="text-xs">{s}</Badge>
                       ))}
@@ -219,13 +219,13 @@ export function AgentAccessCard() {
 
         {/* How to connect — step by step */}
         <div className="space-y-5">
-          <h3 className="text-sm font-medium">How to connect</h3>
+          <h3 className="text-sm font-semibold">How to connect</h3>
 
           {/* Path A: one-click Claude (OAuth) */}
           <div className="p-4 rounded-lg bg-muted/50 border space-y-3 text-sm">
             <div className="flex items-center gap-2">
               <Badge className="text-xs">Easiest</Badge>
-              <p className="font-medium">Connect Claude in one click</p>
+              <p className="font-semibold">Connect Claude in one click</p>
             </div>
             <ol className="list-decimal pl-5 space-y-2.5 text-muted-foreground marker:text-foreground/40">
               <li>In Claude (claude.ai or the desktop app), open <span className="text-foreground">Settings → Connectors → Add custom connector</span>.</li>
@@ -244,7 +244,7 @@ export function AgentAccessCard() {
 
           {/* Path B: API key / Claude Desktop config */}
           <div className="p-4 rounded-lg bg-muted/50 border space-y-3 text-sm">
-            <p className="font-medium">Use an API key (scripts or Claude Desktop config)</p>
+            <p className="font-semibold">Use an API key (scripts or Claude Desktop config)</p>
             <ol className="list-decimal pl-5 space-y-2.5 text-muted-foreground marker:text-foreground/40">
               <li>Tap <span className="text-foreground">New key</span> above, pick read or read+write, and copy the key (it&apos;s shown once).</li>
               <li>
@@ -274,7 +274,7 @@ export function AgentAccessCard() {
 
           {/* What you can ask it */}
           <div className="p-4 rounded-lg bg-muted/50 border space-y-2.5 text-sm">
-            <p className="font-medium">Things to ask your agent</p>
+            <p className="font-semibold">Things to ask your agent</p>
             <ul className="space-y-1.5 text-muted-foreground">
               {[
                 "“How much XP do I have, and how far through the learning track am I?”",

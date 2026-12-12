@@ -216,7 +216,7 @@ export default function First60Days() {
                             <span className="text-primary/80 tabular-nums mr-2 text-xs font-semibold">
                               Recap
                             </span>
-                            <span className="font-medium">Week {week.weekNumber} Recap</span>
+                            <span className="font-semibold">Week {week.weekNumber} Recap</span>
                           </Link>
                         ) : (
                           <span className="flex-1 py-3 sm:py-0 truncate text-muted-foreground">
@@ -240,7 +240,7 @@ export default function First60Days() {
                         <span className="text-primary/80 tabular-nums mr-2 text-xs font-semibold">
                           Overview
                         </span>
-                        <span className="font-medium">Week {week.weekNumber} at a glance</span>
+                        <span className="font-semibold">Week {week.weekNumber} at a glance</span>
                       </a>
                     </li>
                   </ul>
@@ -249,7 +249,7 @@ export default function First60Days() {
                       {weekDone} of {totalDays} days
                     </span>
                     {isLocked ? (
-                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+                      <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
                         Opens after Day {week.days[0].dayNumber - 1}
                         <Lock className="h-3.5 w-3.5" aria-hidden />
                       </span>

@@ -98,7 +98,7 @@ export default function Next60Days() {
                       {weekDone} of {totalDays} days
                     </span>
                     {isLocked ? (
-                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+                      <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
                         Opens after Day {week.days[0].dayNumber - 1}
                         <Lock className="h-3.5 w-3.5" aria-hidden />
                       </span>

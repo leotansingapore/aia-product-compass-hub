@@ -145,7 +145,7 @@ export function LearningTrackJourneyNav({ activeKey }: Props = {}) {
                     )}
                   </div>
                   <span className={cn(
-                    "text-[10px] font-medium leading-none sm:hidden",
+                    "text-[10px] font-semibold leading-none sm:hidden",
                     isActive ? "text-primary" : "text-muted-foreground",
                   )}>
                     {step.short}

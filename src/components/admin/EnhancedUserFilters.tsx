@@ -199,7 +199,7 @@ export function EnhancedUserFilters({
               <div className="font-semibold text-base sm:text-lg text-foreground">
                 {statusCounts[key as keyof StatusCounts]}
               </div>
-              <div className="text-[10px] sm:text-xs text-muted-foreground font-medium leading-tight">
+              <div className="text-[10px] sm:text-xs text-muted-foreground leading-tight">
                 {label}
               </div>
             </div>
