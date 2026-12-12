@@ -222,7 +222,7 @@ function StepRow({ step, index, isCurrent, isLast }: {
         to={step.to}
         aria-current={isCurrent && !step.done ? "step" : undefined}
         className={cn(
-          "group mb-2 min-w-0 flex-1 rounded-xl border p-3 transition-colors hover:border-primary/40 hover:bg-muted/40",
+          "group mb-2 min-w-0 flex-1 rounded-lg border p-3 transition-colors hover:border-primary/40 hover:bg-muted/40",
           isCurrent && "border-primary/40 bg-primary/5 ring-1 ring-primary/20",
         )}
       >
@@ -334,7 +334,7 @@ export default function RecommendedOrder({ steps }: { steps: Step[] }) {
   return (
     <div className="space-y-3">
       {steps.length === 0 ? (
-        <div className="rounded-xl border border-dashed bg-muted/20 p-8 text-center text-sm text-muted-foreground">
+        <div className="rounded-lg border border-dashed bg-muted/20 p-8 text-center text-sm text-muted-foreground">
           Building your recommended path…
         </div>
       ) : (
