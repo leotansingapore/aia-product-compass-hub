@@ -74,7 +74,7 @@ function RelatedCaseCard({ entry }: { entry: CaseEntry }) {
           <Badge className="bg-primary/10 text-primary border-primary/20 text-[10px] px-1.5 py-0 font-mono shrink-0">
             Case {entry.code}
           </Badge>
-          <span className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wide truncate">
+          <span className="text-xs font-medium text-muted-foreground truncate">
             {CASE_PRODUCTS[entry.product].label}
           </span>
         </div>
@@ -241,7 +241,7 @@ export default function CaseDetailPage() {
         <div className="space-y-6">
           {/* TL;DR */}
           <section className="rounded-xl bg-muted/40 border border-border/60 p-4 md:p-5">
-            <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-2">
+            <div className="text-xs font-semibold text-muted-foreground mb-2">
               In plain English
             </div>
             <p className="text-base leading-relaxed">{tldr}</p>
@@ -249,7 +249,7 @@ export default function CaseDetailPage() {
 
           {/* Outcome */}
           <section className="rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/50 p-4 md:p-5">
-            <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-400 uppercase tracking-wide mb-2">
+            <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-2">
               The outcome (vs the prospect's existing setup)
             </div>
             <div className="text-base text-emerald-900 dark:text-emerald-200 leading-relaxed font-medium">
@@ -260,19 +260,19 @@ export default function CaseDetailPage() {
           {/* Metadata grid */}
           <section className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="rounded-xl border bg-card p-4">
-              <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-1">
+              <div className="text-xs font-semibold text-muted-foreground mb-1">
                 Who they were
               </div>
               <div className="text-sm text-foreground">{entry.prospect}</div>
             </div>
             <div className="rounded-xl border bg-card p-4">
-              <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-1">
+              <div className="text-xs font-semibold text-muted-foreground mb-1">
                 Play used
               </div>
               <div className="text-sm text-foreground">{entry.play}</div>
             </div>
             <div className="rounded-xl border bg-card p-4 sm:col-span-2">
-              <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-1">
+              <div className="text-xs font-semibold text-muted-foreground mb-1">
                 The deal shape (ticket size × duration)
               </div>
               <div className="text-sm text-foreground">{entry.anchor}</div>
@@ -281,7 +281,7 @@ export default function CaseDetailPage() {
 
           {/* Whiteboard summary — the whole case in one drawing */}
           <section>
-            <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-2">
+            <div className="text-xs font-semibold text-muted-foreground mb-2">
               The whole case in one drawing
             </div>
             <img
@@ -300,7 +300,7 @@ export default function CaseDetailPage() {
             <section className="rounded-2xl border bg-card shadow-sm overflow-hidden">
               <div className="flex items-center gap-2 px-4 md:px-5 py-3 border-b bg-muted/30">
                 <BookOpen className="h-4 w-4 text-primary shrink-0" />
-                <div className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+                <div className="text-xs font-semibold text-muted-foreground">
                   The case study: for the FC walking into one like this
                 </div>
               </div>
@@ -318,7 +318,7 @@ export default function CaseDetailPage() {
           {/* Field receipt screenshot */}
           {entry.screenshot && (
             <section>
-              <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-2">
+              <div className="text-xs font-semibold text-muted-foreground mb-2">
                 Field receipt (real screenshot from the case)
               </div>
               <img
@@ -338,7 +338,7 @@ export default function CaseDetailPage() {
           {/* Drawings used */}
           {entry.drawings.length > 0 && (
             <section>
-              <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-2 flex items-center gap-1.5">
+              <div className="text-xs font-semibold text-muted-foreground mb-2 flex items-center gap-1.5">
                 <ImageIcon className="h-3.5 w-3.5" />
                 Drawings used in this close. Click to drill the concept card
               </div>
@@ -360,7 +360,7 @@ export default function CaseDetailPage() {
           {/* Tags */}
           {entry.tags.length > 0 && (
             <section>
-              <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-2">
+              <div className="text-xs font-semibold text-muted-foreground mb-2">
                 Tags
               </div>
               <div className="flex flex-wrap gap-1.5">
@@ -394,7 +394,7 @@ export default function CaseDetailPage() {
           {/* Related cases */}
           {related.length > 0 && (
             <section className="pt-4">
-              <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-3">
+              <div className="text-xs font-semibold text-muted-foreground mb-3">
                 Related cases
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

@@ -112,7 +112,7 @@ export function CaseReferencePhotos({ caseId }: { caseId: string }) {
   return (
     <div>
       <div className="flex items-baseline justify-between mb-2 gap-2 flex-wrap">
-        <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">
+        <div className="text-xs font-semibold text-muted-foreground">
           Reference photos from the case-study chat ({visible.length}
           {admin && hiddenUrls.size > 0 ? (
             <span className="text-amber-600 dark:text-amber-400">

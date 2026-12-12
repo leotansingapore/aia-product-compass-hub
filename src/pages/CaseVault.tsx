@@ -53,7 +53,7 @@ function CaseCard({ entry }: { entry: CaseEntry }) {
           <Badge className="bg-primary/10 text-primary border-primary/20 text-[10px] px-1.5 py-0 font-mono shrink-0">
             Case {entry.code}
           </Badge>
-          <span className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wide truncate">
+          <span className="text-xs font-medium text-muted-foreground truncate">
             {CASE_PRODUCTS[entry.product].label}
           </span>
           {entry.id.startsWith("real-") && (
@@ -94,7 +94,7 @@ function CaseCard({ entry }: { entry: CaseEntry }) {
         </div>
 
         <div className="border-t border-emerald-200 dark:border-emerald-900/50 pt-2">
-          <div className="text-[9px] font-semibold text-emerald-700 dark:text-emerald-400 uppercase tracking-wide mb-0.5">
+          <div className="text-xs font-medium text-emerald-700 dark:text-emerald-400 mb-0.5">
             Receipt
           </div>
           <div className="text-xs text-emerald-900 dark:text-emerald-200 leading-snug">
