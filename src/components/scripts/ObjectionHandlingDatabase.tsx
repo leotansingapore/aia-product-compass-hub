@@ -893,7 +893,7 @@ export function ObjectionHandlingDatabase() {
           )}
         </div>
         {isAdmin && (
-          <Button onClick={() => openEditor()} size="sm" className="gap-1.5 shrink-0 h-10">
+          <Button onClick={() => openEditor()} size="sm" className="gap-1.5 shrink-0 h-10" aria-label="Add objection">
             <Plus className="h-4 w-4" /> <span className="hidden sm:inline">Add Objection</span>
           </Button>
         )}
