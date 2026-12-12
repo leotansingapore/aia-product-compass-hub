@@ -604,6 +604,7 @@ export default function PlaybookDetail() {
   const [collaboratorSearch, setCollaboratorSearch] = useState("");
   const [searchResults, setSearchResults] = useState<any[]>([]);
   const [isSearching, setIsSearching] = useState(false);
+  const searchSeq = useRef(0); // only the newest keystroke's answer may land
   const [collapsedSections, setCollapsedSections] = useState<Record<string, boolean>>({});
   const [tocOpen, setTocOpen] = useState(false);
 
@@ -669,19 +670,21 @@ export default function PlaybookDetail() {
 
   const handleUserSearch = async (query: string) => {
     setCollaboratorSearch(query);
+    const seq = ++searchSeq.current;
     // Strip characters that break PostgREST .or() filter syntax
     const sanitized = query.replace(/[,()\\]/g, " ").trim();
-    if (sanitized.length < 2) { setSearchResults([]); return; }
+    if (sanitized.length < 2) { setSearchResults([]); setIsSearching(false); return; }
     setIsSearching(true);
     try {
       const { data, error } = await supabase.from("profiles").select("user_id, display_name, first_name, last_name, email")
         .or(`display_name.ilike.%${sanitized}%,email.ilike.%${sanitized}%,first_name.ilike.%${sanitized}%,last_name.ilike.%${sanitized}%`).limit(6);
+      if (seq !== searchSeq.current) return;
       if (error) { setSearchResults([]); return; }
       const existingIds = new Set([playbook?.created_by, ...collaborators.map(c => c.user_id)]);
       setSearchResults((data || []).filter(p => !existingIds.has(p.user_id)));
     } catch {
-      setSearchResults([]);
-    } finally { setIsSearching(false); }
+      if (seq === searchSeq.current) setSearchResults([]);
+    } finally { if (seq === searchSeq.current) setIsSearching(false); }
   };
 
   const sensors = useSensors(
@@ -903,7 +906,7 @@ export default function PlaybookDetail() {
                           return (
                             <div key={p.user_id} className="flex items-center justify-between px-3 py-1.5 hover:bg-muted/50 text-xs">
                               <div className="min-w-0"><p className="font-medium truncate">{name}</p><p className="text-muted-foreground truncate">{p.email}</p></div>
-                              <Button size="sm" variant="outline" className="h-6 text-xs ml-2 shrink-0" onClick={() => { addCollaborator.mutate(p.user_id); setSearchResults([]); setCollaboratorSearch(""); }}>Add</Button>
+                              <Button size="sm" variant="outline" className="h-6 text-xs ml-2 shrink-0" onClick={() => { addCollaborator.mutate(p.user_id); searchSeq.current++; setSearchResults([]); setCollaboratorSearch(""); }}>Add</Button>
                             </div>
                           );
                         })}
