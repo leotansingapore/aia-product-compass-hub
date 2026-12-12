@@ -146,6 +146,12 @@ export default function Playbooks() {
   const [tab, setTab] = useStickyTab("tab", "playbooks-tab", ["mine", "favourites", "others", "hidden"], "mine");
   const [createOpen, setCreateOpen] = useState(false);
   const [editPlaybook, setEditPlaybook] = useState<{ id: string; title: string; description: string } | null>(null);
+  const [confirmDiscard, setConfirmDiscard] = useState<"create" | "edit" | null>(null);
+  const closeCreate = () => (title.trim() || description.trim() ? setConfirmDiscard("create") : setCreateOpen(false));
+  const closeEdit = () =>
+    editPlaybook && (title !== editPlaybook.title || description !== editPlaybook.description)
+      ? setConfirmDiscard("edit")
+      : setEditPlaybook(null);
   const [deleteTarget, setDeleteTarget] = useState<string | null>(null);
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
@@ -367,7 +373,7 @@ export default function Playbooks() {
       </div>
 
       {/* Create Dialog */}
-      <Dialog open={createOpen} onOpenChange={setCreateOpen}>
+      <Dialog open={createOpen} onOpenChange={(o) => !o && closeCreate()}>
         <DialogContent>
           <DialogHeader><DialogTitle>New Playbook</DialogTitle></DialogHeader>
           <div className="space-y-4">
@@ -381,7 +387,7 @@ export default function Playbooks() {
             </div>
           </div>
           <DialogFooter>
-            <Button variant="outline" onClick={() => setCreateOpen(false)}>Cancel</Button>
+            <Button variant="outline" onClick={closeCreate}>Cancel</Button>
             <Button onClick={handleCreate} disabled={!title.trim() || createPlaybook.isPending}>
               {createPlaybook.isPending && <Loader2 className="h-4 w-4 animate-spin mr-2" />}
               Create
@@ -391,7 +397,7 @@ export default function Playbooks() {
       </Dialog>
 
       {/* Edit Dialog */}
-      <Dialog open={!!editPlaybook} onOpenChange={() => setEditPlaybook(null)}>
+      <Dialog open={!!editPlaybook} onOpenChange={(o) => !o && closeEdit()}>
         <DialogContent>
           <DialogHeader><DialogTitle>Edit Playbook</DialogTitle></DialogHeader>
           <div className="space-y-4">
@@ -405,11 +411,29 @@ export default function Playbooks() {
             </div>
           </div>
           <DialogFooter>
-            <Button variant="outline" onClick={() => setEditPlaybook(null)}>Cancel</Button>
+            <Button variant="outline" onClick={closeEdit}>Cancel</Button>
             <Button onClick={handleUpdate} disabled={!title.trim() || updatePlaybook.isPending}>Save</Button>
           </DialogFooter>
         </DialogContent>
       </Dialog>
+
+      <AlertDialog open={!!confirmDiscard} onOpenChange={(o) => !o && setConfirmDiscard(null)}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>{confirmDiscard === "edit" ? "Discard your edits?" : "Discard this playbook?"}</AlertDialogTitle>
+            <AlertDialogDescription>What you typed here is not saved yet.</AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>Keep editing</AlertDialogCancel>
+            <AlertDialogAction
+              onClick={() => { if (confirmDiscard === "edit") setEditPlaybook(null); else setCreateOpen(false); setConfirmDiscard(null); }}
+              className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
+            >
+              {confirmDiscard === "edit" ? "Discard edits" : "Discard playbook"}
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
 
       {/* Delete Confirm */}
       <AlertDialog open={!!deleteTarget} onOpenChange={() => setDeleteTarget(null)}>

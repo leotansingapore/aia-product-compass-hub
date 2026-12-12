@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter, DialogDescription } from '@/components/ui/dialog';
+import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
 import { Input } from '@/components/ui/input';
@@ -46,6 +47,7 @@ export function AIFlowWizard({ open, onClose, onFlowGenerated }: AIFlowWizardPro
   const [context, setContext] = useState('');
   const [numSteps, setNumSteps] = useState([8]);
   const [isGenerating, setIsGenerating] = useState(false);
+  const [confirmDiscard, setConfirmDiscard] = useState(false);
 
   const effectiveGoal = goal === 'custom' ? customGoal : GOAL_OPTIONS.find(g => g.value === goal)?.label || goal;
 
@@ -100,10 +102,13 @@ export function AIFlowWizard({ open, onClose, onFlowGenerated }: AIFlowWizardPro
     onClose();
   };
 
+  const requestClose = () => ((customGoal.trim() || context.trim()) && !isGenerating ? setConfirmDiscard(true) : resetAndClose());
+
   const canProceed = step === 0 ? !!audience : step === 1 ? !!(goal && (goal !== 'custom' || customGoal.trim())) : true;
 
   return (
-    <Dialog open={open} onOpenChange={o => !o && resetAndClose()}>
+    <>
+    <Dialog open={open} onOpenChange={o => !o && requestClose()}>
       <DialogContent className="max-w-lg">
         <DialogHeader>
           <DialogTitle className="flex items-center gap-2">
@@ -233,7 +238,7 @@ export function AIFlowWizard({ open, onClose, onFlowGenerated }: AIFlowWizardPro
             )}
           </div>
           <div className="flex gap-2">
-            <Button variant="outline" onClick={resetAndClose} disabled={isGenerating}>Cancel</Button>
+            <Button variant="outline" onClick={requestClose} disabled={isGenerating}>Cancel</Button>
             {step < 2 ? (
               <Button onClick={() => setStep(s => s + 1)} disabled={!canProceed}>
                 Next <ArrowRight className="h-3.5 w-3.5 ml-1" />
@@ -255,5 +260,23 @@ export function AIFlowWizard({ open, onClose, onFlowGenerated }: AIFlowWizardPro
         </DialogFooter>
       </DialogContent>
     </Dialog>
+    <AlertDialog open={confirmDiscard} onOpenChange={setConfirmDiscard}>
+      <AlertDialogContent>
+        <AlertDialogHeader>
+          <AlertDialogTitle>Discard this flow?</AlertDialogTitle>
+          <AlertDialogDescription>What you typed here is not saved yet.</AlertDialogDescription>
+        </AlertDialogHeader>
+        <AlertDialogFooter>
+          <AlertDialogCancel>Keep editing</AlertDialogCancel>
+          <AlertDialogAction
+            onClick={() => { setConfirmDiscard(false); resetAndClose(); }}
+            className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
+          >
+            Discard flow
+          </AlertDialogAction>
+        </AlertDialogFooter>
+      </AlertDialogContent>
+    </AlertDialog>
+    </>
   );
 }

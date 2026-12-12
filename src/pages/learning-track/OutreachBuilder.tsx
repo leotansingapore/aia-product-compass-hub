@@ -12,6 +12,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogFooter } from "@/components/ui/dialog";
+import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
@@ -1060,6 +1061,7 @@ function EditDialog({
   const [notes, setNotes] = useState("");
   const [customMessage, setCustomMessage] = useState("");
   const [useCustom, setUseCustom] = useState(false);
+  const [confirmDiscard, setConfirmDiscard] = useState(false);
 
   useEffect(() => {
     if (!prospect) return;
@@ -1075,6 +1077,15 @@ function EditDialog({
   }, [prospect]);
 
   if (!prospect) return null;
+
+  const hasTypedWork =
+    name !== prospect.name ||
+    hook !== prospect.hook ||
+    contact !== (prospect.contact ?? "") ||
+    referrer !== (prospect.referrer ?? "") ||
+    notes !== (prospect.notes ?? "") ||
+    customMessage !== (prospect.customMessage ?? "");
+  const requestClose = () => (hasTypedWork ? setConfirmDiscard(true) : onClose());
 
   const previewProspect: Prospect = {
     ...prospect,
@@ -1114,7 +1125,8 @@ function EditDialog({
   })();
 
   return (
-    <Dialog open={Boolean(prospect)} onOpenChange={(open) => !open && onClose()}>
+    <>
+    <Dialog open={Boolean(prospect)} onOpenChange={(open) => !open && requestClose()}>
       <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
           <DialogTitle>Edit prospect</DialogTitle>
@@ -1210,10 +1222,28 @@ function EditDialog({
         </div>
 
         <DialogFooter className="gap-2">
-          <Button variant="ghost" onClick={onClose}><X className="h-4 w-4 mr-1" /> Cancel</Button>
+          <Button variant="ghost" onClick={requestClose}><X className="h-4 w-4 mr-1" /> Cancel</Button>
           <Button onClick={handleSave}><CheckCircle2 className="h-4 w-4 mr-1" /> Save</Button>
         </DialogFooter>
       </DialogContent>
     </Dialog>
+    <AlertDialog open={confirmDiscard} onOpenChange={setConfirmDiscard}>
+      <AlertDialogContent>
+        <AlertDialogHeader>
+          <AlertDialogTitle>Discard your edits?</AlertDialogTitle>
+          <AlertDialogDescription>What you typed here is not saved yet.</AlertDialogDescription>
+        </AlertDialogHeader>
+        <AlertDialogFooter>
+          <AlertDialogCancel>Keep editing</AlertDialogCancel>
+          <AlertDialogAction
+            onClick={() => { setConfirmDiscard(false); onClose(); }}
+            className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
+          >
+            Discard edits
+          </AlertDialogAction>
+        </AlertDialogFooter>
+      </AlertDialogContent>
+    </AlertDialog>
+    </>
   );
 }
