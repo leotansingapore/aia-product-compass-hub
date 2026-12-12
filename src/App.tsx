@@ -42,6 +42,9 @@ const NewVersionBanner = lazyWithRetry(() => import("@/components/NewVersionBann
 const Index = lazyWithRetry(() => import("./pages/Index"));
 // Auth-related pages are lazy: most sessions never hit them (already signed in).
 const SimplifiedAuth = lazyWithRetry(() => import("./pages/SimplifiedAuth"));
+// Signed-out visits to /auth wait on this chunk for their largest paint: start it now, not after the app renders.
+// A failure here is ignored: the lazy import above retries and recovers on its own.
+if (window.location.pathname === "/auth") import("./pages/SimplifiedAuth").catch(() => {});
 const ForcePasswordChange = lazyWithRetry(() => import("./pages/ForcePasswordChange"));
 const ResetPassword = lazyWithRetry(() => import("./pages/ResetPassword"));
 const OAuthConsentPage = lazyWithRetry(() => import("./pages/OAuthConsentPage"));
