@@ -28,6 +28,8 @@ export function FeedbackModal({ open, onOpenChange }: FeedbackModalProps) {
   const [type, setType] = useState<FeedbackType>('feedback');
   const [title, setTitle] = useState('');
   const [description, setDescription] = useState('');
+  // Names what still blocks Submit, so the greyed button says why (F10).
+  const missing = !title.trim() ? (!description.trim() ? 'a title and details' : 'a title') : !description.trim() ? 'details' : null;
   const [typeOpen, setTypeOpen] = useState(false);
   const [success, setSuccess] = useState(false);
 
@@ -190,9 +192,17 @@ export function FeedbackModal({ open, onOpenChange }: FeedbackModalProps) {
               📍 Page: <span className="font-mono">{window.location.pathname}</span>
             </p>
 
-            <Button type="submit" className="w-full" disabled={submitting || !title.trim() || !description.trim()}>
+            <Button
+              type="submit"
+              className="w-full"
+              disabled={submitting || !!missing}
+              aria-describedby={!submitting && missing ? 'fb-submit-reason' : undefined}
+            >
               {submitting ? 'Submitting…' : 'Submit'}
             </Button>
+            {!submitting && missing && (
+              <p id="fb-submit-reason" className="text-xs text-muted-foreground text-center">Add {missing} to send.</p>
+            )}
           </form>
         )}
       </div>
