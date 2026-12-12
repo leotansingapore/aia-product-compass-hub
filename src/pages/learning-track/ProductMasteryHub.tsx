@@ -231,7 +231,7 @@ export default function ProductMasteryHub() {
                             onMouseEnter={() => warmDay(d.dayNumber)}
                             onFocus={() => warmDay(d.dayNumber)}
                             onTouchStart={() => warmDay(d.dayNumber)}
-                            className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
+                            className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors truncate"
                           >
                             <span className="text-muted-foreground tabular-nums mr-2">
                               Day {d.dayInWeek}
@@ -241,7 +241,7 @@ export default function ProductMasteryHub() {
                             </span>
                           </Link>
                         ) : (
-                          <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground">
+                          <span className="flex-1 py-3 sm:py-0 truncate text-muted-foreground">
                             <span className="tabular-nums mr-2">Day {d.dayInWeek}</span>
                             <span>{dayTitle}</span>
                           </span>

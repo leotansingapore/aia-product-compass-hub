@@ -211,7 +211,7 @@ export default function First60Days() {
                         {anyUnlocked ? (
                           <Link
                             to={`/learning-track/first-60-days/recap/${week.weekNumber}`}
-                            className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
+                            className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors truncate"
                           >
                             <span className="text-primary/80 tabular-nums mr-2 text-xs font-semibold">
                               Recap
@@ -219,7 +219,7 @@ export default function First60Days() {
                             <span className="font-medium">Week {week.weekNumber} Recap</span>
                           </Link>
                         ) : (
-                          <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground">
+                          <span className="flex-1 py-3 sm:py-0 truncate text-muted-foreground">
                             <span className="tabular-nums mr-2 text-xs font-semibold">
                               Recap
                             </span>
@@ -235,7 +235,7 @@ export default function First60Days() {
                         href={`/first-60-days/weeks/week-${String(week.weekNumber).padStart(2, "0")}.webp`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
+                        className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors truncate"
                       >
                         <span className="text-primary/80 tabular-nums mr-2 text-xs font-semibold">
                           Overview
