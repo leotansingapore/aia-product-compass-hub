@@ -1,4 +1,5 @@
 import { useState, memo } from "react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -85,6 +86,8 @@ interface ProductCardProps {
   highlights: string[];
   visibleTiers?: string[] | null;
   onClick: () => void;
+  /** Record URL: Learn more is a real link, so Cmd-click and middle-click open a new tab. */
+  href: string;
   productId?: string;
   published?: boolean;
   completionPct?: number;
@@ -101,6 +104,7 @@ export const ProductCard = memo(function ProductCard({
   highlights,
   visibleTiers,
   onClick,
+  href,
   productId,
   published,
   completionPct,
@@ -174,11 +178,6 @@ export const ProductCard = memo(function ProductCard({
       onDelete(productId);
     }
     setShowDeleteDialog(false);
-  };
-
-  const handleCtaClick = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    onClick();
   };
 
   return (
@@ -370,13 +369,15 @@ export const ProductCard = memo(function ProductCard({
           )}
 
           <Button
-            type="button"
+            asChild
             variant="outline"
             className="mt-auto h-10 w-full gap-2 text-sm font-semibold"
-            onClick={handleCtaClick}
           >
-            Learn more
-            <ChevronRight className="h-4 w-4 shrink-0 opacity-90" aria-hidden />
+            {/* draggable off: a native link drag would cancel the admin long-press reorder */}
+            <Link to={href} draggable={false} onClick={(e) => e.stopPropagation()}>
+              Learn more
+              <ChevronRight className="h-4 w-4 shrink-0 opacity-90" aria-hidden />
+            </Link>
           </Button>
         </CardContent>
       </Card>

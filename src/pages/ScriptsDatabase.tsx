@@ -52,7 +52,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Button } from "@/components/ui/button";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { ContextMenu, ContextMenuContent, ContextMenuItem, ContextMenuTrigger, ContextMenuSeparator } from "@/components/ui/context-menu";
-import { useNavigate, useParams, useSearchParams, useLocation } from "react-router-dom";
+import { Link, useNavigate, useParams, useSearchParams, useLocation } from "react-router-dom";
 import { toast } from "sonner";
 import { useScripts, useScriptsMutations } from "@/hooks/useScripts";
 import { usePlaybooks } from "@/hooks/usePlaybooks";
@@ -3261,15 +3261,15 @@ function ScriptCard({ script, isAdmin, onEdit, onDelete, isOpenByUrl, onToggle, 
               const relCat = getCategoryInfo(related.category);
               return (
                 <div className="mt-4 pt-3 border-t">
-                  <button
-                    onClick={() => navigate(`/scripts/${related.id}`)}
+                  <Link
+                    to={`/scripts/${related.id}`}
                     className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group w-full text-left"
                   >
                     <Link2 className="h-3.5 w-3.5 shrink-0 text-primary/60 group-hover:text-primary" />
                     <span>Related:</span>
                     <span className="font-medium text-foreground group-hover:text-primary truncate">{related.stage}</span>
                     <Badge variant="secondary" className={`text-[9px] shrink-0 ${relCat.color}`}>{relCat.label}</Badge>
-                  </button>
+                  </Link>
                 </div>
               );
             })()}
@@ -3287,14 +3287,14 @@ function ScriptCard({ script, isAdmin, onEdit, onDelete, isOpenByUrl, onToggle, 
                     {children.map(child => {
                       const childCat = getCategoryInfo(child.category);
                       return (
-                        <button
+                        <Link
                           key={child.id}
-                          onClick={() => navigate(`/scripts/${child.id}`)}
+                          to={`/scripts/${child.id}`}
                           className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group w-full text-left"
                         >
                           <span className="font-medium text-foreground group-hover:text-primary truncate">{child.stage}</span>
                           <Badge variant="secondary" className={`text-[9px] shrink-0 ${childCat.color}`}>{childCat.label}</Badge>
-                        </button>
+                        </Link>
                       );
                     })}
                   </div>

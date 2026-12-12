@@ -28,6 +28,16 @@ import { cn } from "@/lib/utils";
 const LONG_PRESS_DELAY_MS = 250;
 const LONG_PRESS_TOLERANCE_PX = 8;
 
+/**
+ * dnd-kit only stops the click that follows a drop from propagating, so a card
+ * that is a link would still follow its href. Cancel that one click's default too.
+ */
+function swallowClickAfterDrop() {
+  const block = (e: MouseEvent) => e.preventDefault();
+  window.addEventListener("click", block, { capture: true, once: true });
+  setTimeout(() => window.removeEventListener("click", block, { capture: true }), 100);
+}
+
 interface SortableGridProps {
   /** Stable IDs of items in current display order. */
   orderedIds: string[];
@@ -77,6 +87,7 @@ export function SortableGrid({
   );
 
   const handleDragEnd = (event: DragEndEvent) => {
+    swallowClickAfterDrop();
     const { active, over } = event;
     if (!over || active.id === over.id) return;
     const oldIndex = orderedIds.indexOf(String(active.id));

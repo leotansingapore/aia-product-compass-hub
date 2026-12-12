@@ -59,6 +59,7 @@ export function SubModulesSection({ parentProductId }: SubModulesSectionProps) {
             tags={sub.tags || []}
             highlights={sub.highlights || []}
             onClick={() => navigate(`/product/${sub.id}`)}
+            href={`/product/${sub.id}`}
             productId={sub.id}
             published={sub.published}
           />

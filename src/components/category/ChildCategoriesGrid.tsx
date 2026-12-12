@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { ArrowRight, FolderOpen, type LucideIcon } from "lucide-react";
 import {
   TrendingUp,
@@ -56,7 +56,6 @@ export function ChildCategoriesGrid({
   productCounts,
   onReorderSaved,
 }: ChildCategoriesGridProps) {
-  const navigate = useNavigate();
   const { isAdmin } = useAdmin();
   const persistCategoryOrder = useSortOrderPersister("categories");
   const canReorder = isAdmin;
@@ -91,9 +90,10 @@ export function ChildCategoriesGrid({
 
         return (
           <SortableItem key={child.id} id={child.id} enabled={canReorder}>
-          <button
-            type="button"
-            onClick={() => navigate(`/category/${getCategorySlug(child.name)}`)}
+          <Link
+            to={`/category/${getCategorySlug(child.name)}`}
+            // a native link drag would cancel the admin long-press reorder
+            draggable={!canReorder}
             aria-label={`Open ${child.name}`}
             className={cn(
               "group w-full text-left rounded-xl border border-border bg-card",
@@ -164,7 +164,7 @@ export function ChildCategoriesGrid({
                 aria-hidden
               />
             </div>
-          </button>
+          </Link>
           </SortableItem>
         );
       })}

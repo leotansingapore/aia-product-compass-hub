@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useStickyTab } from "@/hooks/useStickyTab";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { BrandedPageHeader } from "@/components/layout/BrandedPageHeader";
@@ -42,26 +42,20 @@ function PlaybookCard({
   onEdit: () => void;
   onDelete: () => void;
 }) {
-  const navigate = useNavigate();
   const itemCount = pb.item_count || 0;
 
   return (
     <Card
-      role="link"
-      tabIndex={0}
-      aria-label={`Open playbook: ${pb.title}`}
-      className="cursor-pointer hover:shadow-md transition-all active:scale-[0.98] group relative border-l-4 border-l-transparent hover:border-l-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
-      onClick={() => navigate(`/playbooks/${pb.id}`)}
-      onKeyDown={e => {
-        if (e.target !== e.currentTarget) return;
-        if (e.key === "Enter") navigate(`/playbooks/${pb.id}`);
-      }}
+      className="cursor-pointer hover:shadow-md transition-all active:scale-[0.98] group relative border-l-4 border-l-transparent hover:border-l-primary/40 has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-primary/40"
     >
       <CardHeader className="pb-2 px-4 sm:px-5">
         <div className="flex items-start justify-between gap-2">
           <div className="flex items-start gap-2 min-w-0 flex-1">
             {isFav && <Star className="h-3.5 w-3.5 text-primary shrink-0 mt-0.5 fill-primary" />}
-            <CardTitle className="text-sm sm:text-base leading-snug line-clamp-2 break-words">{pb.title}</CardTitle>
+            <CardTitle className="text-sm sm:text-base leading-snug line-clamp-2 break-words">
+              {/* The title link's overlay covers the card, so the whole card is a real link (Cmd-click opens a new tab). */}
+              <Link to={`/playbooks/${pb.id}`} className="after:absolute after:inset-0 focus-visible:outline-none">{pb.title}</Link>
+            </CardTitle>
           </div>
           {/* Actions menu */}
           <DropdownMenu>
@@ -69,7 +63,7 @@ function PlaybookCard({
               <Button
                 variant="ghost"
                 size="icon"
-                className="h-7 w-7 sm:opacity-0 sm:group-hover:opacity-100 touch:opacity-100 sm:focus-visible:opacity-100 sm:group-focus-within:opacity-100 transition-opacity shrink-0"
+                className="relative z-10 h-7 w-7 sm:opacity-0 sm:group-hover:opacity-100 touch:opacity-100 sm:focus-visible:opacity-100 sm:group-focus-within:opacity-100 transition-opacity shrink-0"
                 onClick={e => e.stopPropagation()}
               >
                 <MoreVertical className="h-3.5 w-3.5" />

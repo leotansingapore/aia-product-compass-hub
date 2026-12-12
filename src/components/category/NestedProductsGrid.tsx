@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import { ProductCard, type ProductCardEditData } from "@/components/ProductCard";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, ChevronRight, FolderOpen } from "lucide-react";
@@ -66,7 +67,6 @@ interface FolderCardProps {
   product: NestedProduct;
   depth: number;
   categoryName: string;
-  onProductClick: (id: string) => void;
   onEditProduct?: NestedProductsGridProps['onEditProduct'];
   onDeleteProduct?: NestedProductsGridProps['onDeleteProduct'];
   onTogglePublish?: NestedProductsGridProps['onTogglePublish'];
@@ -75,7 +75,7 @@ interface FolderCardProps {
 }
 
 function FolderCard({
-  product, depth, categoryName, onProductClick,
+  product, depth, categoryName,
   onEditProduct, onDeleteProduct, onTogglePublish,
   isViewingAsUser, renderNode,
 }: FolderCardProps) {
@@ -99,12 +99,12 @@ function FolderCard({
             : <ChevronRight className="h-4 w-4 shrink-0" />}
           <FolderOpen className={cn("h-4 w-4 shrink-0", depth === 0 ? "text-primary" : "text-secondary-foreground")} />
         </button>
-        <button
+        <Link
+          to={`/product/${product.id}`}
           className="font-semibold text-sm sm:text-base hover:text-primary transition-colors truncate text-left"
-          onClick={() => onProductClick(product.id)}
         >
           {product.title}
-        </button>
+        </Link>
         <span className="text-xs text-muted-foreground shrink-0">
           {visibleChildren.length} sub-module{visibleChildren.length !== 1 ? 's' : ''}
         </span>
@@ -167,7 +167,6 @@ export function NestedProductsGrid({
           product={product}
           depth={depth}
           categoryName={categoryName}
-          onProductClick={onProductClick}
           onEditProduct={onEditProduct}
           onDeleteProduct={onDeleteProduct}
           onTogglePublish={onTogglePublish}
@@ -191,6 +190,7 @@ export function NestedProductsGrid({
             highlights={product.highlights || []}
             visibleTiers={product.visible_tiers}
             onClick={() => onProductClick(product.id)}
+            href={`/product/${product.id}`}
             productId={product.id}
             published={product.published}
             completionPct={completionMap?.[product.id]}
@@ -212,6 +212,7 @@ export function NestedProductsGrid({
           highlights={product.highlights || []}
           visibleTiers={product.visible_tiers}
           onClick={() => onProductClick(product.id)}
+          href={`/product/${product.id}`}
           productId={product.id}
           published={product.published}
           completionPct={completionMap?.[product.id]}

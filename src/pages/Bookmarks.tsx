@@ -124,6 +124,7 @@ export default function Bookmarks() {
                 tags={product.tags || []}
                 highlights={product.highlights || []}
                 onClick={() => navigate(`/product/${product.id}`)}
+                href={`/product/${product.id}`}
               />
             ))}
           </div>

@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { useMemo } from "react";
 import {
   TrendingUp,
@@ -68,7 +68,6 @@ function getVisual(name: string): CategoryVisual {
 }
 
 export function ProductsGrid() {
-  const navigate = useNavigate();
   const {
     categories,
     loading: categoriesLoading,
@@ -176,9 +175,10 @@ export function ProductsGrid() {
 
           return (
             <SortableItem key={category.id} id={category.id} enabled={canReorder}>
-            <button
-              type="button"
-              onClick={() => navigate(`/category/${getCategorySlug(category.name)}`)}
+            <Link
+              to={`/category/${getCategorySlug(category.name)}`}
+              // a native link drag would cancel the admin long-press reorder
+              draggable={!canReorder}
               aria-label={`Open ${category.name}`}
               className={cn(
                 "group w-full text-left rounded-xl border border-border bg-card",
@@ -255,7 +255,7 @@ export function ProductsGrid() {
                   aria-hidden
                 />
               </div>
-            </button>
+            </Link>
             </SortableItem>
           );
         })}
