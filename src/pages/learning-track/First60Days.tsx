@@ -233,7 +233,7 @@ export default function First60Days() {
                             <span className="font-medium">Week {week.weekNumber} Recap</span>
                           </Link>
                         ) : (
-                          <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground/60">
+                          <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground">
                             <span className="tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
                               Recap
                             </span>
