@@ -27,6 +27,8 @@ interface ConfirmActionDialogProps {
   items?: string[];
   itemsLabel?: string;
   confirmLabel: string;
+  /** Names what staying means ("Keep answering"); bare "Cancel" by default. */
+  cancelLabel?: string;
   destructive?: boolean;
   onConfirm: () => void;
 }
@@ -46,6 +48,7 @@ export function ConfirmActionDialog({
   items,
   itemsLabel = "Affected",
   confirmLabel,
+  cancelLabel = "Cancel",
   destructive = true,
   onConfirm,
 }: ConfirmActionDialogProps) {
@@ -84,7 +87,7 @@ export function ConfirmActionDialog({
         )}
 
         <AlertDialogFooter>
-          <AlertDialogCancel>Cancel</AlertDialogCancel>
+          <AlertDialogCancel>{cancelLabel}</AlertDialogCancel>
           <AlertDialogAction
             onClick={onConfirm}
             className={cn(

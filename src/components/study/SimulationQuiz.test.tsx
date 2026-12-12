@@ -25,3 +25,19 @@ describe("SimulationQuiz scroll on a new question", () => {
     vi.restoreAllMocks();
   });
 });
+
+describe("SimulationQuiz submit with blanks", () => {
+  it("asks in the app's own dialog with named buttons, and Keep answering keeps the paper open", async () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const confirm = vi.spyOn(window, "confirm");
+    render(<SimulationQuiz questions={[q(1), q(2)]} productSlug="test-sim-2" productTitle="Test" onExit={() => {}} />);
+    fireEvent.click(screen.getAllByRole("button", { name: /^Submit exam/ })[0]);
+
+    expect(await screen.findByRole("alertdialog", { name: /Submit with 2 unanswered questions\?/ })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Keep answering" }));
+    expect(screen.queryByRole("alertdialog")).toBeNull();
+    expect(screen.getByText("Question text 1")).toBeTruthy();
+    expect(confirm).not.toHaveBeenCalled();
+    vi.restoreAllMocks();
+  });
+});

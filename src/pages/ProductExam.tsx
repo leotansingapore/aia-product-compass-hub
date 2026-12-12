@@ -5,6 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 import { StudyQuiz } from '@/components/study/StudyQuiz';
 import { SimulationQuiz } from '@/components/study/SimulationQuiz';
+import { ConfirmActionDialog } from '@/components/admin/ConfirmActionDialog';
 import { PageLayout } from '@/components/layout/PageLayout';
 import { ProtectedPage } from '@/components/ProtectedPage';
 import { useQuestionBank } from '@/hooks/useQuestionBank';
@@ -84,6 +85,7 @@ export default function ProductExam() {
   const [mode, setMode] = useState<'intro' | 'simulation' | 'practice'>('intro');
   // Remount key for the simulation — see onRetake below.
   const [attemptKey, setAttemptKey] = useState(0);
+  const [confirmExit, setConfirmExit] = useState(false);
 
   const productSlug = productSlugOrId || '';
   const title = PRODUCT_LABELS[productSlug];
@@ -258,12 +260,7 @@ export default function ProductExam() {
               <Button
                 variant="ghost"
                 size="sm"
-                onClick={() => {
-                  if (confirm('Exit the simulation? Your answers this round will be lost.')) {
-                    clearSimSession(productSlug);
-                    setMode('intro');
-                  }
-                }}
+                onClick={() => setConfirmExit(true)}
                 className="mb-3 -ml-2"
               >
                 <ArrowLeft className="h-4 w-4 mr-1" /> Exit simulation
@@ -284,6 +281,18 @@ export default function ProductExam() {
                   setAttemptKey((k) => k + 1);
                 }}
                 onComplete={recordAttempt}
+              />
+              <ConfirmActionDialog
+                open={confirmExit}
+                onOpenChange={setConfirmExit}
+                title="Exit the simulation?"
+                description="Your answers this round will be lost."
+                cancelLabel="Keep answering"
+                confirmLabel="Exit simulation"
+                onConfirm={() => {
+                  clearSimSession(productSlug);
+                  setMode('intro');
+                }}
               />
             </>
           )}

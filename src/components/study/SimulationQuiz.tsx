@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
 import { cn } from '@/lib/utils';
+import { ConfirmActionDialog } from '@/components/admin/ConfirmActionDialog';
 import { useScrollStepIntoView } from '@/hooks/useScrollStepIntoView';
 import {
   Clock,
@@ -201,23 +202,15 @@ export function SimulationQuiz({
   }, [phase]);
 
   const answeredCount = answers.filter((a) => a !== null).length;
+  const unanswered = questions.length - answeredCount;
+  const [confirmSubmit, setConfirmSubmit] = useState(false);
 
   // Manual submit guards against a mis-tap ending the paper with questions left
-  // blank (blanks score as wrong). Timeout auto-submit skips this.
+  // blank (blanks score as wrong). Timeout auto-submit skips this, and unmounts the dialog with the paper.
   const submitManually = useCallback(() => {
-    const unanswered = questions.length - answeredCount;
-    if (
-      unanswered > 0 &&
-      !window.confirm(
-        `You have ${unanswered} unanswered question${unanswered !== 1 ? 's' : ''}: ${
-          unanswered !== 1 ? 'they' : 'it'
-        } will be marked wrong. Submit anyway?`,
-      )
-    ) {
-      return;
-    }
-    finish();
-  }, [answeredCount, questions.length, finish]);
+    if (unanswered > 0) setConfirmSubmit(true);
+    else finish();
+  }, [unanswered, finish]);
 
   const select = useCallback(
     (displayIdx: number) => {
@@ -614,6 +607,16 @@ export function SimulationQuiz({
           </Button>
         </div>
       </div>
+      <ConfirmActionDialog
+        open={confirmSubmit}
+        onOpenChange={setConfirmSubmit}
+        title={`Submit with ${unanswered} unanswered question${unanswered !== 1 ? 's' : ''}?`}
+        description="Unanswered questions are marked wrong."
+        cancelLabel="Keep answering"
+        confirmLabel="Submit exam"
+        destructive={false}
+        onConfirm={finish}
+      />
     </div>
   );
 }
