@@ -241,7 +241,7 @@ export default function ProductMasteryHub() {
                             </span>
                           </Link>
                         ) : (
-                          <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground/60">
+                          <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground">
                             <span className="tabular-nums mr-2">Day {d.dayInWeek}</span>
                             <span>{dayTitle}</span>
                           </span>
