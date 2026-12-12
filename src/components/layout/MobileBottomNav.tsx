@@ -304,10 +304,12 @@ export function MobileBottomNav() {
   const activeIndex = visiblePrimary.findIndex(isTabActive);
   const tabMemory = useTabMemory(activeIndex >= 0 ? visiblePrimary[activeIndex].name : null, location.pathname + location.search + location.hash);
   useRestoreTabScroll(location.key, (location.state as { tabScrollY?: number } | null)?.tabScrollY);
-  // More lights up while its sheet is open, or on a page that only More links to ("/" would match every path).
-  const inMore =
-    activeIndex < 0 &&
-    visibleQuickLinks.some((l) => l.href !== FEEDBACK_HREF && (l.href === "/" ? location.pathname === "/" : inSection(l.href, location.pathname)));
+  // The sheet entry this page belongs to, most specific first ("/" would match every path).
+  const currentLink = visibleQuickLinks
+    .filter((l) => l.href !== FEEDBACK_HREF && (l.href === "/" ? location.pathname === "/" : inSection(l.href, location.pathname)))
+    .sort((a, b) => b.href.length - a.href.length)[0];
+  // More lights up while its sheet is open, or on a page that only More links to.
+  const inMore = activeIndex < 0 && !!currentLink;
   const moreActive = sheetOpen || inMore;
   const slots = visiblePrimary.length + 1;
   const indicatorIndex = sheetOpen ? slots - 1 : activeIndex >= 0 ? activeIndex : moreActive ? slots - 1 : -1;
@@ -441,6 +443,7 @@ export function MobileBottomNav() {
               <button
                 key={item.name}
                 type="button"
+                aria-current={item === currentLink ? "page" : undefined}
                 onMouseEnter={() => item.href !== FEEDBACK_HREF && prefetchRoute(item.href)}
                 onTouchStart={() => item.href !== FEEDBACK_HREF && prefetchRoute(item.href)}
                 onClick={() => {
@@ -456,9 +459,11 @@ export function MobileBottomNav() {
               >
                 <div className={cn(
                   "relative h-12 w-12 rounded-2xl flex items-center justify-center transition-transform group-hover:scale-105",
-                  item.bg
+                  item.bg,
+                  // The page you are on: a ring plus a bolder label, as the bar's lozenge plus label. Outline survives high-contrast mode.
+                  item === currentLink && "outline outline-2 outline-offset-2 outline-primary"
                 )}>
-                  <item.icon className={cn("h-5 w-5", item.color)} />
+                  <item.icon className={cn("h-5 w-5", item.color)} strokeWidth={item === currentLink ? 2.25 : 2} />
                   {item.href === "/admin" && (
                     // Read after the name instead, so it is "Admin Dashboard, 6 pending".
                     <span aria-hidden className="absolute -right-2.5 -top-1.5">
@@ -467,7 +472,7 @@ export function MobileBottomNav() {
                   )}
                 </div>
                 {/* break-normal: the app-wide span rule would split "Dashboard" mid-word in a narrow cell. */}
-                <span className="break-normal text-[11px] font-medium text-foreground text-center leading-tight">
+                <span className={cn("break-normal text-[11px] text-center leading-tight", item === currentLink ? "font-semibold text-primary" : "font-medium text-foreground")}>
                   {item.name}
                   {item.href === "/admin" && pending > 0 && <span className="sr-only">, {pending} pending</span>}
                 </span>
