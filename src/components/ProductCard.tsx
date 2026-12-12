@@ -256,7 +256,7 @@ export const ProductCard = memo(function ProductCard({
                     <Tooltip>
                       <TooltipTrigger asChild>
                         <DropdownMenuTrigger asChild onClick={(e) => e.stopPropagation()}>
-                          <Button variant="ghost" size="sm" className="h-11 w-11 sm:h-8 sm:w-8 p-0 touch-manipulation">
+                          <Button aria-label={`More options for ${title}`} variant="ghost" size="sm" className="h-11 w-11 sm:h-8 sm:w-8 p-0 touch-manipulation">
                             <MoreVertical className="h-4 w-4" />
                           </Button>
                         </DropdownMenuTrigger>

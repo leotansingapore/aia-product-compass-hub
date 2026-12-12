@@ -245,7 +245,7 @@ function SortableVideoItem({
 
       <DropdownMenu modal>
         <DropdownMenuTrigger asChild>
-          <Button
+          <Button aria-label={`More options for ${video.title}`}
             variant="ghost"
             size="sm"
             className="h-6 w-6 p-0 flex-shrink-0"
@@ -406,7 +406,7 @@ function RecursiveFolderItem({
 
         <DropdownMenu modal>
           <DropdownMenuTrigger asChild>
-            <Button
+            <Button aria-label={`More options for ${node.name}`}
               variant="ghost"
               size="sm"
               className="h-6 w-6 p-0 flex-shrink-0"

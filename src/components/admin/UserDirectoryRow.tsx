@@ -366,7 +366,7 @@ export function UserDirectoryRow({ user, isSelected, onSelect, onUpdate }: UserD
       {/* More Actions Menu */}
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <Button variant="ghost" size="sm">
+          <Button aria-label={`More options for ${user.email}`} variant="ghost" size="sm">
             <MoreHorizontal className="h-4 w-4" />
           </Button>
         </DropdownMenuTrigger>

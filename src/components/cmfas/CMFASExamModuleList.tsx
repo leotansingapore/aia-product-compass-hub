@@ -312,7 +312,7 @@ function ModuleRow({
             {(onEditProduct || onDeleteProduct) && (
               <DropdownMenu modal={false}>
                 <DropdownMenuTrigger asChild onClick={(e) => e.stopPropagation()}>
-                  <Button variant="ghost" size="sm" className="h-8 w-8 p-0">
+                  <Button aria-label={`More options for ${cleanTitle(module.title)}`} variant="ghost" size="sm" className="h-8 w-8 p-0">
                     <MoreVertical className="h-4 w-4" />
                     <span className="sr-only">Module actions</span>
                   </Button>

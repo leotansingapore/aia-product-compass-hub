@@ -167,7 +167,7 @@ export const UserMobileCard = memo(function UserMobileCard({
           {/* More Actions Menu */}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="sm" className="h-8 w-8 p-0 flex-shrink-0">
+              <Button aria-label={`More options for ${user.email}`} variant="ghost" size="sm" className="h-8 w-8 p-0 flex-shrink-0">
                 <MoreHorizontal className="h-4 w-4" />
               </Button>
             </DropdownMenuTrigger>

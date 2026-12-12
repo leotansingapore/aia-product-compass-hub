@@ -121,7 +121,7 @@ export function AdminTrackView({
               <div className="absolute top-3 right-3 z-10">
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
-                    <button
+                    <button aria-label={`More options for ${phase.title}`}
                       type="button"
                       onClick={(e) => e.stopPropagation()}
                       className="p-1.5 rounded-md text-muted-foreground/60 hover:text-foreground hover:bg-muted transition-colors"
@@ -564,7 +564,7 @@ function CourseEditor({
               )}
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
-                  <button type="button" className="shrink-0 p-1 rounded text-muted-foreground hover:text-foreground hover:bg-muted transition-colors">
+                  <button aria-label={`More options for ${phase.title}`} type="button" className="shrink-0 p-1 rounded text-muted-foreground hover:text-foreground hover:bg-muted transition-colors">
                     <MoreHorizontal className="h-4 w-4" />
                   </button>
                 </DropdownMenuTrigger>
@@ -800,7 +800,7 @@ function SidebarModuleHeader({
       </button>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <button type="button" className="pr-2 py-2 text-muted-foreground/0 group-hover:text-muted-foreground/60 hover:!text-foreground transition-colors" onClick={(e) => e.stopPropagation()}>
+          <button aria-label={`More options for ${item.title}`} type="button" className="pr-2 py-2 text-muted-foreground/0 group-hover:text-muted-foreground/60 hover:!text-foreground transition-colors" onClick={(e) => e.stopPropagation()}>
             <MoreHorizontal className="h-3.5 w-3.5" />
           </button>
         </DropdownMenuTrigger>
@@ -895,7 +895,7 @@ function SidebarLesson({
       </button>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <button type="button" className="pr-2 py-1.5 text-muted-foreground/0 group-hover:text-muted-foreground/60 hover:!text-foreground transition-colors" onClick={(e) => e.stopPropagation()}>
+          <button aria-label={`More options for ${item.title}`} type="button" className="pr-2 py-1.5 text-muted-foreground/0 group-hover:text-muted-foreground/60 hover:!text-foreground transition-colors" onClick={(e) => e.stopPropagation()}>
             <MoreHorizontal className="h-3 w-3" />
           </button>
         </DropdownMenuTrigger>

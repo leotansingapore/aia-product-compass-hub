@@ -60,7 +60,7 @@ function PlaybookCard({
           {/* Actions menu */}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button
+              <Button aria-label={`More options for ${pb.title}`}
                 variant="ghost"
                 size="icon"
                 className="relative z-10 h-7 w-7 sm:opacity-0 sm:group-hover:opacity-100 touch:opacity-100 sm:focus-visible:opacity-100 sm:group-focus-within:opacity-100 transition-opacity shrink-0"
