@@ -257,6 +257,7 @@
   h1, h2, h3 {
     @apply font-serif;
     letter-spacing: -0.01em;
+    text-wrap: balance;
   }
 
   /* Lessons keep a book-like line length, as on the blog. rem, not ch, so headings, text, tables and images share one centred column */
