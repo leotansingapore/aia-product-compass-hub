@@ -200,7 +200,7 @@ export default function CaseVaultPage() {
             A DIRECT child of the tall page container on purpose — a sticky
             element only sticks while its own parent is in view, so nesting it
             in the short toolbar wrapper below unpinned it immediately. */}
-        <div className="sticky top-[57px] md:top-12 z-20 -mx-3 md:-mx-6 px-3 md:px-6 pt-2 pb-1 bg-background mb-2">
+        <div className="tuck-with-nav sticky top-[57px] md:top-12 z-20 -mx-3 md:-mx-6 px-3 md:px-6 pt-2 pb-1 bg-background mb-2">
           {/* Inner wrapper keeps `relative` for the absolutely-positioned icon —
               putting it on the sticky element would clash with `sticky`. */}
           <div className="relative min-w-0">

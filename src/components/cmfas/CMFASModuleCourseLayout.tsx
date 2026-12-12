@@ -572,7 +572,7 @@ export function CMFASModuleCourseLayout({
                 This one sits in the PAGE scroll, unlike its desktop twin which
                 lives inside `main`'s own scroll pane, so `top-0` would park it
                 under the header. z-20 keeps it below the header's z-40. */}
-            <div className="sticky top-[57px] z-20 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+            <div className="tuck-with-nav sticky top-[57px] z-20 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
               <div className="mx-auto max-w-7xl overflow-x-auto overflow-y-hidden px-3 py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-4">
                 <TabsList className="inline-flex h-auto w-max gap-1 bg-muted/50 p-1 sm:w-full sm:grid sm:grid-cols-4">
                   <TabsTrigger

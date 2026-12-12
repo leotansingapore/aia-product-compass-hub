@@ -268,6 +268,11 @@ export function MobileBottomNav() {
   const hidden = taskFocus || typing;
   const [tucked, setTucked] = useTuckOnScroll(location.key);
   const away = hidden || tucked;
+  // Phone list toolbars (.tuck-with-nav in index.css) tuck with the bar while reading down.
+  useEffect(() => {
+    document.documentElement.toggleAttribute("data-nav-tucked", tucked);
+    return () => document.documentElement.removeAttribute("data-nav-tucked");
+  }, [tucked]);
   // Buttons parked above the bar (.bottom-above-nav) drop down with it.
   useEffect(() => {
     document.documentElement.toggleAttribute("data-nav-away", away);

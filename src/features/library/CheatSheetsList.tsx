@@ -81,7 +81,7 @@ export function CheatSheetsList() {
           sticky element only sticks while its own parent is in view, and it used
           to be nested in the short header row alongside this paragraph.
           Offsets match the app headers — 57px mobile, 48px (h-12) from md up. */}
-      <div className="sticky top-[57px] md:top-12 z-20 -mx-3 md:-mx-6 px-3 md:px-6 py-2 bg-background">
+      <div className="tuck-with-nav sticky top-[57px] md:top-12 z-20 -mx-3 md:-mx-6 px-3 md:px-6 py-2 bg-background">
         <div className="relative w-full sm:max-w-xs">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
           <Input

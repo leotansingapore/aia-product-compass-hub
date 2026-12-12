@@ -554,7 +554,7 @@ export function CuratedObjectionsLibrary({
                 screens, so re-searching from the middle otherwise meant scrolling
                 back to the top. It unpins where the library ends, which is the
                 right boundary: below that is a different section. */}
-            <div ref={searchBarRef} className="sticky top-[57px] md:top-12 z-20 -mx-3 sm:-mx-6 px-3 sm:px-6 py-2 bg-background">
+            <div ref={searchBarRef} className="tuck-with-nav sticky top-[57px] md:top-12 z-20 -mx-3 sm:-mx-6 px-3 sm:px-6 py-2 bg-background">
               {/* Inner wrapper carries `relative` for the icon and clear button —
                   it can't share a class list with `sticky`. */}
               <div className="relative">

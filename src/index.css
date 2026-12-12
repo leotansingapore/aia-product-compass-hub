@@ -407,6 +407,17 @@
     }
   }
 
+  /* Phone list toolbars tuck with the bottom bar while reading down and return on any scroll up. A negative
+     sticky top (not a transform) leaves a toolbar that has not reached the header yet in place. */
+  @media (max-width: 767px) {
+    .tuck-with-nav {
+      transition: top 300ms ease-out;
+    }
+    html[data-nav-tucked] .tuck-with-nav:not(:focus-within) {
+      top: -120px;
+    }
+  }
+
   /* Touch optimization and mobile-first improvements */
   @media (max-width: 768px) {
     /* Increase touch targets on mobile (WCAG 2.5.5) */

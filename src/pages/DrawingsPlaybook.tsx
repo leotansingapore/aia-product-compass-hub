@@ -189,7 +189,7 @@ function DrawingsQuickJump({ ready }: { ready: boolean }) {
   if (!ready || headings.length === 0) return null;
 
   return (
-    <div ref={containerRef} className="sticky top-[57px] md:top-12 z-30 -mx-3 md:-mx-6 px-3 md:px-6 pt-2 pb-2 bg-background mb-4">
+    <div ref={containerRef} className="tuck-with-nav sticky top-[57px] md:top-12 z-30 -mx-3 md:-mx-6 px-3 md:px-6 pt-2 pb-2 bg-background mb-4">
       <div ref={barRef} className="relative">
         <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground pointer-events-none" />
         <Input

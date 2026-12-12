@@ -152,7 +152,7 @@ export default function ReviewAll() {
             own parent is in view. `print:hidden` is kept here so the printed
             copy still omits it. Offsets match the app headers: 57px mobile,
             48px (h-12) from md up; z-20 stays under the header's z-40. */}
-        <div className="print:hidden sticky top-[57px] md:top-12 z-20 -mx-3 sm:-mx-6 px-3 sm:px-6 py-2 bg-background mb-2">
+        <div className="print:hidden tuck-with-nav sticky top-[57px] md:top-12 z-20 -mx-3 sm:-mx-6 px-3 sm:px-6 py-2 bg-background mb-2">
           <div className="relative">
             <Search className="h-4 w-4 absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" />
             <input

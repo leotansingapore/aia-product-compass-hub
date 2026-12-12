@@ -463,7 +463,7 @@ export default function ConceptCardsPage() {
             sticky element can only stick while its own parent is still in view,
             so nesting it inside the short toolbar wrapper below unpinned it the
             moment that wrapper scrolled off. */}
-        <div className="sticky top-[57px] md:top-12 z-20 -mx-3 md:-mx-6 px-3 md:px-6 pt-2 pb-1 bg-background mb-2 flex gap-2">
+        <div className="tuck-with-nav sticky top-[57px] md:top-12 z-20 -mx-3 md:-mx-6 px-3 md:px-6 pt-2 pb-1 bg-background mb-2 flex gap-2">
           <div className="relative flex-1 min-w-0">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
             <Input
