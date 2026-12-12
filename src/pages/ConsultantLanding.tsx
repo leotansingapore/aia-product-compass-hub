@@ -15,7 +15,6 @@ import {
   Lightbulb,
   CheckCircle,
   ArrowRight,
-  Star,
   Trophy,
   Zap
 } from "lucide-react";
@@ -46,7 +45,7 @@ const ConsultantLanding = () => {
     {
       icon: Search,
       title: "Advanced Search & Discovery",
-      description: "Find exactly what you need with semantic search, client profile matching, and intelligent product recommendations."
+      description: "Find exactly what you need with semantic search and intelligent product recommendations."
     },
     {
       icon: BarChart3,
@@ -56,36 +55,11 @@ const ConsultantLanding = () => {
   ];
 
   const benefits = [
-    "Reduce onboarding time by 60%",
-    "Access 24/7 learning resources", 
+    "Access 24/7 learning resources",
     "Personalized learning paths",
     "Instant product expertise",
     "Client-ready presentations",
     "Continuous skill development"
-  ];
-
-  const testimonials = [
-    {
-      name: "Sarah Chen",
-      role: "Senior Financial Consultant", 
-      avatar: "SC",
-      rating: 5,
-      quote: "This platform transformed how I approach client consultations. The AI assistant helps me provide instant, accurate answers, and the training videos keep me updated on all product features."
-    },
-    {
-      name: "Marcus Tan",
-      role: "Financial Advisor",
-      avatar: "MT", 
-      rating: 5,
-      quote: "The learning platform made product training actually enjoyable. The structured exams and video content helped me master investment products quickly."
-    },
-    {
-      name: "Jennifer Wong",
-      role: "Insurance Specialist",
-      avatar: "JW",
-      rating: 5, 
-      quote: "The search functionality is incredible. I can find specific product information in seconds, and the client profile matching feature helps me recommend the perfect solutions."
-    }
   ];
 
   const demoFeatures = [
@@ -109,8 +83,7 @@ const ConsultantLanding = () => {
   const stats = [
     { number: "50+", label: "Product Guides" },
     { number: "100+", label: "Training Videos" },
-    { number: "24/7", label: "AI Support" },
-    { number: "95%", label: "Consultant Satisfaction" }
+    { number: "24/7", label: "AI Support" }
   ];
 
   return (
@@ -137,12 +110,11 @@ const ConsultantLanding = () => {
               serve clients better, and accelerate their career growth.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center max-w-md sm:max-w-none mx-auto">
-              <Button size="xl" className="bg-white text-primary hover:bg-white/90 min-h-[44px]">
-                Start Your Journey
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-              <Button size="xl" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10 min-h-[44px]">
-                Watch Demo
+              <Button asChild size="xl" className="bg-white text-primary hover:bg-white/90 min-h-[44px]">
+                <Link to="/">
+                  Start Your Journey
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
               </Button>
             </div>
           </div>
@@ -152,7 +124,7 @@ const ConsultantLanding = () => {
       {/* Stats Section */}
       <section className="py-8 sm:py-12 md:py-16 bg-white">
         <div className="container mx-auto px-3 sm:px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+          <div className="grid grid-cols-3 gap-6 sm:gap-8">
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
                 <div className="text-4xl font-bold text-primary mb-2">{stat.number}</div>
@@ -222,44 +194,6 @@ const ConsultantLanding = () => {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="py-12 sm:py-16 md:py-20 bg-muted/30">
-        <div className="container mx-auto px-3 sm:px-4">
-          <div className="text-center mb-8 sm:mb-12 md:mb-16">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 sm:mb-4 text-foreground">What Our Consultants Say</h2>
-            <p className="text-lg sm:text-xl text-foreground">
-              Real feedback from consultants who transformed their practice with our platform
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
-            {testimonials.map((testimonial, index) => (
-              <Card key={index} className="bg-white shadow-card hover:shadow-elegant transition-all duration-300">
-                <CardContent className="p-4 sm:p-6">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 sm:w-12 sm:h-12 bg-primary/10 rounded-full flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0">
-                      <span className="font-semibold text-primary text-sm sm:text-base">{testimonial.avatar}</span>
-                    </div>
-                    <div className="min-w-0">
-                      <h4 className="font-semibold text-foreground truncate">{testimonial.name}</h4>
-                      <p className="text-xs sm:text-sm text-foreground truncate">{testimonial.role}</p>
-                    </div>
-                  </div>
-                  <div className="flex mb-3">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 text-warning fill-current" />
-                    ))}
-                  </div>
-                  <blockquote className="text-sm sm:text-base text-foreground italic">
-                    "{testimonial.quote}"
-                  </blockquote>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Benefits Section */}
       <section className="py-12 sm:py-16 md:py-20 bg-muted/30">
         <div className="container mx-auto px-3 sm:px-4">
@@ -271,8 +205,7 @@ const ConsultantLanding = () => {
               </p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-              <div>
+            <div className="max-w-md mx-auto">
                 <h3 className="text-xl sm:text-2xl font-semibold mb-4 sm:mb-6 flex items-center">
                   <Trophy className="h-5 w-5 sm:h-6 sm:w-6 text-primary mr-2" />
                   Key Benefits
@@ -285,26 +218,6 @@ const ConsultantLanding = () => {
                     </div>
                   ))}
                 </div>
-              </div>
-              
-              <div className="bg-white rounded-lg p-4 sm:p-6 shadow-card">
-                <div className="flex items-center mb-4">
-                  <Star className="h-4 w-4 sm:h-5 sm:w-5 text-warning fill-current" />
-                  <Star className="h-4 w-4 sm:h-5 sm:w-5 text-warning fill-current" />
-                  <Star className="h-4 w-4 sm:h-5 sm:w-5 text-warning fill-current" />
-                  <Star className="h-4 w-4 sm:h-5 sm:w-5 text-warning fill-current" />
-                  <Star className="h-4 w-4 sm:h-5 sm:w-5 text-warning fill-current" />
-                  <span className="ml-2 font-semibold text-sm sm:text-base">4.9/5</span>
-                </div>
-                <blockquote className="text-base sm:text-lg mb-4">
-                  "This platform transformed how I approach client consultations. The AI assistant 
-                  helps me provide instant, accurate answers, and the training videos keep me 
-                  updated on all product features."
-                </blockquote>
-                <div className="text-xs sm:text-sm text-foreground">
-                  Sarah Chen, Senior Financial Consultant
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -325,7 +238,7 @@ const ConsultantLanding = () => {
               </Button>
             </Link>
             <Link to="/categories">
-              <Button size="xl" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10 w-full sm:w-auto min-h-[44px]">
+              <Button size="xl" variant="outline" className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10 w-full sm:w-auto min-h-[44px]">
                 Browse Products
               </Button>
             </Link>
