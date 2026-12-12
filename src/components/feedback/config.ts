@@ -19,3 +19,6 @@ export function feedbackIsNew() {
     return false;
   }
 }
+
+/** The academy's own corners on the board: buttons as ui/button (rounded-xl), cards as ui/card (--radius). */
+export const BOARD_RADII = { button: "0.75rem", card: "var(--radius)" };

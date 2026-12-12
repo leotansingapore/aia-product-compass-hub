@@ -7,7 +7,7 @@ import { Helmet } from "react-helmet-async";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { useMyName } from "@/hooks/useMyName";
 import { FeedbackBoard } from "@/components/feedback/FeedbackBoard";
-import { FEEDBACK_API, FEEDBACK_BOARD_KEY } from "@/components/feedback/config";
+import { BOARD_RADII, FEEDBACK_API, FEEDBACK_BOARD_KEY } from "@/components/feedback/config";
 
 export default function Feedback() {
   const { user } = useSimplifiedAuth();
@@ -28,6 +28,7 @@ export default function Feedback() {
             : undefined
         }
         chrome={false}
+        radii={BOARD_RADII}
       />
     </div>
   );

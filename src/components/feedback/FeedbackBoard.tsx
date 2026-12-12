@@ -19,7 +19,7 @@
  * Every app's copy is an exact copy. Change it there, then run scripts/sync-dock.mjs.
  */
 
-import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { createContext, useCallback, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 
 // ---------- types ----------
 
@@ -352,13 +352,17 @@ class Api {
 
 // ---------- primitives ----------
 
+// A host that passes `radii` gets its own corners on buttons and cards; every other app keeps these.
+const RADIUS_BUTTON = "[[data-radii]_&]:rounded-[var(--fb-button-radius)]";
+const RADIUS_CARD = "[[data-radii]_&]:rounded-[var(--fb-card-radius)]";
+
 const btn = {
   primary:
-    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md bg-primary px-3.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:pointer-events-none disabled:opacity-50",
+    `inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md ${RADIUS_BUTTON} bg-primary px-3.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:pointer-events-none disabled:opacity-50`,
   outline:
-    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md border border-border bg-background px-3.5 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
+    `inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md ${RADIUS_BUTTON} border border-border bg-background px-3.5 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50`,
   ghost:
-    "inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50",
+    `inline-flex h-9 in-data-[touch-targets]:pointer-coarse:h-11 items-center justify-center gap-2 rounded-md ${RADIUS_BUTTON} px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground disabled:pointer-events-none disabled:opacity-50`,
 };
 
 /**
@@ -386,6 +390,42 @@ function PageH1(props: React.HTMLAttributes<HTMLHeadingElement>) {
 
 const input =
   "w-full rounded-md border border-border bg-background px-3 py-2 text-base placeholder:text-muted-foreground md:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
+
+/** An email field that says it is wrong at the field, when the visitor leaves it or tries to
+ *  send, instead of in a note after the send. Empty stays valid: the email is optional. */
+function EmailInput({ value, onChange, placeholder, className = "" }: { value: string; onChange: (v: string) => void; placeholder: string; className?: string }) {
+  const id = useId();
+  const [checked, setChecked] = useState(false);
+  const bad = checked && value !== "" && !EMAIL_RE.test(value);
+  return (
+    <div className={className}>
+      <input
+        type="email"
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        onBlur={() => setChecked(true)}
+        // The same rule as EMAIL_RE, so the browser stops the send here; the field answers, not the browser's bubble.
+        pattern={EMAIL_RE.source.slice(1, -1)}
+        onInvalid={(e) => {
+          e.preventDefault();
+          setChecked(true);
+          e.currentTarget.focus();
+        }}
+        maxLength={120}
+        placeholder={placeholder}
+        aria-label="Your email"
+        aria-invalid={bad || undefined}
+        aria-describedby={bad ? id : undefined}
+        className={`${input} h-9 aria-[invalid=true]:border-destructive`}
+      />
+      {bad ? (
+        <p id={id} className="mt-1 text-[12px] text-destructive">
+          That email address does not look right.
+        </p>
+      ) : null}
+    </div>
+  );
+}
 
 function Icon({ path, className = "h-4 w-4", filled = false }: { path: string; className?: string; filled?: boolean }) {
   return (
@@ -554,8 +594,25 @@ function Menu({
   );
 }
 
+/** The board's own clear button; the browser's is hidden because Chrome draws it in its own blue. */
+function ClearSearch({ onClear }: { onClear: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={(e) => {
+        onClear();
+        (e.currentTarget.previousElementSibling as HTMLInputElement | null)?.focus();
+      }}
+      aria-label="Clear search"
+      className="absolute inset-y-0 right-0 flex w-9 items-center justify-center rounded-r-md text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+    >
+      <Icon path={ICONS.close} className="h-4 w-4" />
+    </button>
+  );
+}
+
 function MenuHeading({ children }: { children: React.ReactNode }) {
-  return <p className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">{children}</p>;
+  return <p className="px-3 pb-1 pt-2 text-[11px] font-semibold text-muted-foreground">{children}</p>;
 }
 
 function MenuItem({ active, onClick, children }: { active?: boolean; onClick: () => void; children: React.ReactNode }) {
@@ -813,7 +870,7 @@ function IdeaCard({ onRequest, row = false }: { onRequest: () => void; row?: boo
   const { hints } = useLook();
   if (row) {
     return (
-      <div className="flex flex-col gap-3 rounded-xl border border-border bg-card p-4 sm:flex-row sm:items-center sm:justify-between">
+      <div className={`flex flex-col gap-3 rounded-xl ${RADIUS_CARD} border border-border bg-card p-4 sm:flex-row sm:items-center sm:justify-between`}>
         <div className="flex items-center gap-3">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
             <Icon path={ICONS.bulb} className="h-5 w-5" />
@@ -830,7 +887,7 @@ function IdeaCard({ onRequest, row = false }: { onRequest: () => void; row?: boo
     );
   }
   return (
-    <div className="rounded-xl border border-border bg-card p-5">
+    <div className={`rounded-xl ${RADIUS_CARD} border border-border bg-card p-5`}>
       <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-primary">
         <Icon path={ICONS.bulb} className="h-5 w-5" />
       </span>
@@ -938,7 +995,7 @@ function RequestDialog({
       className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/60 p-4 backdrop-blur-sm sm:p-6"
       onMouseDown={closeOnBackdrop(onClose)}
     >
-      <div ref={panelRef} role="dialog" aria-modal="true" aria-label="Request a feature" className="my-auto w-full max-w-xl rounded-xl border border-border bg-background text-foreground shadow-2xl">
+      <div ref={panelRef} role="dialog" aria-modal="true" aria-label="Request a feature" className={`my-auto w-full max-w-xl rounded-xl ${RADIUS_CARD} border border-border bg-background text-foreground shadow-2xl`}>
         <header className="flex items-center justify-between gap-4 border-b border-border px-5 py-4">
           <h2 className="text-[15px] font-semibold">Request a feature</h2>
           <button type="button" onClick={onClose} aria-label="Close" className="rounded p-1 text-muted-foreground hover:bg-accent hover:text-foreground">
@@ -1042,7 +1099,7 @@ function RoadmapTab({
                 key={c.value}
                 type="button"
                 onClick={() => onCategory(c.value)}
-                className="flex h-12 w-full items-center justify-between gap-6 rounded-[10px] border border-border bg-background px-4 text-left text-[14px] transition-colors hover:border-primary sm:w-[307px]"
+                className={`flex h-12 w-full items-center justify-between gap-6 rounded-[10px] ${RADIUS_BUTTON} border border-border bg-background px-4 text-left text-[14px] transition-colors hover:border-primary sm:w-[307px]`}
               >
                 <span className="truncate text-[14px] font-medium">{c.plural}</span>
                 <span className="shrink-0 text-[13px] tabular-nums text-muted-foreground">{summary?.counts[c.value] ?? 0}</span>
@@ -1089,13 +1146,13 @@ function RoadmapTab({
       ) : !posts ? (
         <div className="mt-4 grid gap-5 md:grid-cols-3">
           {ROADMAP_COLUMNS.map((c) => (
-            <div key={c.status} className="rounded-[10px] border border-border">
+            <div key={c.status} className={`rounded-[10px] ${RADIUS_CARD} border border-border`}>
               <Skeleton rows={2} />
             </div>
           ))}
         </div>
       ) : shown.length === 0 && posts.length > 0 ? (
-        <div className="mt-4 rounded-[10px] border border-border">
+        <div className={`mt-4 rounded-[10px] ${RADIUS_CARD} border border-border`}>
           <Empty
             title="Nothing matches these filters"
             action={
@@ -1106,7 +1163,7 @@ function RoadmapTab({
           />
         </div>
       ) : shown.length === 0 ? (
-        <div className="mt-4 rounded-[10px] border border-border">
+        <div className={`mt-4 rounded-[10px] ${RADIUS_CARD} border border-border`}>
           <Empty
             title="Nothing is on the roadmap yet"
             body={hints ? `Once a request gets picked up it shows here, on its way from under review to being built. Ask for something and it starts in the Feedback tab.` : undefined}
@@ -1125,7 +1182,7 @@ function RoadmapTab({
               <section
                 key={col.status}
                 aria-label={STATUS_LABEL[col.status]}
-                className={`flex flex-col overflow-hidden rounded-[10px] border border-border ${columnHeight}`}
+                className={`flex flex-col overflow-hidden rounded-[10px] ${RADIUS_CARD} border border-border ${columnHeight}`}
               >
                 <header className="flex h-[45px] shrink-0 items-center gap-2 border-b border-border bg-muted/40 px-4">
                   <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: STATUS_TONE[col.status].dot }} />
@@ -1149,7 +1206,7 @@ function RoadmapTab({
                               {p.title}
                             </button>
                           </h4>
-                          <p className="mt-1.5 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">{categoryLabel(p.category)}</p>
+                          <p className="mt-1.5 text-[11px] font-semibold text-muted-foreground">{categoryLabel(p.category)}</p>
                         </div>
                       </li>
                     ))}
@@ -1267,6 +1324,9 @@ function CreateCard({
     storage(draftKey, null);
   }
 
+  const whyId = useId();
+  const titleShort = draft.title.trim().length < 4;
+
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (draft.email && !EMAIL_RE.test(draft.email)) {
@@ -1294,7 +1354,7 @@ function CreateCard({
 
   if (done !== null) {
     return (
-      <div className="rounded-[10px] border border-emerald-500/40 bg-emerald-500/5 p-4">
+      <div className={`rounded-[10px] ${RADIUS_CARD} border border-emerald-500/40 bg-emerald-500/5 p-4`}>
         <div className="flex items-start gap-3">
           <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-800 dark:text-emerald-300">
             <Icon path={ICONS.check} className="h-4 w-4" />
@@ -1320,7 +1380,7 @@ function CreateCard({
   }
 
   return (
-    <form onSubmit={submit} className="overflow-hidden rounded-[10px] border border-border">
+    <form onSubmit={submit} className={`overflow-hidden rounded-[10px] ${RADIUS_CARD} border border-border`}>
       <div className="space-y-3 p-4">
         <label htmlFor="fb-title" className="sr-only">
           Say it in one line
@@ -1414,14 +1474,10 @@ function CreateCard({
                   aria-label="Your name"
                   className={`${input} h-9`}
                 />
-                <input
-                  type="email"
+                <EmailInput
                   value={draft.email}
-                  onChange={(e) => setDraft({ ...draft, email: e.target.value })}
-                  maxLength={120}
+                  onChange={(email) => setDraft({ ...draft, email })}
                   placeholder={notifies ? "Email, to hear when it ships" : "Email (optional)"}
-                  aria-label="Your email"
-                  className={`${input} h-9`}
                 />
               </div>
             )}
@@ -1433,7 +1489,12 @@ function CreateCard({
       </div>
 
       {open ? (
-        <footer className="flex items-center justify-end gap-2 border-t border-border bg-muted/40 px-4 py-3">
+        <footer className="flex flex-wrap items-center justify-end gap-2 border-t border-border bg-muted/40 px-4 py-3">
+          {titleShort && !busy ? (
+            <p id={whyId} className="mr-auto text-[12px] text-muted-foreground">
+              Add a title of 4 or more characters to post.
+            </p>
+          ) : null}
           <button
             type="button"
             onClick={() => {
@@ -1444,7 +1505,7 @@ function CreateCard({
           >
             Cancel
           </button>
-          <button type="submit" disabled={busy || draft.title.trim().length < 4} className={btn.primary}>
+          <button type="submit" disabled={busy || titleShort} aria-describedby={titleShort && !busy ? whyId : undefined} className={btn.primary}>
             {busy ? "Posting..." : "Create post"}
           </button>
         </footer>
@@ -1550,7 +1611,7 @@ function FeedbackTab({
   return (
     <div className="md:grid md:grid-cols-[292px_1fr] md:gap-8">
       <aside className="mb-6 md:mb-0">
-        <h2 className="px-3 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">Boards</h2>
+        <h2 className="px-3 text-[11px] font-semibold text-muted-foreground">Boards</h2>
         <ul className="mt-2 space-y-0.5">
           <li>
             <button
@@ -1602,7 +1663,7 @@ function FeedbackTab({
           />
         </div>
 
-        <div className="mt-4 overflow-hidden rounded-[10px] border border-border">
+        <div className={`mt-4 overflow-hidden rounded-[10px] ${RADIUS_CARD} border border-border`}>
           <div className="flex flex-wrap items-center gap-3 border-b border-border px-4 py-3">
             <div className="flex items-center gap-1.5 text-[14px] text-muted-foreground">
               <span>Showing</span>
@@ -1659,8 +1720,9 @@ function FeedbackTab({
                 onChange={(e) => onQ(e.target.value)}
                 placeholder="Search..."
                 aria-label="Search posts"
-                className={`${input} h-9 pl-9`}
+                className={`${input} h-9 pl-9 pr-9 [&::-webkit-search-cancel-button]:appearance-none`}
               />
+              {q ? <ClearSearch onClear={() => onQ("")} /> : null}
             </div>
           </div>
 
@@ -1812,6 +1874,7 @@ function PostView({
   const [body, setBody] = useState(() => storage(draftKey) ?? "");
   const [name, setName] = useState(remembered.name);
   const [email, setEmail] = useState(remembered.email);
+  const whyId = useId();
   const [busy, setBusy] = useState(false);
   const [sendError, setSendError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -1976,12 +2039,12 @@ function PostView({
             be the list of voters the reference portal shows. It gives the tally, and
             separately the people who put their name to something. */}
         {data ? (
-          <div className="rounded-[10px] border border-border p-4">
+          <div className={`rounded-[10px] ${RADIUS_CARD} border border-border p-4`}>
             <p className="text-[20px] font-semibold tabular-nums">{data.voters.votes}</p>
             <p className="text-[13px] text-muted-foreground">{data.voters.votes === 1 ? "vote" : "votes"}</p>
             {data.voters.names.length > 0 ? (
               <>
-                <h2 className="mt-4 border-t border-border pt-4 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+                <h2 className="mt-4 border-t border-border pt-4 text-[11px] font-semibold text-muted-foreground">
                   Who spoke up
                 </h2>
                 <ul className="mt-3 space-y-2.5">
@@ -2017,9 +2080,9 @@ function PostView({
               />
               <div className="min-w-0 flex-1">
                 <PageH1 className="text-[20px] font-semibold leading-snug tracking-tight [overflow-wrap:anywhere]">{data.post.title}</PageH1>
-                <p className="mt-1.5 flex flex-wrap items-center gap-2 text-[12px] font-semibold uppercase tracking-wide" style={{ color: STATUS_TONE[data.post.status].dot }}>
+                <p className="mt-1.5 flex flex-wrap items-center gap-2 text-[12px] font-semibold" style={{ color: STATUS_TONE[data.post.status].dot }}>
                   {STATUS_LABEL[data.post.status]}
-                  <span className="font-normal normal-case tracking-normal text-muted-foreground">
+                  <span className="font-normal text-muted-foreground">
                     {categoryLabel(data.post.category)} <span aria-hidden>&middot;</span> #{data.post.number}
                   </span>
                 </p>
@@ -2056,14 +2119,19 @@ function PostView({
                   ) : (
                     <>
                       <input value={name} onChange={(e) => setName(e.target.value)} maxLength={60} placeholder="Your name (optional)" aria-label="Your name" className={`${input} h-9 flex-1`} />
-                      <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} maxLength={120} placeholder="Email (optional)" aria-label="Your email" className={`${input} h-9 flex-1`} />
+                      <EmailInput value={email} onChange={setEmail} placeholder="Email (optional)" className="flex-1" />
                     </>
                   )}
                   <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="absolute -left-[9999px] h-0 w-0" />
-                  <button type="submit" disabled={busy || body.trim().length < 2} className={btn.primary}>
+                  <button type="submit" disabled={busy || body.trim().length < 2} aria-describedby={body.trim().length < 2 ? whyId : undefined} className={btn.primary}>
                     {busy ? "Posting..." : "Comment"}
                   </button>
                 </div>
+              ) : null}
+              {body && body.trim().length < 2 ? (
+                <p id={whyId} className="mt-1.5 text-[12px] text-muted-foreground">
+                  Write a little more to comment.
+                </p>
               ) : null}
               {sendError ? (
                 <div className="mt-2">
@@ -2344,11 +2412,12 @@ function ChangelogTab({
 
       <div className="relative">
         <Icon path={ICONS.search} className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search updates..." aria-label="Search the changelog" className={`${input} h-10 pl-9`} />
+        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search updates..." aria-label="Search the changelog" className={`${input} h-10 pl-9 pr-9 [&::-webkit-search-cancel-button]:appearance-none`} />
+        {q ? <ClearSearch onClear={() => setQ("")} /> : null}
       </div>
 
       <div>
-        <p className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">Labels</p>
+        <p className="mb-2 text-[11px] font-semibold text-muted-foreground">Labels</p>
         <div className="flex flex-wrap gap-1.5 lg:flex-col lg:gap-1" role="group" aria-label="Filter by kind of change">
           {[{ value: "all" as const, label: "Everything", dot: "bg-muted-foreground" }, ...CHANGE_TYPES].map((t) => {
             const active = type === t.value;
@@ -2372,7 +2441,7 @@ function ChangelogTab({
 
       {months.length > 1 ? (
         <div className="hidden lg:block">
-          <p className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">Jump to month</p>
+          <p className="mb-2 text-[11px] font-semibold text-muted-foreground">Jump to month</p>
           <ul className="max-h-[38vh] space-y-0.5 overflow-y-auto">
             {months.map((m) => (
               <li key={m.key}>
@@ -2405,21 +2474,14 @@ function ChangelogTab({
       </div>
 
       {subscribeOpen ? (
-        <form onSubmit={subscribe} className="rounded-[10px] border border-border p-4">
+        <form onSubmit={subscribe} className={`rounded-[10px] ${RADIUS_CARD} border border-border p-4`}>
           {subDone ? (
             <p className="text-[13px] text-muted-foreground">You will get an email when something ships.</p>
           ) : (
             <>
               <p className="text-[13px] font-medium">Hear about it by email</p>
               <div className="mt-2 flex flex-col gap-2">
-                <input
-                  type="email"
-                  value={subEmail}
-                  onChange={(e) => setSubEmail(e.target.value)}
-                  placeholder="you@work.com"
-                  aria-label="Your email"
-                  className={`${input} h-9 flex-1`}
-                />
+                <EmailInput value={subEmail} onChange={setSubEmail} placeholder="you@work.com" className="flex-1" />
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="absolute -left-[9999px] h-0 w-0" />
                 <button type="submit" disabled={subBusy} className={btn.primary}>
                   {subBusy ? "Subscribing..." : "Subscribe"}
@@ -2797,6 +2859,7 @@ function ContactDialog({
   const [message, setMessage] = useState(() => storage("fb_support_draft") ?? "");
   const [name, setName] = useState(remembered.name);
   const [email, setEmail] = useState(remembered.email);
+  const whyId = useId();
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -2833,7 +2896,7 @@ function ContactDialog({
       className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/60 p-4 backdrop-blur-sm sm:p-6"
       onMouseDown={closeOnBackdrop(onClose)}
     >
-      <div ref={panelRef} role="dialog" aria-modal="true" aria-label={`Contact the ${appName} team`} className="my-auto w-full max-w-lg rounded-xl border border-border bg-background text-foreground shadow-2xl">
+      <div ref={panelRef} role="dialog" aria-modal="true" aria-label={`Contact the ${appName} team`} className={`my-auto w-full max-w-lg rounded-xl ${RADIUS_CARD} border border-border bg-background text-foreground shadow-2xl`}>
         {done ? (
           <div className="p-6 text-center">
             <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-800 dark:text-emerald-300">
@@ -2882,17 +2945,22 @@ function ContactDialog({
               ) : (
                 <div className="grid gap-2 sm:grid-cols-2">
                   <input value={name} onChange={(e) => setName(e.target.value)} maxLength={60} placeholder="Your name (optional)" aria-label="Your name" className={`${input} h-9`} />
-                  <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} maxLength={120} placeholder="Email, so we can reply" aria-label="Your email" className={`${input} h-9`} />
+                  <EmailInput value={email} onChange={setEmail} placeholder="Email, so we can reply" />
                 </div>
               )}
               <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="absolute -left-[9999px] h-0 w-0" />
               {error ? <ErrorNote message={error} /> : null}
             </div>
-            <footer className="flex items-center justify-end gap-2 border-t border-border p-4">
+            <footer className="flex flex-wrap items-center justify-end gap-2 border-t border-border p-4">
+              {message.trim().length < 2 && !busy ? (
+                <p id={whyId} className="mr-auto text-[12px] text-muted-foreground">
+                  Write a message to send.
+                </p>
+              ) : null}
               <button type="button" onClick={onClose} className={btn.ghost}>
                 Cancel
               </button>
-              <button type="submit" disabled={busy || message.trim().length < 2} className={btn.primary}>
+              <button type="submit" disabled={busy || message.trim().length < 2} aria-describedby={message.trim().length < 2 && !busy ? whyId : undefined} className={btn.primary}>
                 {busy ? "Sending..." : "Send"}
               </button>
             </footer>
@@ -2922,6 +2990,7 @@ export function FeedbackBoard({
   shareOrigin,
   contactOpen: contactOpenProp,
   onContactOpenChange,
+  radii,
 }: {
   apiUrl: string;
   boardKey: string;
@@ -2953,6 +3022,9 @@ export function FeedbackBoard({
   /** Controls the contact dialog from the host, for an app whose own header opens it. */
   contactOpen?: boolean;
   onContactOpenChange?: (open: boolean) => void;
+  /** The app's own corner radii (CSS lengths), for an app whose buttons and cards are
+   *  rounder than the board's (FINternship Academy). Unset keeps the board's own. */
+  radii?: { button: string; card: string };
 }) {
   const api = useMemo(() => new Api(apiUrl.replace(/\/$/, ""), boardKey, voterId(identity)), [apiUrl, boardKey, identity?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -3154,7 +3226,12 @@ export function FeedbackBoard({
   }, []);
 
   const page = (
-    <div data-touch-targets={touchTargets || undefined} className={`min-h-full bg-background text-foreground ${className}`}>
+    <div
+      data-touch-targets={touchTargets || undefined}
+      data-radii={radii ? "" : undefined}
+      style={radii ? ({ "--fb-button-radius": radii.button, "--fb-card-radius": radii.card } as React.CSSProperties) : undefined}
+      className={`min-h-full bg-background text-foreground ${className}`}
+    >
       {tabs ? (
         <TopBar
           appName={appName}

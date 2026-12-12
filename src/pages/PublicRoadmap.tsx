@@ -7,7 +7,7 @@
 // only ever reach FINternship Academy's own posts.
 
 import { FeedbackBoard } from "@/components/feedback/FeedbackBoard";
-import { FEEDBACK_API, FEEDBACK_BOARD_KEY } from "@/components/feedback/config";
+import { BOARD_RADII, FEEDBACK_API, FEEDBACK_BOARD_KEY } from "@/components/feedback/config";
 
 export default function PublicRoadmap() {
   return (
@@ -16,6 +16,7 @@ export default function PublicRoadmap() {
       boardKey={FEEDBACK_BOARD_KEY}
       appName="FINternship Academy"
       homeUrl="/"
+      radii={BOARD_RADII}
     />
   );
 }
