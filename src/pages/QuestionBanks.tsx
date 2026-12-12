@@ -83,7 +83,7 @@ export default function QuestionBanks() {
 
   const statCards = [
     { label: 'Products', value: PRODUCT_SLUGS.length, icon: LibraryIcon },
-    { label: 'Questions mastered', value: masteryLoading ? <Skeleton className="h-8 w-10" /> : stats.masteredTotal, icon: Brain },
+    { label: 'Questions mastered', value: masteryLoading ? <div className="animate-in fade-in fill-mode-both [animation-delay:250ms]"><Skeleton className="h-8 w-10" /></div> : stats.masteredTotal, icon: Brain },
     { label: 'Exam-ready', value: `${stats.examReady}/${PRODUCT_SLUGS.length}`, icon: GraduationCap },
     { label: 'Avg exam score', value: stats.avgExam === null ? 'None yet' : `${stats.avgExam}%`, icon: Trophy },
   ];
