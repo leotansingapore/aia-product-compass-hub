@@ -815,6 +815,12 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
     ? stage !== script.stage || JSON.stringify(versions) !== JSON.stringify(script.versions.length > 0 ? script.versions : [{ author: "", content: "" }])
     : !!(pasteContent.trim() || pasteImages.length || pastePdfs.length || stage.trim() || versions.some(v => v.content.trim()));
   const requestClose = () => (hasTypedWork && !saving ? setConfirmDiscard(true) : onClose());
+  // Names what keeps this step's primary button grey, so it says why (F10).
+  const noTitle = !stage.trim(), noText = versions.every(v => !v.content.trim());
+  const blockedReason =
+    step === "paste" ? (!isClassifying && !pasteContent.trim() && pasteImages.length === 0 ? "Paste a script or add an image to continue." : null)
+    : step === "review" && !saving && (noTitle || noText) ? `Add ${noTitle ? (noText ? "a title and the script text" : "a title") : "the script text"} to save.`
+    : null;
 
   return (
     <>
@@ -1559,10 +1565,15 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
                 </Button>
               )}
             </div>
-            <div className="flex gap-2">
+            <div className="flex flex-wrap justify-end gap-2">
               <Button variant="outline" onClick={requestClose}>Cancel</Button>
               {step === "paste" ? (
-                <Button onClick={handleClassify} disabled={isClassifying || (!pasteContent.trim() && pasteImages.length === 0)} className="gap-1.5">
+                <Button
+                  onClick={handleClassify}
+                  disabled={isClassifying || (!pasteContent.trim() && pasteImages.length === 0)}
+                  aria-describedby={blockedReason ? "script-blocked-reason" : undefined}
+                  className="gap-1.5"
+                >
                   {isClassifying ? (
                     <><Loader2 className="h-4 w-4 animate-spin" /> Classifying...</>
                   ) : (
@@ -1580,10 +1591,11 @@ export function ScriptEditorDialog({ open, onClose, onSave, script, lockedAudien
                   <ArrowRight className="h-3.5 w-3.5" />
                 </Button>
               ) : (
-                <Button onClick={handleSubmit} disabled={saving || !stage.trim() || versions.every(v => !v.content.trim())}>
+                <Button onClick={handleSubmit} disabled={saving || noTitle || noText} aria-describedby={blockedReason ? "script-blocked-reason" : undefined}>
                   {saving ? "Saving..." : isEditing ? "Save Changes" : "Create Script"}
                 </Button>
               )}
+              {blockedReason && <p id="script-blocked-reason" className="basis-full text-right text-xs text-muted-foreground">{blockedReason}</p>}
             </div>
           </DialogFooter>
         </DialogContent>

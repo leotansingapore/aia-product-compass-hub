@@ -275,6 +275,12 @@ export function ObjectionEditorDialog({ open, onClose, onSave, editingEntry }: P
 
   const selectedCount = classifiedItems.filter(i => i.selected).length;
 
+  // Names what keeps this step's primary button grey, so it says why (F10).
+  const blockedReason =
+    step === "paste" ? (!isClassifying && !pasteContent.trim() ? "Paste an objection to continue." : null)
+    : step === "review" && !saving && !formTitle.trim() ? "Add a title to save."
+    : null;
+
   return (
     <Dialog open={open} onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="max-w-2xl max-h-[85vh] overflow-y-auto">
@@ -538,10 +544,10 @@ export function ObjectionEditorDialog({ open, onClose, onSave, editingEntry }: P
               </Button>
             )}
           </div>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap justify-end gap-2">
             <Button variant="outline" onClick={onClose}>Cancel</Button>
             {step === "paste" ? (
-              <Button onClick={handleClassify} disabled={isClassifying || !pasteContent.trim()} className="gap-1.5">
+              <Button onClick={handleClassify} disabled={isClassifying || !pasteContent.trim()} aria-describedby={blockedReason ? "objection-blocked-reason" : undefined} className="gap-1.5">
                 {isClassifying ? (
                   <><Loader2 className="h-4 w-4 animate-spin" /> Classifying...</>
                 ) : (
@@ -553,10 +559,11 @@ export function ObjectionEditorDialog({ open, onClose, onSave, editingEntry }: P
                 Add {selectedCount > 0 ? `${selectedCount} ` : ""}Anyway <ArrowRight className="h-3.5 w-3.5" />
               </Button>
             ) : (
-              <Button onClick={handleSubmit} disabled={saving || !formTitle.trim()}>
+              <Button onClick={handleSubmit} disabled={saving || !formTitle.trim()} aria-describedby={blockedReason ? "objection-blocked-reason" : undefined}>
                 {saving ? "Saving..." : isEditing ? "Save Changes" : classifiedItems.filter(i => i.selected).length > 1 ? `Save & Next` : "Create Objection"}
               </Button>
             )}
+            {blockedReason && <p id="objection-blocked-reason" className="basis-full text-right text-xs text-muted-foreground">{blockedReason}</p>}
           </div>
         </DialogFooter>
       </DialogContent>
