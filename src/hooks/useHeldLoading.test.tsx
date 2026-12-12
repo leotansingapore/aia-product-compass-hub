@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { act, renderHook } from "@testing-library/react";
+import { Suspense } from "react";
+import { act, render, renderHook, screen } from "@testing-library/react";
 import { useHeldLoading } from "./useHeldLoading";
 
 describe("useHeldLoading", () => {
@@ -44,5 +45,24 @@ describe("useHeldLoading", () => {
     rerender({ loading: true });
     act(() => vi.advanceTimersByTime(1000));
     expect(result.current).toBe(true);
+  });
+
+  it("a load that ends in a render a lazy page suspends never holds a loader that was not on screen", async () => {
+    let ready = false;
+    let resolve!: () => void;
+    const chunk = new Promise<void>((r) => (resolve = () => ((ready = true), r())));
+    const Page = () => {
+      if (!ready) throw chunk;
+      return <p>page</p>;
+    };
+    const Gate = ({ loading }: { loading: boolean }) => (useHeldLoading(loading) ? <p>loader</p> : <Page />);
+    const tree = (loading: boolean) => <Suspense fallback={<p>fallback</p>}><Gate loading={loading} /></Suspense>;
+    const { rerender } = render(tree(true));
+    act(() => vi.advanceTimersByTime(200));
+    rerender(tree(false)); // the page chunk is not loaded yet, so React throws this render away
+    act(() => vi.advanceTimersByTime(100)); // past the 250 ms mark the loader would have appeared at
+    await act(async () => resolve());
+    expect(screen.queryByText("loader")).toBeNull();
+    expect(screen.getByText("page")).toBeTruthy();
   });
 });
