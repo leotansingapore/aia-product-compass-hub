@@ -101,7 +101,7 @@ export const TopNav = memo(function TopNav({
   };
 
   return (
-    <nav className="sticky top-0 z-40 hidden md:flex h-14 items-center border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 px-2 md:px-3 lg:px-4 gap-1">
+    <nav aria-label="Main" className="sticky top-0 z-40 hidden md:flex h-14 items-center border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 px-2 md:px-3 lg:px-4 gap-1">
       {/* Logo */}
       <NavLink
         to="/"

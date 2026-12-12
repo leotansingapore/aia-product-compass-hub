@@ -363,7 +363,7 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
           )}
         </SidebarHeader>
 
-        <SidebarContent>
+        <SidebarContent role="navigation" aria-label="Main">
           {/* Learning & Training */}
           <SidebarGroup>
             <SidebarGroupLabel>Your Journey</SidebarGroupLabel>
