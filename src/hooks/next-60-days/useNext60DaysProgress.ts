@@ -433,6 +433,10 @@ export function useNext60DaysProgress() {
   return useMemo(
     () => ({
       isLoading: progressQuery.isLoading,
+      // A failed load is not "no progress": pages offer Retry instead of 0 days done and false locks.
+      loadFailed: progressQuery.isError && progressQuery.data === undefined,
+      retryLoad: progressQuery.refetch,
+      retrying: progressQuery.isFetching,
       isActualAdmin: adminBypass,
       getDay,
       isDayComplete,
@@ -450,6 +454,10 @@ export function useNext60DaysProgress() {
     }),
     [
       progressQuery.isLoading,
+      progressQuery.isError,
+      progressQuery.data,
+      progressQuery.refetch,
+      progressQuery.isFetching,
       adminBypass,
       getDay,
       isDayComplete,

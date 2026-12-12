@@ -385,6 +385,10 @@ export function useFirst14DaysProgress() {
   return {
     progress,
     isLoading: progressQuery.isLoading,
+    // A failed load is not "no progress": pages offer Retry instead of 0 days done and false locks.
+    loadFailed: progressQuery.isError && progressQuery.data === undefined,
+    retryLoad: progressQuery.refetch,
+    retrying: progressQuery.isFetching,
     isActualAdmin,
     getDay,
     isDayComplete,

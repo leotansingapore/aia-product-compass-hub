@@ -21,6 +21,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
+import { PageLoadError } from "@/components/PageLoadError";
 import { readMinutes } from "@/lib/readMinutes";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { DayStatusRow } from "@/components/learning-track/DayStatusRow";
@@ -198,6 +199,9 @@ export default function First60DaysDay() {
     markDayCompleteAsAdmin,
     unmarkDayCompleteAsAdmin,
     isLoading: progressLoading,
+    loadFailed,
+    retryLoad,
+    retrying,
   } = useFirst60DaysProgress();
 
   useEffect(() => {
@@ -304,6 +308,8 @@ export default function First60DaysDay() {
   }
 
   if (!unlocked) {
+    // Without progress the lock is a guess: offer Retry, not "Day N opens after Day N-1".
+    if (loadFailed) return <div className="mx-auto max-w-xl"><PageLoadError inline title="Couldn't load your progress. Check your connection and try again." onRetry={() => void retryLoad()} retrying={retrying} /></div>;
     return <DayLockedCard dayNumber={dayNumber} basePath="/learning-track/first-60-days" rule="finish the quiz on the day before it" isUnlocked={isUnlocked} />;
   }
 

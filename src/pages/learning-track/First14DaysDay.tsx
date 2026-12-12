@@ -17,6 +17,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
+import { PageLoadError } from "@/components/PageLoadError";
 import { DayDoneSummary } from "@/components/learning-track/DayDoneSummary";
 import { LessonEndSentinel } from "@/components/learning-track/LessonEndSentinel";
 import { readMinutes } from "@/lib/readMinutes";
@@ -113,6 +114,9 @@ export default function First14DaysDay() {
     isActualAdmin: isProgressAdmin,
     unmarkDayCompleteAsAdmin,
     isLoading: progressLoading,
+    loadFailed,
+    retryLoad,
+    retrying,
   } = useFirst14DaysProgress();
   const { isActualAdmin, isAdmin } = useAdmin();
   // Admin edits made in the app override the lesson file; a failed read falls back to the file.
@@ -195,6 +199,8 @@ export default function First14DaysDay() {
   }
 
   if (!unlocked) {
+    // Without progress the lock is a guess: offer Retry, not "Day N opens after Day N-1".
+    if (loadFailed) return <div className="mx-auto max-w-xl"><PageLoadError inline title="Couldn't load your progress. Check your connection and try again." onRetry={() => void retryLoad()} retrying={retrying} /></div>;
     return <DayLockedCard dayNumber={dayNumber} basePath="/learning-track/first-14-days" rule="mark the day before it complete" isUnlocked={isUnlocked} />;
   }
 

@@ -21,6 +21,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { DayLockedCard } from "@/components/learning-track/DayLockedCard";
+import { PageLoadError } from "@/components/PageLoadError";
 import { LessonEndSentinel } from "@/components/learning-track/LessonEndSentinel";
 import { readMinutes } from "@/lib/readMinutes";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
@@ -72,7 +73,7 @@ export default function Next60DaysDay() {
   const { tabsRef, goToTab } = useDayTabJump(setActiveTab);
   const [showStickyQuiz, setShowStickyQuiz] = useState(false);
   const progress = useNext60DaysProgress();
-  const { isUnlocked, isDayComplete, isQuizPassed, isReflectionSubmitted, markRead, isLoading: progressLoading } = progress;
+  const { isUnlocked, isDayComplete, isQuizPassed, isReflectionSubmitted, markRead, isLoading: progressLoading, loadFailed, retryLoad, retrying } = progress;
 
   // Adapters for DayQuiz/DayReflection (which default to First 60 Days progress)
   const quizProgress = { recordQuiz: progress.recordQuiz, isQuizPassed: progress.isQuizPassed, getDay: progress.getDay };
@@ -144,6 +145,8 @@ export default function Next60DaysDay() {
   }
 
   if (!unlocked) {
+    // Without progress the lock is a guess: offer Retry, not "Day N opens after Day N-1".
+    if (loadFailed) return <div className="mx-auto max-w-xl"><PageLoadError inline title="Couldn't load your progress. Check your connection and try again." onRetry={() => void retryLoad()} retrying={retrying} /></div>;
     return <DayLockedCard dayNumber={dayNumber} basePath={BASE} rule="finish the quiz on the day before it" isUnlocked={isUnlocked} />;
   }
 

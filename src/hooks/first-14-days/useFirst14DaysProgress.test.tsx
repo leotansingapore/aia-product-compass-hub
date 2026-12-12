@@ -1,5 +1,5 @@
-import { describe, it, expect, beforeEach, vi } from "vitest";
-import { act, renderHook } from "@testing-library/react";
+import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
+import { act, renderHook, waitFor } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import type { ReactNode } from "react";
 import { useFirst14DaysProgress } from "./useFirst14DaysProgress";
@@ -27,8 +27,11 @@ import { useFirst14DaysProgress } from "./useFirst14DaysProgress";
  * useful as an e2e Playwright test than a unit test. Tracked as a follow-up.
  */
 
+// Signed out with an empty answer unless a test says otherwise.
+const net = vi.hoisted(() => ({ user: null as { id: string } | null, fail: false }));
+
 vi.mock("@/hooks/useSimplifiedAuth", () => ({
-  useSimplifiedAuth: () => ({ user: null }),
+  useSimplifiedAuth: () => ({ user: net.user }),
 }));
 vi.mock("@/hooks/useAdmin", () => ({
   useAdmin: () => ({ isActualAdmin: false }),
@@ -36,7 +39,11 @@ vi.mock("@/hooks/useAdmin", () => ({
 vi.mock("@/integrations/supabase/client", () => ({
   supabase: {
     from: () => ({
-      select: () => ({ eq: () => Promise.resolve({ data: [], error: null }) }),
+      select: () => ({
+        eq: () => ({
+          range: () => Promise.resolve(net.fail ? { data: null, error: { message: "network down" } } : { data: [], error: null }),
+        }),
+      }),
       upsert: () => Promise.resolve({ data: null, error: null }),
       delete: () => ({ eq: () => Promise.resolve({ data: null, error: null }) }),
     }),
@@ -85,5 +92,25 @@ describe("useFirst14DaysProgress — unauthenticated boot", () => {
     expect(result.current.completedCount()).toBe(0);
     expect(result.current.isDayComplete(1)).toBe(false);
     expect(result.current.isUnlocked(2)).toBe(false);
+  });
+});
+
+describe("useFirst14DaysProgress — failed load", () => {
+  afterEach(() => {
+    net.user = null;
+    net.fail = false;
+  });
+
+  it("reports a failed load instead of passing it off as no progress, and clears it once Retry succeeds", async () => {
+    net.user = { id: "u1" };
+    net.fail = true;
+    const { result } = renderHook(() => useFirst14DaysProgress(), { wrapper });
+    await waitFor(() => expect(result.current.loadFailed).toBe(true));
+
+    net.fail = false;
+    await act(async () => {
+      await result.current.retryLoad();
+    });
+    await waitFor(() => expect(result.current.loadFailed).toBe(false));
   });
 });

@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
+import { PageLoadError } from "@/components/PageLoadError";
 import { getAllWeeks, prefetchDay, TOTAL_DAYS, WEEKS_WITH_RECAP } from "@/features/first-60-days/content";
 import { useFirst60DaysProgress } from "@/hooks/first-60-days/useFirst60DaysProgress";
 import { LeaderboardRankCard } from "@/components/leaderboard/LeaderboardRankCard";
@@ -36,6 +37,9 @@ export default function First60Days() {
     isActualAdmin,
     markDayCompleteAsAdmin,
     unmarkDayCompleteAsAdmin,
+    loadFailed,
+    retryLoad,
+    retrying,
   } = useFirst60DaysProgress();
 
   const totalDone = completedCount();
@@ -117,168 +121,172 @@ export default function First60Days() {
           Your First 60 Days
         </p>
         <span className="text-[10px] sm:text-xs text-muted-foreground tabular-nums whitespace-nowrap">
-          {totalDone} of {TOTAL_DAYS} days · {totalPct}%
+          {!loadFailed && `${totalDone} of ${TOTAL_DAYS} days · ${totalPct}%`}
         </span>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        {weekStats.map(({ week, weekDone, totalDays, allDone, inProgress, anyUnlocked, isLocked, entryDay }) => {
-          const href = `/learning-track/first-60-days/day/${entryDay.dayNumber}`;
+      {loadFailed ? (
+        <PageLoadError inline title="Couldn't load your progress. Check your connection and try again." onRetry={() => void retryLoad()} retrying={retrying} />
+      ) : (
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {weekStats.map(({ week, weekDone, totalDays, allDone, inProgress, anyUnlocked, isLocked, entryDay }) => {
+            const href = `/learning-track/first-60-days/day/${entryDay.dayNumber}`;
 
-          return (
-            <Card
-              key={week.weekNumber}
-            >
-              <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0 space-y-3">
-                <div className="flex items-start justify-between gap-3">
-                  <Badge
-                    variant="secondary"
-                    className={cn(
-                      "px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white",
-                      allDone
-                        ? "bg-gradient-to-r from-green-500 to-emerald-600"
-                        : inProgress
-                          ? "bg-gradient-to-r from-blue-500 to-blue-600"
-                          : "bg-gradient-to-r from-amber-500 to-amber-600",
-                    )}
-                  >
-                    {isLocked ? "Locked" : allDone ? "Completed" : inProgress ? "In Progress" : `Week ${week.weekNumber}`}
-                  </Badge>
-                  {isLocked ? (
-                    <Lock className="h-4 w-4 text-muted-foreground shrink-0" />
-                  ) : allDone ? (
-                    <CheckCircle2 className="h-4 w-4 text-green-600 shrink-0" />
-                  ) : null}
-                </div>
-                <div className="space-y-1">
-                  <CardTitle className="text-lg font-bold font-serif leading-snug tracking-tight">
-                    Week {week.weekNumber}: {week.title}
-                  </CardTitle>
-                  <CardDescription className="line-clamp-2 text-sm leading-relaxed">
-                    {week.tagline}
-                  </CardDescription>
-                </div>
-              </CardHeader>
-              <CardContent className="p-4 pt-3 sm:p-5 sm:pt-4 flex flex-col gap-3">
-                <ul className="sm:space-y-1.5">
-                  {week.days.map((d) => {
-                    const done = isDayComplete(d.dayNumber);
-                    const unlocked = isUnlocked(d.dayNumber);
-                    const StatusIcon = done ? (
-                      <CheckCircle2 className="h-3.5 w-3.5 text-green-600 shrink-0" />
-                    ) : !unlocked ? (
-                      <Lock className="h-3.5 w-3.5 text-muted-foreground shrink-0" />
-                    ) : (
-                      <span className="h-3.5 w-3.5 rounded-full border border-muted-foreground/40 shrink-0" />
-                    );
-                    return (
-                      <li key={d.dayNumber} className="flex items-center gap-2 text-[13px]">
-                        {isActualAdmin ? (
-                          <button
-                            type="button"
-                            onClick={(e) => {
-                              e.preventDefault();
-                              e.stopPropagation();
-                              if (done) {
-                                unmarkDayCompleteAsAdmin(d.dayNumber);
-                              } else {
-                                markDayCompleteAsAdmin(d.dayNumber);
-                              }
-                            }}
-                            aria-label={done ? `Unmark Day ${d.dayNumber} as complete` : `Mark Day ${d.dayNumber} as complete`}
-                            title={done ? "Admin: unmark day" : "Admin: mark day complete"}
-                            className="inline-flex h-4 w-4 items-center justify-center rounded-full hover:ring-2 hover:ring-primary/40 transition-shadow"
-                          >
-                            {StatusIcon}
-                          </button>
-                        ) : (
-                          StatusIcon
-                        )}
-                        {/* A locked day opens its lock card, which says what opens it. */}
-                        <Link
-                          to={`/learning-track/first-60-days/day/${d.dayNumber}`}
-                          onMouseEnter={() => warmDay(d.dayNumber)}
-                          onFocus={() => warmDay(d.dayNumber)}
-                          onTouchStart={() => warmDay(d.dayNumber)}
-                          className={cn("flex-1 py-3 sm:py-0 hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
-                        >
-                          <span className="text-muted-foreground tabular-nums mr-2">
-                            Day {d.dayNumber}
-                          </span>
-                          <span className={cn(done && "text-muted-foreground line-through")}>
-                            {d.title}
-                          </span>
-                        </Link>
-                      </li>
-                    );
-                  })}
-                  {WEEKS_WITH_RECAP.has(week.weekNumber) && (
-                    <li className="flex items-center gap-2 pt-1.5 mt-1.5 border-t border-dashed border-border/60 text-[13px]">
-                      <Film className="h-3.5 w-3.5 text-primary shrink-0" />
-                      {anyUnlocked ? (
-                        <Link
-                          to={`/learning-track/first-60-days/recap/${week.weekNumber}`}
-                          className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
-                        >
-                          <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
-                            Recap
-                          </span>
-                          <span className="font-medium">Week {week.weekNumber} Recap</span>
-                        </Link>
-                      ) : (
-                        <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground/60">
-                          <span className="tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
-                            Recap
-                          </span>
-                          <span>Week {week.weekNumber} Recap</span>
-                        </span>
+            return (
+              <Card
+                key={week.weekNumber}
+              >
+                <CardHeader className="p-4 pb-0 sm:p-5 sm:pb-0 space-y-3">
+                  <div className="flex items-start justify-between gap-3">
+                    <Badge
+                      variant="secondary"
+                      className={cn(
+                        "px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white",
+                        allDone
+                          ? "bg-gradient-to-r from-green-500 to-emerald-600"
+                          : inProgress
+                            ? "bg-gradient-to-r from-blue-500 to-blue-600"
+                            : "bg-gradient-to-r from-amber-500 to-amber-600",
                       )}
-                    </li>
-                  )}
-                  {/* One-page infographic of the week's days and assignments; open even before the week unlocks. */}
-                  <li className={cn("flex items-center gap-2 text-[13px]", !WEEKS_WITH_RECAP.has(week.weekNumber) && "pt-1.5 mt-1.5 border-t border-dashed border-border/60")}>
-                    <ImageIcon className="h-3.5 w-3.5 text-primary shrink-0" />
-                    <a
-                      href={`/first-60-days/weeks/week-${String(week.weekNumber).padStart(2, "0")}.webp`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
                     >
-                      <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
-                        Overview
-                      </span>
-                      <span className="font-medium">Week {week.weekNumber} at a glance</span>
-                    </a>
-                  </li>
-                </ul>
-                <div className="border-t border-border/60 pt-3 flex items-center justify-between gap-3">
-                  <span className="text-xs text-muted-foreground tabular-nums">
-                    {weekDone} of {totalDays} days
-                  </span>
-                  {isLocked ? (
-                    <span className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
-                      Opens after Day {week.days[0].dayNumber - 1}
-                      <Lock className="h-3.5 w-3.5" aria-hidden />
-                    </span>
-                  ) : (
-                    <Button asChild variant="outline" size="sm" className="gap-1.5 text-xs">
-                      <Link
-                        to={href}
-                        onMouseEnter={() => warmDay(entryDay.dayNumber)}
-                        onFocus={() => warmDay(entryDay.dayNumber)}
-                        onTouchStart={() => warmDay(entryDay.dayNumber)}
+                      {isLocked ? "Locked" : allDone ? "Completed" : inProgress ? "In Progress" : `Week ${week.weekNumber}`}
+                    </Badge>
+                    {isLocked ? (
+                      <Lock className="h-4 w-4 text-muted-foreground shrink-0" />
+                    ) : allDone ? (
+                      <CheckCircle2 className="h-4 w-4 text-green-600 shrink-0" />
+                    ) : null}
+                  </div>
+                  <div className="space-y-1">
+                    <CardTitle className="text-lg font-bold font-serif leading-snug tracking-tight">
+                      Week {week.weekNumber}: {week.title}
+                    </CardTitle>
+                    <CardDescription className="line-clamp-2 text-sm leading-relaxed">
+                      {week.tagline}
+                    </CardDescription>
+                  </div>
+                </CardHeader>
+                <CardContent className="p-4 pt-3 sm:p-5 sm:pt-4 flex flex-col gap-3">
+                  <ul className="sm:space-y-1.5">
+                    {week.days.map((d) => {
+                      const done = isDayComplete(d.dayNumber);
+                      const unlocked = isUnlocked(d.dayNumber);
+                      const StatusIcon = done ? (
+                        <CheckCircle2 className="h-3.5 w-3.5 text-green-600 shrink-0" />
+                      ) : !unlocked ? (
+                        <Lock className="h-3.5 w-3.5 text-muted-foreground shrink-0" />
+                      ) : (
+                        <span className="h-3.5 w-3.5 rounded-full border border-muted-foreground/40 shrink-0" />
+                      );
+                      return (
+                        <li key={d.dayNumber} className="flex items-center gap-2 text-[13px]">
+                          {isActualAdmin ? (
+                            <button
+                              type="button"
+                              onClick={(e) => {
+                                e.preventDefault();
+                                e.stopPropagation();
+                                if (done) {
+                                  unmarkDayCompleteAsAdmin(d.dayNumber);
+                                } else {
+                                  markDayCompleteAsAdmin(d.dayNumber);
+                                }
+                              }}
+                              aria-label={done ? `Unmark Day ${d.dayNumber} as complete` : `Mark Day ${d.dayNumber} as complete`}
+                              title={done ? "Admin: unmark day" : "Admin: mark day complete"}
+                              className="inline-flex h-4 w-4 items-center justify-center rounded-full hover:ring-2 hover:ring-primary/40 transition-shadow"
+                            >
+                              {StatusIcon}
+                            </button>
+                          ) : (
+                            StatusIcon
+                          )}
+                          {/* A locked day opens its lock card, which says what opens it. */}
+                          <Link
+                            to={`/learning-track/first-60-days/day/${d.dayNumber}`}
+                            onMouseEnter={() => warmDay(d.dayNumber)}
+                            onFocus={() => warmDay(d.dayNumber)}
+                            onTouchStart={() => warmDay(d.dayNumber)}
+                            className={cn("flex-1 py-3 sm:py-0 hover:text-primary transition-colors", !unlocked && "text-muted-foreground")}
+                          >
+                            <span className="text-muted-foreground tabular-nums mr-2">
+                              Day {d.dayNumber}
+                            </span>
+                            <span className={cn(done && "text-muted-foreground line-through")}>
+                              {d.title}
+                            </span>
+                          </Link>
+                        </li>
+                      );
+                    })}
+                    {WEEKS_WITH_RECAP.has(week.weekNumber) && (
+                      <li className="flex items-center gap-2 pt-1.5 mt-1.5 border-t border-dashed border-border/60 text-[13px]">
+                        <Film className="h-3.5 w-3.5 text-primary shrink-0" />
+                        {anyUnlocked ? (
+                          <Link
+                            to={`/learning-track/first-60-days/recap/${week.weekNumber}`}
+                            className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
+                          >
+                            <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
+                              Recap
+                            </span>
+                            <span className="font-medium">Week {week.weekNumber} Recap</span>
+                          </Link>
+                        ) : (
+                          <span className="flex-1 py-3 sm:py-0 line-clamp-1 text-muted-foreground/60">
+                            <span className="tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
+                              Recap
+                            </span>
+                            <span>Week {week.weekNumber} Recap</span>
+                          </span>
+                        )}
+                      </li>
+                    )}
+                    {/* One-page infographic of the week's days and assignments; open even before the week unlocks. */}
+                    <li className={cn("flex items-center gap-2 text-[13px]", !WEEKS_WITH_RECAP.has(week.weekNumber) && "pt-1.5 mt-1.5 border-t border-dashed border-border/60")}>
+                      <ImageIcon className="h-3.5 w-3.5 text-primary shrink-0" />
+                      <a
+                        href={`/first-60-days/weeks/week-${String(week.weekNumber).padStart(2, "0")}.webp`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 py-3 sm:py-0 hover:text-primary transition-colors line-clamp-1"
                       >
-                        {allDone ? "Review" : inProgress ? "Continue" : "Start"}
-                        <ChevronRight className="h-3.5 w-3.5" />
-                      </Link>
-                    </Button>
-                  )}
-                </div>
-              </CardContent>
-            </Card>
-          );
-        })}
-      </div>
+                        <span className="text-primary/80 tabular-nums mr-2 text-[10px] font-semibold uppercase tracking-wider">
+                          Overview
+                        </span>
+                        <span className="font-medium">Week {week.weekNumber} at a glance</span>
+                      </a>
+                    </li>
+                  </ul>
+                  <div className="border-t border-border/60 pt-3 flex items-center justify-between gap-3">
+                    <span className="text-xs text-muted-foreground tabular-nums">
+                      {weekDone} of {totalDays} days
+                    </span>
+                    {isLocked ? (
+                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+                        Opens after Day {week.days[0].dayNumber - 1}
+                        <Lock className="h-3.5 w-3.5" aria-hidden />
+                      </span>
+                    ) : (
+                      <Button asChild variant="outline" size="sm" className="gap-1.5 text-xs">
+                        <Link
+                          to={href}
+                          onMouseEnter={() => warmDay(entryDay.dayNumber)}
+                          onFocus={() => warmDay(entryDay.dayNumber)}
+                          onTouchStart={() => warmDay(entryDay.dayNumber)}
+                        >
+                          {allDone ? "Review" : inProgress ? "Continue" : "Start"}
+                          <ChevronRight className="h-3.5 w-3.5" />
+                        </Link>
+                      </Button>
+                    )}
+                  </div>
+                </CardContent>
+              </Card>
+            );
+          })}
+        </div>
+      )}
 
       {/* Below the weeks so the lesson comes first (F121). */}
       <LeaderboardRankCard />
