@@ -97,8 +97,8 @@ import { RollingNumber } from "@/components/RollingNumber";
 
 const allResourceItems = [
   { title: "Changelog", url: "/changelog", icon: Sparkles, sectionId: "changelog" },
-  // The public feedback board: post, see what others asked for, vote.
-  { title: "Feedback", url: "/feedback", icon: MessageSquarePlus, sectionId: "feedback" },
+  // The public feedback board, opened on its ask-and-vote tab (the board itself defaults to Roadmap).
+  { title: "Feedback", url: "/feedback?tab=feedback", icon: MessageSquarePlus, sectionId: "feedback" },
 ];
 
 /** Sub-component that fetches and renders products for a single category */
@@ -455,7 +455,7 @@ const AppSidebar = memo(function AppSidebar({ onProfileClick }: { onProfileClick
                       <Link to={item.url} {...prefetchHandlers(item.url)} aria-current={isActive(item.url) ? "page" : undefined} className={getNavClassName(item.url)}>
                         <item.icon className="h-4 w-4" />
                         {!isCollapsed && <span>{item.title}</span>}
-                        {!isCollapsed && item.url === "/feedback" && feedbackIsNew() && (
+                        {!isCollapsed && item.sectionId === "feedback" && feedbackIsNew() && (
                           <span className="ml-auto rounded-full bg-primary/15 px-1.5 py-0.5 text-[10px] font-semibold text-primary">New</span>
                         )}
                       </Link>
