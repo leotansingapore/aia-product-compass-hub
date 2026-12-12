@@ -503,7 +503,7 @@ export function CuratedObjectionsLibrary({
         <CollapsibleContent>
           <CardContent className="space-y-3 px-0 pt-0">
             {/* Mastery progress bar + random drill */}
-            <div className="rounded-xl border border-border/60 bg-gradient-to-br from-primary/5 via-card to-card p-3 sm:p-4 flex flex-wrap items-center gap-3">
+            <div className="rounded-lg border border-border/60 bg-gradient-to-br from-primary/5 via-card to-card p-3 sm:p-4 flex flex-wrap items-center gap-3">
               <div className="flex items-center gap-2.5 flex-1 min-w-0">
                 <div className="relative h-9 w-9 shrink-0">
                   <Sparkles className="h-9 w-9 text-primary/30" />

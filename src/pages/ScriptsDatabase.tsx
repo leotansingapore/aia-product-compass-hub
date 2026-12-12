@@ -4924,7 +4924,7 @@ export default function ScriptsDatabase() {
             one-line link. Keep that link: it is this page's only way into /scripts/course. */}
         {!loading && !scriptsError && courseLessons.length > 0 && (
           courseReadCount === 0 && !courseBannerDismissed ? (
-            <div className="rounded-xl border border-primary/25 bg-gradient-to-r from-primary/10 to-primary/5 p-4 mt-4 flex flex-col sm:flex-row sm:items-center gap-3 relative" data-testid="scripts-course-banner">
+            <div className="rounded-lg border border-primary/25 bg-gradient-to-r from-primary/10 to-primary/5 p-4 mt-4 flex flex-col sm:flex-row sm:items-center gap-3 relative" data-testid="scripts-course-banner">
               <button
                 onClick={dismissCourseBanner}
                 aria-label="Hide the Scripts Fundamentals banner"

@@ -149,7 +149,7 @@ export function ProductsGrid() {
       {loading && topLevel.length === 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
           {Array.from({ length: 6 }).map((_, i) => (
-            <div key={i} className="h-44 rounded-xl border bg-muted/30 animate-pulse" />
+            <div key={i} className="h-44 rounded-lg border bg-muted/30 animate-pulse" />
           ))}
         </div>
       )}
@@ -181,7 +181,7 @@ export function ProductsGrid() {
               draggable={!canReorder}
               aria-label={`Open ${category.name}`}
               className={cn(
-                "group w-full text-left rounded-xl border border-border bg-card",
+                "group w-full text-left rounded-lg border border-border bg-card",
                 "hover:border-primary/30 hover:shadow-md transition-all duration-200",
                 "p-4 sm:p-5",
                 "h-full min-h-[17.5rem] sm:min-h-[18.5rem] flex flex-col",
