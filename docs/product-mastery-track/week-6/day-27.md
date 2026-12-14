@@ -259,85 +259,86 @@ If you're approaching the 30-minute mark and still in Phase 5, you're losing the
 ---
 
 ## Quiz
-1. **According to Day 2, what are the three confirmations the FC must obtain in the 5-minute Solitaire PA fact-find?**
-- A) Income, age, citizenship status
-- B) Outpatient gap exists, lifestyle/commute creates probability, occupation class and income are clean for the recommended plan ✓
-- C) Existing CI cover, retirement age, marital status
-- D) Family history of accidents, smoking status, hobbies
 
-**Why:** Day 2 Part 1 names the three confirmations: outpatient gap exists, lifestyle creates real probability of minor accident, occupation class and income are clean for the recommended plan.
+1. **A prospect has a hospital plan with another insurer from years ago. She likes PA and asks if she should also switch her hospital plan to HSGM. What's the right move?**
+ - A) Tell her to switch, since PA is usually sold bundled with HSGM anyway
+ - B) Sell PA on its own, and raise switching only with the switching disclosure (correct)
+ - C) Tell her she has to switch, since Solitaire PA only goes with an AIA hospital plan
+ - D) Hold off on PA and come back once her hospital plan has moved over to AIA
 
-2. **What is the strategic purpose of the "KK Hospital opener" in Phase 1?**
-- A) To recommend a specific hospital plan
-- B) To make the prospect feel the outpatient loophole when they don't have their own A&E denial story ✓
-- C) To explain claims procedures
-- D) To compare AIA against competitor brands
+ **Why:** The lesson says that if the prospect already has a hospital plan, you sell PA on its own, and you never suggest replacing a plan without the switching disclosure. A takes the usual bundle as a reason to replace her plan, which is the move the lesson rules out.
 
-**Why:** The KK Hospital story is used to make the gap concrete; if the prospect already has their own denial story, the FC uses theirs because it is more powerful.
+2. **A prospect says, "My hospital plan covers accidents." Which of these bills would it most likely not have paid?**
+ - A) Two nights warded after his son broke an arm falling off a bicycle
+ - B) Day surgery to set his wife's wrist after a slip at a wet market
+ - C) Stitches at A&E for a cut hand, then sent home that same evening (correct)
+ - D) A week warded after his father fell down the stairs at his HDB block
 
-3. **The Day 2 pitch flow has 7 phases. Which sequence correctly orders them?**
-- A) Define accident → KK open → AIA+ demo → Plan 1 vs 4 → daily cost → gap diagram → close
-- B) Open with loophole → Define + 3 tiers → Partial-disability gap → Plan 1 vs 4 (4×/7×) → Daily cost anchor → AIA+ demo → "Plan 1/2/3/4?" close ✓
-- C) Daily cost → AIA+ demo → close → fact-find → KK open → gap → Plan 1 vs 4
-- D) Close → AIA+ demo → daily cost → Plan 1 vs 4 → gap → tiers → KK open
+ **Why:** Hospital plans mainly pay for inpatient stays and day surgery, so a visit where you're treated at A&E and not admitted usually falls outside them. That's the loophole in the KK story. B is the trap, since it sounds minor, but day surgery is the kind of bill a hospital plan does pay.
 
-**Why:** Day 2 Part 2 sets the canonical sequence: Open with loophole story, then define accident plus 3 coverage tiers, then partial-disability gap diagram, then Plan 1 vs 4 framing, then daily cost anchor, then AIA+ demo, then four-option close.
+3. **A prospect, 33, says, "My company gives me group PA, so I'm fine for accidents." Which question moves the fact-find forward?**
+ - A) "What's the cap on it, and does it stay with you when you change jobs?" (correct)
+ - B) "Would you be open to cancelling it once your Solitaire PA is in force?"
+ - C) "Great, so shall we look at Plan 1 to top up the small bills it misses?"
+ - D) "How much do you spend on kopi a day, so we can see what PA costs you?"
 
-4. **The "3 coverage tiers" walk in Phase 2 are framed as which categories?**
-- A) Inpatient, outpatient, partial
-- B) Day-to-day high frequency, moderate medium frequency, extreme low frequency ✓
-- C) Local, regional, global
-- D) Death, disability, medical
+ **Why:** Most employer group PA is capped at around S$50,000 to S$200,000 and tied to the job, so the cap and portability decide whether there's a gap. C picks a plan before you know the gap, and D jumps to the daily cost anchor while you're still in the fact-find.
 
-**Why:** Day 2 Phase 2 sequences day-to-day high frequency (food poisoning, sprains), moderate (vehicle accidents, falls), and extreme (terrorism, natural disasters).
+4. **A prospect, 35, has just left an office admin job to drive a delivery van full-time. What does that change in your quote?**
+ - A) Nothing, since her class was set when she first contacted you about PA
+ - B) She can only take Plan 1, since Class 3 and 4 can't buy the higher plans
+ - C) Her premium now loads by about 75%, since van drivers fall under Class 4 (correct)
+ - D) She'll need a medical check-up, since driving is a higher-risk occupation
 
-5. **Per Brochure p.3, what is the Plan 4 annual basic premium for Class 3-4 ages 16-65 (incl. 9% GST)?**
-- A) S$855.69
-- B) S$1,044.15
-- C) S$1,283.55
-- D) S$1,512.75 ✓
+ **Why:** Occupation class is one of the three fact-find confirmations, and drivers sit in Class 4, which carries a loading of about 75%. Quoting her at the old office rate would break at underwriting. B is wrong because the lesson quotes a Plan 4 premium for Class 3 and 4.
 
-**Why:** Brochure p.3 lists S$1,512.75 for Plan 4 basic for Class 3-4 ages 16-65, which is roughly 75% above the Class 1-2 figure of S$855.69.
+5. **A prospect, 31, worries more about clinic bills from weekend sports than about losing a limb. She asks if Plan 4 is worth it over Plan 1. Which reply is accurate and fair?**
+ - A) "Plan 4 is 7 times the value at 4 times the price, so it's worth it for anyone."
+ - B) "Plan 1 already pays sports clinic bills in full, so the higher plans add nothing."
+ - C) "Every benefit, medical bills included, is about 7 times higher on Plan 4."
+ - D) "For those clinic bills, the limit per accident goes from S$2,000 to S$5,000." (correct)
 
-6. **The 4×/7× framing in Phase 4 compares Plan 1 vs Plan 4. What does it state?**
-- A) Plan 4 is 4× more expensive but provides 7× the coverage on key headline benefits ✓
-- B) Plan 4 is 7× more expensive but provides 4× the coverage
-- C) Plan 4 has 4× more benefits and 7× more exclusions
-- D) Plan 4 takes 4 years to break even and pays out for 7 years
+ **Why:** The 7.5 times jump is in the death and disability lump sums. Medical reimbursement only goes from S$2,000 to S$5,000 per accident, and that's the benefit her worry is about, so she can weigh it fairly. A uses the 4x/7x line on a prospect whose need sits in the part that rises least.
 
-**Why:** Day 2 cites Video 4: Plan 4 is roughly 3.8× the basic premium of Plan 1 (S$224.11 vs S$855.69) but 7.5× the Accidental Death and Major Dismemberment insured amounts.
+6. **You're 22 minutes in and have just finished the gap diagram. The prospect says he has to leave in five minutes. What do you do?**
+ - A) Race through the 4x/7x, daily cost and AIA+ demo so he hears it all
+ - B) Go to "Plan 1, 2, 3 or 4?" now and set up SQS for the next session (correct)
+ - C) Stop here and book a new meeting to run the pitch again from Phase 1
+ - D) Ask him to stay another 20 minutes, since the AIA+ demo is the best part
 
-7. **What is the Plan 4 Accident Medical Reimbursement insured amount per accident?**
-- A) S$2,000
-- B) S$3,000
-- C) S$4,000
-- D) S$5,000 ✓
+ **Why:** The pacing rule says that when time is running out, you compress to the "Plan 1, 2, 3 or 4?" close and set up SQS for next time. A tries to fit three phases into five minutes, so none of them land. C throws away the gap he has just seen.
 
-**Why:** Brochure p.2 and Product Summary p.1 list Plan 4 Accident Medical Reimbursement at S$5,000 per accident.
+7. **A teammate opens Phase 2 with terrorism, hijack and natural disasters to make PA sound serious. What's most likely to happen?**
+ - A) The prospect files PA under rare events that won't ever happen to him (correct)
+ - B) The prospect picks a higher plan, since the extreme cases build urgency
+ - C) Nothing changes, since all three tiers are covered by the plan anyway
+ - D) The prospect starts asking about clinic bills, since the big risks raise them
 
-8. **In Phase 6, the AIA+ self-claim demo is described as taking approximately how long?**
-- A) Around 30 seconds
-- B) About 5 minutes: snap a photo of the receipt, submit via app, AIA pays via PayNow within a few working days ✓
-- C) About 30 days
-- D) Up to 60 days
+ **Why:** The lesson walks the tiers from day-to-day, high-frequency accidents to moderate ones and only then the extreme ones. Starting with the rare events makes PA sound like cover for things that happen to other people. B assumes fear sells, but the case for PA rests on how often small accidents happen.
 
-**Why:** Day 2 quotes Video 4: "the claim process only takes five minutes" with PayNow payout in a few working days.
+8. **A teammate's AIA+ demo: (1) show the self-claim steps live in the app, (2) show a client's S$45 claim with her name and NRIC blanked, after she agreed on a phone call, (3) say that once AIA approves a claim, payment can go straight to PayNow, (4) ask "Plan 1, 2, 3 or 4?". Which step breaks the lesson?**
+ - A) Step 1, since the app steps are safer described than shown live
+ - B) Step 3, since how claims get paid shouldn't come up with prospects
+ - C) Step 4, since the close belongs ahead of the demo in the flow
+ - D) Step 2, since her consent wasn't written and her policy number shows (correct)
 
-9. **What is the Day 2 price-discipline rule when a prospect compares on $1 differences with a competitor?**
-- A) Drop the premium by $1 to win the case
-- B) Refer them to the competitor and compete instead on the AIA+ self-claim experience and the FC relationship ✓
-- C) Tell the prospect that PA premiums are non-negotiable
-- D) Switch them to a different AIA product
+ **Why:** Real claim screenshots need the client's written consent, with names, NRIC and policy numbers redacted. A phone OK isn't written, and only two of the three details were hidden. B is wrong because the lesson itself tells you that once a claim is approved, payment can go straight to PayNow.
 
-**Why:** Day 2 states: "If $1 a year is the deciding factor, that competitor's plan is fine for you. I won't compete on $1." The competitive moat is service, not price.
+9. **A prospect, 27, rides a PMD to work, plays basketball and has just started his first job, so money is tight. He asks which plan you'd take. What do you say?**
+ - A) "Plan 4, since the 4x/7x value matters most at the higher tier."
+ - B) "With your commute and sport, Plan 3 is a sensible place to start." (correct)
+ - C) "Plan 1, since it's the cheapest and small bills are what you'd claim."
+ - D) "Plan 2, since it unlocks the Star Protector Plus discount for you."
 
-10. **Scenario: a prospect is a motorbike-riding food delivery driver earning S$2,500/month. Per Day 2 Part 1, what should the FC do before quoting Plan 4?**
-- A) Quote Plan 4 immediately because lifestyle risk is high
-- B) Verify Plan 4 income threshold: at S$2,000-3,000/month income, SQS may auto-cap at Plan 3, so check if FHR is required for Plan 4 ✓
-- C) Decline the case because of the occupation
-- D) Quote Plan 1 as the default for any low-income prospect
+ **Why:** His PMD and basketball are the lifestyle risk that points to Plan 3 or 4, and the lesson's guidance is Plan 4 only if budget allows. With money tight, Plan 3 fits both. A ignores the budget, and D sells a family discount to someone with no children.
 
-**Why:** Day 2 flags that prospects on S$2,000-S$3,000/month income are auto-capped at Plan 3 by SQS; the FC should verify and trigger FHR if needed before quoting Plan 4.
+10. **Your teammate ran the full pitch for a prospect earning S$2,600 a month. She chose Plan 4 at the close, then SQS capped her at Plan 3. Where did it go wrong?**
+ - A) At the close, since she should have been steered to Plan 1 from the start
+ - B) In Phase 4, since the 4x/7x framing shouldn't be used with lower incomes
+ - C) Nowhere, since SQS limits can't be known or planned for in advance
+ - D) In the fact-find, since her income wasn't checked before quoting Plan 4 (correct)
+
+ **Why:** Prospects on S$2,000 to S$3,000 a month may be capped at Plan 3 by SQS unless an FHR is done for Plan 4, so income is checked in the fact-find. Had it been, she could have done the FHR or chosen knowing the limit. C treats the cap as bad luck when the lesson says to verify first.
 
 ## Related
 

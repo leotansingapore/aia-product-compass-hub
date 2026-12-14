@@ -359,85 +359,86 @@ For a working adult earning $80K+/yr, this is a small fraction of income that tr
 ---
 
 ## Quiz
-1. **What are the four mandatory MAS-aligned disclosures the FC must deliver before authentication?**
-- A) Smoker loading, BMI declaration, occupation class, family history
-- B) Premiums-not-guaranteed, one-IP-per-MediSave, MAS switching disclosure, value-added-services-not-contractual ✓
-- C) Free-look period, GIRO authority, premium frequency, AWL amount
-- D) Cancer Care Pro consent, Emergency Care Pro consent, rider consent, base consent
 
-**Why:** These four items are real and need to be in the prospect's awareness. All four must be explained to every client and acknowledged before the application is signed. Reframes help when a client raises a concern, but they do not replace the disclosure.
+1. **A prospect, 47, has another insurer's MediSave-approved IP, which currently covers his diabetes. He wants to buy HSGM through MediSave as well and keep whichever turns out better. What's most likely if he goes ahead?**
+ - A) Both plans run side by side, and he can cancel the weaker one once he's compared a few claims.
+ - B) The old IP keeps going until he writes in to cancel it, so he'll pay for both for a while.
+ - C) His old IP ends automatically, and HSGM may not cover the diabetes his old plan covered. (correct)
+ - D) HSGM takes over his old IP's terms, so his diabetes cover simply carries across to AIA.
 
-2. **The MAS switching disclosure must be:**
-- A) Paraphrased to fit the prospect's language preference
-- B) Read or recited verbatim, word-for-word as on Brochure p.22 ✓
-- C) Written but not spoken
-- D) Skipped if the prospect has no existing IP
+ **Why:** Only one MediSave-approved IP is allowed per person at a time, so buying HSGM through MediSave ends the old IP on the back-end, and he doesn't get to choose. Conditions his current IP covers may not be covered under HSGM, which is why the lesson says to check the existing IP and compare before recommending. A is what he's hoping for, but the system doesn't allow two.
 
-**Why:** The MAS switching disclosure is mandatory verbatim language: paraphrasing risks an audit fail [Brochure p.22].
+2. **A client, 44, is switching to HSGM from another insurer's IP. When you reach the MAS switching disclosure, she says, "Skip the legal bit, I trust you." What do you do?**
+ - A) Read the MAS wording word for word anyway, then compare both plans with her before she decides. (correct)
+ - B) Skip it as she asked, and note in your file that she chose to waive the disclosure herself.
+ - C) Sum it up in one line, "switching can have downsides," so the meeting keeps moving along.
+ - D) Send her the wording on WhatsApp after the meeting, so she can read it through in her own time.
 
-3. **The "one MediSave-approved IP per Insured" rule means:**
-- A) The prospect can hold two IPs as long as one is paid in cash
-- B) Only the prospect's first IP counts; the second is voided
-- C) If the prospect moves forward with HSGM via MediSave, the IP-system back-end auto-terminates any existing IP ✓
-- D) The prospect can keep both IPs if both are with AIA
+ **Why:** The switching disclosure is MAS-required language, so it's read or recited word for word, whatever the client says. Then the lesson says to compare with her: existing cover, conditions that may lose cover, the premium difference and any termination penalty, and to go ahead only if the switch isn't detrimental. C feels like a fair shortcut, but paraphrasing is exactly what the lesson rules out.
 
-**Why:** The CPF system enforces the one-IP rule on the back-end: buying HSGM via MediSave automatically terminates any existing IP. The prospect doesn't choose which to keep.
+3. **A prospect, 31, says Teladoc, WhiteCoat and AIA Vitality are the main reasons she's choosing HSGM over another IP. What's your best response?**
+ - A) Agree they're a strong reason, since the value-adds are what set AIA apart from other insurers.
+ - B) Tell her they're part of the policy, so they're hers for life once the plan has been issued.
+ - C) Leave their limits out of it, since raising them now could make her doubt the whole plan.
+ - D) Explain they can be changed or withdrawn, so her choice should rest on the cover in the policy. (correct)
 
-4. **Value-added services (Teladoc, Vitality, WhiteCoat, AIA Quality Healthcare Partners) are:**
-- A) Contractual benefits guaranteed for life
-- B) Current value-adds that are NOT contractual: AIA can change or withdraw them ✓
-- C) Available only on Plan A
-- D) Charged separately at S$100/year
+ **Why:** Value-added services aren't contractual benefits, and AIA can change or withdraw them; what's contractual is on the policy schedule and the policy contract. Saying so now keeps her decision on solid ground and heads off a "but you said Teladoc was free" complaint later. A helps the close, but it sells her on the part of the plan AIA doesn't promise.
 
-**Why:** VAS are not contractual. What is contractual is on the policy schedule and policy contract. Disclose this to protect against future "but you said Teladoc was free!" complaints [Brochure p.22].
+4. **A client, 39, on HSGM, needs knee surgery that her surgeon says is best done soon. She wants to put it off a year because she's worried a big claim will push her premium up. What do you tell her?**
+ - A) Delay it, since AIA would load her premium at the next renewal after a claim that size.
+ - B) Pay for this one herself and keep HSGM for something bigger, so her rate stays low.
+ - C) Time it on medical grounds alone, since a claim won't by itself raise her own premium. (correct)
+ - D) Wait until after renewal, so the claim lands in a fresh policy year and isn't counted.
 
-5. **The waiting period for the living donor organ transplant benefit (insured as donor) is:**
-- A) 6 months
-- B) 10 months
-- C) 12 months
-- D) 24 months ✓
+ **Why:** AIA doesn't change a client's premium because she made a claim, so the claim shouldn't decide the timing. Her premium can still rise with age, or if AIA revises rates for the whole plan with 31 days' notice, but that happens whether she claims or not. A is the fear she walked in with, and acting on it means putting off surgery her surgeon wants done soon.
 
-**Why:** Living donor organ transplant: 24-month waiting. Pregnancy complications: 10 months. Congenital abnormalities: 10 months [Brochure p.20].
+5. **At the close, a prospect, 33, picks public. She flies for work often and asks you to add Cancer Care Pro and Emergency Care Pro, like her colleague on Plan A. What do you do?**
+ - A) Set up HSG Max B with Pro B and both add-ons, since she's asked you for both of them by name.
+ - B) Add Emergency Care Pro only, since frequent travel is the very thing that add-on is for.
+ - C) Move her to Plan A without discussing it, since wanting add-ons shows she'd really prefer private.
+ - D) Explain both add-ons come only with Plan A and Pro A, and Pro B already has some emergency cover. (correct)
 
-6. **The waiver-of-premium-on-TPD benefit on HSGM expires at age:**
-- A) 60
-- B) 65
-- C) 70 ✓
-- D) 75
+ **Why:** In the iPOS path, Cancer Care Pro is Plan A only and Emergency Care Pro is Pro A only, while Pro B already includes emergency accident outpatient and ambulance cover. So she weighs that against the cost of going private, and the choice stays hers. B sounds right for a frequent flyer, but on Plan B there's no Emergency Care Pro to attach.
 
-**Why:** Waiver expires at age 70. Final expense + waiver-of-premium-on-TPD are NOT subject to deductible or co-insurance [Brochure p.20].
+6. **When you show the quote, a prospect, 45, on a tight cash budget, says, "Great, so MediSave pays for all of it." What do you do?**
+ - A) Agree, since the base plan and the MediShield Life portion come out of MediSave automatically.
+ - B) Correct her, and show the rider and any base premium above the MediSave limit as cash lines. (correct)
+ - C) Let it go for now, and explain the cash portion at delivery once the policy has been issued.
+ - D) Suggest she drops the rider, since that keeps the whole plan inside MediSave at every age.
 
-7. **Pre-authorisation processing time at AIA is:**
-- A) 1 working day
-- B) 3 working days ✓
-- C) 7 working days
-- D) 14 working days
+ **Why:** Her cash outlay is the rider, which isn't MediSave-approved, plus any part of the base premium above the MediSave withdrawal limit, so "MediSave pays for all of it" isn't true. The lesson says to quote that cash figure and show the base-plan cash and the rider as separate lines. A is easy to slip into, because the base plan does come out of MediSave up to the limit.
 
-**Why:** Pre-authorisation is processed in 3 working days BEFORE the surgery. The bill goes direct to AIA so the prospect doesn't pay upfront [Brochure p.6].
+7. **A prospect, 52, with only MediShield Life, had a heart stent put in last year. She wants HSGM and asks you to start the application today. What's your best move?**
+ - A) Raise it with an underwriter before applying, since her heart condition is likely to be excluded. (correct)
+ - B) Tell her to wait 24 months first, so the stent falls outside HSGM's waiting period by then.
+ - C) Apply right away, since once AIA accepts her, everything in her history is covered as well.
+ - D) Leave the stent off the form, since it was fixed last year and she no longer has the condition.
 
-8. **The two-option close question is:**
-- A) "With rider or without rider?"
-- B) "Plan A, B, or B Lite?"
-- C) "Private or public?", with rider assumed in ✓
-- D) "Do you want to buy today?"
+ **Why:** The lesson flags this prospect: when a pre-existing condition is likely to be excluded, it's worth a conversation with an underwriter before you even apply. Anything diagnosed or treated before the policy date isn't covered unless it was declared and AIA specifically agreed to cover it, so she should know what HSGM would and wouldn't pay before she commits. C is the hopeful reading, but being accepted doesn't bring that history into cover.
 
-**Why:** The two-option close is "private or public?" Both answers move the meeting forward to IPOS. Rider is assumed in; offering with-rider/without-rider fragments the decision.
+8. **While you're filling in her HSGM application, a prospect, 42, mentions she saw a physio for knee pain last year and asks whether to bother putting it down, since "it's nothing." What do you tell her?**
+ - A) Leave it off, since physio for a sore knee isn't a diagnosis and won't count as pre-existing.
+ - B) Declare it, since treatment before the policy date is excluded unless declared and agreed. (correct)
+ - C) Leave it off for now, and tell AIA once the policy is issued if the knee ever needs surgery.
+ - D) Hold off applying for 10 months, so the knee falls outside HSGM's waiting period by then.
 
-9. **A prospect says "S$80/month for the private rider feels expensive." Which reframe converts most price hesitations?**
-- A) "It's only the cost of one Netflix subscription."
-- B) "The kopi-vs-cover frame: a kopitiam breakfast is S$5–S$6, times 30 days = S$150–S$180/month. Your hospital plan with rider is ~S$80/month for private, about S$2/day, less than a kopi and toast." ✓
-- C) "Try the base plan only and see how it goes."
-- D) "Premiums will go up next year, so lock it now."
+ **Why:** The lesson's rule is that anything pre-existing, or treatment that started before the policy date, is excluded unless it was declared in the application and AIA specifically agreed to cover it. Leaving it off doesn't help her, because undeclared it stays excluded. A sounds fair for something minor, but the exclusion turns on treatment before the policy date, not on how serious it felt.
 
-**Why:** The kopi-vs-cover frame compares the monthly cash premium with a daily breakfast: S$80 a month is about S$2.67 a day. The plan reduces out-of-pocket costs, but the deductible still applies and the S$6,000 co-payment cap needs a preferred provider, pre-authorisation or A&E referral.
+9. **A prospect, 58, says she's always used subsidised C-class wards, is happy to keep doing so, and won't pay extra for upgrade options. Your teammate recommends HSG Max B Lite with its rider "as a cheap safety net." What's wrong with that?**
+ - A) Nothing, since B Lite is the cheapest step up and protects her if she changes her mind later.
+ - B) He should have run the two-option close and asked whether she'd prefer private or public.
+ - C) She's who the lesson says HSGM isn't for, so he should've said MediShield Life may be enough. (correct)
+ - D) He should have used the kopitiam breakfast frame first, so the B Lite price felt smaller.
 
-10. **Scenario: After delivery of the policy contract, the senior FC sets up a post-close service rhythm. Which sequence is correct?**
-- A) Day 7–14 free-look check-in, Day 30 GIRO confirmation, Day 90 cross-sell + referral, annual policy-anniversary review, life-event re-engagement ✓
-- B) Annual review only, call once a year
-- C) Day 1 cross-sell PA, Day 2 cross-sell CI, Day 3 cross-sell APA
-- D) No follow-up needed once the policy is issued
+ **Why:** She's described the prospect the lesson says HSGM doesn't suit: someone who only sees herself in C-class public-hospital wards and won't pay any premium for upgrade options, for whom MediShield Life is enough on its own. The right move is sometimes not to sell. B follows the lesson's close, but a close only fits once the plan suits her.
 
-**Why:** HSGM is a 30-year asset. The rhythm: free-look check-in (Day 7–14), GIRO confirmation (Day 30), cross-sell + referral ask (Day 90), annual anniversary review, and re-engagement on major life events (marriage, child, job change). Set the calendar entry in front of the prospect. Trust signal compounds.
+10. **A prospect, 50, is comparing staying on HSG B Lite with no rider against moving to HSG B with Pro B. On a S$20,000 bill in a B1 ward, with pre-authorisation, roughly how much less would she pay with the second?**
+ - A) About S$1,000, since the rider takes 5% off the whole S$20,000 bill she's been charged.
+ - B) About S$875, since the rider halves the co-insurance on the S$17,500 above the deductible. (correct)
+ - C) About S$3,375, since the rider pays her S$2,500 deductible as well as 5% of the rest.
+ - D) About S$4,250, since with the rider she'd pay nothing at all on a hospital bill of this size.
+
+ **Why:** In a B1 ward the deductible is S$2,500 on both, and the rider doesn't remove it. What changes is the co-insurance on the S$17,500 above it: 10% (S$1,750) without the rider and 5% (S$875) with it, so she pays about S$875 less. C is the common slip, because the lesson's point is that the deductible still applies with the rider.
 
 ## Related
 

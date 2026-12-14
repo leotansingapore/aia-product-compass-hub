@@ -230,85 +230,86 @@ The script:
 ---
 
 ## Quiz
-1. **According to Day 4, Solitaire PA objections cluster into which three categories?**
-- A) Price, age, occupation
-- B) Perceived irrelevance ("I'm careful"), perceived smallness ("not worth it"), and routine stalling ("think about it") ✓
-- C) Trust, brand, regulation
-- D) Health, family, retirement
 
-**Why:** Day 4 frames the objection landscape into perceived irrelevance, perceived smallness, and routine stalling, each handled by frequency-based conviction stories.
+1. **A prospect, 29, office job, says, "I'm just not the accident type." You have time for one example before he tunes out. Which do you pick?**
+ - A) A motorcyclist who lost a leg and received a large lump sum
+ - B) Someone who got food poisoning at a work buffet last month (correct)
+ - C) A building fire, since it shows nobody is ever truly safe
+ - D) National road accident figures for men in his age group
 
-2. **In the Total Wealth four-bucket model, where does Solitaire PA sit?**
-- A) Bucket 1: Wealth (accumulation)
-- B) Bucket 2: Life coverage (death + CI)
-- C) Bucket 3: Hospitalisation (inpatient)
-- D) Bucket 4: Accident (outpatient + partial disability) ✓
+ **Why:** He's told you he's careful, so a story about a risk-taker lets him file PA under other people. Food poisoning at a buffet happens to careful people. That's the lesson's point: an accident is the part you didn't plan for. A is dramatic but rare, while the claims the lesson leans on are everyday ones.
 
-**Why:** Day 4 Part 2 explicitly places Solitaire PA in Bucket 4 of the four-bucket Total Wealth model, never Bucket 1, 2, or 3.
+2. **A prospect, 33, has group PA at her bank with a S$300,000 cap. She plans to quit in six months to start a business, and says she's covered. What matters most for her?**
+ - A) The cap, since group caps are usually too low to count for much
+ - B) That group cover rarely pays TCM or chiropractic, so she has a gap
+ - C) That her group cover ends when she quits, and her own plan won't (correct)
+ - D) That group cover is weak, so she should drop it and take your plan
 
-3. **Per Day 4, what is the discipline rule about selling Solitaire PA in a meeting?**
-- A) Sell it standalone to maximise FYC
-- B) Always sell it standalone in a dedicated PA appointment
-- C) Never sell it standalone, always pair it with HSGM in a basic-medical conversation ✓
-- D) Sell it only after a CI plan is in place
+ **Why:** The lesson names three weak spots in employer cover. The one that bites her is that it's tied to the job, so quitting ends it overnight. Her own Solitaire PA doesn't end with a job, though it renews yearly and renewal isn't guaranteed. D breaks the rule to layer under employer cover and never replace it.
 
-**Why:** Day 4 cross-sell discipline rule #1: never sell Solitaire PA standalone; bundle with HSGM in a basic-medical conversation.
+3. **Your teammate's plan for a prospect, 30: review her hospital plan on Monday, close it, then book a second meeting next week just for PA. Which part goes against the lesson?**
+ - A) The separate PA meeting, since PA belongs in the same hospital plan talk (correct)
+ - B) Reviewing her hospital plan first, since PA should open the meeting instead
+ - C) Closing the hospital plan, since both should wait for the PA meeting
+ - D) Nothing, since a meeting of its own gives PA her full attention
 
-4. **The Star Protector Plus family hook offers what discount and at which Solitaire PA plan tier?**
-- A) 5% discount, Plan 1 and above
-- B) 10% premium discount on AIA Star Protector Plus for the child until age 21, requires Plan 2 and above ✓
-- C) 15% discount, Plan 3 and above
-- D) 20% discount, Plan 4 only
+ **Why:** The lesson runs PA inside a basic-medical conversation: hospital plan plus accident plan, two products, one close. A meeting just for PA burns an appointment slot and splits the decision in two. D sounds thorough, but it's the standalone PA sale the lesson tells you never to make.
 
-**Why:** Brochure p.3 specifies a 10% premium discount on AIA Star Protector Plus for children up to 21 years old, conditional on holding Solitaire PA (II) Plan 2 or higher.
+4. **You're three months in and have no PA claims of your own yet. A prospect asks, "What's the actual probability I'll claim?" What do you do?**
+ - A) Quote a national accident statistic, since it sounds more objective
+ - B) Say the odds are low but the payout is big, so it's a sensible bet
+ - C) Describe a few claims as if they came from your own clients' book
+ - D) Talk frequency: the routine claims your seniors see every week (correct)
 
-5. **Per Day 4, what is the approximate bundled monthly cost for a young working adult (age ~30) on HSGM B (A ward) plus Solitaire PA Plan 1?**
-- A) ~S$25/month total
-- B) ~S$45/month total (~S$20-25 HSGM B + ~S$19 Solitaire PA Plan 1) ✓
-- C) ~S$100/month total
-- D) ~S$174/month total
+ **Why:** The lesson says not to argue probability and to show how often routine claims come in, and its script points to the claims senior colleagues process every week. A and B both stay on probability, the lens the lesson drops. C passes other people's claims off as yours, which isn't true.
 
-**Why:** Day 4 Bundle 1 calculates ~S$45/month total: HSGM B at ~S$20-25/month plus Solitaire PA Plan 1 at ~S$19/month basic.
+5. **A prospect says, "I'll think about it." Your teammate replies at once, "It's less than a kopi a day." She still says no. What did your teammate skip?**
+ - A) A longer walk through the benefits, so she has every detail first
+ - B) Asking what she'd want to think over, then waiting for her answer (correct)
+ - C) Booking a follow-up call next month, so she isn't pushed today
+ - D) Quoting Plan 4's figures, since bigger numbers make it feel urgent
 
-6. **The Monthly Disability Care Benefit at Plan 4 has what mechanics?**
-- A) S$1,000/month, max 60 months, 30-day deferment, 1 of 6 ADLs
-- B) S$2,000/month, max 120 months lifetime, 90-day deferment, trigger is inability to perform 2 of 6 ADLs, premium waived while paid ✓
-- C) S$2,000/month, max 240 months, 180-day deferment, 3 of 6 ADLs
-- D) S$5,000/month, max 60 months, no deferment, 2 of 6 ADLs
+ **Why:** The lesson's order is cushion, narrow the real concern, then the daily-cost reframe. If her doubt is whether she needs PA at all, a line about price answers the wrong question. A adds detail when the lesson keeps the close short and direct.
 
-**Why:** Per Product Summary p.11 and Day 4 Part 2, Plan 4 pays S$2,000/month with a 90-day deferment, capped at 120 months lifetime, triggered by inability to perform 2 of the 6 ADLs, with premium waiver during payment.
+6. **A prospect has HSGM and GPP but no PA. He slips at a hawker centre, gets stitches at a polyclinic and goes home the same day. Which policy pays?**
+ - A) His HSGM, since the stitches came after an accident
+ - B) His GPP, since that policy covers him for accidents
+ - C) Both, with each policy paying part of the bill
+ - D) Neither, so he pays the polyclinic bill himself (correct)
 
-7. **The Plan 4 Major Dismemberment insured amount cited in Objection 2 is:**
-- A) S$750,000
-- B) S$1,500,000
-- C) S$2,250,000 ✓
-- D) S$5,000,000
+ **Why:** HSGM sits in the hospitalisation bucket and pays for inpatient care. GPP pays on death and total disability. A polyclinic visit after a minor accident falls between the two, which is the gap the lesson's line about hospital plans points at. A is the common assumption, because an accident feels like a hospital plan matter.
 
-**Why:** Plan 4 Accidental Major Dismemberment Benefit is S$2,250,000 (Brochure p.2, Product Summary p.1) and is the headline figure for the layering-against-employer-GPA objection.
+7. **A prospect, 52, has two kids aged 22 and 24 and is choosing between Plan 1 and Plan 2. How does the family hook change your advice?**
+ - A) Push Plan 2, since the hook works for every parent who buys PA
+ - B) Go for Plan 4, since a bigger family means more people to protect
+ - C) Leave it out, since the kids' discount only runs until 21 (correct)
+ - D) Add Star Protector Plus for both kids at 10% off under Plan 2
 
-8. **According to Day 4 Objection 4, what evidence does the FC use instead of arguing claim probability?**
-- A) Industry statistics from MAS
-- B) Frequency from the FC's own claim book: 1-2 claims processed weekly, real screenshots ranging S$14.50 to S$156 ✓
-- C) AIA's national market share
-- D) Competitor benchmarks
+ **Why:** The 10% off Star Protector Plus is for a child until 21, so with both kids past that age the Plan 2 push has nothing to stand on. His choice rests on his own needs and budget. D is the trap: it sells the hook without checking the kids' ages.
 
-**Why:** Day 4 instructs the FC to surface frequency from their own book (1-2 claims weekly, claim amounts S$14.50-S$156 from Video 10) rather than abstract probability.
+8. **A prospect, 36, has S$500,000 of GPP. His worry is an accident that costs him one hand. He's deciding whether to raise his GPP cover or add Solitaire PA. What do you tell him?**
+ - A) Add Solitaire PA, since GPP's disability payout needs two of any lost (correct)
+ - B) Raise the GPP, since a bigger sum also covers losing a hand
+ - C) Neither, since losing one hand counts as total disability anyway
+ - D) Add PA's Monthly Disability Care Benefit, which pays on any lost limb
 
-9. **The Day 4 reframe for "PA is cheap, not worth a separate appointment" is to:**
-- A) Apologise and move on to a more expensive product
-- B) Use the cheapness to reinforce that PA must be bundled with HSGM in a basic-medical conversation, totalling ~S$45/month for a young adult ✓
-- C) Push the prospect to Plan 4 instead
-- D) Schedule a follow-up call in three months
+ **Why:** GPP pays on TPD as its policy defines it, which the lesson puts as losing two of any. More GPP doesn't touch his worry. A single loss from an accident is paid under Solitaire PA's Schedule of Indemnity. B is the instinct to buy more of what he has, but a bigger sum doesn't change when GPP pays.
 
-**Why:** Day 4 Objection 3 reframes "cheap" as a reason to bundle: the FC never burns an appointment slot just on PA. It goes in a basic-medical conversation alongside HSGM.
+9. **A self-employed prospect, 42, would have no income if an accident left him unable to wash or dress himself. He has two months of savings and is adding the Monthly Disability Care Benefit to Plan 4. What do you flag?**
+ - A) It pays from the day he's warded, so his savings won't be touched
+ - B) Only the loss of two limbs triggers it, the same as his GPP
+ - C) It replaces his GPP, so he could let that policy lapse to save money
+ - D) It pays only after a 90-day wait, so two months' savings fall short (correct)
 
-10. **Scenario: a 38-year-old prospect with a S$100,000 employer GPA cap that ends at retrenchment, an HSGM A plan, and two children. Based on Day 4, which positioning sequence is best?**
-- A) Decline to write Solitaire PA because employer GPA already exists
-- B) Layer Solitaire PA UNDER the employer cover (portable, renewable yearly up to age 80 but not guaranteed renewable, S$2.25M Plan 4 major dismemberment, partial-disability schedule) and push Plan 2+ for the Star Protector Plus family discount ✓
-- C) Replace the employer GPA entirely with Plan 1
-- D) Recommend just the Monthly Disability Care Benefit standalone
+ **Why:** The benefit pays S$2,000 a month at Plan 4 once he can't do 2 of 6 ADLs, but only after a 90-day deferment. Two months of savings leave about a month uncovered, so he should plan for that. B mixes it up with GPP, whose trigger is lost limbs and not daily activities.
 
-**Why:** Day 4 cross-sell rules require layering under (not replacing) employer GPA, citing Plan 4's S$2.25M dismemberment and the Schedule of Indemnity, plus pushing Plan 2+ to unlock the Star Protector Plus 10% discount for the children.
+10. **A prospect says, "Let me look into it." Your teammate answers with ten more minutes on the optional benefits. What's most likely to happen?**
+ - A) He buys a higher plan, since he now sees how much it offers
+ - B) He trusts your teammate more and closes at the next meeting
+ - C) He finds more to weigh up, and the decision drifts off again (correct)
+ - D) He signs on the spot, since his last questions are now answered
+
+ **Why:** The lesson's answer to "let me look into it" is one line on the bundle and a direct close, with no elaborating, because a direct close keeps the decision in one piece. Ten more minutes on add-ons gives him more to think over. A assumes more features sell more. Here they stall the close.
 
 ## Related
 

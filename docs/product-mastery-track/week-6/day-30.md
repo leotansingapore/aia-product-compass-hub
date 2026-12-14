@@ -387,85 +387,94 @@ For elderly parents, falls are the dominant claim trigger, and most fall injurie
 ---
 
 ## Quiz
-1. **According to Day 5, what are the three honest disclosures every Solitaire PA close must include?**
-- A) Yearly-renewable not guaranteed; cover steps down at 75 and ends at 80; premium not guaranteed ✓
-- B) Whole life policy; premiums fixed for life; lifetime renewability
-- C) Investment-linked; capital guaranteed; bonus rates locked
-- D) Medisave-approved; CPF-eligible; tax-deductible
 
-**Why:** Day 5 Part 1 names the three honest disclosures: yearly-renewable (not guaranteed renewable), 50%-at-75 reduction plus age-80 termination, and premium not guaranteed.
+1. **You take over a client, 47, who's upset: her PA premium went up at renewal, and her old FC had told her it was locked in. What do you do?**
+ - A) Tell her AIA got it wrong and you'll push to restore the old premium
+ - B) Explain premiums aren't guaranteed, own the miss, and review her plan (correct)
+ - C) Suggest she cancels and moves to a cheaper accident plan elsewhere
+ - D) Tell her it's a one-off rise and the premium won't change again after this
 
-2. **Day 5 distinguishes "guaranteed-issue" from "covered for claims." What is the practical implication for pre-existing conditions?**
-- A) The policy will not be issued if any pre-existing condition exists
-- B) No medical check-up is needed to apply, but acceptance is still subject to AIA's underwriting, and claims arising from pre-existing conditions are excluded ✓
-- C) Pre-existing conditions are covered after a 90-day waiting period
-- D) Pre-existing conditions are covered only on Plan 4
+ **Why:** The lesson's third disclosure is that the premium isn't guaranteed: AIA can adjust it at renewal with at least 31 days' written notice. Her old FC skipped that, so the honest fix is to explain it now and check the plan still suits her. C jumps to a switch, which the MAS disclosure warns against before weighing what she'd lose.
 
-**Why:** Day 5 stresses that issuance does not equal claim eligibility: clients with pre-existing conditions can buy the policy, but claims arising from those conditions are excluded (Product Summary p.13).
 
-3. **Per Product Summary p.13 cited in Day 5, what is the free-look period for Solitaire PA?**
-- A) 7 days from policy issue
-- B) 14 days from receipt of policy documents (14 days from the SMS or email notice for e-policies; 14 days starting 7 days after posting for posted policies) ✓
-- C) 21 days from premium payment
-- D) 30 days from cover effective date
+2. **On a joint appointment, your teammate tells a prospect, 58, who had a slipped disc last year: "No check-up, so your back's covered from day one." He's about to sign. What do you do?**
+ - A) Let it pass, since he can still apply without any medical check-up
+ - B) Tell him the slipped disc means AIA won't accept his application now
+ - C) Raise it at delivery, since he can still cancel in the free-look
+ - D) Correct it now: he can apply, but claims from his back won't be paid (correct)
 
-**Why:** Product Summary p.13 specifies a 14-day free-look period from receipt of policy documents (or 7 days from posting/SMS notification), and Day 5 lists it in the compliance closing block.
+ **Why:** The lesson calls this the most misunderstood point. No check-up means he can apply, subject to AIA's underwriting, but claims from pre-existing conditions are excluded. Each disclosure is covered before the client signs. C is the trap: the free-look would let him cancel, but he should have the facts in hand when he decides.
 
-4. **According to Day 5, can Medisave be used to pay Solitaire PA premiums?**
-- A) Yes, fully Medisave-eligible
-- B) Yes, but only for Plan 1
-- C) No, Solitaire PA is NOT a Medisave-approved policy ✓
-- D) Only after age 65
+3. **A prospect, 40, will buy PA for her parents. Her father is 66. Her mother is 70 and turns 71 in three months. She'd like to wait six months for her bonus. What do you advise?**
+ - A) Apply for her mother before she turns 71; her father can wait a while (correct)
+ - B) Wait for the bonus and do both then, since there's no medical check-up
+ - C) Apply for her father first, since he has more years of full cover ahead
+ - D) Leave her mother out, since cover for anyone past 65 is halved anyway
 
-**Why:** Day 5 cites Product Summary p.13: this policy is not Medisave-approved and Medisave cannot be used to pay the premium.
+ **Why:** The last entry age is 70 last birthday, so once her mother turns 71 she can only renew a policy she already holds. Her father, at 66, has years before that limit. B is the trap: no check-up makes it feel like nothing can stop her joining later, but the age limit can.
 
-5. **The Day 5 distribution cost disclosure states what figures?**
-- A) 50% in Year 1 and 25% in renewal years
-- B) 73% of annual premium in Year 1 and 40% in renewal years ✓
-- C) 100% in Year 1 and 0% afterwards
-- D) 30% across all years
 
-**Why:** Per Product Summary p.2, the total distribution cost is 73% of annual premium in the first year and 40% in renewal years; Day 5 lists this as a compliance disclosure from the Product Summary.
+4. **A client, 31, asks which of her plans for the coming month her PA would cover if she got hurt. Which one?**
+ - A) Racing go-karts at a weekend track day with her friends
+ - B) Playing in a netball league where she's paid to play
+ - C) Riding pillion on her partner's motorcycle to East Coast (correct)
+ - D) Walking home from a bar crawl after a drink or two too many
 
-6. **The Day 5 SQS quotation flow indicates that no FHR is required for which plans?**
-- A) All four plans require FHR
-- B) No FHR for Plans 1-3 regardless of income; FHR required for Plan 4 if income is insufficient ✓
-- C) FHR required only for Plan 1
-- D) FHR required for Plans 3 and 4
+ **Why:** Motorcycling, rider and pillion, is one of the covered Policy Extensions. Racing of any kind other than on foot or swimming is excluded, as are sport in a professional capacity and accidents under the influence of alcohol. A is the trap, since go-karting with friends feels like the amateur recreation the plan does cover.
 
-**Why:** Day 5 Part 2 states that Plans 1-3 do not require FHR regardless of income; Plan 4 requires FHR if income is insufficient.
 
-7. **Day 5 lists which set of policy extensions as covered (NOT exclusions)?**
-- A) Pre-existing conditions, dental treatment, cosmetic surgery
-- B) Strike/riot/civil commotion, terrorism, drowning, natural disasters, food poisoning, dengue/Zika via insect bites, motorcycling, amateur sports ✓
-- C) Professional sports, racing, war
-- D) Childbirth, infertility treatment, sterilisation
+5. **A client got her e-policy SMS 10 days ago and now says she's changed her mind. Your case count for the month needs this one. What do you do?**
+ - A) Help her cancel, since she's still well inside the free-look window (correct)
+ - B) Talk her round, since the case only counts once the free-look passes
+ - C) Say it's too late, since the 14 days ran from the day she signed
+ - D) Ask her to keep it until renewal and cancel then to avoid a penalty
 
-**Why:** Day 5 lists strike/riot, terrorism, drowning, natural disasters, food poisoning, insect/animal bites including dengue and Zika, amateur sports and motorcycling as covered Policy Extensions per Product Summary p.12.
+ **Why:** For e-policies the 14-day free-look runs from the SMS or email notification, so at day 10 she can still cancel and get her premium plus GST back, less medical fees and expenses. The lesson treats it as her right. B is the trap. The free-look passing is on your closed-case list, but that's a check on your work and gives you no reason to lean on her.
 
-8. **The "single-sentence close" recommended in Day 5 Part 2 is:**
-- A) "Would you like to think about it overnight?"
-- B) "So which plan would you prefer: Plan 1, 2, 3, or 4?" ✓
-- C) "Shall we start with Plan 1 and upgrade later?"
-- D) "Do you want me to send the brochure?"
 
-**Why:** Day 5 Part 2 cites Videos 3 and 7: the close is the four-option direct question "Plan 1, 2, 3, or 4?" without elaboration.
+6. **A prospect has chosen Plan 3 but says another insurer quoted S$1 a year less. Your teammate replies, "Let me drop you to Plan 2, then we beat their price." What's the problem?**
+ - A) None, since winning the sale matters more than which plan she holds
+ - B) It fights on price and cuts her cover, when service is what to sell (correct)
+ - C) Plan 2 costs more than Plan 3, so it won't beat their price at all
+ - D) It should have run down the other insurer's plan before cutting hers
 
-9. **Per Day 5, the price-discipline rule says the FC competes on what, not on price?**
-- A) Brand awareness and TV advertising
-- B) The AIA+ self-claim experience and the FC relationship handling claims fast ✓
-- C) Free gifts and referral incentives
-- D) Lower distribution cost
+ **Why:** The lesson's rule is not to compete on $1 differences. If a dollar decides it, the other plan is fine, and what you offer is the AIA+ self-claim experience and fast claim handling. Dropping her to Plan 2 trades away cover she chose just to win a price fight. D adds knocking the other plan, which the lesson never does.
 
-**Why:** Day 5 states "I won't compete on $1. What I compete on is the AIA+ self-claim experience and the relationship of having someone (me) handle your claims fast."
 
-10. **Scenario: a Solitaire PA case has been SQS-submitted, the policy was issued, and the 14-day free-look passed without cancellation. Per Day 5's "case is closed" definition, what additional steps are required before the case is fully closed?**
-- A) Nothing: issuance ends the FC's responsibility
-- B) First GIRO debit confirmed, AIA+ app installed, at least one claim processed (proof of service moat), and at least one referral or family-member follow-up ✓
-- C) Wait until the next renewal anniversary
-- D) Only a thank-you card needs to be sent
+7. **A client's 75th birthday is in two months, and his renewal falls a few weeks after it. What do you do now?**
+ - A) Nothing yet, since his cover stays at full strength until he turns 80
+ - B) Remind him his basic cover halves from that renewal, before it lands (correct)
+ - C) Tell him the policy ends at that renewal, so he should cancel now
+ - D) Wait for him to see it on the renewal notice, then explain the change
 
-**Why:** Day 5 Part 2 defines a closed case across 7 checkpoints; SQS submission is only the first: first GIRO confirmed, AIA+ app installed, at least one claim processed, and at least one referral or family follow-up are required to fully close.
+ **Why:** The post-sale rhythm puts a reduction reminder at 75: basic benefits drop by 50% from the renewal after the 75th birthday. Telling him early means the smaller cover isn't a shock. A mixes up the halving at 75 with the policy ending at 80.
+
+
+8. **A client, 30, whose policy was issued a month ago, sprains her ankle at netball. She says she'll "deal with the claim later." What do you do?**
+ - A) Leave it with her, since a sprain claim is too small to chase
+ - B) Wait for her annual review and handle it with the renewal
+ - C) Ask her to post you the receipts so you can file it for her
+ - D) Help her claim on AIA+ right now, with a photo of the receipt (correct)
+
+ **Why:** The lesson says to process any minor accident claim straight away via AIA+, and a first processed claim is one of the steps that closes a case. A small claim paid fast is the service she'll remember. A treats it as too small, when everyday claims like this are what PA is for.
+
+
+9. **A prospect, 25, single, has S$800 in savings and no hospital plan. Another agent sold him a S$180-a-month death and CI plan. What do you recommend?**
+ - A) Put hospital and accident cover in first, then review the old plan (correct)
+ - B) Cancel the old plan today and move the money into PA and HSGM
+ - C) Add more death cover, since his income and needs will grow later
+ - D) Leave it alone, since another agent's advice isn't yours to question
+
+ **Why:** For a young single with little savings, the lesson ranks hospital and accident cover ahead of death cover, which matters once there are dependants. It also has you review what he'd give up before changing the old plan, since cancelling can cost CI cover that's harder to get later, and penalties may apply. B is the trap: right direction, but it skips that review.
+
+
+10. **A client, 50, has an older accident plan with another insurer. Solitaire PA would cost her about S$60 a year less, and she asks you to cancel the old one today. What do you do?**
+ - A) Cancel it today, since the lower premium settles the case for switching
+ - B) Refuse, since moving clients off another insurer's plan isn't allowed
+ - C) Walk her through the MAS switching disclosure and compare first (correct)
+ - D) Skip the disclosure, since she's the one who asked to switch
+
+ **Why:** The MAS disclosure warns against switching without checking whether it hurts her: a penalty may apply for early termination, and the new policy may cost more or have fewer benefits at the same cost. A lower premium is only one line of that comparison. D is the trap. Who asked doesn't change the need for the disclosure.
 
 ## Related
 

@@ -240,85 +240,86 @@ The Enhancer adds 5 named relapse conditions at 50% of cover per episode (capped
 ---
 
 ## Quiz
-1. **How many medical conditions does UCC cover, and how are they distributed across the three stages?**
-- A) 100 conditions: 30 Early / 30 Intermediate / 40 Major
-- B) 150 conditions: 42 Early / 35 Intermediate / 73 Major ✓
-- C) 150 conditions: 50 Early / 50 Intermediate / 50 Major
-- D) 120 conditions: 35 Early / 42 Intermediate / 43 Major
 
-**Why:** UCC covers 150 conditions split 42 Early / 35 Intermediate / 73 Major Stage [Brochure p.13].
+1. **Four prospects ask you about CI cover this week. Using the lesson's four triggers, which one gives you the weakest reason to bring up UCC right now?**
+ - A) A 29-year-old whose only CI sits inside a whole-life plan that also carries her death cover and her savings
+ - B) A 35-year-old earning S$90,000 a year who holds S$100,000 of single-claim CI and nothing else
+ - C) A 41-year-old with standalone multi-claim CI, early stage included, already sized to five years of income (correct)
+ - D) A 26-year-old whose GPP pays on major-stage CI only, with no early-stage cover anywhere
 
-2. **Which of these is NOT one of UCC's three available plan terms?**
-- A) To Age 65
-- B) To Age 75
-- C) To Age 85
-- D) To Age 99 ✓
+ **Why:** UCC is on the table when at least one gap shows: no early CI, no multi-claim, CI bundled with death and savings, or cover short of five years of income. C already has standalone multi-claim cover with early stage, sized to five years of income, so no trigger applies and UCC may not be right for him now. B looks covered, but S$100,000 of single-claim CI is far short of five years of a S$90,000 salary.
 
-**Why:** UCC is offered only as To Age 65, To Age 75, or To Age 85 [Product Summary p.1].
+2. **A prospect, 33, has a whole-life plan with CI bundled into its death cover. She wants more CI cover, and her worry is what her family gets if she dies after a CI claim. Which move fits that worry, for the right reason?**
+ - A) Add UCC, since a claim on it leaves the death cover in her whole-life plan fully untouched (correct)
+ - B) Raise the bundled CI, since a bigger CI amount also means a bigger death payout later on
+ - C) Add UCC, since it pays her family its full cover if she dies at any time after a CI claim
+ - D) Raise the bundled CI, since a 12-month reset rebuilds the death cover after any claim
 
-3. **What is the Ultimate Reset Benefit?**
-- A) A 6-month reset of premiums after a claim
-- B) Restoration of Current Insured Amount to 100% twelve months after the latest admitted claim ✓
-- C) A reset of the survival period after each claim
-- D) An automatic upgrade of the plan term after the first major-stage claim
+ **Why:** UCC is a separate product, so a claim on it doesn't touch the death cover in her other plan. A claim on bundled CI reduces the death cover, so B makes her worry worse. C has the right move for a wrong reason, as UCC's own death benefit is 5% of cover, or 100% only for accidental death.
 
-**Why:** Twelve months after the latest admitted claim, the Current Insured Amount is restored to 100%, with no cap on the number of times the benefit is granted while the basic policy is in force [PS p.7].
+3. **A client bought UCC without the Enhancer. Major cancer was paid at full cover three years ago, and now the same cancer is back at major stage. What happens?**
+ - A) Full cover again, since UCC's cover reset to 100% twelve months after the first claim
+ - B) Half of cover, as a relapse counts as a smaller claim on a cancer already paid
+ - C) A payout once a 2-year relapse wait is over, as that wait is the only condition
+ - D) Nothing more from the base plan, since the reset doesn't renew the same illness (correct)
 
-4. **What does it mean that UCC is "pure CI"?**
-- A) It only pays out if the diagnosis is in its earliest stage
-- B) It has no cash value, no surrender benefit, and no maturity benefit, and is built for critical illness, with only a small death benefit (5% of cover, or 100% for accidental death) ✓
-- C) It only covers cancer-related conditions
-- D) It is sold without any optional riders
+ **Why:** The base plan is unlimited across different critical illnesses, but each illness pays once per stage and at most 100% of cover across its stages. The reset restores cover for other illnesses, and a relapse of the same one needs the Enhancer, which this client didn't buy. A is the usual misreading of "unlimited". It's unlimited across illnesses only.
 
-**Why:** UCC is a non-participating regular-premium CI plan with no cash value, no surrender benefit, and no maturity benefit; claiming on it leaves death cover and savings policies untouched [PS p.1, Video 4].
+4. **A business owner, 45, holds S$1,500,000 of CI across two AIA policies and asks for S$2,000,000 of UCC on top. What do you flag before quoting?**
+ - A) Nothing, since the S$3,000,000 limit applies to each policy, so a new UCC starts fresh
+ - B) Nothing, since the S$3,000,000 limit counts UCC policies only and skips his other AIA plans
+ - C) His total would pass S$3,000,000, a limit that counts all AIA CI policies on one life (correct)
+ - D) His UCC can't go past S$350,000, since that's the per-life cap on UCC cover amounts
 
-5. **What is the per-life cap on combined Early + Intermediate stage payouts for the same critical illness across all UCC policies?**
-- A) S$100,000
-- B) S$250,000
-- C) S$350,000 ✓
-- D) S$500,000
+ **Why:** The S$3,000,000 CI limit is aggregated across all AIA CI policies on the same insured, so S$1,500,000 plus S$2,000,000 goes over it. You need to raise that before you quote. D mixes up the S$350,000 cap, which limits early and intermediate payouts for one illness, not the cover he can buy.
 
-**Why:** Combined Early + Intermediate stage payouts for the same CI on the same insured are capped at S$350,000 across all UCC policies [Brochure p.14].
+5. **A prospect who works in claims at another insurer says, "I know how multi-claim plans work, just show me what UCC costs." What do you do?**
+ - A) Skip the staircase and go to the numbers, since she already knows the mechanic (correct)
+ - B) Draw the staircase anyway, since the picture is what makes multi-claim land for anyone
+ - C) Walk her through the Robert example first, since she'll want proof before any premium
+ - D) Quote the sample premium from the table now, and pull the live iPOS quote later
 
-6. **Angioplasty and Other Invasive Treatment for Coronary Artery is paid at what level?**
-- A) 100% of Current Insured Amount
-- B) 50% of Current Insured Amount, capped at S$100,000
-- C) 10% of Current Insured Amount, capped at S$25,000 ✓
-- D) 25% of Current Insured Amount, no cap
+ **Why:** The staircase is there to make the multi-claim mechanic visible, and the lesson says to skip to numbers when the prospect already understands it. Drawing it for someone who works in claims spends her time on what she knows. D gets the order wrong: sample premiums are illustrative only, so pull the live iPOS quote before you give her a figure.
 
-**Why:** The major-stage payout for Angioplasty is 10% of Current Insured Amount, capped at S$25,000, payable once [PS p.3].
+6. **A prospect, 47, with heart disease in the family, wants S$500,000 of UCC over S$250,000 so that an angioplasty would pay him twice as much. What do you tell him?**
+ - A) Take S$500,000, since angioplasty pays 10% of cover, so his payout doubles too
+ - B) Both covers pay S$25,000 for angioplasty, so size the cover on his income need (correct)
+ - C) Take S$250,000, since angioplasty pays a flat S$25,000 on any amount of cover
+ - D) Both pay full cover for angioplasty, since it counts as a major-stage claim
 
-7. **What is the survival period that applies to all UCC claims?**
-- A) 14 days from diagnosis
-- B) 7 days from diagnosis or surgery date ✓
-- C) 30 days from diagnosis
-- D) No survival period required
+ **Why:** Angioplasty pays 10% of the Current Insured Amount, capped at S$25,000. On S$250,000 that is already S$25,000, so doubling the cover adds nothing for this claim. A misses the cap, and C misses that the 10% comes first, so a smaller cover pays less than S$25,000.
 
-**Why:** The survival period is 7 days from the date of diagnosis or surgical procedure for any claim to be payable [PS p.3].
+7. **Your teammate opens every UCC meeting with "150 conditions, three terms, unlimited major-stage claims" and then asks what the prospect thinks. Prospects nod but rarely ask anything. What's the likeliest reason?**
+ - A) Too few facts, so he should add the S$3,000,000 limit and the per-episode caps up front
+ - B) Prospects won't trust a multi-claim plan until they've heard the Robert example in full
+ - C) He should quote a sample premium first, since price is what most prospects want to know
+ - D) He never finds out which CI worry the prospect has, so nothing he says lands on it (correct)
 
-8. **A prospect says: "I already have CI in my whole-life plan. Why do I need UCC?" Which is the strongest immediate response from the script?**
-- A) "Whole-life plans are obsolete; you should cancel and replace."
-- B) "Once you claim once, can you claim again? No. If you claim once, can you still claim for death? No. UCC decouples CI from death and savings." ✓
-- C) "Whole-life premiums are too expensive. UCC saves money."
-- D) "Whole-life plans don't cover cancer."
+ **Why:** The lesson opens with a question because most CI prospects worry about one of two things: one big claim not being enough, or a CI claim eating their other cover. A list of features answers neither until he knows which one it is. A piles more features onto the same problem, and the lesson saves the Robert example for prospects who want a worked example first.
 
-**Why:** The verbatim discovery script surfaces the bundled-collapse problem by walking the prospect through each "no" answer, then bridges to UCC's decoupled design [Video 4].
+8. **A prospect, 36, whose father had a heart attack and then a bypass a few years later, is weighing UCC against PRUActive Protect II. Which comparison speaks to her worry and stays fair?**
+ - A) "On UCC a different heart condition can claim 12 months after the last one. That plan needs Protect Plus and waits 24 months." (correct)
+ - B) "On UCC the very same heart condition can claim again every 12 months, and that plan won't pay for it a second time at all."
+ - C) "On UCC a second heart claim comes with no waiting period at all, while that plan stops paying for good after three claims."
+ - D) "Both plans treat a second heart condition the same way, so the only thing worth comparing between them is the premium."
 
-9. **While walking a prospect up the staircase, they say "Prudential's plan looks similar." What is the correct competitor mechanic to drop in?**
-- A) Prudential's plan caps total claims at three before the policy ceases
-- B) Prudential pays a further claim only with its optional Protect Plus rider (up to 500% in total), and a claim in the same category, such as a second heart condition, waits 24 months ✓
-- C) Prudential excludes all early-stage cancer
-- D) Prudential's reset period is 6 months instead of 12
+ **Why:** A heart attack and a bypass are different CIs in the same category. UCC pays the second once cover resets 12 months after the last claim, while PRUActive Protect II needs the optional Protect Plus rider and waits 24 months for a same-category claim. B oversells UCC, as a relapse of the same illness needs the Enhancer, and C borrows Great Eastern's three-claim cap.
 
-**Why:** On PRUActive Protect II, further claims need the optional Protect Plus rider (up to 500% in total) and a same-category claim waits 24 months (12 for a different category); UCC's multi-claim is built in and resets 12 months after the last claim.
+9. **A prospect, 38, two kids, no cover at all and no early CI, says her biggest fear is the family losing her income if she dies. Where do you start?**
+ - A) With UCC, since no early CI is one of the four triggers and a trigger puts it on the table
+ - B) With the staircase, since showing multi-claim first makes the death-cover talk easier later
+ - C) With GPP or term for her death need, since UCC is a CI plan and her main fear is death (correct)
+ - D) With UCC for both, since its 100% accidental death benefit covers the death worry as well
 
-10. **Marcus, 25-year-old male, asks for an indicative monthly premium for S$100,000 of UCC cover To Age 75. Roughly what is the indicative base premium?**
-- A) ~S$15/month
-- B) ~S$30/month
-- C) ~S$87/month ✓
-- D) ~S$120/month
+ **Why:** When the main need is death cover, the lesson calls UCC the wrong product and points you to GPP or term. The early CI gap is real and can come later, but leading with UCC answers a worry she didn't raise. D fails because UCC's death benefit is only 5% of cover unless the death is accidental.
 
-**Why:** Current AIA rates put the base premium for a 25-year-old male non-smoker, S$100,000 cover, To Age 75 at about S$87/month; always verify with a live iPOS quote.
+10. **Two prospects ask if the UCC Enhancer is worth adding. One worries a cancer could come back after treatment. The other worries about getting several different CIs over the years. Who gains more from it, and why?**
+ - A) The one worried about different CIs, since the Enhancer is what lets UCC pay more than once
+ - B) The one worried about a relapse, since base UCC pays each illness once per stage, no more (correct)
+ - C) Both equally, as the Enhancer adds 50% of cover on top of every claim either one makes
+ - D) Neither of them, since the 12-month reset already pays again when the same illness returns
+
+ **Why:** Base UCC already pays unlimited major-stage claims across different CIs, so the second prospect is covered without the rider. A relapse of the same illness is what the Enhancer adds, at 50% of cover per episode up to 100% in total. A is tempting, but multi-claim across different CIs is built into the base plan.
 
 ## Related
 

@@ -269,85 +269,86 @@ DON'T restructure. Layer UCC on top of the existing plan instead. The discipline
 ---
 
 ## Quiz
-1. **What is the underlying objection that all 5 UCC pushbacks route back to?**
-- A) "I don't trust insurance companies"
-- B) "Why pay extra for something I might not use?" ✓
-- C) "I want a cheaper plan"
-- D) "I prefer investment-linked products"
 
-**Why:** Every UCC objection is a variant of "why pay extra for something I might not use." The 5 conviction stories each answer this from a different angle.
+1. **A prospect, 36, has a whole-life plan with a CI rider and about S$30,000 in surrender value. She says, "I already have CI cover in there, so I don't need UCC." Which reply is accurate and fair?**
+ - A) "Then cancel the whole-life and move over to UCC, since it's multi-claim and it costs less."
+ - B) "It covers CI, but a claim on it cuts the death cover and surrender value. UCC sits beside it." (correct)
+ - C) "Then you're well covered already, and UCC wouldn't really add anything that your plan doesn't do."
+ - D) "Your plan's CI cover resets after 12 months, so it already works the same way UCC does."
 
-2. **In the Robert case study, what does the brochure illustrate?**
-- A) S$50K base producing S$200K total payouts over 4 years
-- B) S$100K base producing S$500K+ in total claims across 8 years from age 43 ✓
-- C) S$200K base producing S$1M total payouts over 15 years
-- D) S$500K base producing S$1M total payouts over 5 years
+ **Why:** In a bundled plan the CI, death and savings parts are linked, so a CI claim reduces the death cover and the surrender value goes. UCC is a standalone CI plan, and claims on it leave her other plan alone, so the fix is to layer it on top. A jumps to replacing a plan she still relies on for death cover and savings.
 
-**Why:** The brochure shows Robert at age 43 with S$100,000 base UCC cover claiming S$500,000 across 5 claim events over about 8 years: early-stage stroke, Liver Cancer (Major + Catastrophic), Heart Attack early-stage, plus two Liver Cancer relapses [Brochure p.10].
+2. **A teammate explains UCC plus APA to a client in four lines: "They're separate plans. Claim on UCC more than once and your term rider is still there. UCC claims don't cut your APA value. So your APA is sure to keep growing through any claim." Which line is wrong?**
+ - A) The first, that UCC and APA are separate plans, each with its own job to do
+ - B) The second, that repeat UCC claims leave the APA's term rider still in place
+ - C) The third, that a UCC claim doesn't cut the APA's policy value in any way
+ - D) The fourth, that the APA value is sure to keep growing through any claim (correct)
 
-3. **The canonical GPP+UCC packaging line says GPP carries the Major CI / death / savings layer, while UCC carries which layer?**
-- A) Hospitalisation and accident
-- B) Early CI + recurring claims + special conditions ✓
-- C) Wealth accumulation
-- D) Term life only
+ **Why:** UCC claims leave the APA value and its term rider alone, so the first three lines match the lesson. The APA stays invested and moves with fund performance, which isn't guaranteed, so "sure to keep growing" is a promise nobody can make. C can look like the same promise, but not being cut by a claim is different from growing.
 
-**Why:** The packaging line states GPP covers Major CI + death + savings; UCC layers on Early CI + recurring claims + special conditions [GPP Day 4 Part 2, Phase 6 packaging video].
+3. **At her GPP closing meeting, a client, 33, says, "While we're at it, can we sign UCC for early CI too? Saves me another trip." What do you do?**
+ - A) Close GPP today, and set up a separate appointment for UCC, though she offered (correct)
+ - B) Sign both today, since she asked for it herself and it saves her a second trip
+ - C) Sign UCC today, and move the GPP close to a later meeting so each gets its turn
+ - D) Add early CI to the GPP today instead, so that one plan covers every stage for her
 
-4. **Why does UCC pair naturally with APA?**
-- A) APA is required to underwrite UCC
-- B) Multiple UCC claims do not affect the term rider or APA value: the APA stays invested regardless of CI claims, though its value is not guaranteed ✓
-- C) APA premiums waive after a UCC claim
-- D) Both plans share the same coverage cap
+ **Why:** The lesson's rule is that UCC never goes into the GPP close and always gets an appointment of its own. Her offer doesn't change that. B is the tempting one, since it keeps her happy, but it's the bundling the lesson says never to do.
 
-**Why:** Video 8 confirms the decoupled architecture: UCC claims do not affect the APA value or its term rider, so accumulation continues alongside any CI claims.
+4. **A prospect, 47, has a single-claim CI plan he bought at 30. A heart condition was found two years ago, with no claim made, and switching him to UCC would cut his premium a lot. What do you do?**
+ - A) Switch him, since the saving can be redirected into APA, just as in the restructure cases
+ - B) Go ahead once the switching disclosure is given, as the saving is too big to pass up
+ - C) Keep his plan and look at layering UCC on top, since new underwriting could decline him (correct)
+ - D) Drop UCC for him, since a heart history means it can't be offered to him at all
 
-5. **UCC vs the Great Eastern multi-claim plan: what specific competitor restriction does UCC NOT have?**
-- A) A three-claim cap; GE's policy ceases after three claims, UCC has no such cap ✓
-- B) A related-illness body-area block
-- C) An age-65 reset cutoff
-- D) A 20-year minimum holding period
+ **Why:** A condition that surfaced after his original underwriting is one of the lesson's reasons not to restructure, because a fresh UCC underwriting may decline. The rule is to add cover, not lose it. B is tempting, but the disclosure is for a switch that's still on the table, and here the switch itself is the risk.
 
-**Why:** Great Eastern's multi-claim plan ceases after three claims; UCC has no claim-count cap on major-stage claims [Video 5].
+5. **A prospect, 44, whose mother had cancer twice, asks, "What are the odds my cancer comes back if I get it?" Which reply fits the lesson?**
+ - A) "Cancer comes back in most cases, so for someone like you the Enhancer is really a must-have."
+ - B) "I can't give you odds. Let me show you how the plan pays if it does, using the brochure." (correct)
+ - C) "It's rare these days, so you can likely skip the Enhancer and keep the premium low."
+ - D) "Let me pull the latest recurrence statistics and send them over to you after this."
 
-6. **UCC vs the Prudential multi-claim plan: what specific competitor restriction does UCC NOT have?**
-- A) A 90-day waiting period for heart attack and cancer
-- B) Further claims only through an optional rider, capped at 500% in total ✓
-- C) A 5-year exclusion on cancer
-- D) A higher per-life cap of only S$1M
+ **Why:** The lesson's rule for this objection is to make no medical claims and to use the brochure's illustrative case instead. The mechanic holds whatever odds the prospect puts on it. D feels helpful, but it leads with recurrence statistics, which the lesson steers away from.
 
-**Why:** On PRUActive Protect II, a same-category claim waits 24 months and further claims need the optional Protect Plus rider (up to 500%); UCC resets 12 months after the last claim for any different illness, with no cap on major-stage claims. UCC itself has a 90-day waiting period for the named cardiac and cancer conditions.
+6. **A prospect, 29, says, "Early CI is pointless. I'd only need money if it's serious." Which reply is accurate and fair?**
+ - A) "Screening now catches things earlier, and the cash matters most from diagnosis to recovery." (correct)
+ - B) "Fair point. A plan that only pays at major stage would suit you better, so let's go with that."
+ - C) "Early claims have no limit on UCC, so over time early cover will pay you more than major."
+ - D) "Early cover makes sense once you're past 40, so at 29 you can just add it later on."
 
-7. **Which competitor weakness is factually correct vs UCC's published spec?**
-- A) Singlife Multipay CI II covers 60 CIs at severe stage, 13 fewer than UCC's 73 across 150 condition-stages ✓
-- B) Prudential PRUActive Protect covers 90 CIs and has unlimited claims built in
-- C) GE GREAT Critical Cover: Complete has a $1M death benefit
-- D) Manulife is the only competitor without a multi-claim option
+ **Why:** The lesson's case for early cover is that modern screening finds illness at earlier stages, and the years from diagnosis to recovery are when cash is needed most. C oversells it, since early and intermediate claims are capped at S$350,000 per illness per life, with a 500% limit on all of them together.
 
-**Why:** Per published brochures: Singlife Multipay CI II = 60 CIs at severe stage (13 fewer than UCC's 73). PRUActive Protect II = 64 severe-stage CIs with multi-claim only via the optional Protect Plus rider. GE's death benefit is only $25K.
+7. **Two friends each hold multi-claim CI cover: one GE GREAT Critical Cover: Complete with the Protect Me Again rider, the other UCC. Over 20 years each has four different major CIs, each at least two years after the last. Which of those claims does each plan pay?**
+ - A) All four on both plans, since both of them are built to pay more than one claim
+ - B) Three on both plans, since multi-claim CI cover stops at three major claims
+ - C) Three on GE, and one on UCC, as further UCC claims need the Enhancer rider
+ - D) Three on GE, after which that policy ceases, and all four of them on UCC (correct)
 
-8. **A prospect says "Multi-claim sounds rare. Is it worth the premium?" What is the most aligned response?**
-- A) "You're right, it is rare. Let me drop the Enhancer."
-- B) "Most claims are for cancer and heart attacks, and those often recur. For just $7 more a month, you get coverage if cancer or heart attack comes back." ✓
-- C) "Statistics show 100% of people will recur."
-- D) "Skip the Enhancer and save the premium."
+ **Why:** The lesson describes GE's plan as paying up to three claims with the rider, after which the policy ceases. UCC pays major-stage claims for different CIs with no cap, as cover resets 12 months after each, so all four are paid. C mixes up different CIs, which the base plan pays, with the same illness coming back, which needs the Enhancer.
 
-**Why:** The Video 2 verbatim cites the recurrence reality of cancer and heart conditions and frames the Enhancer as ~$7/month, small relative to the protection value.
+8. **A teammate answers "Multi-claim sounds rare" like this: "Most claims are for cancer and heart attacks, and those often recur. Odds are you'll claim again. The Enhancer is a small extra." Which part breaks the lesson?**
+ - A) Opening with cancer and heart attacks as most of the claims made
+ - B) Saying cancer and heart attacks are illnesses that often recur
+ - C) Telling the prospect that the odds are they'll claim again (correct)
+ - D) Calling the Enhancer a small extra on top of the base plan
 
-9. **When should the FC NOT restructure an existing bundled CI plan into UCC?**
-- A) When the prospect has a claim history, pre-existing conditions surfaced after original underwriting, or a favourable legacy premium rate ✓
-- B) When the prospect has free cashflow
-- C) When the prospect is under 30
-- D) Always restructure, never layer
+ **Why:** Most claims being cancer and heart attacks, which often recur, is the lesson's own Video 2 line. Telling the prospect they'll likely claim again is a medical prediction, which the lesson says not to make; the brochure's Robert case shows the mechanic instead. B can sound like a medical claim, but it's the script's wording.
 
-**Why:** The discipline is to add coverage, not lose existing coverage; if claim history, post-underwriting pre-existing conditions, or a legacy rate would be lost, layer UCC on top instead.
+9. **A prospect, 41, with no health issues, cancels her single-claim CI plan and switches fully to UCC. Two months after UCC starts, she's diagnosed with major cancer. What happens?**
+ - A) UCC won't pay, as major cancer is in the new plan's 90-day wait, and her old cover is gone (correct)
+ - B) UCC pays in full, since all her years on the old plan count toward the new plan's 90-day wait
+ - C) It pays in full, since the 90-day wait only applies to heart conditions like heart attack
+ - D) Half is paid, since a claim made inside the 90-day wait is paid out at a reduced rate
 
-10. **Aaron is a 40-year-old GPP holder with no Early CI rider, no multi-claim, S$200,000 single-claim CI in the bundle, $80,000 income, and a young family. Using the Day 4 framework, what should the FC do?**
-- A) Cancel the GPP and replace it with UCC
-- B) Layer UCC on top of GPP for Early CI + multi-claim coverage; book a separate UCC appointment; consider an APA tie-in if cashflow allows ✓
-- C) Sell only AIA Vitality
-- D) Recommend GE Great Critical Cover instead
+ **Why:** A switch starts a new 90-day wait for the named heart and cancer conditions, Major Cancer among them, and that's why it's part of the switching disclosure. Her old plan's cover went when she gave it up. B assumes the wait carries over, and the disclosure says it starts again.
 
-**Why:** Aaron's gaps (no Early CI, no multi-claim, bundled-collapse risk, S$200K-S$600K shortfall vs 5x-10x income) match the canonical layered-UCC scenario; book a separate UCC appointment per the two-appointment discipline.
+10. **A client, 38, has held GPP for years and thinks it covers every kind of CI. You suspect a gap in early CI and repeat claims. What's your next move?**
+ - A) Pitch UCC on the spot, since GPP holders always lack early CI and repeat-claim cover
+ - B) Run the discovery questions first, then book a separate UCC meeting if there's a gap (correct)
+ - C) Suggest she replaces GPP with UCC, since UCC is multi-claim and her premium would drop
+ - D) Leave it, since she's happy with GPP and raising a gap could upset the relationship
+
+ **Why:** The lesson says to run the discovery questions before pitching, because GPP holders often think they have full CI cover when they don't. If a gap shows, UCC gets its own appointment and sits on top of GPP. A skips the discovery and assumes the gap before checking.
 
 ## Related
 

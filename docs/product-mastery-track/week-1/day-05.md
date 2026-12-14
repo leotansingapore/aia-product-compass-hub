@@ -338,45 +338,45 @@ Pair the structural math with the relationship-erosion observation: *"who has be
 
 ## Quiz
 
-1. **The structural difference between APA's supplementary charge and FWD Invest Plus's supplementary charge is:**
-- A) APA's is higher overall
-- B) APA charges 3.9% in Y1-10 then drops to 0% from Y11; FWD Invest Plus charges 1.2% perpetually from month 25 onward, never zero ✓
-- C) Both are perpetual
-- D) Neither charges a supplementary
+1. **A prospect, 38, says a friend's ILP with another insurer charges far less than APA's 3.9% supplementary charge. How do you answer?**
+ - A) Agree that 3.9% is steep, and offer a smaller premium so the yearly charges feel lighter on her budget
+ - B) Tell her the friend's plan will quietly cost thousands a year later on, so it's the weaker buy of the two
+ - C) Say APA stops charging after year 10, so over a long hold it will always cost her less than the friend's plan
+ - D) Say the friend's plan is a good one, then compare how each plan charges before and after year 10 (correct)
 
-**Why:** Verified from APA-Competitor-Analysis.pdf. APA's curve is "high early, then zero." FWD's is "low early, then perpetual." Over a 40-year hold, FWD accumulates significantly more in charges.
+ **Why:** The lesson's move is to cushion first, then walk the charge curve: APA charges more in the first 10 years, its supplementary charge stops from year 11, and most competitors keep charging in some form. C oversells, because APA's fund management charge applies for as long as she holds the plan, so you can't promise it is always cheaper. B attacks the competitor directly, which the lesson says reads as desperate.
 
-2. **A prospect has a whole-life policy at $400/mo and is undecided about restructuring. What's the BTIR setup you'd propose?**
-- A) Surrender the whole-life and put everything into APA
-- B) First compare surrender value, cover lost and bonuses forgone. If switching still wins after full disclosure, split ~$50/mo term + ~$350/mo APA ✓
-- C) Increase the whole-life premium
-- D) Buy a second whole-life
+2. **A prospect, 31, puts $800 a month into a robo-advisor and enjoys tracking it. She has about $400 a month spare on top, has no retirement plan yet, and asks if she should move it all into APA. What do you say?**
+ - A) Move it all, since the robo pays no Welcome or Special Bonus and APA's bonus stack beats it over time
+ - B) Keep the robo for the job it does well, and look at APA as a separate retirement layer after a needs check (correct)
+ - C) Shift her current robo balance into APA as a one-off top-up, so that money earns the Welcome Bonus from year 1
+ - D) Tell her robo-advisors are too risky for retirement money, so she should stop the $800 and start APA instead
 
-**Why:** BTIR separates the two jobs whole-life is doing badly. Term for cover (cheaper per dollar of cover); APA for accumulation (Welcome Bonus + Special Bonus stack + 100% allocation). The whole-life policy isn't auto-surrendered: the decision depends on cash value and surrender cost.
+ **Why:** The lesson treats DIY platforms as a different job, and the move is to add APA alongside them, because the moment you try to displace what she already owns, you've lost her. C fails on the facts: top-ups carry a 5% premium charge and earn no Welcome or Special Bonus. A gets the bonus point right but is still a replacement pitch.
 
-3. **When should you NOT recommend restructuring an existing whole-life policy into APA + term?**
-- A) Whenever the prospect already has a policy
-- B) When the whole-life is 15+ years in with substantial cash value, when the participating bonus structure is active, when the prospect values what they have, or when you can't show the math clearly ✓
-- C) Only when AIA doesn't sell whole-life
-- D) Only when the prospect asks
+3. **A prospect, 55, has paid into a whole-life plan for 12 years. His kids work, the HDB loan is cleared, and surrendering now would lose most of the gain to the penalty. What's your move?**
+ - A) Surrender it anyway and top up APA with the cash, since APA's Welcome Bonus will win back the penalty
+ - B) Leave the whole-life as it is and start a new APA policy on top, paid from his monthly cash flow
+ - C) Look at going paid-up and moving the freed monthly premium into APA, with the full replacement disclosure (correct)
+ - D) Keep paying the whole-life in full, since changing a policy this old always costs him more than it would save
 
-**Why:** Restructuring isn't free: there's a surrender penalty, lost in-flight bonuses, and a compliance burden to show the move is a net positive. If any of the four signals fire, don't push the restructure.
+ **Why:** For pre-retirees the lesson says redirect, don't add, and run the surrender math honestly: when the penalty wipes the gain, paid-up status plus redirecting the freed premium beats a full surrender. A fails on the facts, since top-ups carry a 5% premium charge and earn no Welcome or Special Bonus. B asks him for new money when the point is to rearrange what he already pays.
 
-4. **The "invest the rest" part of BTIR almost always fails for self-directed investors because:**
-- A) Term policies are too expensive
-- B) People don't actually invest the difference with discipline, or they invest it in something that loses to inflation ✓
-- C) BTIR is regulatory-restricted
-- D) Singapore tax law penalises BTIR
+4. **Which of these prospects is most exposed if they make a critical illness claim?**
+ - A) A man, 47, whose whole-life plan with an accelerated CI rider is both his family's cover and his retirement fund (correct)
+ - B) A woman, 29, who holds a term plan for cover and an APA policy for savings, and has no whole-life plan of any kind
+ - C) A woman, 60, who surrendered her whole-life plan last year and now keeps her savings in fixed deposits
+ - D) A man, 35, whose whole-life plan has no CI rider, and who bought a standalone CI policy separately
 
-**Why:** BTIR is conceptually sound but the investment side requires monthly discipline and a sensibly-allocated portfolio. APA fills that slot structurally: auto-debit, professionally managed, with the Welcome + Special Bonus stack DIY can't replicate.
+ **Why:** An accelerated rider pays the CI claim out of the same policy, so his death and TPD cover shrink by the payout and the cash value he planned to retire on is gone once it pays out. One claim hits both jobs at once. B holds the structure the lesson recommends, where a CI claim on the term plan doesn't touch APA, and D's CI cover also sits outside his whole-life plan.
 
-5. **A prospect compares APA against a robo-advisor charging 1% perpetual. The structural counter is:**
-- A) APA has no charges
-- B) APA's supplementary charge is higher early (3.9% Y1-10) but drops to 0% from Y11; the robo's 1% perpetual on a $1M portfolio at retirement costs $10K/year forever ✓
-- C) Robo-advisors are illegal in Singapore
-- D) APA returns are guaranteed
+5. **A prospect, 36, earns well now but plans to go part-time in about 12 years. Your matched APA quote and her existing quote are close on return. Which shape do you lead with?**
+ - A) Matched-duration at her current term, since apples-to-apples is the fairest version to put in front of her
+ - B) A tier-bump on top of her current term, so the bigger premium unlocks a higher Welcome Bonus band for her
+ - C) A higher matched premium than she asked for, so the APA projection pulls clearly ahead of the other quote
+ - D) Front-load: bigger premiums over a shorter term while her income is high, so the bonus stack credits more (correct)
 
-**Why:** The math: 1% × $1M = $10K/yr forever. APA's curve is high early, zero from Y11. Cumulative charges over a 40-year hold must include APA's ongoing fund management charge, so compare both plans' total charges in the BI before claiming either is cheaper, and the Investing Success deck slide 40 shows APA pulls ahead from policy year 17 onwards on a $12K-a-year premium scenario.
+ **Why:** The lesson says the shape that wins depends on cash flow. A front-load puts bigger dollars into years 1 to 3, where the bonus stack credits them, and frees cash flow for the back half, which fits her plan to go part-time. Matched-duration is worth having ready for a fair comparison, but it doesn't use her strong earning years, and B and C raise the total commitment when the move is the same total premium in a different shape.
 
 ## Related
 

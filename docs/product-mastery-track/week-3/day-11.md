@@ -228,85 +228,86 @@ The diagram is for *uncertain* prospects in *normal-length* appointments. Read t
 ---
 
 ## Quiz
-1. **What two components make up GPP?**
-- A) Accumulator + Booster ✓
-- B) Term + Investment
-- C) Life + Hospitalisation
-- D) Death + Accident
 
-**Why:** GPP is built around the participating Accumulator (lifelong base with cash value) plus the non-participating Booster (temporary high cover with no cash value).
+1. **A client bought GPP at 40: $360k of cover at 3x, 20-year pay, 65 cut-off. It's their 66th birthday and no claim was ever made. Where do they stand?**
+ - A) The $120k base plus any non-guaranteed bonuses covers them, and nothing was paid at 65 (correct)
+ - B) Their cover is the $120k base, and the $240k booster was paid to them as cash at 65
+ - C) They keep the $120k base only as long as they pay the premium every year up to 100
+ - D) All $360k stays in force to 100, since every one of the 20 years of premiums was paid
 
-2. **Which statement best describes GPP in one line?**
-- A) Pure term that converts to whole life at 65
-- B) Limited-pay participating whole life with a temporary booster on top ✓
-- C) Investment-linked plan with optional CI rider
-- D) Single-premium endowment with lifelong cover
+ **Why:** At 3x the base is a third of $360k, so $120k, and only the base and its non-guaranteed bonuses carry on after the cut-off. The lesson is clear that nothing is paid out when the booster drops off; the cash comes when the plan matures at 100. C misses the limited-pay design, since premiums stopped at 60 and cover still runs to 100.
 
-**Why:** GPP is a SGD-denominated participating whole-life plan you pay for 15/20/25 years, with cover for life and a temporary booster layered on top.
+2. **A prospect, 36, earns $72k and holds an older whole-life plan with $200k of CI cover. The calculator shows a $160k CI shortfall. What do you propose?**
+ - A) Replace the older plan with one GPP policy sized to the full CI need, so it all sits in one place
+ - B) Skip GPP, because owning a whole-life plan already means none of the three triggers applies here
+ - C) Size GPP to cover just the $160k gap and leave the older plan exactly where it is (correct)
+ - D) Quote GPP for the full CI need on top of the old plan, so the cover is doubled to be safe
 
-3. **The "buying a house vs renting a house" analogy is used to reframe which comparison?**
-- A) GPP vs ILP
-- B) GPP vs Term life ✓
-- C) GPP vs Endowment
-- D) Major CI vs Early CI
+ **Why:** A calculator shortfall is one of the three triggers, and the lesson says to layer GPP only for the gap, never as a full restart. Replacing the old plan throws away cover the prospect already pays for. B misreads the triggers: an existing plan doesn't take GPP off the table while the calculator still shows a shortfall.
 
-**Why:** Term is "renting" (cheaper monthly, nothing at the end); GPP is "buying" (higher monthly, you own the cover for life and get cash back).
+3. **A prospect, 27, says: "I only care about the lowest premium per dollar of cover. Getting money back doesn't matter to me." What do you do?**
+ - A) Move to 5x, the economy option, so GPP becomes the cheapest plan you can show them today
+ - B) Draw the rocket-ship so they can see the booster already works like plain term cover
+ - C) Keep stressing that term "expires worthless" until the cash value starts to appeal
+ - D) Tell them plainly that term suits them better, and quote a term plan for them instead (correct)
 
-4. **Which prospect is NOT a fit for GPP?**
-- A) Someone with $0 CI cover and dependants
-- B) A prospect uncomfortable with "throwing money away" on term
-- C) Someone whose only goal is the absolute lowest premium per dollar of cover ✓
-- D) A prospect with a CI shortfall against the 5x-income benchmark
+ **Why:** The lesson names this prospect as the wrong fit: if they only want the cheapest possible premium, term is the better fit, and saying so builds trust. Even at 5x the plan is still GPP, so A only dresses up the same mismatch. The diagram is also on the lesson's list of things not to use with a term-only mindset.
 
-**Why:** Saying GPP is wrong for the rock-bottom-premium prospect is an honest wrong-fit call-out that builds trust. Pure term is the right tool there.
+4. **A prospect, 41, on a high income, says cover after 65 matters most because they want to leave money to their kids. Which multiplier do you recommend?**
+ - A) 3x, because the default suits almost every prospect and keeps the talk simple
+ - B) 2x, because it has the strongest base and the smallest drop in cover at 65 (correct)
+ - C) 5x, because the cheaper premium leaves more cash to set aside for the kids
+ - D) 3x with a 75 cut-off, since the longer booster is what passes to the kids
 
-5. **What are the three pay-term choices for GPP?**
-- A) 10 / 15 / 20 years
-- B) 15 / 20 / 25 years ✓
-- C) 20 / 25 / 30 years
-- D) 5 / 10 / 15 years
+ **Why:** The base is what lasts after the booster drops, and 2x is the first-class seat: strongest base, smallest cliff, meant for higher-income prospects who prioritise legacy or post-65 cover. Option A follows the 3x default, but the lesson says to deviate when there is a strong reason, and this prospect just gave one. D fails because the booster pays nothing when it drops off.
 
-**Why:** Pay-term options are 15, 20, or 25 years. Premiums lock for the entire pay term and never re-price; cover continues to age 100.
+5. **A prospect, 45, recently remarried, plans a first child within two years. Which booster cut-off fits them, and why?**
+ - A) 65, because the default cut-off fits almost every prospect, so you stay with it
+ - B) 65, and you can push the booster later once the child is actually born
+ - C) 75, because the child will still depend on them past their 65th birthday (correct)
+ - D) 75, because a later cut-off pays a bigger refund when the booster drops
 
-6. **The booster cut-off age is set at signup. What are the two choices?**
-- A) 60 or 70
-- B) 65 or 75 ✓
-- C) 55 or 65
-- D) 70 or 80
+ **Why:** The booster covers the high-responsibility years, and the lesson gives late parenthood and a second marriage as the reasons to pick 75. A child born when this prospect is 46 or 47 is still a teenager when they turn 65. B fails because the cut-off is picked at signup, and D fails because nothing is paid when the booster drops off.
 
-**Why:** Pick 65 (default: kids grown, mortgage paid) or 75 (late-stage parenthood / second marriage). The booster drops off at the chosen age.
+6. **Your teammate opens a first meeting with: "Let me show you our best whole-life plan. It has a booster, three multipliers and cash value." What's the problem?**
+ - A) It leads with features before finding out whether getting money back matters to them (correct)
+ - B) It's too short; the full rocket-ship drawing should come before anything is said
+ - C) The 3x default needs naming first, so the prospect anchors on business class
+ - D) Opening on the price gap against term would let the prospect see the trade-off
 
-7. **In the $300k cover / age 25 / 25-yr pay / drop-off 65 reference case, what is the 3x default split of base vs booster?**
-- A) $60k base + $240k booster
-- B) $100k base + $200k booster ✓
-- C) $150k base + $150k booster
-- D) $200k base + $100k booster
+ **Why:** The lesson says to open with discovery, a question about whether they're OK getting nothing back, and only then bring in the contrast with term. Features first turns the meeting into a product push before you know which kind of buyer you have. D is tempting because the term contrast is in the lesson, but it comes after the question, never before it.
 
-**Why:** At the 3x business-class default the split is $100k Accumulator base and $200k Booster, premium ~$2,600/yr. Any yield quoted is illustrated at 4.25% p.a. and is not guaranteed.
+7. **A prospect, 50, is looking at $240k of total cover and wants at least $100k guaranteed for life, for their funeral and a gift to a niece. Which set-up meets that?**
+ - A) 3x, because $240k of total cover is well above the $100k they asked for
+ - B) 5x, because the cheaper premium frees up money to set aside for the niece
+ - C) 3x with a 75 cut-off, because the booster then stays in place for longer
+ - D) 2x, because its $120k base is the part of the cover that lasts for life (correct)
 
-8. **A prospect says "this looks complex, I just want pure term until 65." Best move?**
-- A) Push the rocket-ship diagram harder until they understand
-- B) Acknowledge term may be the right tool, offer a side-by-side, and respect the close ✓
-- C) Drop the multiplier to 5x to make it cheaper
-- D) Switch to pitching APA instead
+ **Why:** Only the base lasts for life; the booster drops off at the cut-off. At 3x the base is a third of $240k, which is $80k and short of the goal, while at 2x it is half, $120k. A counts the booster as lifetime cover, and C only delays the drop to 75.
 
-**Why:** The wrong-fit call-out ("this plan isn't right for someone who only wants the cheapest premium") is the trust move: compare side by side and let them choose.
+8. **A prospect, 31, picks 5x for the low premium and says this one plan will be their cover for life. What do you tell them before they sign?**
+ - A) "5x is fine. The bonuses build up and replace the booster by the time you reach 65."
+ - B) "5x has the biggest drop at 65. If cover after 65 matters, let's look at 3x or 2x." (correct)
+ - C) "5x drops by the same share as 3x at 65. You simply pay a lower premium to get there."
+ - D) "5x gives the biggest refund at 100, since you've kept your premiums low the whole way."
 
-9. **A prospect asks "why should I take GPP instead of just the cheapest term?" Which line is the highest-leverage opener?**
-- A) "Term is bad. Never buy term."
-- B) "Term is renting. GPP is buying. At 65, term cover ends with nothing back; GPP keeps covering you for life and builds cash value, with bonuses that are not guaranteed." ✓
-- C) "Term has no cash value, GPP has a 12% IRR."
-- D) "GPP is mandatory if you have dependants."
+ **Why:** 5x is economy class: cheapest premium, weakest base and the biggest cliff at 65. It loses about 80% of cover there, against about 67% at 3x. A prospect who wants this plan to carry them for life needs to hear that before signing. D fails because the lesson says 5x is weaker on cash value too, so a low premium doesn't buy a bigger refund.
 
-**Why:** The buying-vs-renting reframe is the single conviction line that handles ~80% of the term-vs-GPP pushback in the first appointment.
+9. **You have a 45-minute meeting with a prospect, 33, who keeps asking how a plan can cover them for life yet cost less than they feared. Do you draw the rocket-ship?**
+ - A) Yes. They're unsure how it works and there's time, which is what the drawing is for (correct)
+ - B) No. Use the short verbal version, because the drawing makes the plan look too complex
+ - C) No. Open iPOS+ first and let the projected figures explain how the plan is built
+ - D) Only if they turn out to be term-only, because the drawing is best at winning them over
 
-10. **Scenario: 28-year-old with a young child, mortgage, $0 CI cover, says "I want serious cover but hate the idea of paying and getting nothing back." Which multiplier and cut-off should you default to?**
-- A) 5x with cut-off 75
-- B) 3x with cut-off 65 ✓
-- C) 2x with cut-off 75
-- D) 5x with cut-off 65
+ **Why:** The lesson says the diagram is for uncertain prospects in normal-length appointments, and this prospect is both. The verbal version in B is for meetings under 20 minutes. D gets it backwards: a term-only mindset is one of the times the lesson says to keep the drawing away.
 
-**Why:** Default GPP recommendation is 3x (business class: balanced premium / base / cliff) with cut-off 65 (kids grown, mortgage paid). Deviate only with a strong reason.
+10. **Which of these prospects is the weakest fit for GPP?**
+ - A) A parent, 34, with a mortgage and no CI or whole-life cover yet
+ - B) A sales manager, 29, who hates the idea of term giving nothing back
+ - C) An engineer, 58, who plans to stop working in about five years' time (correct)
+ - D) A teacher, 40, whose calculator shows a CI shortfall against her income
+
+ **Why:** The target market is people with 15 or more years of working life ahead, because the booster years are meant to match the high-responsibility working years. A prospect five years from retirement doesn't have that window. A, B and D each match one of the three trigger points, so GPP belongs on the table for them.
 
 ## Related
 

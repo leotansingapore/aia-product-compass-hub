@@ -255,85 +255,86 @@ Those are **objections**, not questions. Day 4 Part 1 has the conviction stories
 ---
 
 ## Quiz
-1. **The HSGM premium is best described as:**
-- A) Fully MediSave-payable for all components
-- B) Fully cash, no MediSave
-- C) Two layers: MediShield Life base + AIA top-up (MediSave-payable up to AWL) and the rider (100% cash) ✓
-- D) Paid only on claim, never upfront
 
-**Why:** The base + AIA top-up is MediSave-payable up to the Additional Withdrawal Limit; the rider (Pro A/B) is 100% cash. The "fully MediSave-payable" claim is wrong.
+1. **Your teammate tells a prospect, 25, that Plan A with the rider is "fully MediSave-payable". She signs up. What's most likely to happen next?**
+ - A) Nothing goes wrong, since the S$300 yearly withdrawal limit covers the top-up and the rider at her age.
+ - B) She's asked for cash for the rider and a small top-up shortfall, and starts to doubt what else he said. (correct)
+ - C) MediSave pays the rider this year, then it switches to cash from her next birthday as her age band moves.
+ - D) She pays nothing in cash, since MediSave covers any shortfall above the limit as long as her balance allows.
 
-2. **The deductible is described as:**
-- A) The annual policy claim limit
-- B) The doorway: the amount you pay before insurance kicks in (ward-tied, applies to inpatient and day-surgery only) ✓
-- C) The co-insurance percentage
-- D) The premium loading for smokers
+ **Why:** The rider is 100% cash, and on Plan A the AIA top-up is MediSave-payable only up to the S$300 yearly withdrawal limit for young adults, so there's usually a small cash shortfall as well. That's why the lesson calls the "fully MediSave-payable" line wrong. D is the tempting one, but the limit caps what MediSave can pay whatever her balance.
 
-**Why:** Deductible is the doorway, ward-tied not plan-tied, and only applies to inpatient and day-surgery / short-stay benefits. Outpatient is not subject to deductible.
+2. **A client on HSG Max A, no rider, is booked for day surgery likely to cost about S$1,900. She asks how to make sure the plan pays something toward it. What's the honest advice?**
+ - A) Keep it as day surgery and budget to pay it herself, since the bill sits under the deductible there. (correct)
+ - B) Ask for an overnight private stay instead, since a longer admission is what gets the plan to pay out.
+ - C) Get pre-authorisation first, since a pre-authorised surgery has its deductible waived by AIA.
+ - D) Add the rider before the surgery, since the rider pays the deductible on small bills like this one.
 
-3. **With the AIA Max VitalHealth Pro rider, co-insurance is:**
-- A) 10% with no cap
-- B) 5% with no cap
-- C) 5% capped at S$6,000 per policy year (subject to cap conditions) ✓
-- D) 0%: the rider eliminates co-insurance entirely
+ **Why:** The deductible is tied to the type of stay, and for day surgery or short-stay it's S$2,000, so a S$1,900 bill is hers to pay. B makes it worse, because a private hospital stay carries a S$3,500 deductible. C mixes up two things, since pre-authorisation brings in the co-insurance cap and the deductible is still paid.
 
-**Why:** The rider takes co-insurance to 5% capped at S$6,000/year, provided one of: AIA preferred provider OR pre-authorisation OR A&E referral [Brochure p.16].
+3. **A client on HSG Max A with Pro A needs private hospital surgery, likely S$250,000. Her long-time surgeon isn't an AIA preferred provider. She asks if switching surgeon would save her money. What do you say?**
+ - A) "Yes. Only a preferred provider brings the S$6,000 cap into play, so switching saves you thousands."
+ - B) "No. With Pro A your 5% co-insurance is capped at S$6,000 a year, whichever surgeon you use."
+ - C) "Keep your surgeon, but get pre-authorisation first. That brings in the same S$6,000 yearly cap." (correct)
+ - D) "Keep your surgeon, pay the bill first and claim it back later, since a reimbursed claim gets the cap."
 
-4. **The deductible for an A-class ward (or any private hospital admission excluding day surgery) is:**
-- A) S$1,500
-- B) S$2,000
-- C) S$2,500
-- D) S$3,500 ✓
+ **Why:** The S$6,000 cap on Pro A's 5% co-insurance applies when at least one of three holds: a preferred provider, a certificate of pre-authorisation, or an A&E referral from a Singapore hospital. Pre-authorisation alone does it, so she can keep her surgeon. B is the tempting one, but with none of the three in place the 5% has no cap, which on a bill this size costs her thousands more.
 
-**Why:** A-class and private deductible is S$3,500. C-class is S$1,500, B2 is S$2,000, B1 is S$2,500 [Brochure p.12].
+4. **A prospect, 45, on HSG Max A without the rider asks what a S$400,000 private hospital stay would cost him out of pocket. Which answer is accurate?**
+ - A) "About S$9,500: the S$3,500 deductible plus co-insurance, which is capped at S$6,000 a year."
+ - B) "About S$40,000: co-insurance is 10% of the whole bill, and big bills have the deductible waived."
+ - C) "About S$3,500: once you've paid the deductible, Plan A pays the rest of a private bill in full."
+ - D) "About S$43,150: the S$3,500 deductible, then 10% of the rest, and that 10% has no cap at all." (correct)
 
-5. **The S$6,000 co-insurance cap requires at least ONE of which three conditions?**
-- A) AIA preferred provider, pre-authorisation, or A&E referral ✓
-- B) Plan A, full premium paid, no smoker loading
-- C) Plan A, rider, Cancer Care Pro
-- D) Pre-existing exclusion waiver, MediSave authorisation, signed declaration
+ **Why:** Without the rider he pays the S$3,500 deductible, then 10% co-insurance on the remaining S$396,500, which is S$39,650, with no cap. A is what the same stay could cost with Pro A and one of the cap conditions met, which is the case for adding the rider, and C leaves co-insurance out entirely.
 
-**Why:** The cap conditions are AIA preferred provider, certificate of pre-authorisation, or A&E referral from a Singapore hospital. Without any one of these, the 5% has no cap.
+5. **A client with Pro A and Cancer Care Pro is offered two outpatient regimens, one on the Cancer Drug List and one off it that her oncologist prefers, and she wants the listed one "because only that's covered". What do you do?**
+ - A) Agree and steer her to the listed drug, since Cancer Care Pro only pays for drugs on the Cancer Drug List.
+ - B) Tell her the off-list drug has its own yearly limit, so she and her oncologist can choose on the medicine. (correct)
+ - C) Tell her both are paid at 16 times the MediShield Life monthly limit, so the cost to her is the same.
+ - D) Tell her to pay for the off-list drug first, then claim it as inpatient treatment to get it covered.
 
-6. **In the brochure-page-9 Tom worked example (S$200K private hospital bill, HSG Max A + Pro A), what is Tom's out-of-pocket WITH preferred provider AND pre-authorisation?**
-- A) S$3,500
-- B) S$6,000
-- C) S$9,500 ✓
-- D) S$13,325
+ **Why:** Cancer Care Pro covers non-CDL drugs up to S$200,000 a policy year, less 10% co-insurance, so the off-list drug isn't shut out. That lets the medical choice drive the decision. A is the easy assumption, and it could steer her away from the treatment her oncologist prefers. C applies the CDL limit to both, which the lesson doesn't do.
 
-**Why:** S$3,500 deductible + S$6,000 capped co-insurance = S$9,500 total OOP. Without pre-auth and a non-preferred provider, OOP rises to S$13,325 [Brochure p.9].
+6. **A friend, 38, a Singapore Citizen with only MediShield Life, is taken to a private hospital after a road accident and has surgery there. What's most likely to happen with his bill?**
+ - A) MediShield Life first scales the private bill down to a small share, so most of it is his to pay. (correct)
+ - B) MediShield Life pays its usual share, since it was an emergency and he didn't pick the hospital.
+ - C) MediShield Life pays nothing at all, since it doesn't cover any stay in a private hospital.
+ - D) MediShield Life pays in full for the first day, then pro-rates once he's stable enough to move.
 
-7. **For young adults, the AWL on the AIA top-up is approximately:**
-- A) S$100/year
-- B) S$300/year ✓
-- C) S$600/year
-- D) S$1,200/year
+ **Why:** Under MediShield Life alone, a private-hospital bill is pro-rated to 16% of ward charges and 10% of surgical charges for Singapore Citizens before MediShield Life pays anything, because it's sized for B2 and C-class wards. B is the hopeful reading, but the lesson's point is that emergencies don't ask which ward you wanted. C goes too far, since MediShield Life still pays on the pro-rated amount.
 
-**Why:** The Additional Withdrawal Limit on the AIA top-up portion is S$300/year for young adults; typical AIA top-up Plan A is S$310/year at age 25 and below, leaving a S$10/year cash outlay on the "MediSave portion" alone.
+7. **A prospect, 33, has corporate medical cover and plans a career break in three years. She says she'll buy HSGM then. What does waiting risk most?**
+ - A) Nothing much, since corporate cover carries on through a career break as long as she stays healthy.
+ - B) Her HSGM premium is locked at her age when she buys, so each year she waits costs her more for life.
+ - C) Using her corporate cover now counts as a claim, which would load her HSGM premium later on.
+ - D) Anything that develops meanwhile becomes pre-existing, which a new plan may exclude or decline. (correct)
 
-8. **A prospect asks, "Can I claim HSGM if I just need stitches at A&E?" The correct answer is:**
-- A) "Yes, HSGM covers any A&E visit."
-- B) "No, HSGM is an inpatient plan, triggered by being warded for at least 6 hours or undergoing surgery. For minor outpatient cover, that's a Personal Accident plan." ✓
-- C) "Yes, but only at AIA-preferred providers."
-- D) "Only if you have the rider."
+ **Why:** Corporate cover ends with the job, and anything that develops while she's on it becomes a pre-existing condition that a new plan may exclude or decline. That's the lesson's reason to lock HSGM in while she's healthy and underwriting is clean. B sounds like the usual "buy young" line, but the lesson says premiums move with age, and nothing here locks them.
 
-**Why:** The base plan covers A&E stitches only if the insured is admitted. Emergency outpatient treatment due to an accident is covered by AIA Max VitalHealth Pro B and Pro B Lite, and by Pro A with Emergency Care Pro, less 5% per claim.
+8. **Before she bought, your teammate told a client, "Claim as much as you like, your premium will never go up." After a big claim, her renewal premium rises. What went wrong?**
+ - A) Nothing. The rise must be a claim loading, which falls away after two claim-free years in a row.
+ - B) He overstated it. Claims don't change her premium, but it still moves with age and re-pricing. (correct)
+ - C) He was right, so the rise is an AIA error, and he should ask AIA to reverse it for her straight away.
+ - D) He left out that claims over S$50,000 get loaded, which is the only time an HSGM premium goes up.
 
-9. **A prospect asks, "If I claim, will my premiums go up?" The correct answer is:**
-- A) "Yes, every claim adds 5% to next year's premium."
-- B) "Premiums increase only after large claims over S$50K."
-- C) "No, AIA HealthShield Gold Max has no change in premiums after a claim. Premiums move with age and portfolio re-pricing, not individual claims." ✓
-- D) "Only the rider portion goes up, not the base."
+ **Why:** HSGM has no change in premium after a claim, but premiums still move with age and with periodic re-pricing across the whole portfolio, and they aren't guaranteed. "Never go up" promised more than that. C feels loyal to the client, but it doubles down on the overpromise.
 
-**Why:** No claim-based loading: this is on the brochure cover. Premiums move with age and portfolio re-pricing, but they don't load against the individual because that individual claimed.
+9. **Your teammate tells a client, 30, who plans to try for a baby next year, "No rush, buy HSGM once you're pregnant." What's most likely to go wrong?**
+ - A) Nothing. Pregnancy complications are covered from the day a policy starts, like most conditions.
+ - B) Nothing. HSGM never covers pregnancy complications, so when she buys it makes no difference.
+ - C) A complication could fall inside the 10-month waiting period, so the plan wouldn't pay for it. (correct)
+ - D) Nothing. The 10-month wait applies only to her baby's congenital conditions, and not to her.
 
-10. **Scenario: Your 38-year-old client receives a S$1,000,000 private hospital inpatient bill for cancer treatment. He has HSG Max A but no rider. What is his approximate out-of-pocket?**
-- A) ~S$3,500
-- B) ~S$6,000
-- C) ~S$13,150
-- D) ~S$103,150 ✓
+ **Why:** The lesson lists a 10-month waiting period for pregnancy complications, so cover bought once she's pregnant may not be in place for most of the pregnancy. D is the tempting misreading: her biological child's congenital abnormalities do carry a 10-month wait, but so do her own pregnancy complications.
 
-**Why:** S$3,500 deductible + 10% of S$996,500 (~S$99,650) = ~S$103,150 OOP. With the rider, the maximum is S$9,500 a year (S$3,500 deductible plus the S$6,000 cap) only if treatment is by an AIA preferred provider, pre-authorised, or an A&E emergency referral. Otherwise the 5% co-payment has no cap.
+10. **A prospect, 24, has picked Plan B after your fact-find and has almost no spare cash, but the rider suits his needs. How do you handle the cost?**
+ - A) Show the rider's cash cost on its own, since Plan B usually comes out of MediSave at his age. (correct)
+ - B) Tell him Plan B and the rider both come out of MediSave, so cash won't be an issue at his age.
+ - C) Move him up to Plan A, since its MediSave share is bigger and leaves him less to pay in cash.
+ - D) Quote the full premium as one number, so he isn't put off by seeing the cash part on its own.
+
+ **Why:** Plan B is usually fully MediSave-payable until later ages, while the rider is 100% cash, so the rider is his real cash decision and the lesson says to lead with the cash. D hides the one number that hits his wallet. C gets it backwards, since Plan A usually has a cash portion above the withdrawal limit.
 
 ## Related
 

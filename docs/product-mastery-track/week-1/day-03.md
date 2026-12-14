@@ -416,85 +416,86 @@ Those are sitting one rung deeper. They need the conviction stories from Day 4, 
 ---
 
 ## Quiz
-1. **The Special Bonus is calculated on what base?**
-- A) Account value at end of year
-- B) Annualized premium ✓
-- C) Total premiums paid to date
-- D) Cumulative welcome bonus credited
 
-**Why:** The Special Bonus is 5% / 8% of *annualized premium*, not account value. This is the most-missed detail.
+1. **A prospect, 35, wants to put $1,000 a month into APA and use it for a condo downpayment in 6 years. What do you tell her?**
+ - A) It works, since partial withdrawals open up once her 3rd annual premium has been paid
+ - B) This money doesn't suit APA, since early exits face charges until the 11th premium (correct)
+ - C) It works, since the Welcome Bonus in years 1 to 3 cancels out the early 3.9% charge
+ - D) It works, as long as she keeps her Premium Pass for the year she needs the cash
 
-2. **From which year does the 8% Special Bonus kick in?**
-- A) Year 10
-- B) Year 15
-- C) Year 21 ✓
-- D) Year 30
+ **Why:** APA is built for a long hold: charges come first and bonuses later, and surrender charges apply until the 11th annual premium. The lesson says money that may be needed within 10 years does not belong in this plan. A is true about when withdrawals open, but each one before the 11th annual premium carries a charge and clips her compounding.
 
-**Why:** 5% per year from year 10 onward, then 8% per year from year 21 onward, perpetual while premiums are paid.
+2. **A client paying $6,000 a year is in her 12th policy year with a policy value of $150,000. She expects a $7,500 Special Bonus this year. What's the accurate correction?**
+ - A) It's 5% of her $6,000 annualised premium, so about $300 goes into the pot (correct)
+ - B) It's 5% of her policy value, but it only starts once the 21st premium is paid
+ - C) It's 5% of the $72,000 she has paid in so far, so about $3,600 this year
+ - D) It's 8% of her policy value, since the IIP has ended and the bonus steps up
 
-3. **The "structural inversion" of APA refers to what?**
-- A) Charges increase over time, bonuses decrease
-- B) Charges run years 1–10, bonuses (5%/8%) are perpetual from year 10/21 ✓
-- C) The plan loses money for the first 30 years
-- D) Bonuses are taken back at maturity
+ **Why:** The Special Bonus is worked out on the annualised regular premium, which the lesson calls the most-missed detail, so at 5% her $6,000 premium earns about $300 a year, added to the pot. Most prospects assume it's a share of the pot, as she did. C uses total premiums paid, which sounds close but isn't the base the lesson gives.
 
-**Why:** Years 1–10 charge 3.9% with the welcome bonus in years 1-3; year 11+ has no supplementary charge (fund management charges continue), with the 5% special bonus from year 10 and 8% from year 21, engineered for long-hold clients.
+3. **A prospect, 33, is keen and hasn't asked about charges. You're about to move to the application. What do you do about the 3.9% supplementary charge?**
+ - A) Leave it, since she hasn't asked and raising it now could cool a keen buyer down
+ - B) Point her to the page in the contract, so she can read up on it in her own time
+ - C) Mention it in your follow-up text after she signs, once the decision is made
+ - D) Raise it yourself now, beside the bonuses that come later, before she signs up (correct)
 
-4. **What is "linearization" of policy returns?**
-- A) Showing the gain as a single lump sum at maturity
-- B) Maturity result minus premiums paid, divided over years and months, expressed as $X/month of effective passive income ✓
-- C) Smoothing the projection to remove volatility
-- D) Converting SGD returns to USD
+ **Why:** The lesson has you flag the charge yourself, before the prospect probes it, and set it beside the trade-off: charges in the first 10 years, bonuses that keep paying later. Naming the cost flips her read of you from selling to explaining. A protects the close today, but a buyer who finds the charge after signing has reason to doubt the rest of what you said.
 
-**Why:** Linearization makes a 45-year projection feel real to a 22-year-old: they CAN picture a non-guaranteed average of about $562/mo.
+4. **Your teammate drafts a recap text for a prospect after showing her an iPOS+ illustration. Which line should she change before sending it?**
+ - A) "The illustration shows two rates, 4% and 8%, and neither one is a promise."
+ - B) "Plan around the 8% line, since 4% is about the worst it could ever get." (correct)
+ - C) "What you actually get depends on how the fund you pick performs over time."
+ - D) "The 3.9% supplementary charge applies for the first 10 years, then it stops."
 
-5. **On a 10-year IIP, what is the surrender charge from policy year 11?**
-- A) 50%
-- B) 5%
-- C) 0% ✓
-- D) 25%
+ **Why:** The lesson treats 8% as the higher illustrated rate and 4% as no floor: the actual return can be lower than 4% or even negative. B turns 8% into her plan and 4% into a safety net, which is the reading the disclosure is there to stop. The other three lines match what the lesson teaches, so they can go out as written.
 
-**Why:** The surrender charge falls each year during the IIP and is 0% from year 11+ (check the current AIA product summary for the exact rates in years 1-10).
+5. **A prospect, 24, shrugs at a projected $500,000 at 65 on $250 a month. How do you make the number land?**
+ - A) Turn her gain into a monthly average, and call it a projection instead of a payout (correct)
+ - B) Tell her the plan will pay her about $770 a month once she turns 65 and retires
+ - C) Divide the full $500,000 by her months to 65, so the monthly figure looks bigger
+ - D) Show her only the 8% figure, since the lower 4% number would make her lose interest
 
-6. **What is the minimum partial withdrawal and minimum remaining policy value?**
-- A) $500 min withdrawal / $5,000 min remaining
-- B) $1,000 min withdrawal / $10,000 min remaining ✓
-- C) $2,000 min withdrawal / $20,000 min remaining
-- D) No minimums
+ **Why:** Linearising takes the projected value minus premiums paid and divides it by years and then months, so a young prospect can picture it. The lesson insists you call it a non-guaranteed projection and growth inside the policy, which B drops by presenting it as income she'll receive. C uses the whole value instead of the gain, so it counts her own premiums as return.
 
-**Why:** Min withdrawal $1,000, min remaining policy value $10,000; charges apply in years 3–10, drops to 0% once the 11th annual premium is paid.
+6. **A client in policy year 5 on a 10-year IIP has a policy value of $14,000 and wants $5,000 out for her wedding. What's accurate?**
+ - A) She can take the full $5,000, since withdrawals open once her 3rd annual premium is paid
+ - B) She can't take anything out, since withdrawals stay blocked until the 11th annual premium
+ - C) She can take up to $4,000, since $10,000 must stay in, and a charge applies at this stage (correct)
+ - D) She can take $5,000 free of charge, since the withdrawal charge ends after the 4th premium
 
-7. **The Premium Pass feature gives how many passes for a 15-year IIP?**
-- A) 1 pass
-- B) 2 passes ✓
-- C) 3 passes
-- D) Unlimited
+ **Why:** Withdrawals are allowed once the 3rd annual premium is paid, but the plan must keep at least $10,000, so $4,000 is her ceiling, and a charge applies until the 11th annual premium. A forgets the minimum balance. The lesson also has you steer her away from using APA as a liquidity bucket and check her emergency fund.
 
-**Why:** 1 pass per 5 annual premiums paid: 10-yr IIP = 1 pass, 15-yr = 2, 20-yr = 3. Each pause up to 12 months without charge.
+7. **In one week, one prospect asks "What does the plan charge?" and another says "Other companies have lower charges." How should your replies differ?**
+ - A) Give both the same 30-second charges answer, since they're asking about the same thing
+ - B) Give the first the number, a reframe and a question; treat the second as an objection (correct)
+ - C) Treat both as objections, since any talk about charges means the fit isn't there yet
+ - D) Treat the second as a question too, and just walk her through the charge figures slowly
 
-8. **Total cost of distribution over 45 years on a $200/month plan reframes to what?**
-- A) "$50 a month, same as a Netflix subscription"
-- B) "$11 a month, you're hiring an investment consultant for $11/month" ✓
-- C) "$25 a month, the price of a coffee a day"
-- D) "$100 a month, premium-tier service"
+ **Why:** The lesson separates a question, where the prospect is probing for information, from an objection, where they're telling you the recommendation doesn't fit yet. The first gets the 30-second pattern, while "other companies have lower charges" is on the lesson's list of objections that need Day 4's conviction stories. A treats them alike because the topic matches, which misses what the second prospect is telling you.
 
-**Why:** $6,194 total / 45 yrs = ~$11/month, the honesty-as-credibility reframe that handles the "fees" probe.
+8. **A client, 45, is past her IIP with $200,000 in APA. She's leaving work to care for her mother and asks about cash dividends now. What do you do?**
+ - A) Talk her out of it, since dividends before retirement are always too small to matter
+ - B) Tell her cash dividends only open up once she reaches the plan's retirement age
+ - C) Walk her through switching to GDIF for income, noting the payout isn't guaranteed (correct)
+ - D) Tell her GDIF pays a fixed 5% a year, so she can budget on about $10,000 a year
 
-9. **A prospect asks "What if I die before maturity?" What is the death benefit formula?**
-- A) Just the current policy value
-- B) The HIGHER of (100% premiums paid + top-ups − withdrawals) OR current policy value ✓
-- C) Premiums paid only, no top-ups
-- D) Twice the current policy value
+ **Why:** The lesson's case against early dividends rests on size and need: a small payout means little to someone earning a full salary. Here the balance is large and she's losing her income, so the lesson's own question, dividends now or when you actually need them, points to now. A copies the script without its reason, and D turns a payout AIA only aims for into a promise.
 
-**Why:** The capital-guarantee floor is total premiums in (net of withdrawals), or current value if higher; first 2 years adds 100% extra for accidental death within 90 days.
+9. **A client in policy year 6 sees her policy value is below what she's paid in. She says, "The plan guarantees what I put in, so I'll surrender and get it all back." What's accurate?**
+ - A) She's right, since surrender pays the higher of premiums paid or the policy value
+ - B) She's right, provided she hasn't taken any partial withdrawals out of the plan so far
+ - C) She'd get her premiums back, less the surrender charge that applies until year 10
+ - D) That floor applies on death only, and surrender pays the policy value less a charge (correct)
 
-10. **A prospect with $10k in dividend mode asks "Can I take dividends now?" They earn $6k/month. Best response?**
-- A) "Yes, take them, that's 5–7% yield"
-- B) "On $10k that's about $400 to $500/year, roughly $40/month, and not guaranteed. Is $40/month meaningful when you're earning $6k/month? Better to reinvest and compound." ✓
-- C) "Dividends are not allowed before year 20"
-- D) "We need to switch funds first"
+ **Why:** The higher-of formula, premiums paid plus top-ups less withdrawals or the policy value, is the death benefit. The lesson says that floor is for death only; on surrender she gets the policy value, and in year 6 a surrender charge still comes off it. C mixes the two by keeping the death floor and adding a charge.
 
-**Why:** About $500/year on $10k at GDIF's ~5% yield, roughly $40/month, feels insignificant to someone earning $6k/month; the reframe closes the dividend objection in seconds.
+10. **A prospect, 29, mentions she plans a year-long sabbatical in about 3 years. What do you do with that?**
+ - A) Factor it into the IIP and premium you suggest, as a pass only comes after 5 premiums (correct)
+ - B) Note it and move on, since a Premium Pass covers any 12-month pause free of charge
+ - C) Tell her to take the sabbatical before starting, since APA doesn't allow any pause
+ - D) Suggest she start at a higher premium now, so she can afford to skip that year later on
+
+ **Why:** A Premium Pass is earned per 5 annual premiums paid, so a pause in year 3 would come before her first pass, and missed premiums then mean premium holiday charges. The lesson says a planned break like this changes which IIP and premium tier you recommend. B assumes the pass is there from day one.
 
 ## Related
 

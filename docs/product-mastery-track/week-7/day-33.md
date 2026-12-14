@@ -294,85 +294,86 @@ Those are objections. Day 4 has the conviction stories.
 ---
 
 ## Quiz
-1. **According to Day 3, why does the healthcare premium angle work as the most powerful emotional driver for pre-retirees?**
-- A) It is unique to AIA and competitors cannot match it
-- B) Loss aversion is approximately 2x stronger than gain motivation, and the angle names existing pain as a specific number ✓
-- C) It triggers urgency from MAS-imposed deadlines
-- D) It is the only angle approved for client conversation
 
-**Why:** Day 3 frames the healthcare angle as loss made specific, leveraging loss aversion (~2x stronger than gain motivation) by naming $412K of premium leakage.
+1. **A prospect, 56, says: "Hospital bills worry me a bit, but I'm sure I'll manage." Which move fits the healthcare cost angle?**
+ - A) Reassure her that her Shield plan handles big bills, so there's no need to dwell on medical costs.
+ - B) Move on to the fund's dividend history, since a yield figure motivates people more than talk about costs.
+ - C) Say healthcare inflation is serious and suggest she starts PWV soon, before premiums rise again.
+ - D) Add up what her own hospital plan premiums come to over the years ahead, so the worry has a number. (correct)
 
-2. **What does the Color-Coded Policy Review classify policies into?**
-- A) Buy / Hold / Sell
-- B) Pass / Fail / Review
-- C) Green = Keep, Orange = Optimize, Red = Restructure / Surrender ✓
-- D) Tier 1 / Tier 2 / Tier 3
+ **Why:** The angle runs on loss aversion, which the lesson says is about twice as strong as the pull of a gain, and naming the premium as one lifetime figure turns vague worry into a sharp number. B leads with gain, the weaker motivator, and skips the pain she already feels. C jumps to the product before the number has done its work.
 
-**Why:** Day 3 defines Green = Keep, Orange = Optimize (riders/funds/payment frequency), Red = Restructure or Surrender.
+2. **Two prospects, both 57, dread rising Shield premiums. One has S$350K sitting in savings. The other has S$15K saved and is stretched by today's premiums. Where does the asset-vs-expense reframe fit?**
+ - A) The first, since it needs capital to set aside. For the second, start with the review to trim what she pays. (correct)
+ - B) Both of them equally, since the reframe is a change of mindset that anyone paying premiums can use today.
+ - C) The second, since she feels the premium pain most and so has the strongest reason of the two to act now.
+ - D) Neither of them, since the reframe only works when the dividend is guaranteed to cover the premiums.
 
-3. **According to Day 3, what is the asset-vs-expense reframe?**
-- A) Treating PWV as a tax-deductible expense rather than an asset
-- B) Reclassifying CPF Life as an expense
-- C) Setting capital aside today to build an asset that generates income to cover the hospitalization premium AND has excess for lifestyle AND preserves capital for family ✓
-- D) Counting hospital premiums as part of the retirement income
+ **Why:** The reframe asks the client to set money aside today to build an asset whose income could go toward the premiums, so it needs capital, and PWV's minimum regular premium is S$18,000 a year. For the stretched prospect, the Orange part of the review, such as rider changes and annual payment, is where help starts. C picks the strongest pain, but pain without capital can't fund the plan.
 
-**Why:** Day 3's verbatim reframe converts paying premium-as-expense into deploying capital-as-asset that covers premiums plus excess plus capital preservation.
+3. **Your teammate uses the downgrade pre-emption on a prospect, 62, who is single with no children: "Your cost drops, but what about your wife?" What went wrong?**
+ - A) The line leans on a spouse's premiums to keep the figure large, and he has none, so it falls flat. (correct)
+ - B) Nothing, since the line works for anyone by moving the talk from one premium to a household figure.
+ - C) The line came too early, since it only belongs after the PWV fees have been explained to him.
+ - D) The line needed a warning that public wards are crowded and the care is worse than in private.
 
-4. **In Q1 (dividend rate), what dividend yield do you project with the client and what is the historical fund yield?**
-- A) Project at 7%; historical 8% on AIA Global Dynamic Income Fund
-- B) Project at 6% conservative; historical ~7% on AIA Global Adventurous Income Fund since inception ✓
-- C) Project at 5%; historical 6%
-- D) Project at 8%; historical 9%
+ **Why:** The pre-emption works because adding the wife's premiums keeps the household figure large after his own cost drops. With no spouse, that lever isn't there, so the script doesn't fit this prospect. B is tempting because the line usually works, but there is no household figure for him to see.
 
-**Why:** Day 3 disciplines: always project at 6%, never 7% or 8%; AIA Global Adventurous Income Fund historically achieves ~7% p.a. since inception (Brochure p.5, PS p.13).
+4. **In the policy review, a prospect, 58, has an old whole life plan whose cash value has grown slowly. Her son says, "Cash it out, it earns less than an FD." What do you do?**
+ - A) Mark it Red and surrender it now, since a slow-growing plan is money that should be working harder for her.
+ - B) Point out it also gives life cover, then take her through the switching disclosure before any change. (correct)
+ - C) Mark it Green and leave it alone, since a plan held this long has built up too much value to touch.
+ - D) Compare its growth with the PWV dividend, and move the cash value into PWV if PWV pays more.
 
-5. **What is the PWV Supplementary Charge and how long does it apply?**
-- A) 1.45% p.a. for the entire policy term
-- B) 3.60% p.a. of basic premium policy value (5-year term; 2.9% for single premium and 2-year), monthly, first 7 policy years only ✓
-- C) 5% p.a. for the first 5 years
-- D) 3% per top-up indefinitely
+ **Why:** The lesson's script says a whole life plan's slow growth comes with life cover, so the FD comparison isn't like-for-like. Before changing any policy you cover surrender charges, the cover she'd lose, fresh underwriting and that a new policy may cost more or have fewer benefits. A may end up being the right label, but surrendering before that disclosure skips the step that protects her.
 
-**Why:** PS p.4 Section 5.2 (cited in Day 3): Supplementary Charge is 3.60% p.a. of Regular Premium Policy Value, deducted monthly, first 7 policy years only.
+5. **A prospect, 57, has a hospital plan with a richer rider than she needs, and she pays her premiums monthly. How do you treat it in the review?**
+ - A) Red: surrender the hospital plan, then put the premium she saves each year into a PWV top-up instead.
+ - B) Green: leave it, since a hospital plan is always a Keep and riders aren't worth the meeting time.
+ - C) Orange: downgrade the rider today, quoting her the lesson's S$1,400 a year as her saving.
+ - D) Keep the base plan, and treat the rider and annual payment as Orange, checking real quotes in iPOS. (correct)
 
-6. **According to Day 3's fee architecture, what is the Full Surrender Charge in Year 1 and Year 8+?**
-- A) Y1 = 50%, Y8+ = 5%
-- B) Y1 = 60%, Y8+ = 0% ✓
-- C) Y1 = 100%, Y8+ = 10%
-- D) Y1 = 30%, Y8+ = 0%
+ **Why:** The lesson keeps hospital plans like HSGM, with any change made at the rider level, and lists rider changes and annual versus monthly payment (monthly costs about 2 to 3% more) as Orange. Its rider saving is illustrative, so you run the two quotes in iPOS before recommending a downgrade, which is where C goes wrong. B leaves the monthly payment cost on the table.
 
-**Why:** PS p.5 Section 5.5 (cited in Day 3): Full Surrender Charge is 60% in Y1, sliding down to 0% from Y8 onwards.
+6. **A prospect, 59, wants about S$24,000 a year from PWV payouts. Your teammate says S$350K is enough, because the fund has paid around 7% since inception. How should the numbers be worked?**
+ - A) S$350K is enough, since 7% is the fund's real track record and gives her about S$24,500 a year.
+ - B) Use 8% alone, the higher of AIA's illustration rates, so about S$300K would already cover the S$24,000.
+ - C) Show both rates: S$350K gives about S$14,000 at 4% and S$28,000 at 8%, and neither is guaranteed. (correct)
+ - D) Use 7% and tell her the capital floor will top up any year in which the payout falls short.
 
-7. **What is the minimum partial withdrawal amount and the minimum policy value remaining after withdrawal?**
-- A) Min S$500 withdrawal; min S$5,000 remaining
-- B) Min S$1,000 withdrawal; min S$10,000 remaining ✓
-- C) Min S$2,000 withdrawal; min S$20,000 remaining
-- D) Min S$5,000 withdrawal; min S$50,000 remaining
+ **Why:** The lesson has you project only at the illustration's 4% and 8%, always both, never at the fund's 7% history, and always say dividends are not guaranteed. At 4%, S$24,000 a year needs about S$600K, so S$350K leaves a gap she should see now. A leans on a past payout rate, which the lesson says is no forecast, B shows one rate alone, and D stretches the capital floor, which only sets the death benefit.
 
-**Why:** PS Section 6.4 (cited in Day 3): minimum partial withdrawal is S$1,000 and policy value remaining after withdrawal must be at least S$10,000. Partial withdrawals are allowed from Year 1 with a declining charge factor.
+7. **A prospect, 64, tells you: "If I die, my wife needs a lump sum to clear the flat. And I want my daughter as secondary insured so the plan carries on for her." How do you handle it?**
+ - A) Both work together, since his wife gets the death benefit first and the plan then carries on for his daughter.
+ - B) Name his daughter now, since a secondary insured adds a second capital floor on top of his own one.
+ - C) The goals pull apart, since with a secondary insured no death benefit is paid when he dies, so he must choose. (correct)
+ - D) Name his wife as secondary insured instead, so she gets both the death benefit and the plan itself.
 
-8. **In Q2 (death benefit), what does the client's family receive?**
-- A) The total premiums paid only
-- B) The current policy value only
-- C) The HIGHER of total premiums paid (less withdrawals) OR current policy value ✓
-- D) A guaranteed S$200,000 sum assured
+ **Why:** The lesson's catch is that with a secondary insured appointed, no death benefit is paid on his death, because the policy passes to them instead. So a lump sum for his wife and a plan that carries on for his daughter can't both come from this setup, and he has to rank them. A is the tempting reading, which assumes the death benefit is paid first.
 
-**Why:** PS p.1 Section 3.1 (cited in Q2): the death benefit is the higher of total regular premium paid plus top-ups less withdrawals, or the policy value: the "capital floor."
+8. **A prospect, 55, wants to put in money she may need for her son's wedding in year 3. What does the lesson's liquidity answer point to?**
+ - A) Put it all in, since partial withdrawals are allowed from Year 1 and the wedding money is easy to reach.
+ - B) Keep the wedding money outside, since early withdrawals are costly and the plan suits money left 8 years. (correct)
+ - C) Put it in and fully surrender in year 3, since the surrender charge has already dropped to 10% by that point.
+ - D) Put it in and skip a year of premiums for the wedding, since a premium holiday costs her nothing.
 
-9. **A prospect says: "Once I retire I'll just downgrade to a public hospital plan, so the $412K doesn't apply." Per Day 3's pre-emption script, what is the correct response?**
-- A) "That's fine, let's not discuss healthcare anymore"
-- B) "Once you downgrade, the cost drops for yourself. But what about your wife? Now we're looking at $600,000 for both of you" ✓
-- C) "You can't downgrade, it's not allowed under MAS rules"
-- D) "Public hospitals are unsafe, you shouldn't downgrade"
+ **Why:** The lesson's script says access in years 1 to 7 is there but costly: in years 1 and 2 each S$1,000 withdrawn costs another S$1,500 in charges, which is why the plan suits money left in for at least 8 years. A tempts because Year 1 withdrawals are allowed, but allowed isn't cheap. C and D get the surrender schedule and the premium holiday charge wrong.
 
-**Why:** Day 3 supplies this verbatim pre-emption: adding the spouse's premiums brings the household figure to ~$600K, which usually rebounds the prospect.
+9. **A prospect asks about fees. Your teammate says: "Just the 3.60% supplementary charge, and the welcome bonus cancels that out." What's wrong with the answer?**
+ - A) Nothing much. The supplementary charge is the main cost, so a short answer keeps the meeting moving.
+ - B) The figures are swapped. The supplementary charge is 3% a year, and the 3.60% is the top-up charge.
+ - C) Calling it a fee at all, since the supplementary charge is paid back to her in bonuses from year 8.
+ - D) It skips the other charges, and in the early years the charges run well above the welcome bonus. (correct)
 
-10. **A prospect asks: "Why not just keep my money in fixed deposit at 2.85%?" Day 3 lists three reasons. Which set is correct?**
-- A) Tax efficiency, government backing, FDIC limits
-- B) Capital floor, yield differential (~$7K/year on $200K), and FD reset risk when SIBOR drops ✓
-- C) Currency hedging, MAS regulation, banking secrecy
-- D) Higher liquidity, lower risk, faster access
+ **Why:** The lesson lists the supplementary charge, the 3% top-up charge and the age and gender rated benefit charge, plus the fund management charge and the surrender and withdrawal charges in years 1 to 7. It also says the charges in the first 7 years are well above the welcome bonus, which is why the plan suits money left in at least 8 years. A feels efficient but leaves her with the wrong cost picture.
 
-**Why:** Day 3's bonus question lists capital floor (death benefit), yield differential ($7K/year on $200K = ~$300K over 20 years), and FD reset risk as the three reasons.
+10. **A retiree, 66, says her S$150K in fixed deposits must stay intact, and the guaranteed rate is what lets her sleep at night. Does moving it into PWV fit her?**
+ - A) Yes, since the capital floor keeps her S$150K intact whatever the market does while she's alive.
+ - B) Not for that money, since the guarantee is her priority and PWV's payouts and capital aren't guaranteed. (correct)
+ - C) Yes, since the 8% illustration against 2.85% adds over S$7,000 a year, worth more to her than a guarantee.
+ - D) Yes, if she holds it for 8 years or more, since the capital becomes guaranteed once the charges stop.
+
+ **Why:** The lesson calls the FD comparison a trade-off between a guaranteed rate and a higher payout that isn't guaranteed, and PWV's capital can be lost on surrender. Its floor applies on death while the policy is in force, so A misreads it. When she has said the guarantee matters most, the trade-off goes the FD's way.
 
 ## Related
 

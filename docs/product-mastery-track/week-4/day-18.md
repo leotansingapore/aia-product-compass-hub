@@ -220,85 +220,86 @@ Those are objections. Day 4 Part 1 has the 5 conviction stories.
 ---
 
 ## Quiz
-1. **What does "unlimited" actually mean on the base UCC plan?**
-- A) Unlimited claims for the same illness
-- B) Unlimited major-stage claims across DIFFERENT critical illnesses, with a 12-month reset between claims ✓
-- C) Unlimited claims at any stage with no waiting period
-- D) Unlimited claims for cancer only
 
-**Why:** Base UCC pays unlimited major-stage claims across different CIs with a 12-month reset; same-illness recurrence requires the Enhancer rider [PS p.3, Video 2].
+1. **A client's S$200,000 UCC, without the Enhancer, paid for a major stroke three years ago and has stayed in force. She is now diagnosed with major cancer for the first time. What does UCC pay?**
+ - A) S$100,000, since any second major claim on the plan pays half of the cover
+ - B) Nothing, since without the Enhancer the base plan pays only one major claim
+ - C) Nothing yet, since a second claim needs 2 years to pass after the stroke claim
+ - D) S$200,000, since cancer is a new CI and her cover has reset to the full 100% (correct)
 
-2. **What is the Catastrophic CI Benefit?**
-- A) A 50% top-up payable on any second cancer diagnosis
-- B) A one-time additional 100% of coverage amount that does NOT reduce the base UCC coverage ✓
-- C) An automatic premium waiver for any catastrophic event
-- D) A monthly income benefit during recovery
+ **Why:** Base UCC is unlimited for major-stage claims across different CIs, and cover resets to 100% twelve months after the latest diagnosis while the policy stays in force. Cancer is a new illness for her, so it pays in full. B mixes up two ideas: the Enhancer is for the same illness coming back, and claims for different illnesses are built into the base plan.
 
-**Why:** The Catastrophic CI Benefit pays an additional 100% of coverage amount one-time, regardless of prior claims, and does not reduce the base UCC Insured Amount [Brochure p.4, Enhancer p.7-8].
+2. **A client with S$300,000 of UCC plus the Enhancer had a major heart attack paid in full. Eighteen months later she has another heart attack. What do you tell her about this one?**
+ - A) Neither pays for it, since the base has paid this illness and the relapse wait is 2 years (correct)
+ - B) The base pays S$300,000 again, since her cover reset to 100% twelve months after the claim
+ - C) The Enhancer pays S$150,000 now, since a relapse pays 50% of cover once 12 months pass
+ - D) It gets paid later, once the 2-year wait ends, since the wait only delays the payout
 
-3. **The Enhancer's Ultimate Relapse CI Benefit covers how many named conditions, and what is the cap structure?**
-- A) 3 conditions, 100% per relapse
-- B) 5 conditions, lower of 50% of cover or current insured amount per relapse, capped at 100% of base coverage in total ✓
-- C) 10 conditions, 25% per relapse, no total cap
-- D) 5 conditions, 100% per relapse, no total cap
+ **Why:** Base UCC pays each illness once per stage, up to 100% of cover, and the reset doesn't renew the same condition. The Enhancer pays when the illness comes back more than 2 years after the last admitted claim, and this one came at 18 months. D is tempting, but the relapse itself has to fall after the wait.
 
-**Why:** The Enhancer covers 5 named relapse conditions paying the lower of 50% of cover or current insured amount per relapse, with a total cap of 100% of base coverage [Enhancer p.1-2].
+3. **A client with S$200,000 of UCC plus the Enhancer has had two cancer relapses paid at S$100,000 each, both past the 2-year wait. The cancer comes back a third time, again past the wait and not at Stage IV. What does the relapse benefit pay?**
+ - A) S$100,000, since each relapse pays 50% of cover once the 2-year wait is over
+ - B) S$200,000, since the 12-month reset has restored her cover to the full 100%
+ - C) Nothing, since her relapse payouts have already reached their 100% total cap (correct)
+ - D) S$50,000, since each later relapse pays half of what the one before it paid
 
-4. **The CI per-life limit aggregated across all AIA CI policies on the same insured is:**
-- A) S$1,000,000
-- B) S$2,000,000
-- C) S$3,000,000 ✓
-- D) S$5,000,000
+ **Why:** The relapse benefit pays the lower of 50% of cover or the current insured amount per relapse, and total relapse payouts can't go past 100% of base cover. Two relapses at S$100,000 have used the full S$200,000, so there is nothing left to pay. B applies the base plan's reset, which doesn't renew the same illness.
 
-**Why:** AIA's aggregate CI per-life limit across all of their CI policies on the same insured is S$3,000,000 [PS p.11].
+4. **A client with S$150,000 of UCC plus the Enhancer, bought five years ago with no claims so far, is diagnosed with Stage IV cancer with distant metastasis. What can she expect to be paid?**
+ - A) S$150,000 from the base, since the Catastrophic benefit needs an earlier claim first
+ - B) S$300,000, the base claim plus a Catastrophic top-up that doesn't reduce her UCC cover (correct)
+ - C) S$225,000, the base claim plus a 50% relapse payout, as Stage IV counts as a relapse
+ - D) S$150,000 from the Catastrophic benefit, paid in place of the base claim for the cancer
 
-5. **For a 25-yo, S$200,000 cover, To Age 75 profile, the ECPWP rider costs roughly how much per year and produces what best-case waiver?**
-- A) ~S$50/year, ~S$10,000 waived best case
-- B) ~S$168/year, ~S$93,492 waived best case (~557x return) ✓
-- C) ~S$500/year, ~S$200,000 waived best case
-- D) ~S$1,000/year, ~S$50,000 waived best case
+ **Why:** Stage IV cancer with distant metastasis is a major-stage claim on the base plan and a Catastrophic condition under the Enhancer. The Catastrophic benefit pays an extra 100% of cover once, regardless of earlier claims, and doesn't reduce the UCC cover. C is tempting, but a relapse needs an earlier admitted claim for that illness, and this is her first.
 
-**Why:** ECPWP costs ~S$168/year (~S$15/month); claiming in year 2 of the 50-year term waives 49 × S$1,908 = ~S$93,492, roughly a 557x return on the rider [Video 7].
+5. **A prospect, 40, the sole breadwinner with two young kids, says, "I'll take a big UCC policy, so if I die my family is taken care of." Which reply is accurate and fair?**
+ - A) "It pays out your full cover if you die, so it can be the main plan your family relies on later."
+ - B) "It pays nothing at all if you die, so it does nothing for your family's plans if you're gone."
+ - C) "It pays the full cover if you die in an accident, so just pick an amount big enough for them."
+ - D) "Only an accidental death pays the full cover. Any other pays 5%, so death cover is its own need." (correct)
 
-6. **What is the worst-case ECPWP outcome (no claim ever made) over a 50-year term?**
-- A) Premium refunded in full
-- B) ~S$8,400 paid in rider premiums and never used ✓
-- C) ~S$50,000 paid in rider premiums
-- D) Rider premiums increase year-over-year
+ **Why:** UCC pays 100% of the Insured Amount on accidental death and 5% on any other death, so it's the CI layer, not the death layer. Her family's need if she dies calls for its own plan, sized in a needs analysis. C is tempting, but it plans around the one kind of death UCC pays in full.
 
-**Why:** With no claim across the 50 years, the prospect pays approximately S$8,400 in rider premiums and never uses the waiver: the trade-off in the asymmetric risk-reward framing [Video 7].
+6. **Two clients each bought UCC two months ago. One has a major heart attack, the other a major stroke, and both survive more than 7 days. What do you tell them?**
+ - A) Both can claim, since each has now passed the 7-day survival period
+ - B) Neither can claim yet, since every CI has a 90-day wait from issue
+ - C) The stroke can be claimed, but the heart attack is in its 90-day wait (correct)
+ - D) The heart attack can be claimed, but the stroke is in its 90-day wait
 
-7. **Which of the following is the correct UCC death-benefit structure?**
-- A) 100% on all deaths, capped at S$3M
-- B) 50% non-accidental, 50% accidental
-- C) 5% of Insured Amount for non-accidental death; 100% for accidental death (capped at S$5M aggregate across all prior AIA policies on same insured) ✓
-- D) Death benefit is excluded entirely
+ **Why:** The 90-day waiting period from issue applies to a named list of cardiac and cancer conditions, and heart attack is on it. Stroke isn't, so it only needs the 7-day survival period. A is tempting because both survived 7 days, but the heart attack still falls inside its 90 days.
 
-**Why:** UCC pays 5% of Insured Amount on non-accidental death and 100% on accidental death, with the accidental payout capped at S$5,000,000 aggregate across all prior AIA policies on the same insured [PS p.1-2].
+7. **Two clients with UCC are diagnosed with the same early-stage CI, and both early claims are paid. One has the Critical Protector Waiver of Premium (II), the other the Early Critical Protector Waiver of Premium (II). What happens to their premiums?**
+ - A) Only the second client's future premiums are waived, since the other rider covers only major-stage CIs (correct)
+ - B) Both clients' premiums are waived, since both riders pay out on any CI that UCC itself has paid for
+ - C) Neither client's premiums are waived yet, since both of the riders start only after a major-stage claim
+ - D) Both clients' premiums are waived, but only for 12 months, until the plan's cover has reset to 100%
 
-8. **A prospect asks: "Is UCC really unlimited?" What is the correct crisp answer?**
-- A) "Yes, completely unlimited for everything including same-illness."
-- B) "Unlimited for major-stage claims across different CIs with a 12-month reset; same-illness recurrence requires the Enhancer, which pays 50% per relapse capped at 100% of cover total." ✓
-- C) "No, capped at three claims total."
-- D) "Only unlimited for cancer."
+ **Why:** The Early Critical Protector Waiver covers 149 early, intermediate and major CIs, so an early-stage diagnosis triggers it and future premiums of the plan and eligible riders are waived. The Critical Protector Waiver covers 72 major-stage CIs only, so the first client keeps paying. B assumes the two riders match UCC's own list, and the names hint they don't.
 
-**Why:** This is the canonical Q1 scripted answer, distinguishing "different illness" unlimited claims (base) from "same illness" recurrence (Enhancer) [PS p.3, Enhancer p.1-2, Video 2].
+8. **A client holds two UCC policies of S$300,000 each and is diagnosed with early-stage cancer. What's the most she can receive for it across both policies?**
+ - A) S$600,000, since each policy pays its own full cover at the early stage
+ - B) S$350,000, as early and intermediate stages of one CI share that cap (correct)
+ - C) S$300,000, since only one UCC policy can pay for any one illness
+ - D) S$1,500,000, since the 500% cap is what limits early-stage payouts
 
-9. **A prospect asks: "What's the survival period?" Which response is fully correct?**
-- A) 7 days from diagnosis or surgery date, with separate 90-day waiting on cardiac/cancer from policy issue, plus 2-year Enhancer relapse waiting ✓
-- B) 14 days from diagnosis
-- C) 30 days from diagnosis with no other waiting periods
-- D) Survival period only applies to major-stage claims
+ **Why:** An early claim pays the lower of the current insured amount or S$350,000, and early plus intermediate payouts for the same CI are capped at S$350,000 per life across all UCC policies, so holding two doesn't double it. D confuses the per-life cap with the 500% aggregate across all CIs.
 
-**Why:** Survival period is 7 days from diagnosis or surgery; 90-day waiting on the named cardiac and cancer conditions runs from issue/reinstatement; the Enhancer's relapse benefit requires 2 years between same-illness claims [PS p.3, p.7, Enhancer p.6].
+9. **A prospect, 48, with high cholesterol, says a stent is his biggest worry. He picks S$500,000 of UCC because he thinks a stent claim would pay him that much. What's the fault in his plan?**
+ - A) None, as angioplasty is a major-stage claim, and major-stage claims pay out the full cover
+ - B) At 10% of cover, his stent claim pays S$50,000, so a bigger cover would raise it further
+ - C) A stent pays at most S$25,000 under UCC, so picking a bigger cover won't buy a bigger payout (correct)
+ - D) Only the Enhancer covers stents, so he needs that rider before any such claim can pay
 
-10. **Aileen, 35, asks: "If I get diagnosed with major cancer at year 1.5 of my UCC policy, will I be paid?" Based on the waiting period rules, what should the FC say?**
-- A) "No claim possible: the 90-day waiting period excludes all cancer claims for the first year."
-- B) "Yes, the 90-day waiting on Major Cancer is from policy issue, so 1.5 years in is well past it; you'd need to satisfy the 7-day survival period from diagnosis." ✓
-- C) "Major cancer is excluded under UCC."
-- D) "You must wait 2 years from issue to claim cancer."
+ **Why:** Angioplasty and other invasive treatment for coronary artery pays 10% of the current insured amount, capped at S$25,000. Any cover above S$250,000 hits the cap, so sizing UCC around a stent fear doesn't work. B gets the 10% right and misses the cap.
 
-**Why:** The 90-day waiting on Major Cancer applies from issue or reinstatement, so a year-1.5 diagnosis is past the waiting period; the 7-day survival period still applies, and the claim must still meet the Major Cancer definition, the exclusions and the 90-day claim filing rule [PS p.3, p.7].
+10. **A parent has the Payor Benefit on both her children's UCC policies, each with a waiver rider term to the child's age 30. A Payor claim is admitted when one child is 8 and the other is 22. How long is each child's premium waived?**
+ - A) 22 years and 8 years, since each waiver runs to the end of its rider term at age 30
+ - B) For the rest of each policy's term, since an admitted claim waives all future premiums
+ - C) Only 12 months each, until the plan's cover resets to 100% and the premiums start again
+ - D) 17 years and 3 years, since each waiver stops at the child's 25th birthday, before 30 (correct)
+
+ **Why:** For child policies, the Payor Benefit waives the child's premiums until the 25th birthday or the end of the waiver rider term, whichever is earlier. With a term to 30, the 25th birthday comes first for both. A reads the rider term as the end date and misses the earlier-of rule.
 
 ## Related
 

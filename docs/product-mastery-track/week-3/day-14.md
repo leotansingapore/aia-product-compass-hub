@@ -338,85 +338,86 @@ This is a 2-product play for clients with $200k+ household income or significant
 ---
 
 ## Quiz
-1. **What is the central conviction frame for "GPP is too expensive vs Term"?**
-- A) GPP outperforms term on first-year premium
-- B) Buying-vs-renting: term is renting, GPP is buying with a refund and lifelong cover ✓
-- C) Term has worse claims experience than GPP
-- D) GPP is cheaper than term in year 1
 
-**Why:** Day 4 Part 1 prescribes the buying-vs-renting analogy as the closest thing to a single-shot conviction frame for GPP.
+1. **A prospect, 32, says term costs a third of GPP's premium. Your teammate replies: "You're right, it's cheaper monthly. Term is renting, GPP is buying. Stop paying term and it lapses at once. Honestly, term is a waste of money." Which line breaks the lesson?**
+ - A) The first line, since agreeing term is cheaper hands the prospect the argument
+ - B) The renting line, since a housing comparison drags the talk away from insurance
+ - C) The lapse line, since GPP also lapses the moment premiums stop coming in
+ - D) The last line, since it attacks term when the lesson treats both as valid tools (correct)
 
-2. **What is the "sure-win" three-outcome framing used for the "why pay for cover I might never use" objection?**
-- A) Cancer / hospitalisation / accident: GPP pays all three
-- B) CI claim (with a CI rider) / death claim / live long and the plan builds cash value paid out at maturity at 100, with non-guaranteed bonuses ✓
-- C) Surrender / mature / claim: all three pay 100%
-- D) Term / whole life / endowment: GPP wins all three
+ **Why:** The lesson changes a sharp prospect's mind by reframing the choice: term is renting, GPP is buying, and both are valid tools for different problems. Attacking term pushes the prospect to defend it. The first three lines follow the lesson's own script, and C is wrong because GPP with cash value keeps going for a period after premiums stop.
 
-**Why:** Day 4 verbatim: claim CI you get money back, pass away your family gets money back, live long you get refund + bonuses by 65.
+2. **A prospect, 52, kids now working, wants cover only until her HDB loan is paid off in 9 years. She says whole life is overkill for her. What do you do?**
+ - A) Respect her reason and pitch term for the loan years, which keeps her trust (correct)
+ - B) Run the booster script, since the booster is the pure cover she's asking for
+ - C) Push GPP anyway, since its premium stays locked for the whole pay term
+ - D) Pick GPP with the 65 cut-off, so the booster ends soon after her loan does
 
-3. **According to the source's explicit packaging pattern, which product covers Major CI and which covers Early CI / recurring claims?**
-- A) GPP for Early CI; UCC for Major CI
-- B) GPP for Major CI; UCC for Early CI and recurring claims ✓
-- C) Both Major and Early CI inside GPP only
-- D) UCC for both, GPP only for savings
+ **Why:** She has a specific reason not to want lifetime cover, and the lesson says to pivot and pitch term in that case, since respecting the close builds trust for future referrals. B is the right script for a prospect who calls GPP overkill with no such reason. Here the permanent base would pay for a need she doesn't have.
 
-**Why:** The source verbatim states the trainer sells only Major CI inside GPP and packages Early CI / recurring claims through UCC.
+3. **A prospect, 37, earns $84k a year and holds $250k of CI cover with another insurer. He says, "I already have CI cover." What's your next move?**
+ - A) Suggest swapping the old policy for one $420k GPP, so his cover sits in one place
+ - B) Accept that he's covered, and steer the talk to GPP's cash value instead
+ - C) Show the $420k benchmark, then use the CI rider on GPP for the $170k gap (correct)
+ - D) Add $420k of new CI on GPP on top, so he ends up with twice the benchmark
 
-4. **What does GPP's TPD definition limitation mean for accident planning?**
-- A) GPP TPD covers all partial disability cases
-- B) GPP TPD is too restrictive (full disability only, e.g. lose both eyes, two limbs); a separate PA plan is required ✓
-- C) GPP TPD pays out automatically for any hospital stay
-- D) GPP TPD covers mental health and stress disability
+ **Why:** The lesson's benchmark is 5 years of income, $420k here, so his $250k leaves a $170k shortfall to layer on top. A is the replacement pitch the lesson says destroys FC trust at scale. B agrees with him to keep things smooth and leaves the gap open.
 
-**Why:** The source explicitly says don't rely on GPP for accident: definitions require severe full-disability conditions; refer to Solitaire PA or Centurion PA instead.
+4. **After your three-outcome answer, a prospect, 33, says, "So whatever happens, I get my money back, guaranteed?" What do you say?**
+ - A) "Yes. Claim or no claim, every dollar comes back to you, guaranteed."
+ - B) "Yes, and if you never claim, the cash comes back at 65 when the booster ends."
+ - C) "No. If you never claim, the premiums are gone, the same as with term."
+ - D) "Only while it's in force, and part of it is bonuses that aren't guaranteed." (correct)
 
-5. **Per the Product Summary, after age 65, TPD requires inability to perform at least how many of the 6 Activities of Daily Living?**
-- A) Any 1 of 6 ADLs
-- B) At least 2 of 6 ADLs ✓
-- C) At least 3 of 6 ADLs
-- D) All 6 ADLs
+ **Why:** The lesson's script says the plan pays out as long as it's kept in force, on death or at maturity at 100, and the maturity amount includes bonuses that are not guaranteed. A agrees with him to keep the close warm and oversells the plan. B moves the payout to 65, when only the booster drops off, and C describes term.
 
-**Why:** Product Summary Page 2 states post-65 TPD requires inability to perform at least 2 of 6 ADLs (transferring, mobility, toileting, dressing, washing, feeding) for at least 6 consecutive months.
+5. **A prospect, 35, has put $800 a month into an index fund for 8 years. He says, "I'll buy term and invest the difference." Which reply fits the lesson?**
+ - A) "Most people who try BTID give up, so you'll likely end up with neither."
+ - B) "BTID can work. GPP can sit under it as a base, so not all of it rides on markets." (correct)
+ - C) "GPP will beat your index fund over 25 years, so BTID is the weaker bet."
+ - D) "Look at the illustration, $48k in and $192k out at 100. Your fund can't promise that."
 
-6. **Per Day 4's cash-value example for the standard $200k / 3x / 25yo / drop-off 65 case, what is the approximate yield over the policy life?**
-- A) ~0.5% p.a.
-- B) ~2% p.a. ✓
-- C) ~4% p.a.
-- D) ~6% p.a.
+ **Why:** He's the disciplined investor the diversification reframe is built for: grant that BTID can work, then layer GPP as a guaranteed cover and cash value base under his market risk. D treats the illustration as a promise, but those figures rest on bonuses that are not guaranteed. A dismisses an objection the lesson says to take seriously.
 
-**Why:** Day 4 cheat sheet: ~$48k in -> ~$192k out at age 100 = ~2% p.a., ~4x multiple of money in.
+6. **You're closing a GPP with Major CI cover for a prospect, 40. She asks what happens if she gets cancer, recovers, and gets a second cancer years later. What do you do?**
+ - A) Hold off today's close until she has compared UCC, so she buys both at once
+ - B) Quote UCC as well and close both plans today, while she is keen
+ - C) Lock in Major CI on GPP today, and book a follow-up to cover UCC (correct)
+ - D) Tell her GPP's CI rider will pay out again for a second cancer later
 
-7. **Per the Product Summary, what is the Option to Purchase Additional Insurance (OPAI) cap and at what age does it expire?**
-- A) Up to S$50,000, expires at 45
-- B) Up to S$100,000, expires at 55 ✓
-- C) Up to S$250,000, expires at 65
-- D) Unlimited, never expires
+ **Why:** GPP's CI is a single claim, so the lesson locks in Major CI on GPP and leaves recurring claims to UCC, which is multi-claim, as the next conversation. B breaks the rule never to bundle UCC into the GPP close. A leaves her without the Major CI cover she has already agreed to while she shops around.
 
-**Why:** Product Summary Page 3 states OPAI is up to S$100,000 (or accumulator amount, whichever lower), exercisable within 90 days of qualifying life events, and the option must be exercised before the Insured's 55th birthday.
+7. **A prospect, 27, rides a motorbike to work. He asks if GPP's TPD would pay if a crash kept him off work for 8 months before he recovered. What do you tell him?**
+ - A) Yes, since 6 months off work is enough for GPP's TPD to pay out
+ - B) No, it needs full disability with no recovery, so a PA plan fits this (correct)
+ - C) Yes, as long as he adds the Critical Protector Life (IV) rider to GPP
+ - D) No, but HSGM handles accident cover, so he can rely on that instead
 
-8. **When a prospect says "I already have CI cover", what is the trust-building move per Day 4?**
-- A) Argue their existing CI is inadequate and replace it
-- B) Run a gap calculation against the 5-years-of-income benchmark and layer GPP only for the shortfall ✓
-- C) Refuse to write any new CI cover
-- D) Write a duplicate CI policy for the same sum assured
+ **Why:** Outside losses such as both eyes or two limbs, GPP's TPD needs him unable to do any work at all for 6 months with no chance of recovery. A crash he recovers from fails that test, so the lesson points him to a separate PA plan such as Solitaire PA or Centurion PA. A misses the no-recovery condition.
 
-**Why:** Day 4 prescribes never replacing existing CI; instead use the 5-years-of-income benchmark to size the gap and layer GPP for the shortfall.
+8. **Last month you closed a GPP for a client, 33. She now tells you she's 10 weeks pregnant, and asks about cover for her husband too. You can fit in one more meeting this month. What do you put first?**
+ - A) Mum-to-Baby, since it only does its job if it's set up before the birth (correct)
+ - B) The husband's cover, since each year he waits adds about 5% to his premium
+ - C) Neither yet, since it's better to plan for the family after the birth
+ - D) Payer Benefit, so the baby's premiums are waived if she has a CI later
 
-9. **What is the diversification reframe used against the BTID (Buy Term, Invest the Difference) objection?**
-- A) Equity markets always underperform GPP
-- B) Layer GPP as a guaranteed-cover base with cash value underneath the prospect's investment risk, not either/or ✓
-- C) BTID is illegal in Singapore
-- D) GPP returns 8% which always beats BTID
+ **Why:** Mum-to-Baby covers pregnancy complications and lets the cover pass to the child without medical underwriting, but only if it's set up before birth, so it can't wait. The husband's premium rises about 5% for each year he delays, so a few weeks costs him little and B can come next. D needs a child policy the parent is paying for, and there isn't one yet.
 
-**Why:** Day 4 Part 1 frames BTID as defensible only with discipline; GPP becomes the guaranteed floor while equities/APA handle upside: diversification, not replacement.
+9. **Four GPP clients want to add cover without a new medical check. Which of them can use OPAI today?**
+ - A) A client, 56, who got married last month and has never used the option
+ - B) A client, 38, whose first child was born five months ago
+ - C) A client, 43, who got married two months ago and has never used it (correct)
+ - D) A client, 45, who used it at his wedding and has just had a baby
 
-10. **Scenario: Your prospect is 32 weeks pregnant. Which adjacent rider is the highest-leverage cross-sell per Day 4 Part 2?**
-- A) OPAI on the prospect
-- B) Mum-to-Baby Protect rider: covers pregnancy complications and locks in the child's insurability with no medical underwriting ✓
-- C) Vitality Platinum
-- D) Premium Pass Option activation
+ **Why:** OPAI needs a qualifying event such as marriage or a child's birth, used within 90 days, before it expires at 55, and only once per policy. The 43-year-old meets all four. B's event is past the 90 days, A is past 55, and D has already used the one-time option.
 
-**Why:** Day 4 Part 2 calls Mum-to-Baby the highest-leverage rider in AIA's stack for expectant clients: covers pregnancy complications and guarantees the child's future cover with no underwriting.
+10. **A business owner, 47, with $350k household income, is buying GPP today. He mentions he wants a large estate to pass to his kids. What do you do?**
+ - A) Swap the GPP for PLP today, since PLP's higher base suits his legacy goal better
+ - B) Close GPP today, and book a separate meeting on his legacy needs and PLP (correct)
+ - C) Add PLP to today's close, so both plans start from the same date
+ - D) Pitch PLP as a guaranteed legacy floor that sits under his GPP cover
+
+ **Why:** GPP handles his spike-cover years with the booster and cash value, and PLP handles the legacy floor with a higher base sum assured, but the lesson says not to pitch PLP in the same appointment. D gets the fit right but calls PLP's cover guaranteed, and PLP is investment-linked, so it isn't. C crams a second product into the GPP close.
 
 ## Related
 

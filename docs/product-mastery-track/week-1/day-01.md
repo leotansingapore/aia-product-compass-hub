@@ -383,85 +383,86 @@ Day 5 covers each of these reframes in full as objection-handling. The point on 
 ---
 
 ## Quiz
-1. **What is AIA Pro Achiever 3.0 structurally?**
-- A) A SGD-denominated participating endowment with guaranteed cash values
-- B) A SGD-denominated Investment-Linked Policy (ILP) with no medical underwriting, covering whole life ✓
-- C) A USD-denominated universal life policy with guaranteed returns
-- D) A regular unit trust wrapped with a term insurance rider
 
-**Why:** APA is a SGD ILP issued by AIA Singapore Private Limited, needs no medical check-up or health questions (applications are still subject to AIA's acceptance), and it runs until its maturity date.
+1. **A prospect, 29, already buys unit trusts on a DIY platform and asks why she'd need APA. Which reply is accurate and fair?**
+ - A) Say APA invests 100% of each premium, while most DIY platforms take a cut off every dollar first
+ - B) Point out that APA guarantees her capital, so a crash can't pull her value down the way it can on her platform
+ - C) Tell her the Welcome and Special Bonuses don't exist on DIY platforms, and APA can sit beside what she has (correct)
+ - D) Suggest she move her unit trusts into APA, since a policy wrapper beats a platform for her long-term money
 
-2. **What is the single most common APA hot button, the driver that surfaces in the majority of APA-fit prospects?**
-- A) Faith / religion
-- B) "I want to invest, but I don't have the time or skills to DIY." And for prospects already DIY-investing, APA is positioned as a complement, not a replacement ✓
-- C) "I want guaranteed cash values"
-- D) "I want short-term liquidity"
+ **Why:** Most retail unit trusts on DIY platforms are also effectively 100% invested, so A claims an edge that isn't there. The honest difference is the bonus stack, and the lesson frames APA as a complement to DIY. B mixes up the death benefit floor with the policy value, which moves with markets and is not guaranteed.
 
-**Why:** Most APA prospects know they should be investing for retirement but lack the time, technical skill, or emotional discipline to manage a portfolio themselves. APA solves that by outsourcing the management to professional fund managers; returns are not guaranteed and the value can fall. For prospects already doing DIY: APA is the long-term retirement vehicle ($1M-$3M target) that complements their short-to-medium-term DIY trading account ($10K-$50K), not a replacement for it.
+2. **Which of these prospects does APA fit?**
+ - A) A man, 33, tired of trading at night, who can commit $500 a month and is planning for age 60 (correct)
+ - B) A woman, 40, saving for a flat downpayment in 4 years, who wants more growth than the bank gives
+ - C) A man, 52, who still wants cash values guaranteed in writing after you've walked him through the reframe
+ - D) A woman, 28, on commission, whose pay swings so much that some months she can't pay anything at all
 
-3. **In the SPIN framework, which question type intensifies the cost of inaction and is where most APA cases get made?**
-- A) Situation questions
-- B) Problem questions
-- C) Implication questions ✓
-- D) Need-payoff questions
+ **Why:** APA fits someone with a long horizon who wants to outsource the investing and can keep a regular premium going, and A has all three. The lesson says to probe the wrong-fit objections first, but a prospect who truly needs the money within 10 years (B), wants guaranteed cash values (C) or can't keep up premiums through the IIP (D) is not a fit.
 
-**Why:** Implication questions ("if your current saving rate continues for 20 years, what happens at 65?") quantify the cost of not acting. They make the implied need bigger and more urgent; need-payoff questions then turn it into an explicit need.
+3. **A prospect, 37, says his horizon is under 10 years, so APA isn't for him. What do you do first?**
+ - A) Agree and move to another product, since a horizon under 10 years rules APA out from the start
+ - B) Tell him the Premium Pass lets him pause whenever he likes, so a short horizon isn't really a problem for APA
+ - C) Show him the 8% projection at year 10 so he can see how much the plan could grow by then
+ - D) Ask what the money is for and when he needs it, and rule APA out only if he needs it within 10 years (correct)
 
-4. **What does "100% premium allocation from day 1" mean in plain language?**
-- A) AIA guarantees 100% of returns
-- B) Every dollar of premium buys units immediately, no allocation charge, no bid-offer spread ✓
-- C) The client must commit 100% of their savings
-- D) 100% of the policy is invested in equities
+ **Why:** The lesson says these objections are usually misframed, because the long-term slice should sit apart from short-term goals. Probe first, and if he does need the money within 10 years, tell him APA doesn't fit and point him to something that does. A walks away before probing, and C sells a non-guaranteed projection to someone who may need cash during the IIP.
 
-**Why:** Older-generation ILPs allocate only 50-80% in early years. Many retail unit trust platforms today are also effectively 100% invested, so the edge is against older ILPs, not against DIY platforms. APA charges zero allocation fee: every dollar buys units on day 1.
+4. **A freelancer, 30, budgets $1,100 a month for APA. She wants IIP 20 for its bigger Welcome Bonus but isn't sure her income will hold for 20 years. What do you advise?**
+ - A) Go with IIP 20, since the extra bonus is worth it and she can move to a shorter IIP later if work dries up
+ - B) Lean toward the IIP she can actually stay in, likely 10 years, since the IIP can't be changed after issue (correct)
+ - C) Pick IIP 15 as a middle path, since it keeps most of the bonus and lets her stop paying after year 15
+ - D) Choose IIP 20 and plan to take a Premium Holiday when cash is tight, since a pause in the IIP is free
 
-5. **At a $12,000/year premium on a 10-year IIP, what is the Welcome Bonus structure across Y1/Y2/Y3?**
-- A) 5% / 5% / 5% (15% total = $1,800)
-- B) 15% / 18% / 20% (53% total = $6,360) ✓
-- C) 20% / 25% / 30% (75% total = $9,000)
-- D) 10% / 10% / 10% (30% total = $3,600)
+ **Why:** The right IIP is the one the client can stay in without breaking the commitment, and the IIP can't be changed after issue, so A's fallback doesn't exist. Commission is the same across all three IIPs, so the advice comes from her cash flow, not the bonus headline. D fails because a Premium Holiday during the IIP carries a charge.
 
-**Why:** Verified from the canonical Product Summary table. The Welcome Bonus at the highest premium tier (≥$12K) and 10-yr IIP runs 15/18/20 across Y1-Y3 = 53% / $6,360 total.
+5. **A client, 47, wants to name his wife, a homemaker with no income of her own, as Secondary Insured on his $1,000-a-month APA. What do you check with him first?**
+ - A) Whether she can pass a medical check now, since she'll become the insured once he passes away
+ - B) Whether she wants the death benefit paid to her as well, on top of the policy carrying on for her
+ - C) How she would keep paying the premiums, since they stay payable after she takes over the policy (correct)
+ - D) Which of his riders should move into her name, since they carry over to her as the new insured
 
-6. **What is the Special Bonus structure?**
-- A) 3% per year for the first 10 years
-- B) 5% per year from Year 10 to Year 20; 8% per year from Year 21 onwards (on annualised premium) ✓
-- C) 8% per year for the entire policy term
-- D) One-time 10% bonus at Year 10
+ **Why:** When an SI takes over, the policy keeps running but premiums stay payable, and bonuses continue only on premiums paid. A wife with no income needs a plan for that, or the continuity he wants won't last. A is wrong because the SI needs no new medical underwriting, and D because riders end when she takes over.
 
-**Why:** The Special Bonus is a loyalty bonus paid on each regular premium received from the 10th annual premium onwards, so it stops whenever premiums stop, calculated on annualised regular premium (not policy value).
+6. **A prospect, 38, wants his wife to keep the plan running if he dies. He also asks to set up a nomination of beneficiary for her at signup. What do you advise?**
+ - A) Set up the nomination now and add her as Secondary Insured later on, since both can be done at any time
+ - B) Set up the nomination only, since naming her as beneficiary keeps the policy running just like an SI
+ - C) Name their son, 17, as Secondary Insured instead, so the plan stays in the family for longer
+ - D) Appoint her as Secondary Insured and hold off on a nomination, since an existing nomination blocks an SI (correct)
 
-7. **The Secondary Insured option means:**
-- A) The beneficiary inherits cash equal to the policy value
-- B) When the original Insured dies, the policy continues with the Secondary Insured as the new Insured: no death benefit is paid out, the plan keeps running ✓
-- C) The Secondary Insured is the policy holder, not the insured
-- D) The Secondary Insured is automatically the legal heir
+ **Why:** An SI can't be appointed if the policy already has a nomination of beneficiary or a trust, so A closes the door he wants open. Without an SI, the death benefit is paid out instead of the policy carrying on, so B gives him the opposite of what he asked for. C fails because a child must be below 16 to be appointed.
 
-**Why:** The Secondary Insured is a separate appointment from the beneficiary. On the original Insured's death (with SI appointed), the policy continues. The policy continues until the original maturity date or the SI's age 100, whichever is earlier; premiums stay payable, bonuses apply only to premiums paid, and any dividends are not guaranteed.
+7. **A client, 35, is in year 6 of a 10-year IIP and has earned one Premium Pass. She's just been retrenched and expects 6 months without pay. What's the better route?**
+ - A) Use the Premium Pass. The IIP stretches by the months she skips, and those months earn no bonus (correct)
+ - B) Take a Premium Holiday instead, since pausing during the IIP costs her nothing at all as long as she resumes later
+ - C) Surrender the plan now and start a fresh one once she's back at work, so she isn't stuck paying
+ - D) Make a partial withdrawal to cover the 6 months of premiums, since withdrawals are free from year 3
 
-8. **What is the supplementary charge structure?**
-- A) 3.9% p.a. on regular premium policy value, for the entire policy term
-- B) 3.9% p.a. on regular premium policy value, for the first 10 policy years only, drops to 0% from Year 11 ✓
-- C) 1.2% p.a. perpetual
-- D) 5% one-time at issue
+ **Why:** A Premium Pass skips up to 12 months with no Premium Holiday Charge and no supplementary charge, at the cost of a longer IIP and no bonus on the skipped premiums. B is wrong because a Premium Holiday during the IIP carries the Premium Holiday Charge. C and D both trigger charges that apply during the IIP.
 
-**Why:** The 3.9% p.a. supplementary charge is heavy early but disappears at Year 11. It stops once the 11th annual premium is paid, but fund management charges still apply for the life of the policy, so total costs never fall to zero.
+8. **A client, 62, has paid $90,000 in premiums and withdrew $10,000. After a crash his policy value is $65,000, and he has no Secondary Insured. What would his family get if he died now?**
+ - A) The $65,000 policy value, since the payout follows the market on the day of death
+ - B) $80,000, his premiums less the withdrawal, since the floor pays that when it beats the value (correct)
+ - C) $90,000, the full premiums he paid, since withdrawals don't count against the capital floor
+ - D) $55,000, the policy value less his withdrawal, since withdrawals come off the final payout
 
-9. **A prospect says "my wife wouldn't know what to do with all this if anything happened to me." Which APA differentiator do you lead with?**
-- A) The supplementary charge structure
-- B) The Secondary Insured feature: she inherits a managed policy that AIA keeps running, not a cash lump sum she has to figure out ✓
-- C) The 100% allocation
-- D) The IIP table
+ **Why:** On death the beneficiary gets the higher of total premiums plus top-ups less withdrawals, or the policy value. Here that's $90,000 less $10,000, which beats the $65,000 value. C forgets that withdrawals reduce the floor, and A is what a DIY portfolio would pay, which is the gap the floor closes.
 
-**Why:** This is the spouse-protection prospect (archetype #5). Their dominant hot button is loved-ones + fear. The Secondary Insured feature maps directly to that pain. Don't lead with structural features that don't address their actual worry.
+9. **Your teammate's plan for a saver, 58, whose fact-find shows a low to medium risk profile: the Self-Select Adventurous index fund, because its low charge makes the BI look best. What do you tell your teammate?**
+ - A) It's fine, since Self-Select is the default in practice and a lower charge helps her returns over time
+ - B) Move her to the AIA Elite Adventurous fund instead, since AIA-managed funds suit anyone who is near retirement
+ - C) Keep the fund but tell her switching is free, so she can move later if the swings get too much for her
+ - D) Match the fund to her risk profile and horizon, such as Elite Conservative; a low charge is never the reason (correct)
 
-10. **A prospect who fits the wrong-fit list for APA (wants liquidity, guaranteed cash values, sub-10-year horizon), what's the right move?**
-- A) Sell APA anyway and emphasise dividends
-- B) Be upfront about who APA isn't for, recommend an endowment or fixed deposit instead, and use the cushion-before-disqualifier pattern ✓
-- C) Lower the premium until it fits
-- D) Switch them to Elite Conservative and proceed
+ **Why:** The lesson's rule is to match the fund to the client's risk profile and time horizon from the fact-find, and never to pick a fund for how good it makes the BI look. C tempts because switching is free, but it still puts her in a fund that doesn't match her profile from day one.
 
-**Why:** APA does not suit prospects who need short-term liquidity, guaranteed cash values or fixed returns, or who have a horizon under 10 years: surrender charges during the IIP run as high as 100% and returns are not guaranteed. The cushion line ("honestly... isn't for everyone") before the disqualifier is what makes the prospect lean in instead of pull back.
+10. **You've covered a prospect's savings, CPF and investments. She's been meaning to start on retirement for years but feels no urgency. Which question comes next?**
+ - A) If you keep going the way you are for another 20 years, what does life at 60 look like for you? (correct)
+ - B) Would a plan that builds toward your retirement on autopilot take that worry off your mind for good?
+ - C) Can I show you how APA's Welcome Bonus stacks up for you over the first three policy years?
+ - D) Roughly how much do you set aside each month right now, and where does that money go today?
+
+ **Why:** Her need is still implied: she knows she should act but doesn't feel the cost yet. Implication questions make that cost concrete, and the lesson says that's where APA cases get made. B is a need-payoff question, which works once the problem feels big to her, and D repeats facts you already have.
 
 ## Related
 

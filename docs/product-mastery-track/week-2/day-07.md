@@ -256,85 +256,107 @@ If you're approaching the 30-minute mark and still in Phase 4 (linearisation), y
 ---
 
 ## Quiz
-1. **The 25X rule converts a monthly retirement need into what?**
-- A) The minimum hospital plan sum assured
-- B) The portfolio target needed so that passive income can replace expenses ✓
-- C) The Insured Amount on PLP, divided by 25
-- D) The number of years of premium required
 
-**Why:** Monthly expense × 12 × 25 = portfolio target, the corpus needed for passive income to exceed monthly expenses [Video 14, Day 2 Part 1].
+1. **A prospect, 39, says she just wants to "retire comfortably, nothing fancy." You're anchoring on her goal. What do you do next?**
+ - A) Suggest S$400 a month, the top of the budget table, so she builds enough
+ - B) Ask what monthly income she needs from 65, then times it by 12 and by 25 (correct)
+ - C) Show her the age-100 projection so she can see how big the pot could get
+ - D) Assume about S$2,000 a month for her and work out the target from that
 
-2. **What is the correct order of the 5-step pitch flow?**
-- A) Illustrator → Anchor → Choose → Linearise → Juxtapose
-- B) Anchor → Juxtapose → Illustrator → Linearise → Choose ✓
-- C) Choose → Illustrator → Anchor → Linearise → Juxtapose
-- D) Anchor → Illustrator → Juxtapose → Choose → Linearise
+ **Why:** The anchor turns a vague wish into a number she owns: monthly need, times 12, times 25, gives her portfolio target, and that number then drives the insured amount. D uses the right maths on a figure you picked for her, so the goal is yours and won't hold when she weighs the cost. C jumps to the illustrator before there's a goal to measure it against.
 
-**Why:** Anchor on the goal, juxtapose vs an inferior alternative, walk the iResource illustrator, linearise the return into a monthly profit, close on two budget options [Day 2 Part 2].
 
-3. **The three qualifying conditions for PLP, in order, are:**
-- A) Age, gender, marital status
-- B) 10+ year horizon and non-guaranteed-returns tolerance, protection foundation mapped, financial picture clear ✓
-- C) Singapore citizen, employed, non-smoker
-- D) Has term cover, has hospital cover, earns above S$100K
 
-**Why:** The fact-find qualifies in this order: horizon and risk tolerance, then protection foundation, then financial picture [Day 2 Part 1].
 
-4. **Which is one of the 5 disqualifying conditions for PLP?**
-- A) Prospect prefers a single-premium top-up
-- B) Prospect already has GPP
-- C) Prospect can't afford the S$100/month minimum or wants short-term liquidity ✓
-- D) Prospect is older than 50
+2. **A prospect, 29, is keen on PLP after your sketch. In the fact-find you learn she has no hospital plan at all. What's your move?**
+ - A) Close PLP today while she's keen, and add a hospital plan at her first review
+ - B) Drop PLP for good, since someone with no hospital plan isn't ready for an ILP
+ - C) Raise her PLP cover so a hospital stay can be paid from the insured amount
+ - D) Sort the hospital plan first in its own appointment, with PLP as the next step (correct)
 
-**Why:** The 5 disqualifiers include pure investment only, DIY/robo, totally risk-averse, sub-S$100/month budget, and short-term liquidity needs [Video 14].
+ **Why:** Condition 2 puts the foundation, hospital, accident and base CI or death cover, in place before PLP is layered on, and the lesson calls skipping it malpractice. Its script books a separate appointment for HSGM while still talking about PLP as a plan. A feels like good selling but leaves her exposed in the meantime. B overcorrects, since the lesson keeps PLP on the table.
 
-5. **According to the budget-to-coverage table, S$300/month maps to roughly how much coverage?**
-- A) S$50,000
-- B) S$100,000
-- C) S$150,000 ✓
-- D) S$300,000
 
-**Why:** The pre-iPOS sense-check: $200 → $100K, $300 → $150K, $400 → $200K [Video 5].
 
-6. **The linearisation example: $942,800 - $162,000 = $780,800, divided over 45 years and 12 months equals what monthly profit?**
-- A) $445/month
-- B) $945/month
-- C) $1,445/month ✓
-- D) $2,445/month
 
-**Why:** ($942,800 - $162,000) / 45 / 12 = $1,445/month, the felt monthly profit on $300/month of premium [Video 14].
+3. **A prospect, 44, likes PLP but wants to stop paying after six years, when his son starts university. What do you do?**
+ - A) Sell PLP and plan a premium holiday from year 6, since his cover carries on
+ - B) Sell PLP on Max, since its value should pass the insured amount by year 6
+ - C) Explain the early charges, then look at APA or term/GPP for the shorter run (correct)
+ - D) Sell PLP, since the No-Lapse Privilege keeps him covered for 10 years anyway
 
-7. **The minimum policy value that must remain after a partial withdrawal is:**
-- A) S$100
-- B) S$500
-- C) S$1,000 ✓
-- D) S$5,000
+ **Why:** Condition 1 needs a horizon of at least 10 years, because the early years carry heavy premium charges and pulling out before year 10 means taking a hit. When the answer is no, the lesson pivots to APA or to term or GPP. D is the trap: the privilege only holds if every premium is paid, so stopping at year 6 ends it. A has the same flaw, with charges still coming out of a small early value.
 
-**Why:** Minimum partial withdrawal is S$1,000 and minimum balance after withdrawal is S$1,000 [PS p.6].
 
-8. **A prospect says "Let me think about it." What is the urgency framing from Video 11?**
-- A) Pressure them with a fake deadline that the price increases tomorrow
-- B) Three reasons: more years for the money to potentially grow (not guaranteed), cover starts while younger and healthier, and standard underwriting terms are more likely ✓
-- C) Tell them PLP will be discontinued next quarter
-- D) Offer to waive the Year-1 premium charge
 
-**Why:** The urgency framing is three numerical reasons, no emotional pressure [Video 11, Day 2 Part 2].
 
-9. **A prospect asks "Why not buy a 25-year savings plan that gives me $87K?" The correct juxtaposition is:**
-- A) "$87K beats anything PLP gives. Buy the savings plan"
-- B) "After 25 years, $87K isn't anywhere near a $2M retirement goal, and you'll still need another savings plan to redeploy that $87K" ✓
-- C) "Savings plans always lose money. Avoid them"
-- D) "Buy both at the same time"
+4. **A prospect, 31, invests through a robo-advisor and enjoys running it herself. She has no CI cover. How do you handle PLP?**
+ - A) Leave her investing alone and look at protection, like GPP or HSGM (correct)
+ - B) Show her that PLP can beat her robo-advisor's returns over 30 years
+ - C) Pitch PLP on Pro Adventurous, so it matches the way she likes to invest
+ - D) Move her robo-advisor money into APA, since what she wants is investment
 
-**Why:** The juxtaposition shows the savings plan falls far short of the 25X retirement target and forces a redeployment problem at maturity [Video 5].
+ **Why:** The lesson lists DIY and robo-advisor investors among the five disqualifiers, and says to sell HSGM or GPP for protection only. Her gap is CI cover, so that's what you solve. B and C pick the product before the need and argue with a setup she's happy with. D applies the pure-investment pivot to someone who already invests the way she likes.
 
-10. **Scenario: You're 30 minutes into a meeting and still in Phase 4 (linearise). The prospect is fading. What is the disciplined move?**
-- A) Push through all 5 phases and demand a decision today
-- B) Compress to one budget option, lock the principle, and book delivery for the next session: better to close in two visits than lose in one ✓
-- C) Switch products to APA on the spot
-- D) Drop the price
 
-**Why:** The pacing rule: don't burn the close. Compress, lock the principle, book the second visit [Day 2 Part 2].
+
+
+5. **Your teammate tells a prospect, 47: "S$300 a month gets you S$150,000 of cover," and puts it in writing before running iPOS. What is most likely to happen?**
+ - A) iPOS confirms it, since the budget table already allows for each prospect's age
+ - B) iPOS gives a different figure for her age, and he has to take his promise back (correct)
+ - C) iPOS rejects the case, since S$300 a month is under the plan's minimum premium
+ - D) Nothing changes, since the two-budget close only needs a rough number to work
+
+ **Why:** The lesson calls the budget table a rough check before iPOS, because cover per dollar depends on age. Its own 20-year-old examples get S$200,000 for S$200 a month. Her real figure comes from iPOS, so promising the table's number first sets up a correction. A reads the table as a rate card, which it isn't.
+
+
+
+6. **The illustration shows a prospect about S$1,200,000 at age 100 on S$250 a month over 40 years. She looks blank. What do you do next?**
+ - A) Repeat the S$1.2 million slowly, since a big number sells itself once it lands
+ - B) Tell her the plan pays S$2,250 a month from today, more than most pay rises
+ - C) Have her work out the gain over 40 years: about S$2,250 a month if the rate holds (correct)
+ - D) Skip ahead to the two budget options, since figures that far out don't move people
+
+ **Why:** Linearising turns a distant total into a monthly figure she can feel: total return minus premiums of S$120,000, divided by 40 years, divided by 12. Her own hands on the calculator make the number hers, and the projection stays non-guaranteed. B turns an average gain into a payout that starts now, which is untrue. D skips the step the lesson calls the conversion lever.
+
+
+
+
+7. **A prospect, 42, has a 20-year savings plan that pays about S$60,000 at maturity. Her retirement target works out to S$1.5 million. How do you juxtapose?**
+ - A) Ask if S$60,000 in 20 years gets near S$1.5 million, and where it goes after (correct)
+ - B) Tell her savings plans are a poor product and she should stop hers this month
+ - C) Tell her PLP at the same premium will hit her S$1.5 million target for sure
+ - D) Skip the comparison and go straight to the illustrator with PLP's numbers
+
+ **Why:** The juxtaposition sets her goal beside what the alternative delivers and lets her see the gap through your questions, including where the maturity money goes next. The lesson's rule is to show the trade without bashing the alternative. B runs her plan down, and C promises a projection that isn't guaranteed.
+
+
+
+
+8. **Your teammate always runs all five phases in one sitting, even when meetings pass 40 minutes. What is most likely happening to her closes?**
+ - A) She closes more, since every prospect sees the full linearisation before deciding
+ - B) Her close rate rises, since a prospect who's sat 40 minutes feels he owes her a yes
+ - C) Little changes, since the two-budget close works however long the meeting runs
+ - D) She loses some who tune out late in Phase 4, who a second visit could have closed (correct)
+
+ **Why:** The pacing rule says that near the 30-minute mark and still in Phase 4, you're losing them, and closing in two visits beats losing in one. Pushing on costs her the prospects who stopped listening, when booking a second session would have kept them. A is tempting because linearising is the conversion lever. It can't land on someone who has tuned out.
+
+
+9. **A prospect, 29, says: "I'll start PLP at 39, when I earn more. I'll just pay double then to catch up." Which reply is accurate and fair?**
+ - A) "Doubling can't buy back 10 years of potential growth, and at 39 standard terms are less sure" (correct)
+ - B) "Fair point, doubling at 39 gets you to the same place in the end, so let's diary a call then"
+ - C) "Starting at 39 locks in a lower guaranteed return, so even doubling won't close that gap"
+ - D) "And if something happens to you before 39, your family gets nothing at all. Is that okay?"
+
+ **Why:** The lesson's reasons to start now are time and health: money started earlier has more years to potentially grow, and applying younger and healthier makes standard terms more likely. Doubling the premium later fixes neither, since it can't add back years or undo a change in health. B agrees to keep him happy and skips both reasons. D is the emotional pressure the lesson rules out.
+
+10. **A business owner, 55, says his main reason for PLP is what his kids will inherit. Your fact-find has his income, horizon, risk tolerance and foundation, but no legacy figure. What is most likely to go wrong?**
+ - A) Little changes, since his 25X retirement target covers what he'll leave
+ - B) You can't size the insured amount, so the close fumbles until you ask (correct)
+ - C) iPOS works out a legacy figure from his income once you submit the case
+ - D) You can size it off the budget table instead, since it maps cover to budget
+
+ **Why:** For estate-planning prospects the anchor is a legacy figure, and the lesson says that number drives the insured amount. Its checklist warns that if anything is missing, the close fumbles, so go back and ask. A mixes up the two anchors, since 25X sizes retirement income and says nothing about what his kids receive. D swaps his need for a rough budget check.
 
 ## Related
 

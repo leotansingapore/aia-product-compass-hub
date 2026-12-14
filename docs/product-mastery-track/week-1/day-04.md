@@ -472,69 +472,69 @@ The general rule: take these objections seriously. If the horizon really is unde
 
 ## Quiz
 
-1. **The Perfect / Imperfect / Partially Perfect frame is used to handle which objection?**
-- A) "Fees are too high"
-- B) "I'll just buy S&P500" ✓
-- C) "I want my dividends now"
-- D) "Other companies have lower charges"
+1. **A prospect, 27, holds only an S&P 500 ETF and says, "US stocks always win, so why spread out?" What's your best next move?**
+ - A) Show him the 2003 to 2013 numbers right away, to prove US stocks don't always win
+ - B) Ask whether he'd bet his retirement on US stocks beating every region, every decade (correct)
+ - C) Agree that US stocks are strong and move on to the bonuses, to keep the meeting moving
+ - D) Tell him 100% in one index is reckless and that APA is the safer choice for his money
 
-**Why:** The frame is the central conviction story for the S&P500 objection: Perfect (perfect timing across asset classes and geographies, doesn't exist), Imperfect (one geography, one asset class, all the time = the riskiest portfolio), Partially Perfect (diversified across asset classes and geographies, what APA's underlying mandate gives you). You're not attacking S&P500; you're questioning the assumption that 100% US equity is the rational default.
+ **Why:** A sharp prospect rarely changes his mind because you argued with him. The lesson's move is to cushion, then ask questions that surface the assumption he hasn't noticed: one asset class, in one geography, all the time. Option A argues the position head-on, and the lesson tells you to skip that move.
 
-2. **The volatility math at the heart of the S&P500-vs-APA debate is roughly:**
-- A) 11% S&P500 vs 21% APA
-- B) 21% S&P500 vs 11% APA ✓
-- C) 30% S&P500 vs 15% APA
-- D) Same volatility, different returns
+2. **A prospect, 30, says, "A 40% drop doesn't scare me. I'd just hold." How do you use the volatility numbers with him?**
+ - A) Repeat the 42% drawdown figure until he admits a drop that size would worry him
+ - B) Leave the numbers out, since he's already told you a big drawdown doesn't bother him
+ - C) Say it's likely twice in 40 years, on a much bigger pot, and ask if he'd really hold (correct)
+ - D) Tell him APA's 11% volatility means his policy value can't fall by more than about 20%
 
-**Why:** S&P500 has ~21% 10-year volatility (and ~42% 2-SD drawdown). APA's diversified international fund is ~11% (with ~20% 2-SD drawdown). About half the volatility through diversification, though expected returns are typically lower than 100% equities and are not guaranteed. Memorise both numbers; recite them as a pair.
+ **Why:** The lesson uses the math as a calm reference: over 40 years a 1-in-20-year drawdown comes roughly twice, and in his 50s it would hit a far bigger portfolio than he has today. What matters is whether he'd actually hold through it, which is different from saying so on paper. D turns a volatility estimate into a floor, and APA can still fall in value.
 
-3. **A prospect says "I want my dividends now, not at 65." The closing math number you anchor to is:**
-- A) $300,000 cost over 10 years
-- B) $700,000 cost over 30 years
-- C) $1.3 million cost end-to-end ✓
-- D) $3 million cost end-to-end
+3. **A prospect, 29, runs her own ETF portfolio on IBKR and says, "Why pay for APA when I can do this myself?" Which reply is most likely to move her?**
+ - A) "Fair, ETFs are a good tool. Could you keep picking and rebalancing them for 40 years?" (correct)
+ - B) "ETFs are risky for beginners, so it's safer to leave this to a professional like me."
+ - C) "APA costs less than any ETF platform from year 1, so doing it yourself doesn't add up."
+ - D) "Let me show you the welcome bonus table first, since bonuses are what ETFs can't give."
 
-**Why:** Manulife with-dividends finishes at ~$490k (4.9x). APA with reinvested dividends finishes at ~$1.8M (18x). In that training scenario the gap is $1.3M, but it compares two different plans at illustrated, non-guaranteed rates, so it is not a measured cost of taking dividends; confirm any figure with fresh BIs. The script is "Would you prefer dividends now when you're earning 6k/month and don't need it, or in the future when you actually need it?" The number, $1.3M, is what makes the close land.
+ **Why:** The lesson concedes that ETFs are a good tool, then asks the 40-year question. Would she still do this work every week, through every market panic and job change, for 40 years? Most prospects answer no, and then APA doing that part makes sense. B tells her she isn't capable, and a sharp prospect digs in when you argue with her. C is false, since the 3.9% supplementary charge runs for the first 10 years.
 
-4. **AIA's perpetual supplementary charge **after** the Initial Investment Period (IIP) is:**
-- A) 0% ✓
-- B) 0.6%
-- C) 0.7%
-- D) 1.2%
+4. **A prospect named FWD Invest Plus, and your teammate builds her a four-row side-by-side. Which row breaks the lesson's disclosure pattern?**
+ - A) The line showing that FWD Invest Plus costs less than APA in the first few years
+ - B) The 40-year fund values for all three insurers, labelled as a training scenario
+ - C) FWD's 1.2% supplementary charge, shown running for life from year 3 onwards
+ - D) Manulife's post-IIP charge, which he quoted from memory to fill in the table (correct)
 
-**Why:** AIA's 3.9% supplementary stops once the 11th annual premium is paid, whichever IIP the client picks. FWD Invest Plus charges a **1.2% supplementary lifelong from month 25 onwards**; FWD Invest First Max sits at **1.2% from year 21 onwards** as its accumulation charge taper. iFAST runs at roughly 1% perpetually. None of them switch off. AIA's does. On a $1M pot at year 30, FWD Invest Plus's 1.2% is $12k/year forever; AIA's is $0. This is the close on "other companies have lower charges": show the lifelong side-by-side, not the day-1 number. (Source: `APA-Competitor-Analysis.pdf`.)
+ **Why:** The pattern is like for like from each insurer's current documents, with illustrative rows labelled and the other plan's strengths shown too. The lesson says to quote Manulife only with the latest brochure in hand, so a figure from memory is the one row the prospect can't trust. A feels like it hurts your case, but showing where FWD is stronger is part of what makes the comparison believable.
 
-5. **The break-even logic that handles "the 3.9% fee is too high" rests on what?**
-- A) AIA's IRR is always higher than competitors from year 1
-- B) The 3.9% supplementary ends at year 10 while the 5% and 8% bonuses compound perpetually ✓
-- C) The charge is tax-deductible
-- D) AIA waives the supplementary on early surrender
+5. **A client, 33, has APA in a dividend-paying fund. She doesn't need the income, and cash payouts would just sit in her savings account. Should she take them?**
+ - A) Yes, take them now, since cash in hand today is worth more than cash decades away
+ - B) Hold off on any view until a fresh BI is run, since the gap varies from case to case
+ - C) No, reinvest until she needs the income, since payouts leave less invested to grow (correct)
+ - D) Leave them in, since her special bonus stops for good once she takes any payout
 
-**Why:** The acknowledge-and-walk-break-even response doesn't argue that 3.9% is small. It concedes the cost up front, then shows the structural inversion. Years 1-10 you pay 3.9%. Year 11 onward you pay 0% supplementary while collecting 5%/8% special bonus on annualised premium. The break-even crossover is engineered into the product around year 34 at $12k/year, and after that, cumulative bonuses exceed cumulative supplementary charges, as long as premiums keep being paid; fund management and benefit charges still apply.
+ **Why:** Dividends left in the plan buy more units, and those units keep growing with the fund, so the lesson's principle is to delay payouts until she needs the income. Her payouts would sit idle in savings, which buys short-term comfort with long-term growth. D sounds right, but the special bonus is a percentage of her regular premium and keeps coming while she keeps paying. A fresh BI confirms the exact gap, and the principle holds before it, so B only delays the answer.
 
-6. **The single line that handles ~80% of generic pushback ("DIY is cheaper / S&P500 is better / fees are high") is:**
-- A) "Trust the process. APA is the gold standard"
-- B) "Buy S&P500 too. Put it at the top of your pyramid where you can take risk. APA is the foundation, the part you don't touch. Different jobs." ✓
-- C) "AIA has been around for over 100 years"
-- D) "You'll regret not starting today"
+6. **A client has just paid her 3rd annual premium on a 10-year IIP. She wants $2,000 for a holiday and has $5,000 in savings. What do you suggest?**
+ - A) Use the savings, since a withdrawal now cancels about $8,000 more of her policy value (correct)
+ - B) Withdraw from the policy, since all her premium was invested and it's her money to use
+ - C) Take a premium holiday instead, since skipping a payment costs nothing during the IIP
+ - D) Withdraw from the policy, since a partial withdrawal costs less than surrendering would
 
-**Why:** The reframe collapses the false binary. You're not asking the prospect to choose between APA and S&P500. You're slotting them into different jobs in the same pyramid. Prospects accept "complement, not compete" almost every time and the objection dissolves without a fight. Memorise this line; it's the universal de-escalator.
+ **Why:** In year 3 the partial withdrawal factor is 4.000, so taking $2,000 out cancels about $8,000 more of her policy value, the same as the 80% surrender charge that year, while her savings cost nothing to use. B is the tempting one: every dollar is invested from day one, and that is why AIA earns through early-exit charges like this.
 
-7. **Once an APA case is closed and the client is comfortable, the cross-sell sequencing that maximises lifetime value is:**
-- A) Bundle PWV, HSGM, and riders into a single follow-up appointment to lock in the case
-- B) Layer riders onto APA first, then HSGM and PWV across **separate** appointments ✓
-- C) Wait 12 months before raising any cross-sell to avoid pressure
-- D) Pitch PWV first because it has the highest premium
+7. **You tell a prospect, 28, "Cancel within 14 days and you get every dollar back." Markets fall the week after her policy is issued, and she cancels. What happens next?**
+ - A) She gets her full premium back, since the free-look covers her against any loss
+ - B) She gets back less than she paid, and she feels misled by what you told her (correct)
+ - C) She can't cancel, since the free-look only runs until the policy is issued
+ - D) She gets back more than she paid, since the refund adds her welcome bonus
 
-**Why:** Cross-sell logic (not covered in this lesson): once objections are handled, the next move is adding suitable riders, since the APA regular premium itself cannot be increased later, and pairing with HSGM for medical and PWV as the ILP capstone. **Always separate appointments** so each conversation has the space it needs. Bundling collapses everyone into a confused review and kills momentum; waiting 12 months wastes the trust window you just earned.
+ **Why:** The free-look refund is her premium adjusted for any change in the value of the funds, less any medical fees, so after a fall she gets back less than she paid. That's why the lesson has you explain it properly to every client at the point of sale. A is what you told her. That's the problem.
 
-8. **The disclosure pattern that builds (rather than burns) credibility on the "other companies have lower charges" objection is:**
-- A) Show only AIA's numbers and let the prospect compare on their own
-- B) Compare AIA side-by-side with named competitors using like-for-like rows ✓
-- C) Refuse to discuss competitors and stay focused on AIA's strengths
-- D) Quote competitor weaknesses without naming them
+8. **A fresh grad, 23, earning $2,800 a month, says $200 a month would be tight once she's given her parents their share. What do you do?**
+ - A) Sign her up at $200 now, since starting young matters more than a few tight months
+ - B) Offer a premium below $200 for now, and plan to raise it once her pay goes up later
+ - C) Go through her monthly outflow with her, and if $200 still stretches her, say wait (correct)
+ - D) Tell her APA isn't for her and move on, since she's raised affordability herself
 
-**Why:** "Don't show AIA charges in isolation. Always compare with competitors so AIA looks better." When a prospect names a competitor, pull out the relevant verified row (perpetual fee, welcome bonus) and show it side-by-side, and label any illustrative rows (15-yr cash value, 40-yr IRR) as training scenarios, not the client's BI. Numbers do the persuasion; the disclosure itself signals confidence and reframes you from "salesperson" to "consultant who's done the homework." Refusing to compare (C) reads as evasion. Quoting unnamed weaknesses (D) reads as smear.
+ **Why:** The lesson takes this objection seriously both ways. Look at her monthly outflow together, since the $200 is often there, but if it would stretch her, waiting is better: the plan only works if she can keep paying through the whole IIP, and stopping early is costly. A sounds like good advice about starting young, but a premium she can't hold leaves her facing the early-exit charges.
 
 ---
 

@@ -200,85 +200,86 @@ The script for cancer-history prospects:
 ---
 
 ## Quiz
-1. **What is HSGM, in one sentence?**
-- A) A lump-sum payout for critical illness
-- B) An Integrated Shield Plan (IP) issued by AIA that tops up MediShield Life and pays the hospital directly ✓
-- C) A personal accident plan for outpatient injuries
-- D) A whole-life policy with a hospitalisation rider
 
-**Why:** HSGM is an IP, the private top-up that lets the prospect upgrade ward class and access private hospitals; it pays the hospital, not the client.
+1. **A friend, 34, has only MediShield Life. He says he'd just pick an A-class ward in a public hospital, so he doesn't need a private plan. Which reply is accurate?**
+ - A) "You're right. MediShield Life covers any ward in a public hospital, so A-class is fully taken care of."
+ - B) "Then you need HSG Max A, since any ward above B2 counts as private and only Plan A covers that."
+ - C) "MediShield Life is sized for B2 and C-class, so an A-class bill gets pro-rated. HSG Max B covers that ward." (correct)
+ - D) "MediShield Life pays nothing at all for A-class wards, so you'd be paying that entire bill on your own."
 
-2. **Which HSGM tier covers any standard ward in a private hospital?**
-- A) HSG Max B Lite
-- B) HSG Max B
-- C) HSG Max A ✓
-- D) MediShield Life
+ **Why:** MediShield Life is sized for B2 and C-class bills and pro-rates anything above that. So the gap opens when the ward goes up, even in a public hospital. HSG Max B covers an A-class ward or lower in a public hospital, which fits what he described. B is the tempting one, but Plan A is the private-hospital tier and more than he asked for.
 
-**Why:** HSG Max A is the private-hospital tier; B is A-class public; B Lite is B1-class public (4-bedder).
+2. **Early on, a prospect, 47, said he'd want to pick his own surgeon if he ever got cancer. Now he says, "I'm fine with C-class, I don't need to pay for upgrades." What do you do?**
+ - A) Play back what he said about picking his own surgeon, and ask if that's a case where he'd want the choice. (correct)
+ - B) Take him at his word, tell him MediShield Life on its own is enough, and wrap up the meeting right there.
+ - C) Go straight into the value stack for HSG Max A, since he clearly needs private cover, whatever he says now.
+ - D) Suggest HSG Max B Lite as a cheap middle ground, so he gets some upgrade without paying much for it.
 
-3. **The core distinction between HSGM and a CI plan is best stated as:**
-- A) HSGM is cheaper than CI
-- B) "CI payout is used to pay you. Hospital payout is used to pay the hospital." ✓
-- C) CI is reimbursement; HSGM is lump sum
-- D) Only HSGM covers cancer
+ **Why:** The lesson's test is whether there's even one scenario where he'd want to choose his doctor or room, and he has already named one. Playing it back lets him decide with both of his own statements in view. B would be right if he truly only wanted C-class care, but it ignores what he told you. C and D jump to a product before he has settled the need.
 
-**Why:** CI is a lump-sum payout to replace lost income; HSGM is reimbursement that pays the bill. They solve different problems.
+3. **A prospect, 41, says, "I already have a CI plan that pays S$150K. If I'm warded, I'll just use that." Which reply is accurate and fair?**
+ - A) "CI plans don't pay anything once you're in hospital, so that S$150K won't help you with the bill at all."
+ - B) "That's fair. With S$150K you're well covered, so we can skip hospital cover and look at investments today."
+ - C) "Then let's cancel the CI and put that premium into HSGM instead. It pays the hospital, so the CI isn't needed."
+ - D) "CI pays you a lump sum to replace income while you recover. A big bill can eat it before it helps your family." (correct)
 
-4. **What is the trigger condition for HSGM to apply?**
-- A) Any GP visit
-- B) Any A&E visit
-- C) Inpatient hospitalisation of at least 6 hours OR surgery ✓
-- D) Any prescription drug purchase
+ **Why:** CI pays a lump sum to the person to cover lost income, while HSGM reimburses the bill itself, so the two solve different problems. If the CI money goes to the hospital, nothing is left to live on while he can't work. C is tempting because HSGM does pay the bill, but it would leave him with no income cover at all.
 
-**Why:** HSGM pays for hospital stays and surgery, including day surgery, plus pre- and post-hospitalisation treatment and selected outpatient treatments such as cancer drug treatment and dialysis. GP visits, A&E visits without admission and pharmacy purchases are not covered.
+4. **A prospect, 26, says, "My only bills are GP visits and the odd A&E trip. I'll get a Personal Accident plan now and buy HSGM in my 40s." Which reply is accurate and fair?**
+ - A) "Fair enough. Premiums follow your age band whenever you buy, so waiting until your 40s costs you nothing."
+ - B) "PA suits those small bills. But a condition that shows up before HSGM starts may not be covered later." (correct)
+ - C) "Skip the PA plan. HSGM pays for A&E trips as well, so one plan handles the small bills and the big ones."
+ - D) "Buy HSGM now, because the premium is locked at today's age band for as long as you hold the plan."
 
-5. **What is the highest annual policy-year claim limit HSG Max A can pay?**
-- A) S$1,000,000
-- B) S$1,500,000
-- C) S$2,000,000 ✓
-- D) Unlimited
+ **Why:** He's right that minor outpatient care like A&E without admission belongs to a Personal Accident plan. What waiting costs him is cover: conditions that exist before cover starts aren't covered unless declared and accepted, which is why the lesson names young adults getting covered while healthy. A is the tempting half-truth, since premiums do follow the age-band table whenever he buys, but that isn't the risk. D gets the premium rule wrong.
 
-**Why:** HSG Max A pays up to S$2 million per policy year at an AIA Partner Facility. The limit is S$1.35 million at an Extended Partner Facility and S$1 million elsewhere [Brochure p.12].
+5. **Your teammate's plan for an HSGM meeting: (1) ask which of four covers is the first line of defence, (2) say HSG Max A costs about S$82 a month, (3) stack the values, (4) ask what such a plan should cost. Which step breaks the pitch?**
+ - A) Step 1, because asking the prospect to rank the four covers leads them to the answer you want.
+ - B) Step 2, because giving the price before the stack and the guess leaves them nothing to compare it with. (correct)
+ - C) Step 3, because stacking the values takes too long and should be cut short for younger prospects.
+ - D) Step 4, because asking the prospect to guess is risky, since they might name a figure far below the real one.
 
-6. **The pre- and post-hospitalisation window on HSG Max A with an AIA preferred provider is:**
-- A) 100 days each side
-- B) 6 months each side
-- C) 12 months each side
-- D) 13 months each side ✓
+ **Why:** The lesson's order is rank, stack, guess, then reveal, so the prospect anchors on their own number before hearing the real one. Quoting S$82 first throws that anchor away. D sounds careful, but most prospects guess around S$150 to S$300 a month, and the gap between their guess and the real cost is the moment that converts.
 
-**Why:** 13 months pre and 13 months post on HSG Max A with a preferred provider (100 days otherwise). AIA describes this as the longest pre- and post-hospitalisation window in the market [Brochure p.2].
+6. **Your teammate skips the four-cover question and opens with, "Hospital cover is the first thing everyone needs." What's most likely to happen next?**
+ - A) The prospect agrees faster, since hearing it stated plainly saves time and makes the point a lot clearer.
+ - B) Nothing changes, since prospects almost always pick hospitalisation anyway when they're asked.
+ - C) The prospect asks about price at once, which is good, since it gets you to the close a lot sooner.
+ - D) The prospect hears a sales claim they never agreed to, so later steps have no commitment to rest on. (correct)
 
-7. **The last entry age for HSGM is:**
-- A) 65 next birthday
-- B) 70 next birthday
-- C) 75 next birthday ✓
-- D) No age limit
+ **Why:** The four-cover question works because the prospect says hospitalisation comes first in their own words, and that small commitment carries the rest of the pitch. Told it by the FC, it's just a claim to push back on. B is tempting, but the point was never the answer itself, it was the prospect saying it out loud.
 
-**Why:** Last entry age is 75 next birthday; once on, coverage is lifetime [Brochure p.12].
+7. **A client on HSG Max A was warded at an AIA preferred provider in March. She has follow-up scans in December and a follow-up consult in May the next year. Which falls inside the post-hospitalisation window?**
+ - A) Only the December scans, since May the next year is more than 13 months after her stay. (correct)
+ - B) Both of them, since every follow-up linked to a covered stay is paid however long after it is.
+ - C) Neither of them, since post-hospitalisation cover only runs for a few weeks after discharge.
+ - D) Only the May consult, since the window only opens once the first 6 months have passed.
 
-8. **A prospect says, "I already have a CI plan, why do I need HSGM?" The strongest response is:**
-- A) "CI is being phased out. You should switch."
-- B) "If you have CI but no hospital plan, your lump sum gets eaten up by medical bills. They solve different problems. You need both." ✓
-- C) "CI doesn't pay anything for cancer."
-- D) "HSGM is cheaper, so just replace the CI."
+ **Why:** On HSG Max A, with the stay at an AIA preferred provider, the travel-package window covers up to 13 months before and 13 months after. December sits well inside that, and May the next year is past it. B is the tempting reading of "the ticket back is covered", but the lesson puts a limit on each side.
 
-**Why:** CI replaces income; HSGM pays the bill. Without HSGM, the CI lump sum is consumed by hospital costs. They are complementary, not competing.
+8. **A prospect who isn't looking at any other insurer's plan asks you to explain the 13 months before and after. Do you tell her other insurers' plans cover fewer days?**
+ - A) Yes. The comparison is always the strongest proof, so it should lead every explanation of the window.
+ - B) No. Comparing with other insurers is never allowed, even when a prospect asks about them directly.
+ - C) No. She isn't cross-shopping, so you let the travel-package picture do the work on its own. (correct)
+ - D) Yes. Without a comparison she can't tell whether 13 months is any good, so it has to come first.
 
-9. **In the value-stack-before-price move, what is the FC supposed to do BEFORE revealing the actual premium?**
-- A) State the price first to anchor low
-- B) Stack the headline values (up to S$2M / 13 months / unlimited / no premium change / Cancer Care Pro) and ask the prospect to guess the price ✓
-- C) Show the IPOS quote immediately
-- D) Compare premiums against three competitors
+ **Why:** The lesson says periods differ by insurer and plan, so you compare only when the prospect is cross-shopping, after reading the other plan's product summary; otherwise the travel-package picture carries it. A and D push a comparison she never asked for, which pulls her attention onto other plans. B goes too far, since the lesson does use the comparison when someone is shopping around.
 
-**Why:** Stack the values, then have the prospect guess (most anchor at S$150–S$300/month). Then quote the real premium for the client's age band from the premium table, including any riders that were in the stack, and say that premiums rise with age and are not guaranteed.
+9. **Your teammate tells a client on HSG Max A, "You're covered up to S$2 million a year, full stop." She later has S$1.6 million of treatment at a private hospital on no AIA list. What's most likely to happen?**
+ - A) The plan pays the whole S$1.6 million, because S$2 million is the HSG Max A yearly limit wherever she goes.
+ - B) The plan pays the whole S$1.6 million, as long as a GP referred her before she was admitted.
+ - C) The plan pays nothing, because HSG Max A only pays when treatment is with an AIA preferred provider.
+ - D) The plan pays up to S$1 million that year, and she's left with a gap she'd been told she didn't have. (correct)
 
-10. **Scenario: A 32-year-old prospect with a mother who survived breast cancer asks why she needs Cancer Care Pro. Which line lands the value best?**
-- A) "Cancer is rare, but it's good to have just in case."
-- B) "MediShield Life caps cancer drug coverage at a relatively low monthly limit. Cancer Care Pro lifts that ceiling 16-fold for CDL drugs, plus another S$200,000 a year for non-CDL drugs." ✓
-- C) "It's only S$5 extra a month, so why not."
-- D) "Cancer Care Pro covers radiation but not chemotherapy."
+ **Why:** HSG Max A's yearly limit is S$2 million only when she's hospitalised under an AIA preferred provider, and S$1 million otherwise. That's why the lesson's price-guess line keeps "with an AIA preferred provider" in it. A is what the client would expect from your teammate's words, and it's exactly the promise the plan doesn't make at that hospital.
 
-**Why:** The 16x MSHL CDL multiplier and the S$200,000/year non-CDL ceiling are the hard numbers that matter for a cancer-family-history prospect [Brochure p.4 + p.17].
+10. **During the fact-find, a prospect, 36, mentions her sister had cancer treatment last year. How should that change the rest of your pitch?**
+ - A) Leave cancer out of it, since it's a painful subject and raising it could feel like you're using her family.
+ - B) Skip the value stack and quote the price straight away, since she's clearly motivated and ready to buy.
+ - C) Offer Cancer Care Pro on its own as a separate cancer plan, so she isn't paying for hospital cover too.
+ - D) Make outpatient cancer drug cover the headline layer, and then show her what Cancer Care Pro adds on top. (correct)
+
+ **Why:** The lesson says a family history of cancer turns the cancer-drug angle into the headline value layer, because outpatient cancer drug treatment is the gap that wipes out savings. C misreads the add-on, which goes on AIA Max VitalHealth Pro A and isn't sold on its own. B reveals the price before the stack, which the lesson tells you never to do.
 
 ## Related
 

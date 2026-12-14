@@ -212,85 +212,117 @@ Pair this with the SFT comparison from Day 4: extending term coverage from 65 to
 ---
 
 ## Quiz
-1. **PLP is best described as which type of policy?**
-- A) A traditional whole-life par plan with guaranteed bonus
-- B) A regular-premium investment-linked policy (ILP) combining lifetime protection with a Mercer-guided wealth engine ✓
-- C) A pure investment unit trust with optional term rider
-- D) A single-premium endowment with maturity at 65
 
-**Why:** PLP is a SGD-denominated regular-premium ILP that combines lifetime cover to age 100 with a Mercer-guided sub-fund [Brochure p.1, PS p.1].
+1. **A prospect, 41, can set aside S$500 a month. She wants some cover, and plans to use the savings for a home renovation in about three years. Does PLP fit her?**
+ - A) It fits on Max, since she can make a partial withdrawal when the renovation bills come
+ - B) Yes, on Pro Cautious, so the value is less likely to drop before she needs to use it
+ - C) No, PLP needs at least a 10-year horizon, and she needs this money in three years (correct)
+ - D) It does, since the No-Lapse Privilege protects what she puts in for the first 10 years
 
-2. **Which statement about the Plus vs Max distinction is correct?**
-- A) The buyer can switch between Plus and Max anytime after Year 5
-- B) Plus pays the higher of Insured Amount or Policy Value at death
-- C) Max pays Insured Amount plus Policy Value at death
-- D) Plus vs Max is locked at issue and cannot be altered after the policy is in force ✓
+ **Why:** The lesson says PLP needs at least a 10-year horizon and isn't the plan for anyone who needs short-term access to funds. A renovation in three years fails that test on any plan shape. A sounds practical, but it treats a long-term plan as a short-term savings pot. D misreads the privilege, which stops the policy lapsing and does nothing to protect her money.
 
-**Why:** The Plus vs Max election is a structural decision locked at issue and cannot be changed later [Day 1 Part 1].
 
-3. **On the Max plan, what happens to insurance charges once Policy Value crosses the Insured Amount?**
-- A) Charges double because of additional sum-at-risk
-- B) Charges drop to zero because Sum-at-Risk has gone to zero or negative ✓
-- C) Charges convert to a flat $50/month policy fee
-- D) Charges continue at the original Year-1 rate
 
-**Why:** When Sum-at-Risk is zero or negative, no death Benefit Charge is payable for that month, because the death benefit is then the policy value itself. Riders such as Lifetime Critical Cover still charge [Video 6, PS p.4].
 
-4. **What is the lifeboat-on-the-ship signature analogy meant to convey?**
-- A) That investment alone is sufficient as long as returns exceed 7%
-- B) That PLP is purely an investment plan, not insurance
-- C) That investment is the ship and PLP welds in the lifeboat: protection that pays the insured amount while the policy stays in force, whatever the funds do ✓
-- D) That clients should only buy PLP if they sail or work near water
 
-**Why:** Investment alone is the ship; PLP welds in the lifeboat: death/CI cover that pays regardless of investment performance [Video 14].
+2. **A business owner, 46, has his cover and retirement savings sorted elsewhere. He wants PLP mainly to leave the largest sum he can to his two children. Plus or Max?**
+ - A) Plus, since at death it pays the insured amount plus the policy value (correct)
+ - B) Max, because its insurance charges can fall to zero and leave more to grow
+ - C) Max, as at death it pays the higher of the insured amount or policy value
+ - D) Max, since its policy value keeps growing after he stops paying premiums
 
-5. **What is the minimum regular premium for PLP?**
-- A) S$50/month
-- B) S$100/month ✓
-- C) S$200/month
-- D) S$500/month
+ **Why:** The lesson's table puts maximum legacy under Plus, because Plus pays the insured amount and the accumulated value together. Max pays whichever is bigger with no double-pay, which suits self-funding cover and retirement income. B is the tempting one: Max's charges can fall if the value grows, but the payout at death is still only the larger of the two amounts.
 
-**Why:** The minimum regular premium is S$100/month, with top-up minimum of S$1,000 [PS p.5].
 
-6. **What is the entry age range for adults vs children on PLP?**
-- A) Adult 21-65, child 1-18
-- B) Adult 18-70, child 0-17 ✓
-- C) Adult 16-75, child 0-15
-- D) Adult 25-60, child 5-17
 
-**Why:** Adult entry age is 18-70 and child entry age is 0-17 [Video 2, PS].
 
-7. **What is the special bonus on regular premiums and when does it begin?**
-- A) 5% from the 5th annual premium onwards
-- B) 1% from the 15th annual premium onwards
-- C) 2% from the 10th annual premium onwards ✓
-- D) 10% from the 20th annual premium onwards
 
-**Why:** PLP awards a 2% special bonus on regular premiums from the 10th annual premium onwards, taking allocation to 102% [PS p.2, Brochure p.3].
+3. **A client, 63, on Max with Lifetime Critical Cover, saw his policy value pass his insured amount last year, yet charges still come out every month. He asks if AIA made a mistake. What do you tell him?**
+ - A) "It's an error. On Max, every charge stops once the value passes your cover"
+ - B) "Your death cover charge stopped, but the CI rider still charges on its own cover" (correct)
+ - C) "That's your death cover charge, which keeps rising with age whatever the value does"
+ - D) "On Max, charges only stop after year 10, once the No-Lapse Privilege runs out"
 
-8. **A prospect says: "I want pure investment with no insurance. Can I just put my money in PLP?" What is the right response?**
-- A) Yes, PLP is fine for pure investment because the cover is small
-- B) PLP isn't right for pure-investment-only prospects; do a fact-find and look at investment-focused options that fit their needs ✓
-- C) Yes, but only if they choose Pro Adventurous
-- D) Yes, but only after a 14-day cooling period
+ **Why:** On Max, once the policy value passes the insured amount, no death Benefit Charge is taken in those months. The lesson adds that riders such as Lifetime Critical Cover keep charging on their own insured amount, so money still leaves the policy. A is the usual oversell, since only the death cover charge stops.
 
-**Why:** The wrong-fit call-out: PLP isn't right for pure-investment-only buyers. Pivot to APA [Video 14, Day 1 Part 1].
 
-9. **A prospect asks: "If I pay $10K in Year 1, why does my account look so low?" Which is the correct framing?**
-- A) AIA charges hidden management fees that are not disclosed
-- B) The first-year premium charge is 80%, so only 20% of Year 1's premium buys units, and the cover is paid separately from units through monthly Benefit Charges; allocation rises to 100% by Year 5: like buying a laptop, upfront cost, then drops to zero ✓
-- C) The market dropped because of inflation
-- D) The prospect should surrender immediately and try again next year
 
-**Why:** The laptop analogy: Y1 premium charge is 80%, falling to 0% from Year 5 onwards. Front-loading is a feature, not a bug [Video 1, PS p.3].
 
-10. **Scenario: A 35-year-old SME owner with a $1M term gap, dependants and a clear 25-year horizon asks if PLP fits. Best response?**
-- A) Decline: PLP is only for people aged 50+
-- B) Recommend PLP only on the Plus plan for legacy
-- C) Qualify protection foundation first (HSGM, accident, base CI), confirm 10+ year horizon and non-guaranteed-returns tolerance, then recommend PLP, likely Max for self-funding insurance ✓
-- D) Recommend PLP single-premium top-up of $1M immediately
+4. **A client, 67, on Plus took a premium holiday at 45, after 10 years of premiums. His funds have been flat for years. What is most likely happening inside his policy?**
+ - A) Little changes, since his 10 years of premiums paid for his cover to age 100
+ - B) Charges at his age climb each year on the same sum at risk, so value shrinks (correct)
+ - C) Nothing comes out now, since he stopped paying any premiums into it back at 45
+ - D) His charges fall with age, since the sum at risk shrinks as the value grows
 
-**Why:** PLP requires a 10+ year horizon, non-guaranteed-returns tolerance, and the protection foundation mapped before layering. Plus or Max should follow the client's needs; on Max the Benefit Charge only falls as the non-guaranteed policy value grows toward the Insured Amount [Day 1 Part 1, Video 6].
+ **Why:** On Plus the sum at risk stays the same, and the lesson says the Benefit Charge rate climbs every year after 65. With flat funds and no premiums, those charges come out of a value that isn't growing, and the policy lapses if it runs out. C mixes up premiums with charges, which keep being deducted on a holiday. D carries Max's mechanic over to Plus.
+
+5. **A client paid every premium for 10 years, then took a premium holiday from year 11. In year 13 the funds fall hard. What is most likely to happen?**
+ - A) Charges keep coming out of a smaller value, and the policy lapses if it runs out (correct)
+ - B) The No-Lapse Privilege keeps it in force, since he paid all of the first 10 years
+ - C) Charges stop during a premium holiday, so the fall only matters when he resumes
+ - D) Nothing, since limited-pay means his cover to age 100 has already been paid for
+
+ **Why:** The No-Lapse Privilege covers only the first 10 policy years and ends after that either way. On a premium holiday, charges are still deducted from the policy value, and the lesson says the policy lapses if that value runs out. B is the common misreading: paying ten years in full doesn't stretch the privilege past year 10.
+
+
+
+
+
+6. **A client in policy year 2 says: "I've paid S$4,800 and my statement shows far less. Did the funds crash?" Which reply is accurate and plain?**
+ - A) "The funds have dipped a bit, but they recover over time, so the value will catch up"
+ - B) "Your cover is paid off first each year, and the value catches up once it's paid"
+ - C) "Most of it went to charges you'll keep paying, so it only works if returns are high"
+ - D) "Early premiums carry heavy charges: 80% in year 1, 55% in year 2, none from year 5" (correct)
+
+ **Why:** The lesson's laptop analogy: the premium charge is high upfront, so only 20% of year 1's premium and 45% of year 2's bought units, and the charge falls to 0% from year 5. That's why early value looks low even if the funds did nothing. A blames the market and promises a recovery nobody can promise. C gets the schedule wrong, since the premium charge drops to zero after year 4.
+
+
+
+
+
+7. **A prospect, 58, tells you she has held whole-life plans for 20 years and knows how cash value and cover charges work. How do you explain PLP to her?**
+ - A) Open with the lifeboat-on-the-ship story, since it's the signature analogy
+ - B) Lead with the brochure's "from S$7 a day" so she has a price to anchor on
+ - C) Skip the analogy and go to the numbers, since she knows the mechanics (correct)
+ - D) Tell the lifeboat story at length, since she'll want the extra detail
+
+ **Why:** The lesson says to skip the analogy when a prospect already understands whole-life mechanics and jump to the numbers. For her, ships and lifeboats add nothing and can come across as slick. A treats the analogy as a must-use, the habit the lesson warns against. B anchors on a price illustrated for a narrow profile that isn't hers.
+
+
+
+
+
+8. **A prospect, 36, says: "Whatever I put in, I need to know exactly what I'll have at 65. I can't stomach ups and downs." Is PLP the plan for her?**
+ - A) Yes, on Pro Cautious, since that portfolio keeps the value from falling
+ - B) No, her value and her cover past year 10 depend on returns with no guarantee (correct)
+ - C) Yes, since the No-Lapse Privilege guarantees her value for the first 10 years
+ - D) Yes, on Max, since it pays the higher of the insured amount or the value
+
+ **Why:** The lesson's not-for list includes anyone who can't sit with non-guaranteed returns. PLP's policy value moves with the funds, and after year 10 the cover also depends on that value paying the charges. C misreads the privilege, which stops the policy lapsing in years 1 to 10 but does nothing for the value. A promises an outcome no portfolio can.
+
+
+
+
+
+9. **An ex-colleague, 30, messages you: "You're with AIA now right? What do you have for someone like me?" Which reply follows the lesson?**
+ - A) "PLP is a two-in-one plan, protection and investment in one premium. Can I show you?"
+ - B) "Plans start from as low as S$7 a day. Want me to send the brochure over to you?"
+ - C) "Picture investments as a ship and cover as its lifeboat. Keen to hear how it works?"
+ - D) "Quick one. What's on your mind more, protecting family or building for retirement?" (correct)
+
+ **Why:** The lesson's order is discovery first: let the prospect name their own picture, then bridge to the plan. D asks the discovery question, so whatever you say next fits what they care about. A, B and C all lead with the product before you know the need. A feels the most natural because it's accurate, but it skips the step that makes the rest land.
+
+
+
+
+
+10. **A prospect, 50, a smoker, saw "from as low as S$7/day" and wants that price for S$300,000 of cover on Plus. What do you tell him?**
+ - A) It was for a 30-year-old male non-smoker on Max, so his figure comes from iPOS (correct)
+ - B) It applies to anyone who takes the same riders and the Pro Balanced portfolio
+ - C) It's the year-1 rate, and it rises each year as his Benefit Charges go up
+ - D) It was for S$100,000, so S$300,000 on Plus works out to about S$21 a day for him
+
+ **Why:** The lesson calls S$7 a day the price-anchor headline, illustrated for a 30-year-old male non-smoker on Max with S$100,000 of cover and set riders, and says to verify in iPOS at quote time. His age, smoking status, cover and plan shape all differ, so his price will too. D is tempting because it scales the figure, but only iPOS gives his real number.
 
 ## Related
 

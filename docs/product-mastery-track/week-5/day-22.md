@@ -215,85 +215,86 @@ If you're approaching the 30-minute mark and you're still in Phase 7, you're los
 ---
 
 ## Quiz
-1. **What is the first step of the fact-find before pitching HSGM?**
-- A) Quote the premium immediately
-- B) Run the four-pillar discovery question
-- C) Pull up the CPF Healthcare Dashboard with the prospect to see what they already have ✓
-- D) Open IPOS and start a quote
 
-**Why:** The CPF Healthcare Dashboard check (~60 seconds) tells you whether the prospect already has an IP and which insurer. It determines whether this is fresh acquisition, service review, or a switching conversation.
+1. **The CPF Healthcare Dashboard shows a prospect, 52, has another insurer's IP. He mentions it paid for his knee surgery last year. What do you do next?**
+ - A) Treat it as a fresh acquisition and run the full HSGM pitch, since his current IP isn't from AIA.
+ - B) Take him through AIA's switching disclosure, then switch him to HSGM if he still agrees after that.
+ - C) Leave his current IP in place and look at complementary cover such as CI, accident or life instead. (correct)
+ - D) Switch him now, since HSGM's 13-month window would cover his knee follow-ups better than his plan.
 
-2. **The four-pillar discovery question presents which four protection categories?**
-- A) Hospital, accident, critical illness, death/disability ✓
-- B) Hospital, dental, vision, accident
-- C) Life, savings, retirement, legacy
-- D) Hospital, CI, ILP, term
+ **Why:** The lesson only lets a switch go ahead when the prospect is healthy and has no claims history, and he has just claimed. B is the tempting one: the disclosure comes before any switch, but it doesn't make a switch right for someone with a claim on file. D risks him losing cover for a condition his current plan already pays for, since conditions covered under the old plan may not be covered under HSGM.
 
-**Why:** The four pillars are hospitalisation, accident, critical illness, and death/disability. The prospect names hospitalisation as the first line of defence ~80% of the time.
+2. **Your teammate skips the CPF Healthcare Dashboard and runs the full HSGM pitch. At the close, the prospect says she has another insurer's IP and claimed on it last year. What did the skip cost him?**
+ - A) He pitched a switch she shouldn't make, and now has to back out and offer complementary cover instead. (correct)
+ - B) Nothing much. He can still switch her to HSGM, as long as he reads her the switching disclosure first.
+ - C) Only time. With an IP already in place, she'll hold both plans and claim from whichever pays better.
+ - D) Nothing at all. A claim on her current plan carries over to HSGM, so her cover stays the same either way.
 
-3. **The 8-phase pitch flow ends with which phase?**
-- A) Reveal the price
-- B) Demo differentiators
-- C) Two-option close ("private or public?") ✓
-- D) Establish pain
+ **Why:** The dashboard tells you up front whether it's a fresh pitch, a review or a switching conversation, and the lesson only allows a switch for someone healthy with no claims history. B is tempting, but the disclosure belongs before a switch that should happen at all. C and D miss that the existing IP ends automatically once HSGM starts, and conditions covered under the old plan may not be covered under HSGM.
 
-**Why:** Phase 8 is the two-option close. The full sequence is Open → First-Line-of-Defence → Pain → Value-Stack → Price-Anchor → Reveal → Demo Diff → Two-Option Close.
+3. **Your teammate's pre-authorisation demo: he says AIA assesses requests within 3 working days, shows the AIA+ app screen, then asks, "Good, right?" The prospect shrugs. What would you change first?**
+ - A) Cut the 3 working days, since a timing promise this early makes the prospect doubt the rest of it.
+ - B) Open with the problem, paying S$50K upfront and waiting two weeks, and pause before the feature. (correct)
+ - C) Swap the live app screen for a slide, since a slide explains pre-authorisation far more clearly.
+ - D) Leave the demo as it is and move to the close, since the prospect will value it at claim time.
 
-4. **In Phase 7, the framework for demoing every differentiator is:**
-- A) Feature → benefit → close
-- B) Problem → feature → benefit (name the problem before naming the feature) ✓
-- C) Price → feature → benefit
-- D) Story → number → silence
+ **Why:** The lesson's rule for every differentiator is problem, then feature, then benefit. Have the prospect picture paying S$50K upfront and waiting two weeks, pause, and only then explain pre-authorisation. Without the problem first, 3 working days means nothing to him. C gets it backwards, since the lesson says a live demo beats any slide.
 
-**Why:** Pain comes before solution every time. Pre-authorisation only matters after the prospect feels the pain of paying S$50K upfront and waiting two weeks for reimbursement.
+4. **A prospect, 30, will use public hospitals for most things but wants a private hospital if she ever gets a serious diagnosis. She's leaning to Plan B to save money. What do you point out?**
+ - A) Plan B is fine for that, since it pays private bills in full with an AIA preferred provider up to S$1.2 million.
+ - B) She can start on Plan B and move to Plan A when a serious diagnosis comes, so there's no need to decide now.
+ - C) She should take Plan A, because every prospect her age ends up wanting private care sooner or later.
+ - D) Plan B pays only 70% of an eligible private bill, before deductible and co-insurance, so weigh that. (correct)
 
-5. **The CPF Healthcare Dashboard shows only MediShield Life on a prospect. What conversation type does this trigger?**
-- A) Switching conversation: apply discipline
-- B) Service review or rider upgrade
-- C) Fresh acquisition: full HSGM pitch ✓
-- D) Decline to quote: refer to underwriter
+ **Why:** The lesson says the real trade-off is private hospitals: Plan B covers up to an A-class public ward and pays only 70% of eligible private bills before deductible and co-insurance, while Plan A covers a private standard room. Since private care for a serious case is what she wants, that's the fact to weigh against the premium. A misreads the S$1.2 million, which is a yearly limit, and B ignores that a condition found before you apply may be excluded or declined.
 
-**Why:** Only MediShield Life means no IP yet: full HSGM pitch path. HSGM listed = service review; competitor IP = switching conversation with discipline.
+5. **Your teammate insists on demoing all four differentiators live in every HSGM meeting, so his meetings often run 45 minutes. What's most likely to happen?**
+ - A) He closes more, since each extra demo adds one more "I see why I need that" moment to the meeting.
+ - B) Nothing changes, since a prospect who's still sitting there at 45 minutes was going to buy anyway.
+ - C) More prospects tune out before the close, so more of his meetings end without a decision. (correct)
+ - D) He closes less, since the live demos show prospects features they'd rather not be paying for.
 
-6. **HSGM standard premiums in the Product Summary are set by:**
-- A) ~10% higher than non-smoker
-- B) ~25% higher than non-smoker
-- C) ~40.8% higher than non-smoker ✓
-- D) ~60% higher than non-smoker
+ **Why:** The lesson's flow runs about 28 minutes, and it says that if you're near the 30-minute mark and still in Phase 7, you're losing them. So it tells you to compress the demo and close, because closing in two visits beats losing in one. A is tempting, since each demo aims for a small yes, but past that point the extra demos spend the attention the close needs.
 
-**Why:** Smoker premium is ~40.8% higher. Surface smoker/non-smoker status during fact-find before opening IPOS.
+6. **A prospect, 31, picks Plan A but says his cash budget is tight. The rider suits his needs, but he winces at its cash premium. What do you do?**
+ - A) Show the rider's cash premium on its own, say what it adds, and let him take Plan A without it if need be. (correct)
+ - B) Tell him the rider comes as part of Plan A, so its cash premium is already built into the price he agreed.
+ - C) Move him down to Plan B so the money saved pays for the rider, since the rider matters more than the tier.
+ - D) Drop the rider from the talk entirely, so the cash cost doesn't put him off taking Plan A at all.
 
-7. **Approximately how long should the full 8-phase pitch take, end-to-end?**
-- A) ~10 minutes
-- B) ~28 minutes ✓
-- C) ~45 minutes
-- D) ~60 minutes
+ **Why:** The lesson says to recommend the rider when it fits the client's needs and budget, and to show its cash premium on its own, because it's optional, paid in cash only, and he can take the plan without it. B hides a real choice and misstates how the rider works. D swings the other way and stops him deciding on something that suits him.
 
-**Why:** ~28 minutes total across all 8 phases. If you cross 30 minutes still in Phase 7, compress and book delivery for the next visit.
+7. **A prospect hasn't asked about the size of AIA's panel. Your teammate opens the panel demo with, "AIA has 962 doctors." What should he have done?**
+ - A) Kept going with the 962, since the biggest number on hand makes the strongest first impression.
+ - B) Quoted the SMA survey as a count of specialists, since a survey sounds more trustworthy to people.
+ - C) Skipped the panel demo, since a prospect who doesn't ask about the panel doesn't care about it.
+ - D) Started with the overcharging problem, then the 600+ AQHP specialists, and kept 962 for later. (correct)
 
-8. **A prospect says, "I'll buy next time." The urgency-push response is:**
-- A) "Okay, call me when you're ready."
-- B) "What if something happens between now and then? If you develop a pre-existing condition before you buy, you may face outright rejection, loading on premiums, or exclusions." ✓
-- C) "The premium will go up by 5% next year."
-- D) "MediShield Life is enough for now anyway."
+ **Why:** The lesson's pattern is problem before feature. Name the risk of being overcharged or sent for extra tests, then the panel of over 600 AQHP specialists at negotiated rates and the concierge. The 962 figure is the full panel across all specialties, for a prospect who probes panel breadth. B misuses the SMA survey: the brochure cites it for AIA's rating and for pre-authorisation, and it gives no specialist count.
 
-**Why:** The cost of waiting is not just inflation, it is the underwriting window closing. Pre-existing conditions can mean decline, loading, or exclusion.
+8. **A prospect, 34, had a borderline cholesterol reading and has a specialist visit next month. She says she'll decide on HSGM after that. What's the honest advice?**
+ - A) Wait for the visit, so she knows her results first and can apply with a clear picture of her health.
+ - B) Point out the visit could put something on her record that means a loading, an exclusion or a decline. (correct)
+ - C) Leave the borderline reading off the form, since it's only borderline and won't matter to underwriting.
+ - D) Tell her the reading won't matter, since premiums go by age next birthday and not by her health at all.
 
-9. **The two-option close is "Private or public?", never "with-rider or without-rider." Why?**
-- A) Riders are only sold separately by AIA
-- B) Neither rule holds: the rider is optional and paid in cash, so recommend it on the client's needs and let them choose with or without it ✓
-- C) Without-rider is illegal under MAS
-- D) Only Plan A allows a rider
+ **Why:** The lesson's urgency point is the underwriting window. A borderline reading or a single specialist visit can mean a decline, a loading or an exclusion on that condition. Waiting for the visit, as A suggests, sounds sensible but risks exactly that. C is dishonest, and D confuses how premiums are priced with whether she'll be accepted on standard terms.
 
-**Why:** The rider is assumed in. Offering with-rider/without-rider fragments the decision and signals doubt about the rider's value.
+9. **Your iPOS checklist for a prospect is missing one item. Which gap is most likely to change what you recommend to her?**
+ - A) Family history of cancer, since it drives whether Cancer Care Pro belongs in the recommendation. (correct)
+ - B) Smoker status, since smokers are quoted a higher HSGM premium than non-smokers at every age.
+ - C) Bank for GIRO, since the bank decides which riders can be added to the plan when it's set up.
+ - D) Rider payment mode, since a monthly rider can only be paired with the Plan B tier of HSGM.
 
-10. **Scenario: A 28-year-old prospect pushes back on Plan A, saying "B is cheaper, I'll just take the public bed." During Phase 3 (Pain), what specific image lands hardest?**
-- A) "Plan A has better food in hospital."
-- B) "Plan B covers you up to an A-class ward in a public hospital. If you ever want a private hospital, Plan B pays only 70% of the eligible bill before deductible and co-insurance, while Plan A covers a private standard room." ✓
-- C) "Most young adults regret going public after a year."
-- D) "Plan B has more exclusions than Plan A."
+ **Why:** Family history of cancer is on the list because it drives the Cancer Care Pro recommendation. Miss it and the quote may leave out what she needs. Smoker status is still needed for the health declaration, but the Product Summary prices HSGM by age next birthday with no smoker rate. C and D are admin details the lesson never ties to what you recommend.
 
-**Why:** The 3-to-7-hour public-bed wait, no doctor choice, and shared rooms is the concrete pain image. Young adults are bottom of the priority queue for a public bed.
+10. **A prospect, 27, single, has about S$15,000 in savings and no IP. In Phase 3, how do you make the pain land?**
+ - A) Walk him through all five real claim examples in a row, so the size of the bills builds up as you go.
+ - B) Use the S$213,000 breast cancer surgery case, since the biggest bill always makes the strongest point.
+ - C) Pick one real bill bigger than his savings and ask if he could write a cheque for that amount today. (correct)
+ - D) Skip the pain phase, since he's young and healthy, and move straight on to the value stack instead.
+
+ **Why:** The lesson says to pick one example that matches the prospect's life stage and ask the cheque question, so he finishes the thought himself, like a S$40,000 bill against S$20,000 in savings. B grabs the biggest number, but that case is matched to women 35 and up with a family history of cancer. D breaks the rule that pain comes before solution every time.
 
 ## Related
 

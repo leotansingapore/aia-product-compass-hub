@@ -318,85 +318,86 @@ For a fresh, normal pre-retiree, all 7 panels at full delivery in 25 minutes.
 ---
 
 ## Quiz
-1. **According to Day 1, what kind of plan is AIA Platinum Wealth Venture 3.0?**
-- A) A 5-year participating endowment with guaranteed returns
-- B) A 5-year premium-paying Investment-Linked Plan (ILP) with 100% of premium invested from day 1 ✓
-- C) A whole-life par plan with annual cash bonuses
-- D) A single-premium annuity that pays out at age 65
 
-**Why:** Day 1 defines PWV as a 5-year premium-paying ILP where 100% of regular premium is allocated to ILP sub-funds from day one (Brochure p.2, PS p.1).
+1. **A prospect, 44, a regional sales manager, has only just started saving seriously. Her OA mostly services her HDB loan and she has no policies maturing. She asks if PWV suits her. What's the honest answer?**
+ - A) It suits her well, since starting before 50 means the 3.60% charge years end sooner and the bonus years come younger.
+ - B) It suits her at the S$18,000 minimum, because all of the premium is invested from day 1 and that favours starting young.
+ - C) Probably not yet, as PWV is built to redeploy wealth that's already there and she has little, so map another route. (correct)
+ - D) It could suit her once she tops her CPF up to the ERS, so her retirement base is secure before PWV goes on top of it.
 
-2. **What are the "3 structural moats" of PWV vs CPF Life that Day 1 tells you to memorise?**
-- A) Higher guaranteed yield, government backing, and tax relief
-- B) Lower fees, faster payout, and shorter premium term
-- C) Interest after 65, bequest, and liquidity ✓
-- D) Free-look, premium holiday, and secondary insured
+ **Why:** PWV is designed for pre-retirees with CPF excess, maturing policies or idle cash to convert, and the lesson says plainly that someone under 50 without accumulated wealth isn't the client. Saying so early protects her and your name. A sounds clever, but the bonus timing doesn't change the fact that she has nothing to redeploy and five years of S$18,000 premiums to commit.
 
-**Why:** Day 1 frames PWV's positioning as continued compounding after 65, capital guaranteed on death (vs a CPF Life bequest that shrinks with every payout), and full liquidity after year 7.
+2. **A client, 63, in policy year 9, has paid S$200,000 with no withdrawals. Markets fell and her policy value is now S$165,000. Her main goal is money for her kids. She wants to surrender and move it to fixed deposits "to stop the loss". What do you raise first?**
+ - A) Surrender is fine from year 8, since there's no surrender charge and she gets back her S$200,000 in full.
+ - B) Surrendering takes the S$165,000 value now, while staying in force keeps a S$200,000 floor for her kids. (correct)
+ - C) She should keep it, as the floor means she can surrender later and still collect her S$200,000 premiums.
+ - D) She should keep it, as the fund's dividends are guaranteed to rebuild the lost S$35,000 over the next years.
 
-3. **In the Cynthia canonical demo case, what is the verbatim phrase used to describe the $144,000 OA excess at age 55?**
-- A) "Your retirement reserve"
-- B) "Your ammunition" ✓
-- C) "Your war chest"
-- D) "Your nest egg"
+ **Why:** The floor of premiums paid plus top-ups, less withdrawals, is paid only on death while the policy is in force. A surrender pays the policy value, so it turns a paper drop into a real one and gives up the floor that serves her goal. A and C both carry the floor over to a surrender, which it never covers. The choice is still hers once she sees the trade.
 
-**Why:** Panel 2 of the Drawing Concept uses the exact phrase "your ammunition" to plant the funding-mechanism idea for Panel 7.
+3. **A prospect, 57, says: "CPF Life already gives me guaranteed income for life. Why would I need anything else?" Which reply is fair and keeps the conversation open?**
+ - A) Fair point, though CPF Life stops paying once your RA balance runs down to zero, at around age 81 for most people.
+ - B) PWV pays more each month than CPF Life does, so it's simply the better tool for the income side of retirement.
+ - C) Then you're well covered already, and I'll send you the brochure anyway in case something changes down the road.
+ - D) That's fair, it's compulsory and the income is guaranteed. Can we check if it covers the monthly income you want? (correct)
 
-4. **Which prospect profile is explicitly listed as a wrong fit for PWV?**
-- A) A 55-year-old with maturing endowments
-- B) Someone aged under 50 without accumulated wealth ✓
-- C) A 60-year-old with CPF OA excess
-- D) A pre-retiree with a maturing Pro Achiever ILP
+ **Why:** The lesson never runs CPF Life down. It agrees the income is guaranteed, then looks at the gap between what he wants and what CPF Life and his other plans produce. A gets the drawing wrong: the RA reaching zero around 81 is about what's left for family, and CPF Life keeps paying for as long as he lives.
 
-**Why:** Day 1 says PWV is wrong for prospects under 50 without accumulated wealth or those needing short-term liquidity in years 1-7.
+4. **A prospect, 53, turns 55 in a different year from the training case. Your teammate wants to reuse S$236,000 as her FRS in Panel 2 to save time. What's the problem?**
+ - A) There's none, because the FRS is fixed in law for everyone, so S$236,000 works for any client at any age.
+ - B) Her FRS depends on the year she turns 55, so her excess, her "ammunition" and the funding panel would be off. (correct)
+ - C) Panel 2 is fine as it is, but Panel 3 must switch to the ERS amount, since she's younger than the demo client.
+ - D) It only matters if she raises topping up to the ERS, so leave it unless the Panel 4b aside comes up later.
 
-5. **What is the minimum regular premium for PWV 3.0?**
-- A) S$3,900/year (S$325/month)
-- B) S$5,400/year (S$450/month)
-- C) S$18,000/year (S$1,500/month) ✓
-- D) S$12,000/year (S$1,000/month)
+ **Why:** S$236,000 is the projected FRS for someone turning 55 around 2028, and the lesson says to pull the actual figure from CPF for each prospect's own year. The FRS sets how much is locked in the RA and how much is left over, so a wrong FRS makes her excess wrong and the "no new money" panel built on it wrong too. D treats it as an ERS issue, but it changes the core numbers in every panel.
 
-**Why:** Per PWV 3.0 PS ver 1.0 (Oct 2026) Section 6.1, the minimum annual regular premium is S$18,000 (S$9,000 semi / S$4,500 quarterly / S$1,500 monthly).
+5. **Your teammate had 20 minutes with a retiree, 60, and raced through all seven panels so he'd see the funding panel the same day. What is most likely to happen next?**
+ - A) He goes home with a rushed picture he can't retell to his wife, so the conclusion never feels like his own. (correct)
+ - B) He signs on the spot, since the funding panel hits harder when it comes quickly after the gap is shown.
+ - C) Not much changes, because his CPF numbers and the gap are the same whether it takes 20 minutes or 25.
+ - D) Little is lost as long as the "no new money" line landed, since Panel 7 is the panel that turns the close.
 
-6. **According to Day 1, the Welcome Bonus tiers are based on what?**
-- A) The fund chosen for allocation
-- B) The annualised regular premium amount ✓
-- C) The age of the policyholder
-- D) Whether the policy uses cash or SRS
+ **Why:** The drawing works because the client watches his own story being built and ends up owning the conclusion, which is why the lesson cuts a short meeting to Panels 1 to 4 and saves the rest for a second meeting. D leans on Panel 7, but the close only turns because the earlier panels made the gap feel like his.
 
-**Why:** The 4 bonus types table cites premium bands per PWV 3.0 PS ver 1.0 (Oct 2026) Section 3.3: $18K-$23.99K (0% total), $24K-$41.99K (3% Y1 only), $42K+ (3%/4%/5% across Y1/Y2/Y3 = 12% total).
+6. **A prospect, 58, single with no children, tells you the one thing she wants is an income she can never outlive. She doesn't care what's left behind. How much do PWV's edges over CPF Life matter to her?**
+ - A) A lot, because PWV's dividend would pay more each month than CPF Life on the same sum of capital.
+ - B) A lot, because its death benefit floor keeps all of her capital guaranteed for as long as she lives.
+ - C) Less than usual, since its edges are bequest and access to capital, and she wants lifelong income. (correct)
+ - D) A lot, because CPF Life stops paying at around 81, when her RA balance finally runs all the way down.
 
-7. **In the Cynthia case, what is the FRS amount used and what is the resulting OA excess?**
-- A) FRS $213,000; excess $167,000
-- B) FRS $236,000; excess $144,000 ✓
-- C) FRS $250,000; excess $130,000
-- D) FRS $192,000; excess $188,000
+ **Why:** PWV's three edges are growth after 65, a bequest that doesn't shrink with payouts, and liquidity after year 7. Two of those are about family and access, while CPF Life's strength is guaranteed income for life, which is exactly what she wants. A fails because PWV's dividend isn't guaranteed, so it can't promise her the thing she cares about.
 
-**Why:** Panel 1 of the Drawing Concept uses FRS of S$236,000 against combined OA+SA of S$380,000, leaving S$144,000 excess in OA.
+7. **A prospect, 61, has S$300,000 in fixed deposits at 3% and wants more monthly income. Which line to her is accurate and fair?**
+ - A) At the illustration's 8% her S$300,000 pays about S$2,000 a month, and her capital is protected.
+ - B) About S$1,000 a month at 4% and S$3,000 at 8%, and the dividends keep growing every year after that.
+ - C) Quote the 8% alone, since it's AIA's own illustration rate and showing the 4% only undersells the plan.
+ - D) At 3% it's about S$750 a month; at the illustration's 4% and 8%, S$1,000 and S$2,000, neither guaranteed. (correct)
 
-8. **In Phase 4 (the "three limitations" panel), what is the verbatim closing line about CPF Life?**
-- A) "CPF Life is unfair to your family"
-- B) "Three things to notice: no interest for your family, a shrinking bequest, no liquidity" ✓
-- C) "The CPF system is broken. You need to opt out"
-- D) "After 65 your CPF Life balance disappears overnight"
+ **Why:** The lesson works both illustration rates against the deposit: S$300,000 pays about S$750 a month at 3%, S$1,000 at 4% and S$2,000 at 8%. The deposit rate is fixed, while the dividend isn't guaranteed and may come out of capital. A gets the 8% arithmetic right but calls the capital protected, and the floor only applies on death. B gets the 8% figure wrong, and C drops the 4% the lesson says to always show.
 
-**Why:** Day 1 instructs you to memorise this exact three-item list as the emotional pivot of Panel 4.
+8. **A client, 54, has no policy maturing, only a whole life plan with 15 years to run. Your teammate says, "Surrender it for year 5, then the 'no new money' line still works." What's the right call?**
+ - A) Leave the policy alone unless a full replacement comparison and switching disclosure show it helps her. (correct)
+ - B) Keep the line, because her policy is a resource she already has, so the funding panel holds as drawn.
+ - C) Surrender it now, before 55, so the cash is ready and year 5 doesn't depend on her OA excess at all.
+ - D) Pay year 5 from her OA directly through CPF instead, since OA money can go straight into PWV premiums.
 
-9. **According to Day 1's Capital Requirement Spectrum, how much capital is needed at 6% to generate $2,000/month?**
-- A) $200,000
-- B) $400,000 ✓
-- C) $600,000
-- D) $800,000
+ **Why:** The funding panel uses money that's free anyway: OA excess withdrawn to cash, proceeds from policies maturing anyway, and liquid cash. Surrendering a policy to fund PWV is a replacement, and the lesson won't allow it without a full comparison and the switching disclosure. B puts the closing line ahead of her interest. D fails because PWV premiums are cash only.
 
-**Why:** Day 1 teaches that 6% PWV needs HALF the capital that 3% needs ($400K vs $800K). That's the leverage that lands.
+9. **Your teammate drafts a WhatsApp to a client: "The fund has averaged about 7% in dividends since inception, so on S$150,000 you can plan on S$875 a month." What's wrong with it?**
+ - A) It treats a past average as a forecast, when projections should use only the 4% and 8% illustration rates. (correct)
+ - B) Nothing is wrong, provided she adds that the 7% figure is taken from AIA's own brochure for the fund.
+ - C) Its maths is off, because 7% on S$150,000 comes to about S$1,050 a month, so the figure undersells the plan.
+ - D) Swapping the 7% for the illustration's 8% would make it fine to send to the client as it stands.
 
-10. **Mrs Lim is 58, has S$180K in OA (S$45K excess after FRS at 55 already taken), a Manulife endowment maturing next year for S$60K, and S$80K cash. Per Day 1 Panel 7's funding priority, what is the correct order to fund her PWV premiums?**
-- A) Cash first, then endowment, then CPF excess
-- B) CPF OA excess, then policy surrender values / maturing endowments, then liquid cash ✓
-- C) Endowment first, then cash, then CPF
-- D) Split equally across all three
+ **Why:** The 7% is the fund's average dividend yield since inception. The lesson says it isn't guaranteed, isn't the total return, may be paid out of capital, and that projections use only the 4% and 8% illustration rates. D is tempting because 8% is an illustration rate, but quoting it alone with "plan on" still turns an assumed figure into a promise. C is wrong on the maths too.
 
-**Why:** Panel 7's funding priority is explicitly: (1) CPF OA excess at 55, (2) policy surrender values / maturing endowments, (3) liquid cash.
+10. **A prospect, 55, likes PWV but mentions she'll need about S$60,000 for her daughter's wedding in three years. What do you tell her?**
+ - A) That's fine, as partial withdrawals are allowed from year 1, so the plan covers the wedding at no real cost.
+ - B) The death benefit floor protects her premiums, so taking money out early doesn't hurt her in any way.
+ - C) She can take a premium holiday that year, which frees up cash and pauses the plan's charges for a while.
+ - D) Keep the wedding money out of PWV. Withdrawals carry a charge early on, and it suits money left for 7 years. (correct)
+
+ **Why:** The lesson rules PWV out for money that might be needed in the first 7 years, and full liquidity only comes after year 7. A is the tempting one: withdrawals are allowed from year 1, but with a charge factor, so the wedding costs her. C fails because the 3.60% charge still applies during a premium holiday.
 
 ## Related
 

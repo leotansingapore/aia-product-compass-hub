@@ -290,85 +290,86 @@ If you're approaching the 25-minute mark and you're still in Phase 4, you're los
 ---
 
 ## Quiz
-1. **What are the three jobs of a GPP fact-find?**
-- A) Surface the gap, anchor the budget, triage with the cash-value question ✓
-- B) Collect NRIC, run AML, present BI
-- C) Identify objections, rebut each, close
-- D) Confirm income, confirm health, set up GIRO
 
-**Why:** Surface the CI/death gap (5x-income benchmark), anchor the 10%-of-income budget, then ask the cash-value pain-point question to triage GPP vs term.
+1. **A prospect, 31, earns $84k a year and has no CI cover. Which gap and budget do you carry into your recommendation?**
+ - A) A $336k CI gap, with about $700 a month set aside for the GPP premium alone
+ - B) A $420k CI gap, with about $700 a month set aside for the GPP premium alone
+ - C) A $252k CI gap, with about $840 a month to fund the whole protection stack
+ - D) A $420k CI gap, with about $700 a month to fund the whole protection stack (correct)
 
-2. **What are the six phases of the GPP pitch flow in correct order?**
-- A) Open → Pitch → Illustrator → iPOS+ → Layer → Package
-- B) Open → Illustrator → Pitch → iPOS+ → Layer Early CI → Package ✓
-- C) Illustrator → Open → Pitch → Layer → iPOS+ → Package
-- D) Open → iPOS+ → Pitch → Illustrator → Layer → Package
+ **Why:** The track plans CI at 5 years of income, so $420k here, and the 10% budget, about $700 a month, has to fund the full stack: CI, death, hospitalisation and accident. B is the trap, because spending the whole 10% on GPP leaves nothing for the other buckets. A uses 4x, the MoneySense / LIA minimum, which is not the benchmark this track plans with.
 
-**Why:** Phase 1 Open, Phase 2 Illustrator, Phase 3 Pitch cash value, Phase 4 iPOS+, Phase 5 Layer Early CI, Phase 6 Package + close.
+2. **You ask the cash-value question. A prospect, 34, answers: "Honestly, paying $400 a month for 30 years and getting zero back would annoy me." What does that tell you, and what next?**
+ - A) Cash back is what moves them, so GPP fits, and you carry on into the illustrator (correct)
+ - B) They want the cheapest premium, so you switch to quoting term before going further
+ - C) They're not sure yet, so you ask the same question twice more before deciding
+ - D) They're chasing returns, so you move them to an investment plan in place of GPP
 
-3. **What is the 5x-income benchmark used for in the fact-find?**
-- A) Death-cover sum-assured
-- B) Critical-illness sum-assured (recovery + family income replacement) ✓
-- C) Hospitalisation rider
-- D) Accident plan SA
+ **Why:** That is the "quite a waste" answer in different words, and the lesson says it tells you the prospect is concerned about cash value, so GPP is the right product. The term client sounds different: they don't care about money back and want maximum cover for the lowest premium. D overreads the answer, since they're upset about paying for nothing, not asking for investment returns.
 
-**Why:** Our planning benchmark is CI cover of 5 years of annual income (the MoneySense / LIA guide minimum is 4x), e.g. $60k income → $300k CI shortfall to close.
+3. **Your teammate skips the cash-value question to save time and goes straight to the illustrator. What is most likely to go wrong?**
+ - A) The iPOS+ quote comes out wrong, since that answer is what sets the multiplier
+ - B) They end up arguing against term later, with a prospect who only ever wanted term (correct)
+ - C) Very little, since the cash-value pitch in Phase 3 does the same job in any case
+ - D) The prospect is put off, since the question sounds pushy before any quote is shown
 
-4. **The protection-budget anchor for the full Total Wealth stack is what fraction of annual income?**
-- A) 5%
-- B) 10% ✓
-- C) 15%
-- D) 20%
+ **Why:** The cash-value question is the triage that separates whole-life prospects from term-only ones before you pitch. The lesson warns that skipping it means arguing against term later instead of qualifying upfront, and losing the close at Phase 3. C misses the order: Phase 3 pitches cash value to someone already qualified, it doesn't do the qualifying.
 
-**Why:** 10% of income covers the four buckets (life/CI/death, hospitalisation, accident). $60k income → ~$500/month protection budget.
+4. **At Phase 4 a prospect, 30, says: "Just show me the 4.25% numbers, the lower ones depress me." You also want to keep the walk-through tight. What do you do?**
+ - A) Show just the 4.25% columns as asked, since keeping it tight is the Phase 4 rule
+ - B) Show only the guaranteed figures, so nothing on screen can turn out lower later
+ - C) Show both rates at your anchor years, since the bonuses behind 4.25% aren't guaranteed (correct)
+ - D) Skip the columns and go to Early CI, since the prospect has lost interest in numbers
 
-5. **The "cash-value pain-point" question is the single most important triage. What answer signals GPP is the right product?**
-- A) "I don't care about cash back, I just want the cheapest premium"
-- B) "Quite a waste, ah. I pay and get nothing back" ✓
-- C) "I'd rather invest the difference"
-- D) "I already have CI cover"
+ **Why:** Keeping it tight means fewer rows, not fewer rates. The lesson has you show the guaranteed and non-guaranteed columns at both 3.00% and 4.25%, anchored on year 25, 35 and 40. A uses the keep-it-tight rule to drop the column that keeps the illustration honest, since the 4.25% figure depends on bonuses that are not guaranteed.
 
-**Why:** The "quite a waste" response means cash value is the conversion lever: pitch GPP. Answers A and C point to a term client; respect the close. Answer D means you check the existing cover against the 5x benchmark first.
+5. **Your teammate's Phase 4 line is: "So that's your yearly premium, with Major CI, Early CI and everything included." What breaks?**
+ - A) Nothing, since giving the full price upfront is the most transparent thing to do
+ - B) Early CI should come after the Major-CI-only price, offered as its own choice (correct)
+ - C) The figure should be monthly, since a yearly number makes the plan look costly
+ - D) The binary "with or without Early CI?" should come first, before any price at all
 
-6. **In the now-vs-+10-years contrast at Phase 3, what is the rough premium delta when a 25-year-old waits to age 35 (same $300k / 3x / 25-yr)?**
-- A) ~$200/yr more
-- B) ~$800/yr more
-- C) ~$1,360/yr more (~$32k more total, less coverage) ✓
-- D) Same premium, just less time covered
+ **Why:** The Apple Store move is price first, then layer: Phase 4 closes on the Major-CI-only price, and Early CI is layered on at Phase 5 with its own small differential. Quoting everything together gives up the separate yes that hoop 4 is meant to earn. D has the order backwards, because the binary is the close at the end of Phase 5.
 
-**Why:** Source numbers: ~$2,800/yr at 25 vs ~$4,160/yr at 35 = ~$1,360/yr more, ~$34,000 more total over 25 years, with less coverage years.
+6. **A prospect, 33, earns $70k and has agreed to $350k of CI, split half-half. They ask: "Is $175k of early CI enough?" Which reply is accurate?**
+ - A) "Yes. Half-half is the standard split, so it's built to meet the benchmark."
+ - B) "Yes. Early CI pays at an earlier stage, so the amount matters much less."
+ - C) "Yes. Benchmarks only apply to the Major CI side, never to the Early CI side."
+ - D) "It's about $35k short of the 3-year early CI benchmark, which is $210k." (correct)
 
-7. **What is the cost differential between Major-CI-only and the half-half Early CI add-on at Phase 5?**
-- A) ~$10/month
-- B) ~$30/month
-- C) ~$60/month (~$795/yr) ✓
-- D) ~$200/month
+ **Why:** The lesson sets early CI at 3 years of income, $210k on a $70k income, and notes that a half-half split can sit under that line. Half of $350k is $175k, so the honest answer names the $35k gap. A sounds reassuring, but half-half is about affordability and doesn't promise to meet the benchmark.
 
-**Why:** Source example: $3,200/yr Major-only vs $3,995/yr with half-half = ~$795/yr or ~$60/month for an additional $150k of Early CI cover.
+7. **The meeting started at 7:30pm. It's 7:54, you're halfway through the iPOS+ columns, and the prospect has an 8:05 train to catch. What's your next move?**
+ - A) Compress the iPOS+ walk, ask the Early CI binary, then book the paperwork for next time (correct)
+ - B) Finish the iPOS+ columns properly, since year 35 and year 40 still need showing first
+ - C) Skip straight to signing on Major CI only, before the prospect leaves for the train
+ - D) Stop now, rebook for next week, and run the whole pitch again from Phase 1
 
-8. **A prospect at end of Phase 4 says "the numbers look fair but I'm not sure about Early CI yet." What's the right move?**
-- A) Skip Phase 5 and go straight to signing
-- B) Run the Apple Store layering: show 73 vs 150 conditions, walk through 2–3 conditions live, then offer the binary "with or without Early CI?" ✓
-- C) Drop the multiplier to 5x to make it cheaper
-- D) Reschedule the appointment
+ **Why:** At 24 minutes you're near the 25-minute mark and still in Phase 4, which is when the pacing rule says you're losing them. Compress, go to the Phase 5 binary and book implementation for the next session, because two visits beat losing the case in one. C grabs a signature without the Early CI hoop, and D throws away the hoops already cleared.
 
-**Why:** The Apple Store move is "price first, layer second": present Major CI only at Phase 4, then layer Early CI transparently with the half-half differential at Phase 5.
+8. **Straight after the opening, an FC asks: "So shall we do $300k at 3x with Early CI, starting today?" What's wrong with that?**
+ - A) Nothing, since a direct ask respects a busy prospect's limited lunch hour
+ - B) The cover is off, since it should be sized from 10% of their income
+ - C) It folds four separate yeses into one ask before any of them is earned (correct)
+ - D) It should bring in Vitality first, since that's the strongest hook
 
-9. **The 4 progressive hoops in the close. Match the order:**
-- A) Need CI cover → 3x multiplier → Buy now → With Early CI
-- B) Need CI cover → Buy now → 3x multiplier → With Early CI ✓
-- C) Buy now → Need CI cover → With Early CI → 3x multiplier
-- D) 3x multiplier → Buy now → Need CI cover → With Early CI
+ **Why:** The close is built from four progressive yeses: need CI, buy now, the multiplier, then Early CI, each earned in its own phase. The lesson says never to collapse them into one decision. B mixes up the two anchors, because 10% of income sets the budget and the 5x benchmark sets the CI cover.
 
-**Why:** Hoop 1 (Phase 1: need CI), hoop 2 (Phase 3: buy now), hoop 3 (Phase 4: 3x confirmed on the iPOS+ quote; Phase 2 only sets the default), hoop 4 (Phase 5: with Early CI). Never collapse them into one decision.
+9. **Your teammate's Phase 5 plan for a prospect, 41, whose sister had cancer: quote the half-half cost, read all the Early CI conditions aloud, then ask with or without. Which part breaks the lesson?**
+ - A) Quoting the half-half cost, since the price should only come after the binary close
+ - B) Asking with or without Early CI, since a binary feels pushy straight after a quote
+ - C) Bringing up cancer at all, since family history is too personal to use in a pitch
+ - D) Reading every condition aloud, in place of two or three cancer ones searched live (correct)
 
-10. **Scenario: it is minute 24 of a 25-minute appointment and you are still in Phase 4 walking the surrender-value column. What is the right move?**
-- A) Push through all 6 phases now and close in this session
-- B) Compress the iPOS+ walkthrough, jump to the Phase 5 binary close, and book the implementation for the next session ✓
-- C) Skip straight to paperwork without finishing the pitch
-- D) Cancel the appointment and start over next week
+ **Why:** The transparency move is two or three conditions walked live, picked to fit this prospect, so cancer types here, and the lesson says not to read the whole list. A has the order backwards: the Apple Store move is price first, then the layer, then the binary close. C misses that the lesson tells you to pick conditions from the family history.
 
-**Why:** Pacing rule from the source: better to close in two visits than to lose in one. Compress, take the binary, book the next session.
+10. **At the Phase 5 binary, a prospect, 37, picks GPP without Early CI. What do you do in Phase 6?**
+ - A) Ask the binary once more, since most prospects end up choosing with Early CI
+ - B) Seed a UCC for the early CI part, then name hospitalisation and accident as next (correct)
+ - C) Get the signature and close the file, since they've turned down early-stage cover
+ - D) Swap GPP for a UCC alone, since a UCC covers the early stage they turned down
+
+ **Why:** Phase 6 packaging is built for this client. GPP carries Major CI, death and savings, the Early CI part goes on a UCC, and today you only plant that seed. Then you reinforce the buckets and name hospitalisation and accident as still open. C gets the signature but leaves the early-stage gap and the other buckets unspoken.
 
 ## Related
 

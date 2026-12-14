@@ -428,85 +428,91 @@ ERS top-up gives higher income, at the cost of liquidity and a bequest that shri
 ---
 
 ## Quiz
-1. **According to Day 5, what is the correct frame for compliance disclosures?**
-- A) A regulatory tax to get through as quickly as possible
-- B) Foundation, not tax: name risks first then immediately reframe with structural protection ✓
-- C) Optional content: only deliver if the client asks
-- D) Best delivered after the client signs the form
 
-**Why:** Day 5 frames compliance as the close's foundation: naming risks first ("not guaranteed") then reframing ("which is why we project at 6%, deploy DCA, have death benefit floor") turns compliance into reassurance.
+1. **Your teammate keeps the risk disclosures for the very end of the meeting and reads them quickly after the prospect has agreed to the plan. What is most likely?**
+ - A) The prospect feels well looked after, since the good news came first and the fine print didn't get in the way.
+ - B) Little changes, since the prospect hears every disclosure either way and the order makes no real difference.
+ - C) The prospect senses the catch came late and starts to doubt what else was played down earlier. (correct)
+ - D) The meeting runs faster, since disclosures read at the end take less time than ones reframed along the way.
 
-2. **What is the "Always Two Never Three" principle in Day 5?**
-- A) Always make three offers, never two
-- B) Limit choices to exactly two options at every decision point: pre-retirees are good at preferences, bad at decisions ✓
-- C) Always close in two meetings, never three
-- D) Always include two witnesses, never three
+ **Why:** The lesson says the client has been waiting to find out the catch, and naming the risks first, then reframing each one, is what turns compliance into reassurance. Saved for the end and read quickly, the same words sound like something slipped past. B is tempting because the content is identical, but the lesson cares about when and how it lands. It wants them crisp and early.
 
-**Why:** Day 5 teaches that two options creates a choice between two yeses; three options paralyses pre-retirees.
 
-3. **Which of the following is one of the 3 ILP pillar disclosures Day 5 requires verbatim every meeting?**
-- A) "PWV is guaranteed by SDIC up to S$100,000"
-- B) "Investments in this plan are subject to investment risks including the possible loss of the principal amount invested" ✓
-- C) "AIA's dividend rate is fixed at 6% by MAS"
-- D) "Past performance guarantees future results"
+2. **Your teammate asks a prospect, 59: "Would you like to start at S$18K, S$24K or S$36K a year?" She goes quiet and says she'll think about it. What would have worked better?**
+ - A) Two amounts that both fit her cashflow, asked as "Which of these would you prefer?" (correct)
+ - B) A fourth, larger option, so the middle amounts look more reasonable next to it.
+ - C) An open question, "How much would you like to put in?", so the number is all hers.
+ - D) Only the S$36K, since a firm recommendation saves her from having to choose at all.
 
-**Why:** Pillar 1 (Capital not guaranteed) uses this verbatim line from PS p.13 / Brochure p.10.
+ **Why:** The lesson's Always Two Never Three rule says pre-retirees are good at preferences and bad at decisions. Three options paralyse, while two turn it into a preference between two yeses. C feels respectful, but an open question hands her the hardest kind of decision.
 
-4. **According to Day 5, what is the micro-yeses framework?**
-- A) Asking the client to nod five times before signing
-- B) By the closing question, the prospect has said yes ~15 times across phases, so the closing yes feels like a natural extension ✓
-- C) Repeating "yes" three times to build rapport
-- D) Sending three confirmation emails post-sale
 
-**Why:** Day 5 lists examples (CPF balance, retirement target, age 81 limit, $2,600 gap, $400K vs $800K, funding mechanism, dividend preference, cashflow fit, spouse meeting) totalling ~15 micro-yeses by the close.
+3. **Your teammate tells a prospect, 60: "If you change your mind within 14 days, you get every dollar back." She pays S$30,000, the fund dips, and she cancels 12 days after getting her documents. What happens next?**
+ - A) She gets the full S$30,000, since what the FC promised at the sale is what AIA has to pay her.
+ - B) Nothing comes back to her, since the free-look only protects people who cancel in week one.
+ - C) She can't cancel now, since the 14 days ran from the day she signed the application form.
+ - D) She gets less than S$30,000 back, adjusted for the dip, and feels the FC's promise misled her. (correct)
 
-5. **What is the free-look period and its starting trigger per Day 5?**
-- A) 7 days from policy issue date
-- B) 14 days from receipt of policy documents ✓
-- C) 21 days from premium payment
-- D) 30 days from application submission
+ **Why:** The lesson's exit script says the refund is the premium adjusted for any change in fund value and any medical fees, and never more than she paid. With the fund down, she gets back less than she was told, and that broken promise is what she'll remember about the FC. A is tempting because the FC said it. The refund follows the policy terms.
 
-**Why:** PS p.8 Section 7.3 (cited in Day 5): 14-day free-look starts from receipt of policy documents (or 7 days after posting if mailed).
+4. **A prospect, 62, has S$300K in total savings and no other cash. She wants to put all of it into PWV for the income. How does the lesson's lock-up reframe apply?**
+ - A) It supports her plan, since PWV is built for retirement income and all S$300K can do that job.
+ - B) It argues against it, since the reframe treats PWV as the income slice beside cash she can reach. (correct)
+ - C) It doesn't apply, since partial withdrawals let PWV double as her emergency cash when needed.
+ - D) It supports her plan, as long as she takes cash payout so the dividends double as emergency money.
 
-6. **According to Day 5, what is the suicide clause window and the misrepresentation clause window?**
-- A) Suicide 6 months / misrepresentation 1 year
-- B) Suicide 1 year from issue or reinstatement (whichever is later) / misrepresentation: liability limited to policy value, no window stated ✓
-- C) Suicide 2 years / misrepresentation 5 years
-- D) Suicide 5 years / misrepresentation 10 years
+ **Why:** The reframe works because PWV is the income-engine slice sitting alongside cash, CPF Life and other liquid buckets, and the lesson says the emergency fund doesn't go here. With no other cash, any emergency in years 1 to 7 would hit surrender or withdrawal charges. C is tempting, but a withdrawal in those years comes with a charge.
 
-**Why:** PS p.9 Section 7.6 (cited in Day 5): liability limited to 100% of policy value if suicide within 1 year of issue/reinstatement; material misrepresentation 2-year window.
 
-7. **In Day 5's 12-item closing checklist, item #4 (beneficiary nominations) requires what?**
-- A) A single witness signature on a paper form
-- B) Paper form plus electronic with two witnesses ✓
-- C) Notarised document submission
-- D) Spouse approval only
+5. **A prospect, 57, leaves a heart condition off his application because "PWV is an investment plan." In year 3 the fund is down 25%, he dies, and the concealment comes out. What will his family most likely get?**
+ - A) At least his premiums less withdrawals, since that death benefit floor is written into the contract.
+ - B) Nothing at all, since hiding a health condition cancels the whole policy right from the start.
+ - C) The full death benefit, since the clause on hidden conditions only runs for the first year.
+ - D) The policy value, down with the fund, since concealment caps AIA's liability at that value. (correct)
 
-**Why:** Item #4 of the 12-item checklist specifies paper + electronic + 2 witnesses; Day 5 says have two staff members on standby for witness signatures. Non-negotiable.
+ **Why:** The lesson says AIA's liability is limited to 100% of the policy value for material misrepresentation or concealment, with no time window stated. So the floor of premiums less withdrawals falls away, and his family gets the policy value after the 25% fall. A is the trap: the floor is real, but concealment takes it off the table. C mixes it up with the suicide clause, which is the one tied to the first year.
 
-8. **What is Day 5's discipline regarding projecting returns to clients?**
-- A) Project at the brochure case study rate of 8%
-- B) Use the policy illustration's 4% and 8% rates and show both; never quote a single rate as the expected return ✓
-- C) Project at the historical fund yield of 7%
-- D) Project at whatever rate the client requests
+6. **Your teammate presents the plan to a prospect, 58, as a 40-minute talk with few questions, then asks: "So shall we go ahead?" He hesitates. What went wrong?**
+ - A) The closing question was too blunt, and softer wording would have got the yes on the day.
+ - B) He never got the small agreements along the way, so the final yes felt like a big jump. (correct)
+ - C) The talk was too short, and another 20 minutes of detail would have settled his doubts.
+ - D) The yes should have been asked for first, before all the detail gave him reasons to doubt.
 
-**Why:** Day 5's Pillar 3 disciplines: ALWAYS use 6% in client conversation; brochure case studies show 8%. Disregard those when projecting in front of a real client.
+ **Why:** The lesson builds the close from about 15 small yeses across the meeting, on his CPF balance, his gap, the funding and his preferences, so the final yes feels like the next step. A one-way talk skips all of them. A tempts because the question is the visible moment, but the work sits in the yeses before it.
 
-9. **The four PWV risk items that should be reframed as objection-handling are:**
-- A) Premium amount, fund choice, beneficiary, address
-- B) Capital and dividends not guaranteed; surrender/withdrawal charges in years 1-7 + Premium Holiday Charge; fees not guaranteed (1 month notice for changes); 14-day free-look (used as a closing tool, not a defensive disclosure) ✓
-- C) Age, health, occupation, income
-- D) SingPass, PayNow, GIRO, witnesses
 
-**Why:** Each item is an objection the prospect is already thinking. Surface and reframe each on your terms rather than reciting them back-to-back before signature.
+7. **Your teammate is running all 12 closing items in one sitting. The prospect, 63, wants the policy to carry on for his wife after he dies, and two witnesses are ready for the nomination. What's the right call?**
+ - A) Pause and ask if he'd rather make his wife secondary insured, since a nomination rules that out. (correct)
+ - B) Do the nomination now, since every item left for later is a future cancellation in disguise.
+ - C) Nominate now, and add his wife as secondary insured later on at the 6-month review.
+ - D) Skip the nomination today, since the separate estate planning meeting will deal with it.
 
-10. **You are 75 minutes into the closing meeting with Mr Lim. He has signed the application, made payment, set dividend preference, and SingPass-authenticated. He says "Let's do beneficiary nominations another day. I need to think about who to name." Per Day 5's "case is closed" definition and the 12-item checklist, what is the correct move?**
-- A) Agree, schedule a follow-up. The case is essentially closed
-- B) Explain that a nomination would rule out a secondary insured, then book a short follow-up so he can decide without pressure; every follow-up needed for "later paperwork" is a future cancellation in disguise ✓
-- C) Skip nominations entirely. They aren't required for ILP
-- D) Cancel the case if nominations can't be done today
+ **Why:** The lesson says to ask about a secondary insured before any nomination, because a policy with a nomination cannot have one, and his wish for the policy to carry on for his wife points that way. B is tempting because the lesson does want every item done in one meeting, but finishing fast doesn't help if it shuts off what he asked for. C can't work, for the same reason.
 
-**Why:** Day 5 explicitly warns that "every follow-up is a future cancellation in disguise"; the 12-item checklist must be completed in one ~89-minute session, with two witnesses on standby for nominations.
+8. **Your teammate submits iPOS, marks the case closed and doesn't call the client again. Eight days after getting her policy documents, she reads a news story about falling markets. What's the risk?**
+ - A) None, since the policy is in force once iPOS is submitted and she's committed to it from then on.
+ - B) Small, since any worry can wait for the 6-month review, which the checklist books for her anyway.
+ - C) She may cancel inside the free-look with no one to talk it through, so the case unwinds. (correct)
+ - D) Worried, she might switch her dividend option to cash, which ends reinvestment for good.
+
+ **Why:** The lesson says a case isn't closed until the 14-day free-look passes without cancellation, the first dividend is paid and the 6-month review is done. Eight days in, she's still inside the free-look. Silence leaves a worried client alone with an easy exit. B is tempting, but the review is months away and the window closes in days.
+
+
+9. **Two friends, both 55, each pay a first premium of S$40,000 into PWV in the same fund, one the day before a dividend date and one the day after. Leaving market moves aside, how do they compare a week later?**
+ - A) The first is ahead by about one dividend, since he caught this quarter's payout and his friend didn't.
+ - B) The second is ahead, since he bought in after the payout and so paid less for each of his units.
+ - C) The first is ahead only if he picked reinvestment, since a cash payout leaves the policy for good.
+ - D) They're about level, since the unit price drops by the dividend paid, so catching it gains nothing. (correct)
+
+ **Why:** The lesson says never to use a dividend date as urgency, because the unit price drops by the dividend paid. The first friend gets the dividend, but his units lose about the same amount, so neither ends up ahead. A is the pitch that makes the date feel urgent, and the price drop is why the lesson rules it out.
+
+10. **A prospect, 63, single with no children and no one she wants to leave money to, wants the most income she can be sure of for life. By the lesson's ERS versus PWV comparison, what fits her?**
+ - A) PWV, since its 8% illustration beats ERS and she can still surrender after year 7 if she likes.
+ - B) The ERS top-up, since she wants income certainty and has no legacy goal for PWV to serve. (correct)
+ - C) PWV, since full flexibility matters more than certainty for anyone retiring without family.
+ - D) Neither, since a prospect with no heirs is better off keeping the money in cash to spend down.
+
+ **Why:** The lesson's closing line says ERS makes sense for prospects who need maximum income certainty and have no legacy goals, while PWV suits those who want flexibility and a structured inheritance. A gets the lesson's figures wrong: at the illustration's 4% and 8%, S$200K pays about S$670 to S$1,330 a month, less than ERS's S$1,500, and neither rate is guaranteed.
 
 ## Related
 

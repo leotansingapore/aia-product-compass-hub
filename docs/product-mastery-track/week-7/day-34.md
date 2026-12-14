@@ -284,85 +284,86 @@ The legacy ILP's surrender schedule will differ. Pull it from its policy contrac
 ---
 
 ## Quiz
-1. **According to Day 4, what is the right frame for objections raised in Meeting 2?**
-- A) The client is rejecting the recommendation; close the case
-- B) Every objection is a buying signal: the client is processing the actual decision, not deflecting ✓
-- C) Objections mean you ran the discovery poorly
-- D) Objections are personality issues to ignore
 
-**Why:** Day 4 frames objections as buying signals: if the client didn't care, they'd just say no; the discipline is to slow down, narrow, and answer with a number.
+1. **After the proposal, a prospect, 60, says: "I need to think about it." Your teammate replies: "Sure, no rush, I'll check in next week." What is most likely to happen?**
+ - A) She calls back sooner, because the lack of pressure leaves her feeling respected and ready to sign.
+ - B) Next week brings the same vague stall, because the real concern behind it never came out at all. (correct)
+ - C) She signs next week, because a week of thinking settles most pre-retirees' doubts on its own.
+ - D) Nothing changes either way, because the outcome was already set by how well discovery went.
 
-2. **When a prospect says "I need to think about it," what is Day 4's narrowing technique?**
-- A) Push back with urgency to close immediately
-- B) Agree and rebook the meeting in 2 weeks
-- C) Ask which specific aspect: the amount, the timing, or the product itself ✓
-- D) Send a follow-up email and wait
+ **Why:** The lesson treats "think about it" without a specific concern as a stall, and stalls collapse only when you narrow them by asking whether it's the amount, the timing or the product. Leaving it open means the real concern never surfaces. A sounds kind, but the lesson's cushion already shows respect before the narrowing question.
 
-**Why:** Day 4 supplies the verbatim narrowing question with three options (amount/timing/product) to surface the actual concern from a vague stall.
+2. **A prospect, 47, says: "Looks good, but my father manages the family's money. I'll run it past him." What's the best move?**
+ - A) Agree and send her the proposal deck, so she can walk her father through it at home this week.
+ - B) Offer to sit down with her and her father together, so his questions get answered directly. (correct)
+ - C) Point out it's her own money, so she can decide alone without needing her father's approval.
+ - D) Ask her to sign now and treat the free-look period as her father's window to look it over.
 
-3. **For the FD-vs-PWV objection, what is the yield differential and 20-year compounding number Day 4 instructs you to memorise?**
-- A) $3,000/year differential; ~$100K over 20 years
-- B) $7,000/year differential on $200K capital; ~$300K over 20 years ✓
-- C) $10,000/year differential; ~$500K over 20 years
-- D) $15,000/year differential; ~$1M over 20 years
+ **Why:** The spouse objection's logic carries over. "Go and discuss" meetings rarely come back, and a question relayed through her loses its answer on the way. Meeting both means the content lands once and both sides line up. A feels helpful, but it turns her into the salesperson for a plan she can't fully explain.
 
-**Why:** Day 4 cites $7,000/year differential on $200K capital (2.5% FD vs an assumed 6%, which is not a PWV yield and must not be quoted to clients; PWV returns are not guaranteed), or roughly $300K over 20 years (Video 30).
+3. **A prospect, 55, worries the market is too volatile. Your teammate says: "The 5-year premiums buy in at different prices across the cycle, and the capital floor means you can't lose money." What's wrong?**
+ - A) Nothing, since both points come from the lesson's volatility reframe and together they answer her.
+ - B) The staggering point, since PWV invests all 5 years of premiums on day one at a single price.
+ - C) The floor only protects what her family gets on death. While she's alive the value can fall. (correct)
+ - D) Raising volatility at all, since nervous prospects are better steered away from market talk.
 
-4. **According to Day 4, what is the cost of a 1-year delay on a 5-year staggered PWV plan, measured at year 21?**
-- A) ~$10K loss
-- B) ~$30K loss
-- C) ~$60K loss ✓
-- D) ~$120K loss
+ **Why:** The reframe uses two true points: staggered premiums buy units at different prices, and the death benefit floor means a fall doesn't cut what the family receives on death. The lesson also says plainly that while she is alive the policy value is not guaranteed. A is tempting because both ideas come from the script, but "can't lose money" stretches the second one too far.
 
-**Why:** Day 4's Objection 5 ("I'll do it next year") teaches that delay means less time invested, and that any dollar figure must come from the AIA policy illustration at 4% and 8%, not a fixed number (Video 30).
+4. **A prospect, 61, says: "I prefer fixed deposits, they're guaranteed." Her S$120K FD is set aside for her son's HDB downpayment in two years. What's the fair response?**
+ - A) Agree the FD suits this money, as it's needed in two years and PWV's surrender charge is 60% then. (correct)
+ - B) Show her that PWV pays more over time, so the downpayment fund grows faster than it would in the FD.
+ - C) Tell her the capital floor gives PWV the same guarantee as her FD, so nothing is lost by moving it.
+ - D) Suggest PWV for half of it, since splitting the money spreads the risk across both products.
 
-5. **The 5-step APA→PWV restructure sequence runs in what order?**
-- A) Compare → Audit → Quantify → Document → Redeploy
-- B) Audit → Quantify → Compare → Document → Redeploy ✓
-- C) Document → Audit → Compare → Quantify → Redeploy
-- D) Redeploy → Audit → Compare → Document → Quantify
+ **Why:** The lesson has you acknowledge the FD's guarantee, then compare purpose, time horizon and risk. Money needed in two years would face PWV's 60% surrender charge in years 1 and 2, with nil charge only from year 8, so the FD wins here. B ignores the time horizon, and the lesson says PWV returns could be lower than an FD, or negative.
 
-**Why:** Day 4's Part 2 explicitly orders the sequence: Audit (SingPass) → Quantify true yield → Compare PWV alternative → Document trade-off in writing → Redeploy.
+5. **A prospect, 51, plans to fund Year 5 of his PWV premiums with his CPF OA excess at 55. He says: "I'll start next year instead." What does the delay change?**
+ - A) Nothing much, since the plan's 5 years simply shift back by one and every source still lines up.
+ - B) The OA money now lands in Year 4, so the funding has to be redone, and he has one less year invested. (correct)
+ - C) His OA excess unlocks a year later too, since it's tied to when the policy starts and not his age.
+ - D) Only the illustration changes, and since returns aren't guaranteed, a year's delay makes no real difference.
 
-6. **Which legacy yield finding from real client cases is cited in Day 4?**
-- A) Pro Achiever ILP at 5% IRR; NTUC whole life at 4%
-- B) Pro Achiever ILP at about 2.5% to 3% IRR; NTUC whole life at 1.07%; GE Living Assurance protection essentially gone ✓
-- C) Pro Achiever ILP at 8%; NTUC whole life at 6%
-- D) Pro Achiever ILP at 0.5%; NTUC whole life at 0.3%
+ **Why:** The lesson says the CPF OA excess at 55 has to line up with the premium years, so the start date matters. Start at 52 and 55 falls in Year 4, so the sources need re-sequencing, and the money also has one less year invested. A is tempting, but his 55th birthday doesn't move when the plan does.
 
-**Why:** Day 4's Step 2 (Quantify) lists these real-meeting yield findings: Pro Achiever about 2.5% to 3% IRR ($67K paid over 7 years, now $74K), NTUC 1.07%, GE Living Assurance $48K cash vs $50K death after 29 years.
+6. **Your teammate audits a prospect's old ILP, works out its true yield, compares it with the PWV illustration, then recommends surrender in the meeting and plans to write up both scenarios after she signs. What's the problem?**
+ - A) The order is fine, since writing it up afterwards still leaves a full record of the advice on her file.
+ - B) He should have shown PWV first, since the audit and yield work only matter once PWV is on the table.
+ - C) The surrender advice came before both scenarios were written up with the switching disclosure and signed. (correct)
+ - D) He shouldn't have worked out the true yield, since judging another insurer's product isn't allowed at all.
 
-7. **According to Day 4, what is the verbatim discipline script for the surrender-vs-hold trade-off?**
-- A) "Always surrender, it's the only way to grow your wealth"
-- B) "I'm not going to recommend surrender unless the math is clearly better after fees. And I'll document both scenarios in writing for your file" ✓
-- C) "Trust me, I've done this 100 times"
-- D) "We need to decide today or you lose the bonus"
+ **Why:** The lesson's rule is never to recommend surrender without the paper trail: both scenarios in writing, the switching disclosure, his signature and hers. That step lets the hold case get a fair hearing before she decides. A is tempting, but a record made after she signs can't inform the choice. D misreads the rule, which allows the client's own policy figures and bars characterising the insurer.
 
-**Why:** Day 4 specifies this exact line in Step 4 (Document the trade-off): never recommend surrender without a paper trail.
+7. **A prospect, 56, has an old ILP returning about 1.5% a year, with a critical illness rider attached. She was diagnosed last month and her CI claim is pending. What do you advise on restructuring?**
+ - A) Surrender now, since a 1.5% return is far too low to keep and the money will work harder in PWV.
+ - B) Surrender the ILP today and replace the CI cover later, once the claim is paid out and she's well.
+ - C) Hold for now, since with a claim pending she may be declined at underwriting and lose the rider cover. (correct)
+ - D) Restructure half of it, since splitting the money keeps some of her cover while freeing cash for PWV.
 
-8. **Which of the following is listed in Day 4 as a reason NOT to restructure?**
-- A) The client mentions liking dividends
-- B) Surrender charge plus lost benefits exceed the redeployment gain: math says hold ✓
-- C) The legacy ILP is more than 5 years old
-- D) The legacy ILP pays less than 6%
+ **Why:** The lesson's list of when not to restructure covers both of her facts: a client in a claim period may be declined at fresh underwriting, and a rider giving protection PWV doesn't replace should be kept. A low return alone doesn't settle it. A is tempting because 1.5% looks poor, but losing her cover costs more.
 
-**Why:** Day 4's "When NOT to restructure" list begins with: surrender charge + lost benefits > redeployment gain → math says hold. Other reasons include guaranteed bonuses approaching vesting and irreplaceable rider protection.
+8. **A prospect, 59, has an old plan with a guaranteed bonus due to vest in 10 months. Restructuring looks better on paper. A friend tells her to switch now and start PWV sooner. What do you advise?**
+ - A) Restructure now, since each year of delay costs her time invested, and the bonus is small next to that.
+ - B) Ask the old insurer to pay the bonus out early, then go ahead with the surrender this month.
+ - C) Drop the restructure for good, since a plan with bonuses still to come should always be held.
+ - D) Wait for the bonus to vest, then run both scenarios again in writing before any surrender. (correct)
 
-9. **When a prospect says "The market is too volatile right now," what is Day 4's reframe?**
-- A) "Wait until things calm down, let's reconnect in 6 months"
-- B) "Volatility is exactly why dollar-cost averaging over 5 years works: buying at different price points across the cycle, plus the death benefit floor caps catastrophic risk" ✓
-- C) "Volatility doesn't matter because dividends are guaranteed"
-- D) "You should switch to fixed deposits instead"
+ **Why:** Wait. The lesson lists guaranteed bonuses close to vesting as a reason not to restructure yet. After that, the surrender-versus-hold comparison still has to be written up. A borrows the delay-cost idea from Objection 5, but giving up a guaranteed bonus is a loss the lesson tells you to avoid.
 
-**Why:** Day 4 reframes volatility as the REASON for DCA, not the reason against: 5 years of premium contributions, each buying units at the prevailing bid price, plus death benefit floor (PS p.1 Section 3.1, PS p.4 Section 4.1).
+9. **A prospect, 56, frees up S$7,200 a year by restructuring two old plans and is looking at a S$30,000-a-year PWV. Your teammate says: "The S$7,200 pays for your PWV, so nothing comes out of your pocket." What's wrong?**
+ - A) Nothing, since freed premiums are exactly the funding source the lesson describes for a self-funding plan.
+ - B) He should have left the freed premiums out, since money from old policies can't be counted as funding.
+ - C) It should be called a top-up, since money moved from old plans can only go in as PWV top-ups.
+ - D) S$7,200 covers only part of S$30,000 a year, so what comes from her savings must be shown line by line. (correct)
 
-10. **A 54-year-old prospect has three legacy policies pulled from SingPass: $4,800/year Pro Achiever (IRR about 2.5% to 3%), $2,400/year NTUC whole life (1.07%), and $1,800/year GE Living Assurance (protection essentially gone). She says "I can't afford new premium for PWV." Per Day 4's cash flow transformation, what is the correct move?**
-- A) Lower the PWV premium to fit her current cashflow
-- B) Audit the three policies, document surrender versus hold in writing with the switching disclosure, restructure only where the math clearly favours it, and size PWV to what she can actually fund ✓
-- C) Drop the PWV recommendation and pitch a smaller plan
-- D) Wait until she has a salary increase
+ **Why:** The lesson uses freed cashflow as a funding source, but its own example only part-funds the plan, with the early years still drawing on the client's savings, shown line by line. Do the sum: S$7,200 leaves about S$22,800 a year to find. A is tempting because the lesson calls the mechanism self-funding, which is why the gap has to be on paper.
 
-**Why:** Day 4's cash flow transformation (Video 38) shows that restructuring the three legacy plans frees up ~$9,000/year plus surrender proceeds, which combined with CPF OA excess and maturing endowments funds PWV with no new money out of pocket.
+10. **Your teammate sells a prospect, 60, a restructure as "upgrading your old ILP into PWV" and skips the switching disclosure. In year 2 she needs the cash and asks to take it all out. What's most likely?**
+ - A) A 60% surrender charge she never heard about catches her out, and she feels the "upgrade" misled her. (correct)
+ - B) She takes it all out at no cost, since money moved from an old plan keeps that plan's surrender terms.
+ - C) She gets her premiums back in full, since the capital floor covers any surrender in the first 2 years.
+ - D) Little happens, because a surrender in year 2 is charged at 10%, which most clients can absorb.
+
+ **Why:** The lesson says to call a restructure what it is, a surrender and replacement. The switching disclosure would have told her PWV's own surrender charge is 60% in years 1 and 2. Calling it an upgrade hides that she is starting a new policy with new charges. B is the belief the teammate's wording invites, which is why the lesson says the client's mental frame matters.
 
 ## Related
 

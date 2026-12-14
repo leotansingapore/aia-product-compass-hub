@@ -317,85 +317,99 @@ Those are objections. Day 4 Part 1 has the 5 conviction stories.
 ---
 
 ## Quiz
-1. **What is the Sum-at-Risk formula on PLP Max?**
-- A) Insured Amount minus all premiums paid
-- B) Insured Amount + total top-up premiums − total withdrawals − policy value ✓
-- C) Policy value minus Insured Amount
-- D) Annual premium × number of years to age 100
 
-**Why:** Sum-at-Risk = IA + top-ups − withdrawals − policy value; when SAR ≤ 0 in a month, no Benefit Charge is payable [PS p.4].
+1. **A client, in policy year 4 of PLP, has just lost his job. He wants to surrender it and "start a new one once I'm back on my feet." What do you suggest?**
+ - A) Surrender, since the charge is 0% from year 3, so he walks away losing nothing
+ - B) A premium holiday, free from year 3, and say plainly it ends his No-Lapse Privilege (correct)
+ - C) Take a holiday, since a pause in the first 10 years keeps the No-Lapse Privilege
+ - D) Withdraw all but S$1,000, since withdrawals are free after year 2 and keep his cover
 
-2. **Which is the correct premium charge schedule for PLP?**
-- A) 50% / 50% / 50% / 50% / 0%
-- B) 100% / 50% / 25% / 10% / 0%
-- C) 80% / 55% / 50% / 8% / 0% from Year 5+ ✓
-- D) 25% / 25% / 25% / 25% / 25%
+ **Why:** The lesson says don't surrender, pause with a premium holiday instead, and the holiday charge is zero after year 2. A new policy would start the 80% year-1 premium charge all over again. A is tempting because the surrender charge is gone, but he'd still give up his cover and the heavy early charges he's already paid. C misses that pausing ends the No-Lapse Privilege for good.
 
-**Why:** Year 1 80%, Y2 55%, Y3 50%, Y4 8%, Y5+ 0%. 100% of premium goes to investment from Year 5 onwards [PS p.3].
 
-3. **The LCC rider's lifetime cap on Medical Condition Benefits is:**
-- A) 100% of Insured Amount
-- B) 200% of Insured Amount
-- C) 300% of Insured Amount ✓
-- D) 500% of Insured Amount
 
-**Why:** The total amount payable under Medical Condition Benefits is capped at 300% of Insured Amount [PS p.25].
+2. **A client in policy year 1 has S$20,000 spare. He wants to top it up into PLP "and pull it back out in six months if the renovation needs it." What's the honest answer?**
+ - A) Fine, since top-ups carry just a flat 5% charge and can come out any time
+ - B) Fine, but add it as extra regular premium so it earns the 2% special bonus
+ - C) No, not for money he may need soon, since withdrawals open only after year 2 (correct)
+ - D) Not in year 1, since a top-up then is charged at the year-1 premium rate of 80%
 
-4. **The LCC Power Reset restores the Prevailing Insured Amount to 100% how long after the last diagnosed Medical Condition?**
-- A) 6 months
-- B) 12 months ✓
-- C) 24 months
-- D) 36 months
+ **Why:** The lesson allows withdrawals only after the end of year 2, so money he might need in six months would be stuck. A top-up also loses a flat 5% to charges on the way in. A gets the charge right but misses the lock. D applies the regular premium schedule, which the lesson keeps separate from top-ups.
 
-**Why:** Power Reset restores PIA to 100% twelve months after the last diagnosed Medical Condition [PS p.29, Brochure footnote 4].
 
-5. **The flat top-up premium charge on PLP is:**
-- A) 0%
-- B) 2%
-- C) 5% ✓
-- D) 8%
+3. **A client, 55, on Max has a S$200,000 insured amount, no top-ups or withdrawals, and a policy value of S$215,000 this month. What does he pay for his death cover this month?**
+ - A) No Benefit Charge, since his sum at risk is below zero this month (correct)
+ - B) The charge on S$200,000 at his age's rate, which rises every year
+ - C) A charge on just S$15,000, the amount his value is above his cover
+ - D) Half the usual charge, since the 50% benefit-charge discount applies
 
-**Why:** Top-ups carry a flat 5% premium charge per top-up, different from the regular premium schedule [PS p.3].
+ **Why:** Sum at risk is the insured amount plus top-ups, less withdrawals, less the policy value. Here that's S$200,000 minus S$215,000, which is below zero, and the lesson says no Benefit Charge is payable for a month like that. B describes Plus, where the sum at risk stays constant. C charges him on value he already holds, which the formula never does.
 
-6. **The surrender charge schedule for PLP is:**
-- A) 100% Y1 / 100% Y2 / 50% Y3+
-- B) 75% Y1 / 50% Y2 / 0% Y3+ ✓
-- C) 50% Y1 / 25% Y2 / 0% Y3+
-- D) 25% Y1 / 25% Y2 / 25% Y3+
 
-**Why:** Year 1 75%, Year 2 50%, Year 3+ 0%. Pause via Premium Holiday rather than surrender [PS p.4].
 
-7. **The LCC Special Condition payout is:**
-- A) 50% of IA, max S$50K, up to 5 claims
-- B) 20% of Insured Amount, max S$25,000 per condition, up to 10 claims across 15 special conditions ✓
-- C) 100% of IA, no cap
-- D) 10% of IA, max S$10K, up to 3 claims
+4. **Two clients, both 40, each buy PLP with a S$300,000 insured amount, one on Plus and one on Max. By 70, with no top-ups or withdrawals, both policy values reach S$350,000. What does each pay for death cover at 70?**
+ - A) Plus pays on S$300,000 at the age-70 rate, while Max pays no death charge (correct)
+ - B) Neither pays anything, since both values have passed the S$300,000 cover
+ - C) Both pay on S$300,000, since the charge rate rises with age on either plan
+ - D) Plus pays nothing, and Max pays on S$50,000, the gap between value and cover
 
-**Why:** 20% IA per claim, capped at S$25K, up to 10 claims across 15 special conditions [PS p.29].
+ **Why:** On Plus the sum at risk is the insured amount and never shrinks, so at 70 the full S$300,000 is charged at a higher rate. On Max the sum at risk is S$300,000 less S$350,000, which is below zero, so no death Benefit Charge is taken. B carries Max's mechanic over to Plus. D gets the two plans the wrong way round.
 
-8. **A client asks: "What if I can't afford to pay the premium for one year?" The correct PLP-specific answer is:**
-- A) The policy lapses immediately
-- B) Premium Holiday is built in: S$50/month charge in Years 1-2, then S$0 charge from Year 3+; but a premium holiday ends the No-Lapse Privilege permanently, so the policy then stays in force only while its policy value can pay the charges ✓
-- C) The client must surrender at the prevailing surrender value
-- D) AIA pauses but charges 25% interest on missed premiums
 
-**Why:** Premium Holiday is built in with S$50/month charge in Y1-2 and S$0 from Y3+; the 10-year No-Lapse Privilege provides a backstop [PS p.4, p.7].
+5. **A client with LCC at a S$100,000 insured amount has been paid S$250,000 in Medical Condition claims over 15 years. A new condition is diagnosed two years after the last. What is the most LCC can still pay?**
+ - A) Up to S$100,000, since the Power Reset brought his cover back to 100%
+ - B) Another S$300,000, since the 300% cap starts again with each new condition
+ - C) Nothing, since LCC ends once claims pass 200% of the insured amount
+ - D) Up to S$50,000, since all Medical Condition claims are capped at 300% (correct)
 
-9. **A client asks: "Will my insurance cost go up as I age?" The correct PLP-Max answer is:**
-- A) Yes, premiums always rise after 65
-- B) On Max, cost is an age-based rate that rises steeply, times a Sum-at-Risk that falls only if Policy Value grows, which is not guaranteed. If Policy Value exceeds the Insured Amount plus top-ups less withdrawals, the death Benefit Charge stops; once Policy Value crosses Insured Amount, no Benefit Charge is deducted ✓
-- C) Yes, the charges double every 10 years
-- D) No, charges are flat for life on both Plus and Max
+ **Why:** The lesson caps total Medical Condition Benefits at 300% of the insured amount, and the rider ends once that's paid. He has had S$250,000 of a S$300,000 lifetime limit, so S$50,000 is left. A is the trap: the Power Reset restores the prevailing insured amount after 12 months, but it doesn't lift the 300% cap.
 
-**Why:** On Max, as policy value grows, SAR falls; once SAR ≤ 0 the Benefit Charge stops [Video 2, Video 6, PS p.4].
 
-10. **Scenario: A 30-year-old client buys PLP Max with S$200K Insured Amount and S$200/month premium. Around what year does insurance become "free" (SAR ≤ 0) under typical projections discussed in the module?**
-- A) Year 5
-- B) Year 10
-- C) Possibly Year 30-40 if fund returns are high, and possibly never if they are low, because Policy Value is not guaranteed ✓
-- D) Never
 
-**Why:** Once Policy Value crosses the S$200K Insured Amount around Year 30-40 (returns dependent), Sum-at-Risk falls to zero and insurance is free on Max [Day 3 Part 1, Video 6].
+6. **A client with LCC at S$100,000 plus the Relapse Benefit calls you. Her Major Cancer is back. Relapse already paid her S$100,000 for a recurred stroke in 2021, and she wants you to file a Relapse claim today. What do you tell her?**
+ - A) "I'll file it now. Cancer isn't the stroke, so this is a fresh Relapse claim"
+ - B) "Let's wait out the 12-month Power Reset first, then file the Relapse claim"
+ - C) "Relapse can't pay again. It paid its full 100% on the stroke, so it's ended" (correct)
+ - D) "I'll file it, but this one pays 20%, since a second relapse pays a lower rate"
+
+ **Why:** The lesson caps Relapse at 100% of the LCC insured amount across all relapses combined, and the rider ends once that's paid. The stroke claim used the full S$100,000. A is the trap: cancer is one of the five covered relapses and the 2-year wait is met, but the total limit is already gone. B borrows the Power Reset, which the lesson ties to LCC's Medical Condition cover.
+
+7. **A client in policy year 2 can't pay for four months. Your teammate tells him: "Take a premium holiday. It's free, and your policy can't lapse in the first 10 years." What's wrong with that?**
+ - A) Nothing, since the No-Lapse Privilege covers the first 10 years whatever happens
+ - B) Only the cost: in year 2 a holiday costs S$50 a month, but the lapse cover holds
+ - C) Both halves: it costs S$50 a month in year 2, and pausing ends the No-Lapse Privilege (correct)
+ - D) Only the lapse part: pausing ends the privilege, though holidays are free from year 1
+
+ **Why:** The lesson charges S$50 a month for a premium holiday in the first 2 policy years. The No-Lapse Privilege also needs every regular premium paid when due, so pausing ends it for good, and cover then runs only while the policy value can pay the charges. B is the tempting one, because it fixes the cost and keeps the bigger error.
+
+
+
+8. **A client, 57, with a S$300,000 insured amount got married last month and asks for a Milestone Increase. Last year he claimed for an early-stage CI. What do you tell him?**
+ - A) He can add S$100,000, the lower of S$100,000 or half his original cover
+ - B) He can add S$150,000, since each increase can be half his original cover
+ - C) He can't use it, since it's closed to anyone who has had any stage of CI (correct)
+ - D) He can add it after a full medical, since his CI claim brings that back in
+
+ **Why:** The lesson skips full medical underwriting for a Milestone Increase, but the insured must not have TPD or any stage of CI. His early-stage CI rules him out, even though he's under 60 and marriage counts as a milestone. A gets the amount right for someone eligible, which is what makes it tempting.
+
+
+9. **A client, 50, on Max with a S$200,000 insured amount wants to withdraw S$40,000 in policy year 6 for her daughter's university fees. What should she know first?**
+ - A) It's free, and her death benefit and No-Lapse Privilege stay just as they are
+ - B) She can't yet, since withdrawals open only after the 10-year No-Lapse period
+ - C) It's allowed, but a withdrawal charge applies until the end of policy year 10
+ - D) It's free, but her death benefit drops S$40,000 and No-Lapse Privilege ends (correct)
+
+ **Why:** After year 2, partial withdrawals carry no charge. The lesson's disclosure is that on Max a withdrawal cuts the death benefit by the amount taken, and taking regular premium units out in the first 10 years ends the No-Lapse Privilege for good. A is what she'd like to hear, and it skips both trade-offs.
+
+
+
+10. **A client in policy year 12, still paying premiums, calls after a market crash. His policy value has dropped close to zero. What do you tell him?**
+ - A) "You're safe. You paid every premium, so the No-Lapse Privilege keeps it in force"
+ - B) "After year 10 it runs on the value alone, so a top-up may be needed to keep it going" (correct)
+ - C) "Take a premium holiday for now, so the charges stop until the funds recover"
+ - D) "Surrender now. There's no surrender charge after year 2, so you keep what's left"
+
+ **Why:** The No-Lapse Privilege covers only the first 10 policy years. After that the lesson says the policy runs on its value alone, and if the value falls to zero it can lapse unless he tops up. A is the tempting misreading, since paying every premium doesn't stretch the privilege past year 10. C fails because charges keep being deducted during a holiday.
 
 ## Related
 

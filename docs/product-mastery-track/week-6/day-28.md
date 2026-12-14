@@ -252,85 +252,86 @@ Those are objections. Day 4 has the conviction stories.
 ---
 
 ## Quiz
-1. **According to Day 3, the Solitaire PA numbers split into two functional groups. What are they?**
-- A) Premium and exclusions
-- B) Lump-sum benefits 1-5 (headline drama) and reimbursement benefits 6-7 plus broken bones rider (workhorse) ✓
-- C) Basic and optional
-- D) Inpatient and outpatient
 
-**Why:** Day 3 frames lump-sum benefits 1-5 as the headline drama (up to S$2.25M Plan 4) and reimbursement benefits 6 and 7, which reset per accident, plus the Broken Bones Benefit in the optional Accidental Hospitalisation group, which has a 100% lifetime cap, as the workhorse.
+1. **A Plan 2 client claimed S$1,800 after a sprained ankle in March. In September he cuts his hand and gets a S$2,400 bill. He thinks most of his limit is gone. What's accurate?**
+ - A) Only S$1,200 is left, since the S$3,000 limit is shared across the year
+ - B) Nothing more, since he has already made one claim this policy year
+ - C) The full S$3,000, since each claim pays the plan limit whatever the bill
+ - D) Up to S$2,400, since the S$3,000 limit resets for each new accident (correct)
 
-2. **Per Day 3, what stops the Renewal Bonus from being added at future renewals?**
-- A) Any claim under Benefit 6 (Accident Medical Reimbursement)
-- B) An admitted claim under Benefit 4 (Accidental Dismemberment and Burns) ✓
-- C) Switching plans at renewal
-- D) Reaching age 75
+ **Why:** Accident Medical Reimbursement is paid per accident. So the Plan 2 limit of S$3,000 starts fresh in September, and the S$2,400 bill sits within it. A treats it as a yearly cap, which the lesson calls the single most common misunderstanding.
 
-**Why:** Per Brochure p.2 and Product Summary p.6, the Renewal Bonus terminates once a claim is admitted under Benefit 4 (Accidental Dismemberment and Burns).
+2. **A Plan 3 client has renewed four times with no claims. He's just had an accident that gives him a Benefit 4 claim, and asks if he should skip it to protect his bonus. What do you help him see?**
+ - A) Claiming costs him only the bonus still to come, at most two more 5% steps (correct)
+ - B) Claiming wipes out the 20% he's built, so a small loss isn't worth claiming
+ - C) Claiming changes nothing, since only medical claims stop the Renewal Bonus
+ - D) Claiming pauses the bonus a year, so he should wait until after his renewal
 
-3. **What does the Renewal Bonus mechanic provide and over what maximum period?**
-- A) 10% per renewal year up to 3 years
-- B) 5% per renewal year on Benefits 1-5 insured amounts, up to a maximum of 6 renewals (30% extra coverage) ✓
-- C) 5% per renewal year on all benefits indefinitely
-- D) 30% one-off increase in Year 2
+ **Why:** Four renewals at 5% have built 20%, and the bonus stops at six renewals, so only two more steps are left to lose. An admitted Benefit 4 claim ends future bonuses but keeps what's accrued. B is the fear that stops people claiming, and it's wrong.
 
-**Why:** Brochure p.2 states 5% per renewal year on Benefits 1-5 up to a maximum of 6 renewals, equating to a 30% maximum increase.
+3. **A prospect who works as an engineer asks, "What are the odds I'll ever lose a limb?" How do you answer in line with the lesson?**
+ - A) Quote a lifetime chance of losing a limb, framed so the risk feels big
+ - B) Say the odds are low but the payout is large, so the plan is a good bet
+ - C) Talk about how often your clients claim on PA for small everyday injuries (correct)
+ - D) Tell him the odds don't matter, since accidents can't be predicted anyway
 
-4. **Per Brochure p.3, what is the Plan 3 Optional Lifestyle Maintenance Benefits annual premium for Class 1-2 ages 16-65 (incl. 9% GST)?**
-- A) S$67.45
-- B) S$108.06
-- C) S$177.53 ✓
-- D) S$222.23
+ **Why:** Every one of the top questions comes back to "is this worth it?" The lesson's answer is frequency: clients claim on PA most often, for small everyday injuries. D dismisses a fair question, which loses an engineer faster than any number would.
 
-**Why:** Brochure p.3 lists Plan 3 Lifestyle Maintenance at S$177.53 annual premium for Class 1-2 ages 16-65.
+4. **Two prospects, 40 and 68, each want accidental death cover for the next 15 years. Which one can Solitaire PA serve for that whole stretch, if renewed, and why?**
+ - A) Both equally, since the plan renews every year for as long as they want
+ - B) The 40-year-old, since the older one's cover halves at 75 and ends at 80 (correct)
+ - C) The 68-year-old more, since older clients are the ones who need PA most
+ - D) Neither, since PA isn't meant to provide accidental death cover at all
 
-5. **The Day 3 fully-loaded Plan 4 stacked annual premium (basic + all three optional groups) for Class 1-2 ages 16-65 totals approximately:**
-- A) S$855.69 (~S$2.34/day)
-- B) S$1,162.45 (~S$3.18/day)
-- C) S$1,381.77 (~S$3.79/day) ✓
-- D) S$1,512.75 (~S$4.14/day)
+ **Why:** Basic-benefit insured amounts halve from the renewal after the 75th birthday, and the policy ends at 80. The 68-year-old would get seven years at full cover, then less, then nothing. A ignores both limits, and renewal isn't guaranteed for either of them anyway.
 
-**Why:** Day 3 sums S$855.69 (basic) + S$222.23 (Lifestyle) + S$140.89 (Hospitalisation) + S$162.96 (Disability Care) = S$1,381.77/year, ~S$3.79/day.
+5. **Your teammate skips the distribution cost table when going through the Product Summary, because it "just raises questions." What's the problem?**
+ - A) The client may spot the 73% herself later and feel it was kept from her (correct)
+ - B) None, since it's printed in the Product Summary for her to read anyway
+ - C) Only that the 40% renewal-year figure would have reassured the client
+ - D) Only that it should have come up at the close of the meeting instead
 
-6. **According to the Day 3 Broken Bones Schedule of Injuries, what percentage of the Broken Bones insured amount is paid for hip or pelvis multiple fractures with one compound and one complete?**
-- A) 30%
-- B) 48%
-- C) 60% ✓
-- D) 100%
+ **Why:** The lesson says to point the distribution cost out when you go through the Product Summary, and to mention that the details are available on written request. B is the tempting excuse, but leaving it for her to find on her own is what makes it look hidden.
 
-**Why:** Per Product Summary p.9, hip/pelvis multiple fractures with one compound and one complete pays 60% of the Broken Bones insured amount.
+6. **A prospect, 40, the sole earner, has three months of expenses saved. He's weighing the Monthly Disability Care add-on. How does its 90-day deferment fit his situation?**
+ - A) It doesn't matter, since payments start from the first day of disability
+ - B) It rules the add-on out, since he'd get nothing in the first year anyway
+ - C) It means he can spend his savings, since the add-on covers him from day one
+ - D) His savings can carry the first 90 days, which is where the deferment sits (correct)
 
-7. **Day 3 answers Q3 ("Is the $5K medical reimbursement a lifetime cap?") in what way?**
-- A) Yes, it is a lifetime cap that resets only at renewal
-- B) No, it is a per-accident benefit; the cap resets every accident, so multiple accidents in a year mean multiple reimbursement claims (each up to the plan limit: S$2,000 to S$5,000 per accident) ✓
-- C) Yes, with annual top-up
-- D) Only resets after the policy is reinstated
+ **Why:** A 90-day deferment means the S$2,000 a month doesn't start straight away, so something else has to carry the first three months. His savings happen to cover that gap. A and C both ignore the deferment. It decides whether the add-on works for him.
 
-**Why:** Day 3 explicitly cites Video 7: it is a per-accident benefit and the cap resets every accident, allowing repeated claims.
+7. **A prospect, 35, Class 1-2 occupation, is also buying AIA Star Protector Plus for her two kids. She's torn between Plan 1 and Plan 2 for herself, and Plan 2 costs about S$148 a year more. What should go into her choice?**
+ - A) Plan 1 is enough, since the kids' plans are priced on their own anyway
+ - B) Plan 1 already gets the family discount, so the extra buys only cover
+ - C) Plan 2 also takes 10% off the kids' Star Protector Plus, so count that (correct)
+ - D) Wait on Plan 2, since the family discount only starts from Plan 4
 
-8. **The Day 3 answer to Q5 ("Why Plan 4 instead of Plan 1?") leverages what comparative framing?**
-- A) Plan 4 is more popular than Plan 1
-- B) "For 4 times the price, you're getting 7 times the value": basic premium ~3.8× higher, headline insured amounts 7.5× higher ✓
-- C) Plan 4 is mandatory for high-net-worth clients
-- D) Plan 4 has fewer exclusions than Plan 1
+ **Why:** The lesson's family hook gives 10% off Star Protector Plus for kids from Plan 2 up, so the real gap is less than S$148 once the kids' premiums are counted. Plan 1 doesn't get it, which rules out B and D. A misses that her two purchases are linked.
 
-**Why:** Day 3 cites Videos 3, 4 and 7: Plan 4 basic premium is about 3.8× Plan 1 but Major Dismemberment and Accidental Death are 7.5× higher.
+8. **A client's S$900 A&E bill after a fall was partly paid, S$600, by her company's outpatient cover. She claims the rest under Solitaire PA. What should she expect?**
+ - A) Up to the S$300 that her company's cover hasn't paid for (correct)
+ - B) The full S$900, since PA pays no matter what other cover did
+ - C) Nothing, since another policy has already paid part of it
+ - D) Her full plan limit, since the benefit pays out a fixed sum
 
-9. **According to the Day 3 disclosures, what happens to coverage at age 75 and at age 80?**
-- A) Coverage doubles at 75 and is reinstated at 80
-- B) Basic benefits insured amounts reduce by 50% from the 75th-birthday renewal and the policy itself terminates at age 80 (check the current AIA product summary for when optional benefits end) ✓
-- C) Coverage reduces by 25% at 75 and 50% at 80
-- D) Optional benefits continue lifetime; only basic benefits step down
+ **Why:** Solitaire PA reimburses reasonable and customary accident costs not already paid by another policy, up to the plan limit. That leaves the S$300. B would pay her twice for the same bill, and D confuses a reimbursement with a lump sum.
 
-**Why:** Per Product Summary p.3 and p.14, basic benefits halve from the 75th-birthday renewal and the policy ends at 80. Check the current AIA product summary for when the optional benefits end.
+9. **A prospect, 26, says the S$2.25 million figures feel unreal because she can't picture losing a limb. Which part of the plan do you build the case on?**
+ - A) The lump sums again, explained more slowly until the size lands
+ - B) The per-accident medical and TCM claims she'd actually make (correct)
+ - C) The Renewal Bonus, since 30% more cover is easier to picture
+ - D) The full stacked premium, since under S$4 a day buys everything
 
-10. **Scenario: a client tells the FC, "I almost never go to a doctor. Accident insurance feels useless." Based on Day 3 Q1, which response best uses frequency rather than probability?**
-- A) "Statistically only 5% of people claim PA each year"
-- B) "Of all the policies I service, the accident plan is the one I claim for the most. Every week I'm processing one or two claims for clients." ✓
-- C) "You can buy the cheapest plan to feel safe"
-- D) "Most accidents happen to children, not adults"
+ **Why:** The lesson splits the numbers into headline lump sums and the workhorse reimbursement that resets every accident, which is where most claims happen. For someone the big numbers don't reach, the everyday layer makes the case. A repeats what has already failed to land.
 
-**Why:** Day 3 Q1 explicitly answers with a frequency anchor from the FC's own claim book (Videos 5 and 10) rather than abstract probability.
+10. **A prospect who works from home says PA isn't necessary. Your teammate replies: "Fair, you're careful. But accidents are the part nobody sees coming, so let's sign you up for Plan 4 today." What breaks the lesson's approach?**
+ - A) Agreeing she's careful, since it hands her the reason to say no
+ - B) The point that accidents are unforeseen, since it argues with her
+ - C) Naming Plan 4, since the reply should have started from Plan 1
+ - D) Pushing to sign, when the next step is only to offer the numbers (correct)
+
+ **Why:** The lesson's reply runs cushion, reframe, trial close, and the trial close only asks if she'd like to see the numbers. Going for the sale straight after the reframe skips that step. A is the tempting pick, but agreeing first is the cushion, and the lesson does it on purpose.
 
 ## Related
 

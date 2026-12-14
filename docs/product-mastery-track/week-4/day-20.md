@@ -446,85 +446,86 @@ Net change for the prospect:
 ---
 
 ## Quiz
-1. **How long is the UCC free-look period, and from when does it run for an e-policy?**
-- A) 7 days from purchase
-- B) 14 days from receipt of policy documents (from date of SMS/email for e-policy) ✓
-- C) 30 days from issue
-- D) 21 days from cover-start date
 
-**Why:** The free-look period is 14 days from receipt of policy documents; for e-policy it runs from the date of the SMS/email notification [PS p.8].
+1. **Six weeks after her UCC is issued, a client, 47, with nothing pre-existing, has a major stroke and survives it. What should she expect?**
+ - A) No payout, because every UCC condition carries the 90-day wait from the issue date
+ - B) Nothing yet, since UCC claims only open in full after the first policy year
+ - C) A valid claim, since stroke isn't under the 90-day wait, once she's lived 7 days (correct)
+ - D) A claim for early stage only, since major-stage claims wait the first 90 days
 
-2. **The Enhancer relapse benefit requires what waiting period between claims for the same illness?**
-- A) 6 months
-- B) 1 year
-- C) 2 years ✓
-- D) 5 years
+ **Why:** The 90-day wait covers only the named heart and cancer conditions: heart attack, major cancer, bypass surgery, angioplasty and other serious coronary artery disease. Other covered illnesses are covered from the start, subject to the 7-day survival period. A treats the wait as policy-wide, which is the misreading the lesson's reframe corrects.
 
-**Why:** The Enhancer's Ultimate Relapse CI Benefit requires a 2-year waiting period between same-illness claims and applies to all 5 named relapse conditions [Enhancer p.6].
+2. **A teammate's close plan: open with the waiver's best and worst case, then ask To 65, 75 or 85, keep the Enhancer in, add Vitality, sign. What's wrong with it?**
+ - A) Pitching the waiver before the term is set, so one decision splits into several (correct)
+ - B) Offering three terms, when a single firm recommendation would close the sale faster
+ - C) Keeping the Enhancer in by default, when it should be offered as an extra
+ - D) Leaving out Teladoc and WhiteCoat, which should be set up before signing
 
-3. **The 90-day waiting period under base UCC applies to which group of conditions?**
-- A) All 150 conditions
-- B) All cancer conditions only
-- C) Heart Attack of Specified Severity, Major Cancer, Coronary Artery By-pass Surgery, Angioplasty, and Other Serious Coronary Artery Disease ✓
-- D) All early-stage conditions
+ **Why:** Term comes first. Then the Enhancer goes in by default, then the waiver with its best and worst case, then Vitality, and raising the waiver before the term is locked fragments the decision. B misses why there are three terms: whichever one they pick is still a purchase.
 
-**Why:** The 90-day waiting period (measured from policy issue or reinstatement) applies specifically to those five named cardiac and cancer conditions [PS p.7].
+3. **A prospect, 44, sole earner with two young kids and no life cover, asks for UCC because a colleague swears by it. His main worry is his family if he dies. What do you recommend?**
+ - A) UCC as he asked, since he picked it himself and pushing back could cost you the sale
+ - B) UCC at the biggest sum his budget allows, since a large CI sum covers death too
+ - C) UCC with the Enhancer, since relapse cover protects his family for the longest
+ - D) Term or whole life for death first, since UCC pays only 5% on non-accidental death (correct)
 
-4. **Which of the following is one of the 6 compliance pillars stated before signing?**
-- A) Premiums are guaranteed for life
-- B) Pre-existing conditions are excluded unless declared and specifically accepted at underwriting; suicide within 1 year of issue or reinstatement returns premiums only ✓
-- C) UCC includes a guaranteed cash value at age 65
-- D) The policy automatically converts to whole life at age 75
+ **Why:** UCC's death benefit is 5% for non-accidental death by design, so it can't carry a sole earner's family. When death is the main need, that's a term-life or whole-life conversation, and UCC slots in alongside. B is tempting because the CI sum is large, but that sum pays on illness and his worry is death.
 
-**Why:** Pillar 5 covers the pre-existing exclusion plus the suicide-within-1-year clause that returns premiums only with no benefit payable [PS p.10-11].
+4. **A client who claimed for early-stage CI last year asks if her UCC premium will rise. Your teammate's draft reply: (1) Your premium isn't guaranteed. (2) Since you claimed, yours is likely to go up. (3) AIA can revise rates based on future experience. (4) Any change applies across the whole portfolio. Which line has to go?**
+ - A) Line 1, since saying the premium isn't guaranteed will only worry her
+ - B) Line 2, since her own claim isn't what moves her premium (correct)
+ - C) Line 3, since revisions only follow changes in her own health
+ - D) Line 4, since a portfolio-wide change won't touch her own policy
 
-5. **Which AIA Vitality discount applies on UCC and the UCC Enhancer in the first year?**
-- A) 5%
-- B) 10% upfront discount, with future discounts up to 15% based on Vitality status ✓
-- C) 25% flat
-- D) 0%; Vitality only applies to APA
+ **Why:** Premiums aren't guaranteed and may be adjusted based on future experience, and the adjustment is made across the portfolio rather than one policy at a time. So lines 1, 3 and 4 match the Product Summary, and line 2 tells her the very thing the lesson says doesn't happen. A sounds kinder, but she should hear that the premium isn't guaranteed.
 
-**Why:** AIA Vitality grants a 10% upfront discount on UCC and the UCC Enhancer for the first year, with future discounts up to 15% as the prospect's Vitality status improves [Brochure p.8]. Product Summary version 1.0 shows 95% at inception, so check the current Product Summary..
+5. **At the application, a prospect, 33, says she saw a doctor for chest pain last year, the tests were clear, and she'd rather leave it off the form. What do you tell her?**
+ - A) Declare it, since anything pre-existing left off can be a reason to decline a claim (correct)
+ - B) Skip it, since clear tests mean there's no actual condition for AIA to know about now
+ - C) Keep it off for now, and add it during the 14-day free-look if she's still worried
+ - D) Hold it back, and declare it only if she ever makes a heart-related claim later
 
-6. **The annual Vitality status adjustment applies how, with what cumulative range?**
-- A) Bronze +5% / Silver +3% / Gold -3% / Platinum -5%, range 50%–100%
-- B) Bronze +2% / Silver +1% / Gold -1% / Platinum -2%, minimum cumulative 85%, maximum 100% ✓
-- C) Bronze +10% / Silver +5% / Gold -5% / Platinum -10%, no range
-- D) Status has no effect on premium
+ **Why:** Pre-existing conditions are excluded unless declared and accepted at underwriting, and that exclusion is the single largest reason claims get declined. The lesson's line is to over-disclose now rather than under-disclose. B sounds kind, but if a heart claim comes later, the undeclared visit is what puts it at risk.
 
-**Why:** Annual Vitality adjustments are Bronze +2% / Silver +1% / Gold -1% / Platinum -2%, with a minimum cumulative 85% and maximum 100% [PS p.9].
+6. **Two clients start UCC with Vitality the same year. One is Platinum every year for ten years, the other Bronze every year. Roughly where does each premium end up, as a share of the full premium?**
+ - A) Platinum near 70% and Bronze near 110%, since 2% a year adds up over ten years
+ - B) Both still at 90%, since the 10% first-year discount stays locked in for the term
+ - C) Platinum at 85% and Bronze near 110%, since only the discount side has a limit
+ - D) Platinum at 85% and Bronze at 100%, since the total stays inside the 85-100% band (correct)
 
-7. **What is the asymmetric ECPWP framing for a 25-yo, S$200K cover, To Age 75 case?**
-- A) Best case: S$168 paid → S$93,492 of premiums waived (~557x); worst case: ~S$8,400 paid over 50 years and never used ✓
-- B) Best case: S$1,000 paid → S$10,000 waived (~10x); worst case: S$50,000 paid
-- C) Best case: zero return; worst case: zero loss
-- D) Best case: 100% premium refund regardless of claim
+ **Why:** Each year's status moves the premium, Platinum down 2% and Bronze up 2%, but the cumulative result stays between 85% and 100% of the full premium. So ten years of Platinum stops at a 15% discount, and ten years of Bronze stops at the full rate. C caps only one side, but the 100% ceiling means Vitality never costs more than not joining.
 
-**Why:** Video 7's framing puts ECPWP best case at ~557x return (S$1,908 × 49 = S$93,492 waived) versus a worst case of ~S$8,400 paid across the 50-year term and never used.
+7. **A client's UCC policy documents were mailed to her on 2 March. On 20 March she says she's changed her mind and wants out. What do you tell her?**
+ - A) It's too late, since the 14 days ran from the posting date and so ended on 16 March
+ - B) It's too late, since only e-policies get a free-look and hers came by ordinary post
+ - C) She's in time, as receipt counts from 9 March; premiums return less medical costs (correct)
+ - D) She's in time, and every premium comes back in full, medical check-up costs and all
 
-8. **A prospect asks "Will my premium go up because I claimed?" What is the correct compliance disclosure?**
-- A) "Yes, claimants get individual premium loadings."
-- B) "Premiums are not guaranteed and may be adjusted, but the adjustment is made across the portfolio, not on an individual basis. Your premium does not go up because YOU claimed." ✓
-- C) "Premiums are guaranteed for life. They will never change."
-- D) "I cannot answer that question."
+ **Why:** For mailed documents, receipt counts from 7 days after posting, so her 14 days run from 9 March and she's still inside them on the 20th. She gets back the premiums paid, less the medical fees and expenses AIA incurred, such as check-ups and medical reports. A counts from the posting date, which cuts her window short by a week.
 
-**Why:** Pillar 6 disclosure clarifies premiums are non-guaranteed and may be adjusted, but adjustments are portfolio-wide rather than triggered by an individual's claim [PS p.9].
+8. **Mid-close, a prospect, 52, asks about the Teladoc case management and WhiteCoat chronic care he read about in the brochure. You haven't confirmed the term yet. What do you do?**
+ - A) Walk him through both services in full now, since he raised them himself
+ - B) Say you'll set both up with him once the plan's settled, then go back to the term (correct)
+ - C) Tell him they're contractual benefits, so he gets them whatever he picks
+ - D) Skip them, since value-adds distract from the sale and he already has the brochure
 
-9. **A prospect's primary need is death cover and they want surrender value. What is the correct wrong-fit disclosure?**
-- A) Sell them UCC anyway and explain it later
-- B) "UCC has no cash value, and the death benefit is only 5% non-accidental. If death cover is your primary need, UCC is not the right plan; let's look at GPP, Term, or PLP instead." ✓
-- C) "Buy UCC and cancel after the free-look period."
-- D) Tell them the death benefit is 100%.
+ **Why:** Teladoc and WhiteCoat are post-sale value-adds, and bringing them into the close dilutes the term decision. A short answer that you'll set them up later still answers him and keeps the close on track. C is wrong on the facts, since Teladoc's case management is a value-added service and AIA and Teladoc Health assess eligibility.
 
-**Why:** The wrong-fit call-out tells the prospect honestly when UCC is wrong for them, including primary death-cover needs, where UCC's 5% non-accidental death benefit makes it unsuitable.
+9. **A teammate tells a prospect, "Every CI plan in Singapore defines illnesses the same way, so just pick the cheapest." If she follows that advice, what's the real risk?**
+ - A) Early-stage wording can differ by insurer, so an early diagnosis may pay on one plan only (correct)
+ - B) None really, since LIA 2019 makes the wording standard at every stage across insurers
+ - C) Only that she pays a bit more elsewhere for what is, in the end, exactly the same cover
+ - D) Severe-stage claims may differ, since LIA 2019 only sets the early-stage wording
 
-10. **The 37 severe-stage critical illness conditions on UCC follow which definitional standard, and how should the FC frame this for a cross-shopping prospect?**
-- A) AIA-determined for all 150 conditions, no industry standard
-- B) The 37 severe-stage conditions follow LIA Standard Definitions Version 2019 (industry-standard wording); the early- and intermediate-stage definitions are AIA-determined and may differ from competitors. Read both carefully ✓
-- C) MAS-issued definitions for all conditions
-- D) WHO definitions applied across all stages
+ **Why:** Only the 37 severe-stage conditions follow the LIA Standard Definitions 2019. UCC's early and intermediate-stage definitions are AIA-determined and may differ from a competitor's, so the cheaper plan's early-stage wording has to be read before it's compared on price. B is the assumption the teammate made, and it holds only for those 37 severe-stage conditions.
 
-**Why:** The PS clarifies that the 37 severe-stage conditions use LIA Standard Definitions 2019 while early- and intermediate-stage definitions are AIA-determined; this matters when a prospect cross-shops [PS p.7].
+10. **A teammate's plan for a client, 52, moving from a bundled whole-life with CI to UCC plus term: pull her policy, get the exact surrender value, lay old and new side by side, then surrender and apply. Which step is the problem?**
+ - A) Pulling her policy, since the agent who sold the old plan should do that
+ - B) The surrender value, since it only matters once she has already decided
+ - C) The side-by-side, since it makes the old plan look better than it is
+ - D) Surrendering before applying, since the old plan should stay in force (correct)
+
+ **Why:** The new plans need fresh underwriting, so a current condition may be excluded and the 90-day cancer and heart wait starts again. The lesson says keep the current policy in force until the new cover is approved. B gets the order backwards, since the exact surrender value should be shown before recommending anything.
 
 ## Related
 

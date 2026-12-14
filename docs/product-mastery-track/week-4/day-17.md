@@ -228,85 +228,86 @@ If you're approaching the 30-minute mark and still in Phase 4, you're losing the
 ---
 
 ## Quiz
-1. **What is Question 1 of the 5 power questions?**
-- A) "How much can you afford to pay each month?"
-- B) "Does your existing CI plan cover Early CI?" ✓
-- C) "Have you heard of AIA's UCC plan before?"
-- D) "What is your retirement age?"
 
-**Why:** The fact-find opens with "Does your whole life plan actually cover you for early CI?", surfacing the Early CI gap first [Video 4].
+1. **Three minutes into a fact-find, a prospect has told you her whole-life plan has no early CI. She asks, "So what plan are you selling me?" What do you do?**
+ - A) Pitch UCC now, since a gap has surfaced and she has asked for the product outright
+ - B) Say you'll show her shortly, then keep going until at least three questions are answered (correct)
+ - C) Open the calculator and show her the gap in numbers, since numbers answer her faster
+ - D) Skip ahead to the staircase, since that's the picture that makes multi-claim land fastest
 
-2. **What are the five phases of the UCC pitch flow, in order?**
-- A) Discover → Demonstrate → Decide → Document → Deliver
-- B) Open → Pitch → TVM → Riders → Case Studies ✓
-- C) Greet → Present → Quote → Object → Close
-- D) Pitch → Open → Riders → TVM → Close
+ **Why:** The lesson's rule is to ask, listen and mirror back, and to hold the UCC pitch until at least three of the power questions are answered. One gap is a start, and the later questions surface bigger ones, like what a claim does to her death cover. A is tempting because she asked, but pitching on one answer leaves the close resting on half a fact-find.
 
-**Why:** The 5-phase flow is Open → Pitch → TVM (optional, restructure only) → Riders → Case Studies / Close, completed in roughly 25 minutes total.
+2. **A prospect, 40, earns S$60,000 a year, has two young kids and holds S$150,000 of single-claim CI. What CI gap do you work from?**
+ - A) S$150,000, as five years is the default for everyone, less the CI he holds now
+ - B) S$600,000, since single-claim cover is lost after one claim, so it shouldn't count
+ - C) S$300,000, from five years of his income, with his single-claim CI left out
+ - D) S$450,000, using ten years of income as he has dependants, less his current CI (correct)
 
-3. **What is the rationale for using a 5-year income-replacement multiple as the default CI need?**
-- A) Most CIs require ~5 years of recovery during which the prospect cannot work ✓
-- B) MAS regulation requires a 5-year minimum coverage frame
-- C) Five years matches the average policy term
-- D) AIA caps illness payouts at five years
+ **Why:** The default is five years of income, extended to ten for prospects with dependants, so his need is S$600,000. Take off the S$150,000 he already holds and the gap is S$450,000, which UCC layers on top of. A uses the five-year default, which suits a prospect without dependants.
 
-**Why:** The script states most critical illnesses last about 5 years during which the prospect cannot work, and the family also stops working. That is why the 5x income default holds [Video 9].
+3. **Your teammate opens with a CI calculator, keys in a prospect's income and cover, and shows a big gap before asking any questions. The prospect says, "Interesting, let me think about it." What most likely went wrong?**
+ - A) The gap came from a calculator, so the prospect never found it through his own answers (correct)
+ - B) The gap needed the 74% protection gap statistic beside it before he'd take it seriously
+ - C) The calculator wasn't AIA's own, so the prospect doubted the numbers it came up with
+ - D) He showed it too late, since the calculator should come out before the first question
 
-4. **According to the LIA Protection Gap Study 2022 cited in the brochure, how large is the critical illness protection gap for Singaporeans and PRs?**
-- A) 24%
-- B) 50%
-- C) 74% ✓
-- D) 90%
+ **Why:** In the lesson, calculators confirm and the close comes from the prospect's own answers exposing the gaps. Leading with the tool hands him a number he had no part in finding, so he has nothing to own. D gets the order backwards, as the calculator is only visual confirmation of what the questions surfaced.
 
-**Why:** The brochure cites a 74% CI protection gap from the LIA Protection Gap Study 2022 [Brochure p.2].
+4. **A prospect says, "My whole-life plan has S$300,000 of CI and S$300,000 of death cover, so I'm covered both ways." Which reply fits the fact-find?**
+ - A) "That plan is accelerated, so a CI claim would cut your death cover. Let me show you."
+ - B) "Have you looked at UCC? It keeps CI separate, so a claim leaves your death cover alone."
+ - C) "If you claim that S$300,000 for CI, what do you think happens to your death cover?" (correct)
+ - D) "Good to hear. Roughly how much more could you set aside each month for extra cover?"
 
-5. **For a 25-year-old female non-smoker with S$200,000 cover, what is the approximate annual base premium for the To Age 75 term?**
-- A) ~S$1,436
-- B) ~S$1,908 ✓
-- C) ~S$2,512
-- D) ~S$5,600
+ **Why:** Power questions 3 and 4 work because the prospect finishes the sentence himself and sees the bundled collapse in his own words. A states the fact for him and takes that moment away, and B pitches UCC before the fact-find is done. D accepts "covered both ways" and moves on with the gap unspoken.
 
-**Why:** The Phase 2 sample table puts the To Age 75 base premium at roughly S$1,908/year for a non-smoker of that profile.
+5. **Mid-Phase 2, a prospect is weighing To 65 against To 85 and asks, "Is there something that pays my premiums if I fall sick?" What do you do?**
+ - A) Say yes, there's a rider for that, and come back to it once she has picked her term (correct)
+ - B) Explain the Premium Waiver now and add it to both quotes, so she compares like with like
+ - C) Walk her through the 557x best case now, since that number tends to settle the term
+ - D) Say it costs extra and isn't really worth it, so she keeps her focus on the term choice
 
-6. **Roughly how much does the To Age 85 term cost relative to the To Age 65 term in premium loading?**
-- A) About the same
-- B) About 20% more
-- C) About 40% more
-- D) About 75% more ✓
+ **Why:** Mentioning the Premium Waiver during Phase 2 fragments the term decision, so the lesson holds it until Phase 4. A answers her honestly without opening a second decision. B sounds thorough, but it pulls the rider into the term choice it's meant to follow.
 
-**Why:** On the Phase 2 sample premiums, To Age 85 (S$2,512) costs about 75% more than To Age 65 (S$1,436), and To Age 75 (S$1,908) about 33% more.
+6. **After a fact-find, your notes read: single-claim CI of S$200,000, no early CI, income S$70,000, and "if I claim, the plan's gone" in his words. What do you still need before the close?**
+ - A) His monthly budget, since the term he picks will depend on what he can afford
+ - B) A calculator run, to confirm the gap he described before you move him into Phase 2
+ - C) Whether he has dependants, since that sets the need at five or ten years of income (correct)
+ - D) Nothing more, since a gap is acknowledged and his income anchors the sizing
 
-7. **What is the correct rider sequencing rule in Phase 4?**
-- A) Mention ECPWP in Phase 2 to soften the term decision
-- B) Recommend the Enhancer with its premium shown and add it only if the client agrees; hold ECPWP (Premium Waiver) until AFTER the term decision ✓
-- C) Always opt prospects out of the Enhancer until they ask
-- D) ECPWP first, then Enhancer, then term
+ **Why:** A complete fact-find has existing cover, income, dependants, the claim answer in his own words and one acknowledged gap. Dependants decide whether his need is S$350,000 or S$700,000, so the close fumbles without them. D is tempting, but when any item is missing the lesson says to go back and ask.
 
-**Why:** The Enhancer is in by default and ECPWP is presented after the term decision is locked, so the term decision is not fragmented [Video 7].
+7. **Your teammate lets a prospect total To 75 on her phone and closes without a word about rates. Two years on, AIA revises UCC premiums. What is the likely fallout, and what would have prevented it?**
+ - A) Very little, since she worked the total out herself and so will accept any change to it
+ - B) She can hold AIA to her total, since the figure she worked out at the close binds it
+ - C) Very little, as long as he had shown her the sample premium table before the math
+ - D) She feels misled, as she took it as fixed. Saying it was at today's rates would have helped (correct)
 
-8. **A prospect hesitates between the To 65 and To 85 terms. Which closing line follows the source's risk-reward reframe?**
-- A) "Most people just go with the cheapest option."
-- B) "Would you prefer something that's safer at S$2,512 a year, or something that's riskier at S$1,436 a year?" ✓
-- C) "You should buy what you can afford."
-- D) "Let me decide for you. Go with To 85."
+ **Why:** The lesson has her do the math so she owns the number, and it also says to tell her the total uses today's rates, since UCC premiums are not guaranteed and AIA can revise them. Skip that and a revision reads like a broken promise. A is tempting because ownership is the point of the calculator step, but she owned a number she thought was fixed.
 
-**Why:** The reframe positions higher premium as "safer for you" because the company is taking more risk, then offers the binary choice, and any choice is still a purchase [Video 5, Video 9].
+8. **In Phase 4, a prospect who picked To 75 says, "Just give me the cheapest version." What do you do with the Enhancer?**
+ - A) Leave it off without raising it, since she has told you plainly that price is her priority
+ - B) Show its premium on its own, explain the relapse cover, and add it only if she agrees (correct)
+ - C) Keep it in the quote anyway, since the Enhancer is selected by default on every case
+ - D) Fold its premium into the total, so the cheapest version she sees already has it
 
-9. **The "calculator-handover" technique works by having the prospect:**
-- A) Calculate their own total premium across the term on their own calculator ✓
-- B) Use AIA's online calculator while the FC watches
-- C) Receive a printed PDF of premium projections
-- D) Estimate roughly without exact numbers
+ **Why:** The lesson selects the Enhancer by default as a recommendation, then shows its premium separately, explains what it covers and adds it only with her agreement. It covers relapse of five named conditions, such as cancer and stroke, after a two-year wait, which she can only weigh if she hears it. C reads "default" as leave to skip her agreement.
 
-**Why:** The prospect calculates total premium themselves on their own calculator. Ownership of the number drives ownership of the decision [Video 5].
+9. **Your teammate moves a client from a single-claim whole-life plan into UCC to free up S$200 a month, and cancels the old plan the same day. Two months later the client is diagnosed with a CI. What problem is most likely?**
+ - A) None, since a new UCC plan covers any CI from the day that it is issued
+ - B) The claim may hit UCC's new 90-day exclusion, with the old plan already gone (correct)
+ - C) None, since the old plan still pays for a CI found soon after it ends
+ - D) None, since the switching disclosure he signed at the time protects this claim
 
-10. **Sarah holds a GPP S$1,900/year + ASCC S$1,100/year bundle (S$200K single-claim CI). After restructure to UCC S$300K multi-claim with Premium Waiver at S$2,719/year, what is the outcome?**
-- A) Coverage drops 50% but premium drops S$281
-- B) Coverage rises +50% (S$200K → S$300K) and annual premium drops by ~S$281 ✓
-- C) Coverage stays flat and premium stays flat
-- D) Coverage doubles and premium doubles
+ **Why:** A switch brings new 90-day and pre-existing condition exclusions, which is why the lesson has you show what the client gives up and keep the old policy until the new one is issued. Cancelling on day one left nothing in place for a claim landing in that window. A misses the new exclusions that come with the switch.
 
-**Why:** Case 2 raises CI cover from S$200,000 single-claim to S$300,000 multi-claim while saving roughly S$281/year, but the client gives up GPP's whole life death cover and cash value, since UCC pays only 5% on non-accidental death [Video 8].
+10. **At minute 29, a prospect has picked To 85 and agreed to the Enhancer. You still have Vitality and three case studies to show, and he must leave in five minutes. What do you cut?**
+ - A) The term close, since he can confirm To 85 over WhatsApp later tonight
+ - B) The Enhancer, since dropping it makes the rider talk shorter and simpler
+ - C) Two case studies and Vitality, then close on To 85 and book delivery (correct)
+ - D) The case studies and the close, then send him a summary by email after
+
+ **Why:** Near the 30-minute mark in Phase 4, the lesson compresses Phase 5 to one case study, closes on the term and books delivery for the next session. Vitality enrolment fits at delivery, so it loses nothing by waiting. A and D leave without the close, which is the one thing the pacing rule keeps.
 
 ## Related
 

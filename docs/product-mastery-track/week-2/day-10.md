@@ -403,85 +403,95 @@ For this profile, decoupling into pure term + APA actually loses something the p
 ---
 
 ## Quiz
-1. **The 3 ILP pillar disclosures (verbatim, every meeting) are:**
-- A) Premiums guaranteed, policy values guaranteed, past performance indicative
-- B) Premiums and policy values NOT guaranteed (past performance not indicative), the 14-day free-look period, and the high cost of early surrender ✓
-- C) Premiums guaranteed, policy values NOT guaranteed, past performance indicative
-- D) Only the past-performance disclosure is required
 
-**Why:** The 3 pillars: premiums NOT guaranteed, policy values NOT guaranteed, past performance NOT indicative [Brochure p.9, PS p.11].
+1. **A prospect, 32, likes PLP and says: "I'll also put in the S$20,000 I'm saving for my wedding next year. The returns look good, and I'll take it out when I need it." What's the honest reply?**
+ - A) "Fine, just pick Pro Cautious, so that money can't lose value by next year"
+ - B) "Fine, since if you need it back you can use the 14-day free-look to cancel"
+ - C) "Fine, since its past returns have been strong enough to cover one year"
+ - D) "Not for next year's money. Values can fall, and leaving early costs a lot" (correct)
 
-2. **The 14-day free-look period begins on:**
-- A) The application submission date
-- B) The day the policy documents are received (electronic from SMS/email; postal +7 days; hand-delivered +7 days from delivery to courier/representative) ✓
-- C) The first GIRO debit date
-- D) The 30th day of the policy
+ **Why:** The lesson's honest answer to "the returns look good" is that fund performance isn't guaranteed, a loss can't be ruled out, and early surrender usually carries high costs, so the plan suits only long-term money. Wedding money due next year fails that test. B is the trap: the free-look runs 14 days from receiving the documents, so it's gone long before the wedding.
 
-**Why:** Free-look starts when the prospect receives the policy documents, with deemed-receipt rules for electronic, postal, and hand-delivered cases [PS p.8].
 
-3. **The reinstatement window after lapse is:**
-- A) 1 year
-- B) 2 years
-- C) 5 years from lapse date, subject to T&Cs, with no back-payment of premiums required ✓
-- D) 10 years
+2. **A client's PLP documents were sent by post on 2 March. On 17 March she calls: "I've changed my mind. Can I still cancel?" What do you tell her?**
+ - A) "Sorry, it's too late. The 14 days ran from the posting date and ended yesterday"
+ - B) "Yes, you're within it, and you'll get every dollar back, with interest added"
+ - C) "Yes, you're within it. You get premiums back, adjusted for market value and fees" (correct)
+ - D) "Sorry, it's too late, so we'd have to surrender it and the year-1 charge applies"
 
-**Why:** Reinstatement is allowed within 5 years of lapse date with no back-premiums required [PS p.8].
+ **Why:** For posted documents the lesson counts receipt as 7 days after posting, so she received them on 9 March and her 14 days haven't run out. The refund is the premiums paid without interest, after adjusting for any change in market value and any medical fees. A is the trap, since it counts from the posting date. B forgets both the adjustments and the no-interest rule.
 
-4. **The Limitation of Benefit for suicide within Year 1 of issue or reinstatement is:**
-- A) Full Insured Amount paid
-- B) Liability limited to 100% of policy value ✓
-- C) Nothing paid
-- D) 50% of Insured Amount paid
 
-**Why:** Suicide within 1 year of issue/reinstatement limits AIA's liability to 100% of policy value [PS p.8].
+3. **After a fact-find, a client's risk profile comes out Balanced. He asks for Pro Adventurous, because a friend's adventurous fund did well last year. What do you do?**
+ - A) Keep him at Pro Balanced or lower, as Adventurous sits above his risk profile (correct)
+ - B) Give him Pro Adventurous, since the lesson allows it when a client asks for it
+ - C) Split his money between Pro Adventurous and Pro Cautious, so it averages out
+ - D) Give him Pro Adventurous with automatic rebalancing on, to keep the risk down
 
-5. **The portfolio matching rule is:**
-- A) Always recommend Pro Adventurous for highest returns
-- B) Always recommend Pro Cautious to be safe
-- C) Match the portfolio to the prospect's risk profile: you can go lower or similar, never higher ✓
-- D) Let the prospect choose without input
+ **Why:** The lesson's rule is that you can go lower or similar to the client's risk profile, never higher, and it's RNF-tested. B is the trap: the lesson's "if explicitly requested" applies to Adventurous clients choosing Pro Adventurous, and his profile is Balanced. C still puts part of his money above his profile. A friend's good year is also past performance, which the lesson says doesn't predict the future.
 
-**Why:** Match risk profile, never propose above. RNF-tested and trust-critical [Video 2, Day 5 Part 2].
 
-6. **The AIA Vitality PowerUp Dollar Base is:**
-- A) 1% of Insured Amount
-- B) 5% of Insured Amount
-- C) 10% of Insured Amount, adjusting -10/-5/+0/+5% by Bronze/Silver/Gold/Platinum, locking at later of 75 or year 15 ✓
-- D) 50% of Insured Amount, fixed for life
+4. **Six months after buying PLP, a client messages you: "Another agent showed me my policy value is way below what I've paid. He says it's a bad plan and I should surrender." You never walked her through the charges at delivery. What's your next step?**
+ - A) Tell her the other agent is wrong, since that low value is only a paper figure
+ - B) Suggest she cancel under the free-look, since the charges were never explained
+ - C) Agree and move her into a cheaper plan, so she stays your client either way
+ - D) Meet her, own the gap, and walk her through the charges and what leaving costs (correct)
 
-**Why:** Base PowerUp = 10% of IA; adjusted annually by Vitality status; min 0%, max 150% of Base; lock at later of 75th birthday or 15th policy anniversary [PS p.15-16].
+ **Why:** The lesson says the front-loaded premium charges are a real cost that lowers early policy value, and that a client must understand this at delivery. You missed that step, so the honest fix is to explain it now, including the high cost of surrendering in year 1, so she decides with the full picture. A is the trap, since it calls a real cost a paper figure. B fails because her free-look ended months ago.
 
-7. **AIA reserves the right to vary fees and charges with how much prior written notice?**
-- A) 1 week
-- B) Not less than 1 month in writing ✓
-- C) 6 months
-- D) Fees cannot be varied
 
-**Why:** AIA reserves the right to vary fees and charges with no less than 1 month's prior written notice [PS p.12].
+5. **After a fact-find, a prospect says S$300 a month is the most she's comfortable putting into PLP. Which close fits the lesson?**
+ - A) "Would you prefer S$300 or S$450 a month? The higher one gives you more cover"
+ - B) "Would you prefer starting at S$200 or S$300 a month? Your budget, your call" (correct)
+ - C) "So shall we go ahead at S$300 a month today, since that's your top figure?"
+ - D) "Would you prefer S$300 a month now, or shall we look at it again next year?"
 
-8. **The budget-choice close rule is:**
-- A) Always offer one option to keep the close clean
-- B) Always offer two budget options (e.g., $2,400/year vs $3,600/year) so the prospect chooses between two yeses ✓
-- C) Offer five tiers and let the prospect pick
-- D) Don't mention price; close on Insured Amount only
+ **Why:** The lesson's close gives two budget options that both move forward, never a single yes or no. B does that, and both amounts sit inside the limit she gave you. C is the trap: it uses her own number but turns the close back into a yes or no. D offers two options, but one of them is to stop.
 
-**Why:** Two budget options is the rule: both move forward; never give a yes/no close [Video 11, Day 5 Part 2].
 
-9. **The retention defense (the highest-leverage move) starts when?**
-- A) At the 12-month annual review
-- B) At delivery: the laptop pre-emption + booked 30-day check-in + testimonial chain, defending against competing-FC predation that points at Year-1 charges ✓
-- C) Only after a free-look cancellation
-- D) Never: clients churn naturally
+6. **A prospect, 45, admits he hasn't exercised in years and doesn't plan to start. He asks if he should add AIA Vitality to his PLP "for the extra 10%." What's the fair reply?**
+ - A) "Yes. The PowerUp Dollar is a guaranteed extra 10% of your insured amount"
+ - B) "Yes. Once your PowerUp Dollar is added, it only ever goes up from there"
+ - C) "It suits active people. Bronze or Silver status cuts the PowerUp each year" (correct)
+ - D) "Yes, and your PowerUp is fixed from year 1, so your status won't matter later"
 
-**Why:** The defense begins at delivery: laptop pre-emption, calendared 30-day check-in, testimonial chain, plus the 12-month review [Day 5 Part 2].
+ **Why:** The lesson says the PowerUp Dollar isn't guaranteed: it starts at 10% of the insured amount and adjusts each year by Vitality status, with Bronze and Silver cutting it. It also costs S$8 a month, and the lesson calls it meaningful for health-conscious prospects. A is the trap, since it turns the 10% base into a promise. D is wrong, because the adjustments run until the later of age 75 or the 15th policy anniversary.
 
-10. **Scenario: A PLP case has been submitted via iPOS and FHR signed. By Day 5's discipline, when is the case actually "closed"?**
-- A) When iPOS is submitted
-- B) When the policy contract is issued
-- C) When all 8 steps are done: iPOS submitted, FHR signed, contract issued, free-look passed, first GIRO debit confirmed, 30-day check-in completed, Vitality enrolled (if applicable), at least 1 referral captured ✓
-- D) When the first premium is paid
 
-**Why:** The case-is-closed definition has 8 steps. Stopping at iPOS submission is closing only half a case [Day 5 Part 2].
+7. **A client, 27, pays S$180 a month for a bundled whole-life plan her parents' agent set up. After a full review, you both lean towards term, UCC and APA. Your teammate says, "Surrender the old plan this week, then apply for the new cover." What's the risk?**
+ - A) None, since the old plan's death cover shrinks after a CI claim anyway
+ - B) Little, since a surrender returns all the premiums she has paid so far
+ - C) She'll lose the 14-day free-look on the new policies by doing it this way
+ - D) New cover needs underwriting, so she could be left with no cover at all (correct)
+
+ **Why:** The lesson says new cover depends on underwriting, and to make sure the new cover is accepted before any surrender. Surrender first and a declined application leaves her uncovered. A is the trap: the old plan's flaws are real, but they don't make a gap in cover safe. B is wrong, since the lesson says surrender values are often well below the premiums paid.
+
+
+8. **After a fact-find, a prospect, 26, single, no dependants, with little spare cash after rent, asks for PLP because a friend has one. What do you recommend?**
+ - A) Not PLP for now. His need is term-shaped, and the premiums would strain him (correct)
+ - B) PLP, since he asked for it by name, and the client's own wish decides the plan
+ - C) PLP on a small amount, since starting young locks in cheap lifelong cover
+ - D) PLP with LCC loaded, so he has everything in one plan from the very start
+
+ **Why:** The lesson lists a young prospect with no dependants and no surplus cash as a case where PLP isn't the answer: the premiums are heavy for meaningful cover, and his need is term-shaped. B is the trap, since a friend's plan isn't his need. C is wrong, because PLP's benefit charges rise with age, so nothing about starting young locks in cheap cover.
+
+
+9. **You have one slot on Thursday. It's either a new prospect, or the 30-day check-in with last month's PLP client, whose first GIRO debit just went through. Which do you keep?**
+ - A) The new prospect, since she signed last month, so that case is already closed
+ - B) Move the check-in to the 12-month review, which covers it, and see the prospect
+ - C) The check-in. The case isn't closed until it's done, and it guards retention (correct)
+ - D) See the prospect, and message the client to call you if she has any questions
+
+ **Why:** The lesson says a PLP case isn't closed at iPOS submission, and the 30-day check-in is one of the steps that closes it. The check-in pre-empts the "my account looks low" moment, which is where a competing FC can talk her out of the plan. A is the trap, since it treats the signature as the finish line.
+
+
+10. **A client, 38, in policy year 2, gets a letter saying one of his PLP charges goes up next month. You told him at the sale that charges could change. He's angry and wants to surrender today, though the plan is for his retirement. What do you do first?**
+ - A) Dispute it with AIA, since his charges were fixed when the policy was issued
+ - B) Show him the change is allowed, and what a year-2 surrender would cost him (correct)
+ - C) Help him cancel under the free-look, so he gets all his premiums back in full
+ - D) Process the surrender today, since it's his money and his decision to make
+
+ **Why:** The lesson says fees and charges aren't guaranteed, and AIA can vary them with at least 1 month's written notice, so the letter is within the rules. Surrendering in year 2 carries a 50% charge, a heavy cost on money meant for retirement, so he should see it before he decides. D sounds respectful, but it lets him act in anger without the numbers. C fails because his free-look ended long ago.
 
 ## Related
 

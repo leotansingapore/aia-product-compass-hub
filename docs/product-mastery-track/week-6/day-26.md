@@ -206,85 +206,86 @@ The signature concept reframes Solitaire PA from "cheap minor cover" into the on
 ---
 
 ## Quiz
-1. **According to Day 1, why does Solitaire PA fit most prospects?**
-- A) It pays a death benefit larger than any term plan
-- B) It fills the outpatient gap and the partial-disability gap that hospital plans and life/CI plans both miss ✓
-- C) It is a Medisave-approved policy
-- D) It guarantees lifetime renewal regardless of age
 
-**Why:** Day 1 frames Solitaire PA as the missing third leg between hospital plans (inpatient only) and life/CI plans (catastrophic only); only Solitaire PA fills the outpatient and partial-disability gaps.
+1. **A friend from poly, 28, says, "I've got a hospital plan and term life, so I'm fully covered." What's your next move?**
+ - A) Show him the four plan tiers and the S$0.62 a day price so he sees it's cheap
+ - B) Agree he's covered for now and bring up PA again after he has an accident
+ - C) Ask if any of his policies would pay if he needed stitches at a polyclinic tomorrow (correct)
+ - D) Tell him his hospital plan is weak and that he should upgrade it before anything else
 
-2. **How does Day 1 define "accident" for the purposes of this policy?**
-- A) Any unforeseen medical event including illness
-- B) Unexpected and unintentional, NOT self-inflicted, NOT minor illnesses like cough or fever ✓
-- C) Any event that requires hospitalisation for at least 6 hours
-- D) Only events involving a third party
+ **Why:** The lesson says to open with a discovery question, not a slogan or a price. Most people pause when they realise outpatient injury sits outside both their hospital plan and their life cover. A quotes a price before he has seen any gap, so the number means nothing to him yet.
 
-**Why:** Day 1 quotes the verbatim definition from Videos 1 and 6: accident = unexpected and unintentional, excluding self-inflicted harm and minor illnesses.
+2. **A prospect, 41, says, "I've got TPD through work, so disability is covered. PA is just for small bills." Which reply moves him off that idea accurately?**
+ - A) "TPD needs a double loss or total inability to work. Lose one finger and it pays nothing." (correct)
+ - B) "PA's small claims add up, so over the years it pays you back more than TPD ever would."
+ - C) "You're right, so take Plan 1 and just cover the outpatient bills that TPD leaves out."
+ - D) "TPD only pays if you're warded for six hours, and PA pays even when you're not warded."
 
-3. **The Day 1 partial-disability gap diagram contrasts TPD claim triggers with the Solitaire PA Schedule of Indemnity. What is the core distinction?**
-- A) TPD covers single losses; Schedule of Indemnity covers double losses
-- B) TPD pays only on lose-two-of-any (arms, legs, eyes); Schedule of Indemnity pays on lose-one events ✓
-- C) Both pay on the same triggers but at different amounts
-- D) Schedule of Indemnity only pays on death
+ **Why:** TPD only triggers on a double loss or total and permanent inability to work, so a single finger pays nothing there. That's the gap the Schedule of Indemnity fills, at real sums. C agrees with him and keeps PA in the "cheap minor cover" box the lesson tells you to move it out of.
 
-**Why:** The signature concept is that term/TPD covers only lose-two-of-any catastrophic events, while Solitaire PA's Schedule of Indemnity pays on single losses (one finger, one eye, one ear).
+3. **A prospect opens with, "My cousin broke his wrist last year. I know I need PA, which plan should I take?" What do you do?**
+ - A) Draw the partial-disability gap diagram anyway, since it's the signature pitch
+ - B) Run the three-point talk-track from the top so that she doesn't miss anything
+ - C) Use the price-anchor reframe against death cover to show how cheap PA is
+ - D) Skip the diagram, check what she needs covered, then compare the plan tiers (correct)
 
-4. **Which group of policy extensions does Day 1 list as covered under Solitaire PA?**
-- A) Pre-existing conditions, cosmetic surgery, dental treatment
-- B) Food poisoning, insect/animal bites including dengue and Zika, motorcycling, amateur sports ✓
-- C) Professional sports, racing, war
-- D) Childbirth complications and infertility treatment
+ **Why:** The lesson says to skip the diagram when the prospect is already convinced on PA and go to the plan tier comparison, where her needs pick the tier. A wastes her time on a case she has already made, and can make you sound like you didn't hear her.
 
-**Why:** Day 1 lists food poisoning, insect/animal bites (dengue, Zika), drowning, terrorism, natural disasters, amateur sports and motorcycling as policy-extended-in (Product Summary p.12).
+4. **A Plan 4 client (Benefit 4 insured amount S$750,000) asks what the Schedule of Indemnity pays if one accident costs her the sight of one eye and her speech. What do you tell her?**
+ - A) S$1,125,000, since each loss on the schedule is paid in full and added up
+ - B) S$937,500, since one accident's total is capped at 125% of the insured amount (correct)
+ - C) S$750,000, since the schedule never pays more than the insured amount itself
+ - D) S$375,000, since only the smaller of the two losses gets paid for one accident
 
-5. **According to Day 1 and the Brochure (p.3), what is the Plan 1 annual basic premium for Class 1-2, ages 16-65 (incl. 9% GST), and the equivalent daily cost?**
-- A) S$155.00 per year, ~S$0.42/day
-- B) S$224.11 per year, S$0.62/day ✓
-- C) S$371.82 per year, S$1.02/day
-- D) S$595.93 per year, S$1.63/day
+ **Why:** One eye is 100% and total loss of speech is 50%, which adds to 150%. The aggregate cap is 125% of the insured amount per accident, so the most is S$937,500. A forgets the cap, which is the mistake that sets up a client for a disappointing claim.
 
-**Why:** Brochure p.3 lists Plan 1 basic at S$224.11/year for Class 1-2 ages 16-65, which AIA's brochure quotes as from S$0.62 a day.
+5. **Your teammate tells prospects, "No check-up, so you're sure to get it, and it renews every year automatically." What's the risk if she keeps saying it?**
+ - A) Clients feel misled if AIA declines them or a renewal, since neither is guaranteed (correct)
+ - B) No real risk, since a plan with no medical check-up accepts every applicant
+ - C) Only a small one, since renewal is guaranteed every year up to age 79 anyway
+ - D) Only that it sounds salesy, since both promises are true for a no-check-up plan
 
-6. **At Plan 4 with Benefit 4 (Accidental Dismemberment and Burns) insured amount of S$750,000, what is the payout for the loss of one finger phalanx (5%)?**
-- A) S$7,500
-- B) S$15,000
-- C) S$37,500 ✓
-- D) S$75,000
+ **Why:** No medical check-up is needed, but AIA still underwrites and accepts each application, and yearly renewal is not guaranteed. A client who hears otherwise and later gets declined will feel lied to. C is tempting because renewals run to 79, but that's how long the plan can renew, not a promise that it will.
 
-**Why:** 5% of S$750,000 = S$37,500 (Product Summary p.4 Schedule of Indemnity; Day 1 live-demo example).
+6. **A friend shows you last year's clinic bills and asks which one Solitaire PA would have paid toward. What do you tell him?**
+ - A) The cough and fever visits, since they kept him off work for three weeks
+ - B) The gastric pain visit, since the pain came on suddenly while at the office
+ - C) The dengue treatment, since insect bites are an exposure the policy covers (correct)
+ - D) The migraine visit, since it was unexpected and needed a clinic that same day
 
-7. **What is the aggregate cap on payouts under the Schedule of Indemnity for events arising from the same accident?**
-- A) 100% of the insured amount
-- B) 110% of the insured amount
-- C) 125% of the insured amount ✓
-- D) 150% of the insured amount
+ **Why:** An accident is unexpected and unintentional, and minor illnesses don't count. Insect bites, dengue included, are one of the exposures the policy extends in. D is the trap: a migraine can be sudden, but it's still an illness, and the lesson names cough and fever as examples of what isn't covered.
 
-**Why:** Per Product Summary p.4, any number of events from the same accident may be payable provided the aggregate does not exceed 125% of the insured amount.
+7. **A prospect, 38, works for an MNC and says, "My company already gives me group PA." What do you do?**
+ - A) Agree his group PA is enough and move on to the other parts of his plan
+ - B) Suggest he opt out of the group PA and replace it with Solitaire PA instead
+ - C) Go straight to Plan 4, since group PA is never enough for anyone his age
+ - D) Ask whether it has caps and whether it follows him when he changes jobs (correct)
 
-8. **In the Day 1 5-minute intro script, the FC names three reasons every prospect needs accident cover. Which reason addresses the partial-disability gap?**
-- A) "Accidents are unpredictable AND high-frequency"
-- B) "Your hospital plan only covers inpatient, six-hour warding minimum or surgery"
-- C) "Your life and TPD coverage only triggers on catastrophic events: lose ONE finger or ONE eye, nothing" ✓
-- D) "Starting at S$0.62 a day, no medical check-up needed"
+ **Why:** The lesson says the plan may not be needed only if the employer PA is portable, lifetime, has no caps and follows him across jobs. You can't tell that until you ask. A agrees to keep things easy and skips the check that decides whether he has a gap.
 
-**Why:** The third pillar of the intro script directly names the lose-one trigger gap that life/TPD does not pay on, which is the partial-disability gap concept.
+8. **A retiree, 68, likes the plan but says he'd rather wait until he's 72 and see how his health goes. What's the honest point to raise?**
+ - A) New entry closes at 70, so at 72 he can't take up this plan at all (correct)
+ - B) There's no rush, since the plan can be renewed all the way to age 79
+ - C) Waiting is fine, but his premium will move to the age 66 to 79 rate
+ - D) He should sign today, since you need one more case to hit this month
 
-9. **The Day 1 intro script ends with a specific question. What is its strategic purpose?**
-- A) To collect personal information for the fact-find
-- B) To open Phase 4 of the pitch flow with a "yes" micro-commit on showing the Plan 1 to Plan 4 comparison ✓
-- C) To disclose the policy's exclusions
-- D) To request a referral
+ **Why:** New entries are accepted from 16 to 70, so waiting until 72 closes the door. Renewals run to 79 only for people already in. B mixes up renewal age with entry age, which is exactly how a pre-retiree ends up with no PA at all.
 
-**Why:** The closing line "Mind if I sketch out what Plan 1 and Plan 4 look like side by side?" elicits a yes and transitions into Phase 4 of the pitch flow.
+9. **A teammate's plan for a first PA chat: (1) open with "From kitchen hiccups to stairway slip-ups, we'll cover you for it all," (2) ask about stitches, (3) run the three points, (4) ask to sketch Plan 1 and Plan 4. Which step breaks the lesson?**
+ - A) Step 2, since asking about stitches puts the prospect on the spot too early
+ - B) Step 1, since it leads with a brochure slogan before any discovery question (correct)
+ - C) Step 3, since the three points should come after the plan comparison instead
+ - D) Step 4, since asking permission to compare plans is a weak way to close
 
-10. **Scenario: a 34-year-old office worker (Class 1) cycles to work, plays weekend football, and has two children. He has HSGM and a term life plan but no PA. Based on Day 1, what is the most accurate framing?**
-- A) He doesn't need PA because his hospital plan covers all medical events
-- B) He is a universal-fit prospect: outpatient gap exists, lifestyle creates probability, and his term plan won't pay on lose-one partial events ✓
-- C) He should buy whole life instead of PA
-- D) He should self-insure outpatient costs because PA is only useful for manual workers
+ **Why:** The lesson says don't lead with a slogan, and use the brochure lines sparingly as flavour. The opener should be a discovery question that gets the prospect thinking about their own gap. Step 2 is that question, so A cuts the part that does the work.
 
-**Why:** Day 1's universal-fit positioning identifies office workers with active lifestyles and dependants as classic Solitaire PA candidates: hospital plan misses outpatient, term plan misses partial disability.
+10. **A prospect says, "I already pay about S$180 a month for life and TPD. Why would I add more?" Which reply is accurate and fair?**
+ - A) "Then drop some of that life cover and use the savings to pay for PA instead."
+ - B) "Fair enough, you're well covered. We can leave PA out of your plan for now."
+ - C) "This sits on top of that. It pays for things TPD won't, like losing one finger." (correct)
+ - D) "PA will end up paying you far more than your life plan ever will over the years."
+
+ **Why:** The lesson frames Solitaire PA as a layer on top of death and TPD cover, for the partial losses and everyday accidents those plans don't pay. A gives up one need to fund another, and D oversells, since no one can promise which policy will pay more.
 
 ## Related
 

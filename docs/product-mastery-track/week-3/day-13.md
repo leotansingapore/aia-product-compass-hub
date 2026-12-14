@@ -351,85 +351,86 @@ The verbatim:
 ---
 
 ## Quiz
-1. **What is the structural inversion that Day 3 says most FCs get wrong about GPP?**
-- A) The cash value is the headline; protection is the bonus
-- B) The protection is the headline; the cash value is the anchor that makes it feel free ✓
-- C) The bonus rate is the headline; the booster is the anchor
-- D) The premium term is the headline; the multiplier is the anchor
 
-**Why:** Day 3 Part 1 frames protection as the headline and cash value as the bonus that makes the protection feel free.
+1. **A prospect compares GPP with a 3% fixed deposit. Your teammate replies: "The FD gives you no cover. GPP gives you cover for life. It also builds cash value. At 4.25% that's about 2% a year, guaranteed." Which line breaks the lesson?**
+ - A) The FD line, since knocking a bank product is unfair to the prospect's choice
+ - B) The cover-for-life line, since only the base lasts for life and the booster doesn't
+ - C) The last line, since the 2% at 4.25% rests on bonuses that aren't guaranteed (correct)
+ - D) The cash value line, since cash value should never be raised against an FD rate
 
-2. **What does "accelerated CI" mean in GPP?**
-- A) CI claims are paid out faster than the industry standard
-- B) CI claims accelerate the death benefit in addition to the cover
-- C) CI claims are drawn down from the death benefit, reducing it by the claim amount ✓
-- D) CI claims trigger an automatic premium acceleration
+ **Why:** The first three lines are the lesson's own answer to a bank comparison: the bank gives no cover, while GPP gives cover plus a cash value. The yield of about 2% comes from the 4.25% illustration, and the bonuses behind it are not guaranteed, so calling it guaranteed oversells the plan. A misses that the no-cover point is the reframe the lesson teaches.
 
-**Why:** The Product Summary defines TPD/CI as accelerated benefits that reduce the Insured Amount under the basic policy by the amount paid out.
+2. **A client, 45, has $450k of death cover with $120k of CI on GPP. They claim the full $120k for cancer and pass away three years later. How much death cover is left for the family?**
+ - A) $330k, because the $120k CI claim was drawn down from the death cover (correct)
+ - B) $450k, because the CI claim was a separate benefit from the death cover
+ - C) $570k, because the CI claim and the death cover are stacked on top
+ - D) Nothing, because the policy ended as soon as the CI claim was paid
 
-3. **What is the cash-value reframe used to defend GPP against bank/FD comparisons?**
-- A) "Higher returns than any equity index"
-- B) "Killing two birds with one stone: coverage AND returns" ✓
-- C) "Better than CPF Special Account"
-- D) "Tax-free withdrawals at any age"
+ **Why:** GPP's CI is accelerated: a claim is drawn down from the death benefit, not stacked on top, so $450k less $120k leaves $330k. B is the belief the lesson tells you to correct upfront, because a family that learns it only at the death claim will feel misled.
 
-**Why:** The verbatim source line frames GPP as giving both coverage and a cash value, while a bank account gives interest but no cover.
+3. **A prospect, 39, with two young kids wants $400k of death cover and $150k of CI on GPP. She assumes the family still gets $400k after a CI claim. What do you do?**
+ - A) Leave it for now, since talk of claim deductions mid-pitch might put her off
+ - B) Confirm it, since the CI rider is a separate benefit with its own sum assured
+ - C) Raise the death cover to $550k quietly, so the family still ends up with $400k
+ - D) Show that a CI claim leaves $250k, and ask if that still covers the family (correct)
 
-4. **What is the Power-Up Dollar (PUD) and what controls whether the boost stays at full level?**
-- A) A discretionary annual bonus controlled by AIA's board
-- B) Additional insurance coverage that adjusts yearly with AIA Vitality status: Gold keeps it level, Platinum raises it, Silver and Bronze reduce it ✓
-- C) A guaranteed top-up paid at maturity
-- D) A premium discount tied to GIRO frequency
+ **Why:** GPP's CI is accelerated, so a $150k claim leaves $250k of death cover, and the lesson says to disclose that out loud during the pitch. Asking whether $250k is enough turns the disclosure into a planning question she can answer. A is the burying the lesson warns against, and C fixes the number without telling her why, so she stays misinformed.
 
-**Why:** The Product Summary confirms PowerUp Dollar adjusts annually based on Vitality Status, with Platinum at +5% adjustment versus Bronze at -10%.
+4. **A business owner, 50, already holds $2.8M of CI cover across AIA policies and wants another $500k of CI on a new GPP. What do you do before quoting?**
+ - A) Quote the full $500k, since GPP sets its own CI limit apart from older AIA policies
+ - B) Flag the $3M cap across all AIA CI policies, which leaves about $200k of room (correct)
+ - C) Quote $350k instead, since that's the most CI any single GPP policy can hold
+ - D) Put all $500k on Early CI, since Early CI sits outside the AIA aggregate cap
 
-5. **How many conditions does the Major CI rider cover, per the Day 3 numbers cheat sheet?**
-- A) 56 conditions
-- B) 73 conditions ✓
-- C) 150 conditions
-- D) 165 conditions
+ **Why:** The $3M CI cap is aggregated across all AIA CI policies, so the $2.8M already held leaves about $200k, and a new $500k won't fit as asked. C mixes up the caps, since $350k is the Early CI limit per episode and not a ceiling on a policy's CI. D fails because the cap counts all AIA CI cover.
 
-**Why:** Day 3 Part 1 states Major CI covers 73 conditions, while Early CI covers about 150 plus 15 special conditions.
+5. **A retiree, 66, whose GPP is past its pay term and booster, wants a yearly income for ten years but wants some cover left for the grandchildren. Which IDF option fits?**
+ - A) 50% utilisation: 5% of the accumulator a year, and half the sum assured stays (correct)
+ - B) 100% utilisation: 10% of the accumulator a year, for the larger yearly income
+ - C) A 50% partial surrender now, since one lump sum is simpler than ten payments
+ - D) Neither yet, since the IDF only opens when the plan matures at 100 unclaimed
 
-6. **What is the Early CI per-episode payout cap?**
-- A) $150,000
-- B) $250,000
-- C) $350,000 ✓
-- D) $500,000
+ **Why:** At 50% utilisation the client draws 5% of the accumulator a year for 10 years, keeps 50% of the sum assured as cover, and the plan continues. B pays more each year but terminates the policy at the end of the drawdown with no cover left, which defeats the goal. D is wrong because the IDF opens from the later of booster expiry or end of premium term.
 
-**Why:** Day 3 verbatim: "Early CI claim limit is about $350K. So if you bought $1M of Early CI coverage, you can only claim $350K each time."
+6. **A client, 40, buys GPP with a 20-year pay term and a 75 cut-off. At 62 they ask to start the Income Drawdown Facility. What do you tell them?**
+ - A) "You can start now, because your premiums finished when you turned 60."
+ - B) "You can start at 65, because that's when the booster usually drops off."
+ - C) "You can start any time, because the IDF works like a partial surrender."
+ - D) "It opens at 75, the later of your booster ending and premiums ending." (correct)
 
-7. **Per the Product Summary, what is the maximum aggregate TPD per-life limit across all AIA policies?**
-- A) S$3,000,000
-- B) S$5,000,000
-- C) S$7,500,000 ✓
-- D) S$10,000,000
+ **Why:** The IDF opens from the later of booster expiry or end of premium term. Premiums end at 60, but this client chose a 75 cut-off, so the booster runs to 75 and that's the later date. A takes the earlier date, and B assumes the 65 default the client didn't pick.
 
-**Why:** The Product Summary (Page 3) sets the TPD per-life limit at S$7,500,000 aggregated across policies on the same life.
+7. **A client, 38, wants to take $20k out of their GPP for a home renovation next month. What do you tell them?**
+ - A) "Sure. A partial surrender pays out the $20k and your cover stays the same."
+ - B) "Use the IDF instead, since it's built for one-off needs like a renovation."
+ - C) "You can, but cover drops in proportion and early on you may get back less." (correct)
+ - D) "You can't touch it before 65, since the cash value is locked until then."
 
-8. **In the 30-second answer to "Why am I paying and getting nothing back?", what is the closing move?**
-- A) Quote the IRR and stop
-- B) State the fact, add the bank/FD reframe, end with a micro-commit question ✓
-- C) Show the BI illustration cash column
-- D) Pivot to Mum-to-Baby rider
+ **Why:** Surrender is allowed at any time, but withdrawal is proportional, so cover falls with it, and in the early years the client may get back less than they paid. B is wrong because the IDF only opens from the later of booster expiry or end of premium term. D overstates it, since part or all of the policy can be surrendered at any time.
 
-**Why:** Day 3 Part 2 prescribes the pattern: fact (10s) + analogy (10s) + closing question that builds micro-commit (10s).
+8. **Four clients ask to pause their GPP premiums. Which one can use the Premium Pass Option?**
+ - A) Resigned to start a business in policy year 5, with every premium paid on time
+ - B) Retrenched from a full-time job of 3 years in policy year 5, all premiums paid (correct)
+ - C) Retrenched from a full-time job of 4 years in policy year 2, all premiums paid
+ - D) Retrenched in policy year 7, after already using the pause once in policy year 4
 
-9. **A prospect asks "Can I withdraw my money if I need it?" What is the correct answer per Day 3?**
-- A) Yes, anytime, with no impact on cover
-- B) Yes, by surrendering all or part of the policy at any time, which reduces cover; the Income Drawdown Facility opens from the later of booster expiry or end of premium term ✓
-- C) No, GPP has no surrender value
-- D) Only after age 100 maturity
+ **Why:** The pause is for involuntary retrenchment from a full-time job after the third policy anniversary, with the first 3 years of premiums paid, and it can be used once in the policy's lifetime. A fails because resignation or self-employment doesn't qualify. C is before the third anniversary, and D has used its one pause.
 
-**Why:** Day 3 Part 2 specifies withdrawal is post-booster-expiry, proportional (50% withdrawal cuts cover by 50%), and best done via the Income Drawdown Facility.
+9. **A client, 52, bought GPP at 3x with a 65 cut-off and plans to drop AIA Vitality at 66, once retired. What do you advise about their PowerUp Dollar?**
+ - A) Drop it at 66, since the PowerUp Dollar locked in when the booster ended at 65
+ - B) Drop it any time, since the boost was paid out to them as cash in the first year
+ - C) Drop it at 66, since the PowerUp Dollar stopped changing after the first year
+ - D) Keep Vitality to 67, since it's only guaranteed from the later of 65 or 15 years (correct)
 
-10. **Scenario: A 40-year-old prospect with $400k death cover and $100k CI cover claims the full $100k for early-stage cancer. What is their remaining death benefit immediately after the claim?**
-- A) $400,000 (CI is stacked on top)
-- B) $500,000 (claim adds to cover)
-- C) $300,000 (death benefit reduced by claim amount) ✓
-- D) $0 (policy terminates after CI claim)
+ **Why:** The PowerUp Dollar becomes guaranteed from the later of the cut-off age or 15 years. Bought at 52, that's 67, and until then having no Vitality status resets it to $0. A takes the cut-off age alone, and B is wrong because the PowerUp Dollar is extra insurance cover that is never paid as cash.
 
-**Why:** Accelerated CI draws down from the death benefit by the claim amount, leaving $400k - $100k = $300k remaining.
+10. **A prospect, 44, wants $700k of Early CI on GPP so that one early-stage diagnosis would clear her $700k mortgage. What do you tell her?**
+ - A) "One early-stage claim pays at most $350k, so this alone won't clear the mortgage." (correct)
+ - B) "That works, since Early CI pays out 100% of the sum assured on every claim made."
+ - C) "That works, as long as your total CI across AIA policies stays under the $3M cap."
+ - D) "Early CI pays 20% of the sum assured up to $25k, so it won't come close to that."
+
+ **Why:** Early CI is capped at $350k per episode, so $700k of cover can't pay $700k for one diagnosis, and her plan has to account for the gap. B reads the 100% payout without the cap, and C checks the right cap for the wrong question, since the $3M limit is an aggregate across policies. D applies the special-condition rule to a regular Early CI claim.
 
 ## Related
 

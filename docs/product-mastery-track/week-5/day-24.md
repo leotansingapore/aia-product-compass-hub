@@ -235,85 +235,86 @@ For health-conscious prospects, this is a real reason to enrol Vitality at deliv
 ---
 
 ## Quiz
-1. **The conviction story for "MediShield Life is enough" is anchored on which concept?**
-- A) Lifetime coverage
-- B) Pro-ration: MediShield Life is sized for B2/C-class, so a private bill is pro-rated and the prospect pays the rest ✓
-- C) Smoker loading
-- D) Cash-only premiums
 
-**Why:** MediShield Life is sized for B2 and C-class. A private-hospital bill is pro-rated to 16% of ward charges and 10% of surgical charges for Singapore Citizens before MediShield Life pays anything; HSGM A removes pro-ration (factor 100%).
+1. **A prospect says MediShield Life is enough. Your teammate replies, "Honestly, MediShield Life doesn't do much, so you'd be silly to rely on it." What's the problem with that reply?**
+ - A) It argues against MediShield Life, when the move is to keep it as the base and show the pro-ration gap. (correct)
+ - B) Nothing much, since being blunt about MediShield Life's limits helps the prospect see the need sooner.
+ - C) He should have quoted the HSG Max A price first, since cost is usually what ends this objection.
+ - D) He should drop HSGM and offer a CI plan instead, since this prospect has already said no to hospital cover.
 
-2. **The strongest reason to layer HSGM under existing employer/corporate medical is:**
-- A) The corporate plan has higher premiums
-- B) Corporate cover disappears when the job disappears, and pre-existing conditions developed under it may be excluded from a new individual plan later ✓
-- C) HSGM is required by MAS
-- D) Corporate plans never cover surgery
+ **Why:** The lesson's rule is to never argue against MediShield Life or other IPs, and to reframe what the prospect is choosing. MediShield Life is the foundation, and the pro-ration story shows what happens the moment the ward goes up or the hospital is private. B is tempting, but knocking the plan she already has puts her on the defensive.
 
-**Why:** Corporate cover is non-portable. Anything that develops while you're with this employer becomes a pre-existing exclusion if you lose the cover and try to buy fresh.
+2. **A prospect, 29, healthy, with good corporate medical cover says she'll stay with her employer for at least 10 years, so she doesn't need HSGM. What's your best reply?**
+ - A) Agree she's covered for now and book a review in 10 years, since she's told you her plans.
+ - B) Tell her HSGM replaces her corporate plan, so she can opt out of it and take the cash instead.
+ - C) Point out that jobs can end without her choosing, and anything found meanwhile can bar new cover. (correct)
+ - D) Tell her corporate plans don't pay for surgery, so she'll need HSGM for anything beyond a GP visit.
 
-3. **The "rider is too expensive" objection is best answered with which math?**
-- A) "It's only S$10/month, you can afford it."
-- B) "Without rider, on a S$1M bill, the 10% co-insurance alone is ~S$99,650. Total OOP ~S$103,150. The rider caps the co-payment at S$6,000/year." ✓
-- C) "Riders are mandatory under MediShield Life."
-- D) "The rider is cheaper than CI, so it's a bargain."
+ **Why:** Corporate cover disappears with the job, through retrenchment or retirement as well as a switch, and conditions that show up before she applies may be excluded, loaded or declined. That's why the lesson says to layer HSGM under the corporate plan while she's healthy. A keeps her happy today, but it leaves her uncovered at the moment she'd most need it.
 
-**Why:** The S$1M math is the conviction: rider converts unbounded medical risk into a known annual maximum (S$3,500 deductible plus the S$6,000 co-payment cap, when the cap conditions are met). It is not a luxury; it is what stops a S$1M event from becoming a personal bankruptcy.
+3. **A client, 45, on HSG Max A with Pro A, has planned surgery with a private specialist who isn't an AIA preferred provider. Nobody sought pre-authorisation, and it isn't an A&E case. How does her 5% co-payment work on this bill?**
+ - A) It's capped at S$6,000 for the year, the same as for any other claim she makes under Pro A.
+ - B) It's waived, since a planned surgery in a private hospital is what Plan A is there to cover.
+ - C) It goes back up to the base plan's 10%, since the rider only applies at preferred providers.
+ - D) It runs with no cap at all, since none of the three conditions for the S$6,000 cap was met. (correct)
 
-4. **The optionality conviction (why Plan A now over Plan B) hinges on:**
-- A) Plan A premiums never rise
-- B) Plan A is the only one with Cancer Care Pro
-- C) A → B is available on request if the lower plan is offered; B → A requires full underwriting and may be declined ✓
-- D) Plan B excludes all private hospitals
+ **Why:** Pro A caps the 5% co-payment at S$6,000 a year only when she's treated by a preferred provider, has pre-authorisation or comes through an A&E referral from a Singapore hospital. Without one of those, the lesson says the 5% has no cap, which is why the cap must always be disclosed with its conditions. A is the belief a client is left with when the FC skips that disclosure.
 
-**Why:** Downgrade A→B is free; upgrade B→A faces fresh underwriting. Plan A now buys the option to stay or step down. Plan B now closes the upgrade door.
+4. **A prospect, 30, can afford Plan A today but worries she may not afford it in her 50s, so she's leaning to Plan B. What do you suggest?**
+ - A) Start on Plan B and move up to Plan A once her budget allows, since upgrading is automatic.
+ - B) Weigh starting on A, since she can step down to B later without fresh underwriting if cost bites. (correct)
+ - C) Start on Plan A, since its premium is fixed at today's level and won't rise at all as she gets older.
+ - D) Take Plan B now, since the cost gap between the two plans stays small at every age anyway.
 
-5. **Cancer Care Pro CDL drug coverage is set at:**
-- A) 5x MSHL monthly limit per primary cancer
-- B) 10x MSHL monthly limit per primary cancer
-- C) 16x MSHL monthly limit per primary cancer ✓
-- D) Unlimited
+ **Why:** Moving from A to B needs no fresh underwriting, while moving from B to A means full underwriting, and by then a condition on file could stop her. So Plan A keeps both doors open, which suits her worry about later costs. A has the rule backwards, and D ignores the lesson's point that the gap at older ages is real.
 
-**Why:** CDL drugs at 16x MediShield Life monthly limit per primary cancer, less 10% co-insurance [Brochure p.4 + p.17].
+5. **A client, 36, on HSGM says she'll switch to another insurer's IP in a few years, once she's compared properly. Last year she was diagnosed with high blood pressure. What's most likely if she tries to switch then?**
+ - A) The new insurer has to accept her on the same terms, since the IP system makes every plan portable.
+ - B) She'll first need to cancel HSGM herself by calling AIA, or she'll end up paying for two IPs.
+ - C) Nothing changes, since a condition already covered by one IP carries over to the next one.
+ - D) The new insurer may decline her, load her premium or exclude the condition when it underwrites. (correct)
 
-6. **Cancer Care Pro non-CDL drug ceiling per policy year is:**
-- A) S$50,000
-- B) S$100,000
-- C) S$200,000 ✓
-- D) S$500,000
+ **Why:** Switching is easy when you're healthy with no claims and hard otherwise, because the new insurer underwrites from scratch and can decline, load or exclude. A misreads portability: the IP system handles the switch on the back-end, but it doesn't force a new insurer to accept her. B is wrong too, since the old policy ends automatically when the new one starts.
 
-**Why:** S$200,000 per policy year for non-CDL drugs (Classes A, B, C, D1–D3, E1–E3), less 10% co-insurance.
+6. **A prospect, 34, has just agreed to HSG Max A with Pro A. He mentions he's been meaning to sort out CI as well and seems keen. What do you do?**
+ - A) Finish the HSGM close today and book a separate appointment to go through his CI properly. (correct)
+ - B) Add a CI quote to today's iPOS while he's keen, so he doesn't lose momentum before he signs.
+ - C) Tell him CI isn't needed now, since HSGM already pays the hospital bill if he falls ill.
+ - D) Drop him to Plan B so the money saved can fund a CI plan, and close both together today.
 
-7. **The Emergency Care Pro evacuation/repatriation benefit is:**
-- A) S$10,000 per policy year
-- B) S$25,000 per policy year
-- C) S$50,000 per policy year ✓
-- D) S$100,000 per policy year
+ **Why:** The lesson's cross-sell rule is that PA, CI and APA are never bundled into the HSGM close, because each is its own conversation and appointment. B is the tempting one, since he's keen, but it piles a second decision onto the first. C mixes up the two products: CI replaces income during recovery, and HSGM pays the bill.
 
-**Why:** Emergency medical evacuation & repatriation is S$50,000 per policy year. The trigger questions are travel, driving, active sports, school-age kids [Brochure p.17].
+7. **Your teammate's fact-find notes on a prospect, 38, read: "Flies to Bangkok monthly for work. Drives. Two kids in primary school. Mother had breast cancer." He recommends HSG Max A with Pro A and Cancer Care Pro, and says Emergency Care Pro is "really for people who do sports." What should he have done?**
+ - A) Left it at Cancer Care Pro, since one add-on is enough and her family history points there.
+ - B) Swapped to Emergency Care Pro alone, since Cancer Care Pro can only be added to a Plan B policy.
+ - C) Raised Emergency Care Pro as well, since her travel, driving and young kids each point to it. (correct)
+ - D) Held off on both add-ons until a later appointment, since add-ons are always a separate sale.
 
-8. **A competitor-IP prospect tells you they have a chronic condition on file. What is the correct switching discipline?**
-- A) Switch them anyway, AIA's product is better
-- B) Switch only the rider, leave the base
-- C) Don't switch: leave the existing IP and sell complementary cover (CI / accident / life) instead ✓
-- D) Tell them to lapse the old policy first, then apply
+ **Why:** The lesson's trigger questions for Emergency Care Pro are overseas travel, driving or active sports, and kids in school, and she answers yes to all three, while her mother's cancer is the need behind Cancer Care Pro. So both belong in what he puts to her. D misreads the cross-sell rule, which keeps PA, CI and APA out of the HSGM close, not the add-ons.
 
-**Why:** Switching a claims-history or condition-on-file prospect risks losing cover for conditions the current IP already covers. Discipline > short-term commission. Sell complementary cover.
+8. **A prospect, 41, with another insurer's IP likes HSGM's pre-authorisation. Asked about his health, he says, "Some tests last year, nothing serious I think." What's your next step?**
+ - A) Go ahead with the switch, since "nothing serious" means he counts as healthy with no claims.
+ - B) Ask for his medical history first, and leave his current IP alone if anything material shows. (correct)
+ - C) Have him apply for HSGM and keep his old IP too, so he can claim on whichever pays better.
+ - D) Refuse to talk about a switch at all, since you should never move anyone off another insurer's IP.
 
-9. **The HSGM-to-APA pivot uses which lifetime-cost number to reframe HSGM as a known liability?**
-- A) ~S$50,000
-- B) ~S$100,000
-- C) ~S$300,000+ (annual retirement healthcare costs can exceed ~S$26,000) ✓
-- D) ~S$1,000,000
+ **Why:** For a prospect who's unsure, the lesson's decision tree says ask for medical history, and if anything material shows up, leave the existing IP and offer complementary cover. A takes his word on a point that decides whether a switch could cost him cover. D goes too far, since a healthy prospect with no claims can be considered for a switch after a needs analysis and the full disclosure.
 
-**Why:** Lifetime healthcare costs project to ~S$300,000+; annual retirement healthcare can exceed S$26,000. The frame: a retirement plan can help set money aside toward rising hospital premiums, but its dividends are not guaranteed.
+9. **Your teammate's HSGM-to-APA pivot: (1) "Has anyone shown you your lifetime hospital premium?" (2) "Those premiums aren't guaranteed." (3) "APA's dividends will pay them for you." (4) "Let's book a separate time to look at it." Which step breaks the lesson?**
+ - A) Step 1, because raising lifetime premiums right after the close makes the client regret buying it.
+ - B) Step 2, because HSGM premiums are fixed for life once the policy has been issued to the client.
+ - C) Step 3, because APA's dividends aren't guaranteed, so it can only help build toward the premiums. (correct)
+ - D) Step 4, because the pivot should close in the same meeting while the prospect is still warm.
 
-10. **Scenario: A 35-year-old prospect with a 2-year-old child, a wife, and ageing parents asks "what should I get first?" Following cross-sell discipline, which sequence is correct?**
-- A) Bundle HSGM + PA + CI + APA + spouse all today
-- B) Close HSGM today; book separate appointments for PA, CI/term, APA, and spouse. Each is a different conversation ✓
-- C) Skip HSGM and go straight to APA accumulation
-- D) Sell only the rider, leave the base for next year
+ **Why:** The lesson frames APA as a plan that could help build income toward rising, non-guaranteed premiums, and says to show the guaranteed and non-guaranteed figures side by side because its dividends aren't guaranteed. "Will pay them for you" turns that into a promise. D is the tempting one, but the lesson says to keep the APA talk to its own appointment.
 
-**Why:** Each step in the cross-sell ladder is a separate appointment. Don't bundle PA / CI / APA into the HSGM close. That fragments the decision and overwhelms the prospect.
+10. **Near the close, a prospect, 40, whose last health screening flagged borderline cholesterol, says, "Let me just stick with what I have for now." What's your best next move?**
+ - A) Tell her that buying now locks in today's premium for life, so waiting only means a higher rate.
+ - B) Point out that if the reading becomes a diagnosis before she applies, it may be excluded or loaded. (correct)
+ - C) Tell her AIA was rated highest overall in the SMA survey, so no other insurer will offer her better.
+ - D) Agree her cover works today, and suggest revisiting HSGM once her cholesterol has settled down.
+
+ **Why:** The lesson's answer to this drift is to look at what works in five years, when she may have a condition on file, because conditions that show up before she applies may be excluded, loaded or declined. Her borderline reading is that risk in plain view. A is tempting, but HSGM premiums are rising and not guaranteed, so nothing is locked in. D waits for exactly the moment underwriting may turn against her.
 
 ## Related
 

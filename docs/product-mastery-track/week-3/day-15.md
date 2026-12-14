@@ -443,85 +443,86 @@ MINDEF Singlife plans are a **subsidised entry-level cover** designed for the NS
 ---
 
 ## Quiz
-1. **Why does Day 5 reframe each disclosure as an objection-handler rather than just stating it?**
-- A) Regulation requires it
-- B) The prospect is already thinking these objections. Surfacing and reframing them on your terms builds more conviction than waiting for the prospect to raise them defensively ✓
-- C) AIA pays a bonus for verbal disclosure
-- D) Disclosures aren't required at all
 
-**Why:** Each "disclosure" is an anticipated objection. Reframing it (e.g., bonuses aren't guaranteed → but the guaranteed column is locked, AND the BI shows non-guaranteed projections at both 3.00% and 4.25%, so the prospect sees a range rather than a promise) keeps the conversation moving toward conviction instead of toward doubt.
+1. **A prospect, 41, wants to stop her $300 monthly fund investment and move it all into GPP. "The BI shows a big total at 100 and AIA stands behind it, so it's the safer bet," she says. What do you do before going further?**
+ - A) Go ahead, since the illustrated total is what AIA has committed to pay
+ - B) Pause and walk her through what's locked and what's only projected (correct)
+ - C) Talk her out of GPP, since its cash value never rises above her premiums
+ - D) Proceed, and tell her the 4.25% total is the floor she can count on
 
-2. **What does it mean that GPP's bonus is "non-guaranteed"?**
-- A) AIA can revoke already-credited bonuses anytime
-- B) Anything past the guaranteed cash value column depends on participating fund performance and may be higher or lower than illustrated ✓
-- C) Bonuses are paid only at the prospect's request
-- D) Bonuses only apply to Vitality Platinum members
+ **Why:** Only the guaranteed column is locked. The illustrated total is projected at 4.25% a year from bonuses tied to AIA's participating fund, and GPP (IV) is new with no bonus declarations yet. In the first 5 to 10 years a surrender can also return less than she paid. C overcorrects: over a long hold the illustration projects the cash value passing premiums, though only the guaranteed part is certain.
 
-**Why:** Product Summary Section 3 confirms RB once declared is guaranteed but future bonuses depend on the participating fund's experience and can vary from illustrations.
+2. **A client, 36, has paid GPP premiums for 4 years. She was retrenched from her full-time job last month and wants to surrender to free up cash. What do you look at with her first?**
+ - A) Surrendering, since 4 years of cash value should tide her over for a while
+ - B) The Premium Pass Option, so she can skip a year of premiums
+ - C) Waiting it out, since bonuses should lift the cash value above premiums soon
+ - D) The Premium Pass Option, since a surrender now likely returns less (correct)
 
-3. **A prospect probes: "term gives me more cover per dollar than GPP. Why GPP?" Best reframe?**
-- A) Tell them term is wrong and GPP is always better
-- B) Acknowledge term wins on cost-per-dollar today, then reframe the structural trade-off: term expires worthless and gets harder to renew as health changes; GPP gives a lower-but-permanent cover floor plus cash refund at maturity. Often the cleanest answer is to run both: term layer + GPP floor ✓
-- C) Recommend pure term and walk away
-- D) Suggest they wait until they're older
+ **Why:** In the first 5 to 10 years the cash value sits below total premiums paid, so surrendering in year 4 can hand back less than she put in. She lost a full-time job after the third policy anniversary, so the Premium Pass Option can defer her premiums while she looks for work. B is close, but the option is a deferral that turns into a loan, so nothing is skipped for good.
 
-**Why:** Reframe the trade-off honestly: it's structural, not "wrong vs right." For higher-cover prospects, running term + GPP together is often the answer rather than picking one.
+3. **Two prospects, both 34, want the same GPP premium, and both call the Premium Pass Option their safety net. One is a salaried nurse and the other drives private hire for himself. What changes in how you size their premiums?**
+ - A) Size the driver's to what he can pay in a lean year, since he can't use it (correct)
+ - B) Nothing, since the option steps in for either if income drops
+ - C) Leave the option out of both talks, since it's only a loan and not worth raising
+ - D) Size the nurse's higher, since the option waives her premiums if she's let go
 
-4. **What are the four hoops a prospect must clear before the Phase 6 binary close?**
-- A) FHR / NRIC / GIRO / signature
-- B) "I need CI cover" / "I need to buy now" / "3x is the right multiplier" / "I need Early CI added" ✓
-- C) Cash value / death benefit / surrender / maturity
-- D) Term / whole life / endowment / ILP
+ **Why:** The option needs involuntary retrenchment from a full-time job, and the lesson says self-employed persons and independent contractors can't use it, so the driver has no safety net there. B misses that difference, and D misreads the option as a waiver, when paused premiums turn into an interest-free loan and interest accrues after that.
 
-**Why:** Day 5 Part 2 maps the four progressive micro-yes hoops across Phases 1, 3, 2/4, and 5: the close is just confirming hoop 4.
+4. **A prospect, 45, has cleared every hoop and is ready to sign. Filling in the form, she mentions a thyroid lump treated two years ago and says she'd rather leave it off if it will hold things up. What do you do?**
+ - A) Leave it off so the close doesn't stall, since she has cleared every hoop
+ - B) Book a second visit and decide then whether to declare it
+ - C) Declare it, even if underwriting slows the close or adds a loading (correct)
+ - D) Declare it lightly as "minor and resolved", so approval stays quick
 
-5. **Per the Product Summary, how long is the free-look period after policy delivery?**
-- A) 7 days
-- B) 14 days ✓
-- C) 21 days
-- D) 30 days
+ **Why:** The lesson says to declare everything at application and let underwriting decide what is covered, excluded or loaded, and pre-existing conditions may be excluded anyway, especially under the CI riders. A quick close built on a hidden condition leaves her believing she has cover she may not have. D shades the facts to steer the result.
 
-**Why:** Product Summary Section 16 (Page 11) states the free-look period is 14 days from receipt of policy documents.
+5. **A client bought GPP with a CI rider 7 weeks ago. He calls from hospital after a heart attack, worried about money. Your teammate wants to tell him, "Don't worry, you're fully covered." What do you advise?**
+ - A) Hold off. A heart attack may fall in the 90-day waiting period, so check the rider (correct)
+ - B) Say it, since calming him down matters more than the fine print right now
+ - C) Say he's covered, as long as he survives 30 days after the diagnosis
+ - D) Tell him it isn't covered, since any CI in the first year counts as pre-existing
 
-6. **Per Day 5 and the Product Summary, what is the structure of Premium Pass Option repayment?**
-- A) Free waiver, no repayment required
-- B) 12-month interest-free pause, then 12-month interest-free repayment via interest-free loan; interest accrues thereafter ✓
-- C) Interest charged from day 1 of pause
-- D) Lump-sum repayment due immediately at re-employment
+ **Why:** Selected CI conditions such as heart attack carry a 90-day waiting period, and 7 weeks is inside it, so check the rider's product summary before talking about a payout. B buys him a few days of comfort with a promise the policy may not keep. C uses the wrong survival period (the lesson's is 7 days), and D misreads pre-existing.
 
-**Why:** Product Summary Section 3(d) confirms 12-month Premium Pass Period followed by a 12-month Interest-free Repayment Period, with interest accruing only on amounts unpaid after that.
+6. **Your teammate's client got her policy contract 10 days ago and now says she's unsure about it. He plans to call her back on day 15, "so the case is safe." What do you tell him?**
+ - A) Fine, since the case was closed once the iPOS+ application went in
+ - B) Call her now, and tell her cancelling would forfeit what she has paid
+ - C) Fine, as long as he books her a next conversation once day 14 passes
+ - D) Call her now, since she's still inside the 14 days and it's her call (correct)
 
-7. **Per Day 5, what is the standard "default close" annual premium for $300k / 3x / 25-yr / drop-off 65 with half-half Early CI added?**
-- A) ~$1,946/yr
-- B) ~$2,600/yr
-- C) ~$3,200/yr
-- D) ~$3,995/yr ✓
+ **Why:** The free-look runs 14 days from receipt of the policy, and if she cancels, AIA refunds the premiums less any medical fees and expenses, so the choice is hers while the window is open. B misstates the refund to scare her into staying. A forgets that a case isn't closed until the free-look has passed.
 
-**Why:** Day 5 Part 2 standard close numbers: ~$3,200/yr Major CI only, ~$3,995/yr with half-half Early CI, ~$60/mo differential.
+7. **A prospect, 28, wants GPP and plans to fund it from the $8k she keeps for emergencies. "I might need it back within 5 years anyway, and the plan has cash value," she says. What's the right move?**
+ - A) Go ahead, since she can surrender for the cash value if an emergency hits
+ - B) Keep the $8k as her emergency fund, then size GPP to money she won't need (correct)
+ - C) Walk away from the case, since GPP doesn't suit anyone with a short horizon
+ - D) Use the 15-year pay term, so the plan finishes sooner and frees up her cash
 
-8. **What is the Phase 5 → Phase 6 binary close question?**
-- A) "Are you ready to sign?"
-- B) "With Early CI or without Early CI?" ✓
-- C) "Pay yearly or monthly?"
-- D) "GPP or term?"
+ **Why:** Surrendering in the early years can return zero or less than she paid, so cash she may need inside 10 years belongs in an emergency fund before the GPP premium is sized. A treats the cash value as an emergency fund, which is where the early-year dip hurts most. C walks away from a cover need that has nothing to do with her cash horizon.
 
-**Why:** Day 5 Part 2 specifies the actual close-the-deal moment is the binary at end of Phase 5: "Would you prefer without Early CI or with Early CI?"
+8. **A prospect, 39, two kids, needs $1.2M of cover and has $350 a month for it. He says, "Term gives me more cover per dollar. Why GPP?" What's the best reply?**
+ - A) Put the whole $350 into GPP, since its cover lasts to 100 and term's doesn't
+ - B) Agree and go term only, since it's the cheapest route to $1.2M of cover
+ - C) Agree term wins per dollar, then add a term layer on top of a GPP floor (correct)
+ - D) Show that GPP matches term per dollar once the booster is counted in
 
-9. **The four GPP disclosures, treated as objection reframes, are:**
-- A) Cover amount / premium / pay term / multiplier
-- B) Bonuses non-guaranteed / early cash value below premiums paid / accelerated CI reduces death benefit / Premium Pass Option is a loan ✓
-- C) Free-look / GIRO / Vitality / FHR
-- D) Suicide / pre-existing / waiting period / war exclusion
+ **Why:** Term does win on cost per dollar today, but it gets harder to renew as health changes and expires with nothing back, while GPP gives a lower but permanent floor. For a high-cover need, the lesson says running both is often the cleanest answer. A puts the whole budget into the plan with less cover per dollar, and B drops the lifelong floor without asking whether he wants one.
 
-**Why:** Each one (bonuses, early-year cash value gap, accelerated CI, Premium Pass Option) is an objection the prospect is already thinking, and each one has a reframe that converts the objection into conviction.
+9. **Your teammate has one free afternoon. Three GPP cases he submitted 4 weeks ago have had no contact since. He plans to spend the afternoon calling new prospects. What do you tell him?**
+ - A) Good call, since those cases are closed and new names keep the pipeline full
+ - B) Text all three a referral ask today, while the sale is still fresh for them
+ - C) Leave them be, since clients will call if anything goes wrong with GIRO
+ - D) Check their first GIRO debits and book each one a next conversation first (correct)
 
-10. **Scenario: A 28-year-old prospect says they "might need the money back within 5 years if anything comes up." Per Day 5, the right move is:**
-- A) Decline the case and walk away
-- B) Reframe: GPP is the long-term protection bucket. The cover runs from day 1 regardless of pay term. Early surrender can return zero or less than premiums paid, so confirm the premium is money they won't need back. Any cash need inside 5 years belongs in an emergency fund, and the GPP premium should be sized around it. If they truly need cash inside 5 years, that's a separate emergency-fund conversation; the cover argument still stands ✓
-- C) Push the 15-year pay term to compress the timeline
-- D) Promise a free-look extension
+ **Why:** A case isn't closed at submission: it needs the first GIRO debit confirmed, the free-look passed and at least one next conversation booked. The 90 days after issue are the highest-trust window, so stopping at submission closes half a case. B jumps to the Day 60 to 90 referral ask before the basics are checked.
 
-**Why:** Most "wrong fit" objections come from misframed expectations. Reframe the time-horizon worry (the cover works from day 1, the 10-year framing is about cash-value optics) before walking away from the case.
+10. **A prospect, 38, has cleared every hoop and asked when the first debit happens. Then, as you're signing, she says, "Actually, I'm worried my job might not be stable." What do you do?**
+ - A) Slow down and deal with the new worry, even if it takes a second visit (correct)
+ - B) Push through, since asking about the first debit shows she has decided
+ - C) Carry on, and tell her the Premium Pass Option covers job loss anyway
+ - D) Stop the close and switch her to term, since job worries rule GPP out
+
+ **Why:** A new concern raised in Phase 6 is a slow-down signal, and it outweighs her earlier question about the debit; the lesson would rather close in two visits than lose in one. C oversells the Premium Pass Option, which needs involuntary retrenchment after the third policy anniversary and turns the paused premiums into a loan.
 
 ## Related
 

@@ -267,85 +267,86 @@ Meeting 1 should NEVER cross 75 minutes. If you're at 65 and still in Phase 5, c
 ---
 
 ## Quiz
-1. **According to Day 2, what is the bridging language used to convert the discovery from "interrogation" to "professional work"?**
-- A) "Trust me, I need this information"
-- B) "Quality financial advice depends on the quality of information provided" ✓
-- C) "Compliance requires me to ask all of this"
-- D) "Let's just get the formalities out of the way"
 
-**Why:** Day 2 specifies this exact line as the bridge to handle client resistance to depth of discovery.
+1. **Ten minutes into discovery, a prospect, 58, says: "Skip the income and expenses part, just show me the product." Your teammate agrees to keep him happy. What is most likely to happen later?**
+ - A) He warms up faster, because pre-retirees respect an FC who gets to the point and doesn't over-ask.
+ - B) Little changes, since the missing details can be collected over email before the second meeting.
+ - C) The proposal has gaps he can point to, so the minutes saved now come back as objections and delays. (correct)
+ - D) The meeting finishes early, which leaves more room in Phase 6 to cover the product in proper depth.
 
-2. **The 7-phase pitch flow runs in non-negotiable order. Which phase is identified as the "emotional fulcrum"?**
-- A) Phase 2: Framework Introduction
-- B) Phase 4: CPF Education
-- C) Phase 5: Gap Analysis ✓
-- D) Phase 6: Solution Introduction
+ **Why:** Every data point you skip becomes a hole in the proposal that the client can use to delay, which is why the lesson says a minute saved in discovery costs five in objection handling. B sounds harmless, but "I'll send it later" is exactly the document chase the lesson tells you not to accept. The bridge is to explain that good advice depends on good information.
 
-**Why:** Day 2 explicitly names Phase 5 (Gap Analysis) as the emotional fulcrum, the moment the client FEELS the cost of doing nothing.
+2. **A prospect, 61, says he has only two policies, both with AIA, and he's certain of it. Your teammate suggests skipping the SingPass pull to save time. What's the risk?**
+ - A) Any forgotten older policy stays hidden, so the gap and restructure are built on an incomplete list. (correct)
+ - B) None really, since a client who is sure of his own policies is the best source of that list in any case.
+ - C) His CPF balances go unconfirmed, as SingPass is the only way to see his OA and RA in the meeting.
+ - D) The meeting feels less professional, though the proposal itself would come out exactly the same.
 
-3. **What does FORM stand for in Phase 1 (Rapport)?**
-- A) Family, Occupation, Recreation, Money ✓
-- B) Finances, Objectives, Risk, Maturity
-- C) Family, Outcomes, Retirement, Mortality
-- D) Future, Options, Retirement, Mindset
+ **Why:** Pulling his policies live with SingPass shows everything with the participating insurers on one screen, including legacy policies clients forget. Those feed the gap analysis and the restructure options. D sees only the professionalism benefit and misses that the proposal can be wrong. C confuses the policy pull with the CPF balances, which can come from a screenshot or the CPF website or app.
 
-**Why:** Day 2's Phase 1 table defines FORM as Family, Occupation, Recreation, Money.
+3. **Midway through discovery, a prospect, 59, mentions that his wife handles the family's money and "she'll decide". You carry on and plan to let him brief her at home. What is most likely to happen?**
+ - A) She trusts the plan more, since hearing it from her husband carries more weight than hearing it from you.
+ - B) Meeting 2 goes faster, since he'll have explained the gap to her and she'll come in ready to decide.
+ - C) Nothing much, since he heard everything first-hand and can pass on the numbers accurately at home.
+ - D) She hears the gap second-hand and has questions, so the meeting has to be run again with her there. (correct)
 
-4. **The 4-Step Golden Retirement Planning Framework presented at Phase 2 includes which sequence?**
-- A) Discover, Diagnose, Design, Deliver
-- B) Retirement Readiness Assessment, Identify Redundant Assets, Optimize Portfolio, Execution & Review ✓
-- C) Plan, Protect, Provide, Pass-on
-- D) Audit, Analyse, Action, Adjust
+ **Why:** The lesson asks who makes financial decisions early, so a joint decision-maker is in the room from the start and Meeting 2 includes both. If she isn't, she gets none of the build-up that made the gap feel real to him, and you end up re-running the meeting. B assumes he can carry your 60 minutes home in a few sentences.
 
-**Why:** Day 2 lists these 4 steps verbatim as the framework presented in Phase 2 before any PWV pitch.
+4. **Your teammate's plan for a first meeting: rapport, then a gap analysis using a S$5,000 target he guesses from the prospect's job, then the CPF education, then discovery. What breaks?**
+ - A) The CPF education comes too early, since it should only be shown after the solution has been outlined.
+ - B) The gap comes before discovery, so it rests on a guessed target and his CPF numbers aren't known yet. (correct)
+ - C) The rapport comes first, when the meeting should open with discovery to show the client it's serious.
+ - D) Nothing really, as the seven phases can run in any order as long as each one is covered in the meeting.
 
-5. **According to Day 2, how many data points should the 16-point Discovery capture, and how long should it take?**
-- A) 12 points in 10 minutes
-- B) 16 points in 15-20 minutes ✓
-- C) 20 points in 25-30 minutes
-- D) 8 points in 5 minutes
+ **Why:** The phases run in a fixed order because each one feeds the next: the gap needs his own desired income and CPF balances, which only come out in discovery. A gap built on a guess is easy for the prospect to wave away. D mixes up the 16 data points, which can be captured in any order, with the phases, which can't.
 
-**Why:** Day 2's "complete PWV fact-find" specifies 15-20 minutes to capture all 16 data points.
+5. **A prospect, 60, wants S$6,000 a month in retirement. CPF Life and her rental cover S$2,400. Which way of showing her the capital needed is accurate and fair?**
+ - A) About S$1.44 million at 3% deposits; at the illustration's 4% and 8%, S$1.08 million and S$540,000, not guaranteed. (correct)
+ - B) About S$720,000 at 3% deposits; at the illustration's 8%, about S$360,000, and that dividend stays fixed.
+ - C) About S$540,000 at the illustration's 8%, which keeps her capital safe as long as she holds the plan to term.
+ - D) About S$1.44 million at 8%, double what a fixed deposit would need, since dividends are taxed differently.
 
-6. **What is the SRS deduction cap mentioned in the 16-point Discovery for citizens/PRs?**
-- A) S$8,000/year
-- B) S$11,500/year
-- C) S$15,300/year ✓
-- D) S$35,700/year
+ **Why:** The gap is S$3,600 a month, or S$43,200 a year, which needs about S$1.44 million at 3%, S$1.08 million at 4% and S$540,000 at 8%. The lesson shows both illustration rates with their warning: dividends can be cut or paid out of capital, and the capital itself can fall, unlike a fixed deposit. C gets the 8% number right but calls the capital safe and drops the 4%.
 
-**Why:** Data point #10 in Day 2 cites SRS deductions up to S$15,300/year for citizens/PRs.
+6. **At the end of the gap analysis, a prospect, 57, leans in: "OK, I get it. So which product do I buy?" What do you do?**
+ - A) Name PWV now while he's keen, then show the illustration so he has something concrete to take home tonight.
+ - B) Tell him products come much later and move the talk back to his family, so he doesn't feel any pressure.
+ - C) Outline the four passive income routes, then say you'll bring a detailed proposal to the next meeting. (correct)
+ - D) Give him the PWV brochure to read at home, then book Meeting 2 so he can sign once he has gone through it.
 
-7. **In Phase 5's Capital Requirement Spectrum, how much capital at 3% (FD) is needed to generate $2,000/month?**
-- A) $400,000
-- B) $600,000
-- C) $800,000 ✓
-- D) $1,000,000
+ **Why:** Phase 6 is where restraint shows: the lesson outlines the direction without naming the product and prepares the proposal for Meeting 2. Placing PWV as one of four methods later makes the recommendation feel considered. A and D both pitch at the moment the lesson says not to, and B ducks a fair question when you can give him the direction.
 
-**Why:** Day 2's Capital Requirement Spectrum table shows $800K at 3% FD = $2,000/month (vs $400K at 6% dividend).
+7. **You're 70 minutes into Meeting 1, still in the gap analysis, and the prospect is engaged and asking good questions. Which call is right?**
+ - A) Keep going for as long as he's asking, since an engaged prospect is the best time to cover everything.
+ - B) Skip the close and let him leave on a high, then message him tomorrow to set up the next meeting.
+ - C) Move straight into the full solution while his interest is up, so Meeting 2 can be kept for signing.
+ - D) Finish the gap, keep the solution to a couple of minutes, and book Meeting 2 before the 75-minute mark. (correct)
 
-8. **What is the "Phase 6 collapse" Day 2 warns against?**
-- A) Skipping the discovery deep dive
-- B) Naming the product (PWV) and pitching it instead of preparing a proposal ✓
-- C) Forgetting to get the SingPass authentication
-- D) Failing to add spouse to the WhatsApp group
+ **Why:** The pacing rule caps Meeting 1 at 75 minutes, and from 65 minutes in Phase 5 you compress Phase 6 and book Meeting 2. Engagement late in a long meeting turns into fatigue quickly, and the lesson won't trade that for more content. B gives up the booking in the room, which is the main job of the close.
 
-**Why:** Day 2 says Phase 6 must NOT collapse into a product pitch. Discipline of restraint is what separates closers from pitchers; outline the direction without naming the product.
+8. **Your teammate closes Meeting 1 well: three findings with specific numbers, a WhatsApp group with both spouses, and the summary PDF sent that night. He says he'll message next week to fix a date. What's the weak spot?**
+ - A) The summary PDF should wait until Meeting 2, so the client doesn't overthink the numbers at home.
+ - B) Meeting 2 wasn't booked in the room, and the longer it drifts past 10 days, the more urgency fades. (correct)
+ - C) Three findings is too many for a close, as one strong finding is easier for a client to remember later.
+ - D) The spouse shouldn't be in the WhatsApp group until she has attended a meeting in person herself.
 
-9. **In Phase 7, what are the three closing moves a meeting must have?**
-- A) Sign the form, take payment, send a thank-you email
-- B) Summarise 3 specific findings, book Meeting 2 within 10 days, set up WhatsApp group + same-day summary PDF ✓
-- C) Send a brochure, schedule a follow-up call, ask for a referral
-- D) Recap CPF, recap PWV, recap fees
+ **Why:** The close has three moves, and booking Meeting 2 within 10 days is the one that keeps the gap fresh. Everything else he did keeps the gap alive between meetings, which is exactly what the same-day PDF is for, so A gets it backwards. D works against the lesson, which adds the spouse on WhatsApp where relevant.
 
-**Why:** Day 2's Phase 7 explicitly lists these 3 moves: 3 specific findings, Meeting 2 within 10 days, and WhatsApp group + same-day PDF.
+9. **A prospect, 52, says: "I spend S$4,000 a month now, so S$4,000 a month in retirement is my number." How should the gap analysis treat that?**
+ - A) Take it as the number for every single year, since a target is easier to plan for when it doesn't move later.
+ - B) Double it to be safe, because clients nearly always underestimate what they'll spend once they retire.
+ - C) Use it in today's dollars, then show that the same lifestyle costs more each year at 2.5 to 3% inflation. (correct)
+ - D) Ignore inflation until 75, since the first years of retirement usually cost about the same as today.
 
-10. **You're 65 minutes into Meeting 1 and Phase 5 (Gap Analysis) still needs a few more minutes. Per Day 2's pacing rule, what should you do?**
-- A) Skip Phase 5 and go straight to Phase 6
-- B) Run all phases fully, never compromise content
-- C) Run Phase 5 fully, then compress Phase 6 to 2 minutes and book Meeting 2; never cross 75 minutes ✓
-- D) Pause and rebook the entire meeting
+ **Why:** The lesson takes desired income in today's dollars and always adds the inflation reframe, where S$5,000 today becomes about S$7,000 at 65 and S$9,500 at 75. Her S$4,000 is a real starting point, but the income has to keep rising to buy the same life. B swaps one guess for another, and D is the "future problem" view the reframe exists to correct.
 
-**Why:** Day 2's pacing rule: Meeting 1 should NEVER cross 75 minutes; if at 65 and still in Phase 5, compress Phase 6 to 2 minutes and book Meeting 2.
+10. **During rapport, a prospect, 58, says quietly: "My biggest fear is my kids having to support me one day." How should you use that later in the meeting?**
+ - A) Bring it back in the gap analysis, so the shortfall is tied to the worry she named herself. (correct)
+ - B) Use it right away to bring up PWV, since a stated fear is the best opening a product pitch gets.
+ - C) Leave it alone after rapport, as personal fears are private and the gap should stick to numbers.
+ - D) Note it on the fact-find form only, as it doesn't change any figure in her gap analysis anyway.
+
+ **Why:** Rapport is where you listen for emotional language like "I don't want to be a burden", and the lesson says those lines become the anchors for Phase 5. The gap lands when it's about her fear and not only a number. B uses the worry to pitch, which the lesson holds back until the proposal at Meeting 2.
 
 ## Related
 

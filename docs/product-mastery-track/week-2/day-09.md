@@ -246,85 +246,96 @@ Strip LCC. Sell UCC separately.
 ---
 
 ## Quiz
-1. **The core defense for PLP earning its premium over GPP is:**
-- A) PLP has a higher death benefit dollar-for-dollar
-- B) PLP earns its premium through optionality: pause, withdraw, dial down, outlive the term ✓
-- C) PLP has guaranteed bonuses; GPP does not
-- D) PLP is cheaper than GPP
 
-**Why:** PLP and GPP target different needs. PLP earns its premium through optionality and a flexible cash engine, not raw cover [Video 5, Video 7].
+1. **After a fact-find, a freelance videographer, 29, wants lifelong cover. Her income swings a lot from month to month. She has a GPP quote and a PLP quote. Which point should decide it for her?**
+ - A) GPP, since a fixed premium term forces the discipline her income lacks
+ - B) GPP, since it's cheaper, and cost matters most when income is uneven
+ - C) PLP, since she can pause in lean months while the value pays the charges (correct)
+ - D) PLP, since its cover carries on for life even if she stops paying for good
 
-2. **In the sample 20-yo, $200/month, 20-year-pay, $200K-cover comparison, what is the approximate total return at age 100 for PLP vs GPP?**
-- A) PLP ~$3.4M / GPP ~$300-400K ✓
-- B) PLP ~$300K / GPP ~$3.4M
-- C) PLP ~$1M / GPP ~$1M
-- D) PLP ~$10M / GPP ~$5M
+ **Why:** Her uneven income makes the lesson's core difference the deciding one. GPP must be paid for the full term, and if she stops early she gets only the surrender value, which may be less than she paid. PLP can pause and stay in force as long as the policy value covers the charges. D is the trap, since that value isn't guaranteed and the cover lapses if it runs out unless she tops up.
 
-**Why:** ~$48K total in PLP projects to ~$3.4M at the illustrated rate, not guaranteed; same in GPP projects to ~$300-400K [Video 5, Video 7].
 
-3. **According to the Day 4 framing, extending an SFT from 65 to 95 at $500K cover costs roughly how much per year?**
-- A) S$2,100/year
-- B) S$10,000/year
-- C) S$21,000/year ✓
-- D) S$50,000/year
+2. **A prospect, 34, says: "I only need cover till my HDB loan is paid off at 60. After that I'll just buy term again if I still need it." What risk does the lesson want you to show him?**
+ - A) Buying cover again after 65 is very costly, so "later" may be out of reach (correct)
+ - B) Term plans can't be bought at all after 60, so he'd be left with no options
+ - C) None. Term to 60 matches his loan, so agree with him and quote the term plan
+ - D) PLP's charges fall as he ages, so waiting makes PLP cheaper than term later
 
-**Why:** Roughly $21,000/year, and PLP covers this through benefit charges deducted from the policy value, which rise with age [Video 9].
+ **Why:** The lesson's point is that after 65, term cover gets prohibitively expensive, so lifelong cover is a cost he avoids later and not an extra he buys now. B overstates it, since the lesson prices extending a term plan past 65 rather than ruling it out. D has it backwards: PLP's benefit charges rise with age.
 
-4. **Mercer's credentials, as quoted in the brochure, are:**
-- A) US$1.29 trillion AUM, 10 years experience
-- B) US$129 billion AUM, 25 years experience
-- C) US$12.9 trillion in assets under advisement as at 30 June 2019, over 40 years of investment advice ✓
-- D) US$50 trillion AUM, 60 years experience
 
-**Why:** Mercer's clients have US$12.9 trillion in assets under advisement (as at 30 June 2019), and Mercer has over 40 years of investment advice [Brochure p.4].
 
-5. **The Milestone Increase option allows what?**
-- A) Up to 5 increases of S$500K each, anytime
-- B) Up to 2 increases, lower of S$100K or 50% of original IA per exercise, S$200K aggregate cap, before age 60 ✓
-- C) Unlimited increases with full medical underwriting each time
-- D) One increase of any size, no age cap
+3. **A prospect, 30, says "buy term and invest the rest" and wants APA plus a term plan. Later he says his real goal is to leave money to his kids whenever he dies, even at 90. What do you point out?**
+ - A) "Then APA plus term suits you. It projects about 10% more, and that's what counts"
+ - B) "PLP beats APA plus term on returns as well, so it's the clear winner either way"
+ - C) "Keep APA plus term, and just extend the term when it runs out at 75. That's easy"
+ - D) "Your goal needs cover past 75. That's what PLP's lower projected growth buys you" (correct)
 
-**Why:** Up to 2 exercises, S$200K aggregate cap, lower of S$100K or 50% of original IA per exercise, before 60th birthday, without full health underwriting on the increase (financial underwriting still applies) [PS p.2, Brochure p.1].
+ **Why:** The lesson calls this a trade: APA plus term projects about 10% more at the same premium, but the term in its example stops at 75, and extending cover after 65 is costly. His goal of leaving money even at 90 is exactly the lifelong cover PLP trades growth for. A answers only the half of the story he raised first. C skips the renewal cost that eats the growth edge.
 
-6. **The TPD per-life and CI per-life aggregate limits across AIA are:**
-- A) TPD S$1M / CI S$500K
-- B) TPD S$7.5M / CI S$3M ✓
-- C) TPD S$10M / CI S$10M
-- D) TPD S$3M / CI S$7.5M
 
-**Why:** TPD per-life S$7.5M aggregate; CI per-life S$3M aggregate (applies to TCA and LCC) [PS p.19, p.22, p.28].
+4. **A client, 57, single, on the Max plan, worries inflation will eat his cover. He has no plans to marry or adopt. Your teammate tells him, "No worries, the Milestone increase handles inflation." What's the honest reply?**
+ - A) "Milestone works here too, since inflation counts as a reason to raise cover"
+ - B) "It needs a life event you don't expect. Max's cover may grow, but it isn't sure" (correct)
+ - C) "Milestone works as long as you use it before 60, so let's add S$200,000 now"
+ - D) "Max's cover follows your policy value, so it will always keep up with inflation"
 
-7. **The Child Critical Cover rider conversion privilege:**
-- A) Converts at age 30 with full underwriting
-- B) Can be converted into a lifelong plan after the rider ends at age 21 ✓
-- C) Cannot be converted, only renewed
-- D) Converts only if a CI claim has been made
+ **Why:** The lesson ties the Milestone increase to a life event such as marriage, the birth of a child or adoption, and he expects none before 60. That leaves the Max plan, where cover follows the policy value once it passes the insured amount, but that value isn't guaranteed and can fall. D is the trap, since it turns a projection into a promise. C also skips the S$100,000 limit on each increase.
 
-**Why:** Conversion at 18-21 with no underwriting: the multi-generational cross-sell hook [Video 15, Brochure p.5].
+5. **A prospect, 50, shows you a cheaper par whole-life quote from another insurer. She says she'll never pause, withdraw or cut her cover, and she wants a guaranteed part in her cash value. What's the fair reply?**
+ - A) "Then the par plan may suit you. PLP's extra buys flexibility you won't use" (correct)
+ - B) "PLP will still grow more than the par plan, so it's worth paying a bit extra"
+ - C) "Par bonuses get cut so often that its cash value can't really be relied on"
+ - D) "Flexibility is always worth paying for, so PLP is still the better choice"
 
-8. **Objection: "Buy term and invest the rest." The correct PLP defense is:**
-- A) "Term is always wrong; only buy whole-life"
-- B) "APA $900 + SFT $100 returns ~10% more than PLP, but SFT only goes to 75; after 75 you have no cover, and post-65 SFT renewal cost eats the 10% advantage. PLP offers cover to 100, which stays in force as long as the policy value can pay the charges" ✓
-- C) "PLP always returns more than APA + SFT in every scenario"
-- D) "BTID is illegal in Singapore"
+ **Why:** The lesson says a par plan is cheaper because it does less, and that PLP's premium buys the right to pause, withdraw and dial down. She has ruled out all three and wants the guaranteed part a par plan carries, so matching the price to her need points to the par plan. B is the trap: the lesson says PLP's returns aren't guaranteed and can be higher or lower than a par plan's.
 
-**Why:** APA + SFT wins on pure returns by ~10% but loses lifelong cover; SFT renewal cost post-65 erodes the advantage [Video 9, Day 4 Part 1].
 
-9. **When should an FC NOT load LCC into PLP?**
-- A) When the prospect is healthy and young
-- B) When the prospect already has GPP with CI rider, has UCC, wants maximum investment growth, or is older (LCC charges scale with age) ✓
-- C) Never: always load LCC into PLP
-- D) When the prospect lives outside Singapore
+6. **A client, 36, bought UCC last year for multi-claim CI cover. Now she wants PLP as her lifelong floor and asks if she should add LCC too. What do you advise?**
+ - A) Add LCC, since two CI covers mean she'd be paid twice on a diagnosis
+ - B) Add LCC now, since its charges are low at 36 and stay fixed from here
+ - C) Add LCC, since the one-plan case means every PLP should carry it
+ - D) Skip LCC, since UCC already covers CI and LCC drags PLP's growth (correct)
 
-**Why:** Strip LCC and sell UCC separately when the prospect already has CI cover via GPP/UCC, wants max investment growth, or is older [Video 12, Day 4 Part 2].
+ **Why:** The lesson's rule is to strip LCC when UCC is in play, so she doesn't double-pay for CI cover, and LCC's charges pull down PLP's investment returns. B is the trap: the charges are lower while she's young, but the lesson says they scale with age. C misreads the one-plan case, which is for prospects who want a single plan, and she already has UCC.
 
-10. **Scenario: A 38-year-old SME owner with two young kids, mortgage, and a need for high cover during peak liability years asks for a recommendation. Best stack?**
-- A) PLP alone with maximum LCC loaded
-- B) Stack 1: PLP (permanent floor) + GPP (high booster cover for peak liability years 30-55), with PLP continuing past 55 for legacy/retirement ✓
-- C) APA alone for pure investment
-- D) UCC alone for CI only
 
-**Why:** The Floor + Booster stack: GPP carries the booster cover during peak liability, PLP keeps running for legacy/retirement after [Day 4 Part 2].
+
+7. **A mother, 38, is buying PLP for her son, 5. She asks: "Why add a Payor Benefit? If I get sick, PLP can just pause anyway." What's the accurate reply?**
+ - A) "Fair point. PLP's pause already covers you, so the rider isn't really needed"
+ - B) "The rider pays your son a lump sum if you fall ill, on top of his PLP cover"
+ - C) "A pause lasts only while his value pays the charges. The rider waives premiums" (correct)
+ - D) "Without the rider, his policy just ends on the day you stop paying its premiums"
+
+ **Why:** A pause keeps the policy in force only while the policy value covers the monthly charges, and that value isn't guaranteed, so years of missed premiums could run it down. The Payor Benefit waives future premiums to the child's 25th birthday if she has a covered CI, TPD or death. A agrees with her to keep her happy. D overstates it the other way, since PLP doesn't end the moment premiums stop.
+
+8. **A prospect, 45, can put away S$600 a month and says losing money keeps her up at night. She's choosing between PLP alone and APA plus GPP. Which point should weigh most for her?**
+ - A) PLP alone projects far more by age 100, so it's the pick at any risk level
+ - B) Neither projection is guaranteed, but GPP's cash value has a guaranteed part (correct)
+ - C) APA carries no insurance drag, so APA plus GPP can't lose any value in a crash
+ - D) PLP's funds are Mercer-guided, so they're shielded from a big market fall
+
+ **Why:** The lesson's comparison shows PLP alone projecting more, but neither figure is guaranteed, and only the APA plus GPP combo includes a guaranteed cash value part. For someone who loses sleep over losses, that guaranteed part matters more than a bigger projection. A is the trap, since it treats an illustrated figure as a result. D reads Mercer's guidance as a guarantee the lesson never gives.
+
+
+9. **A prospect, 58, wants "one plan that does everything" and asks you to load LCC into her PLP. She also says growing her money matters most to her. What do you do?**
+ - A) Load LCC, since the one-plan case fits anyone who asks for just one plan
+ - B) Load LCC now, since starting at 58 stops its charges from rising later on
+ - C) Leave CI out, since at 58 she's past the age where CI cover really helps
+ - D) Strip LCC and quote UCC, since LCC charges rise with age and drag growth (correct)
+
+ **Why:** The lesson matches LCC to the prospect: load it for one-plan buyers, but strip it for anyone older or chasing growth, because LCC charges scale with age and drag the return. Two of those reasons apply to her. A is the trap, since wanting one plan counts for LCC, but her age and her focus on growth outweigh it.
+
+
+
+10. **After a fact-find, a prospect, 44, is the sole breadwinner with three kids in primary school and a large home loan. He wants high cover now and cover that lasts after the kids leave home. Which stack fits?**
+ - A) PLP plus GPP: GPP's booster for the peak years, with PLP as the floor after (correct)
+ - B) PLP plus APA: he gets the most growth, and PLP's own cover is enough for now
+ - C) PLP alone with LCC loaded, since one plan is simpler for a busy parent
+ - D) PLP plus Child Critical Cover, since the kids are why he's buying at all
+
+ **Why:** The lesson pairs PLP with GPP for prospects in peak-liability years with a mortgage and dependants. GPP carries the high cover through those years and then steps down, while PLP keeps running for legacy and retirement. B is for prospects who already have solid protection, which he doesn't.
 
 ## Related
 

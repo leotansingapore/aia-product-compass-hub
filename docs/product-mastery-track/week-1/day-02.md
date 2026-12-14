@@ -943,85 +943,91 @@ Done. The case is closed.
 
 ## Quiz
 
-1. **What is Phase 0 of the APA appointment flow?**
-- A) The first 5 minutes of the call, building rapport
-- B) Pre-appointment setup: reminder cadence (3 days / 1 day / day-of), double/triple booking 3-4 prospects per slot, Zoom link in every reminder ✓
-- C) The closing phase
-- D) Phase 0 doesn't exist
+1. **You have a free Saturday afternoon and three warm prospects who agreed to meet. A teammate says to spread them over three weekends so each gets your full attention. What do you do?**
+ - A) Spread them out as he says, and send each one an extra reminder the day before
+ - B) Put all three on one Zoom call at 2pm, so you only run the whole flow once
+ - C) Book them an hour apart that afternoon, expecting only about one of them to show (correct)
+ - D) Book the keenest one first, and only fix the other two if that prospect ends up cancelling
 
-**Why:** Phase 0 happens before the call starts. Roughly 1 in 3 prospects show up: double/triple booking is structural, not optional.
+ **Why:** The lesson expects roughly one in three booked prospects to turn up, so it books 3 to 4 in one block, an hour apart, and treats an empty calendar as the bigger risk. Spreading them out (A) feels more attentive, but two no-shows would cost you two whole weekends.
 
-2. **Why does Phase 1 ask for the prospect's "why" (hot button) at the END, not the start?**
-- A) Compliance reasons
-- B) Because by the end of Phase 1 you've built rapport, saved your contact, and put them in your nurturing system: they're more open to share deeply than at minute 1 ✓
-- C) Because you don't actually use the answer
-- D) Because Phase 2 doesn't need it
 
-**Why:** Asking at minute 1 gets a surface answer. Asking at the end of Phase 1 gets the actual driver, which feeds Phase 3 problem-build.
+2. **A prospect, 33, says in her first minute, "Honestly, I'm here because my dad retired with almost nothing." You haven't sent resources or saved contacts yet. What do you do?**
+ - A) Acknowledge it, note it in CRM, and come back to probe it once the rest of Phase 1 is done (correct)
+ - B) Skip the rest of rapport and start the retirement whiteboard while her worry is still fresh
+ - C) Probe it fully right now, since she has opened up and she may not bring it up again later
+ - D) Steer her off it politely, since the lesson only lets you raise the why at the very end
 
-3. **The Phase 2 Retirement Lifestyle Calculator shocks the prospect with what number?**
-- A) The cost of inflation only
-- B) Roughly $6,858/month of bank savings needed to retire at 65 with $3.29M (working from a $4K-today retirement income inflated at 2.5% for 40 years to age 65, then drawn for 20 years) ✓
-- C) The supplementary charge of 3.9%
-- D) The cost of a private investment consultant
+ **Why:** The lesson asks for the why last because by then the prospect trusts you, is in your system and shares more deeply. Noting what she volunteered keeps it for later without cutting Phase 1 short. C feels responsive, but probing before trust is built tends to get a surface answer, and D turns the order into a reason to stop listening.
 
-**Why:** The shock that bridges into Phase 3 is the impossibility of saving $6,858/mo in a bank. *"Obviously not realistic, which is why investing is a MUST-HAVE."*
 
-4. **The Phase 3 relationship analogy compares concentration risk to:**
-- A) A bad business deal
-- B) Putting all your effort, time, and money into one girl/boy who breaks up with you every day ✓
-- C) A house fire
-- D) A car accident
+3. **Your teammate skipped the save-contact step with 40 roadshow leads, then sends them all a WhatsApp broadcast with a market tip. What's most likely?**
+ - A) Most reply, since roadshow leads are warm and expect to hear from him later this week
+ - B) Most read it, since a broadcast lands looking like a personal WhatsApp message
+ - C) Most never see it, since a broadcast only reaches people who have saved his number (correct)
+ - D) Most block him, since any broadcast from an FC reads as spam to brand-new leads
 
-**Why:** The analogy lands emotionally: same gut feeling as single-stock concentration risk. Then crack the joke ("multiple girlfriends? No, multiple stocks") to keep agreeability high.
+ **Why:** The lesson has you get the contact saved during the call because only saved contacts receive broadcast messages, and texting unsaved numbers can get yours restricted. B is true only for people who saved his number, which is why the lesson treats saving as the step that makes nurturing possible.
 
-5. **In Phase 4, the cost-of-delay math says a 5-year delay costs the prospect roughly how much?**
-- A) $200K total
-- B) Roughly 30% of the projected value at 65, about $600K on the $1,000/mo illustration ✓
-- C) $50K
-- D) Nothing, they can always catch up
+4. **A prospect, 27, has $36,000 in the bank, spends $3,000 a month and has no investments. How do you frame her liquidity in Phase 2?**
+ - A) Her cash is too thin, so she needs a savings habit before she invests anything
+ - B) Most of her cash sits at low interest, so look at investing some portion of it (correct)
+ - C) Her cash is far above target, so move all of it into investments to beat inflation
+ - D) Her liquidity is healthy, so leave the savings alone and talk about her insurance
 
-**Why:** Compounding does most of its work in the last years, so losing the first 5 cuts roughly 30% off the projected value at 65 (about $2.1M down to about $1.5M on the $1,000/mo illustration), and losing 10 cuts about half. Show it in the illustrator; neither figure is guaranteed.
+ **Why:** Twelve months of expenses is well above the 3 to 6 month target, which is the lesson's high liquidity case: most of it sits in a bank at low interest, so you look at investing some portion. A is the line for low liquidity. C overshoots the lesson's "some portion" and would take her below the 3 to 6 month target.
 
-6. **What is the Phase 4 option-close structure?**
-- A) Take it or leave it
-- B) Three tiers: $500 ("starting point; the regular premium cannot be increased later") · $600 ("sweet spot") · $700 ("set-and-forget"). Anchor below $500 as "probably not effective." ✓
-- C) One option only
-- D) Five options
 
-**Why:** The three-options ladder lets the prospect self-select. Most pick the middle tier. Anchoring below $500 as "not effective" prevents downward drift.
+5. **Two retirees each have a $1.5M policy value at 65. One cashes out and spends from the bank, the other keeps it invested and draws dividends. Both live to 92. What does the lesson's reasoning predict?**
+ - A) The first ends better off, since cash in the bank can't fall the way a fund's value can
+ - B) Both end up the same, since spending the same monthly amount drains either pot equally fast
+ - C) The second is sure to end with more, since the dividends are guaranteed to keep paying
+ - D) The first may run out before 92, while the second may still have capital to leave behind (correct)
 
-7. **What is the Phase 5 Interactive Calculation Technique?**
-- A) Show them the spreadsheet you've prepared
-- B) Hand the prospect the calculator and walk them through 3 steps yourself: $1,250,100 − $211,200 → ÷ 40 yrs → ÷ 12 mo = about $2,164/mo. **The impact is 10x stronger when they calculate it themselves** ✓
-- C) Skip the math entirely
-- D) Quote the projected value only
+ **Why:** The lesson's lump-sum trap: a pot that is spent down depletes year by year, so a longer life than planned can outlast it. Kept invested with only the dividends drawn, the capital can stay and pass to the family. C overreaches, because the lesson says the payout and the capital are not guaranteed and payouts can come out of capital.
 
-**Why:** When the FC computes it, the prospect listens. When the prospect computes it, they own it. The 10x impact difference is the difference between "interesting" and "I want this".
+6. **A prospect, 30, says a colleague made 40% on one tech stock last year and asks if he should put his savings into it. What do you do next?**
+ - A) Name two or three blue chips you prefer, so he sees you know the market well
+ - B) Ask what happens if all his money sits in one stock, then lead him to diversifying (correct)
+ - C) Tell him 90% of people lose money in stocks, so he should stop and take APA
+ - D) Pull up AIA's fund performance right now, since good numbers will settle the question for him
 
-8. **In Phase 5, the distribution cost on the $440/month quote works out to roughly how much per month?**
-- A) $200/month
-- B) About $26/month of distribution cost ($12,583 over 40 years ÷ 40 ÷ 12), vs $3,000-4,000/month for a private investment consultant ✓
-- C) $500/month
-- D) $1,000/month
+ **Why:** Phase 3 turns a one-stock question into discovery: ask about the risk of putting everything into one stock, let him reach diversification himself, then surface how much work running many stocks takes. That's what makes outsourcing his own conclusion. C pushes the product before he sees the problem, and D shows results before he knows why they matter.
 
-**Why:** $12,583 ÷ 40 yrs ÷ 12 mo = about $26/mo. That is the distribution cost only; the plan's other charges are in the illustration. The transparency-and-comparison move is what unlocks the value-prop in Phase 5B.
 
-9. **The Phase 5B Four Cost Circles framework compares APA against what four real-world costs?**
-- A) Term life, whole life, ILP
-- B) Professional management ($3-4K/mo vs about $26 of distribution cost), DIY trading fees ($200-300/mo vs free fund switching), time + emotions (4-6 hrs/day vs automated), and hiring a personal financial planner (included) ✓
-- C) AIA, Prudential, Great Eastern
-- D) Cash, stocks, bonds
+7. **A prospect, 28, can manage $600 a month now and expects to manage $900 in five years. Which plan follows the lesson?**
+ - A) Wait five years and start at $900, since a bigger premium will compound into more by 65
+ - B) Start at $900 now and use premium holidays whenever the monthly amount gets too tight
+ - C) Start at $600 now and tell her the illustrated value at 65 is what she will get
+ - D) Start at $600 now, since a 5-year delay cuts the projected value at 65 by about 30% (correct)
 
-**Why:** Two quantitative circles, one qualitative circle (time and emotional cost), and the planning service the client gets included. Use the prospect's actual hobby from Phase 1 to make Circle 3 hit personally.
+ **Why:** The lesson calls the start date the biggest lever: a 5-year delay cuts the projected value at 65 by roughly 30%, so starting at a level she can keep beats waiting for a bigger one. B commits her to a premium she can't sustain, and the lesson says Premium Pass and premium holidays are a safety net for a hard year. C presents a projection as a promise.
 
-10. **The Phase 5B final close is structured as Option A vs Option B. What's Option B?**
-- A) "Buy the cheapest plan"
-- B) Hire expert to manage it: low distribution cost (about $26/mo), proven track record, free advisor support, peace of mind ✓
-- C) "Wait and think about it"
-- D) "Buy multiple plans"
 
-**Why:** Option A (DIY) costs more money, more time, more stress. Option B (APA) is the cleaner starting point. *"Most people choose B. Nothing wrong with A. You can always do A later when you're more confident."*
+8. **A prospect, 41, holds US ETFs on a broker app and worries his wife couldn't manage them if he died. He wants what he builds to keep growing for her, not land in her lap as cash she might spend. Which setup fits?**
+ - A) Name her as secondary insured, so the policy can carry on with her, subject to AIA approval (correct)
+ - B) Name her as his nominee, so the policy carries on with her and no further premiums are due
+ - C) Name her as secondary insured and the kids as nominees, so the family gets both benefits
+ - D) Tell him APA pays her a cash lump sum, which is simpler for her than his broker account
+
+ **Why:** The lesson warns that a spouse who inherits a broker account often cashes it out and the money is gone within a few years. As secondary insured she becomes the new insured when he passes, subject to AIA's approval, and the managed policy continues, though riders end and premiums still need paying. C fails because a policy can't have both a secondary insured and nominated beneficiaries.
+
+
+9. **Two prospects compare APA with an ILP that charges less early but takes a 1% platform fee for life. One plans to stop paying at year 8, the other to hold to 65. How does the lesson's fees curve apply?**
+ - A) It tilts toward APA for the one stopping at year 8, since APA's charges are mostly up front
+ - B) It tilts toward APA for both of them, since the Welcome Bonus offsets the early 3.9% charge
+ - C) It favours APA for the one holding to 65, since its 3.9% charge stops after the 11th premium (correct)
+ - D) It tilts toward the other ILP for both, since APA's fund charge also keeps on running for life
+
+ **Why:** APA's 3.9% supplementary charge runs until the 11th annual premium and then stops, while the other plan's 1% platform fee never stops and grows in dollars as the portfolio grows. So the curve favours APA for the long holder and works against it for someone stopping at year 8. B is wrong because the lesson says the Welcome Bonus does not offset the charge.
+
+10. **A teammate starts an appointment by screen-sharing the full iPOS+ illustration so the prospect sees real numbers from minute one. What's the most likely result?**
+ - A) She trusts him more, since full numbers up front show he has nothing to hide
+ - B) She tunes out and gets anchored on a premium before she's bought the concept (correct)
+ - C) She asks sharper questions, so the appointment reaches the close faster
+ - D) Not much changes, since she'll see the same quotation in Phase 5 anyway
+
+ **Why:** The lesson draws the concept on paper first because a wall of numbers overwhelms the prospect into passive listening. It also holds iPOS+ back for the quotation, since showing it early anchors the prospect on a specific premium before they have bought the idea. A sounds transparent, but the fee walkthrough comes in Phase 5, after the concept has landed.
 
 ## Related
 
