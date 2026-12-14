@@ -106,8 +106,7 @@ const ConsultantLanding = () => {
               <span className="block text-accent-glow">FINternship Learning Platform</span>
             </h1>
             <p className="text-lg sm:text-xl mb-6 sm:mb-8 text-primary-foreground max-w-2xl mx-auto">
-              Join hundreds of successful consultants who use our comprehensive platform to master financial products, 
-              serve clients better, and accelerate their career growth.
+              Master financial products, serve clients better, and accelerate your career growth.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center max-w-md sm:max-w-none mx-auto">
               <Button asChild size="xl" className="bg-white text-primary hover:bg-white/90 min-h-[44px]">
