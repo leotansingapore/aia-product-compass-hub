@@ -147,61 +147,61 @@ One well-handled recovery conversation often rebuilds more goodwill than five ro
 
 ## Quiz
 
-**Q1. Clients mostly remember their advisor for:**
-- A) Underwriting expertise and product selection
-- B) The moments: birthdays remembered, specific help in hard times, thoughtful gestures (correct)
-- C) Low fees
-- D) Fast paperwork
+1. **You've made eight thoughtful touches with A-tier clients this quarter and had no referrals yet. Your teammate says moments don't pay. What's the honest read?**
+ - A) He's right, so move that time over to direct referral asks instead
+ - B) Partly right, so keep moments for the clients who already refer
+ - C) It's too early to judge, since moments pay back unevenly over years (correct)
+ - D) Ask each of those eight clients for a name now, while it's fresh
 
-**Why:** Ask happy clients what they like about their adviser and they rarely mention technical skill. They talk about moments, and those are what they tell friends about and remember years later. Clients expect the technical work to be done well, so it doesn't set you apart. The moments do.
+ **Why:** Moments pay back unevenly: one touch can lead to nothing this quarter and three referrals next year. Each one also makes the client more likely to stay, and a client who stays keeps referring. A judges a habit that builds over years on one quiet quarter.
 
-**Q2. The 4 types of touchpoints are:**
-- A) Sales, cross-sell, upsell, referral
-- B) Review, Value, Celebration, Reach-out (correct)
-- C) Email, text, call, meeting
-- D) Monthly, quarterly, annual, ad-hoc
+2. **Your teammate's plan for a B-tier client: New Year message, birthday message, mid-year review, year-end review and a holiday message. What's wrong with it?**
+ - A) It has no Value or Reach-out touches, only reviews and greetings (correct)
+ - B) Too few touches, since B-tier clients need about 14 a year
+ - C) It needs quarterly reviews, as B-tier clients are the core of a book
+ - D) It's too much, since a quarterly broadcast covers a B-tier client
 
-**Why:** The four types describe what each touch does: a scheduled review, something useful to read, acknowledging a life event, and following up on something they told you. A healthy year includes all four. A client who only ever gets formal reviews feels like a transaction, and one who gets all four feels like a person.
+ **Why:** A good year uses all four types, and this plan has two. Useful pieces picked for the person and follow-ups on life events are missing, and reach-outs often mean the most because nobody expects them. B quotes the A-tier number, and D describes the plan for a C-tier client.
 
-**Q3. The common pattern of effective "extra mile" gestures is:**
-- A) Expensive and elaborate
-- B) Specific, small, personal, zero-sales attached (correct)
-- C) Scheduled monthly
-- D) The same for every client
+3. **During the Fact-Find, a client, 33, mentions he's running his first marathon in September. Which gesture fits best?**
+ - A) A $150 running watch the week before, to wish him well on the day
+ - B) A festive hamper in December, the same one every client gets
+ - C) After the race, a text saying his CI cover could use a top-up
+ - D) A "good luck tomorrow" text the night before, and ask how it went (correct)
 
-**Why:** Lavish gestures make people wonder what you want back. A small gesture tied to something they said makes them feel seen. The same gift for every client feels like a template and loses the effect. Small and specific also means you can afford to do it often.
+ **Why:** The gestures that work are specific, small, personal and carry no sale, and a text tied to the race he told you about meets all four. A is generous, but lavish gifts make people wonder what you want back. C spoils a good moment by attaching a pitch to it.
 
-**Q4. A realistic yearly cadence for a B-tier client is:**
-- A) 1 touchpoint per year (annual review only)
-- B) ~7 touchpoints across the year, spread across all 4 types (Review / Value / Celebration / Reach-out) (correct)
-- C) 1 touchpoint per week
-- D) Only when they call you
+4. **After a Fact-Find, a client tells you about her divorce and her son's new ADHD diagnosis. Your teammate suggests logging both in your shared Google Sheet so either of you can follow up. What do you do?**
+ - A) Log both in the sheet, since it helps you both look after her
+ - B) Leave both out of your notes, since they're too personal to keep
+ - C) Note what she told you in AIA's system, for your own care of her (correct)
+ - D) Put only the diagnosis in the sheet, since the divorce is private
 
-**Why:** One touch a year tells the client they matter once a year, and referrals dry up. One a week is too much and wears them out. Around 6 to 8 a year across the four types keeps the relationship warm without crowding them, and the mix covers formal reviews, useful content, celebrations and care when something happens.
+ **Why:** Recording what a client chose to share is how the right moment happens later, and the PDPA asks you to keep it in AIA's approved systems and use it only to look after her, which a shared personal sheet doesn't do. B sounds respectful, but without the note you'll likely miss the reach-out that would mean the most to her.
 
-**Q5. For A-tier clients, you should:**
-- A) Same cadence as B-tier
-- B) Double the B-tier cadence (~14 touchpoints per year) because they're higher-value and more referable (correct)
-- C) Only review annually
-- D) Touch them monthly
+5. **In your quarterly A-tier check, one client, 45, hasn't heard from you in seven weeks, and nothing has happened in her life that you know of. What's your move?**
+ - A) Wait for her birthday next month, so the touch has a reason
+ - B) Send her something useful picked for her, with no ask attached (correct)
+ - C) Call to check in and see if she's thinking about more cover
+ - D) Add her to your quarterly broadcast list so she hears from you
 
-**Why:** Day 3 put an A-tier review at about $420 of expected revenue against about $25 for a C-tier touch, so attention should follow value. A-tier clients get roughly double the B-tier cadence, around 14 to 16 touches a year, while C-tier stays at 3 or 4 quarterly broadcasts. A fixed monthly rule (D) ignores what each client actually needs.
+ **Why:** The quarterly check is there to catch an A-tier client who's gone over 30 days without hearing from you, and something chosen for her is a real reason to get in touch. C feels proactive, but a call with no real reason feels like fishing, and D gives an A-tier client the C-tier treatment.
 
-**Q6. Capturing personal details in the CRM during Fact-Find is for:**
-- A) Decoration
-- B) Enabling specific, personal touchpoints later, since you can't remember every client's daughter's recital 6 weeks out without the capture (correct)
-- C) Legal compliance
-- D) Impressing your mentor
+6. **An A-tier client's premium lapsed two months ago and he stopped replying. When he finally picks up your call, how do you open?**
+ - A) Raise the lapsed premium first, so he knows why you're calling
+ - B) Say you value the relationship, then ask how things are with him (correct)
+ - C) Talk about his family only, and leave the premium for another day
+ - D) Ask whether he'd still like to introduce the friend he mentioned
 
-**Why:** Relying on memory gets you a handful of thoughtful moments a year, and a reminder system gets you dozens. Note the detail and the date during the Fact-Find and set the reminder, and you can keep this up across 20 or more clients. Record only what the client chose to share and use it only to look after them, as the PDPA expects.
+ **Why:** The 8 Steps put his concerns first and raise a hard issue like a lapsed premium only after the earlier steps have built some goodwill. Stating your intention and asking about his life does that. A sounds honest, but leading with the problem puts your agenda ahead of him before he's ready to hear it.
 
-**Q7. The compound math of moments means:**
-- A) 40 touchpoints per year produce 40 new clients
-- B) Small, specific, personal moments across years produce disproportionate referral and retention outputs over the years, which is why the habit is worth building in Year 1 (correct)
-- C) Every touchpoint guarantees a referral
-- D) Only HNW clients refer from moments
+7. **Your teammate met a business owner once, at a networking event. Her last two messages went unanswered, so she plans to reopen by saying she values the relationship and naming what he's handling well. What do you tell her?**
+ - A) Good plan, since praising him first builds goodwill for the ask
+ - B) Keep it, but cut it down to steps 2 and 8 so it reads quickly
+ - C) Use a warm-market opener, as there's no relationship to recover (correct)
+ - D) Wait a month, then send the same message so it feels less pushy
 
-**Why:** Moments don't pay back in a straight line. One thoughtful touch might lead to no referrals this quarter and three next year, when the client meets a friend in a similar situation and remembers *"my adviser was the one who checked in when my mum was ill."* The work you put into moments in Year 1 pays off over the years after.
+ **Why:** The recovery steps assume a relationship already exists, and he's someone she met once. For a new contact the warm-market approach fits, and talk of valuing the relationship would ring false. A follows the framework's order without checking whether it applies to him at all.
 
 ## Related
 

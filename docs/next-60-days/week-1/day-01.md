@@ -119,61 +119,61 @@ These 7 traits describe the person who makes that call. You choose them each day
 
 ## Quiz
 
-**Q1. The prospect's silent question when they see your DM is:**
-- A) "What's the product?"
-- B) "Why should I give you a chance and not the other advisors who've messaged me?" (correct)
-- C) "Is this going to be expensive?"
-- D) "Can I trust AIA as a company?"
+1. **A friend from poly said "let me check my calendar" two weeks ago and hasn't come back. She's mentioned other advisors have messaged her too. What gives her the best reason to say yes to you?**
+ - A) A line on why you left your old job for this one, in your own words (correct)
+ - B) A list of the plans you can offer and how they stack up against others
+ - C) Your new certifications and licences, so she knows you're qualified
+ - D) A note that you can beat whatever the other advisors quoted her
 
-**Why:** Company and product questions come later, if they come at all. The first filter is you versus the other five, and your story is the only thing that answers it differently from everyone else.
+ **Why:** She's silently asking why she should pick you over the others. From the outside, your plans, company and certifications look much like theirs, so B and C don't break the tie. What nobody else can copy is what you went through and why you do this job, and D promises something you can't stand behind.
 
-**Q2. In the 4-part story frame, the most common failure point is:**
-- A) Starting with "life today", because it feels arrogant
-- B) Telling the villain as a fact rather than a feeling (correct)
-- C) Skipping the guide
-- D) Making step 4 too long
+2. **A teammate's villain line reads: "My dad lost his job when I was 14, so money was tight for a few years." What would you tell him to change?**
+ - A) Cut it, since a prospect doesn't need to hear about family money problems
+ - B) Move it after the growth part, so his story ends on the hard part
+ - C) Add what it felt like then, such as what he avoided or felt ashamed of (correct)
+ - D) Add the exact figures, such as his dad's old pay and the family's debts
 
-**Why:** New advisors state the villain as a fact ("my parents had no money") and leave out the feeling that came with it ("I'd walk the long way home to avoid another fight"). The event is the same but the effect on the listener is opposite. The feeling is what lowers the prospect's guard.
+ **Why:** The line is a bare fact. Facts give information, and the feeling attached to them is what lowers the listener's guard and what they remember. D adds detail, but more facts still keep the listener at arm's length.
 
-**Q3. "A prospect buys the person, not the product." In Day 1's framing, this means:**
-- A) Product knowledge is unnecessary
-- B) Your personal story is what lets the prospect choose you over a near-identical competitor (correct)
-- C) You should never discuss product features
-- D) A polished pitch deck doesn't matter
+3. **A new teammate grew up comfortable, with no money struggles at home. She asks if she should borrow a harder story from a friend. What do you tell her?**
+ - A) Yes, as long as she tells it in first person and keeps the details believable
+ - B) Skip the villain part and go from life today straight to growth
+ - C) Lead with her product knowledge, since a story won't work for her
+ - D) Build it on a true moment, like the first time money felt fragile to her (correct)
 
-**Why:** Product knowledge and a good deck still matter. They just don't break ties. When every advisor sells similar products, the prospect picks the one they feel they know, and your story is the part of that you control.
+ **Why:** How honestly you tell the story matters more than how hard it was. The prospect has to feel the weight of what you went through, and you can't fake that, so a borrowed story fails. B drops the part that lowers the listener's guard.
 
-**Q4. The "guide" step in the 4-part story frame is best described as:**
-- A) A hero figure who solves the villain for you
-- B) The person or moment that changed your trajectory so growth became possible (correct)
-- C) A step-by-step financial plan
-- D) Your mentor or team leader
+4. **A teammate's story ends: "And now I've paid off my parents' flat and I travel twice a year." What is the growth part missing?**
+ - A) A bigger number, such as how much he now earns in a year
+ - B) What his change means for the prospect sitting across from him (correct)
+ - C) The plans he now uses to manage his own money each month
+ - D) A line thanking the mentor who first brought him into the job
 
-**Why:** The guide is the turning point between the villain and the growth. It doesn't have to be grand: one conversation, a realisation or an illness all work. Leave it out and the listener can't see how you got from A to B.
+ **Why:** Growth covers who you became and what that means for the person in front of you, like the lesson's line about knowing what every cent is worth. Ending on his own wins leaves the prospect with no answer to "why him?". D belongs in the guide part of the story.
 
-**Q5. You grew up middle-class. No family trauma, no "villain moment" of deprivation. Can you still build a story that lands?**
-- A) No, without adversity the story can't carry weight
-- B) Yes, because honesty matters more than hardship: you can build a strong story around the moment you realised money was fragile, an uninsured claim near you, or a mentor who changed your thinking (correct)
-- C) Only if you invent a story that sounds harder than it was
-- D) Only if you tell someone else's story on their behalf
+5. **It's 9:45pm on a Thursday, after a long day with two rejections. Four dials are left on your list. Which thought is most likely to get them made?**
+ - A) "The person I've decided to be makes these calls, however tonight feels" (correct)
+ - B) "I'll wait until I feel more motivated, then call with better energy"
+ - C) "I'll watch a motivational video first to get myself fired up again"
+ - D) "I'll do them first thing tomorrow, when my head is clearer and fresher"
 
-**Why:** You need a specific, true moment more than you need suffering. A parent's uninsured claim, the mentor who challenged your assumptions, the first time you saw a friend's family caught out: any of those can carry the story if you tell it honestly.
+ **Why:** Motivation rises and falls with results, sleep and when you last ate, so it's lowest when you need it. Identity doesn't depend on how the night feels, which is why the lesson leans on it. C tries to top up motivation, the thing that has just run out.
 
-**Q6. In the Day 1 framing, why doesn't product knowledge "break ties" between advisors?**
-- A) Because product knowledge isn't necessary to sell
-- B) Because from the outside the insurers' products look near-identical, so the tie-breaker is who the prospect feels they know (correct)
-- C) Because customers ignore product details
-- D) Because AIA's products are different from every competitor's
+6. **A teammate says: "Since stories sell, I'll skip product training this month and just work on my story." What's wrong with that?**
+ - A) Nothing, since prospects pick the advisor they feel they know anyway
+ - B) He has it backwards, since product knowledge is what wins a prospect over
+ - C) Stories only work in the warm market, so he still needs products for cold leads
+ - D) He still needs product knowledge, but it won't be what makes them pick him (correct)
 
-**Why:** Singapore has more than 20 direct life insurers selling broadly similar plans, so product knowledge is the minimum every advisor needs. What sets you apart, and what you control, is the prospect's sense of who you are.
+ **Why:** Product knowledge and a good deck still matter. They just don't break ties, because from the outside every advisor's plans look much alike. A takes the lesson too far: the story breaks the tie, but he still has to know what he's selling.
 
-**Q7. The "10pm-Wednesday test" refers to:**
-- A) A mandatory Wednesday-night mentor call
-- B) The moment each week when motivation has faded and identity has to carry you: the last 3 dials you don't feel like making (correct)
-- C) A productivity framework for evening reviews
-- D) A Lark doc template for weekly reflection
+7. **Your WhatsApp opener gets friendly replies, but people go quiet when you suggest a time to meet. What's your next move?**
+ - A) Throw the whole opener out and write a new one from scratch
+ - B) Keep sending it unchanged, since rejection is just part of the numbers
+ - C) Keep the opening and rewrite only the part where people go quiet (correct)
+ - D) Copy a teammate's full script, since hers books more meetings than yours
 
-**Why:** Everyone's 10pm Wednesday looks a bit different, but it's the same moment: the novelty has worn off, results haven't built up yet, and what keeps you on the phone is the person you've said you are. The story work prepares you for that moment as much as for the pitch.
+ **Why:** The adaptive mindset in the lesson is to run the script until it breaks, then rewrite the part that broke. The friendly replies show the opening works, so throwing it out (A) loses the part that's working. B ignores a break point that keeps showing up in the same place.
 
 ## Related
 

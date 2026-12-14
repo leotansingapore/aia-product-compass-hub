@@ -123,61 +123,61 @@ New FCs often hear the hot button, nod, and have forgotten it by minute 50. With
 
 ## Quiz
 
-**Q1. A hot button is:**
-- A) A phrase the prospect repeats often
-- B) Something that matters deeply to a person and is often the real motivation behind their decision, which you can spot through visible changes in their energy (correct)
-- C) Any objection the prospect raises
-- D) A demographic category
+1. **A prospect, 41, tells you in an even voice that retirement saving matters to him. Later, chatting about his weekend, he mentions his brother lost his flat when a business failed, then goes quiet and looks at the table. What do you build the pitch around?**
+ - A) Retirement, since he named it himself as his top priority
+ - B) Both topics equally, since anything he raises is a hot button
+ - C) His brother's loss, since that's where his energy shifted (correct)
+ - D) Neither yet, until his DISC profile shows which one counts
 
-**Why:** A hot button is an emotional motivator, which is different from a stated preference. Prospects can say something matters without any heat behind it. The tell is the visible change in energy, so if you only listen to the words you'll miss a lot of them. Watch gaze, emotion, body and tone as well.
+ **Why:** A hot button is the topic a prospect's energy changes around, and his gaze and pace changed at his brother's story while the retirement line came out flat. A is tempting because he said it out loud, but a stated priority with no change in voice or eyes is only a statement. Pitch to it and you're talking to the part of him that justifies.
 
-**Q2. The correct order is:**
-- A) Logic first, then emotion
-- B) Emotion (hot button) first, logic (justification) second (correct)
-- C) Logic only, since emotion is manipulation
-- D) Emotion only, since logic bores people
+2. **Halfway through reviewing a nurse's current coverage, she says her mum had to sell her jewellery to pay for her dad's hospital stay, and her voice catches. What do you do next?**
+ - A) Pause the review and ask her what that time was like at home (correct)
+ - B) Write "mum sold jewellery" down and finish the coverage review
+ - C) Show her how a critical illness payout would have covered it
+ - D) Move on to a lighter topic so she isn't upset in front of you
 
-**Why:** The decision is emotional and the justification is logical. Lead with logic and you're trying to persuade the justifying part before anything has moved the deciding part, so the close stalls. Lead with the hot button and your numbers become the reasons the prospect uses to confirm what they've already decided.
+ **Why:** When a hot button fires, slow down and ask one question. The 20 seconds she spends telling you more is where the link to your later recommendation gets made. B feels disciplined, but carrying on with the agenda files it away as a fact and the moment passes. C pitches too early and feels manipulative, and D wastes the opening.
 
-**Q3. When a hot button fires mid-meeting, the correct move is:**
-- A) Note it and move on with the agenda
-- B) Slow down, ask one clarifying question, and give the prospect room to say more (correct)
-- C) Immediately pitch the relevant product
-- D) Change topic to avoid making them uncomfortable
+3. **Your teammate skips small talk to save time and starts every meeting with the Fact-Find. With a prospect whose voice stays slow and soft all meeting, what is he most likely to get wrong?**
+ - A) He'll run short of time before he reaches the recommendation
+ - B) He'll misjudge her DISC profile and then pick the wrong close
+ - C) He'll find no hot buttons, since quiet prospects rarely have them
+ - D) He'll read her normal slow, soft voice as a hot button firing (correct)
 
-**Why:** Moving on (A) treats the moment as a fact to log. The 20 seconds the prospect spends saying more is where the link to your eventual recommendation forms. Pitching straight away (C) feels manipulative, and changing topic (D) wastes the opening. One clarifying question is enough.
+ **Why:** Every signal is a change from the prospect's baseline, and the first 5 to 10 minutes of neutral chat is how you learn it. An S whose voice is slow and soft all the time isn't showing you a hot button, but without a baseline he can't tell. B sounds reasonable, but the lesson's reason for the baseline is reading energy changes, and C has no support at all.
 
-**Q4. Positive vs negative hot buttons. Which tends to be more powerful for most people?**
-- A) Positive, because people buy aspirations
-- B) Negative, because loss aversion makes a loss feel roughly twice as strong as an equal gain for most people (correct)
-- C) Neither, they're equal
-- D) Only positive is ethical to use
+4. **You open a presentation with twelve slides comparing premiums, sums assured and cash values, and only mention the prospect's worry about her parents in the last minute. What is most likely to happen?**
+ - A) She signs sooner, since the numbers already answered her questions
+ - B) She agrees the numbers make sense, then stalls when you ask her (correct)
+ - C) She asks for more figures, which shows the logic-first order works
+ - D) She objects to the premium, since emotion played no part for her
 
-**Why:** Kahneman and Tversky found that losing $100 feels about twice as bad as gaining $100 feels good, and a 2024 meta-analysis put the average ratio at about 1.96. Negative hot buttons (a parent's illness repeating, running out of money) move more people than positive ones (legacy, a dream retirement). That doesn't mean always leading with fear. Some I-profiles respond better to a positive picture.
+ **Why:** People decide with emotion and justify with logic. Lead with the numbers and you're talking to the part of her that justifies while the part that decides hasn't moved, so the close stalls even when she agrees with every figure. A assumes the logic does the deciding. Your numbers only become her reasons once the hot button has started the decision.
 
-**Q5. The 7 categories of hot buttons include all of these EXCEPT:**
-- A) Loved ones
-- B) Dreams / Goals
-- C) Faith / Religion
-- D) Product features (correct)
+5. **A prospect, 29, an I profile, talks fast and grins whenever he describes opening a cafe with his partner by 40, and goes flat when you raise protection against illness. Which picture should lead your pitch?**
+ - A) The cafe at 40, since that's where his energy rises (correct)
+ - B) Illness, since a loss feels about twice as strong as a gain
+ - C) Both at once, so the pitch covers each type equally
+ - D) His family's future, since loved ones is the usual one
 
-**Why:** The 7 are loved ones, dreams and goals, pride/hobby/skill, faith, needs versus reality, values and beliefs, and bad experiences and fear. Product features describe the solution you later map to a hot button. Treat a feature as a hot button and you get a flat pitch.
+ **Why:** Negative hot buttons carry more weight for most people, but the lesson says it varies by person, and some I profiles respond more to a positive picture. His energy changes around the cafe, which is how you know it's live. B applies the average to someone whose reactions you've just watched. D assumes instead of asking and watching.
 
-**Q6. "What a prospect *says* matters vs what a hot button is". The distinction is:**
-- A) A hot button is just anything they mention
-- B) A hot button is what their *energy changes around*, while stated preferences often have no emotional heat behind them (correct)
-- C) Hot buttons can only be identified by DISC profile
-- D) Every stated preference is a hot button
+6. **Your teammate opens his pitch: "You're 36, two kids, $7K a month, and this plan gives you $400K of cover for $210 a month." Earlier, the prospect said she never wants her kids to depend on relatives the way she did. What's the main problem?**
+ - A) The premium should come before her family details
+ - B) He quotes too many numbers for an opening line
+ - C) Her own words never appear, so it fits anyone (correct)
+ - D) Plan details should wait for a second meeting
 
-**Why:** Most prospects can list the usual important things (retirement, protecting the family) in a flat, polite voice, and those are just statements. A real hot button comes with a change in voice, eyes, posture or tone. The skill is noticing that change, and parsing the words alone won't get you there.
+ **Why:** The callback ("Remember when you mentioned...") is what makes a pitch feel built for her, and her hot button never appears here. Without it, the pitch sounds like one you could give anyone. B is tempting, but the numbers are fine once they come second, as the reasons for a decision her hot button started.
 
-**Q7. Calibrating a prospect's "baseline" in the first 5-10 minutes matters because:**
-- A) You need to build rapport
-- B) You can't notice an energy change (the signal that a hot button fired) if you don't know what their neutral state looks like (correct)
-- C) It fills time
-- D) It's required for the Fact-Find form
+7. **A prospect keeps coming back, with more life in her voice each time, to being "the one in the family who has things sorted", and shows you the budget spreadsheet she built. Which angle fits her hot button?**
+ - A) Fear of illness, since negative hot buttons carry more weight
+ - B) The plan as the next step for the planner she sees in herself (correct)
+ - C) Product features in detail, since she's clearly a numbers person
+ - D) Her kids' future, since loved ones is the most common category
 
-**Why:** The baseline is your reference point. If their neutral voice is already slow and soft, as it often is with an S, you won't mistake that for a hot button. If it's fast and animated, as with many I's, the change might be them slowing down. Neutral small talk (the commute, the weekend, family) at the start gives you that reference.
+ **Why:** Her energy moves around who she sees herself as, the responsible planner, which is the pride, hobby and skill category. Connect the plan to that picture. D is tempting because loved ones is the most common category, but the lesson says find the 2 or 3 that are live for this person instead of assuming. C leads with logic, which only justifies.
 
 ## Related
 

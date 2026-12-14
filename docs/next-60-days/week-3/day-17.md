@@ -191,61 +191,59 @@ Use this when the blue tick finally replies with an objection. The steps are ack
 
 ## Quiz
 
-**Q1. The CRAB framework stands for:**
-- A) Close, Rebut, Ask, Book
-- B) Call, Respond, Approach, Book
-- C) Care, Reason, Alleviate, Book (correct)
-- D) Contact, Recognise, Approach, Begin
+1. **Your teammate reads every blue tick from a warm contact as "she's not keen" and drops her from his list. What does that habit cost him?**
+ - A) Little, since a read message with no reply is how most people say no
+ - B) Nothing yet, but he should wait a month before he drops anyone for good
+ - C) Some leads, but chasing blue ticks would hurt his warm market far more
+ - D) People who were keen but read his text at a bad moment, then forgot it (correct)
 
-**Why:** Each letter is one move. Care makes it about them, Reason gives them a benefit, Alleviate makes it easier, and Book offers specific slots. Drop one and it falls apart: without Care it sounds transactional, without Alleviate they put off replying, and without Book you're back to *"when works?"*.
+ **Why:** Two blue ticks only tell you the message was read. Often the person read it at a bad moment, couldn't answer then, scrolled on and forgot, so it's a scheduling problem and seldom a rejection. A is the reading he's working from, and it ends conversations that a well-built follow-up would have brought back.
 
-**Q2. The ABC booking format works better than *"when works for you?"* because:**
-- A) It sounds more professional
-- B) It turns replying from real effort into almost none (correct)
-- C) It makes you seem more organised
-- D) It forces a commitment
+2. **Your draft to a contact who went quiet: "Hope the move to Punggol went smoothly. I'm trying to hit my December target, so it'd really help me to meet soon. Happy to come to you or do Zoom. (A) Thu 10 Dec 12pm (B) Fri 11 Dec 7pm (C) Sat 19 Dec 10am." Which beat fails?**
+ - A) The Reason, since it's about your target and not what she gets out of it (correct)
+ - B) The Care, since bringing up her move is too personal for a work follow-up
+ - C) The Book, since three slots are too many for a busy person to choose from
+ - D) The Alleviate, since offering to come to her makes you sound too eager
 
-**Why:** To answer an open question they have to check a calendar, look across two weeks, weigh morning against evening and type a date. A/B/C means reading 3 lines and typing one letter. The less effort a reply takes, the more likely they are to send it right away.
+ **Why:** The Reason has to give her a benefit, tied to something she cares about or her life stage. "It'd really help me" gives her nothing, and a busy person has no reason to answer a message that's about your need. B is tempting if you worry about overstepping, but a specific detail like her move is what the Care beat is for.
 
-**Q3. A prospect said *"not interested"* clearly after your first message. Should you send CRAB?**
-- A) Yes, it might change their mind
-- B) Yes, the framework works for all silences
-- C) No. CRAB is for re-engaging people who were warm and went quiet, and it won't overcome a clear no (correct)
-- D) Yes, but wait 3 months first
+3. **Two contacts have gone quiet. A friend from church never replied to your first text two weeks ago. A uni friend said "sounds good, after my exams" and then blue-ticked your slots last week. Who gets a CRAB?**
+ - A) The church friend, since she's further from booking and needs it more
+ - B) Both, with the same message, since a blue tick is usually about timing
+ - C) The uni friend, since she showed interest before she went quiet on you (correct)
+ - D) Neither, since a read message with no reply means both have said no
 
-**Why:** CRAB is for prospects who were warm and then went quiet. A clear *"not interested"* is a different situation and needs the 6-step objection reply from Day 16, which deals with the objection itself. Sending CRAB after a clear no ignores what they told you, and it moves you from persistent to annoying.
+ **Why:** CRAB re-engages someone after a warm exchange, and the uni friend had one before she went quiet. The church friend never replied at all, so there's nothing to pick up, and a bump lands on someone who never engaged. B is tempting because blue ticks are usually about timing, but that reading fits people who were already warm, and every CRAB needs its own details anyway.
+4. **You send a contact who went quiet three slots: (A) Tue 12pm, (B) Wed 12pm, (C) Thu 12pm, all this week. She doesn't reply. What's the likeliest fix?**
+ - A) Ask an open "when works for you?", so she can pick any time at all
+ - B) Mix a lunch, an evening and an odd time, with one over a week away (correct)
+ - C) Add two more lunch slots, so she has five chances to find one that fits
+ - D) Drop the A, B, C labels, so it reads less like a booking form to her
 
-**Q4. Day 17 describes a blue tick as:**
-- A) A clear rejection
-- B) Usually a scheduling problem that looks like silence: read, but not acted on (correct)
-- C) Spam from the prospect
-- D) A sign to close the file permanently
+ **Why:** Three lunches in one week give her one real choice, and if that week is tight, none of them fit. Spreading the times makes one more likely to suit her, and a slot over a week out lets "later is fine" be an answer. A is tempting because it seems more flexible, but an open question makes her do the planning, so fewer people reply.
 
-**Why:** A blue tick only tells you the message was read. Often the person read it at a bad moment, had no answer ready, scrolled on and never came back. If you treat every blue tick as a rejection, you end conversations too early. Treat it as a scheduling problem, which is what CRAB is built for, and many of them open up again.
+5. **A teammate sends a well-written CRAB every two days to a prospect who blue-ticked him. Each one is personalised. What's most likely to happen?**
+ - A) He uses up her goodwill, and she starts to dread seeing his messages (correct)
+ - B) She replies in the end, since each one makes replying easy for her
+ - C) Nothing bad, since every message is personalised with no copy-paste
+ - D) She books, but only after the fourth or fifth CRAB finally lands
 
-**Q5. In the ABC booking move, one of the three slots should be:**
-- A) This weekend
-- B) Within 24 hours
-- C) More than a week out, so "later is fine" is an option and there's less pressure (correct)
-- D) Next year
+ **Why:** A CRAB every 48 hours burns through your warm market, however well each one is written. The rule is at least 3 to 5 days between touches, and if two CRABs go unanswered, she isn't ready and a third won't change that. C is tempting because personalising is a real rule, but it doesn't make up for the pace.
 
-**Why:** Three slots in the current week feel like pressure, because every option is a near-term commitment. A slot more than a week away gives them a "later is fine" option, which is often easier to accept. A slot that far out also hints that your calendar is busy, which helps your positioning (the detachment point from Day 9).
+6. **Only 4 of the 20 people you CRAB'd this month replied. Your Care lines name something specific and your slots are spread out, but every Reason reads "it'll help you plan for the future". What do you change?**
+ - A) Send the CRABs more often, so more of them catch people at a good time
+ - B) Swap the A, B, C slots for an open question, so the ask feels lighter
+ - C) Nothing yet, since 20% is within the range expected in a first month
+ - D) Tie each Reason to something that person told you, like their wedding (correct)
 
-**Q6. How often should you send CRAB to the same prospect?**
-- A) Every 48 hours until they reply
-- B) After one ignored follow-up, with a 3 to 5 day gap; if two CRABs go unanswered, space your touches far apart (correct)
-- C) Once, then never follow up again
-- D) Daily, because persistence pays
+ **Why:** At 20% you're well below the working target of 40 to 60%, and of the three usual causes, only the Reason is generic here. A Reason has to be about their benefit, tied to something they said or to their life stage, and "plan for the future" could go to anyone. C is tempting if you misread the range, since 20% is half its lowest point.
+7. **You have eight blue ticks from this month. To save time you write one CRAB and change only the name for each person. What's the problem?**
+ - A) None, as long as the Reason and the three slots suit each of them
+ - B) The Care beat goes generic, a likely reason fewer of them reply (correct)
+ - C) The slots clash, since all eight may well pick the same option
+ - D) It breaks the 3 to 5 day gap, since all eight land on one day
 
-**Why:** Use CRAB sparingly. After one ignored follow-up, send CRAB once. If that's ignored too, the prospect isn't ready, so wait weeks before the next touch. A CRAB every 48 hours damages the relationship past repair. Advisors who wreck their warm market are usually the ones who confuse persistence with pressure.
-
-**Q7. The rough CRAB targets this lesson gives for months 1 and 2 are:**
-- A) 90% response, 90% booking
-- B) 40 to 60% response, 50 to 70% booking from replies (correct)
-- C) 10% response, 10% booking
-- D) Response rate doesn't matter; only booking does
-
-**Why:** These are working targets from our mentors and not research figures. A 40 to 60% response rate allows for the fact that people are busy and CRAB won't revive every silence. Below 40% usually means generic Care or slots that are all too tight, so work out which and try again. The booking rate from replies runs higher because someone who replies has already decided to re-engage, and the slots just have to suit them.
+ **Why:** Care works when it names something specific about that person, like their new role, the wedding or the house move, so every CRAB needs its own detail and no copy-paste. Generic Care is one of the first things to check when reply rates fall short. A is tempting because the other beats can still be fine, but a copy-pasted opening reads as a mass message. D misreads the gap, which is between touches to the same person.
 
 ## Related
 

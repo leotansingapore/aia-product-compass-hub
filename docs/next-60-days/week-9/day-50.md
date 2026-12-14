@@ -134,61 +134,61 @@ The close is also where onboarding starts, and Week 10 picks up from here. Movin
 
 ## Quiz
 
-**Q1. The assumptive close fits best with:**
-- A) Every prospect equally
-- B) D profiles and later-stage prospects whose trial closes were clean (correct)
-- C) S profiles
-- D) Prospects who say *"let me think"*
+1. **A father, 39, has agreed to cover his elder son and said he'd like to think about the younger one. You close with: "Great, I'll set up a plan for each of the boys, correct?" What's wrong with that line?**
+ - A) Nothing, since an assumptive close is meant to assume the yes and move on
+ - B) It slips in a decision on the younger boy that he hasn't actually made yet (correct)
+ - C) It should have been a choice between one plan and two plans, to stay neutral
+ - D) It ends on a question, which gives him an easy way to back out of the close
 
-**Why:** The assumptive close needs a prospect who has already been leaning forward, which is what clean trial closes tell you, and a D profile likes the decisive momentum. With an S or a C it feels like pressure and usually leads to them pulling back or re-analysing. Reaching for it by default is the most common Week 9 mistake.
+ **Why:** An assumptive close confirms a decision the client has already made. He has only made it for the elder boy. Folding the younger one into the same line uses the close to get a yes he never gave. A is the tempting read, but assuming the yes only works when the yes really happened earlier in the meeting.
 
-**Q2. The rule on the urgency close is:**
-- A) Use it on every close to speed things up
-- B) Never make up a deadline. Only use urgency when the time limit is real (correct)
-- C) Keep it for high-net-worth clients
-- D) Avoid it completely
+2. **A prospect, 36, has been on the fence for three weeks. You'd like to give her a reason to decide now. Which line is fair to use?**
+ - A) "Plans like this tend to go up about 10% a year, so now is the better time to start."
+ - B) "My manager hinted this plan may be revised soon, so we should move fairly quickly."
+ - C) "I only have two submission slots left this month, so let's lock yours in today."
+ - D) "You said your company cover stops when you go freelance in April. Let's beat that." (correct)
 
-**Why:** Real urgency (an announced product change, the client's own life events, their health) is legitimate and useful to them. An invented deadline such as *"this offer ends tomorrow"*, when it doesn't, is a fast way to wreck your reputation, and prospects who felt pressured tell their friends. If there's no real deadline, use the assumptive or choice close.
+ **Why:** Real urgency comes from something the client can check, and her own date for losing company cover is one of those. A estimates a price rise, which you never do, and B leans on a revision nobody has announced in writing. C is a made-up deadline, the kind people remember being pushed by and tell their friends about.
 
-**Q3. Using several closes in one meeting means:**
-- A) Using the same close three times
-- B) Using different closes at different points: trial closes during the meeting, a main close at the end, reinforcement afterwards (correct)
-- C) Closing on several products at once
-- D) Having backup closes ready
+3. **A careful prospect, 30, has spent the meeting comparing plans line by line but hasn't said whether she wants to go ahead at all. You're about to ask, "Plan A or Plan B?" What's the better move?**
+ - A) First check that she wants to go ahead, then offer A or B to settle how (correct)
+ - B) Ask A or B now, since she likes comparing and either pick counts as a yes
+ - C) Add a third, pricier plan so she has a fuller range to compare against
+ - D) Switch to an urgency close, since comparing this long means she needs a push
 
-**Why:** A good meeting has several close moments: 3 to 5 trial closes, one main close and often a reinforcement like the paper-flip afterwards. Each close suits a different point in the meeting. An assumptive trial feels natural mid-meeting, a choice main close gives the prospect control, and social proof backs up the yes.
+ **Why:** A choice close settles how someone goes ahead once they've agreed to go ahead at all. Asked before that, "A or B?" feels like a trick, even to someone who enjoys comparing. B is tempting because she likes options, but the choice only counts as a yes when the decision underneath is already made.
 
-**Q4. What's the most options to put in a choice close?**
-- A) 2 only
-- B) 3 at most. More options often lead people to put the decision off (correct)
-- C) 5 to 7, to be thorough
-- D) No limit
+4. **AIA has announced a premium revision on a plan your S-profile prospect, 52, is leaning towards, and you have the dated notice. How do you bring it up?**
+ - A) Leave the notice out of it, since any deadline at all will make an S pull away
+ - B) "The revision starts on the 1st, so we'll need your form in by this Friday."
+ - C) "No rush at all. Here's the notice with its date, if you'd rather start before then." (correct)
+ - D) "The notice doesn't give a figure, but expect premiums to rise by around 8%."
 
-**Why:** Two options suit S profiles and quick meetings. Three give a C the range they like. Past three, people tend to defer because there's too much to weigh up. The choice close works because the choice is small.
+ **Why:** The deadline is real, so she should see it, and with an S even a real deadline needs soft wording that leaves her in control. B is the same fact said as pressure, which is what makes an S pull back. A hides something she'd want to know, and D estimates the increase, which you never do.
 
-**Q5. Legitimate reasons for urgency include all of these EXCEPT:**
-- A) A product change the insurer has announced, such as a dated premium revision
-- B) The client's own timing, such as a baby, a wedding or a job change
-- C) The client's health, where a delay could change underwriting
-- D) *"This offer is only for people who decide today"*, with nothing real behind it (correct)
+5. **Your teammate is proud he closed a quiet, agreeable prospect in ten minutes with, "Great, I'll start the application now." She barely spoke. What should worry him?**
+ - A) She may have said yes to keep the peace, and could back out within days (correct)
+ - B) She sounds like a C, so she will go back into analysis before she signs
+ - C) Quiet prospects need an urgency close, and he skipped the deadline step
+ - D) Nothing, since a quick yes from a quiet prospect shows the fit was obvious
 
-**Why:** Options A, B and C are real facts outside your control that make now better than later. Option D is invented scarcity. Prospects, and C profiles especially, spot it quickly, and trust goes when they do.
+ **Why:** She sounds like an S, and an assumptive close puts pressure on an S. Some agree just to keep the peace and back out within 48 hours. Others pull away on the spot. D is the tempting read, but a quiet yes under pressure isn't the same as a decision she made.
 
-**Q6. The urgency close backfires most often on:**
-- A) D profiles
-- B) S profiles, because urgency feels like pressure and they withdraw (correct)
-- C) Prospects who just closed their first case
-- D) C profiles who asked for urgency
+6. **Your teammate's last three meetings each ended with forty minutes of back-and-forth at the close, mostly about whether the prospect needed cover at all. Where should he look first?**
+ - A) His close line, so he moves to urgency and gives prospects a reason to decide
+ - B) His fact-find and trial closes, as the need wasn't settled before the main ask (correct)
+ - C) His options, so each prospect gets a third plan and a wider range to pick from
+ - D) His DISC reads, since a close that drags means he picked the wrong type of close
 
-**Why:** A D respects a real deadline. An S hears urgency as pressure, which is exactly what they want to avoid. Even a real deadline needs softer wording with an S: *"There's no rush at all. The notice says the revision starts on the 1st, so if you do want to go ahead, let me know by the end of the month. If not, that's completely fine."* That keeps them in control.
+ **Why:** Doubts about needing cover at all should come out in the discovery questions and trial closes. Those happen well before the main ask. A good close confirms a decision the prospect has been moving towards, so a long fight at the end means that earlier work didn't happen. D is tempting because closes are matched to DISC profiles, but no close settles a need the prospect doesn't accept.
 
-**Q7. "A good close looks almost boring from the outside" means:**
-- A) Good closers have no charisma
-- B) A good close asks for the decision the prospect is already moving towards. If closes feel dramatic, you're leaving the decision too late (correct)
-- C) The prospect should look bored
-- D) Close language should be flat
+7. **A C-profile prospect, 44, wants to see options. Two plans genuinely fit her, and a third, pricier one you'd never recommend would make them look good next to it. What do you show her?**
+ - A) All three, since a C likes range and people often settle on the middle one
+ - B) Five or six plans, so she can see you've looked across the whole market for her
+ - C) Only your top pick, since a list of options slows the decision down for her
+ - D) Only the two plans that fit her, without the third one you'd never recommend (correct)
 
-**Why:** A dramatic close ("this is the moment, decide now!") means the hot buttons and trial closes didn't do their job earlier. In a well-run meeting the prospect is leaning yes well before the end, and the main close just confirms it. If every close feels like a showdown, you're trying to do at the end what should have happened during discovery and the trial closes.
+ **Why:** Only show options that genuinely fit the client. Adding a plan you'd never recommend so another looks better is steering, which has no place in needs-based advice. A sounds right because a C likes range, but a third option only helps when it's a real one. B goes past three, where people often put the decision off.
 
 ## Related
 

@@ -148,61 +148,61 @@ If you're short at 6pm on Sunday, use Sunday to close the gap. Week 5 opens auto
 
 ## Quiz
 
-**Q1. For the Week 4 gate, a booked appointment needs:**
-- A) Anyone saying *"sure, let's meet sometime"*
-- B) A confirmed time, a confirmed place or format, and acknowledgement from both sides (correct)
-- C) Just a time in your calendar
-- D) A signed Fact-Find form
+1. **A friend says, "Yes, let's meet next week, I'll text you which day works." Why does this not count as a booking until there's a day, time and place?**
+ - A) Your mentor can only check bookings that are already in your calendar
+ - B) A friend who won't name a day is usually just politely telling you no
+ - C) A meeting with a set day, time and place is far more likely to happen (correct)
+ - D) A Fact-Find only counts once it's been booked at least a week ahead
 
-**Why:** The gate guards against soft bookings that never happen. *"Let's meet sometime"* is an intention. A specific time and format that both of you have confirmed is the minimum that tends to survive the week.
+ **Why:** Plans with a set time and place get followed through far more often than vague ones, which is why only confirmed bookings count. Until she names the day and you agree the place, it's a good intention. B reads too much into it, since she may well text, and once you've both confirmed a time and place it counts.
 
-**Q2. An outreach mix of 30 cold DMs in one week is:**
-- A) Ideal, because volume wins
-- B) Fine as long as the reply rate is above 10%
-- C) Off. The mix should be mostly warm and Semi-Warm, with at most a small cold component (correct)
-- D) Better than warm outreach
+2. **By Thursday you have 4 bookings, all from Attraction Script calls to Hot contacts, and you've barely touched your Semi-Warm names. What should the rest of the week look like?**
+ - A) Market Survey calls and 6-step messages to your Semi-Warm and Warm names (correct)
+ - B) More Attraction Script calls to Hot contacts, since that's what's booking
+ - C) A pause until Monday, since 4 bookings is close enough to the bar
+ - D) A batch of cold DMs, so you can reach 30 outreaches before Sunday
 
-**Why:** This week leans on the warm market for a reason. For a new FC, cold converts much less often than warm, and warm contacts also lead to referrals. A week of 30 cold DMs is a skills drill that won't build much of a pipeline. The healthy mix is mostly warm and Semi-Warm, with no more than 5 of the 30 cold.
+ **Why:** The week's mix spreads your pipeline across the rings, and your mentor asks whether the 5 came from a mix of rings or from one channel. B is tempting because it's working, but leaning on one channel is the thing the mentor checks for. D uses cold as filler, when cold is capped at 5 of the 30.
 
-**Q3. Your Friday review shows 30 outreaches sent and 0 appointments booked, and most people did reply. The most likely cause is:**
-- A) Your warm market is unusually unresponsive
-- B) The appointment ask. People are engaging, so the weak point comes after the opener (correct)
-- C) You need more cold outreach
-- D) Week 5 will be better
+3. **Your Friday review shows 30 outreaches and 0 bookings, and most people did reply. Where do you look first?**
+ - A) Your opener, since that's the first thing people see from you
+ - B) Your appointment ask, since people reply but don't book (correct)
+ - C) Your list, since your warm market must be unusually cold
+ - D) Your volume, so you send 30 cold DMs next week instead
 
-**Why:** 30 outreaches with no bookings rarely means the whole pipeline is dead. If people are replying, the opener is doing its job and the conversation is failing at the ask: Q4 of the Market Survey, or the meeting ask in the 6-step message, so look there first. C would scale up a script that isn't working, and D is wishful thinking.
+ **Why:** Below 15%, you look at where the no's happen: no replies means fix the opener, and replies without bookings means fix the ask. A is the usual reflex, but the opener is already doing its job if people answer. D scales up a script that isn't booking.
 
-**Q4. 5 appointments from 30 outreaches is about 17%. What does Day 24 say that means?**
-- A) You're failing
-- B) You're at the Week 4 bar. Above 20%, add volume; below 15%, find where the no's happen and fix that part of the script (correct)
-- C) The module is broken
-- D) Conversion doesn't matter
+4. **It's Sunday and you're on 29 outreaches. Which of these can you log as number 30?**
+ - A) A "Happy birthday" text to a Semi-Warm contact, with nothing after it
+ - B) Your value-drop guide posted on your Instagram story for all followers
+ - C) Monday's text to a friend who ignored it, sent again word for word
+ - D) A CRAB follow-up to a contact who went quiet after your survey call (correct)
 
-**Why:** 17% is the target. Above 20% means your scripts are converting well, so add volume next week. Below 15% means something in the script needs work: the opener if people aren't replying, the ask if they reply but don't book.
+ **Why:** An outreach needs a real message, a clear purpose and one of this week's scripts, and a CRAB follow-up has all three. A is a greeting with nothing after it, and C repeats a message they already ignored. B goes to every follower at once, much like a broadcast, so it doesn't count either.
 
-**Q5. Which of these counts as an outreach for the Week 4 gate?**
-- A) Liking a post
-- B) A 6-step honest message sent to a Warm contact (correct)
-- C) A bulk-BCC WhatsApp broadcast
-- D) A message asking your mentor for feedback
+5. **At 6pm on Sunday you have 26 real outreaches. Four quick "hey, how are you" texts would get you to 30. What do you do?**
+ - A) Send the four quick texts, since the gate only checks the count
+ - B) Count the four posts you liked this week, since those are touches too
+ - C) Log the 26 honestly, and use the rest of Sunday for real outreaches (correct)
+ - D) Log 30 and tell your mentor that four of them were a bit light
 
-**Why:** An outreach is a real message, following a script, with a clear purpose, sent to an actual prospect. A like isn't a message at all, and a bulk BCC tells the recipient straight away that they're one of many. Messages to mentors and peers are training, and they aren't prospecting. The 6-step message to a real Warm contact meets all three conditions.
+ **Why:** If you're short at 6pm on Sunday, you use Sunday to close the gap with real reps. Padding with empty texts or likes gives you fake confidence, and it's better to report 26 real outreaches than 30 padded ones. D still records a number that isn't true.
 
-**Q6. The most common way people game the Week 4 gate is counting *"let's definitely meet soon!"* as a booked appointment. Why doesn't it count?**
-- A) Without a specific time, a place and acknowledgement from both sides, it's an intention rather than a booking, and intentions often don't turn into meetings (correct)
-- B) Because the system is pedantic
-- C) Because verbal bookings aren't legally binding
-- D) It does count
+6. **By Friday you've sent 24 outreaches and booked 6 Fact-Finds. What's your plan for the weekend and next week?**
+ - A) Stop at 24, since 6 bookings already clears this week's bar of 5
+ - B) Send the last 6 real ones, and plan to add more volume next week (correct)
+ - C) Send 6 quick check-in texts to reach 30, since the bookings are in
+ - D) Send the last 6, then rework your opener before next week starts
 
-**Why:** The gate is there to build the habit of getting confirmed slots. *"Let's meet soon"* often never turns into a meeting, so counting it inflates the number without building the skill. A confirmed time and format that both sides agreed is the minimum that tends to hold for the next seven days.
+ **Why:** Week 5 opens only with 30 real outreaches and 5 bookings, so the extra booking doesn't cover the missing messages. Six from 24 is 25%, above the 20% line where your scripts are working and the move is more volume. C pads the log with messages that don't count, and D reworks an opener that's already doing its job.
 
-**Q7. Day 24 warns that padding the count gives you fake confidence, which falls apart when Week 5 asks for the same reps. What's the deeper risk?**
-- A) Your mentor will notice
-- B) You won't be able to run the routine again next week on your own, which is what Week 4 is meant to teach (correct)
-- C) The log looks bad in Obsidian
-- D) Your numbers will look worse next month
+7. **A teammate padded his Week 4 log with likes and empty "hey" messages to reach 30. What goes wrong when Week 5 asks for the same reps?**
+ - A) He can't run the routine again without rereading the whole module (correct)
+ - B) His mentor fails the week, and he has to repeat all of Week 4
+ - C) His close rate drops, since the padded rows were never real leads
+ - D) Nothing much, since Week 5 measures a different skill anyway
 
-**Why:** The number stands in for the skill. If the skill isn't there, the routine won't run by itself next week and you'll have to reread the module to reach 30 again. 24 real reps you know how to repeat are worth more than 30 padded ones you don't.
+ **Why:** The number is there so you can run the routine again next week on your own, and only real reps build that. His padded count felt like proof, so the gap shows the moment he has to repeat it. B sounds like the risk, but the lesson's worry is the skill he never built.
 
 ## Related
 

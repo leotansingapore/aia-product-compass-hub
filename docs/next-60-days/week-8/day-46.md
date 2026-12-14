@@ -160,61 +160,61 @@ If you can answer all five clearly, the pitch is ready. If any answer is vague, 
 
 ## Quiz
 
-**Q1. The angle decision is made:**
-- A) In the middle of the pitch, based on how the prospect is responding
-- B) During the fact-find, based on the signals the prospect gave you (correct)
-- C) In pre-pitch planning, based on the product you want to sell
-- D) Based on your own preferred angle
+1. **Before you meet a prospect, 26, a C profile, the matrix points to Wealth. In the fact-find she talks about her mum's stroke and asks about claims, and your tally ends Risk 5, Wealth 2. Which primary?**
+ - A) Risk, because her signals outweigh the guess you walked in with (correct)
+ - B) Wealth, because the matrix comes from years of experience in the field
+ - C) Wealth backed by Risk, so both your guess and the tally are covered
+ - D) Legacy, since a parent's illness usually means family comes first
 
-**Why:** The fact-find is where the prospect told you what matters. Picking the angle during the pitch means improvising, and improvised pitches come out generic. The W/R/L/LS tally gives you something concrete to decide from.
+ **Why:** The matrix is only a starting guess, and the signals in the fact-find decide. Five Risk ticks against two for Wealth is a clear read. C is tempting because it seems to cover both, but it still leads with the guess, and Wealth with Risk is the pair to avoid.
 
-**Q2. Which secondary angle pairs most naturally with a Wealth primary?**
-- A) Risk
-- B) Lifestyle (correct)
-- C) Opposite, so pick whichever
-- D) Doesn't matter
+2. **Your primary for a prospect, 49, is Legacy. He keeps talking about his kids and making sure the flat goes to them. Which secondary sits most comfortably with it?**
+ - A) Wealth, since growth that ends up with his heirs is the best pairing
+ - B) Lifestyle, since he'll want to enjoy the money before passing it on
+ - C) Risk, since protection now that passes on later is the same half (correct)
+ - D) None, since a second angle would blur an otherwise clear pitch
 
-**Why:** Wealth and Lifestyle sit in the same half: grow the pile, then use it. They support each other. Wealth and Risk pull in opposite directions (growth against protection), so pairing them sounds contradictory.
+ **Why:** Risk and Legacy both sit in the protecting-and-passing-on half, and the strongest pairs come from the same half. A is tempting, and Wealth with Legacy does work well enough, but it crosses the halves, so it isn't the most natural fit.
 
-**Q3. You're 10 minutes into a Wealth-angle pitch and the prospect's energy has clearly dropped. The right move is:**
-- A) Push through, because the numbers are compelling
-- B) Pause, ask *"is this mainly about the returns for you, or more about something else?"*, and switch if they point to a different angle (correct)
-- C) Apologise and reschedule
-- D) Switch products
+3. **You're 8 minutes into a Risk-angle pitch to a prospect, 35. She stays polite but keeps asking, "But what would this be worth in 20 years?" What do you do?**
+ - A) Finish the Risk section first and take her questions at the end
+ - B) Pause, ask if it's mainly protection or growth for her, then switch (correct)
+ - C) Answer the growth questions briefly, then steer back to the worst case
+ - D) End the meeting and book another, since the fact-find clearly missed it
 
-**Why:** A 10-minute mismatch is easy to recover from, but after 30 minutes the prospect has usually switched off. Pausing to ask gets you the real motivation straight from them and lets you restart properly. Most prospects see the check as a sign that you're listening.
+ **Why:** Questions from a different angle are a sign you're on the wrong one. Stop, ask which matters more and restart from her answer, because losing 3 minutes to a switch beats 20 on the wrong angle. C is tempting because it answers her, but it keeps the pitch on an angle she isn't on.
 
-**Q4. The W/R/L/LS tally on your notepad is for:**
-- A) Showing off your system to the prospect
-- B) Ticking each signal the prospect gives, so the column with the most ticks at the end points to the primary angle (correct)
-- C) Impressing your mentor
-- D) Rating the prospect
+4. **After a 40-minute fact-find you remember a prospect as "a growth guy", because he opened by asking about returns. Your tally reads R 5, W 2, LS 1. What's going on?**
+ - A) The tally is off, since a prospect's first question shows their main worry
+ - B) He's Wealth first with Risk second, which fits both memory and tally
+ - C) It's too close to call, so ask him to pick an angle as the pitch starts
+ - D) Your memory held on to his first signal, and the tally shows Risk leads (correct)
 
-**Why:** Memory is biased. You remember what fits your first guess and forget what doesn't. A tally keeps you honest: if Risk has 7 ticks and Wealth has 1 after a 45-minute fact-find, the primary angle is Risk, whatever you expected going in.
+ **Why:** Memory is biased: you remember what fits your first impression and forget what doesn't, which is why you keep the tally. The column with the most ticks is probably the primary. B is tempting because it uses both readings, but it leads with the weaker column and pairs Wealth with Risk.
 
-**Q5. The strongest primary-and-secondary pairs come from:**
-- A) Wealth + Risk
-- B) Legacy + Lifestyle
-- C) The same half: the growing side (Wealth with Lifestyle) or the protecting side (Risk with Legacy) (correct)
-- D) Any combination is fine
+5. **Your teammate's plan for a prospect, 33: "Lead with how the plan grows, then switch to what happens if she gets cancer." What's the problem?**
+ - A) Growing the pile then not losing it pulls two ways, so he sounds undecided (correct)
+ - B) Risk should always come first, since everyone's top worry is the worst case
+ - C) Two angles in one pitch is one too many, so he should drop the second one
+ - D) Cancer is too heavy a topic for a first pitch and belongs in the follow-up
 
-**Why:** Wealth and Lifestyle both belong to growing and using the pile. Risk and Legacy both belong to protecting it and passing it on. Pairs from the same half reinforce each other. Wealth with Risk sends mixed signals, and the prospect can't tell what the pitch is really about.
+ **Why:** Wealth with Risk is the pair to avoid. One says grow the pile and the other says don't lose it, so switching between them mid-pitch sounds as if he hasn't decided what the pitch is about. C is tempting, but the lesson pairs every primary with a secondary, and the trouble is this particular pair.
 
-**Q6. An FC looks at their last 5 pitches and sees that 4 used Wealth as the primary angle. What's the most likely explanation?**
-- A) Wealth is the best angle for everyone
-- B) Their own motivation is shaping how they read every prospect (correct)
-- C) All their prospects were C profiles
-- D) The matrix is wrong
+6. **Your teammate took a year off to travel last year. You notice he opens almost every pitch with the trip or dream the money could pay for. What's the most likely reason?**
+ - A) Lifestyle suits most prospects his age, so the pattern is expected
+ - B) His prospects happen to be I profiles, who lean toward Lifestyle
+ - C) His own motivation is shaping what he hears in each fact-find (correct)
+ - D) He follows the matrix, which points most life stages to Lifestyle
 
-**Why:** A Wealth-minded FC notices Wealth signals because those signals mean something to them, and misses the Risk, Legacy or Lifestyle signals that were just as present. If most of your pitches use the same angle, you're probably pitching from your point of view instead of the prospect's.
+ **Why:** FCs tend to lean on the angle that matches their own motivation. They notice the signals that mean something to them and miss others that were just as present. B is tempting because I profiles do lean to Lifestyle, but it's unlikely nearly all his prospects are I's, and the matrix points most stages elsewhere.
 
-**Q7. The 5-point check before a pitch covers:**
-- A) Primary angle + 2 or more supporting signals + secondary angle + hot-button callback + profile-matched close (correct)
-- B) Product, price, promotion, place, people
-- C) Opening, middle, close, summary, follow-up
-- D) DISC + tonality + body + volume + pace
+7. **Before a pitch you can name the primary (Risk), the secondary (Legacy) and your close. Asked which signals support Risk, all you have is "she seemed worried." What do you do?**
+ - A) Pitch anyway, since naming the primary is the part that counts most
+ - B) Go back to your fact-find notes and find the quotes before pitching (correct)
+ - C) Switch to Wealth, since a vague read means Risk is probably wrong
+ - D) Open by asking her what worries her, and pick the angle from there
 
-**Why:** Each point makes you name something specific: the angle, the evidence for it, the pairing, the callback and the close. If any one is vague, you need more from the fact-find before you're ready to pitch.
+ **Why:** The check before a pitch asks for at least 2 signals you can quote, and if any answer is vague, you go back to your notes first. D is tempting because asking is good practice, but picking the angle during the pitch means improvising, and improvised pitches come out generic.
 
 ## Related
 

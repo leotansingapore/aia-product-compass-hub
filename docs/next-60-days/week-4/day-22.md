@@ -237,61 +237,61 @@ Use this when you're about to start a cold-call block. Smile, slow down by 10-15
 
 ## Quiz
 
-**Q1. Warm and cold markets need different voices. Which pairing is correct?**
-- A) Warm = authority / cold = vulnerability
-- B) Warm = vulnerability / cold = authority and a framework (correct)
-- C) Both use the same tone
-- D) Warm = pitch / cold = storytelling
+1. **Your teammate's honest 6-step message got replies from four friends, so she sends the same message to 20 strangers in a Facebook group for new parents. What's most likely?**
+ - A) About the same replies, since honesty works with friends and strangers alike
+ - B) More replies than from her friends, since strangers have no friendship at stake
+ - C) Few replies, and some may report it, since nerves from a stranger read as weak (correct)
+ - D) Good replies, as long as each message ends with an easy out for them
 
-**Why:** In the warm market you already share context, so being open and honest works. In the cold market there's no context, so the prospect looks for signs of competence: a clear framework, a clear niche, credentials. Blend the two and neither audience gets what it needs.
+ **Why:** Warm runs on honesty between people who share history. A stranger has none with her and is checking whether she knows what she's doing, so the admitted nerves read as weakness and the message gets ignored or reported. D keeps a warm habit, but a cold ask needs a clear next step with something useful attached.
 
-**Q2. The 5 pillars of cold prospecting are:**
-- A) Niche, framework, profile, sharp DM, follow-up (correct)
-- B) Reach, engage, convert, retain, refer
-- C) Awareness, interest, desire, action, loyalty
-- D) Market, message, media, measure, modify
+2. **Your bio and cold DMs say "I help people grow their wealth." Few strangers reply. Which change gives you the best chance?**
+ - A) List more products, so the bio appeals to a wider group
+ - B) Pick one group, like first-time HDB buyers, and speak to them (correct)
+ - C) Add a line saying you're friendly and easy to talk to
+ - D) Make the bio longer, and tell your full career-switch story there
 
-**Why:** The five pillars cover the whole cold funnel. The niche is who you're talking to, and the framework is why they remember you. The profile decides whether they trust you after clicking through, the DM decides whether they reply, and the follow-up decides whether they convert. Miss one pillar and the funnel breaks at that stage.
+ **Why:** Market to everyone and nobody feels you're talking to them, so cold outreach converts when it's specific. A narrow group lets a stranger think "this person is for me." A goes the wrong way, because a wider pitch is exactly the generic line that gets forgotten.
 
-**Q3. The ABCD Four Promises at the start of a Fact-Find stand for:**
-- A) Ask, Build, Close, Deliver
-- B) Assurance, Best Interest, Confidentiality, Disclosure (correct)
-- C) Acknowledge, Background, Confidence, Deal
-- D) Always, Be, Closing, Deals
+3. **You skip the ABCD Four Promises with a cold lead and open the Fact-Find with "So, what do you earn a month?" What's most likely to happen?**
+ - A) She opens up faster, since you got straight to the point
+ - B) Nothing changes, since the promises matter only for warm leads
+ - C) She trusts you more, since skipping a speech looks professional
+ - D) She answers guardedly, since her worries are still unanswered (correct)
 
-**Why:** Each promise answers a different worry the prospect walks in with. Assurance answers *"are you going to push me?"*, Best Interest answers *"is the advice really for me?"* and Confidentiality answers *"is it safe to share?"*. Disclosure hands the job of being open to them. Delivered in 40 seconds at the start, the ABCD turns the rest of the Fact-Find from guarded to cooperative.
+ **Why:** Each promise answers a worry she walks in with: will you push her, is the advice for her, is it safe to share. Skip them and those worries stay in the room when the first real question lands. B is wrong because the promises open every Fact-Find, whether the lead came from warm or cold.
 
-**Q4. Day 22 compares a weak cold DM (*"Hi, I saw your profile and I think I could help with your financial planning. Would you like to book a call?"*) with a strong one. The key difference is:**
-- A) The strong one is longer
-- B) The strong one names a real problem, offers something specific upfront, and asks for very little (correct)
-- C) The strong one uses hashtags
-- D) The strong one includes emojis
+4. **Your favour opener includes "most people have hung up on me today," but this is your first call of the morning. What do you do?**
+ - A) Change the line to something that's true for you right now (correct)
+ - B) Keep it, because the line works and nobody can check it
+ - C) Drop the favour opener and go back to the standard opener instead
+ - D) Say it anyway, but in a softer and more apologetic tone
 
-**Why:** Length isn't it, since the two are about the same size. The strong version names a problem specific to their niche (the cashflow squeeze when a 2-outlet F&B owner opens a third), offers something concrete (a 1-page checklist) and asks for almost nothing (*"no pitch, no call needed"*).
+ **Why:** Every line of the unconventional opener has to be true, and if a line isn't true for you today, you change the words until it is. B is tempting because the line does work, but a false line makes the whole call dishonest. C throws away an opener that only needed one honest edit.
 
-**Q5. The "unconventional cold call" opener is built around:**
-- A) A direct pitch
-- B) A "favour, please don't hang up" frame where you say honestly who you are and what's happening, ask for one minute, and tell them they can hang up any time (correct)
-- C) A warm-market style vulnerability opener
-- D) A price drop
+5. **You want to DM a physiotherapist who just opened her own clinic. Which DM fits the strong cold DM shape?**
+ - A) "Hi, I saw your profile and think I could help with your financial planning. Free for a quick call this week?"
+ - B) "Hi, congrats on the new clinic. New owners often have no plan if they can't work. I have a 1-page checklist, happy to send." (correct)
+ - C) "Hi, I'm a licensed FC with years of training in many areas. I'd love to show you a plan that suits you and your business."
+ - D) "Hey, hope you've been well. I've been meaning to message you about something a bit personal, if that's okay?"
 
-**Why:** Standard openers get hung up on because the prospect recognises the pattern straight away. The favour opener interrupts that pattern. The honesty is unusual enough that people stay on for the few seconds you need to explain the questions. Telling them they can hang up whenever they like removes the urge to hang up first. It only works if every line is true.
+ **Why:** A strong cold DM names a problem people in her niche commonly have, offers something useful upfront and asks for almost nothing. A is the weak DM shape, with no problem named and a call as the ask. D uses warm-market language on a stranger.
 
-**Q6. What does the D in the ABCD Four Promises (Assurance, Best Interest, Confidentiality, Disclosure) change?**
-- A) The pitch
-- B) Who is responsible for openness: it makes being open their part of the deal, because the advice can only be as good as what they share (correct)
-- C) The price
-- D) The product
+6. **You screened a cold list on the 2nd. Today is the 20th, and you'll WhatsApp half the names today and the other half on the 27th. What's your plan?**
+ - A) Message both halves as planned, since the whole list was screened
+ - B) Message both halves, since WhatsApp isn't covered by the DNC rules
+ - C) Re-check against the No Voice Call register before the 27th, then send
+ - D) Message today's half, and re-check the other half before the 27th (correct)
 
-**Why:** After Assurance (no pressure), Best Interest (the advice is for them) and Confidentiality (it's safe to share), the fourth promise changes the prospect's role. They stop feeling interrogated and start seeing honest answers as their part of making this work.
+ **Why:** Check results are valid for 21 days. Today's half is 18 days from the check, so it's fine, but by the 27th the check is 25 days old and has to be redone. C picks the wrong register, because a WhatsApp message is a text, so the No Text Message register is the one that matters.
 
-**Q7. For a typical new FC in Week 4, how many of the 30 outreaches should be cold?**
-- A) 30, cold is the fastest path
-- B) 0-5, optional and experimental, because warm and Semi-Warm contacts bring in most first-year business (correct)
-- C) 15, half and half
-- D) 0, cold is never useful
+7. **You're feeling bold, so you plan 20 cold DMs and 10 warm messages for this week's 30 outreaches. What's wrong with that mix?**
+ - A) Nothing, since volume is what counts most this week
+ - B) The cold DMs each need a voice note added to stand out
+ - C) Cold is an optional few, and most business comes from warm (correct)
+ - D) It needs even more cold, since cold is where the volume is
 
-**Why:** For a new FC, cold converts far less often than warm, and warm contacts also lead to referrals. Making cold most of this week's volume swaps a high-converting channel for a low-converting one. Doing 0-5 cold outreaches lets you practise switching voices, which is the point of Day 22, without crowding out the warm-market work that pays.
+ **Why:** Cold is an optional 0 to 5 of the 30, and most first-year business comes from warm and semi-warm contacts, so the week belongs to the Market Survey on your Semi-Warm list. Cold is there so you learn its voice and keep it out of your warm scripts. A fills the week with the channel that brings in the least first-year business.
 
 ## Related
 

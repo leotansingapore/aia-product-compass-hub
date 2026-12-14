@@ -154,61 +154,61 @@ When a close is weak, most new FCs memorise the script again. What helps is read
 
 ## Quiz
 
-**Q1. "Sales is the transfer of emotions." In the context of this module, that means:**
-- A) You should always be emotionally intense
-- B) How you say something carries more of the message than what you say (correct)
-- C) Emotional prospects buy more
-- D) Empathy closes faster than logic
+1. **After a long day you send a prospect a voice note: "No pressure at all, take your time to decide." You say it fast and a bit sharp. What is she most likely to hear?**
+ - A) That you want her answer soon, whatever the words themselves say (correct)
+ - B) That you're relaxed about it, since you said there's no pressure
+ - C) That you're being professional, since a quick note saves her time
+ - D) Little either way, since in a voice note it's the words that count
 
-**Why:** When your words and your tone point different ways, listeners go with the tone, and that's the part of Mehrabian's research that holds up. "Transfer of emotions" is the short version: your tone carries the feeling, and the words ride on it. A, C and D aren't wrong on their own but miss the main point.
+ **Why:** When your words and your tone don't match, people believe the tone, so a quick, sharp "no pressure" sounds like you're waiting on her. B takes the words at face value. D leans on the 7% figure, which only applies to talk about feelings, and in a voice note your voice does all the work.
 
-**Q2. Your prospect raises a real concern: "I'm not sure I can commit this much monthly." Which tonality fits the cushion?**
-- A) Tonality of Certainty
-- B) Tonality of Empathy / Sincerity (correct)
-- C) Tonality of Doubt / Ridicule
-- D) Tonality of Urgency
+2. **During a fact-find, a prospect, 41, mentions her husband was retrenched in March and she's been covering the bills since. How should your reply sound?**
+ - A) Upbeat and quick, so the meeting doesn't turn heavy
+ - B) Even and neutral, so you don't seem to take sides
+ - C) Certain and firm, so she knows you have a fix for it
+ - D) Steady and kind, so she can tell it has registered (correct)
 
-**Why:** A genuine concern needs genuine empathy first. Certainty here feels cold, doubt mocks a fair hesitation, and urgency belongs at the start of a call. Acknowledge it first ("I completely understand, this is a real commitment") and then you've earned the right to reframe.
+ **Why:** You match your tone to what they just said, and worry gets steady and kind. The same flat "uh-huh" in one pitch and pace tells her you're ticking boxes, which is the trap in B. Certainty is for the agenda and the close, and here it would sound like you're rushing to sell.
 
-**Q3. The Tritonal Closing Pattern strings three tonalities in what order?**
-- A) Empathy → Certainty → Reason
-- B) Certainty → Sincerity → Reason (correct)
-- C) Reason → Certainty → Empathy
-- D) Urgency → Certainty → Reason
+3. **Your opener ends each line with a slight lift, and it gets you past the first few seconds. A teammate copies it into her close: "So this plan covers you? And we can start next month?" What's the risk?**
+ - A) None, since the lift keeps the prospect curious right to the end
+ - B) The lift sounds like doubt, just when the plan needs certainty (correct)
+ - C) The prospect will feel she's a stranger and stop listening
+ - D) Questions in a close give the prospect too many ways to say no
 
-**Why:** Certainty sets out the plan ("as long as you follow this..."), sincerity shows you mean it ("this is what I'd do for my own family"), and reason gives the prospect their way out ("fair?"). Change the order and it stops working: you can't open with the way out, and ending on certainty feels like pressure.
+ **Why:** The lift works in an opener because the prospect is busy wondering if they know you. In the middle of a close, a lift at the end of your sentences sounds like doubt, and the close is where certainty belongs. D sounds plausible, but a good close does offer a way out, with "Fair?" at the end.
 
-**Q4. The Tonality of Reason (the "fair?" tonality) works because:**
-- A) It's louder than other tones
-- B) It's structured so the prospect can't reasonably disagree, and feels free to stay in the conversation without being cornered (correct)
-- C) It triggers urgency
-- D) It uses formal language
+4. **Halfway through explaining a plan, the prospect cuts in: "Ok, but how much is this going to cost me?" You haven't finished showing what it does. What do you do?**
+ - A) Give the full premium right away so you don't look like you're hiding it
+ - B) Say you'll get to price at the end, and carry on without a pause
+ - C) Park price lightly for a moment and ask if the idea itself makes sense (correct)
+ - D) Reassure them it's affordable, then keep going with your explanation
 
-**Why:** "Whether you engage my services or not is entirely up to you. Fair?" is hard to say no to, because saying no means disagreeing with "you get to decide". The way out is real and the framing is kind, so the prospect keeps talking instead of tensing up.
+ **Why:** Once a prospect locks onto price, they stop thinking about whether the idea fits them. Setting money aside for a moment, in a light tone, lets them react to the idea honestly without committing to spend anything. A answers the question, but leaves them judging the price of something they don't understand yet.
 
-**Q5. Which tonality specifically fits the start of a phone call, to break the default polite-rejection pattern?**
-- A) Certainty
-- B) Empathy
-- C) Urgency (*"Hello hello? Eh, Grace, are you at home now??"*) (correct)
-- D) Reason
+5. **Your teammate's close: "Follow this plan and you'll be covered. I'd do the same for my own family. So let's get the forms signed today." What is the prospect most likely to feel?**
+ - A) Ready to sign, since the certainty and the sincerity are both there
+ - B) Reassured, since asking for today shows she's serious about helping
+ - C) Cornered, since nothing in the close gives them an easy way out (correct)
+ - D) Confused, since a close this short skips over what the plan does
 
-**Why:** Most cold prospects hear "hello, this is [name] calling from..." and start planning their exit. A little urgency, the way a friend sounds when they have news, breaks that pattern and buys you about 10 seconds, but use it later in the call and it costs you trust.
+ **Why:** Her close has the certainty and the sincerity, but the last line is a push where the reason tone should be. The reason tone, a "Fair?" at the end, gives a low-pressure way out, so the prospect can stay in the conversation without feeling cornered. A is tempting because two of the three tones are right, but the missing one is what makes yes easy to say.
 
-**Q6. The warning on Tonality of Certainty is:**
-- A) Never use it
-- B) Use it only when you're angry
-- C) Overuse flattens everything. Like beef left too long on the fire, the whole conversation dries out (correct)
-- D) It only works on male prospects
+6. **A teammate has been told to sound certain, so he says every line of his meeting in the same firm, level voice, from "how was your weekend" to the close. What is most likely?**
+ - A) Prospects trust him more, since he sounds sure of himself throughout
+ - B) Prospects open up sooner, since a steady voice feels safe to talk to
+ - C) His close lands harder, since the prospect is used to his tone by then
+ - D) Everything sounds the same, so the lines that matter don't stand out (correct)
 
-**Why:** Certainty is for the sentences that carry the weight: the intent statement, the agenda and the close. If every sentence has the same heavy tone, the prospect feels lectured. Vary your tone around it so the certain sentences stand out.
+ **Why:** Too much certainty flattens everything, like beef left on the fire too long. Certainty is for the sentences that carry the weight, such as the agenda, the intent statement and the close. C assumes sameness helps the close, but with no change of tone the close sounds like every other line.
 
-**Q7. "Tonality comes with talent." This module treats this claim as:**
-- A) True for natural-born salespeople
-- B) Mostly true with some exceptions
-- C) Wrong: tonality is a trainable skill, and about 50 reps turn a deliberate choice of tone into a habit (correct)
-- D) Irrelevant, because scripts matter more than tone
+7. **Your close has felt weak in your last three meetings. You have 30 minutes tonight. Which practice helps most?**
+ - A) Write a brand-new close and memorise it word for word tonight
+ - B) Read your current close over and over, in a new tone each time (correct)
+ - C) Watch videos of top closers and copy their exact words and pauses
+ - D) Learn more product details, so you sound like you know more
 
-**Why:** If tone were pure talent, the worst pitch on Monday would still be the worst on Friday. People who drill it improve within weeks. Calling it talent is an excuse not to practise.
+ **Why:** When a close is weak, most new FCs memorise the script again, but what helps is reading the same script in different tones. It feels awkward at first, and after roughly 50 reps the right tone starts coming on its own. A changes the words when the words aren't what's weak.
 
 ## Related
 

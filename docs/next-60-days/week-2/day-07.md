@@ -104,61 +104,61 @@ Teasers work on the same rule. Name something surprising, let them get curious, 
 
 ## Quiz
 
-**Q1. The four ingredients of a good intent statement are:**
-- A) Pitch, features, benefits, close
-- B) Hook, clear impression, pattern interrupt, buy-in (correct)
-- C) Introduction, credentials, products, ask
-- D) Smile, compliment, question, pitch
+1. **Your teammate opens first meetings with: "Thanks for making time. I review your insurance portfolio and recommend products that fit. Does that sound fair?" What should they fix first?**
+ - A) Add their years in the industry and their licences, so it sounds credible
+ - B) Drop the "fair?" question, since asking for agreement this early is pushy
+ - C) Swap the process line for what the prospect gets, like a protected family (correct)
+ - D) Name the plans they'll go through today, so the prospect knows what's coming
 
-**Why:** Without a hook nobody hears the rest, and without a clear impression you sound like every other advisor. Skip the pattern interrupt and their guard stays up. Skip buy-in and they haven't agreed to how the meeting will run.
+ **Why:** The middle line describes what your teammate does to a portfolio, which is the task-oriented trap. Prospects listen for what they get out of the meeting, so say that instead. B is tempting, but the question at the end is the buy-in, where the prospect agrees to how the meeting will run.
 
-**Q2. The "Lady's Skirt" rule says a good intent statement is:**
-- A) Long enough to explain everything, short enough to remember
-- B) Long enough to cover the essentials, short enough to be interesting (correct)
-- C) Exactly 60 seconds
-- D) As short as possible
+2. **You give a hook, an objective impression and a strong pattern interrupt, then move straight into the fact-find without asking anything. What is this most likely to cost you later?**
+ - A) When you need to steer the meeting, they never agreed to how it would run (correct)
+ - B) They forget your pattern interrupt, since a question is what makes a line stick
+ - C) The opener runs past 45 seconds, since the question is what keeps it short
+ - D) They hear you as task-oriented, since the question is where you name the benefit
 
-**Why:** Too short and you sound underprepared or scripted. Too long and the listener drifts off before the pattern interrupt arrives. Aim for about 30 to 45 seconds spoken, three or four tight sentences.
+ **Why:** The buy-in question asks the prospect to agree to how the meeting will run, and once they say yes, those are the rules for the session. Without it there's nothing they signed up to when you steer things later. B mixes up the parts: the interrupt is what breaks their script, and the question is there to get agreement.
 
-**Q3. Which of these openers falls into the "generic or vague" trap?**
-- A) *"Not every one of my company's products will be the best fit for you."*
-- B) *"I help people with their financial planning."* (correct)
-- C) *"I specialise in helping parents grow wealth while covering their family's risks."*
-- D) *"Before we start, I want to put something on the table upfront."*
+3. **You meet a friend of a friend at a kopitiam. After ten minutes of small talk about their new BTO flat, they ask, "So, where do we start?" When does your intent statement go in?**
+ - A) After a few fact-find questions, once you know which impression suits them
+ - B) Not at all today, since ten minutes of chat means their read of you is set
+ - C) At the end of the meeting, as a summary of how the two of you will work
+ - D) Right now, before the fact-find opens, since the small talk has settled (correct)
 
-**Why:** Any advisor anywhere could say B. It has no hook, impression or pattern interrupt, while A, C and D each commit to something specific.
+ **Why:** The statement goes in after small talk and before the CST or fact-find, while the prospect is still open to being told how the meeting will run. A feels careful, but every question you ask first gives them more time to form their own read of you.
 
-**Q4. The intent statement works best delivered:**
-- A) Anytime during the meeting
-- B) As early as possible, right after small talk settles and before the CST or fact-find opens (correct)
-- C) At the close, to reset the frame
-- D) Never, it's a gimmick
+4. **Your v1 says you're objective, that you'll fight for the client like family, and that you'll get any messy paperwork done. What would you change?**
+ - A) Nothing, since showing all three sides makes you convincing to more people
+ - B) Pick one, then point every line at it, since you can't be all three at once (correct)
+ - C) Add a warmer fourth line, so the serious tone of the other three feels softer
+ - D) Cut the paperwork line and keep the other two, so it stays under 45 seconds
 
-**Why:** If you wait, the prospect builds their own impression from your small talk and first fact-find questions. At the start they're still open to being told how the meeting will go.
+ **Why:** The statement sets one impression for the prospect to hold for the rest of the meeting, so you choose objective, sincere or competent and make every line point that way. D shortens it but still leaves two impressions pulling against each other.
 
-**Q5. When is the intent statement *not* appropriate?**
-- A) With any warm-market prospect
-- B) On a cold call where no intent to meet has been established yet, or mid-meeting once the frame has already formed (correct)
-- C) At a first meeting with a C-profile client
-- D) With prospects younger than 30
+5. **Your v1 runs 90 seconds: why you joined, your three-step approach, then "not every product will suit you," then "Does that sound fair?" Prospects look polite but blank by the end. What's going wrong?**
+ - A) The buy-in comes last, so "Does that sound fair?" should move to the start
+ - B) Why you joined is too personal for a first meeting, so open with credentials
+ - C) It's too thin on hooks, so add a teaser at the front to build curiosity first
+ - D) They drift off before the pattern interrupt arrives, so it lands on nobody (correct)
 
-**Why:** On a cold call nobody has agreed to meet, so there's nothing to frame and you'd have to explain who you are first. By mid-meeting they've already made up their mind about you, so it's too late.
+ **Why:** The line that breaks their script comes after a minute of background, and by then they've stopped following. Cut it to the essentials so it fits 30 to 45 seconds and the interrupt arrives while they're still listening. A teaser up front (C) only makes it longer.
 
-**Q6. The pattern interrupt in the worked example is:**
-- A) "Good morning"
-- B) "Not every one of my company's products is going to be the best fit for you" (correct)
-- C) "Does that sound fair?"
-- D) "Having been in this industry for some time"
+6. **A prospect sits down with arms folded, clearly expecting a sales pitch. Which line after your hook is most likely to make them stop and listen?**
+ - A) "Honestly, some of what my company sells won't suit you. I'll tell you when it doesn't." (correct)
+ - B) "My company has a strong range of plans, so I'm sure we'll find one that suits you."
+ - C) "I specialise in wealth accumulation and risk mitigation strategies for people your age."
+ - D) "I've helped a lot of people around your age, so I'm sure I can help you with yours too."
 
-**Why:** Prospects expect an advisor to defend their company's products. Hearing one say the opposite breaks the script they've been running in their head, and for a moment their guard drops. That's when the impression you chose gets through.
+ **Why:** This prospect is already running a script where the advisor defends the company's products. A says the opposite, which breaks that script for long enough that your impression gets through. B is exactly what they expected to hear, so they keep tuning out.
 
-**Q7. The "task-oriented" trap fails because:**
-- A) It's too short
-- B) Prospects don't care about your process, they care about the benefit to them (correct)
-- C) It uses too much jargon
-- D) It isn't delivered with enough certainty
+7. **Your opener runs 25 seconds and has a hook, an impression and buy-in, but no pattern interrupt. Adding one takes it to about 40 seconds. What do you do?**
+ - A) Leave it at 25 seconds, since a shorter opener always holds attention better
+ - B) Swap the buy-in out for the interrupt, so the opener stays just as short
+ - C) Add the interrupt, since 40 seconds fits and their guard stays up without it (correct)
+ - D) Add the interrupt but cut the hook, since the interrupt grabs attention anyway
 
-**Why:** "I help you review your insurance portfolio and recommend products" describes what you do to a portfolio. The prospect wants to hear what happens to them: time back, a protected family, a plan that works.
+ **Why:** Forty seconds sits inside the 30 to 45 second range, and an opener that's too short sounds rehearsed. Without an interrupt the prospect keeps running their usual script about advisors. B and D each drop a part the statement needs to work.
 
 ## Related
 

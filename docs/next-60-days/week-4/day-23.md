@@ -187,61 +187,61 @@ The team's rule of thumb is 60% of your calling block on Levels 5-6, 30% on Leve
 
 ## Quiz
 
-**Q1. The Strategic Target List is organised by:**
-- A) Whoever comes to mind on Monday morning
-- B) ABC / 1-2-3 tier first, then a personalised trigger and approach for each name (correct)
-- C) Alphabetical order
-- D) Random order, to avoid bias
+1. **Your teammate keeps her target list to 8 names, all friends she knows will reply, because a short list feels easier to work. What's most likely within a few weeks?**
+ - A) Those few names burn out, and there's nobody new lined up behind them (correct)
+ - B) She books more, since every name on the list is sure to reply to her
+ - C) Nothing much changes, as long as each name has its own trigger
+ - D) Her close rate goes up, since all of her time goes on her warmest names
 
-**Why:** The whole point of the list is to decide where your time goes. A clients first (highest expected revenue), then B, then prospects 1-2-3 with the warmest first. Within each tier, the trigger (*why now?*) and approach (*which script?*) are personal to each name. "Whoever comes to mind" over-works Hot contacts and ignores Semi-Warm.
+ **Why:** Twenty names is the floor because a shorter list shrinks to the few Hot names you know will reply, and they burn out within weeks. Twenty forces in Semi-Warm contacts across all the tiers. C helps each message land, but a personal trigger can't stretch eight names into a month of appointments.
 
-**Q2. Current Inventory and Recurring Inventory differ because:**
-- A) Current is for new FCs, Recurring is for seniors
-- B) Current is your existing database today; Recurring is the monthly flow of new leads (correct)
-- C) One covers cold leads and the other covers warm leads
-- D) There's no difference
+2. **By month 8, a teammate has spent every prospecting hour on Market Surveys and reactivating old contacts, with no content and no referral asks. What's most likely in the next few months?**
+ - A) Her pipeline keeps growing, since surveys bring referrals on their own
+ - B) Nothing changes, since new-lead flow only matters after her first year
+ - C) Her close rate drops, since she's spent too long on the same script
+ - D) Her current list runs dry, with no new leads coming in behind it (correct)
 
-**Why:** Current Inventory is your ABC and 1-2-3 database as it stands. Recurring Inventory is the monthly flow from referrals, content, events and collaborations. New FCs who only work Current often run through the list by around month 9 with nothing to replace it. Setting aside about 20% of weekly prospecting time for Recurring from day one prevents that.
+ **Why:** She's worked only Current Inventory and left Recurring Inventory alone, and the current list tends to run dry around months 9 to 12. That's why about 20% of weekly prospecting time goes to content and referral asks from the start. B is the belief that causes the drop-off.
 
-**Q3. Friday's review shows calls on target, appointments on target, and zero referrals. What do you fix next week?**
-- A) Make more calls
-- B) Book more appointments
-- C) Fix the referral ask at the end of your Fact-Finds (correct)
-- D) All three
+3. **Friday's review: 12 calls against a target of 40, 2 appointments, 0 referrals. Which one link do you work on next week?**
+ - A) The referral ask, since zero referrals is the worst number on the sheet
+ - B) Your calls, since the other two links can't pick up until you dial more (correct)
+ - C) All three at once, since every number this week came in under target
+ - D) Your Market Survey script, since 2 appointments is well below target
 
-**Why:** The CAR rule is to fix the weakest link. Calls and appointments are healthy, so the gap is at the ask: your Fact-Finds either aren't ending with a referral ask, or the ask is weak. More calls (A) or more appointments (B) won't produce referrals; only a better ask will. D spreads the effort across all three and ends up fixing none.
+ **Why:** CAR is a loop: calls lead to appointments, and appointments lead to referrals. Twelve calls is where it broke, and no script fixes not picking up the phone. D and A chase numbers that are low because the calls were low, and C tries to fix all three, which fixes none of them.
 
-**Q4. The Strategic Target List has a minimum of 20 names a month. Why not start smaller?**
-- A) 20 is arbitrary
-- B) With fewer names you over-work Hot contacts, burn them out, then have nothing left. 20 forces you to spread across tiers (correct)
-- C) You should aim for 100
-- D) 20 is the maximum
+4. **You want 5 first Fact-Finds a week. Your target list gives you 20 names a month, and about 30% of them become Fact-Finds. What does that tell you?**
+ - A) The list covers it, since 20 names a month is about 5 a week
+ - B) Drop the list and spend every prospecting hour on referral asks instead
+ - C) The list covers about 6 a month, so content and referrals fill the gap (correct)
+ - D) Lower your target to 6 a month, so the list can cover it
 
-**Why:** Small lists shrink to the easy option, the 5 Hot names you know will reply, and those 5 burn out within weeks. Twenty names forces you to include Semi-Warm contacts and all three prospect tiers, which is where a pipeline that lasts past Year 1 comes from. If you have more than 20 ready, start a second list rather than cramming.
+ **Why:** 30% of 20 names is about 6 Fact-Finds a month, against roughly 20 a month for 5 a week, so a 20-name list is the floor. Refresh it weekly and let referrals and content supply the rest. A counts names as if they were meetings.
 
-**Q5. The pack-the-schedule math: 6 first Fact-Find appointments x 40 working weeks = 240 a year. If you have 50 existing clients and 30% meet for annual reviews, where does the rest come from?**
-- A) The same 50 clients, seen several times each
-- B) New leads. Reviews cover about 2.5 weeks; the other 37.5 weeks come from new-lead flow (content, referrals, events, new contacts) (correct)
-- C) Partners sharing leads
-- D) A CRM bug
+5. **Your three big moves for next week: "make more calls", "book a poly friend's FHR with CRAB for Tuesday 8pm", "post something". What needs fixing?**
+ - A) The first and third, since neither says exactly what, when or where (correct)
+ - B) The second, since a booking depends on the friend and isn't your move
+ - C) Nothing, since three moves is already the right number for one week
+ - D) Add a few more moves, so nothing important slips through next week
 
-**Why:** 50 x 30% = 15 review appointments, or 2.5 weeks of a 40-week year. The other 37.5 weeks come from new leads. A new FC in Week 4 has no existing clients, so all 240 depend on new leads. That's why the Recurring Inventory budget can't wait until *"when I have clients."*
+ **Why:** Deciding exactly when and where you'll do something makes you far more likely to follow through, which is why the moves go on Monday's calendar as time blocks. "More calls" and "post something" can't go in a time block. C counts the moves but misses that two of them are too vague to schedule.
 
-**Q6. The Recurring Inventory budget is:**
-- A) 80% of weekly prospecting time
-- B) About 20% of weekly prospecting time, set aside from day one for content, referral asks and one new relationship-building activity a month (correct)
-- C) A once-a-year budget review
-- D) Only relevant after month 12
+6. **Thursday is empty. You can fill it with a lukewarm referral and an ex-colleague who's only mildly curious, or keep it free to prepare for Friday's one strong prospect. What do you do?**
+ - A) Keep it free, since one strong prospect is worth more than two weak ones
+ - B) Book both, because being in motion keeps your energy and confidence up (correct)
+ - C) Keep it free to rest, so you're at your sharpest for Friday's meeting
+ - D) Hold off until they're warmer, so the meetings are worth your time
 
-**Why:** It's fine for 80% of Week 4 to go on Current Inventory (Project 1000, Market Surveys, reactivations). The 20% set aside for Recurring Inventory is what stops the drop-off at month 9 when the current list runs out.
+ **Why:** Momentum, energy, confidence and income come from being in motion, so a full calendar keeps them going even when the leads are imperfect, and an empty day drains them. A and D wait for better leads, and C treats rest as the fix when the empty calendar is what wears you down.
 
-**Q7. The rule "having no appointments wears you out more than having them" means:**
-- A) You should book more appointments than you can handle
-- B) An empty calendar drains momentum, energy, confidence and income, and a full one, even an imperfect one, keeps all four going (correct)
-- C) Appointments are physically draining
-- D) The math doesn't really favour packing the calendar
+7. **After three weeks of cold calling, your log shows 45 dials an hour, 20% of dials picking up and 5% of pick-ups booking. Only 1 in 6 bookings turn up. What do you fix first?**
+ - A) Your opener, since that's where every appointment starts
+ - B) Your dial rate, by adding a second phone to the block
+ - C) Your close, since closed cases are what pay you at the end of it all
+ - D) Your confirmation message and the reminder before each slot (correct)
 
-**Why:** New FCs dread six back-to-back Fact-Finds because it sounds exhausting. But momentum, energy, confidence and income all come from being in motion. A light week is exactly when skipping the review feels safe, and that's when the following week empties out.
+ **Why:** Check which ratio slipped. Pick-ups and bookings are at the working baseline, but fewer than 1 in 3 turning up points at weak confirmation messages. A fixes a ratio that's already healthy, and C works on meetings that mostly never happen.
 
 ## Related
 

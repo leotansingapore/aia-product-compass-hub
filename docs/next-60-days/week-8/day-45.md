@@ -203,61 +203,61 @@ For the last three prospects you met, note their signals and the primary and sec
 
 ## Quiz
 
-**Q1. The 4 sales angles are:**
-- A) Product, price, promotion, place
-- B) Wealth, Risk, Legacy, Lifestyle (correct)
-- C) Open, explore, explain, close
-- D) Features, benefits, advantages, proof
+1. **In a fact-find, a prospect, 38, asks how fast claims get paid and mentions that her brother's hospital bills wiped out his savings. Which angle do you lead with?**
+ - A) Wealth, since she's clearly thinking about savings and money
+ - B) Legacy, since her worry is about family and what gets left behind
+ - C) Lifestyle, since she wants to keep the life she's built so far
+ - D) Risk, since her questions are about the worst case and claims (correct)
 
-**Why:** Wealth (grow the pile) suits accumulators. Risk (protect the pile) suits protectors, Legacy (pass it on) suits people who think about their heirs first, and Lifestyle (use the pile) suits people chasing an experience. The job is to find which one sits at the top of the prospect's list, not yours.
+ **Why:** Questions about claims and a family member's money trouble after an illness are Risk signals. A is tempting because she mentions savings, but her worry is about losing money, and Wealth is about growing it.
 
-**Q2. Which primary angle usually suits a 34-year-old new parent with young kids best?**
-- A) Wealth
-- B) Risk (with Legacy as secondary) (correct)
-- C) Lifestyle
-- D) Legacy alone
+2. **A prospect, 27, an engineer with no dependants, asks, "What's the expected return compared with the STI?" and works it out on his phone. Which opener fits him?**
+ - A) "Let's look at what happens to your family if you're not around."
+ - B) "Here's the illustration year by year, guaranteed and projected." (correct)
+ - C) "Tell me about the trip or goal you'd most like this money to fund."
+ - D) "This plan is all about peace of mind, so you never have to worry."
 
-**Why:** New parents usually think first about protection: what happens if I'm not here to provide? Legacy is the natural secondary because it comes from the same family-first place. Wealth and Lifestyle can come later, once the protection is in place.
+ **Why:** Asking about returns, comparing with a benchmark and doing the maths on the spot are Wealth signals, so you lead with the numbers, with guaranteed and projected kept apart. C could work as a secondary later, but leading with it ignores the question he just asked.
 
-**Q3. Why pair a primary angle with a secondary one?**
-- A) It makes the pitch longer
-- B) Most prospects have a main motivation and a supporting one, and covering both makes the pitch feel complete (correct)
-- C) It confuses the prospect so they agree faster
-- D) Regulators require it
+3. **Your teammate opens with a prospect, 44: "Earlier you mentioned retiring early to travel, so let's see what it takes." She never said that. What's wrong?**
+ - A) A Lifestyle opener should always start from the CPF LIFE floor
+ - B) He should lead with Wealth, which suits most mid-career prospects
+ - C) He's calling back a goal she never gave, so nothing real is behind it (correct)
+ - D) Nothing, since most people her age would like to retire early and travel
 
-**Why:** People rarely have a single motivation. A new parent is Risk first but also cares about Legacy, and a wealthy business owner may be Wealth first with Lifestyle close behind. Leading with one and reinforcing with the other covers both concerns without muddling the frame.
+ **Why:** A Lifestyle callback works because it uses the prospect's own words about something they want. If she never mentioned a goal, find a real one first. D is tempting because the dream is common, but an invented callback sounds generic, and she'll know she never said it.
 
-**Q4. Which of these signals points to the Wealth angle?**
-- A) *"I want peace of mind"*
-- B) *"What's the expected return?"*, comparisons with specific benchmarks, and doing the maths on the spot (correct)
-- C) *"When I'm gone..."*
-- D) *"I've always wanted to do a 3-month Europe trip"*
+4. **A prospect, 58, says he'd need about $3,800 a month in retirement. His CPF estimate shows about $1,500 a month from 65. How do you frame the planning?**
+ - A) The $1,500 is his floor, and the gap of about $2,300 is what you plan for (correct)
+ - B) Plan for the full $3,800, since his CPF LIFE payout is only an estimate
+ - C) Start from his $3,800 target and leave CPF out, to keep things simple
+ - D) Show a 25-year growth curve, since a gap that size needs compounding
 
-**Why:** Option A points to Risk, option C to Legacy and option D to Lifestyle. Return questions, benchmark comparisons and on-the-spot maths all point to Wealth. Spot them early in the fact-find and you can plan the angle before the recommendation meeting.
+ **Why:** With a prospect in his fifties, his CPF LIFE payout is the floor, and the gap between that and the life he described is what you're planning for. Then you work out how much of the gap he wants covered by something guaranteed. B is tempting because the figure is an estimate, but leaving it out makes the gap look far bigger than it is.
 
-**Q5. A pitch to a 55-year-old pre-retiree with stable assets most naturally leads with:**
-- A) Wealth, with a long compounding curve
-- B) Risk, with worst-case protection
-- C) Legacy or Lifestyle, because the building-up years are mostly behind them and the focus moves to passing money on or using it (correct)
-- D) Cold outreach scripts
+5. **A prospect, 31, keeps coming back to her plan to take a year off at 35 to travel, and asks how her money could grow to pay for it. Which pairing fits?**
+ - A) Risk first with Legacy behind it, to protect the travel fund
+ - B) Lifestyle first, backed by Wealth for how the money gets there (correct)
+ - C) Wealth first, with the travel plan mentioned once near the close
+ - D) Legacy first, since a year off changes what she can leave behind
 
-**Why:** A 25-year compounding curve assumes time they don't have, and Risk is less pressing once the finances are stable. Legacy (what goes to the family) or Lifestyle (what the money pays for in retirement) are the natural leads. The life-stage and DISC matrix in Day 46 gives you a first guess, and the fact-find confirms it.
+ **Why:** A specific dream she raises again and again is her main motivation, and that's Lifestyle. Her growth question supports it, so Wealth is the secondary. C is tempting because she asked about growth, but the growth matters to her only because of the trip, so leading with it puts the support ahead of the reason.
 
-**Q6. The Lifestyle opener starts with *"Earlier you said you'd love to do that three-month trip around Europe with your wife..."*. Why open like that?**
-- A) Lifestyle pitches require specific examples
-- B) Calling back to something they told you makes the pitch personal and connects to what they actually want, which general retirement talk doesn't (correct)
-- C) All openers should be this long
-- D) European travel motivates everyone
+6. **An FC pitching a par plan with the Wealth angle says, "At 4.25% this grows to $180K by year 25, so that's what you'll have." What's wrong?**
+ - A) He should quote only the 3.00% rate, since it's the safer figure
+ - B) A Wealth pitch should skip the figures and talk about peace of mind
+ - C) Nothing, since 4.25% is the rate the LIA guidelines allow for this
+ - D) He presents a projection as certain, and neither rate is guaranteed (correct)
 
-**Why:** "Retirement is about enjoying life" doesn't connect with anyone. Calling back the exact trip they've been putting off for 5 years does. If the prospect never mentioned a specific goal, don't invent one. Find a real one first.
+ **Why:** A par plan illustration shows two rates, and neither is guaranteed, so a projected figure can't be described as what she'll have. The Wealth language in the lesson shows both rates and says so. A is tempting because it sounds careful, but the lower rate isn't guaranteed either, and quoting one rate hides the range.
 
-**Q7. An FC leads with Wealth for a new parent who should have been Risk-first. What's the likely outcome?**
-- A) A strong close, because parents like growth
-- B) The pitch goes flat. The parent is wondering what happens to the kids if something goes wrong, and you're showing a 25-year growth chart (correct)
-- C) Same result either way
-- D) The prospect asks to focus on compounding
+7. **You lead with Legacy for a prospect, 29, single with no kids, who spent the whole fact-find asking about returns. What's most likely to happen?**
+ - A) He engages more, since thinking about heirs feels serious and grown-up
+ - B) He tells you plainly that it's the wrong angle, so you can switch over
+ - C) He nods along politely and doesn't say yes, and you may not know why (correct)
+ - D) He buys anyway, since every angle describes the same plan and price
 
-**Why:** A wrong angle makes the pitch go flat. The parent nods politely through the growth chart, doesn't say yes, and unless you check the angle you won't know why.
+ **Why:** All four angles are true of the same plan, but usually only one gets a given prospect leaning forward. With the wrong primary the pitch goes flat, and people rarely tell you so. D is tempting because the plan really is the same, but the angle decides whether it lands.
 
 ## Related
 

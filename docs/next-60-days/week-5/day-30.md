@@ -146,61 +146,61 @@ If you're short at 6pm on Sunday, say so honestly and keep going into next week.
 
 ## Quiz
 
-**Q1. An ask counts toward the 10-ask gate only if it:**
-- A) Gets a yes
-- B) Is spoken aloud, uses FACT or 10-Name structure, and includes the timeline close (correct)
-- C) Produces at least one referral
-- D) Happens during a closed case
+1. **A warm contact can only do a video call this week. On the call you run FACT with an angle and end, "Could you check with them by Thursday? I'll text you Friday." Does it go in your log?**
+ - A) No, since an ask only counts when it's face to face across a table
+ - B) Yes, since it's said live, uses FACT and ends with a timeline close (correct)
+ - C) No, since asks made over a screen go vague and won't train your tone
+ - D) Only once she names someone, since an ask counts when it gets a name
 
-**Why:** The gate is about practising the ask, whatever the outcome. Saying it out loud trains your tone. The FACT or 10-Name structure makes you use a specific angle and a timeline. Get 10 structured asks in and the results follow. Shortcut over text or fall back on *"anyone you know?"* and you're not practising the real thing.
+ **Why:** An ask counts when it's spoken to the person face to face or on a live call, uses FACT or the 10-Name script and ends with the timeline close, and this one does all three. C borrows the reason text asks are left out, but the lesson counts a live call. D misses that the attempt is the practice, whether or not it produces a name.
 
-**Q2. The right way to treat a batch of 10 names written on the admin sheet is:**
-- A) Count all 10 as warm referrals
-- B) Count them as cold leads until the client recommends specific people and those friends agree to hear from you (correct)
-- C) Ignore them entirely
-- D) Call them in the order they were written
+2. **A client says, "My brother-in-law might be keen. I'll ask him tonight and let you know." What do you do?**
+ - A) Log his name, and contact him only after he's said yes (correct)
+ - B) Log him as a warm referral, and call him tomorrow morning
+ - C) Log nothing at all until he has bought a plan from you
+ - D) Ask for his number now, to save your client the trouble
 
-**Why:** Names nobody has vouched for are cold leads, and they convert far less often than a warm referral. The real value of the 10-Name script is a list to go through with the client: *"Out of these 18, which 3 do you know best? Could you check with them and then introduce me?"* That follow-up conversation is where the warm referrals come from, and where the friends' consent comes from too.
+ **Why:** When the referrer hasn't asked the friend yet, log the name and wait until the friend says yes before you get in touch. When you do, mention who referred you and check he's okay hearing from you. D saves the client a step but gets his details before he's agreed to share them.
 
-**Q3. A new FC who has closed 0 cases in Week 5 can still hit the 10-ask gate because:**
-- A) The module lets pre-close FCs skip Week 5
-- B) Every Fact-Find, warm coffee or proper conversation is a fair moment to ask, and you don't need a signed case to ask for referrals (correct)
-- C) Mentor approval substitutes for real asks
-- D) The 10-Name script works without a close
+3. **You've made 10 real asks this week and have 1 warm referral. What do you do with that number?**
+ - A) Ask more often, since your moments and script are clearly working
+ - B) Carry on as you are, since 1 in 10 is about normal for Week 5
+ - C) Add a few names from the 10-Name sheet so the count reaches 3
+ - D) Work out whether the moment, tone or angle is letting you down (correct)
 
-**Why:** New FCs often assume they have to wait for closed cases before asking. That's a 6-month delay they can't afford. Anyone who's been through a real Fact-Find with you, even an unfinished one, is fair to ask with the FACT Method. *"I'm just getting started and building my practice. Know anyone at X life stage?"* works with warm contacts who haven't bought anything.
+ **Why:** Below 20% means the moment, the tone or the angle needs work, and the Loom reflection asks you which one went wrong most often. B treats a low rate as normal, when about 30% is the healthy starting point. C pads the count with names nobody has vouched for.
 
-**Q4. 10 asks producing 3 warm referrals is a 30% hit rate. Day 30 treats this as:**
-- A) A failure, since it should be 100%
-- B) A healthy baseline: above 40% means your script and moments are working (do more), below 20% means fix the moment, tone or angle (correct)
-- C) Irrelevant, since only closed cases matter
-- D) Dependent on the client's mood
+4. **It's Thursday of Week 5. You've closed no cases and made 4 asks. Tomorrow you have coffee with a warm contact who knows what you do but hasn't committed to anything. Should you ask?**
+ - A) No, since a contact who hasn't bought can't really recommend you
+ - B) No, wait until she's a client so the ask feels properly earned
+ - C) Yes, run FACT with an angle and end with the timeline close (correct)
+ - D) Yes, but by text afterwards so the coffee doesn't feel like work
 
-**Why:** 30% is the target for this week. Above 40% tells you you're asking at the right moments with the right specificity, so ask more often. Below 20% points to a problem with the ask itself, usually the moment (wrong timing, or over text), the tone (trailing off) or the angle (too generic), and the number is there to tell you which one to fix rather than to grade you.
+ **Why:** Anyone who's had a real conversation with you is fair to ask, even before they've bought anything, and warm contacts who haven't committed are one of the week's planned sources. D moves the ask to text, which doesn't count, because text asks tend to go vague and don't train your tone.
 
-**Q5. Which of these does NOT count as a valid ask for the gate?**
-- A) FACT Method at the end of a warm coffee
-- B) 10-Name script during admin paperwork at a closed case
-- C) *"Hey, let me know if anyone comes to mind!"* tossed in at the end of a text conversation (correct)
-- D) A follow-up coffee where you run FACT with a specific angle
+5. **It's Sunday afternoon. You have 9 real asks, and your last meeting just cancelled. A teammate says, "Count the full FACT you ran with your mentor last week." What do you do?**
+ - A) Count it, since it had the full FACT structure and a timeline close
+ - B) Report 9 honestly, and keep going until your 10th real ask is logged (correct)
+ - C) Text a FACT ask to a client tonight, since it's the same words anyway
+ - D) Count it as 10, since your 3 warm referrals show the skill is there
 
-**Why:** A throwaway text ask fails all three tests. It isn't spoken, so there's no tone practice. It has no FACT or 10-Name structure, so there's no specific angle. And it has no timeline, so it fades straight away. It feels like an ask because it contains the word "anyone", but it's the flat pattern from Day 27. The gate leaves it out so you can't fake the practice.
+ **Why:** A conversation with your mentor or a peer doesn't count, and Week 6 opens when your 10th real ask is logged, whatever day that is. A is tempting because the structure was all there, but a mentor run is rehearsal with nobody who could refer you. C swaps in a text, which tends to go vague and doesn't train your tone.
 
-**Q6. The honest-count rule says *"six real FACT asks beat 10 throwaways."* It exists because:**
-- A) Quality scores better in reviews
-- B) 6 real asks build the actual skill, while 10 fake ones build false confidence that falls apart in Week 6 (correct)
-- C) 6 is the minimum legal requirement
-- D) The mentor prefers smaller numbers
+6. **During the admin, a client writes 11 names and circles one, a colleague. Next day she texts, "Told him about you, he's keen, here's his number." What do you log as warm referrals from her?**
+ - A) All 11, since she wrote every one of them down for you in the admin
+ - B) None, since names from the 10-Name sheet never count as warm
+ - C) None yet, since you haven't met the colleague or even spoken to him
+ - D) Just the colleague, who's vouched for and agreed to hear from you (correct)
 
-**Why:** The number only stands in for the practice. If you haven't built the skill, Week 6 (or Week 8's pitch practice, or Week 9's closing) exposes the gap straight away, and you have to go back and fill it after spending Week 5 counting. An honest 6 leaves you with a real skill. A padded 10 leaves you with nothing.
+ **Why:** A warm referral has a name, a way to reach them that the friend agreed to share, and a recommendation, and only the colleague has all three. A is tempting because it's the biggest number, but a batch nobody has vouched for one by one is a list of cold leads. B goes too far, since one name from the sheet turns warm once the client vouches for him and he agrees.
 
-**Q7. A warm referral needs all of these EXCEPT:**
-- A) A name (first and last, or enough context)
-- B) A way to reach them (phone, IG, email) that the friend agreed to share
-- C) A recommendation: the referrer has told the friend and they're happy to hear from you, or the referrer has committed to ask them within 48 hours
-- D) A signed engagement letter from the referred prospect (correct)
+7. **Your teammate reaches 10 by sending FACT asks on WhatsApp, each with a Saturday follow-up, and moves on. What's she most likely to find in her next face-to-face asks?**
+ - A) No easier, since texting didn't train how she sounds when she asks live (correct)
+ - B) Much easier, since she's already gone through all the FACT words ten times
+ - C) More names, since her texts have already warmed up those same contacts
+ - D) Smoother, since writing the asks out was the hardest part of the skill
 
-**Why:** A, B and C are what make a referral warm. D belongs to the closing stage, and a referral doesn't need to have bought anything, or even met you, to count as warm. The recommendation separates warm from cold: a name and number nobody vouched for is a cold lead however you got it. The 48-hour window keeps the introduction fresh.
+ **Why:** The 10 asks are practice for the live ask, and text asks tend to go vague and don't train your tone, which is why only spoken ones count. B is tempting, since she has used the words, but tone is what a live ask needs and texts don't build it. D treats the wording as the skill, when the week trains saying it out loud.
 
 ## Related
 

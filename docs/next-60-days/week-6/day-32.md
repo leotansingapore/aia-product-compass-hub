@@ -168,61 +168,61 @@ Avoid procedural closes with a D, where you walk through each step in order, bec
 
 ## Quiz
 
-**Q1. With a D profile, the 5-minute scan should look for:**
-- A) Warm smile, open body language, story-telling
-- B) Direct eye contact, fast pace, bottom-line questions, efficient clean-cut dressing (correct)
-- C) Frowning when thinking, process-oriented questions, detailed note-taking
-- D) Shy posture, soft voice, agreeable answers
+1. **Ten minutes in, a prospect, 44, who runs a logistics firm, cuts you off: "Okay, the CI and the savings plan make sense. Let's do it." You still had two slides on why you picked those amounts. What do you do?**
+ - A) Finish the two slides quickly so he knows exactly why you chose those amounts
+ - B) Move to the next step: what you need from him to set it up, and how he'll pay (correct)
+ - C) Ask if he's sure, since a decision made this fast might be one he regrets later
+ - D) Suggest he sleeps on it, and book Thursday evening to go through the forms
 
-**Why:** Option A describes an I, option C a C profile and option D an S. D signals are about speed, directness and results. If you're looking, you'll notice them almost at once: they walk in with momentum and ask *"so what do we need to decide today?"* in the first 2 minutes.
+ **Why:** When a D says "let's do it", the decision is made. Re-explaining or checking if he's sure plants a doubt that wasn't there and can talk him back out of it. A feels thorough, but to a D it sounds like a re-pitch.
 
-**Q2. The worst move you can make with a D after they've said *"okay, let's do it"* is:**
-- A) Move to the next step immediately
-- B) Re-pitch or re-explain why the decision is a good one (correct)
-- C) Thank them
-- D) Send the paperwork that evening
+2. **Your agency manager, a strong D, stops you after the morning meeting: "How's your pipeline looking?" You have 12 prospects, 3 close to signing, and one tricky case you've spent days on. What do you say first?**
+ - A) Start with the tricky case, since it shows him how hard you've been working
+ - B) Take him through the month from the start, building up to where you are now
+ - C) Say it's hard to call yet, since a lot depends on how the next few weeks go
+ - D) Give him the bottom line: 12 prospects, 3 close to signing, then the detail (correct)
 
-**Why:** D's decide fast and expect you to respect it. Re-pitching sounds like *"are you sure?"*, which plants doubt that wasn't there, and it can talk them out of the decision. Move on to the next step (*"Great. Here's what I need from you..."*) so the decision stands and things keep moving.
+ **Why:** A D wants the bottom line in your first sentence and the detail only if he asks. A long build-up makes you look like you're hiding something or don't know where you stand. A feels like proof of effort, but to a D it's a story before the point, and C hedges, which sounds unsure.
 
-**Q3. A D says *"this is taking too long."* The best response is:**
-- A) Apologise and keep going at the same pace
-- B) Cut to the 3 things that matter most and move the rest to email (correct)
-- C) Explain why thoroughness matters
-- D) Offer to reschedule
+3. **A D prospect, 39, says: "Just tell me what this par plan will be worth in 20 years. One number." What do you show him?**
+ - A) Both illustration rates plus the guaranteed values, and say neither rate is promised (correct)
+ - B) The higher illustrated rate only, since he asked for just one number and wants it fast
+ - C) The lower illustrated rate only, since a single cautious figure can't oversell it
+ - D) The figure you think is most likely, and leave the rest for an email later on
 
-**Why:** Option A ignores what they told you, option C defends a process the D doesn't care about, and option D stops the meeting cold. With B you take the feedback seriously, shrinking the rest of the agenda to what matters and offering email for everything else, which is the kind of pace change a D respects.
+ **Why:** A D thinks in scenarios, so one number looks like you haven't tested the plan. Show both illustrated rates, say clearly that neither is guaranteed, then show the guaranteed values he gets even if the projections don't happen. B gives him what he asked for, but it's the best case on its own, and a D respects the downside figure most.
 
-**Q4. A D runs out of patience quickly. In the first few minutes of a meeting, the D is judging:**
-- A) How much you'd charge per hour
-- B) *"Does this person know what they're doing?"* and *"Are they going to waste my time?"* (correct)
-- C) Whether you'd be a good friend
-- D) Your family background
+4. **A D prospect asks whether to take the higher or the lower CI sum. You think the higher one fits, though it squeezes his cash flow a little. Which reply fits him best?**
+ - A) "It depends on your situation. We could consider either, maybe the higher one."
+ - B) "Both are fine. Let me take you through how each one works, then you decide."
+ - C) "I'd go with the higher one. It's tighter on cash flow. Can you live with that?" (correct)
+ - D) "I'd go with the lower one, so the premium never feels like a stretch for you."
 
-**Why:** A D's first filter is competence and efficiency. Warmth is optional, and stories only help if they prove you know your stuff. If the first 2 to 3 minutes don't show both, the D checks out and the rest of the meeting is a formality.
+ **Why:** A D wants your call first and the caveat after, so the recommendation comes up front and the trade-off follows as a question. A is honest about the trade-off but sounds unsure, and a D reads that as not knowing. D sounds decisive, but it isn't what you think fits him.
 
-**Q5. Hedging fails with a D because:**
-- A) D's dislike the word "maybe" specifically
-- B) *"Maybe,"* *"it depends,"* *"we could consider..."* sounds unsure; even when there are real trade-offs, a D wants the recommendation first and the caveat after (correct)
-- C) D's take it personally
-- D) It's considered bad manners
+5. **On a review call, a D client says: "I've got ten minutes and this is dragging." You still have five items to cover. What's your best move?**
+ - A) Apologise, then rush through all five items before his ten minutes run out
+ - B) Explain briefly why each of the five items matters before you carry on with them
+ - C) Offer to end the call now and book a longer slot next week to go through it all
+ - D) Cover the three items that matter most to him now and put the rest in an email (correct)
 
-**Why:** A D wants your recommendation delivered with confidence, with the trade-offs attached. *"I'd go with A. The main trade-off is X, which matters if Y applies"* gives them a clear call and is still honest about the trade-offs. *"Maybe A or maybe B, depends on your situation"* sounds like you don't know, and trust drops fast.
+ **Why:** A D who says it's dragging is asking you to change the pace. Cutting to what matters most and moving the rest to email takes that seriously. A keeps the same agenda and only talks faster, and C stops the meeting when he only asked you to speed up.
 
-**Q6. When you show a D the range of outcomes, you should include:**
-- A) Just the middle case
-- B) Both illustrated projection rates, the guaranteed values and the downside; the downside figure earns their respect (correct)
-- C) Only the higher projection
-- D) A single number with no context
+6. **A D prospect insists he'll just save his way through any illness, so he doesn't need CI cover. Your fact-find shows his savings would last about a year without income. How do you raise it?**
+ - A) "Actually, that's wrong. Your savings won't come close to covering a CI claim."
+ - B) "One thing to consider: your savings would last about a year. What happens then?" (correct)
+ - C) "Fair enough, it's your call. Let's leave CI out and just focus on the savings plan."
+ - D) "Let me tell you about a client who thought the same thing, and what happened."
 
-**Why:** D's think in scenarios, so showing only one case looks like you haven't thought it through. Showing the downside and the guaranteed values tells them you've already tested the plan. Take the figures from the benefit illustration, which uses the LIA illustration rates, and say plainly that projections aren't guaranteed.
+ **Why:** A D hates being challenged head-on, so "one thing to consider" raises the gap without a fight, and the question lets him work out the answer himself. A is right on the facts, but "that's wrong" turns it into a contest he'll want to win. C drops a real gap just to keep him happy.
 
-**Q7. A D raises their voice mid-meeting about something frustrating. The best move is:**
-- A) Match their volume to show you can stand your ground
-- B) Stay calm and measured; it's rarely about you and usually passes (correct)
-- C) End the meeting
-- D) Apologise profusely
+7. **A D client asked about a claims detail you weren't sure of, and you said you'd get back to him by Friday. It's now the Tuesday after and you haven't. What's most likely?**
+ - A) He trusts you a bit less, as a broken promise costs more than not knowing (correct)
+ - B) He forgets about it, since a D cares about the big picture more than details
+ - C) He respects that you took time to check, since a D values getting it right
+ - D) He chases you for it, and the matter closes once you finally send the answer
 
-**Why:** A D's outburst is usually about whatever they're impatient with, like a policy, a delay or some red tape, and matching their volume only makes it worse. Stay calm and it blows over, and the D often carries on as if nothing happened. Apologising for something you didn't cause (option D) comes across as weak and costs you some of the trust you've built.
+ **Why:** A D will forgive you for not knowing something on the spot, but not for a promise to find out that you never keep. Competence is one of the two things a D judges you on, and a missed date answers that badly. B is tempting because a D does think big picture, but this is about whether you deliver.
 
 ## Related
 

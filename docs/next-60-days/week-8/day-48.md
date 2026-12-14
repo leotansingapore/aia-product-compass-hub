@@ -151,61 +151,61 @@ If the recording is poor (bad audio, cut off), re-record before you submit.
 
 ## Quiz
 
-**Q1. The 8-dimension self-review is there to:**
-- A) Give you a pass or fail
-- B) Show the 2 or 3 dimensions where your pitch is weakest, so Week 9 and after can focus on them (correct)
-- C) Build a portfolio for future advisors
-- D) Check you remembered everything from Weeks 1 to 8
+1. **Before a live pitch, your teammate asks a prospect, 39, "Mind if I record this? Just standard practice." She shrugs and says okay, and he records openly. What did he get wrong?**
+ - A) Nothing, since she said yes before he started and he recorded in the open
+ - B) He didn't say what it's for, so her okay wasn't consent to a stated purpose (correct)
+ - C) He needed her yes in writing, since a spoken okay doesn't count as consent
+ - D) He should have filmed only himself, so her consent wasn't needed at all
 
-**Why:** No first integrated pitch scores 40. The review tells you where to put your effort next. If DISC match is 2 out of 5 and feature-to-benefit is 4 out of 5, you know which one to work on next week.
+ **Why:** Under the PDPA a recording of her is personal data, and consent is given for a stated purpose, so you tell her it's for your own training review with your mentor. A is tempting because he did ask and recorded openly, but "standard practice" tells her nothing about where the tape goes.
 
-**Q2. Why does the take have to be continuous?**
-- A) It looks more cinematic
-- B) It forces you to handle the moments that go off script, which is the real skill, instead of stitching together polished pieces (correct)
-- C) Loom requires it
-- D) It makes the pitch shorter
+2. **A prospect, 50, agreed to be recorded for your training review with your mentor. After the review, a teammate asks for the clip so he can learn from your close. What do you do?**
+ - A) Send it, since she agreed to the recording and he's on your own team
+ - B) Send it with her face blurred, so nobody watching can identify her
+ - C) Keep it a month for him to watch, then delete it once he's done so
+ - D) Say no and delete it, since she agreed to your mentor review only (correct)
 
-**Why:** The test is whether you can put it all together live. That means you recover from mistakes, hold the silences, deal with whatever the prospect throws at you and move between sections without a break. Re-recording pieces until each one is perfect trains a different skill.
+ **Why:** She agreed to one purpose, so the lesson says to share a client recording only with your mentor and delete it once you've both reviewed it. A is tempting because he's a teammate, but her consent never covered him. Blurring her face in B still leaves her voice and her words on the tape.
 
-**Q3. How do you work out your Week 9 priorities from this recording?**
-- A) Just start Week 9 at Day 49 and go in order
-- B) Note the 2 or 3 dimensions that scored lowest, then focus on the Week 9 lessons that address those gaps (correct)
-- C) Ask your mentor what to focus on
-- D) Close the case first
+3. **A teammate records his simulation in five parts, redoing each until it's clean, then stitches them together. What's he most likely to find in his next real pitch?**
+ - A) Each part goes well, but he struggles to recover when it goes off script (correct)
+ - B) He's sharper all round, since each part was practised until it was right
+ - C) No real difference, since the content he practised is exactly the same
+ - D) He runs over time, since stitched takes hide how long a pitch really is
 
-**Why:** The lessons run in order, but where you put your weight should depend on you. A pitch with a strong close and weak objection handling gets more from Days 52 to 53 than from Days 49 to 51. A pitch that stalled before any objection came up needs the Iceberg work.
+ **Why:** Real pitches happen in one go, so you have to recover from mistakes, hold the silences and move between sections without a break. Re-recording pieces until each is perfect trains a different skill. B is tempting because polished parts feel like progress.
 
-**Q4. The 8 dimensions of the self-review include all of these EXCEPT:**
-- A) Intent statement
-- B) Tonality
-- C) DISC match
-- D) The prospect's closing ratio (correct)
+4. **After one viewing, your teammate scores his first integrated pitch 39 out of 40 and says he's ready for real cases. What do you suggest?**
+ - A) Agree, since a score of 34 and above means ready for real cases
+ - B) Move straight on to Week 9, since he has so few gaps left to fix
+ - C) Watch it twice, rescore with evidence, and find his 3 lowest scores (correct)
+ - D) Re-record until he gets a clean 40, so the score has no gaps at all
 
-**Why:** The 8 dimensions are intent, tonality, DISC match, hot-button callback, angle clarity, feature-to-benefit, close and silence. A closing ratio is an outcome, and the self-review is about your delivery, so it scores what you did rather than how one prospect happened to respond on the day.
+ **Why:** A near-perfect first score usually means the scoring wasn't honest, and one viewing isn't enough to score the detail. Each score needs evidence, and the point is to find the 3 lowest. A is tempting because 34 and above is the ready band, but the band only means something if the scores are honest.
 
-**Q5. You honestly score your first integrated pitch at 30 out of 40. What does that mean?**
-- A) You failed the gate
-- B) The pitch is competent, with 1 or 2 dimensions that need focused work, which is exactly what Week 9 uses (correct)
-- C) You must re-record immediately
-- D) You're not ready for real clients
+5. **The prospect in your recorded live pitch signed on the spot. Your teammate says that makes your Close score a 5. What's wrong with that?**
+ - A) Nothing, since a signed case is the clearest proof the close worked
+ - B) The review scores what you did, and one prospect's yes is an outcome (correct)
+ - C) Only simulations count for the Close score, so live pitches are left out
+ - D) The Close score has to wait until the policy is actually issued
 
-**Why:** 27 to 33 is the competent band: the pieces are working together, with specific weak spots for Week 9 to target. A 40 on a first attempt usually means the scoring wasn't honest.
+ **Why:** The self-review scores your delivery, such as whether the close suited the profile and whether you both put the next step in your calendars. A closing ratio is an outcome, which is why it isn't one of the dimensions. A is tempting, but how one prospect responded on the day doesn't tell you how well you closed.
 
-**Q6. The target length for the Day 48 recording is:**
-- A) Under 3 minutes
-- B) 8 to 15 minutes, which is short enough to review properly and long enough to show the whole flow (correct)
-- C) Exactly 60 minutes
-- D) As long as possible
+6. **Your total is 29, with Close at 2 and Feature-to-benefit at 2, and the objections went fine. How do you plan Week 9?**
+ - A) Put most of your time into the Week 9 lessons on closing (correct)
+ - B) Read Week 9 straight through, giving every day equal time
+ - C) Focus on the objection-handling days, since pitches fail there
+ - D) Re-record the whole pitch first, before you start any of Week 9
 
-**Why:** Under 8 minutes you can't fit in feature-to-benefit, the hot-button callback and the close without cramming. Over 15 minutes, you'll watch it once and never again, and reviewing it properly is the point.
+ **Why:** Where you put your weight should follow what the recording showed, and a weak close points to the closing lessons. B is tempting because the lessons run in order, but reading straight through ignores what the recording told you. D is for totals below 27.
 
-**Q7. The single-take rule (no editing) exists because:**
-- A) Editing isn't allowed for compliance reasons
-- B) A continuous pitch makes you recover from mistakes, hold silences and move between sections, which is the real skill (correct)
-- C) Edited recordings look unprofessional
-- D) Editing software isn't available
+7. **You're setting up a simulation with your mentor. Which plan gives you a recording you can learn the most from?**
+ - A) Let your mentor improvise the prospect, so every moment is a surprise
+ - B) Film in casual clothes, phone in hand, since it's only a practice run
+ - C) Keep it to 5 minutes, so you can rewatch it several times over
+ - D) Agree a profile and hot button first, and set it up like a real meeting (correct)
 
-**Why:** Real pitches happen in one go. If you practise by re-recording segments until each is perfect, you get good at isolated moments and not at the whole meeting. In a continuous take you make a mistake, recover and carry on, and that recovery is what holds up in front of a real prospect.
+ **Why:** Agreeing the profile and a believable hot button gives the pitch something real to work with, and a real-meeting setup means the tape shows what a real meeting would. A is tempting because surprises feel realistic, but without an agreed profile you can't judge your DISC match. C is too short to fit feature-to-benefit, the callback and the close.
 
 ## Related
 

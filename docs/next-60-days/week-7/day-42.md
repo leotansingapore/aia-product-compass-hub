@@ -161,61 +161,61 @@ If one of the 3 doesn't qualify (a repeated profile, or no clear hot button), ba
 
 ## Quiz
 
-**Q1. The 3 pitches for this gate must vary:**
-- A) Only the profile, with the same hot button across all 3
-- B) Only the hot button, with the same profile across all 3
-- C) Both profile AND hot button across all 3 (correct)
-- D) Neither is strictly required
+1. **You plan three pitches of the same product: a D on dreams (retire at 55), an S on loved ones (her mum), a C on dreams (a year of travel). What's the problem?**
+ - A) Only one of the three can be a Loom, and the rest must be live
+ - B) One product across three pitches only tests one skill, so switch
+ - C) Pitches 1 and 3 share a hot button, so one of them won't count (correct)
+ - D) Nothing, since each pitch goes to a different DISC profile
 
-**Why:** The gate tests whether you can combine the pieces across the matrix. Three pitches to the same profile don't test DISC adaptation, and three on the same hot button don't test your range. Varying both makes you stretch, which is the point of a practice day.
+ **Why:** Pitches 1 and 3 are both built on dreams, so only one of them counts. The matrix needs three different profiles and three different hot buttons, so you stretch your range instead of repeating one motivator. B gets it backwards: the product can stay the same all three times, since the profile and hot button are what's being tested.
 
-**Q2. A recorded simulation with a mentor roleplay counts for the gate as long as it:**
-- A) Doesn't count, only live deliveries are valid
-- B) Includes all 4 elements (profile-matched opening, hot-button callback, visualisation, profile-matched close) in a 5-minute recording (correct)
-- C) Is over 10 minutes
-- D) Is mentor-approved in advance
+2. **Your simulated pitch to a C: an agenda with your assumptions, a callback quoting her "I can't afford to stop working", then a Procedural close and a booked follow-up. Your mentor calls it partial. What fixes it?**
+ - A) Swap the Procedural close for an Assumptive one, to show commitment
+ - B) Add an "imagine if" question that ties her worry to a real scenario (correct)
+ - C) Open with a warm story first, so the pitch feels less dry and formal
+ - D) Quote her a second time, so the callback lands more clearly with her
 
-**Why:** The skill being practised is putting the pieces together, and you can practise that without a live prospect. What matters is that all 4 elements show up in the recording. A simulation that's only the opening doesn't count. One that hits all 4 in 5 minutes does. Live is better when you can, but not required for all 3.
+ **Why:** The pitch has three of the four pieces: a C opening, a callback and a C close. The visualisation is missing, a concrete "imagine if" or past callback, and without it the pitch counts as partial. A and C would swap a piece that suits a C for one that suits a D or an I, and D strengthens a piece that's already there.
 
-**Q3. After Week 7, the missing piece for most new FCs is:**
-- A) DISC recognition speed
-- B) Hot-button activation
-- C) Building the pitch: the right questions, the sales angles and product analysis (correct)
-- D) Closing technique
+3. **Your teammate quietly recorded his live pitch on his phone so his mentor would have more to review. What's the real problem?**
+ - A) Recording her needs her clear consent, which he never asked for (correct)
+ - B) A live recording runs too long for a 15-minute mentor review
+ - C) Nothing, since only he and his mentor will ever watch the video
+ - D) The gate only takes Loom videos, so a phone recording won't count
 
-**Why:** Week 7 covers how to pitch. Week 8 covers what to pitch: the questions that surface the information you build the pitch on, the 4 sales angles (wealth, risk, legacy, lifestyle) that frame the recommendation, and reading the product closely enough to turn what you learned into a specific plan. Closing in depth (D) is Week 9. Without Week 8, hot-button pitches stay shallow because the Fact-Find wasn't deep enough.
+ **Why:** A recording of someone is their personal data, so it needs her clear agreement, and keeping it between him and his mentor doesn't change that. For a live pitch, the capture is notes straight after plus his own 2-minute reflection. B and D treat it as a format problem when the issue is consent.
 
-**Q4. Each pitch must demonstrate 4 specific integrations:**
-- A) Opening, middle, close, summary
-- B) Profile-matched opening, hot-button callback, visualisation, profile-matched close (correct)
-- C) Features, benefits, price, guarantee
-- D) Introduction, pitch, objection-handling, thank-you
+4. **Your next pitch is to an S-profile prospect, 58, whose hot button is her husband's health since his heart attack. Which opening fits?**
+ - A) "Bottom line, here's the plan for his care. Three decisions for you today."
+ - B) "Let me take you through my four assumptions first, then the numbers."
+ - C) "Can we take this slowly? I kept thinking of what you said about him." (correct)
+ - D) "You'll love this. One of my clients went through the exact same thing."
 
-**Why:** These four are what Weeks 6 and 7 built: an opening that matches the profile (Days 32 to 35), a callback that quotes the hot button (Day 38), a visualisation that ties it to a concrete scenario (Day 39), and a close that matches the profile (Day 41). A pitch missing any of them is partial.
+ **Why:** An S needs a slow start, asked with permission and some reassurance, and the callback to her husband ties the pitch to what she told you. A is a D opening and B is a C opening, so both miss her. D leads with a story, which is how you'd open for an I.
 
-**Q5. A pitch where profile is D and hot button is "Dreams/Goals (retire at 50)". The opening should:**
-- A) Start with a warm story about a client who retired early
-- B) Open bottom-line: *"Based on what you shared, you want to be done at 50, and here's the plan built for that. Three decisions for you today: A, B, C"* (correct)
-- C) Walk slowly through assurances about the plan
-- D) Present a structured agenda first
+5. **Your three Looms use the same fast, bottom-line delivery for the D, the S and the C, with only the details changed. What will your mentor most likely flag?**
+ - A) The callbacks, since they should land after the visualisation
+ - B) The closes, since all three profiles should get Procedural
+ - C) Nothing, since each Loom went to a different DISC profile
+ - D) That your delivery didn't really change from one to the next (correct)
 
-**Why:** A D gets the bottom line first. Option A's warm story is an I opening, option C's slow reassurance is an S opening, and option D's structured agenda is a C opening. The hot button (retire at 50) goes into the first sentence, so the profile match and the callback land together and the pitch opens with momentum.
+ **Why:** The mentor checks whether the pitch truly changed across the three profiles or the same delivery showed through. A bottom-line pace suits the D, but the S needs a slow, permission-asking start and the C needs a structured agenda. C is tempting because the matrix only asks for three profiles, but pitching to three profiles the same way doesn't test adapting to them.
 
-**Q6. "No two pitches share both profile AND hot button". Why this rule?**
-- A) It's a paperwork requirement
-- B) You're stretching across the matrix, not repeating. 3 pitches with the same profile would test one skill, while 3 different combinations test your breadth (correct)
-- C) Same profile across multiple pitches is confusing
-- D) It's about legal compliance
+6. **By Saturday you have two clean pitches. Your third, live to a D, never reached the close because he had to leave early. What now?**
+ - A) Log it as one of the three, since a real prospect heard the pitch
+ - B) Back-fill a simulation by Sunday, on an unused profile and hot button (correct)
+ - C) Hold your submission until you can pitch him again next week
+ - D) Log it with a self-score of 1 for the close, so your mentor can see it
 
-**Why:** The gate tests breadth. The same profile with 3 hot buttons shows range on one profile only, and the same hot button with 3 profiles shows adaptation on one motivator only. Varying both proves you can recombine the pieces, which is what real pitching needs.
+ **Why:** A pitch without its close is partial and doesn't count toward the three, so back-fill it with a simulation by Sunday. A and D both pad the count, even though D is open about the gap, and a clean simulation is worth more than a padded live pitch. C holds up Week 8 when a simulation fixes the gap now.
 
-**Q7. If one of your 3 pitches is a mismatch (same profile, or no clear hot button), the gate says:**
-- A) Pass anyway
-- B) Back-fill with a simulation by Sunday so you hit 3 valid combinations (correct)
-- C) Week 8 stays locked forever
-- D) Drop the whole exercise
+7. **In a pitch to a prospect, 35, your callback is, "Many parents worry about their family's future." What's the right note on it?**
+ - A) Good, since it's broad enough to land with nearly any prospect
+ - B) Fine, but move it to the end, just before you ask for the close
+ - C) Too generic: quote what she actually said about her own family (correct)
+ - D) Fine for an S or a C, who'd rather the pitch not get too personal
 
-**Why:** The honest-count rule from Weeks 4 and 5 applies. A mismatch isn't a failure, it just means one rep didn't meet the spec, and the fix is a back-fill (live if you can, simulation if not). Counting a repeated profile as valid on paper weakens the skill you're building. One clean simulation beats one padded live pitch.
+ **Why:** A callback works because it quotes something the prospect actually said, which is what your self-score and your mentor both check for. A line that fits any parent tells her you weren't listening to her in particular. A mistakes broad for safe, and D has no basis, since every pitch needs at least one explicit callback whatever the profile.
 
 ## Related
 

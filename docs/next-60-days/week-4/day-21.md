@@ -191,61 +191,61 @@ Use this when you have a specific life moment to anchor the survey ask on, such 
 
 ## Quiz
 
-**Q1. The purpose of the 4-question Market Survey is to:**
-- A) Actually gather market research data
-- B) Pitch AIA products over the phone
-- C) Give you an honest, low-commitment reason to call warm-market contacts that leads naturally into a meeting ask (correct)
-- D) Get referrals during the call
+1. **Your teammate calls a semi-warm ex-colleague and opens with "Can we meet for an hour so I can show you what I do?" She says she's busy. Why would the Market Survey have given him a better chance?**
+ - A) It hides that he's an FC until the end, so she can't refuse early
+ - B) It lets him explain the product on the call, so no meeting is needed
+ - C) She'd feel she owed him the meeting after helping with his survey
+ - D) Five minutes and four questions is an easy yes, and the ask follows (correct)
 
-**Why:** The survey is a real 4-question call, but its job is to turn *"can we meet?"*, which feels like asking a favour, into *"can I ask you 4 questions?"*, which is easier to agree to. Q4 is always the appointment ask, and the first three give it context. Pitching on the call (B) defeats the whole structure.
+ **Why:** People agree easily to a short survey, and five minutes is an easier yes than an hour, so the meeting ask at Q4 comes naturally once it's done. The survey is honest: you say what you do upfront, and it asks no favour. C sounds clever, but it turns the call into the favour the survey is built to avoid.
 
-**Q2. A Warm Up and an Educational Fact Find differ because:**
-- A) A Warm Up is shorter and an FHR is longer
-- B) A Warm Up is conversation only; an FHR has a financial-planning agenda that the prospect expects (correct)
-- C) A Warm Up is for close friends and an FHR is for strangers
-- D) They're the same thing with different names
+2. **On Q1, an old secondary-school friend says he has no plans and has never thought about it. He says yes to Q4, mostly because it'd be nice to catch up. What do you bring to the meeting?**
+ - A) Just yourself, for a catch-up with no iPad and no presentation (correct)
+ - B) The full Canned Sales Track, since he's admitted he has no cover
+ - C) The Fact-Find form, since a yes on Q4 means he's ready for an FHR
+ - D) A few product brochures, so he can see what plans are out there
 
-**Why:** A Warm Up does what it says: it warms up a relationship. No iPad, no presentation, no Fact-Find form. An FHR assumes the prospect has already shown interest and is ready to talk about their finances. Running the FHR agenda on someone who agreed to a Warm Up is the quickest way to lose a Semi-Warm contact.
+ **Why:** Let the answers decide: never having thought about planning, and saying yes to see you, marks a Warm Up. Presenting at a Warm Up burns the contact. B is the exact trap the lesson describes, a survey yes followed by the CST.
 
-**Q3. The prospect says *"not in the market right now."* The handler should end with:**
-- A) *"No worries, I'll leave you alone then."*
-- B) *"Would you be free Thursday or Saturday for 30 min?"* (correct)
-- C) *"When do you think you *will* be in the market?"*
-- D) *"Actually that's why you should meet me."*
+3. **On the call, a friend says, "My wife handles all our insurance." What's the best reply?**
+ - A) "No worries at all, I'll let you go then. Thanks so much for your time today."
+ - B) "Then you should meet me, because she might be missing a few things."
+ - C) "Fair, let's include her then. Would you both be free Thursday or Saturday?" (correct)
+ - D) "Got it. Could you ask her to give me a call when she has some time?"
 
-**Why:** Every Market Survey handler acknowledges, reframes and asks again, and the re-ask always ends with *"would you be free..."*. The point of the call is the meeting, and the objection usually means *"not yet"* rather than a flat no. A abandons the meeting, C sounds pushy without asking for anything, and D sounds slick enough to put people on guard.
+ **Why:** Every handler acknowledges, reframes and asks again, ending on "would you be free..." so the objection turns back into a yes or no on the meeting. D sounds polite, but it drops the re-ask and leaves the next step with someone who never spoke to you. B skips the acknowledgement and sounds pushy.
 
-**Q4. The 4 Market Survey questions run in this order:**
-- A) Products owned, happy with advisor, want to meet, email for records
-- B) Current coverage, last review, feeling about current service, appointment ask (correct)
-- C) Price, plan, purpose, partnership
-- D) Who, what, when, where
+4. **Your teammate's survey call: a short catch-up, he says he's newly licensed, asks Q1 to Q3, and when she says yes at Q4 he replies, "Great, I'll text you some slots." Which part needs fixing?**
+ - A) Saying he's newly licensed upfront, since it tips her off to a pitch
+ - B) Leaving the time open, when it should be set before he hangs up (correct)
+ - C) Asking about her current advisor, since it puts her on the spot
+ - D) Keeping the catch-up short, since a friend expects a longer chat
 
-**Why:** Q1 finds out whether they have anything. Q2 shows whether a review is overdue, which it often is. Q3 shows how they feel about their current advisor, and many people haven't heard from theirs in a while. Q4 comes last because by then you've earned a reason to meet, so shuffling the order breaks the logic.
+ **Why:** Once she says yes, the time gets fixed on the same call: the place, weekday or weekend, then two specific times to pick from. Texting slots later leaves the meeting unbooked. A is the honesty the survey is built on, since you say what you do upfront, and the catch-up is meant to be about 30 seconds.
 
-**Q5. After a prospect says yes to Q4, you should:**
-- A) Thank them, hang up and text later to confirm a slot
-- B) Fix the logistics on the same call: format, weekday or weekend, and two specific time options (correct)
-- C) Send them a calendar link
-- D) Ask for their assistant's email
+5. **Tonight you're calling your best friend from army days, whom you see every month, and a secondary-school classmate you last spoke to four years ago. Which script do you use with each?**
+ - A) The Market Survey for both, since it works for anyone you know
+ - B) The Attraction Script for both, since both of them know you
+ - C) The Market Survey for your army friend, Attraction for the classmate
+ - D) Attraction for your army friend, the Market Survey for the classmate (correct)
 
-**Why:** Every gap between the yes and a fixed slot is a chance to lose it, because by tomorrow they're back in their normal routine, *"let me check"* turns into *"I'll text you later"*, and then you're looking at a blue tick. Asking *"office or Zoom? weekday or weekend?"* locks the slot while the yes is fresh.
+ **Why:** With a close friend the survey feels stiff, so you can say plainly what you do. The classmate is Semi-Warm, and the four questions give you a reason to call after years of silence. A sounds safe, but it makes the call to your closest friend feel formal for no reason.
 
-**Q6. The prospect asks *"What's the idea?"* What's the Market Survey response?**
-- A) Launch into a full explanation of your process
-- B) *"To explain it properly I'd need to show you a few illustrations, and it doesn't come across the same over the phone. Would you be free Thu or Sat for 30 min?"* (correct)
-- C) *"I'll send you a brochure"*
-- D) *"It's something you really need"*
+6. **Your teammate knows the survey word for word. At Q2, the prospect says, "Actually, I've been meaning to get my policies looked at." He freezes, then reads Q3 as written. What would have helped him most?**
+ - A) Reading straight from the page, so he can't lose his place
+ - B) More drilling of the exact words, until he can say them all faster
+ - C) Knowing why each question is there, so he can reply and still ask (correct)
+ - D) Cutting Q3 from every call, so there's less script to remember
 
-**Why:** Explaining on the phone gives them the answer without the meeting, and verbal explanations rarely land anyway. B gives a real reason to meet (illustrations need to be seen, in person or on Zoom) and asks again. A over-explains, C hands the job to a brochure nobody reads, and D puts people on guard.
+ **Why:** Internalising means knowing what each question is for: Q2 shows whether a review is overdue, and Q4 is the ask. With that, he can answer what she said and keep the structure. B only polishes the words he already knows, and reading off the page kills rapport in the first 10 seconds.
 
-**Q7. "Memorise, internalise, naturalise" are three stages of learning the script. "Internalise" means:**
-- A) Read it 50 times
-- B) Know why each question is there: Q1 for discovery, Q2 for the review gap, Q3 for the relationship gap, Q4 for the ask (correct)
-- C) Record yourself saying it
-- D) Write it out by hand
+7. **Your teammate plans to call Semi-Warm contacts as "just catching up" and bring up the survey halfway through, so the Do Not Call rules won't apply. What's wrong with the plan?**
+ - A) The call is still for his business, and hiding that breaks the survey's honesty (correct)
+ - B) Nothing, since a call that opens as a catch-up counts as a personal one
+ - C) Only the order, since the survey questions should come before any catch-up at all
+ - D) Nothing, as long as every name on his list is someone he already knows
 
-**Why:** Memorising is the words. Internalising is the purpose. Once you know why each beat is there, you can handle answers that go off script without losing the structure. A prospect might jump ahead at Q2 or object at Q3, and if you know what each question is for you recover naturally. If you've only memorised the words, any detour sinks the call.
+ **Why:** A call to build his practice is a business call however it opens, so the DNC rules still apply, and he should check with compliance before the block. The survey works because you say what you do upfront, with nothing hidden, so saving it for halfway throws that away. C gets the order wrong, since the script opens with a short catch-up and then the agenda.
 
 ## Related
 

@@ -231,61 +231,61 @@ Most new FCs skip step 5. They hear the answer, nod and move to the next questio
 
 ## Quiz
 
-**Q1. The 2 axes this course uses to sort the DISC profiles are:**
-- A) Confidence / humility and openness / closedness
-- B) Thinker vs Feeler, and Fast/outgoing vs Slow/reserved (correct)
-- C) Competence / warmth and dominance / submission
-- D) Extroversion / introversion and agreeableness / disagreeableness
+1. **Three minutes into a first meeting, a prospect, 38, has walked in briskly, asked "what do I need to decide today?" and said "let's skip the small talk". He's wearing a plain polo. What do you do?**
+ - A) Wait until all six signals agree before you change anything about your pace
+ - B) Read the plain polo as a C signal and slow down until you know more
+ - C) Commit to D and pick up the pace, ready to revise if a signal disagrees (correct)
+ - D) Ask him which DISC profile he'd pick for himself, then work from his answer
 
-**Why:** D and C are Thinkers, I and S are Feelers. D and I are Fast, S and C are Slow. Each profile is one quadrant of the two axes. Remembering the axes lets you place someone faster than memorising 4 separate profile cards.
+ **Why:** His walk, his bottom-line question and his words all point the same way. Three signals is enough to commit by minute 5. You can still revise if a later signal disagrees. Waiting for all six (A) burns the window, and dress (B) is the weakest signal, shaped more by job and budget than by personality.
 
-**Q2. D and C are both strong-headed and insistent. The difference is:**
-- A) D is male, C is female
-- B) D insists on the result; C insists on the principle (correct)
-- C) D insists louder; C insists more quietly
-- D) They're actually the same thing
+2. **A prospect, 46, has pushed back on almost every point. Then he says: "I know the other agent could get this done faster, but I want it done the proper way, every form checked." What does that tell you?**
+ - A) Likely a C who insists on principle, so bring the documents and the process (correct)
+ - B) Most likely a D who wants control, so give him the bottom line and two options
+ - C) An S who's afraid of being pushed, so slow down and tell him there's no rush
+ - D) An I who needs to like you first, so spend more of the meeting on rapport
 
-**Why:** Both dig in under pressure, on different things. D cares about the outcome and getting it done, while C cares whether it's correct, fair and done by the book. Offer a shortcut that gets the result but bends the rules, and D takes it while C refuses. It matters at the close, where you pitch results to a D and rigour to a C.
+ **Why:** A D and a C both dig in, so stubbornness alone doesn't decide it. The reason does: he turned down a faster route to get it done properly, and insisting on principle over the result points to a C. B is the tempting read because he's been forceful, but a D would take the faster route if it got the result.
 
-**Q3. A common reason advisors lose meetings they should have won is:**
-- A) Product knowledge gaps
-- B) Weak objection handling
-- C) They sell the way *they* like to buy, instead of the way the *prospect* buys (correct)
-- D) Not enough closing technique
+3. **You're an I-profile FC. Your prospect, 41, speaks slowly, asks "how did you get this figure?" and takes careful notes. You open with a long story about your uncle's stroke. What's most likely to happen?**
+ - A) She warms to you, since a true story builds trust with most people you meet
+ - B) She asks for a second meeting, since stories make advice easier to remember
+ - C) She opens up about her own family, and the fact-find goes a lot faster
+ - D) She tunes out waiting for facts, and your recommendation lands weaker (correct)
 
-**Why:** Every advisor has a default style, and things flow easily with prospects who share it. With the opposite type, your default feels foreign to them: a fast D feels pushy to an S, a story-driven I feels flighty to a C. Knowing your own default is what lets you adjust when the prospect is different.
+ **Why:** Her signals point to a C: a slow pace, why and how questions and careful notes. An I-profile FC reaches for stories because that's how they like to buy. To a C the story feels fluffy, so she waits for the facts. A sounds fair because the story is true, but it's still the wrong delivery for her.
 
-**Q4. I and S profiles are both warm and empathetic. The practical test that tells them apart:**
-- A) I is male, S is female
-- B) Tell them a mildly sad story: the I reacts visibly and shares a similar story; the S nods quietly and might say *"oh... that's hard"* (correct)
-- C) I cries more easily
-- D) S never shares emotion
+4. **A prospect, 33, has been warm and kind all evening, and you can't tell if she's an I or an S. She mentions a colleague who was retrenched last month. What's the most useful thing to watch?**
+ - A) Whether she brings up money worries of her own straight after telling it
+ - B) How much feeling she shows, and whether she shares a story of her own (correct)
+ - C) Whether she asks more questions about the plan than about you
+ - D) What colour she's wearing, and how bright or plain her outfit is
 
-**Why:** Both are Feelers. The difference is how much they show. The I shows it with a bigger smile and volunteers feelings, while the S keeps it in and you have to ask. A mildly sad story brings that gap out straight away.
+ **Why:** An I and an S both care about people, so warmth won't separate them. The difference is how much they show: an I reacts visibly and often tells a similar story, while an S nods quietly and keeps it in. D leans on dress, the weakest of the six signals.
 
-**Q5. One signal you're with a D in the first 5 minutes:**
-- A) They laugh at your first joke
-- B) They ask *"what's the bottom line?"* or *"what do I need to decide today?"* within the first 2 minutes (correct)
-- C) They sit quietly with arms crossed
-- D) They take detailed notes
+5. **On a phone call, a reserved prospect gives little away. You ask the animal question and she says: "An elephant, because I think things through and check the details before I move." What do you take from it?**
+ - A) Probably a C, because her reason is about thinking and checking details (correct)
+ - B) An S is likelier, since the elephant sits with the loyal, family animals
+ - C) Read it as a D, since she sounds very sure about how she likes to work
+ - D) Nothing yet, as one answer over the phone can't tell you anything
 
-**Why:** D's tend to show themselves early with bottom-line questions. Laughing and telling stories (A) points to an I, sitting quietly (C) to an S, detailed notes (D) to a C. A quick *"let's cut to it"* in some form is the D's usual opening move, and it's a strong reason to switch into D mode, alongside two other signals.
+ **Why:** The animal itself tells you little. The reason tells you a lot: thinking things through and watching the details is how a C explains her pick, even though an elephant often comes with loyalty reasons from an S. Check the read against one or two more questions spread through the call before you lean on it.
 
-**Q6. A C-profile prospect asks *"what if [specific edge case]?"*. The right move is:**
-- A) *"That's unlikely to happen"*
-- B) Walk them through exactly what happens in that scenario with the policy document open; if you don't know, say *"I'll email you the exact clause by Monday"* and do it (correct)
-- C) Dismiss the question as overthinking
-- D) Answer vaguely to keep momentum
+6. **A teammate's plan for a first meeting with a prospect, 36, he's never met: sit down, show the CI gap with numbers right away, then ask about her family and work at the end if there's time. What's wrong with it?**
+ - A) Nothing, since showing the gap early proves he's done his homework
+ - B) Family questions belong in a second meeting, so this one should stay short
+ - C) He should open with a compliment in the first three seconds instead
+ - D) He jumps to Convince before Connect, so she's likely to feel rushed (correct)
 
-**Why:** C's ask about edge cases because they want to understand the downside, and they aren't trying to trap you. Brushing the question off costs you trust. Answer precisely from the clause, or say honestly that you'll check and give a date. Sending that email by Monday is what earns a C's trust, and a vague answer (D) is what loses it.
+ **Why:** Connect comes first in every first meeting: smile, give a sincere compliment, ask about them, then listen and acknowledge what they say. Going straight to the numbers is the usual new-FC slip, and the prospect feels rushed and shuts down. C fixes the order but breaks the first compliment rule, because a compliment in the first three seconds sounds scripted.
 
-**Q7. If you're a fast-paced D yourself and the prospect is an S, what's your first adjustment?**
-- A) Speed up to show expertise
-- B) Slow your pace by about 20%, leave silence after their answers, and don't rush to the next question (correct)
-- C) Switch to a C-profile approach
-- D) Hand the meeting to a colleague
+7. **You've read a prospect, 50, as an S: quiet, patient, and he's cared for his mother for ten years while holding the same job. Which compliment fits him best?**
+ - A) "You've built something impressive here, that's a big result at your age."
+ - B) "You've got such great energy, I can see why people like being around you."
+ - C) "Ten years caring for your mum while holding the same job, that says a lot." (correct)
+ - D) "You've clearly done your research, most people don't think this carefully."
 
-**Why:** Pace is the adjustment that matters most across profiles. At D speed an S feels pressured. What they're missing is permission, and more information won't supply it. An S engages once they feel safe, and slowing down, pausing longer and giving them time to think gets them there. You'll practise this live in Week 7.
+ **Why:** An S likes to be recognised for consistency and dependability, and ten years of caring for his mother is exactly that. A praises a result, which suits a D, and B praises energy, which suits an I. D credits careful thinking, the compliment a C wants.
 
 ## Related
 

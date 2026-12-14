@@ -176,61 +176,61 @@ Never use an assumptive close with an S, who will hear "credit card or bank tran
 
 ## Quiz
 
-**Q1. The hardest part about spotting an S profile is:**
-- A) They look like D's
-- B) They volunteer the least, so you have to read quiet signals (correct)
-- C) They dress exactly like C's
-- D) They don't exist in financial services
+1. **A prospect, 52, arrives in a bright patterned dress. She sits back, speaks softly with long pauses, and asks "what kind of answer are you looking for?" when you ask about her plans. How do you run the next 15 minutes?**
+ - A) Slow down, let the pauses sit, and ask about her family before any agenda (correct)
+ - B) Match the bright dress with more energy, a few stories and a quicker pace
+ - C) Give her the bottom line first, then two options so she stays in control
+ - D) Open with detailed tables, since checking your question marks her as a C
 
-**Why:** D's show themselves with speed, I's with volume and C's with analytical questions. An S is quiet, deferring and polite, so you have to notice what isn't happening: long silences they're comfortable with, hedged questions, answers that trail off into *"anything lah."* Treating an S like a D is one of the most common misreads.
+ **Why:** Her body, pace and deference all point to an S, and dress is the weakest signal on its own. An S is checking whether you're safe, so 10 to 15 minutes of real interest in her before the agenda is normal. B follows the dress over three stronger signals, and an S rushed to a faster pace stays wary for the rest of the meeting.
 
-**Q2. Pressure tactics fail with an S because:**
-- A) They're immune to FOMO
-- B) *"Don't push me"* is a core trigger; pressure leads to either quiet withdrawal or a polite fake yes that falls apart within days (correct)
-- C) They don't have money
-- D) They never decide at meetings
+2. **A prospect, 45, a quiet canteen supervisor in plain clothes, gives you her household income and says she can set aside $600 a month. Your fact-find supports CI cover at about that budget. What do you present?**
+ - A) A smaller plan at around $300 a month, so she never feels stretched by it
+ - B) Two cheap options first, then the bigger plan only if she asks about more
+ - C) The plan her stated $600 budget supports, then let her say what to trim (correct)
+ - D) Ask what she thinks people like her usually spend, then match that figure
 
-**Why:** A D may respond to urgency because they like to decide fast. An S hears the same words as an attack and usually agrees on the spot to keep the peace, then goes quiet for weeks, and you've lost them either way. If a real deadline exists, state it with room to breathe (*"there's no rush, but just so you know..."*), and never as an ultimatum.
+ **Why:** A quiet, modest manner tells you very little about what an S can afford. Base the plan on the fact-find, meaning her income, her commitments and the budget she gave you, then let her trim it. A feels kind, but it's you deciding her budget for her, and she ends up under-covered.
 
-**Q3. An S says *"I'm not ready."* The best next step is:**
-- A) Explain why now is the right time
-- B) Agree and take the meeting off the calendar
-- C) Gently ask what *ready* would look like (the monthly amount, more time, a specific concern) and respect whatever comes up (correct)
-- D) Refer them to a different advisor
+3. **You're 50 minutes into a planned 60-minute meeting with an S prospect, 43, and haven't shown the plan yet. Her quoted premium rate really does change in 4 days. What do you do?**
+ - A) Go through the plan fast in the last 10 minutes so she can sign before then
+ - B) Book a second meeting before the change, and mention the date with room to decide (correct)
+ - C) Book the next meeting for after the change, so the date never feels like pressure
+ - D) Tell her she'll lose the rate unless she decides tonight, since it's a real date
 
-**Why:** *"Not ready"* usually stands in for a concern the S hasn't put into words, or a need for more reassurance. Pushing past it (A) makes them withdraw, and giving up (B, D) walks away from a likely future client. Ask gently what would make them feel ready, respect the answer (often something small like timing or talking to their spouse) and agree a soft date for the next step.
+ **Why:** Squeezing the plan into 10 minutes leaves an S dizzy, so split the meeting, and a real deadline can be mentioned as long as she has room to decide. A feels efficient, but an S who feels rushed often agrees on the spot and then goes quiet. C keeps the pressure off by costing her the rate, a real fact she'd want to know.
 
-**Q4. With an S, when they pause, the best move is:**
-- A) Fill the silence with another question
-- B) Leave the silence and let them think; their pauses mean they're engaged (correct)
-- C) Assume they've checked out
-- D) Move to the next section
+4. **You've walked an S prospect, 41, through the plan. She's nodded and smiled throughout but said little. You say "Great, so GIRO or credit card?" What's most likely?**
+ - A) She signs, since nodding all the way through showed she agreed with the plan
+ - B) She asks for a few days, then comes back with clear questions about the plan
+ - C) She tells you straight away that she isn't ready, and explains her concern
+ - D) She goes along with it to keep the peace, then disappears for some weeks after (correct)
 
-**Why:** An S thinks things through internally, so a long pause usually means they're working it out. Filling the silence (A) takes away the thinking time they need. Assuming they've switched off (C) makes you rush past the moment they might have said yes. Matching their pace means sitting with silence, which feels wrong to D's and I's and builds trust with an S.
+ **Why:** With an S, silence and nodding don't mean agreement, and an assumptive close like this one feels like pressure. She'll pretend to agree to keep the peace and then go quiet. C is what you want from her, and it only comes out once you give her permission to say no.
 
-**Q5. Guessing an S's budget from how modest they seem, and pitching a smaller plan than the fact-find supports, is:**
-- A) Respectful, because they seem modest
-- B) Your blind spot; a quiet manner says little about what they can afford, so recommend what the fact-find supports and let them trim (correct)
-- C) Safe
-- D) Required by compliance
+5. **A prospect, 36, reads as an S. His fact-find shows his CI and life cover already match what his family would need, yet he keeps saying he'll "do more planning next year". Do you use the visualisation technique to push for more cover?**
+ - A) No, since there's no real gap, so the picture would only create fear (correct)
+ - B) Yes, since an S needs urgency or he'll keep putting it off for years
+ - C) Yes, but keep the illness picture short so that it doesn't scare him
+ - D) No, since an S doesn't respond to picturing a future situation at all
 
-**Why:** An S can come across as modest through plain clothes and a quiet voice, and new FCs mistake that for a tight budget. The client ends up under-covered, and may only find out when something happens. Build the recommendation from their income, commitments and stated budget, then let them decide what to trim.
+ **Why:** The technique is only honest when the fact-find shows a real gap. Here it doesn't, so asking him to picture a stroke or an accident creates fear where there's no need, and that's manipulation. B is right that an S often lacks urgency, but urgency about cover he already has doesn't help him.
 
-**Q6. The visualisation technique for closing an S goes:**
-- A) Describe the product features in vivid detail
-- B) *"Picture your spouse, kids or parents 2 years from now after a serious event. What would their finances look like with your current cover? Now picture the same situation with the plan we've been looking at"* (correct)
-- C) Promise them specific returns
-- D) Compare yourself to other advisors
+6. **An S prospect, 44, likes the plan but asks for the third time: "What if I lose my job next year?" What do you do?**
+ - A) Go over how the premium fits her budget, and how you'd help if things change (correct)
+ - B) Suggest a smaller plan instead, so losing her job would matter less to her
+ - C) Tell her the free-look period means she can cancel any time without a loss
+ - D) Remind her she's asked that already, and gently move things along to the forms
 
-**Why:** An S often knows planning matters but doesn't feel the urgency, so they keep putting it off. Picturing both situations, without the plan and with it, makes the gap feel real. Use it only when the fact-find shows a real gap, and keep the numbers honest. Creating fear where there's no gap is manipulation, and promising returns (C) is a misrepresentation.
+ **Why:** An S wants reassurance that the plan won't strain her cash flow and that you'll help if something goes wrong, and three times isn't too many. B decides her budget for her based on a worry, and she ends up under-covered. C stretches the free-look period, which runs 14 days from when the policy document arrives.
 
-**Q7. An S asks *"Can I take some time to think?"*. The better reply is:**
-- A) *"Of course, take your time!"* (and it drifts forever)
-- B) *"Of course, let's set a time to pick it up again instead of leaving it open. Thursday 7pm or Saturday 10am, which works better for a 15-minute follow-up?"* (correct)
-- C) *"Sign today or you'll lose the rate"*
-- D) *"I'll follow up next month"*
+7. **You've just shown an S prospect, 58, the monthly premium. She goes quiet for a long moment. You're a natural I and the silence feels awkward. What do you do?**
+ - A) Fill the gap with a light story so the moment doesn't get uncomfortable
+ - B) Wait and let her think, then ask if it feels right or if something's off (correct)
+ - C) Take the silence as a yes and move on to the next step of the paperwork
+ - D) Offer a cheaper version straight away, since the silence means it's too much
 
-**Why:** An S genuinely needs time. Giving it with no next step (A) lets the decision drift, pressuring them (C) makes them withdraw, and waiting a month (D) lets the urgency fade. B gives them the time and fixes a date to come back to it, at a pace that suits an S.
+ **Why:** The silences are where an S starts to trust you, so let her think. Silence doesn't mean agreement either, so check actively and give her permission to say what isn't sitting well. A is the natural I move, but filling the gap cuts off her thinking.
 
 ## Related
 

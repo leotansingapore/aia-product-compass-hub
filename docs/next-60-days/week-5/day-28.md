@@ -204,61 +204,61 @@ Use this when the meeting is wrapping up and you want a gentle referral seed, pa
 
 ## Quiz
 
-**Q1. FACT Method stands for:**
-- A) Friendly, Authentic, Clear, Timely
-- B) Favour · Angle · Connect · Timeline (correct)
-- C) Focused, Accurate, Credible, Tested
-- D) Family, Associates, Colleagues, Teammates
+1. **You've just finished a Fact-Find with a prospect who hasn't decided yet, and you'd like a referral before you leave. Which approach fits this moment?**
+ - A) FACT, with an angle that suits him, to get a few warm names now (correct)
+ - B) The 10-Name sheet, since a longer list gives you more to work with
+ - C) Wait until he signs, then run both scripts in the admin window
+ - D) Skip the ask today and send him a referral text tomorrow instead
 
-**Why:** Each letter is one beat of the ask. Favour frames it as a small request. Angle is the specific age group or life stage, the filter that brings a person to mind. Connect asks them to introduce you, which is more than handing over a name. Timeline locks in the next step so the referral doesn't fade. The angle has to come before the connect, or the ask goes generic.
+ **Why:** FACT is built for the end of a Fact-Find or proposal meeting, and it gets a few warm names the client will recommend. The 10-Name sheet belongs to the admin window after a client has signed, while you process the forms and they have time to write. C throws away a fair moment to ask today.
 
-**Q2. The 10-Name script works in the admin paperwork window because:**
-- A) The client can't escape during paperwork
-- B) It's the end of the meeting, so the ask has to happen then
-- C) Social proof, reciprocity, good use of dead time and anchoring all come together in that moment (correct)
-- D) The paperwork is intimidating, so they'll agree to anything
+2. **A teammate's ask goes: "Can I ask a quick favour? Would you connect me with someone? Maybe someone around 30 who just got married? Could you check with them by Wednesday?" What's wrong with it?**
+ - A) It has no favour framing, so it comes across as a demand
+ - B) It names a life stage, so it feels too targeted to the client
+ - C) The connect comes before the angle, so the ask opens generic (correct)
+ - D) The timeline is too short, so the client will feel rushed
 
-**Why:** Social proof: *"a lot of people do this"* makes it feel normal, as long as it's true. Reciprocity: you're doing admin for them right now, so giving something back feels natural. The paperwork window is dead time, so you're making it useful for both of you. Anchoring: *"some write 20"* raises what feels like a normal number of names. All four work together in one moment.
+ **Why:** The angle has to come before the connect, because a specific angle is what brings a specific person to mind. Asked first, "would you connect me with someone?" is the generic ask, and the client starts searching with no filter. A misreads it, since the favour framing is right there in the first line.
 
-**Q3. A client struggles to refer friends directly. The best workaround is:**
-- A) Pressure them harder
-- B) Drop the referral ask with that client entirely
-- C) Invite them to forward an event or small workshop you're running, which is a smaller social ask than a direct recommendation (correct)
-- D) Ask a different client for more names
+3. **You're ten weeks in, and most of your handful of cases so far have been young parents. Which connect line can you say honestly?**
+ - A) "I specialise in young families, it's what I'm best known for."
+ - B) "Young parents are a big part of who I've been helping lately." (correct)
+ - C) "I've helped hundreds of new parents get the right cover in place."
+ - D) "Most young families around here end up coming to me for advice."
 
-**Why:** Some clients can't recommend people directly, for cultural or personal reasons or because of the particular friendship. Pressure damages the relationship, and dropping the ask loses a potential referrer. The workaround lowers the social cost: forwarding an event invite is easier than recommending an adviser, and the friend decides whether to come. Events are plan B, and the invite goes through compliance first.
+ **Why:** Say only what's true for you: at ten weeks, "a big part of who I've been helping" is honest, while "I specialise" may not be yet. Overstating your track record is a fair dealing problem. A is tempting because it sounds credible, but it claims a standing you haven't built.
 
-**Q4. Day 28 uses both the FACT Method and the 10-Name script. The main difference is:**
-- A) FACT is for cold prospects; 10-Name is for warm
-- B) FACT is the quality ask (a few names, high conversion, end of Fact-Find); 10-Name is the volume ask (a bigger list, during admin paperwork) (correct)
-- C) FACT is for juniors; 10-Name is for seniors
-- D) They produce identical outcomes
+4. **A teammate's version of the 10-Name line ends, "Some write 5, some write 20. Pop down their names and mobile numbers so I can follow up." What needs changing?**
+ - A) "Some write 20" sets an anchor so high it'll put the client off
+ - B) It should say every client writes 10, so the social proof is stronger
+ - C) It gives the client a task while you're busy with the admin forms
+ - D) It asks for numbers before the friends have agreed to share them (correct)
 
-**Why:** They're tools for different moments, and top producers use both. FACT at the end of a warm conversation produces 1 to 3 named friends the client will recommend. The 10-Name script at the admin window produces a longer list of mixed warmth, which you go through with the client to find the people they'll introduce.
+ **Why:** Asking for names only is deliberate: under the PDPA, a friend's number should reach you only once that friend has agreed to share it. The sheet is a list to talk through with your client, and contact details come later. B makes things worse, since claiming every client does it, unless that's literally true, misleads the client you just signed.
 
-**Q5. A client writes 18 names on the 10-Name sheet. Which is the right next move?**
-- A) Call all 18 cold, mentioning the client's name
-- B) Follow up with the client: *"Out of these 18, which 3 do you know best? Could you check with them first, and then introduce me?"* (correct)
-- C) Ignore the list, since 10-Name scripts rarely produce usable names
-- D) Post the list to your team for them to divide up
+5. **A client fills the 10-Name sheet with 14 names while you do the forms. What do you do with the list?**
+ - A) Share it with your team so all the names get covered quickly
+ - B) Go through it with her and ask which few she'd check with first (correct)
+ - C) Message all 14 tonight, saying that she suggested them to you
+ - D) Log all 14 as warm referrals on this week's CAR scorecard
 
-**Why:** 18 names with no recommendation are cold leads, and calling them cold can damage your client's standing with their friends. Those friends also never agreed to be contacted, which is a PDPA problem, and so is sharing the list with your team (D). The real warm referrals come from the follow-up, where the client picks a few, checks with them and makes the introduction.
+ **Why:** The sheet only starts the conversation, and the warm referrals are the few she knows best, checks with and introduces. C calls the list cold, which hurts her standing with her friends, who never agreed to hear from you. A breaks the PDPA.
 
-**Q6. The client text template (*"Even if you're happy with your current setup, it might be worth a quick chat for a second opinion"*) works because:**
-- A) It aggressively asks for the friend's business
-- B) It respects the friend's existing adviser, frames the meeting as a second opinion with no talk of replacing anyone, and uses an easy, no-obligation hook (correct)
-- C) It undercuts competitors on price
-- D) It's translated into multiple languages
+6. **Your client wants to add a line to the referral text you gave her: "My last two agents never bothered to do this for me." What do you say?**
+ - A) Ask her to leave it out and keep the text about her own experience (correct)
+ - B) Keep it, since it's true and it shows clearly what makes you different
+ - C) Keep it, but soften it to "most agents never bother to do this for you"
+ - D) Keep it, since the line is hers and it isn't something that you drafted
 
-**Why:** Most friends already have an adviser and feel disloyal about changing. Framing your meeting as a second opinion removes that discomfort, and *"if you're interested"* makes yes easy. The client gets wording they don't have to invent, and because it talks only about their own experience, it doesn't knock anyone else.
+ **Why:** The template stays about the client's own experience, without lines that knock other advisers. Words you drafted for a client to forward still come from you, so D doesn't get you off the hook. C still knocks other advisers, just more vaguely.
 
-**Q7. The FACT Method's "T: Timeline" beat usually closes with:**
-- A) *"Let me know whenever you get a chance"*
-- B) *"Could you check with them in the next 2 days whether they're open to a chat? I'll follow up with you Saturday to see where we are"* (correct)
-- C) *"No rush at all, take your time"*
-- D) *"I'll wait to hear from you"*
+7. **A client clearly likes you, but freezes every time you run FACT. She says messaging a friend about an adviser feels awkward. What's your best next step?**
+ - A) Keep running FACT at each meeting until she gets used to it
+ - B) Write the referral text for her and ask her to send it today
+ - C) Invite her to forward an approved short talk to anyone it suits (correct)
+ - D) Stop asking her, and save your asks for clients who'll say yes
 
-**Why:** Vague timelines (A, C, D) produce soft promises that fade. The FACT close names the next step (check with them), the window (2 days) and who follows up (you, on Saturday). With it, the referral becomes a process that either gets you a meeting or a quick no. It also means the friend agrees before you ever get in touch.
+ **Why:** For clients who can't bring themselves to message a friend directly, an event is plan B: forwarding a short talk is a smaller ask than recommending an adviser, and the friend decides whether to come. The invite and the content go through compliance first. B still asks her to recommend you directly, which is the part she finds awkward.
 
 ## Related
 

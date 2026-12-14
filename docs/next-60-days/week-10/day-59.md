@@ -160,61 +160,61 @@ Each one is specific and measurable, and within four weeks you'll be able to see
 
 ## Quiz
 
-**Q1. The core reason to do the honest 60-day numerical review is:**
-- A) To celebrate or mourn the numbers
-- B) Month 3 planning needs to run on *data*, not *narrative*, because without honest diagnosis, the same patterns repeat (correct)
-- C) To submit to your mentor
-- D) It's required by compliance
+1. **Your teammate booked 4 appointments from 60 outreaches and closed 2 cases. On her scorecard she writes 10 appointments, since that was close to target. What does that do to her diagnosis?**
+ - A) Very little, since her FYC and closed cases are still written in honestly
+ - B) It sets a bolder Month 3 baseline, which pushes her to do more
+ - C) It makes closing look like her leak, when booking is the real one (correct)
+ - D) It only matters if her mentor checks the scorecard against her CRM
 
-**Why:** Without a numbers review, the Month 3 plan becomes *"it'll be better because I'll try harder,"* which gets the same result. The numbers show which link is broken (calls, appointments, closes or referrals), which step inside it leaks, and what to change, so the plan becomes a targeted fix instead of hopeful optimism.
+ **Why:** Ten appointments from 60 outreaches clears the 15% line, so 2 closes would point her at closing. Her real 4 from 60 is under 7%, a booking problem, and she closes half of the people she meets. A feels safe because the FYC is right, but the diagnosis comes from the links that produced it.
 
-**Q2. The CAR diagnostic's core discipline is:**
-- A) Track all three every week
-- B) Pick *one* weakest link and target the Month-3 intervention there, rather than spreading effort across all three (correct)
-- C) Focus on Calls always
-- D) Focus on Referrals always
+2. **60 days ago you projected 6 appointments a week, a 30% close rate and $600 cases. You got 6 a week, 10% and $580. What do you take from that?**
+ - A) Pattern 1, since two of the three numbers fell short of plan
+ - B) Pattern 2, so Month 3 goes into finding where closing leaks (correct)
+ - C) Book more appointments, since more meetings lift FYC anyway
+ - D) Work on all three a little, so none of them falls further behind
 
-**Why:** Working on every lever at once moves each a little and none of them much. The diagnostic makes you narrow down to the weakest link and fix that, and once it's healthy another link becomes the weakest, so you move on to it. One at a time gets you further, faster.
+ **Why:** Appointments are on plan and case size is close, so one metric, close rate, is far behind. That's Pattern 2, and one broken link needs one fix. A treats a $20 miss on case size as a broad shortfall, which would send you into a reset you don't need.
 
-**Q3. A useful *one thing* commitment for Month 3 is:**
-- A) *"I'll improve overall performance"*
-- B) *"I'll work harder"*
-- C) *"I'll hold 8 seconds of silence after every loaded Fact-Find question, tracked daily"* (correct)
-- D) *"I'll think about prospecting more"*
+3. **In 60 days you ran 12 Fact-Finds and pitched 10. Most meetings ended warmly with "let me think about it", and only 1 in 7 of those came back. Where does Month 3's practice go?**
+ - A) Hot buttons, so more of your Fact-Finds lead on to a pitch
+ - B) Objection drills, so meetings stop stalling at the first pushback
+ - C) Matching each close to the prospect's DISC profile more closely
+ - D) The follow-up close, so the deferred decisions come back to you (correct)
 
-**Why:** Specific, measurable, visible within four weeks and tied to a known gap: that's what changes behaviour. A, B and D feel like commitments, but they're too vague to act on or measure. Pick one narrow behaviour you can test and practise it hard for a month.
+ **Why:** Ten of 12 Fact-Finds reached a pitch and the meetings ended warmly, so the leak comes after the meeting, when "let me think about it" goes quiet. That's the follow-up close from Day 41, with CRAB from Day 17. B fits a meeting that stalls at the objection, which isn't what happened here.
 
-**Q4. When pulling your 60-day numbers, the rule is:**
-- A) Round up anything close to the target
-- B) Literally fill them in, even if small, because small honest numbers beat large inflated ones because the diagnosis depends on them (correct)
-- C) Only count successes
-- D) Only count failures
+4. **A teammate's 60 days: calls at target every week, about 1 in 5 outreaches booked, and no referrals from 4 closed cases. Her Month 3 plan is to push all three harder. What would you tell her?**
+ - A) Put Month 3 into referrals, the one link that's below its line (correct)
+ - B) Push calls first, since more calls lift every link that comes after
+ - C) Rework her booking script, since appointments start the chain
+ - D) Keep all three, but set a smaller goal for each one of them
 
-**Why:** Inflated numbers lead to the wrong diagnosis, the wrong Month 3 plan and the wrong Month 6 results. Honest numbers, even ugly ones, point to the right fix. A 60-day FYC of $3K from few appointments calls for a different fix than $3K from lots of appointments, and rounding up hides the difference.
+ **Why:** Calls are on target and 1 in 5 beats the 1 in 6 line, so referrals are the only short link. Zero from 4 cases means she isn't asking or the ask falls flat, and a month of focus there will show which. D still spreads her across three levers, so each one moves only a little.
 
-**Q5. Pattern 2 (one metric is much weaker than the others) is the "best-case" diagnosis because:**
-- A) It means you're already succeeding
-- B) A single broken link is much easier to fix than system-wide weakness: you target one intervention, not rebuild from scratch (correct)
-- C) It always resolves itself
-- D) It means the other links are compensating
+5. **Your diagnosis: warm chats aren't turning into bookings. Which Month 3 commitment is most likely to change that?**
+ - A) "I'll lift my booking rate, and keep my calls and my posts up too"
+ - B) "Wednesdays 8pm, new opener to 10 warm contacts, bookings logged" (correct)
+ - C) "I'll book as many appointments as I can from my warm list"
+ - D) "I'll study booking scripts until my opener finally feels right"
 
-**Why:** One weak link needs one fix, and weakness everywhere needs a rebuild. A result like *"appointments healthy, close rate low"* is something you can act on: Month 3 goes into closing work, meaning objection handling from Days 52 and 53, silence from Day 44, and the closes from Days 41 and 49 to 51. Pattern 1, where every metric fell short, needs a broader reset.
+ **Why:** B names the behaviour, the time and the count, so within four weeks you'll know whether you did it, and the log shows whether the opener works. C is a do-your-best goal with nothing to check. D is more preparation in place of the messages you'd be testing.
 
-**Q6. The "one thing" commitment rule for Month 3 exists because:**
-- A) More than one is illegal
-- B) Narrow and deep beats broad and shallow, since trying to improve 5 things simultaneously produces small movement everywhere and meaningful movement nowhere (correct)
-- C) It's easier to track
-- D) Mentors require it
+6. **Your Week 10 so far: 14 hours of new business, 6 on client relationships and 8 rebuilding your CRM tags. What does that split tell you?**
+ - A) It's fine, since a tidy CRM will pay off once Month 3 starts
+ - B) Cut relationship hours, so new business gets more of the week
+ - C) It's fine, since new business is still the biggest of the three
+ - D) Systems is past its 20% ceiling, so ask what you're avoiding (correct)
 
-**Why:** Goal-setting research (Locke and Latham) finds that specific goals beat vague ones, and a single clear target is easier to plan around and check. *"Improve overall performance"* doesn't point to any behaviour. *"Hold 8 seconds of silence after every loaded Fact-Find question, tracked daily"* is one thing you can observe, and it feeds straight into your close rate. Narrowing down is what makes Month 3 different from Months 1 and 2.
+ **Why:** Eight of 28 hours is about 29% on systems, above the 20% ceiling, and the lesson reads that as a likely sign you're hiding from harder work. Name what the CRM work is putting off, then protect time for it. A sounds reasonable, and that's why comfortable work like this keeps growing.
 
-**Q7. Which is a sign you're avoiding the real work?**
-- A) Systems work (admin, CE, plans) is >20% of the week
-- B) You keep moving meetings with specific uncomfortable prospects
-- C) You're on your fifth rewrite of the perfect Fact-Find form
-- D) All of the above (correct)
+7. **You've moved one prospect's meeting three times. He's a blunt business owner who cuts you off mid-sentence. What do you do before deciding to drop him?**
+ - A) Work out what about him unsettles you, and practise that (correct)
+ - B) Pass him to a teammate whose style suits a blunt client better
+ - C) Drop him now, since a poor fit wastes your Month 3 hours
+ - D) Wait until your pitch for his DISC type feels fully ready
 
-**Why:** Each is a version of the same thing: doing comfortable work like planning, rescheduling and polishing documents so you don't have to call hesitant prospects, face objections or ask for the close. When the avoided task keeps getting pushed to *"next week,"* the avoidance is running your week. Name it honestly, then put the uncomfortable work in a protected block before the comfortable work can spread.
+ **Why:** Moving the same meeting again and again is one of the lesson's signs of avoidance, and the discomfort shows you what to practise, often a DISC profile you're pitching against. C skips that step, which the lesson asks for before you drop anyone. D waits for a readiness that only comes from doing it.
 
 ## Related
 

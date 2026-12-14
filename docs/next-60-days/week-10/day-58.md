@@ -197,61 +197,61 @@ What 62.5 hours a year of professional reading gives you:
 
 ## Quiz
 
-**Q1. In a representative top-producer week, the 3 activity categories split roughly:**
-- A) 90% new business, 5% relationships, 5% systems
-- B) ~50% new business, ~35% relationship / referral, ~15% systems (correct)
-- C) Equal thirds
-- D) 25% new business, 50% relationships, 25% systems
+1. **A new FC's week: 20 hours of prospecting and meetings, 4 hours of client follow-ups, and 16 hours on courses, CRM setup and planning. Which change would help her most?**
+ - A) Cut the client follow-ups, so those hours go into prospecting
+ - B) Keep the split, since a new FC needs the extra learning time early
+ - C) Drop systems work entirely, and put all 16 hours into calling
+ - D) Move hours out of systems and into client and referral work (correct)
 
-**Why:** New business brings in this year's income, relationship work brings in future income through retention and referrals, and systems keep the practice running. The rough 50/35/15 split covers all three. New FCs tend to overdo systems and neglect relationships. A is the Year-1 all-out sprint that usually burns out by Year 2.
+ **Why:** About 40% of her week goes on systems, twice the 20% ceiling, while relationship work gets almost nothing. That work brings in future income through retention and referrals, so this mix leaves a thin book by Year 2. C overcorrects, because the weekly review, CE and reading still need their small share.
 
-**Q2. Monday-as-calling-day is a near-universal top-producer pattern because:**
-- A) Prospects are fresh on Monday
-- B) The week's pipeline is set in those 3 hours, and if Monday morning gets eaten by anything else, the rest of the week suffers (correct)
-- C) Admin tasks accumulate over the weekend
-- D) It's a tradition
+2. **It's 9am Monday, the start of your calling block. A client has sent a non-urgent WhatsApp about her policy document, and you have 12 unread emails. What do you do?**
+ - A) Start calling, and leave both for the 12:00 lunch-and-email slot (correct)
+ - B) Reply to the client first, since looking after clients comes first
+ - C) Clear the emails quickly, so your head is clear for the calls
+ - D) Call the client back first, then start the block from 9:30
 
-**Why:** How full your pipeline is later in the week shows whether Monday's calling block really happened. Top producers guard it with no email, meetings or admin. New FCs let Monday drift and then spend the week catching up on prospecting.
+ **Why:** The Monday block works because nothing else gets into it, and a non-urgent question can wait three hours. Calling drift starts just like this, with one reasonable reply, and the phone doesn't get picked up until 10:30. B sounds client-first, but her question loses nothing by waiting until lunch.
 
-**Q3. Systems work (admin, review, CE) expanding to consume 30%+ of the week is:**
-- A) A sign of deep investment in long-term growth
-- B) Usually a signal that the advisor is avoiding uncomfortable revenue-work (calling, closing) by doing comfortable planning-work (correct)
-- C) Required for regulatory compliance
-- D) Fine as long as new business still hits targets
+3. **A teammate in Month 4 now spends Friday and most of Tuesday on courses and CRM clean-up, and says she'll call more once her setup is right. Her appointments have been flat for a month. What's the likely read?**
+ - A) She's building a base, and the payoff will show next quarter
+ - B) The systems work has become a safe place to hide from calling (correct)
+ - C) Her CRM is the real block, so fixing it properly comes first
+ - D) She should cut her daily reading too, to free up more time
 
-**Why:** Systems should stay under 20% of the week. When it grows past that, avoidance is usually behind it: planning and learning feel comfortable, while calling and closing don't. New FCs tell themselves *"I need to learn more first"* or *"I need to sort out my CRM."* If new-business numbers are flat while systems time grows, the systems work is hiding the real problem.
+ **Why:** Systems work past about 20% of the week usually means calls and closes are being avoided, because planning and learning feel safer. Waiting until the setup is right is one of the usual stories. A is how it feels from the inside, but flat appointments while systems time grows say otherwise.
 
-**Q4. Monday morning calling block should be:**
-- A) Flexible based on how motivated you feel
-- B) 3 hours, protected: no email, no meetings, no admin, phone notifications off, browser closed except CRM (correct)
-- C) 30 minutes max to ease into the week
-- D) Spread across the day
+4. **A prospect texts: "Can we push Wednesday 11am to Friday 3pm?" Friday afternoon is your client-review and systems time. How do you reply?**
+ - A) Agree, since a flexible adviser earns more trust with prospects
+ - B) Agree this once, and move your Friday blocks to Saturday
+ - C) Say you can't reschedule, so Wednesday 11am stays as booked
+ - D) Offer two slots inside your meeting grid, and let him pick one (correct)
 
-**Why:** Three focused hours achieve more than six broken-up ones. The protection is the point. Let email, meetings or admin in and the block breaks into pieces. Those three hours set up the week's pipeline, and a structure you've set in advance holds up better than willpower on the day.
+ **Why:** Saying yes to every reschedule breaks the grid within weeks, and the Friday review is usually the first thing to go. Two alternatives that fit your week still respect his needs, and most people simply pick one. C protects the grid but leaves a prospect with a real clash nowhere to go.
 
-**Q5. A prospect asks to move a Tuesday 2pm meeting to a random Thursday 4pm slot. The correct response is:**
-- A) Say yes, because client flexibility matters
-- B) Offer 2 alternative times that fit *your* grid: *"Tuesday 2pm or Thursday 11am both work. Which suits you better?"* (correct)
-- C) Refuse any rescheduling
-- D) Move all your other meetings to accommodate
+5. **Your teammate does daycare drop-off until 10am on Mondays, so she can't call from 9 to 12. What do you suggest?**
+ - A) Keep a full three-hour calling block, at a time she can protect (correct)
+ - B) Drop the Monday block and fit calls into gaps across the week
+ - C) Keep 9 to 12 as written, and ask her family to take the drop-off
+ - D) Cut the block to one hour, 11 to 12, so Monday stays on track
 
-**Why:** If every prospect sets your calendar, the grid is gone within six weeks, along with your calling, review and onboarding blocks. Two alternatives respect their needs and protect your system, and most people pick one of them. Someone with a genuine clash will tell you. Someone who keeps asking for odd slots is telling you something too.
+ **Why:** The calling block, meeting windows, weekly review and Sunday prep stay put, while the exact hours can move. A morning person might call from 6:30 to 9:30, and the same logic works for her. B looks flexible, but calls squeezed into gaps are the broken-up kind that achieve less than three focused hours.
 
-**Q6. Year-5+ hunger is usually driven by one of three things. Which is NOT one of them?**
-- A) Mastery: getting as good at the job as possible
-- B) Impact scale: wanting to serve more people
-- C) Legacy identity: wanting to be the standard for the next generation
-- D) Competition: beating peers in rankings (correct)
+6. **An adviser in Year 6 says what kept him going was topping the agency rankings. He's slipped to third and the drive has gone. What would most likely bring it back?**
+ - A) A higher ranking target, so he has something new to chase
+ - B) Reminding himself how close he came to failing in Year 1
+ - C) Finding a reason like mastery, impact or legacy to run on (correct)
+ - D) A tougher weekly schedule, so discipline covers the gap
 
-**Why:** Mastery, impact and legacy keep long advisory careers going. Competing on rankings tends to wear thin, because there's always someone ahead and the comparison turns against you. The three that hold up come from inside (mastery), point outward (impact) or rest on who you want to be (legacy), which fits self-determination research on intrinsic motivation. In Year 1 you can't pick yours yet. The question is something to come back to.
+ **Why:** Competing on rankings wears thin because there's always someone ahead. Advisers who keep growing after Year 5 tend to run on mastery, impact or legacy, which come from inside. B leans on Year-1 fear, and that fades once you've survived, so it won't carry him either.
 
-**Q7. The Year-5 hunger question *"what keeps me still caring on a Wednesday in Month 59?"* works because:**
-- A) It tests discipline
-- B) It anchors the learner to a specific future moment where their current motivator (fear of failure / novelty) will have faded, so they have to find a more durable one (correct)
-- C) It's philosophically interesting
-- D) It predicts income
+7. **A teammate plans to drop her daily 15 minutes of reading for one five-hour session on the last Saturday of each month, "the same hours anyway." What's the problem?**
+ - A) Nothing, since the hours add up to about the same each year
+ - B) Saturday mornings are meant for meetings that didn't fit the week
+ - C) Reading belongs on the commute, where it doesn't cost work time
+ - D) She'll keep far less of it, since spaced reading beats cramming (correct)
 
-**Why:** Year-1 motivators (fear of not surviving, the novelty of being new, the urge to prove yourself) fade once you know you'll survive. The Month-59 question puts you in that later state and asks what will replace them. Noticing your answer, or that you don't have one yet, tells you what to look for over the next five years.
+ **Why:** Learning research found that spreading study over time leads to much better retention than packing it into one session, which is why 15 minutes a day does more than three hours once a month. A is the trap, because equal hours don't give equal learning.
 
 ## Related
 

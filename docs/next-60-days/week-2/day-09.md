@@ -135,61 +135,61 @@ If none of the three works, end the meeting politely and keep the door open. Som
 
 ## Quiz
 
-**Q1. Branding and positioning form at different times. Which is true?**
-- A) Branding forms during the meeting; positioning forms before
-- B) Branding forms before the meeting; positioning forms during and after (correct)
-- C) They're the same thing
-- D) Positioning is only for senior advisors
+1. **A prospect, 38, tells you the last agent she met pitched a plan within five minutes. You do plan to recommend something at a later meeting. How do you open today?**
+ - A) "Don't worry, I'm not here to sell you anything. Today is really just a chat."
+ - B) "Let me ask a few questions first, and then we can see where things go from there."
+ - C) "Let me show you a few plans up front, so you can see I'm not like that last agent."
+ - D) "Today is your goals, no products. Then I'll draft a plan for us to go through." (correct)
 
-**Why:** Branding is what people think before they meet you, shaped by social media, referrals and reputation. Positioning is how you behave once you're in the room, and you can change it at your next appointment.
+ **Why:** Telling her the route, including that a recommendation comes later, lowers her guard because she can see where the meeting is heading, and being upfront about the close is respectful. A is the tempting pick after a pushy agent, but salespeople say it all the time, so it puts her guard back up. B keeps the route hidden, so she has to guess where it's going.
 
-**Q2. Saying *"I'm not trying to sell you anything"* is a positioning mistake because:**
-- A) It's grammatically incorrect
-- B) Only people trying to sell something ever say it, so it puts the prospect's guard up (correct)
-- C) It's too long
-- D) It contradicts your intent statement
+2. **A prospect, 29, has changed jobs twice in three years and says he hates being locked in. You'll show him a plan with premiums for 20 years. When do you raise the term?**
+ - A) Only if he asks about it, so you don't plant a worry he may not have
+ - B) After he agrees to the plan, so the term doesn't throw off the close
+ - C) Before he does, naming his likely worry and asking why the term might help (correct)
+ - D) Never directly; lead with the monthly premium, the figure he'll care about
 
-**Why:** Prospects have heard the line so often that they link it straight to being sold to. A better approach is to admit the commercial side upfront: "of course I'd love to work with you if it makes sense."
+ **Why:** You can see this objection coming, so call the elephant and raise it first. Doing that makes you sound like you've handled it many times, while waiting for him puts you on the back foot. A feels polite, but the worry is already there for someone who hates being locked in.
 
-**Q3. A prospect's resistance is clearly up mid-meeting. The 3-move ladder is:**
-- A) Push harder, switch products, close anyway
-- B) Frame again, call the elephant, detach (correct)
-- C) Lower price, offer a discount, ask for the close
-- D) Change the topic, tell a story, soft-close
+3. **A prospect hesitates at the end of your meeting. You need this case for your month, so you run through the benefits again, a little faster, and ask once more. What's most likely?**
+ - A) She signs, since hearing the benefits a second time clears up her doubts
+ - B) She feels the pressure without knowing why, and pulls back further (correct)
+ - C) Nothing changes, since she has no way of knowing about your monthly target
+ - D) She asks for more time, which usually means she's close to saying yes
 
-**Why:** High resistance means the frame has slipped, so you put the route back, name the discomfort and then offer a real way out. Pushing harder only raises resistance, and talking price this early is the wrong move.
+ **Why:** Repeating the pitch and speeding up are signs that you need the sale, and the prospect picks them up without knowing what they are. The move that works is to stop, slow down and hand the decision back to her, and mean it. C is the tempting pick, but she doesn't need to know your target to feel the desperation.
 
-**Q4. All 7 commandments matter, but three do most of the work in your first 60 days. Which three?**
-- A) Frame, curiosity, close
-- B) Always frame, call the elephant, detach from outcome (correct)
-- C) Sharp questions, refrain from solutions, credentials
-- D) Tonality, urgency, buy-in
+4. **Two equally skilled FCs on your team: one has 2 appointments next week and needs both to close; the other has 6. Who is more likely to close any one meeting, and why?**
+ - A) The one with 6, since no single meeting carries their month and it shows (correct)
+ - B) The one with 2, since fewer meetings leaves more time to prepare for each
+ - C) Neither, since skill decides the close and diary size doesn't show in the room
+ - D) The one with 2, since needing the case makes them push harder to close it
 
-**Why:** Framing stops the guard going up, calling the elephant brings it down once it has, and detachment makes both of them work. Sharp questions come on Days 43 and 44, and the rest build up once the basics are automatic.
+ **Why:** The more you need a prospect, the less likely you are to close them, because the need shows in your voice, pace and body. With 6 meetings, losing one hardly matters, so that FC can stay detached. C sounds fair, but the lesson's point is that desperation does show in the room.
 
-**Q5. *"The more you need a prospect, the less likely you are to close them."* The structural fix for that desperation is:**
-- A) Acting more confidently
-- B) Volume: 5 to 7 appointments a week, so no single one carries your month (correct)
-- C) Meditation before meetings
-- D) Charging less
+5. **Twenty minutes in, the prospect's answers get shorter, she checks her phone and folds her arms. What's your first move?**
+ - A) Offer her a way out: if this isn't a good time, she can say so now
+ - B) Speed up to the recommendation, so you finish before she switches off
+ - C) Reset the frame: tell her plainly what today is and where it's going (correct)
+ - D) Ask what's bothering her, since naming the awkward thing comes first
 
-**Why:** When your rent depends on one close, your voice, pace and body give you away no matter what you decide to feel. Enough appointments that losing one hardly matters is what fixes it, and acting as if tides you over until then.
+ **Why:** When resistance rises, the three moves go in order: frame again, call the elephant, then detach. Putting the route back in front of her comes first. A and D are real moves, but they're the second and third steps, for when the reset hasn't worked.
 
-**Q6. A friend mentioned a family member fell sick last week. You want to open the insurance conversation. The strong move is:**
-- A) Say nothing and hope it comes up
-- B) Call the elephant: say you hesitated because you didn't want to seem opportunistic, then ask if you can share without them feeling pushed (correct)
-- C) Push straight to an insurance pitch
-- D) Send a brochure
+6. **A prospect was referred by a close friend and arrived already liking you. You skip framing, go straight into the CST, and she leaves saying "I'll think about it." What does this show?**
+ - A) The referral was too weak, since good branding should carry the whole meeting
+ - B) She wasn't a fit, since branding had already done its job before she arrived
+ - C) You need more posts online, so referred prospects trust you even more
+ - D) Branding got her in the room; how you ran the room shaped what she left with (correct)
 
-**Why:** Saying nothing lets the awkwardness set in, pushing straight in feels predatory and a brochure feels cold. When you admit out loud that you were worried about looking opportunistic, you come across as honest.
+ **Why:** Branding forms before the meeting, and positioning forms in the room and after it, from how you frame, ask and listen. Jumping into the CST with no frame lets her guard go up however warm she was coming in. A expects the referral to do a job that only positioning can do.
 
-**Q7. "A detached advisor comes across as confident. An attached one comes across as..."**
-- A) Polite
-- B) Professional
-- C) Desperate, and prospects go with the confident one (correct)
-- D) Focused
+7. **A prospect, 45, keeps glancing at you as if he's thinking you're too young to advise him. Neither of you mentions it. What's the stronger move?**
+ - A) Bring up your exam results and licences early, so he can see you're fully qualified
+ - B) Name it first: "You might be wondering if someone my age can help. Fair question." (correct)
+ - C) Leave it alone, since raising your age will only plant the doubt more firmly
+ - D) Use more technical terms and talk with more energy, so you sound experienced
 
-**Why:** When you lean in too hard, the prospect thinks: this person needs this more than I do, so maybe the product isn't as good as they say. It's an unfair conclusion, but people draw it all the time. Detachment sends the opposite signal: this person doesn't need me in particular, so what they're offering must be worth something.
+ **Why:** When there's an awkward thing you both feel and nobody mentions, say it first. Naming it before he does makes you sound like you've dealt with it before. C feels safe, but the doubt is already there, and leaving it unspoken lets it colour the rest of the meeting.
 
 ## Related
 

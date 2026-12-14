@@ -219,61 +219,61 @@ Use this when the contact manages their own money or already has a financial adv
 
 ## Quiz
 
-**Q1. What order does the 6-step honest outreach message run in?**
-- A) Pitch, ask, close, follow-up, pitch, close
-- B) Real connection, honest about why, say the awkward thing, offer help, easy out, relationship close (correct)
-- C) Compliment, value proposition, ask for meeting, close
-- D) Intro, credentials, offer, ask, close, thank
+1. **Your draft to a friend opens with "I'd be happy to do a no-obligation review of your setup," then asks about her Japan trip, admits you were nervous, and ends "no worries if not, let's catch up soon." What's the problem?**
+ - A) It admits you were nervous, and that reads as weak to a friend
+ - B) It opens with business, so she reads the rest as part of a pitch (correct)
+ - C) It gives her an easy out, which hands her a reason to say no
+ - D) It's too long for WhatsApp, so cut it down to the offer line
 
-**Why:** Starting with them lowers resistance before business comes up. Saying the awkward thing out loud takes the "is this a pitch?" worry off the table. The easy out makes yes easier, because people say yes more readily when they know no is allowed. Closing on the relationship reminds them you're a friend first and an advisor second.
+ **Why:** The six beats run in order, and the first is real connection: start with them and let business wait a few lines. Put the offer first and the honest parts that follow look like sales technique. C gets the easy out backwards, since people say yes more easily when they know no is allowed.
 
-**Q2. After silence on a first outreach, the better follow-up is:**
-- A) Another *"can we meet?"*, persistence wins
-- B) A value drop, something useful with no ask attached (correct)
-- C) A longer pitch explaining more of your process
-- D) A group message to several friends at once
+2. **You sent a 6-step message to an ex-colleague 10 days ago. Blue ticks, no reply. What's your next touch?**
+ - A) A shorter follow-up asking if she's free to meet this week
+ - B) Nothing more, since no reply to one message means she's not keen
+ - C) The same message again, in case it got buried in her chats
+ - D) A short video on what you check first, with no ask attached (correct)
 
-**Why:** Repeated asks get you filed as pushy, which kills warm-market replies. Value drops get you filed as generous. Group messages (D) are even worse because they show you're mass-texting, which undoes the personal connection the first message was built on.
+ **Why:** Silence after the first message is normal, and touches two to four are where most replies come from. Following a silence with another "can we meet?" reads as pushing, and a useful thing with no ask gets you filed as generous. B gives up at touch two, which is where a lot of new FCs quit.
 
-**Q3. During a Fact-Find, the prospect leans forward and starts describing her parents' medical bills in detail. The right move is:**
-- A) Politely steer back to the next section of your agenda
-- B) Note it silently and come back to it later
-- C) Go deeper, because this is a hot button and the close usually comes from here (correct)
-- D) Change the subject to ease the emotional pressure
+3. **Halfway through a Fact-Find, the prospect leans forward and starts talking fast about her parents' medical bills. You still have five questions left. What do you do?**
+ - A) Stay on it, and ask a clarifying question to go one layer deeper (correct)
+ - B) Note it down, and come back to it after your last question
+ - C) Move on gently so she doesn't get too emotional to continue
+ - D) Bring up a hospital plan now, while she's clearly worried about it
 
-**Why:** Hot buttons show up as elaboration and a change in energy (faster speech, leaning forward, brighter eyes). The new-FC reflex is to stick to the agenda because there are six more questions to ask. The experienced move is to pause the agenda and go deeper with clarifying questions and acknowledgement. The agenda can pick up again later, but once you move past the hot-button moment you can't get it back.
+ **Why:** Leaning forward and faster speech are signs of a hot button, and the close usually comes from there, so you stay on the topic and go deeper before moving on. B feels tidy, but the lesson says to go deeper before you move on. D jumps to a product before you've understood what's behind the worry.
 
-**Q4. Why does staying silent about the business cost your friends as well as you?**
-- A) Your friend doesn't care either way
-- B) Your friend either ends up with a less qualified advisor or stays unprotected, and your closest network stays closed to you (correct)
-- C) Silence is actually the best strategy
-- D) Friends don't need insurance
+4. **Your teammate hasn't messaged a single friend about her work in six weeks. She says it feels rude, and the only way she can picture it is a hard pitch. What do you tell her?**
+ - A) Wait until friends ask, so nobody ever feels pushed into anything
+ - B) Be firmer and more confident, so the message gets past the awkward bit
+ - C) Send an honest message that names the awkward part and gives an easy out (correct)
+ - D) Start with strangers first, and come back to friends once she's had practice
 
-**Why:** The friend who never hears from you finds someone less suited to them, or stays exposed. You lose the part of your network most likely to say yes. The fix is the 6-step structure, which adds honesty and leaves out the pressure.
+ **Why:** Staying quiet costs both sides: her friends never hear she can help and may end up with a less qualified advisor or no cover, and she loses the contacts most likely to say yes. The way out is a more honest message. B pushes harder, which only makes it worse, and D leaves her building a pipeline from strangers.
 
-**Q5. A 28-year-old friend just got engaged and is looking at BTO. Which life-stage hook fits?**
-- A) *"By the way, have you started investing yet?"*
-- B) *"You two BTO-ing already?"* (correct)
-- C) *"Eh, your little one's how old now?"*
-- D) *"You're at [company] for how long now?"*
+5. **An ex-colleague just posted that she's opened her own bakery. You want to message her. How do you open?**
+ - A) "Hey, how's life? It's been a while since we last caught up."
+ - B) "Saw the bakery post, congrats. How are the first weeks going?" (correct)
+ - C) "By the way, have you started investing yet? Curious what you do."
+ - D) "Congrats. Happy to review your business insurance if that helps."
 
-**Why:** Each hook is tied to a life stage. The BTO question opens a relevant thread straight away: wedding costs, the HDB down payment, a joint budget and where their insurance overlaps. The others are for working young (no BTO context), new parents (wrong stage) or mid-career (too transactional).
+ **Why:** Step 1 is real connection, and her news tells you exactly where she is in life, which beats a generic "how's life?" C borrows a life-stage hook that ignores what just happened to her. D puts the offer first, before any connection.
 
-**Q6. The 5 steps to build rapport are (1) eye contact and a smile, (2) compliments without flattery, (3) ask about them, (4) listen properly, (5) acknowledge. Which step do new FCs most often skip?**
-- A) Step 1, they avoid eye contact
-- B) Step 2, they over-compliment
-- C) Step 3, they talk instead of asking
-- D) Step 5, they hear the answer, nod and go to the next question without acknowledging it (correct)
+6. **A prospect says, "I want to retire comfortably." You reply, "So retiring comfortably matters to you." He nods and goes quiet. What would have taken you further?**
+ - A) Asking whether comfortable means freedom or helping his parents (correct)
+ - B) A second paraphrase, so he knows you've really heard him
+ - C) A compliment on how far ahead he's planning, then the next question
+ - D) The next Fact-Find question, since he's confirmed what he wants
 
-**Why:** Most new FCs manage steps 1 to 4 because they were trained to ask and listen. Step 5 is where rapport actually forms. Without acknowledgement (paraphrase, clarify, compliment the intent, empathise), the prospect feels heard but not understood. The step people skip is the one that builds trust.
+ **Why:** A paraphrase restates what he said. A clarifying question digs one layer deeper into a detail that isn't settled yet, and that's where hot buttons show up. C is a real acknowledging move, but it closes the topic when it needed opening.
 
-**Q7. How does a clarifying question differ from a paraphrase?**
-- A) They're the same thing
-- B) A paraphrase restates what they said; a clarifying question digs one layer deeper into a detail that isn't settled yet (correct)
-- C) Paraphrase suits D types, clarification suits I types
-- D) Paraphrase is the easier one to learn
+7. **You've sent a semi-warm contact the same "how's things?" DM five times over two months, with no reply. What should change?**
+ - A) Stop now, since five touches without a reply means she's not keen
+ - B) Send one long message that explains the value of meeting you
+ - C) Switch formats: a story reply, a voice note, then a useful PDF (correct)
+ - D) Keep the same message, but leave more time between each one
 
-**Why:** A paraphrase (*"so if I'm hearing you right..."*) confirms you heard. A clarifying question (*"when you said X, did you mean Y or Z?"*) probes the detail that might turn out to be a hot button. Both acknowledge, but they do different jobs. Switching between them stops you paraphrasing on a loop.
+ **Why:** Ten touches in different formats do more than ten identical DMs, because each new format shows you took the trouble. Someone with some familiarity can need 5 to 20 touches over 6 to 12 weeks, so five copies of one message haven't really tested her. A quits early, and D keeps repeating the thing that isn't working.
 
 ## Related
 

@@ -119,61 +119,61 @@ Two more versions:
 
 ## Quiz
 
-**Q1. The 5 silent questions a prospect runs through before DMing are:**
-- A) Price, Products, Process, Proof, Policy
-- B) Others value? / Know stuff? / Why doing this? / Get along? / Easy to approach? (correct)
-- C) Who, What, Where, When, Why
-- D) Need, Budget, Authority, Timeline, Fit
+1. **A teammate's last 10 posts: seven CPF and tax explainers, one origin-story reel, one family hiking post and one approved client before-and-after story. Views are fine, but nobody DMs her. What should her next post be?**
+ - A) An explainer with a sharper hook, since explainers already bring her views
+ - B) A second origin reel that goes deeper into why she joined the industry
+ - C) A tip or client story ending with "DM me 'audit'" for a free checklist (correct)
+ - D) More family and hobby posts, so people feel they know her as a person
 
-**Why:** The 5 silent questions cover social proof, expertise, purpose, connection and approachability. If your content skips one of them, the prospect doesn't get to trust, and the DM doesn't come. Most new FCs only answer Q2 (expertise) and then wonder why nobody messages.
+ **Why:** Her feed already answers Q1 to Q4 at least once. What's missing is Q5, so a reader who'd like to talk still has to work out how to start, and most never do. An offer post gives them one word to send. A is tempting because explainers get views, but prospects already assume a licensed FC knows the basics, so more of them won't bring a DM.
 
-**Q2. The *pre-during-post* format is used for which content pillar?**
-- A) Offer posts
-- B) Origin story posts
-- C) Testimonial posts (correct)
-- D) Lifestyle / PPVV posts
+2. **You draft a Q1 post: "Before: my client, 29, had no idea where his salary went. During: we built a budget and sorted out his cover. After: he saves $800 a month, and his plan returned 6% last year." What has to change before it goes live?**
+ - A) Cut the 6% return line, then get his written consent and firm approval (correct)
+ - B) Add his name and photo, so readers believe a real person is behind it
+ - C) Lead with the 6% figure, since a number makes the after beat concrete
+ - D) Nothing much: all three beats are there, so you can post it just as it is
 
-**Why:** Pre-during-post lays out a testimonial in three beats: the client's situation before, the work you did during, and where they are after. It's the simplest template for Q1 (social proof), and it's concrete enough that prospects believe it. A vague "helped a client recently" gets discounted.
+ **Why:** A testimonial leaves out returns, payouts and past performance, needs the client's written consent, and goes through your firm's approval first, because your firm answers for what you share. A covers all three. D is tempting because the before, during and after are all present, but a good structure doesn't make the content safe to post. C moves the one line that has to go to the top.
 
-**Q3. An "offer post" answers which silent question?**
-- A) Q1: do others value your work?
-- B) Q2: do you know your stuff?
-- C) Q3: why are you doing this?
-- D) Q5: how do I approach you without feeling awkward? (correct)
+3. **You're two months in, and a friend from poly asked why her hospital bill wasn't fully covered. You want to turn it into a Q2 post. Which version is most likely to earn trust?**
+ - A) A carousel that sums up every shield plan rider the way the textbook does
+ - B) A post on hospital cover that opens "As a licensed FC, trust me on this one"
+ - C) A reel on "holistic hospitalisation protection strategies" for young adults
+ - D) Her question, anonymised and in plain words, framed as what you're learning (correct)
 
-**Why:** An offer post ends a testimonial or insight with a soft call to action ("DM me [keyword]"). The keyword gives the prospect something specific to send, so they don't have to write an opening line. Q5 is the question most advisors forget to plan for.
+ **Why:** A real problem broken down in plain language shows you know your stuff, and framing it as what you've been learning keeps a new FC from bluffing. A is the tempting one because it looks thorough, but people scroll past textbook summaries. B leans on a vague authority claim, and C hides the point behind jargon.
 
-**Q4. A new FC audits their last 10 posts and finds 8 of them answer Q2 (expertise). What's the most likely diagnosis for "no one DMs me"?**
-- A) The posts aren't useful enough
-- B) Q1, Q3, Q4 and Q5 are almost entirely unanswered, and trust doesn't form without the other four (correct)
-- C) They need to post more often
-- D) The algorithm hates their account
+4. **A prospect comments on your post: "All of you say you want to help people." Which post would answer that doubt best?**
+ - A) A carousel of your licences, certificates and the courses you've finished
+ - B) A short reel on the moment your family's money ran out, and what it changed (correct)
+ - C) A post on your company's long history and its size here in Singapore
+ - D) A caption saying plainly that you care about clients more than commission
 
-**Why:** Posting mostly expertise is the most common new-FC content mistake. Prospects already assume a licensed advisor knows the basics, so expertise alone won't decide it. The decision to DM also needs social proof, connection and approachability, and without those, 8 Q2 posts miss what the reader is actually checking.
+ **Why:** Prospects start out assuming every advisor is in it for the commission, and "I help people" won't change their mind. The specific moment that made you choose this work gives them the real reason. D is tempting because it answers the doubt head on, but it's one more claim, and the commenter has heard it before. A is your CV, which an origin story skips.
 
-**Q5. Q3 ("why are you doing this?") is best answered by:**
-- A) A list of credentials and certifications
-- B) Your origin story, the villain-to-guide arc from Week 1, Day 4 (correct)
-- C) A post about the company you work for
-- D) A calendar booking link
+5. **Your teammate posts only finance tips. She worries that posts about her Sunday hikes or her view on hawker prices would look unprofessional. What does that choice cost her?**
+ - A) People may see her as competent but cold, and go with someone warmer (correct)
+ - B) Her tips will reach fewer people, since Instagram rewards a mixed feed
+ - C) Nothing much, since prospects mostly care that an adviser knows products
+ - D) She'd lose the followers who wanted lifestyle posts more than finance
 
-**Why:** Prospects start out assuming every advisor is in it for the commission. What changes that is the specific reason you care. Your Week 1, Day 4 story, especially the villain and guide parts, is the raw material. Cut to about 150 words, it tells people the human reason you're in this career.
+ **Why:** People judge each other on warmth and competence. Finance tips only answer the competence question, so readers can end up thinking "I know she's good, but I'd rather work with someone warmer." C sounds sensible, but prospects already assume a licensed FC knows the basics. B is a claim about the algorithm that the lesson doesn't make.
 
-**Q6. You are a Week 3 FC with zero closed cases. Which of these is still a legitimate way to produce Q1 (social proof) content?**
-- A) Making up a testimonial
-- B) A live case-in-progress, anonymised and honestly framed as "here's what we worked through this week" (correct)
-- C) Borrowing a competitor's testimonial
-- D) Waiting until month 6 before posting Q1 at all
+6. **Your offer post ends: "Feel free to DM me if you have any questions about your finances." It gets likes and no DMs. What should you change?**
+ - A) Post it at a busier time of day, so more people reach the ending
+ - B) Add "no obligation to buy" so the ending feels less salesy
+ - C) Ask them to send one word, like "DM me 'plan'" for the audit (correct)
+ - D) Add a calendar link so they can book without typing at all
 
-**Why:** A live case-in-progress keeps the shape of social proof (a real situation, a real action, an outcome still in progress) without inventing results. A and C destroy your credibility the moment anyone notices. D leaves you with no social proof in the months you need it most.
+ **Why:** "Any questions" still leaves the reader to write the first line, and "Hi, I want to know about insurance" feels strange to type, so they don't send it. A keyword writes that first message for them. B is tempting because it lowers the pressure, but they still face an empty chat box. D asks for a booked meeting, a much harder ask than a soft call to action.
 
-**Q7. The keyword in an offer post ("DM me 'audit'") removes which specific friction?**
-- A) The friction of clicking a link
-- B) The friction of writing the first message: the prospect doesn't have to come up with an opening line, they just send the keyword (correct)
-- C) The friction of booking a call
-- D) The friction of reading the post
+7. **A friend in another agency offers to let you post her client's glowing story as your own Q1 post, since you have no closed cases. What do you do?**
+ - A) Post it with the client's name removed, so nobody's privacy is at risk
+ - B) Post it as yours, since it shows the same kind of work you'd do
+ - C) Hold off on Q1 posts until you've closed a case of your own
+ - D) Say no, and post an anonymised case you're working on this week (correct)
 
-**Why:** Plenty of prospects want the resource but don't know how to start the message. "Hi, I'd like to know about insurance" feels awkward. A keyword gives them something short and impersonal to send. They type one word, you reply, and the conversation has started. That's the reason an offer post pulls more DMs than a post with no call to action.
+ **Why:** A borrowed testimonial costs you your credibility the moment anyone notices, however good the story is. A live case-in-progress, anonymised and framed as what you worked through this week, is honest social proof you can post now. C feels safe, but it leaves Q1 unanswered, and trust doesn't form until all five questions have an answer. A protects privacy and still claims work that isn't yours.
 
 ## Related
 

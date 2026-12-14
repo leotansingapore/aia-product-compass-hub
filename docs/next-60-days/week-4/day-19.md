@@ -235,61 +235,61 @@ Use this when the math feels abstract. [Day 2](/learning-track/next-60-days/day/
 
 ## Quiz
 
-**Q1. The Market Temperature ring where most new FCs under-invest, and where most long-term pipeline lives, is:**
-- A) Hot: family and best friends
-- B) Warm: friends and ex-colleagues you see regularly
-- C) Semi-Warm: people you haven't spoken to in 1-5 years (correct)
-- D) Cold: strangers
+1. **It's month 4. You've met most of your Hot and Warm contacts, closed a few cases, and your list feels empty. What's your best next move?**
+ - A) Start messaging people you haven't spoken to in one to five years (correct)
+ - B) Go back to the Warm friends who said no and ask them a second time
+ - C) Switch fully to cold calling, since the people you know are used up
+ - D) Post more often and wait for people to start messaging you first
 
-**Why:** Hot runs out first (about 4% of contacts in the example), then Warm (about 20%). Semi-Warm is about 66% of a typical network, the lukewarm middle. Most new FCs skip it because reaching out feels awkward, which is exactly why few other advisors are there. It's the pipeline that carries you through Year 2 and beyond.
+ **Why:** Hot and Warm run out first, and Semi-Warm is the biggest ring, with the least competition and the longest runway. B and C are the two panic moves the lesson warns about: pushing the warm contacts you have left harder, or jumping straight to cold. Both go badly.
 
-**Q2. Lead generation and prospecting differ because:**
-- A) Lead gen is for juniors, prospecting is for seniors
-- B) Lead gen is farming (tending the base); prospecting is hunting (actively qualifying) (correct)
-- C) They're the same thing
-- D) One is for B2B sales, the other for B2C
+2. **Your teammate posts three times a week and runs a Telegram channel, but hasn't messaged or called anyone in a month. She says she prospects daily. What's missing?**
+ - A) Nothing, since posting every day already is the daily prospecting habit
+ - B) More posts, because three a week is too few to reach enough people
+ - C) Real conversations that qualify people and then set up appointments (correct)
+ - D) A pause on content, so all of her time goes into direct outreach
 
-**Why:** Lead generation is strategy: campaigns, content and events that attract interest over time. Prospecting is skill, the conversations where you build rapport, qualify people and book them in. Content alone is too slow. Outreach alone wears out your contacts, so top producers run both, and every outreach already has some warmth behind it.
+ **Why:** Posts and a channel are lead generation, which attracts interest over time. Prospecting is the skill of talking to people, qualifying them and booking them, and she has stopped doing it. D swings too far the other way, because top producers run both, and her content is what warms up the people she messages.
 
-**Q3. A new FC is spending about 40% of their prospecting energy on one sceptical family member who keeps saying *"no, never."* The best correction is:**
-- A) Try harder, family will come round eventually
-- B) Offer a discount or special deal to break through
-- C) Move that energy to the 60% convertible tier, the people who just need information and a good case (correct)
-- D) Cold-call 50 strangers instead
+3. **A new FC spends about 40% of his prospecting time on one uncle who keeps saying "no, never." What should he change?**
+ - A) Keep going, since an uncle who finally says yes will bring the family
+ - B) Drop his warm list and put the hours into cold calls to strangers
+ - C) Bring a senior FC to the next family dinner to help convince him
+ - D) Move that time to the 60% who only need good information and a case (correct)
 
-**Why:** The 10/20/60/10 split marks the bottom 10% (*"die-die will not buy"*) as a trap. Time spent there almost never converts and always drains you. The middle 60% is where most business comes from, and the work there is doable. D overcorrects by abandoning your warm contacts altogether. The fix is to move energy from the worst odds to the best odds for the effort.
+ **Why:** The bottom 10% won't buy whatever you do, and pouring effort into them is the biggest Year 1 time-waster. The middle 60% can be converted with clear information and a good case, so that's where the hours pay back. B overcorrects by giving up on the people who already know him.
 
-**Q4. The Activity Matrix splits prospecting into Active, Passive and Hybrid. Top producers mostly work in:**
-- A) Active only
-- B) Passive only
-- C) Hybrid, where content warms people up so outreach has context (correct)
-- D) They rotate at random
+4. **Last week 14 people voted in your Instagram story poll about critical illness cover. You have 10 hybrid outreaches to plan. What do you do?**
+ - A) Post a second poll on the same topic and wait for people to message you
+ - B) Message the people who voted, and open with the poll they answered (correct)
+ - C) Send the 6-step message to 10 friends who never saw the poll at all
+ - D) Add all 14 voters to a broadcast list and send them your CI article
 
-**Why:** Content alone is too slow to build a Year 1 pipeline, and outreach alone burns through the contact list. Hybrid combines them: posts and stories create some warmth, then you message the people who engaged, so the conversation already has a starting point. Week 3's output becomes Week 4's fuel.
+ **Why:** Hybrid means content plus targeted outreach: the poll warmed these people up, so a message about it already has context. A and D stay passive, and passive alone is too slow to build a Year 1 pipeline. C is active outreach, which has its place, but it wastes the warmth the poll created.
 
-**Q5. The illustrative split of a 500-contact network in this lesson is:**
-- A) 50% Hot, 30% Warm, 15% Semi-Warm, 5% Cold
-- B) 4% Hot, 20% Warm, 66% Semi-Warm, 10% Cold (correct)
-- C) 25% each
-- D) Semi-Warm is rare, most people are Hot or Cold
+5. **Your teammate spends 50 minutes on one call with a sceptical ex-classmate, gets a no, and is flat for the rest of the day. What would help her most?**
+ - A) Prepare even harder for each call, so fewer of them end in a no
+ - B) Call only the contacts she's sure will say yes for the next while
+ - C) Treat the no as part of the price, log it and dial the next name (correct)
+ - D) Take tomorrow off to recover, then start fresh with a full block
 
-**Why:** Semi-Warm is the largest segment in the example (about 66%): people you haven't spoken to in 1-5 years who would still remember you. Most new FCs stick to the smallest rings because they feel safest, then run through them in months.
+ **Why:** With about 19 no's behind each booking, nobody can carry every no as a personal failure for long. She needs enough distance from each call to see a no as proof the numbers are still running. A is the trap from the telemarketer story: putting everything into each call is what made every no feel personal.
 
-**Q6. Day 19 says your contact list is the most valuable asset in your business. The minimum discipline to treat it that way is:**
-- A) Save all contacts to Apple Contacts
-- B) Every name gets an ABC/123 tag, a last-contact date, a trigger and a script variant, all in ONE tool (correct)
-- C) Check LinkedIn weekly
-- D) Print the list every quarter
+6. **Your teammate keeps prospects across WhatsApp chats, his Instagram follows and a notebook. Each morning he scrolls to decide who to call. What goes wrong first?**
+ - A) With no dates or triggers, he ends up calling whoever comes to mind (correct)
+ - B) Nothing, as long as he still makes his 20 dials every single day
+ - C) He has to buy a paid CRM before any of his calls can count
+ - D) His Hot contacts stop replying, because they hear from him less
 
-**Why:** A list you treat as an asset works without your memory. Someone else could read it and know who to call, why, and with what angle. Without tags, dates, triggers and scripts it's just a phone book. When your energy dips in week 10, the list still tells you what to do.
+ **Why:** The list is the asset because each name carries a tag, a last-contact date, a trigger and a script, so it says who to call and why even on a flat day. Scrolling chats falls back on memory, which keeps finding the same few people. B misses that 20 dials still need a list behind them to tell him who is due.
 
-**Q7. The rejection math for Week 4 says that out of 20 warm or semi-warm calls you should expect roughly:**
-- A) 5-7 appointments, calls convert at least that well
-- B) 1 appointment and about 19 no's, not-nows and no-answers. The 19 aren't failure, they're the price (correct)
-- C) 10 appointments if you're good enough
-- D) The math can't be known
+7. **You start a 20-dial block on your Semi-Warm list. The first four dials bring two no-answers and two "not now"s. What should you do?**
+ - A) Stop and rewrite your opener before you make the fifth call
+ - B) Switch this ring to texting, since phone calls clearly aren't landing
+ - C) Put the phone down to regroup and come back to it tomorrow
+ - D) Keep dialling, because four no's is normal before one booking (correct)
 
-**Why:** Expecting 25-30% conversion is the fantasy that makes people quit after three rejections. The working assumption is about 1 in 20, a booking every 20 or so dials, so the 19 no's are the normal cost of the one yes. 5-7 bookings a week then means 100-140 dials, or 20-28 a day. The sticky note gets you past the third rejection, where most Week 4 routines die.
+ **Why:** At about 1 in 20 dials, four no's in a row says nothing yet about your script, since most of every block is no's. Dial three or four is the most common place to quit, and the regroup in C usually never comes. A judges the opener on far too few calls.
 
 ## Related
 

@@ -103,61 +103,61 @@ If any of the three is still missing at 9pm on Saturday, use Sunday to finish it
 
 ## Quiz
 
-**Q1. The 90-second intro's four beats are:**
-- A) Story → Who → What you do → Close
-- B) Who → Story teaser → What you help with → Easy next step (correct)
-- C) Pitch → Features → Benefits → Close
-- D) Hook → Value → Proof → Ask
+1. **Your first take runs 2 minutes 40 seconds, because you tell your whole Day 4 story in beat 2. What do you change?**
+ - A) Speak faster through the story so everything fits into 90 seconds
+ - B) Cut beat 1, since the story already tells them who you are
+ - C) Keep the villain and guide to a sentence or two, and save the rest (correct)
+ - D) Drop the story beat, since it's too personal for a first message
 
-**Why:** Starting with who you are orients the listener, since they need to know who's talking before they'll care about the story. The story gives it emotional weight, what you help with makes that weight relevant to them, and the easy next step gives them a low-stakes way to say yes. Change the order and it stops flowing.
+ **Why:** Beat 2 is a teaser, enough that they feel why you care, and the full story is saved for the meeting. Speaking faster keeps all the length and just squeezes it. B removes the beat that orients them, so they hear a story before they know who's talking.
 
-**Q2. When you watch Take 1 back with the audio muted, what are you checking for?**
-- A) Whether you said the words correctly
-- B) Whether your face and hands match the emotional arc of the words (correct)
-- C) Whether your lighting and background look professional
-- D) Whether the video is 90 seconds exactly
+2. **You're recording for ex-classmates, mostly young parents in their early 30s. Which beat 3 line fits best?**
+ - A) "I help young parents plan for their kids without giving up their own retirement." (correct)
+ - B) "I specialise in integrated wealth and protection solutions for every life stage."
+ - C) "I'm with AIA, one of the biggest insurers around, with a full range of plans."
+ - D) "I've just passed my exams and I'm building up my client base this year."
 
-**Why:** The pass with sound tells you about tone. The muted pass tells you whether your body matches it. If your face is blank while you tell a story meant to be felt, the prospect notices the mismatch even if they can't say what it is.
+ **Why:** Beat 3 is framed around the person listening: people like you, the outcome they want and the worry that comes with it, in plain words. B is jargon, and C and D are about you and your company. D sounds honest, but it doesn't tell a young parent what you'd help them do.
 
-**Q3. A mentee submits her Loom. The pitch is word-perfect and the script is clean, but the mentor says it still felt like a pitch. The most likely cause is:**
-- A) The content was wrong
-- B) The close didn't give a genuine easy-out and still carried the pressure of a yes-or-no question (correct)
-- C) The 90 seconds ran over
-- D) The lighting was bad
+3. **Your take is clean, but your last beat is: "So when are you free to meet this week?" What will your mentor most likely flag?**
+ - A) The close is too short to fill its 25 seconds in the recording
+ - B) Asking to meet in an intro video is too early in the relationship
+ - C) It should name a plan, so they know what the meeting is about
+ - D) It gives no real way out, so it still feels like a push to them (correct)
 
-**Why:** The close is where pressure sneaks in. "Would you be open to a meeting?" without a real way out (a "fair?" or "worst case you get one good idea") feels like a push however polished the rest is. When a word-perfect intro still feels like a pitch, the last beat is almost always why.
+ **Why:** One of the mentor's two checks is whether your close gave a genuine easy way out. "When are you free" assumes a yes, which is why a clean take can still feel like a pitch. B is wrong because the intro is meant to end on an easy next step; the trouble is how this one asks.
 
-**Q4. Watching Take 1 back, the rule is:**
-- A) Critique every mistake and re-record from scratch
-- B) Make one specific note on what to fix, then record Take 2 (correct)
-- C) Redo it until it's perfect
-- D) Submit only Take 1 so it feels natural
+4. **On take 2 you smile and nod through the part about your dad losing his job, and your hands stay still at the close. A friend who watched it says it felt off but can't say why. What do you fix for take 3?**
+ - A) Slow your pace down so every word of the story has time to sink in
+ - B) Add more detail to the story so it carries more feeling on its own
+ - C) Keep smiling all the way through so you come across as more friendly
+ - D) Match your face to the words: serious in the story, warm at the end (correct)
 
-**Why:** A full critique of Take 1 gives you a list too long to act on in Take 2, and you freeze. One note per take, over three takes, tightens the delivery without the overload.
+ **Why:** The muted pass checks whether your face and hands match what you're saying, and your body should follow the feeling of the words. Smiling through a hard memory is that mismatch, and when expression and words clash, people trust the expression. C is tempting because a smile feels safe, but it's the smile that made the take feel off.
 
-**Q5. The sticky note with the 4 beats should be placed:**
-- A) In front of the camera, readable
-- B) Next to the camera, for a quick glance and not for reading (correct)
-- C) On the back wall
-- D) In your hand
+5. **After a role-play, your mentor gives you eight points of feedback. Your real Fact-Find is tomorrow morning. How do you use them?**
+ - A) Read all eight again right before the meeting so they're all fresh
+ - B) Pick the one that matters most and hold just that in mind tomorrow (correct)
+ - C) Write all eight on a card and glance at it during the Fact-Find
+ - D) Set them aside, since feedback only helps when you're recording
 
-**Why:** Put it in front of the camera and you'll read it, and the recording becomes an FC reading a script, which is the last thing a prospect wants to watch. Beside the camera, you can glance at it if you panic and still be looking through the lens. If you need more than a glance, go back to Day 4.
+ **Why:** A full list of corrections is too much to hold in your head while you're talking, which is why you fix one thing per take on Day 6. A live meeting works the same way. A feels thorough, but eight points in your head crowd out the person in front of you.
 
-**Q6. The mentor on this practice day is specifically critiquing:**
-- A) Whether the pitch content was polished
-- B) Whether your tonality matched the emotional arc and whether the close gave a genuine easy-out (correct)
-- C) Whether your lighting was professional
-- D) Whether you stayed under 90 seconds
+6. **During your takes, you keep looking down at the note beside the camera to remember what comes next in the story part. What's the best fix?**
+ - A) Go back to your Day 4 story and cut it down until the beat sticks (correct)
+ - B) Move the note in front of the lens so you can read it more easily
+ - C) Write the full story on the note so you never lose your place
+ - D) Hold the phone closer, so looking down at the note is less obvious
 
-**Why:** Day 4 covered the content. Day 6's review is narrow on purpose: does your tone match the story, and is the close's way out real? Most new FCs trip on those two in their first warm-market video, and fixing them helps every intro you give after this.
+ **Why:** The note is for a quick glance, and needing more than that means you haven't absorbed the beats yet, so you go back to Day 4 and cut the story down. B and C turn the recording into reading a script, which the rules don't allow. D breaks another rule: the phone goes on a stand at eye level.
 
-**Q7. Week 2 unlocks when:**
-- A) The calendar rolls to Monday
-- B) The signed scorecard, intent-statement Loom submitted, and mentor review booked are all logged (correct)
-- C) The practice day's Loom has been watched by 3 peers
-- D) You've read every Day 1-6 again
+7. **A teammate's take opens: "Are you sure your family is protected if something happens to you?" Then she gives her name and new role. What's the problem?**
+ - A) The question is too gentle to grab attention in the first seconds
+ - B) She should open with her story, so the question lands harder
+ - C) She's pitching before they know who she is or why she switched (correct)
+ - D) She should name a plan she'd suggest, so the question feels real
 
-**Why:** The gate depends on what you've done, not what day it is. Week 1's KPI is three concrete things (signature, Loom, mentor booked), and Week 2 waits until they're in. This is the first gate, and the same pattern repeats every week for the next 10.
+ **Why:** Beat 1 orients the listener: your name, your new role as an FC and one sentence on why this is a real career change. The lesson says don't pitch yet in this beat. B moves the story up, but the listener still doesn't know who's talking.
 
 ## Related
 

@@ -91,61 +91,61 @@ Your story faces outward. Your vision board and pledge sheet are for you, for wh
 
 ## Quiz
 
-**Q1. The 4-part story frame runs in what order?**
-- A) Villain → Life today → Guide → Growth
-- B) Life today → Villain → Guide → Growth (correct)
-- C) Guide → Villain → Growth → Life today
-- D) Villain → Guide → Growth → Life today
+1. **A teammate has told her story 40 times in the mirror. It's smooth and well paced, but in her last two meetings prospects nodded politely and moved on. What do you suggest?**
+ - A) Rehearse it 20 more times until the pauses feel completely natural
+ - B) Swap in a stronger story from a senior advisor on the team
+ - C) Add some numbers to the story so it sounds more credible
+ - D) Practise less, and feel the hard part again while she says it (correct)
 
-**Why:** Opening with life today sets up the contrast that gives the villain its weight. Opening with the villain puts the listener in discomfort before they have a reason to trust you. The guide and growth come after the villain because both resolve it.
+ **Why:** The smoothness itself makes it sound like a performance. Texture comes from letting yourself feel the thing again while you say it, and more rehearsal strips that out. A is the instinct most new advisors have, and it makes the problem worse.
 
-**Q2. The single biggest failure mode in a first-draft story is:**
-- A) Making it too long
-- B) Not using a named framework
-- C) Telling the villain as a fact instead of a feeling (correct)
-- D) Skipping the growth section
+2. **A teammate's draft opens with four sentences on his car, his travels, his condo and his promotion, then moves to the hard part. What's the best fix?**
+ - A) Keep all four lines, since they show how well he's doing now
+ - B) Cut it to a sentence or two, just enough to set up the contrast (correct)
+ - C) Drop life today and open his story straight on the hard part
+ - D) Move all four lines to the end, as the growth part of his story
 
-**Why:** "My parents had no money" is information and doesn't move anyone. "I used to avoid going home because of the fights about money" has the same fact inside a feeling, and the feeling is what lowers the prospect's guard. Length, frameworks and a weak growth section are real problems, but smaller ones.
+ **Why:** Life today is there to set up the contrast, so one or two sentences is enough, and four lines of wins sounds like boasting. C loses the contrast. D turns growth into the over-claim the lesson warns about, when growth works best specific and small.
 
-**Q3. A mentee rehearses her story until it's silky: smooth, well-timed, emotionally paced. The mentor group agrees it was technically flawless and not believable. What's the core issue?**
-- A) The content was wrong
-- B) The delivery was too polished, and the smoothness itself made it sound like a performance (correct)
-- C) She used the wrong framework
-- D) She didn't speak loudly enough
+3. **Playing back your recording, your voice went flat on the part about your mum's hospital bills. It cracked a little on the part about your first payslip. What do you change?**
+ - A) Rewrite the payslip part, since a cracked voice sounds unprofessional
+ - B) Cut the hospital part, since a flat section means it doesn't belong
+ - C) Rewrite the hospital part, and keep the payslip part just as it is (correct)
+ - D) Re-record both parts until your voice stays even all the way through
 
-**Why:** Listeners tend to notice when a story has been polished until nothing in it feels live. More rehearsal won't fix that. Less will, as long as she lets herself feel the thing again while she tells it.
+ **Why:** A flat spot is usually the part you're still holding back on, so that's what you rewrite. The spot where you caught yourself feeling something is what lands, so it stays. A treats the crack as a fault, when it's the texture that makes a prospect believe you.
 
-**Q4. "Life today", the first beat, most commonly breaks because:**
-- A) It's too short
-- B) It leads with a humblebrag without setting up the contrast in the next 30 seconds (correct)
-- C) It discusses work too much
-- D) It mentions specific products
+4. **A story goes from "I watched my parents struggle with medical bills" straight to "so now I help families plan". What is a listener most likely to feel?**
+ - A) Lost on how he got from one to the other, since nothing changed him (correct)
+ - B) Put off that he opened on the hard part before saying where he is today
+ - C) Doubtful that he's overselling himself, since the growth sounds too grand
+ - D) More trusting of him, since a shorter story sounds less rehearsed
 
-**Why:** "I'm comfortable now: travel, own a place, take care of my parents" is fine if the next 30 seconds show what it's hiding. Without the contrast it's a boast. Life today is there to orient the listener, so keep it short and let the villain land hard straight after.
+ **Why:** Without the guide, the listener can't see how you got from A to B. The guide might be a person, an event, a realisation or a mentor, but something has to make the change possible. D is tempting because short can feel honest, but the gap is what the listener notices.
 
-**Q5. The "growth" section fails when:**
-- A) It's specific and small
-- B) It's over-claimed: "I became a completely different person" (correct)
-- C) It references your mentor
-- D) It mentions career milestones
+5. **A teammate's growth part says "This career made me a whole new person." She asks how to make it land. Which rewrite do you suggest?**
+ - A) "This job turned me into someone I barely recognise anymore."
+ - B) "I'm now the most disciplined person I know when it comes to money."
+ - C) "Today I'm financially free and I never have to worry about money."
+ - D) "I stopped dreading the end of the month. I check my account now." (correct)
 
-**Why:** Grand claims invite doubt. Small, specific growth ("I started saving again, I stopped flinching when my parents called about money, I learned planning is the difference between anxiety and choice") is believable and does the emotional work.
+ **Why:** Growth lands when it's specific and small, like "I started saving again." Big claims invite doubt, because the listener can't picture them. A just says the same over-claim in new words, and B and C stretch it further.
 
-**Q6. The Day 4 recording drill asks you to listen back and mark two things. What are they?**
-- A) Pace and volume
-- B) The spot where your voice flattened (what you're still hiding from) and the spot where you caught yourself feeling something (what lands) (correct)
-- C) Filler words ("um", "like") and clarity
-- D) Length and the number of pauses
+6. **You've written v1 of your story and it reads well on your screen. You have 15 minutes before your next call. What's the best use of them?**
+ - A) Polish the wording on screen until every line reads smoothly
+ - B) Read it aloud, record it and find the lines that go flat when spoken (correct)
+ - C) Send it to three friends and ask which version they like better
+ - D) Learn it word for word so you can say it without the page
 
-**Why:** A flat spot usually means you're avoiding something, so that's the section to rewrite. A spot where you felt something is landing, so keep it. Note both after one listen and you have a short, specific edit list.
+ **Why:** Your ear catches things your eye misses, so you read it aloud before you judge it. Lines that look fine on paper but go flat when you say them are the first to rewrite. D sounds like good prep, but learning it word for word leads to the over-rehearsed version.
 
-**Q7. Why does Day 4 warn specifically against silk-smooth delivery?**
-- A) Smooth delivery sounds amateurish
-- B) Prospects can't hear smooth speech on Zoom
-- C) Smoothness itself signals performance: listeners tend to hear a very polished story as rehearsed, even when the content is true (correct)
-- D) Smooth delivery is too fast
+7. **Your villain part says "We were quite poor when I was growing up." Which added line would make it land best?**
+ - A) "I hid my torn school shoes under the desk so nobody would see." (correct)
+ - B) "Our household income was below the national median back then."
+ - C) "We had it harder than most of the families I knew at the time."
+ - D) "Growing up like that was a really tough time for my family."
 
-**Why:** People often can't say why a story felt off, but they notice when it's been rehearsed flat. Over-rehearsal strips out the small hesitations and changes of pace that come from actually remembering something. Rehearse less and feel it more.
+ **Why:** The worked example lands on details like the Milo nugget and the 20-year-old jacket, small enough to believe and concrete enough to picture. A carries the feeling, shame, inside a picture. B adds a statistic, which is still a fact, and C and D stay too general to see.
 
 ## Related
 

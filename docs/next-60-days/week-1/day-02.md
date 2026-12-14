@@ -124,61 +124,61 @@ AIA sets how commission reaches your account, and you should understand it by th
 
 ## Quiz
 
-**Q1. Your FYC equation has three variables. In your first 60 days, which one is most under your direct control?**
-- A) Close rate, because it's about how polished your pitch is
-- B) Case size, because it's about finding wealthier prospects
-- C) Appointments, because it's a behavioural number you can move today (correct)
-- D) All three are equally hard to move
+1. **You're three weeks in, running 2 Fact-Finds a week, and your FYC is behind. Which plan for this week moves your number soonest?**
+ - A) Rehearse your closing lines every night so more of the 2 meetings sign
+ - B) Block two calling slots and book 3 more Fact-Finds with time and place (correct)
+ - C) Redo your presentation deck so it looks more polished in meetings
+ - D) Read a sales psychology book to work out why prospects hesitate
 
-**Why:** Close rate and case size improve with reps and experience over months or years. Appointments is behaviour. Whether you picked up the phone today is a yes or no, and it's up to you whatever your skill level.
+ **Why:** Appointments is behaviour, so you can move it this week whatever your skill level. Close rate and case size are slow levers that pay off once you have reps, and a week of rehearsing won't change your live close rate much. A feels productive, but it works on the lever that moves last.
 
-**Q2. A new advisor has a 30% close rate, $750 average case size, and books 5 appointments per week. What's their weekly FYC pace?**
-- A) $750
-- B) $1,125 (correct)
-- C) $2,250
-- D) $3,750
+2. **Your close rate is 25% and your average case is $800 FYC. You want $1,200 FYC a week. What weekly appointment target goes on your scorecard?**
+ - A) 5, because your case size is bigger than the $750 starter
+ - B) 6, because that's exactly the number the formula gives
+ - C) 12, to make up for a close rate below the starter 30%
+ - D) 7 or 8, which is 6 plus room for meetings that fall away (correct)
 
-**Why:** 5 x 30% x $750 = $1,125 FYC a week. Over a year that's about $58,500, and it grows as close rate and case size improve with experience.
+ **Why:** $1,200 divided by ($800 x 25%) is 6, and that's the floor. Some meetings fall away to cancellations, ghosting and slow weeks, so you round up and add one or two. B has the right math but no room for the meetings that won't happen.
 
-**Q3. Two advisors both have a 30% close rate and $750 case size. Advisor A books 5 appointments a week. Advisor B books 7. What's the FYC gap over a year?**
-- A) ~$23,000 (correct)
-- B) ~$50,000
-- C) ~$10,000
-- D) Depends on product mix
+3. **It's Wednesday night. Your week so far: 15 DMs sent, 4 friends said "maybe next week", 2 kopi catch-ups with no agenda and 1 Fact-Find set for Thursday 7pm. Your floor is 5 a week. What do you do next?**
+ - A) Call the four maybes and try to book each one a set time and place (correct)
+ - B) Call it a good week, since 15 DMs and 4 maybes is plenty of activity
+ - C) Count the two kopi catch-ups, which puts you at 3 of your 5 this week
+ - D) Polish your deck so Thursday's Fact-Find is more likely to close
 
-**Why:** A: 5 x 30% x $750 x 52 = about $58,500. B: 7 x 30% x $750 x 52 = about $81,900. The gap is about $23,400 with the same skill and the same products, from two more meetings a week. More meetings also mean more practice, so over several years the gap tends to widen.
+ **Why:** Only a qualified first meeting booked with a time, a place and a Fact-Find agenda counts, so you're at 1 of 5, and the maybes are the closest to becoming real ones. C is tempting because you did meet those friends, but a coffee with no agenda is social, and counting it hides the gap. D is slow-lever work while the fast lever is short.
 
-**Q4. Your close rate is 20-40% as a new FC. Why can't you "just get better at closing" this week?**
-- A) Because only certified advisors can close
-- B) Because close rate is a skill that improves with reps across weeks, and a single week isn't enough (correct)
-- C) Because AIA policies prevent fast close-rate growth
-- D) Because close rate is purely about product knowledge
+4. **A teammate in month 1 says: "EPS has no revenue target for my first two months, so I'll go easy on calls until month 3." What is most likely to happen?**
+ - A) Not much, since he can make up the calls once the targets begin
+ - B) His close rate will slip, since he'll be out of practice by month 3
+ - C) His pipeline will be thin around when the revenue targets start (correct)
+ - D) He'll fall behind on BTS attendance, since calls and training clash
 
-**Why:** Close rate improves with more meetings, better DISC reads and sharper objection handling, and you learn those over weeks and months. A weekend of rehearsing closes in the mirror won't change Monday's live close rate much. Skill comes from volume.
+ **Why:** Under the 30-Day Rule, the prospecting you do in any 30-day window pays off over the next 90 days. Calls skipped in months 1 and 2 show up as a thin pipeline around month 3, just as the targets arrive. A misses that delay, because calls made in month 3 only pay off months later.
 
-**Q5. Day 2 argues: "stop optimizing the wrong thing." What's the "wrong thing" new FCs tend to over-optimize?**
-- A) The pitch deck, the script and the memorised objection answers: all close-rate and case-size work, done before they have volume (correct)
-- B) Their prospect list, which is always too long
-- C) Their commission splits, which they should negotiate up
-- D) Their product knowledge, which is never enough
+5. **You have 20 names on your prospect list. You meet 5 a week and add 2 new names a week. If nothing changes, what happens?**
+ - A) The list holds steady, since 30% of the meetings become clients
+ - B) The list runs dry within two months, and your meetings stop (correct)
+ - C) The list grows, since each client you close will refer a few more
+ - D) Nothing changes until your close rate drops below about 30%
 
-**Why:** Close rate and case size need work eventually, but they move slowly. Obsessing over them before you've booked enough meetings to test them is procrastination that looks like preparation. Get the volume first and polish after.
+ **Why:** Every appointment uses up a lead, whether it closes or not, so you lose 5 names a week and add back 2. That's a net loss of 3 a week, and the list is gone in about seven weeks. A counts only the people who say no, but the Law of Replacement counts every meeting.
 
-**Q6. "Count the right unit": what does Day 2 define as the unit that feeds your FYC formula?**
-- A) DMs sent
-- B) Coffees scheduled
-- C) Qualified first-meetings booked with a time, a place, and a Fact-Find agenda (correct)
-- D) LinkedIn connections accepted
+6. **You run 3 Fact-Finds a week at a 30% close rate. Your mentor offers two goals for next month: lift your close rate to 40%, or book 5 a week. Which do you take on first?**
+ - A) Book 5 a week, since you control it now and it gives more cases (correct)
+ - B) Lift the close rate, since a better closer gets more from each meeting
+ - C) Lift the close rate, since more meetings only means more rejections
+ - D) Split the month, half on closing drills and half on more calls
 
-**Why:** A DM isn't a meeting, and neither is "let me check my calendar". A coffee with no agenda is socialising. The only unit that goes into the formula is a confirmed first meeting where the prospect has agreed to a Fact-Find. Count anything looser and you inflate your number and hide what you're actually doing.
+ **Why:** Five meetings at 30% gives 1.5 cases a week, more than three at 40% (1.2), and you can start booking today. Close rate rises with reps over weeks, so a month of drills won't move it much. B sounds smart, but it works the slow lever first, and the extra meetings are where the reps come from anyway.
 
-**Q7. Day 2 says the advisors who get through Year 1 are the ones who kept picking up the phone when they didn't feel like it. What does that imply about the most common way new FCs fail?**
-- A) Failure is rarely about talent or product. It's about whether you keep calling through low-motivation stretches (correct)
-- B) Failure is always about product knowledge
-- C) Only extroverts make it in financial advisory
-- D) The smoothest talkers become the best advisors
+7. **Your teammate, five months in, says: "Nothing's closing. I'm in a slump, maybe I'm not cut out for this." Which question gets to the cause fastest?**
+ - A) "Has your close rate dropped, or are prospects pushing back on price?"
+ - B) "Do you want to redo your deck so it looks more convincing to them?"
+ - C) "Is the market slow right now, or is it just bad luck this month?"
+ - D) "When did you last add new names and make your prospecting calls?" (correct)
 
-**Why:** The FCs who quit in Year 1 rarely lacked product knowledge. They stopped dialling after a run of rejections. Year 1 rewards steady discipline more than talent.
+ **Why:** A Year 1 slump almost always starts with skipped prospecting. The pipeline stalls, and deals stop closing because there's no one left to close. A looks at the close rate, which is the last link in that chain. The way out is to start prospecting hard again straight away.
 
 ## Related
 

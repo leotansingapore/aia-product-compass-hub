@@ -208,77 +208,77 @@ For the follow-up itself:
 
 ## Quiz
 
-**Q1. The 70% rule says:**
-- A) 70% of prospects will close regardless of language
-- B) When salespeople show confidence and ask assertively, prospects say yes about 70% of the time, far more often than when the ask is hedged (correct)
-- C) 70% is the highest close rate possible
-- D) 70% of objections come from price
+1. **A prospect, 29, was warm in the Fact-Find. You're texting her to book the presentation. Which ask is most likely to get you a date?**
+ - A) "No rush at all, just let me know whenever you're free next week."
+ - B) "Would you maybe be open to meeting up again sometime soon?"
+ - C) "Is next week a good time for you to go through the plan?"
+ - D) "I've built the plan around your kids. Tue 7pm or Thu 11am?" (correct)
 
-**Why:** The 70% is Jeb Blount's rule of thumb for what happens when belief and language line up. Direct framing (*"what we're doing next is..."*) lets the prospect pick up your certainty. Hedged framing (*"maybe we could perhaps consider..."*) signals doubt, and the prospect mirrors it. How you phrase the ask is one of the easiest things a new FC can change.
+ **Why:** Two specific times treat the meeting as already happening, and she picks up that frame. A, B and C all hand the decision back to her, and the hedging tells her you aren't sure she'll want it. A feels the most polite, but it leaves her to pick a time, which is easy to put off.
 
-**Q2. The 4 closing techniques are:**
-- A) Trial, Alternative, Urgency, Assumptive
-- B) Assumptive, Procedural, Reassurance, Follow-up (correct)
-- C) Hard, Soft, Indirect, Direct
-- D) Open, Close, Reveal, Commit
+2. **A prospect, 36, wants her family's cover in place before her second child is due in March. You ask her to sign today. Which line is strongest?**
+ - A) "Shall we go ahead today, because it's good to just get it done?"
+ - B) "Shall we go ahead today, because you wanted this before March?" (correct)
+ - C) "Shall we go ahead today, because I'm trying to close my month?"
+ - D) "Shall we go ahead today, because you're covered once you sign?"
 
-**Why:** Assumptive skips the permission step and goes to logistics. Procedural walks them through the steps in order. Reassurance deals with their specific hesitation. Follow-up is the last resort when the others didn't land, and it anchors the decision to a second meeting so the prospect doesn't drift.
+ **Why:** Buying a policy is a big ask, and on a big ask only a real reason moves people, so tie it to her own deadline. A is an empty "because", which helps with small favours and does nothing here. D sounds like a strong reason but it's false: cover normally starts once AIA accepts the application and the policy is in force.
 
-**Q3. The biggest deal-destroyer across profiles is:**
-- A) Too much data
-- B) Using Assumptive Close on an S or C (correct)
-- C) Offering too many options
-- D) Not being confident enough
+3. **Your teammate says the Assumptive Position means treating every prospect as a yes. Which plan for his next presentation actually reflects it?**
+ - A) Skip the needs recap, since she already agreed to meet him
+ - B) Treat her "hmm, maybe" as a yes and start the form with her
+ - C) Bring the application form, plus two times for a follow-up (correct)
+ - D) Leave the forms in the car so she doesn't feel any pressure
 
-**Why:** The Assumptive close (*"credit card or GIRO?"*) suits a D's decisiveness. To an S it feels like pressure, so they agree to keep the peace and back out within 48 hours. To a C it feels pushy, so they re-analyse from zero and often rule you out. Matching the close to the profile matters more than any other choice you make at this stage.
+ **Why:** The position shapes how you prepare: you bring the form because you expect the recommendation to be acted on, and you offer specific times for any next meeting. It never means skipping the needs analysis (A) or treating a hesitant client as agreed (B). D feels considerate, but leaving the form behind is planning for "let's see what happens."
 
-**Q4. A C-profile prospect says *"let me think about it."* Your best close is:**
-- A) Assumptive, push for the decision now
-- B) Reassurance, tell them everyone chooses this plan
-- C) Procedural + Follow-up: walk through the process and book a specific follow-up meeting to close (correct)
-- D) Urgency, tell them the offer expires Friday
+4. **Near the close, a prospect, 47, says the plan fits and he likes working with you, then adds, "I don't know much about how AIA handles claims." What next?**
+ - A) Move to the close, since two of the three certainties are high
+ - B) Tell your manager's claim story as if it were one you handled
+ - C) Tell him AIA is the best insurer around for paying out claims
+ - D) Share one fact about AIA's claims from its published materials (correct)
 
-**Why:** C's genuinely need time to research, and pushing breaks their process and loses the deal. The best close for a C supports their analysis (Procedural, with the data) and books a follow-up 7 to 14 days out (Day 35), so they get their time and you have a fixed date. Invented urgency (option D) is the fastest way to lose a C, and it's a pressure tactic you shouldn't use on anyone.
+ **Why:** Every close needs all three certainties near 9, and his certainty in the firm is the low one, so build it before you ask. One fact from AIA's own published materials does that honestly. A is tempting, but with the firm stuck low the close brings out cover-up objections. B misleads him, since a manager's case is told as the manager's, with permission, and C is a superlative you can't back with figures.
 
-**Q5. The Assumptive Position differs from the Assumptive Close because:**
-- A) They're the same thing
-- B) The Assumptive Position is the *posture* (*"what I'm asking for is going to happen; my job is to make it easy"*), while the Assumptive Close is one specific tactic inside that posture (correct)
-- C) The Position is for beginners; the Close is for seniors
-- D) The Position is about price
+5. **Your teammate lifted all three certainties, then went straight from the prospect's last question to "So, credit card or GIRO?" What did that cost him?**
+ - A) Nothing, since all three certainties were already high enough
+ - B) It felt abrupt, with no recommendation or walkthrough before it (correct)
+ - C) Little, as long as he goes through the costs after she has paid
+ - D) Little, since an Assumptive close works best with no lead-in
 
-**Why:** The close is a technique for the last 30 seconds of a meeting. The position is the expected-yes frame that shapes how you arrive, how you offer options and how you prepare the paperwork. Tactics land better from it because your language reflects what you believe, and confident words can't sit on top of hopeful belief without the doubt showing.
+ **Why:** Even with certainty high, a close without the transition line feels abrupt, because the prospect never heard what he'd do in her position. He also skipped walking her through the benefits, risks, costs and early surrender, which comes before any close. D misreads the Assumptive close, which drops the "will you?" and keeps the recommendation.
 
-**Q6. Reassurance Close (address the hesitation, reassure, move forward) lands best on:**
-- A) D and C
-- B) I and S (correct)
-- C) Only I
-- D) Only S
+6. **A prospect, 52, S profile, agrees the plan fits but is quiet and a little unsure. Which close suits her best?**
+ - A) "Here's how it works. We do the form together, AIA reviews it, then it's issued." (correct)
+ - B) "Since you want this sorted, I'll set it up for you today. Credit card or GIRO?"
+ - C) "No rush, take all the time you need. I'll text you in a week or so to check in."
+ - D) "Most people your age go with this one, so you're in very good company with it."
 
-**Why:** I's respond to warmth and confirmation, and S's respond to gentle reassurance about their specific worry. Both decide with emotional confirmation, which is what this close gives them. D's find it too long. C's reject it unless it comes with real figures, such as the numbers in the benefit illustration.
+ **Why:** An S wants a clear process with no pressure in it, which is what the Procedural close gives her. B is the Assumptive close, and on an S it feels like pressure, so she may agree to keep the peace and back out within 48 hours. C leaves the follow-up open-ended, and D claims popularity you can't back with published figures.
 
-**Q7. Follow-up Close: when you re-connect within 3 days, you should NOT open with:**
-- A) *"Ready to proceed?"*
-- B) *"Here's a recap of what we discussed"*
-- C) *"Do you have any questions?"* (correct)
-- D) *"I believe you've reviewed the recommendation. Are we good to move forward?"*
+7. **A C-profile prospect, 40, has been asking detailed questions about the benefit illustration. You say, "Great, credit card or GIRO?" What's most likely next?**
+ - A) She likes the efficiency and picks a payment method on the spot
+ - B) She says yes to keep the peace, then backs out within two days
+ - C) She goes back to analysing from scratch and may well rule you out (correct)
+ - D) She thanks you and asks to book a follow-up for her other questions
 
-**Why:** *"Any questions?"* as an opener invites a new round of objections that weren't there 3 days ago. A better opener assumes they used the time to review and moves to the decision, with a recap (B) and a direct ask (A, D). If they do raise questions, answer them fully.
+ **Why:** The Assumptive close feels pushy to a C, so she restarts her analysis from zero and often rules you out. B is how an S reacts to the same close. A fits a D, who expects that kind of momentum.
 
-**Q8. Before any close technique can land reliably, the prospect must sit near a 9 or 10 on the certainty scale for:**
-- A) The Product only
-- B) The Product and You
-- C) The Product, You, and the Firm, all three at once (correct)
-- D) The Product, the price, and the timing
+8. **A C-profile prospect wants time to compare before she decides. Which follow-up plan gives you the best chance of a decision?**
+ - A) Say you'll text her next week, then open by asking for her questions
+ - B) Book a slot 3 days out, then open by asking what questions she has
+ - C) Book a slot 10 days out, then open with a fresh pass through the plan
+ - D) Book a slot 10 days out, in her calendar, then open with the decision (correct)
 
-**Why:** All three need to be high together. A strong product pitch with weak rapport still gets *"let me think."* A great relationship with no confidence in the firm gets *"I want to compare providers."* Weakness in any one brings out the cover-up objections that only looping fixes.
+ **Why:** A C gets 7 to 14 days to research, with the date fixed and in her calendar before she leaves, and the meeting opens with "Are we good to go ahead?" B gives her too little time and opens by inviting a fresh round of objections. C gets the timing right but restarts the pitch when it should move to the decision, and the 24-hour reminder already carries the recap.
 
-**Q9. The transition line (*"Based on everything you've shared with me, this is a good fit for you. Let me tell you why."*) is designed to:**
-- A) Buy you a few seconds while you think
-- B) Tie the recommendation to the prospect's own words, position you as an adviser, and signal the plan was built for them, which lifts certainty in the product and in you at the same time (correct)
-- C) Apologize for what's coming
-- D) Give the prospect an out
+9. **An I-profile prospect, 33, is excited about the plan, then goes quiet and mentions her renovation loan starts next month. Which reply fits?**
+ - A) "Don't worry, everyone gets a bit nervous. Shall we just start today?"
+ - B) "Fair worry. Let's check it against your budget, then size it to fit." (correct)
+ - C) "This is our most popular plan, so it's worth stretching a bit for."
+ - D) "Let me take you through the steps: the form, underwriting, then issue."
 
-**Why:** The line ties the recommendation to their words (product certainty), shows you listened (certainty in you), and signals the plan is specific to them, which justifies the premium. Skip it and the close feels abrupt, because the prospect was waiting for a "here's what I recommend" cue that never came.
+ **Why:** A Reassurance close deals with her specific hesitation before moving on, and here that means checking the premium against the new loan, since a plan she can't keep paying fails her. A brushes the worry aside and pushes on. D is the Procedural close, which an I finds dry, and it skips her worry entirely.
 
 ## Related
 

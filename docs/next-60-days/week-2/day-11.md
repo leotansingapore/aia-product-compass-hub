@@ -174,61 +174,61 @@ Don't run story-selling before week 4 of posting. Those weeks plant three things
 
 ## Quiz
 
-**Q1. The RSP method stands for:**
-- A) Research, Strategy, Publish
-- B) Relatable, Simple, Provoking (correct)
-- C) Reach, Signal, Post
-- D) Read, Summarise, Publish
+1. **Your draft post covers CPF top-ups, choosing between two types of cover, and building an emergency fund, all in one caption. What's the best fix?**
+ - A) Swap the topic for something your audience is worried about this month
+ - B) Keep one point for this post and save the other two for later posts (correct)
+ - C) Add a bold claim at the top, so people stop scrolling past the post
+ - D) Leave it, since packing in more value makes the post worth saving
 
-**Why:** Relatable meets the reader where they are, Simple keeps it to one plain point, and Provoking makes it stick because the reader sees the topic differently afterwards.
+ **Why:** Simple means one point per post in plain words, and three topics in one caption breaks that. Splitting them also gives you material for later weeks. D sounds generous, but a post that tries to say three things gets scrolled past.
 
-**Q2. The three surfaces of an IG strategy do different jobs. Which pairing is correct?**
-- A) Feed: sales, Stories: leads, Inbox: trust
-- B) Feed: leads, Stories: trust, Inbox: sales (correct)
-- C) Feed: trust, Stories: sales, Inbox: leads
-- D) All three do the same job
+2. **Your followers are mostly working singles in their late 20s. Your post on healthcare costs in retirement got almost no reaction. What's the most likely reason?**
+ - A) It isn't what they're dealing with now; rent and the wait for a flat would be (correct)
+ - B) It isn't provoking enough; a stat that challenges their beliefs would help it
+ - C) It went on the feed; stories are where people see you, so it belonged there
+ - D) It's too simple; more detail would make it look like expert content instead
 
-**Why:** The feed is your permanent shop window, where strangers find you. Stories are where people see you daily and trust builds, and the inbox is where the sales conversation happens. New FCs often pitch in the feed, which puts new followers off, or make small talk in the inbox and miss the moment.
+ **Why:** Relatable means it connects to what this audience is dealing with right now. Healthcare costs in retirement is a pre-retiree worry, so working singles scroll past it. B would make a post sharper, but a provoking angle on the wrong topic still misses the reader.
 
-**Q3. The PPVV framework for sharing personality in stories is:**
-- A) Passion, Pain, Values, Vision (correct)
-- B) Plans, Products, Value, Variety
-- C) People, Process, Proof, Pitch
-- D) Personal, Professional, Promotional, Public
+3. **Your provoking post reads: "People who buy crypto are gamblers who'll lose everything." What's wrong with it?**
+ - A) Crypto isn't something your followers relate to, so it fails Relatable
+ - B) It's too short; a provoking post needs a longer story to make its point land
+ - C) It picks a fight and cites nothing; give a new angle with a named source (correct)
+ - D) Nothing; provoking means saying what other advisors are afraid to say
 
-**Why:** PPVV is where the *Loved* signal in KLR comes from. Rotating through your interests, honest struggles, values and goals shows prospects a whole person behind the job title.
+ **Why:** Provoking means showing people a new angle on something they believe, without picking a fight. Calling readers gamblers does the opposite, and any number or claim you post needs a current source you can name. D is the tempting reading, but insulting readers makes them defend the belief harder.
 
-**Q4. The ratio Day 11 recommends between feed posts and stories is:**
-- A) 3 posts a week, 1 story a day
-- B) 1 post a week, 3 stories a day (correct)
-- C) Only post once a day, nothing else
-- D) Equal amounts
+4. **A follower answers your story poll about surprise bills with "Same, my aircon died last week." What's your best next step?**
+ - A) Post a feed carousel on emergency funds, so she sees it next time she scrolls
+ - B) Send her a link to your plans, since she's just shown she has a money worry
+ - C) Like her reply and keep posting stories, since stories are where trust builds
+ - D) Reply in the DM and start a real conversation about it, with no pitch yet (correct)
 
-**Why:** Stories are where followers see you day to day and posts are your permanent portfolio, so one post and 21 stories a week puts your effort where people's attention goes. New FCs often flip it because posts feel like "real content."
+ **Why:** The inbox is where sales happen, because a DM turns trust into a conversation, and she's just opened one. C sounds patient, but it leaves her reply hanging. B jumps to a product before you know anything about her situation.
 
-**Q5. The 4 content types for feed posts are:**
-- A) Text, image, video, audio
-- B) Useful, Funny, Relatable, Inspiring (correct)
-- C) Educational, Emotional, Entertaining, Experiential
-- D) Dawn, day, dusk, night
+5. **Your teammate turned her best insight of the month into one carousel. Three weeks later she says she's run out of ideas to post. What would have helped most?**
+ - A) Writing it up three ways, as a one-liner, tips and a story, for different readers (correct)
+ - B) Posting a carousel every day that month, so she builds the habit and the ideas come
+ - C) Reposting popular posts from bigger finance accounts, so the feed always has something
+ - D) Waiting for a fresh insight each week, since reusing one would bore her followers
 
-**Why:** Useful builds Respected and Funny builds Loved. Relatable builds connection, and Inspiring gives people something to aim for. A feed that's only Useful reads like a textbook, and only Funny reads like a teenager's page. Over 4 weeks: 2 Useful, 1 Relatable or Inspiring, 1 Funny.
+ **Why:** New FCs usually have enough ideas and just don't reuse them. One insight that passes RSP gives three posts, one per format, and each format reaches a different reader. D sounds considerate, but a one-liner and a story about the same insight land with different people.
 
-**Q6. The RSP multiplier, turning one insight into three posts, means:**
-- A) Writing three new insights each week
-- B) Running one insight through three formats (one-liner, tips, story) to reach different readers from a single idea (correct)
-- C) Reposting the same content three times
-- D) Splitting a long post into three shorter ones
+6. **You started posting stories two weeks ago, and your own surprise dental bill would make a great 7-slide story-sell. What do you do with it?**
+ - A) Run the story-sell now, since a strong story matters more than timing
+ - B) Run it now but drop the call to action, so it doesn't feel like selling
+ - C) Share the story in plain stories now and save the sell until 4 weeks in (correct)
+ - D) Turn it into a feed post instead, since the feed is where leads come from
 
-**Why:** One good insight can carry a quick one-liner, a tips list and a longer story, and each catches a reader in a different mood. You get three posts without needing three fresh ideas.
+ **Why:** Story-selling needs weeks of stories that sell nothing first, so people know who you help, what problem you solve and that others want your time. Two weeks in, a pitch would land cold. B still runs the sequence too early, and without the call to action it asks for nothing.
 
-**Q7. "Don't run story-selling before week 4 of posting." Why?**
-- A) Instagram's algorithm penalises early sales posts
-- B) Three things (who you help, what problem you solve, that people want your time) need to be planted without selling first, or the pitch lands cold (correct)
-- C) Most advisors quit before week 4
-- D) Polls don't work until you have 1,000 followers
+7. **You have about 30 minutes a day for social media this month. A teammate says to spend it all on one polished carousel a day. What's the better plan?**
+ - A) Follow her advice, since the feed is what a stranger scrolls through to judge you
+ - B) Put it all into DMs, since the inbox is where the actual sales happen
+ - C) Split it evenly between feed posts and stories, so both grow at the same pace
+ - D) One strong feed post a week, and most days on 3 stories, where trust builds (correct)
 
-**Why:** Story-selling works when the audience already knows what you do, trusts you a little and has seen that people want your time, so the ask feels like the obvious next step. Without that groundwork you look like a salesperson who suddenly started selling.
+ **Why:** Followers spend more attention on stories than on the feed, so daily stories are where they see you and come to trust you, and one good post a week keeps the feed doing its job. A is the common pull, because the feed feels like content. B skips the trust that turns a DM into a conversation.
 
 ## Related
 

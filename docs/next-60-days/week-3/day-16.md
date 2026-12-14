@@ -185,61 +185,61 @@ Use this when the contact knows their finances or already has a financial advise
 
 ## Quiz
 
-**Q1. The three non-negotiable rules every DM must follow are:**
-- A) Emojis, hahas, short sentences
-- B) Link back, create a reason to meet, end with an easy question (correct)
-- C) Be funny, be short, be honest
-- D) Open with a compliment, build rapport, ask for the meeting
+1. **Your draft to a friend: "Saw your Kyoto story, looks amazing. I've been helping a few friends sort out their travel and hospital cover lately. Let me know if you ever want to chat." What's wrong with it?**
+ - A) The opening, since commenting on her trip makes it feel like you've been watching
+ - B) Nothing, since it links back to her trip and gives her a reason to meet up
+ - C) The ending, since "let me know" leaves her no easy question to answer back (correct)
+ - D) The middle, since naming travel and hospital cover turns it into a pitch
 
-**Why:** Every text in the warm-market pipeline does all three. Linking back gives context, so the opener isn't random. The reason to meet keeps the conversation heading somewhere. The easy question makes replying cheap, so more people reply. The other eight rules help.
+ **Why:** Every text needs all three jobs, and this one does two. It links back to Kyoto and gives a reason to meet, then ends on "let me know", which hands her the work of starting the next message. B is tempting because two of the three are there, but when one job is missing the chat usually dies at that point.
 
-**Q2. The 6-step objection response, in order, is:**
-- A) Close, handle, rebut, close again, ask, push
-- B) Acknowledge, common ground, different perspective, make them feel safe, easy question, personal warmth (correct)
-- C) Apologise, retreat, apologise again, close, apologise, close
-- D) Deflect, reframe, pitch, close, pitch, close
+2. **A friend replies to your first text: "Cool, if I need it I'll let you know." Which reply gives the chat the best chance?**
+ - A) "No worries at all, thanks anyway. Let me know if anything comes up"
+ - B) "Sure, but most people only realise they need cover when it's too late"
+ - C) "Totally fair. So are you free for a quick 30-min coffee this week?"
+ - D) "Haha fair, most friends I meet say that too. Still working in town?" (correct)
 
-**Why:** The 6 steps keep the conversation open after an objection. Acknowledging shows you heard them. Common ground and a different perspective reframe it without an argument. Safety takes the pressure off, the easy question gets them talking again, and personal warmth reminds them you're a friend first. Skip a step and the reply feels off.
+ **Why:** An objection is the normal reply, and the conversation usually starts there. D acknowledges it lightly, finds common ground and ends on an easy question, so replying costs her nothing. A is the polite retreat most new FCs send, and the lead dies with it. B argues with her and C pushes for the meeting she just turned down.
 
-**Q3. A prospect says *"not now, I just bought a house."* Which response gives you the best chance of keeping the conversation alive?**
-- A) *"No worries, let me know if you change your mind!"*
-- B) *"Understood, how about we meet next week anyway?"*
-- C) *"Totally fair. I'll text you in May to see if it's a better time by then?"* (correct)
-- D) *"But this is actually the perfect time to plan around that."*
+3. **Your teammate's reply to "I already have an advisor" acknowledges it, finds common ground, offers to lay their cover out side by side, asks an easy question and ends warmly. She skips making them feel safe. What's the likely result?**
+ - A) They read the side-by-side offer as a push to switch, so the chat cools off (correct)
+ - B) Nothing much, since the easy question still makes it cheap for them to reply
+ - C) They see her as a friend more than an adviser, so the offer feels unserious
+ - D) They reply sooner, since a shorter message is quicker and easier to answer
 
-**Why:** A gives up on the lead. B pushes against a real reason, which makes them resist. D is the pushy reframe that loses warm contacts. C is Move 2: you put off picking a date but keep the meeting on. It's easy to agree to, it sets your next follow-up, and it respects what they said while keeping the conversation going.
+ **Why:** The safety step tells them the outcome might be "keep everything as it is" and that they decide after seeing it. Without it, an offer to lay out their cover sounds like the start of a sale, so they pull back. B is tempting because the easy question is there, but a cheap question doesn't help once the prospect feels pressured.
 
-**Q4. Day 16 says an objection is the normal reply and a yes is a bonus. What does that change about how new FCs handle *"not interested"*?**
-- A) They should assume the prospect is lying
-- B) They stay in the conversation with the 6-step reply, where they'd otherwise retreat with *"no worries, thanks anyway"* (correct)
-- C) They should push harder until the prospect says yes
-- D) They should stop prospecting that person for 6 months
+4. **After your 6-step reply, a contact says: "Maybe, but work is crazy until after Chinese New Year. Can't plan anything now." What do you send?**
+ - A) "Okay, how about the Saturday after Chinese New Year, 10am or 2pm?"
+ - B) "All good. I'll text you after Chinese New Year and we can pick a day?" (correct)
+ - C) "Totally fair. Just let me know when things calm down at work for you?"
+ - D) "Understood. Just 30 minutes this week then, Thursday or Friday?"
 
-**Why:** Most new FCs answer any objection with a polite retreat, and the lead dies at the first bit of resistance. If you expect *"not interested"*, you stay in the conversation, and the 6-step reply turns the objection into a dialogue. Pushing harder (C) makes them resist more. Disappearing (A, D) loses the lead.
+ **Why:** She's told you she can't commit to a date, so asking for one gets another soft no. B puts off the scheduling and keeps the meeting on, and it's easy to say yes to. Because you've set your own follow-up, the next move is yours. C is tempting because it respects her, but it leaves the next move with her, and that message rarely comes.
 
-**Q5. The word "free" is banned from warm-market DMs because:**
-- A) It sounds too generous
-- B) Nobody feels genuinely "free", and the word makes the ask vague where it should be a specific time (correct)
-- C) It makes you sound cheap
-- D) It's against compliance rules
+5. **Over six weeks you've asked a friend to meet three times, and each time she says "maybe later". She's just collected her BTO keys. What's your next text?**
+ - A) A fourth ask with two named slots, so that saying yes takes only one word
+ - B) A note saying you'll stop asking, so she doesn't feel chased by you
+ - C) A short guide on BTO household budgeting, with nothing asked in return (correct)
+ - D) A calendar link, so she can book a slot whenever it suits her best
 
-**Why:** *"Are you free this week?"* is too open. The prospect has to come up with a slot, which takes effort, or say no. A specific 30-minute ask with 2 time options gives them something they can answer in one word. Drop the open "free" and offer "30 minutes" with 2 options. "Would you be free Thursday or Saturday for 30 minutes?" is fine, because the slots are named.
+ **Why:** Ask after ask makes you look pushy, while a run of useful messages makes you look generous, and people want to return a favour. A value drop gives her something whether or not you ever meet. A is tempting because two named slots make an ask easy to answer, but it's still the fourth ask, and D asks the same thing through a link.
 
-**Q6. Repeated follow-ups asking *"can we meet?"* trigger which filter in the prospect's mind?**
-- A) The generous filter
-- B) The pushy filter: same pipeline, far fewer replies (correct)
-- C) The professional filter
-- D) The curious filter
+6. **After a good chat about his new job, your teammate texts a friend: "Would be good to catch up and show you what I've been working on. When are you free?" The reply: "Will check and let you know." What went wrong?**
+ - A) "Show you what I've been working on" sounds like a pitch, so he backed off
+ - B) "When are you free?" makes him find a slot himself, so he just puts it off (correct)
+ - C) It should have gone out as three short bubbles, so it reads less like a pitch
+ - D) It needed two or three more touchpoints before any ask for a meeting at all
 
-**Why:** Ask after ask tells the prospect you need this more than they do, so they back away. Useful messages tell them you'll send good things even if they never reply, and that makes them want to engage. With the same pipeline, what you send next decides which way it goes.
+ **Why:** Nobody feels free, and an open question makes the friend come up with a time, which takes effort, so he defers. A named 30 minutes with two options can be answered in one word. A is tempting, but the line gives a reason to meet without demanding anything, and the friend didn't object to it. D doesn't fit, since they'd just had a good back-and-forth.
 
-**Q7. Move 3 (show, don't tell) replaces the next text's *ask* with a *value drop*. Format examples include:**
-- A) Business cards, PDFs, emails
-- B) A 2-min video you made on 3 things to check in a Fact-Find, a short carousel, an anonymised case study (correct)
-- C) Long voice messages explaining your process
-- D) A calendar booking link
+7. **An ex-colleague you haven't texted in a year just posted about starting a new job. Which first text is most likely to get a real reply?**
+ - A) "Hey, how have you been? Long time no talk, hope all is well with you"
+ - B) "Hey, congrats on the new job. Good time to review your cover, free?"
+ - C) "Congrats. I've joined AIA, happy to do a policy review for you. Coffee?"
+ - D) "Congrats on the new job. Which office are you in now? Could do lunch" (correct)
 
-**Why:** A value drop has to be quick to take in, something the prospect can look at in 2 minutes without committing to anything. A video, carousel or case study fits. A calendar link is another ask dressed up as value, and a long voice message is a monologue. Ask yourself whether they'd get something from it even if they never meet you. If yes, it's a real value drop.
+ **Why:** D links back to her news, gives a reason to meet and ends on a question she can answer in a few words. A is the cold "how are you" opener that sounds deliberate and makes people suspicious. B and C bring up cover before any warm-up, and C's "policy review" is the kind of jargon that makes a text read like a pitch.
 
 ## Related
 

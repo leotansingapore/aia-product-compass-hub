@@ -177,61 +177,61 @@ Don't use an assumptive close with a C, where you go straight to the paperwork a
 
 ## Quiz
 
-**Q1. With a C profile, the best opener is:**
-- A) A warm story about a client
-- B) *"Let me start with the less favourable case, here's what the plan looks like at the lower illustrated rate and what's guaranteed..."* (correct)
-- C) *"Trust me lah, this is the best plan out there"*
-- D) *"Let me tell you why I love this product"*
+1. **You're writing the one-page summary to email a C prospect, 47, after your first meeting. What goes at the top?**
+ - A) The projected value at the higher illustrated rate, as the headline figure
+ - B) The lower-rate values and what's guaranteed, with your assumptions marked (correct)
+ - C) A short true story about a family member's claim, to show why it matters
+ - D) A line saying this is the best plan on the market for someone like him
 
-**Why:** A C looks at the downside first, so starting there shows you've already thought about what could go wrong. Option A's story falls flat, option C damages trust with a claim you can't back up, and option D is about your feelings with nothing behind it.
+ **Why:** A C looks for what could go wrong before what could go right, and checks the maths at home. Putting the less favourable case and the guaranteed values first shows you've already looked for the weak spots. A leads with the best case, which feeds his worry about being oversold, and D is an unsupported best claim he'll test.
 
-**Q2. If you realise mid-meeting that you misstated a fact to a C, you should:**
-- A) Hope they didn't notice and move on
-- B) Correct it straight away: *"A correction to what I said earlier, the figure is X, not Y"* (correct)
-- C) Wait until the end to clarify
-- D) Email the correction later
+2. **You're sitting in on your teammate's meeting with a C prospect, 39. Your teammate says the par plan's projected value is guaranteed. It isn't. What do you do?**
+ - A) Make a quick correction now, that neither rate is guaranteed, then carry on (correct)
+ - B) Tell your teammate after the meeting, so he doesn't lose face in front of her
+ - C) Leave it, since she'll see the rates in the illustration and work it out herself
+ - D) Email her the correction tonight, so the meeting keeps its flow and momentum
 
-**Why:** A C notices details and takes notes. Stay quiet and they'll either catch it themselves or start doubting everything else you said. Correcting it straight away shows the rigour and honesty a C values most.
+ **Why:** One wrong fact costs you more with a C than with anyone else, because she starts wondering what else is wrong. Correcting it on the spot wins back the trust that staying quiet would lose. B protects your teammate's pride, but if she finds the error at home first, she'll doubt everything else he said.
 
-**Q3. A C says *"I need to compare with the market."* The best response is:**
-- A) *"I assure you this is the best option available"*
-- B) *"Let me help. compareFIRST lists similar plans side by side, and I can show you how to read it"* (correct)
-- C) *"We can talk about that next meeting"*
-- D) Push them to decide today anyway
+3. **A C prospect, 39, says: "I want to look at other insurers' whole life plans before I decide." What's your best reply?**
+ - A) "I'd rather you didn't, because those sites can be confusing to read alone."
+ - B) "Sure. Off the top of my head, ours beats most of them on the payout."
+ - C) "Sure, but I'd like to know your decision by this Friday if possible."
+ - D) "That's sensible. compareFIRST shows them side by side. Look at it together?" (correct)
 
-**Why:** A C will compare whether you help or not. Offering to help shows you're not hiding anything and puts you on their side of the analysis, which makes them more likely to come back to you.
+ **Why:** A C comparing plans is expected and sensible, so helping puts you on her side of the analysis. compareFIRST, run by the Life Insurance Association, lists term and whole life plans from different insurers side by side. B quotes another insurer's figures from memory and claims your plan beats them without proof, which a C will check.
 
-**Q4. A C typically decides:**
-- A) At the first meeting
-- B) At the second or third meeting, after they've researched, compared and thought it over (correct)
-- C) Within 20 minutes
-- D) Only through referrals
+4. **Your first meeting with a C prospect, 44, goes well. He's asked sharp questions all evening and ends with "I'll think about it." What do you do before you leave?**
+ - A) Ask for a decision now, since he seems convinced and a delay costs him
+ - B) Leave it open and wait for him to call once his research is done
+ - C) Email him the illustration and book a follow-up a week or two out (correct)
+ - D) Book a follow-up for tomorrow, while the details are fresh in his mind
 
-**Why:** Push a C to decide in the meeting and you get soft yeses that fall apart at home, or a yes that gets cancelled later. Book the follow-up 7 to 14 days out, let them check and compare, and close at the next meeting.
+ **Why:** A C rarely decides in the meeting and needs time to research and compare. Sending the documents and booking a follow-up 7 to 14 days out helps his analysis and still sets a decision point. A risks a soft yes that falls apart at home, and D leaves him too little time to check the numbers.
 
-**Q5. Emotional pitches and stories work well with an I and reasonably with an S. With a C, they:**
-- A) Work the same as with an I
-- B) Feel like manipulation; the C thinks *"this person is trying to get past my analysis with feelings"* and trust drops (correct)
-- C) Are required for compliance
-- D) Help close faster
+5. **Your plan for a C prospect: open with your aunt's cancer story, then show the premium table, then book a follow-up. Which part is likely to cost you?**
+ - A) The premium table, because a C prefers to read figures in their own time
+ - B) The story, because a C may read it as a way around their analysis (correct)
+ - C) The follow-up, because a C expects to decide in the first meeting
+ - D) Nothing, because a true story builds trust with every profile you meet
 
-**Why:** A C judges rigour first, so a story with no numbers behind it feels like a trick. The exception is a worked example with real numbers (*"a 42-year-old with the same cover, here's how the claim would pay out"*), which works because it's a data point told as a story. General feel-good stories cost you with a C.
+ **Why:** Stories work on an I, but a C hears an emotional pitch as an attempt to get past their analysis, and trust drops. Keep it factual, and if you want an example, use a worked one with real numbers, which reads as a data point. D would hold for an I, but a C judges rigour first.
 
-**Q6. In a C meeting, every claim you make:**
-- A) Should be delivered with confidence whether or not you have data
-- B) Needs something behind it, such as a table, a figure or a specific case; if you don't have it, say so and send it by Monday (correct)
-- C) Can be improvised for emphasis
-- D) Should be memorised word for word
+6. **At the third meeting, a C prospect, 50, asks for a fifth set of comparisons. The gap in his cover is still open. What do you say?**
+ - A) "I get wanting more data. What would be enough for you to decide?" (correct)
+ - B) "Sure, I'll pull another set and we'll meet again in two weeks."
+ - C) "You've had enough time. If you don't sign today, the gap stays."
+ - D) "Let me tell you about a friend who kept putting this off for years."
 
-**Why:** A C checks claims, and improvising (option C) gets caught. The honest *"I don't have that with me, I'll email it by Monday"*, followed by actually sending it, builds more trust than any improvised answer.
+ **Why:** A C can use rigour as cover, calling hesitation thoroughness while the gap stays open. Asking what would be enough respects the analysis and gives it an end point. B looks like respect for the process, but a fifth round with no end point keeps him hesitating, and C swaps that for pressure a C reads as pushy.
 
-**Q7. A C sounds pessimistic and negative. The right way to read that is:**
-- A) They're not interested
-- B) They aren't trying to be negative; it's how a C engages, and it's easy to mistake for disinterest, so don't take it personally (correct)
-- C) They're testing you
-- D) They'll never buy
+7. **You have 15 minutes left with a C prospect, 53, and he keeps asking detailed questions. For ten minutes you've been glancing at the clock and shortening your answers. What do you do?**
+ - A) Keep glancing at the clock, since he'll pick up on the hint soon enough
+ - B) Answer faster and shorter, so you can get through all of his questions
+ - C) Book a follow-up and end it right now, since he keeps ignoring your time limit
+ - D) Say plainly you have 15 minutes left, and ask which questions matter most (correct)
 
-**Why:** A C raises the downsides first. They wouldn't bother pointing out risks if they weren't seriously considering the plan. Treating the tone as a no (A, D) ends conversations that were heading somewhere, so keep supplying rigour.
+ **Why:** A C often misses emotional signals, so don't assume he noticed your change in tone. Saying it plainly gives him a fact to work with, and asking which questions matter respects his rigour. C assumes he's ignoring you, when most likely he hasn't noticed at all.
 
 ## Related
 

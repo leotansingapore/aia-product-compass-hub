@@ -119,61 +119,58 @@ One post does three jobs: the testimonial earns trust, the ask is small (a check
 
 ## Quiz
 
-**Q1. The pre-during-post structure for a testimonial captures:**
-- A) The product, the pitch, the close
-- B) The before-situation, the work you did, the after-state (correct)
-- C) Morning, afternoon, evening
-- D) Hook, explain, CTA
+1. **A draft testimonial reads: "Before: a couple, both 31, expecting their first baby, had five policies and no idea what each was for. During: they were great to work with and really open. After: they pay $90 a month less and know what every plan does." Which part needs the most work?**
+ - A) The before, since it needs the couple's names to feel like a real story
+ - B) The during, since it never says what the two of you actually did (correct)
+ - C) The after, since a dollar saving reads like a promise of returns
+ - D) None of it, since all three beats are there and it's ready for approval
 
-**Why:** The three beats show the client moving from one state to another because of an action. Without the before, the reader has nothing to compare against. Without the during, there's no sign you did anything, and without the after there's no reason to believe it worked. Drop any beat and the testimonial reads as praise.
+ **Why:** The during beat should list what you did together, and "they were great to work with" is a compliment about the clients. Without it, the reader sees a change with no sign you caused it. C is tempting, but a lower premium is a change in the client's situation, the kind the lesson's own example uses, and it's returns and payouts that stay out. A adds names without adding anything to the arc.
 
-**Q2. The best way to ask a client for a useful testimonial is:**
-- A) *"Could you leave me a quick testimonial?"*
-- B) Three structured questions: what the situation was, what we did, what's different now (correct)
-- C) Send them a draft to approve word-for-word
-- D) Record a video interview
+2. **The agency newsletter asks you for two lines about the buddy who helped you through your first month. Which version would readers actually take in?**
+ - A) "She's so patient, kind and always there for us. Couldn't ask for a better buddy"
+ - B) "She's the best buddy in the agency, and every new FC should be so lucky"
+ - C) "Thank you for everything this month. I'm grateful and I'll pay it forward"
+ - D) "I froze on my first calls. She ran three role-plays with me. Then I booked two" (correct)
 
-**Why:** A generic ask gets a generic answer ("he's great!"). Three specific questions get the client to tell the real story in the shape you need, and you stitch their answers into a pre-during-post post. The client finds it easy to answer, and you end up with a quote you can use.
+ **Why:** Readers take in a change they can see: where you started, what the two of you did and where you are now. A, B and C are compliments with no situation and nothing at stake, which is why most testimonials get scrolled past. A is the most tempting because it sounds heartfelt, but heartfelt praise still gives the reader nothing to picture.
+3. **Last week you sat in on your mentor's review of a 45-year-old's policies. You have no closed cases yet. Which post is honest and still works as social proof?**
+ - A) "My mentor let me share this case, with his client's OK. Here's what they found" (correct)
+ - B) "Last week I helped a 45-year-old find $300 a month of overlap in his plans"
+ - C) "A client of mine, 45, had overlapping plans. Here's what we changed for him"
+ - D) "Here's a case like the ones I handle every week, with a few details changed"
 
-**Q3. A Week 3 FC has not closed any cases yet. Which is NOT a legitimate way to create a Q1 (social proof) post?**
-- A) A live case-in-progress, with anonymised details, honestly framed
-- B) A mentor's case shared with the mentor's and client's permission
-- C) A training case reframed as *"here's what we worked through this week"*
-- D) A fabricated testimonial with a made-up client name (correct)
+ **Why:** A mentor's case works when the mentor and the client have both agreed and you attribute it clearly, so readers see the kind of work you'll do without you taking credit for it. B and C claim his work as yours, and a faked story costs you your warm market once someone notices. D sounds careful, but it still implies cases you don't have.
 
-**Why:** A, B and C are all honest, because the reader knows where the case stands. D destroys your credibility the moment someone in your warm market notices, and people usually do notice.
+4. **A past client's story would make a strong post, but he's hard to reach and you haven't asked him. A teammate says, "Just change his name and age, then you don't need consent." What's wrong with that?**
+ - A) Nothing, as long as none of the details could identify him to anyone
+ - B) It's fine for the story, but a photo of him would still need his consent
+ - C) The post stops being true, and you still need his consent to use his story (correct)
+ - D) It only matters if he sees it, so check that he doesn't follow your account
 
-**Q4. "Jenny is a wonderful advisor. Very patient, very professional, highly recommended!" What's wrong with this as a testimonial?**
-- A) It's too short
-- B) It's a compliment: there's no situation, no change and nothing at stake (correct)
-- C) It uses the wrong pronouns
-- D) It's grammatically incorrect
+ **Why:** Using a client's story needs his consent under the PDPA, in writing if you can get it. Swapping in a different name to skip that step turns a real story into a made-up one. A is the tempting answer because it sounds like a privacy fix, but disguising him doesn't replace asking him.
 
-**Why:** A compliment describes a person. A testimonial describes what changed for the client. Without before, during and after, the reader has no baseline and no concrete outcome to believe. It sounds nice, but prospects discount it as arranged praise.
+5. **Two versions of the same testimonial post. One ends "Book a free 45-minute review at the link in my bio." The other ends "DM me 'audit' and I'll send the checklist we used." Which brings in more DMs?**
+ - A) The booking link, since it's free and the reader can book in one tap
+ - B) The checklist, since a one-page checklist is a much smaller step to take (correct)
+ - C) About the same, since the story does the persuading and not the end
+ - D) The booking link, since a checklist gives your work away before you meet
 
-**Q5. In the BEFORE beat, which is stronger?**
-- A) "Ryan needed help with his finances."
-- B) "Ryan had three old ILPs he didn't understand and was paying $780/month without knowing why." (correct)
-- C) "Ryan was looking for an advisor."
-- D) "Ryan had questions about insurance."
+ **Why:** The testimonial earns the trust, and the checklist keeps the ask small, with nothing to book. The keyword also saves them working out what to type. A is tempting because the review is free, but a 45-minute meeting is a far bigger step than getting a page, so fewer people take it.
+6. **Your live-case draft: "Met a nurse, 29, this week. Two plans, one she'd forgotten she had. We went through both over kopi and found an overlap. By next month she'll be paying less and fully covered." What needs fixing?**
+ - A) The before, since forgetting a plan makes her look careless to readers
+ - B) The during, since a kopi meeting sounds too casual to show real work
+ - C) Nothing, since it names no one and keeps all three beats of the story
+ - D) The after, since it states a result that hasn't happened yet as fact (correct)
 
-**Why:** "Three old ILPs" and "$780/month" give the reader a situation they can picture. "Needed help" or "had questions" could be anyone, so there's nothing for the reader to recognise. The before beat works when the reader sees themselves in it.
+ **Why:** A live case keeps all three beats and is honest about where things stand, so the after should be what the next 30 days look like. "Fully covered" next month is an ending you haven't reached. C is tempting because the names are out and the structure is complete, but a claimed result that hasn't happened is the start of a made-up testimonial.
+7. **A teammate says the during beat is the least important part of a testimonial, since readers only care about results. If she cuts it, what goes wrong?**
+ - A) Readers see a before and an after, with no sign that you did anything (correct)
+ - B) The post gets too short for Instagram to show it beyond her followers
+ - C) Firm approval takes longer, since compliance needs the during beat
+ - D) Nothing much, as the before and after hold the specifics people remember
 
-**Q6. Combining a testimonial with an offer post works well for advisors because:**
-- A) It's longer than most posts
-- B) It earns trust with the case, makes the ask small (a checklist, no call) and gives a DM keyword so they know what to send (correct)
-- C) It uses more hashtags
-- D) It looks more professional
-
-**Why:** One post does three jobs. The testimonial earns credibility. Offering a checklist with no call attached makes replying feel cheap, and the keyword means they don't have to work out what to say. A plain testimonial or a plain offer post only does part of that.
-
-**Q7. A client gives you this three-part answer: "(BEFORE) I had four old policies I hadn't read. (DURING) We reviewed every line and cut two. (AFTER) I'm $180/month lighter and finally know what I'm covered for." What's your next move?**
-- A) Post it word-for-word without asking
-- B) Ask permission to edit it for length and post it; most clients say yes when the questions were specific enough to answer (correct)
-- C) Wait 6 months before using it
-- D) Use it but change the client's name to someone else
-
-**Why:** Ask permission, edit lightly, then post. Posting without consent breaks trust if the client sees it, even when the quote is glowing, and PDPA requires consent to use their personal data. Swapping in another name (D) turns a real story into a fabricated one. Clients who answered three specific questions usually agree, because they knew you'd do something with their answers.
+ **Why:** A testimonial works when it shows the client moving from one state to another because of something you did together. Cut the during and the change has no cause, so readers take it as arranged praise. D is tempting because the before and after hold the numbers, but those numbers only persuade when the reader can see what produced them.
 
 ## Related
 

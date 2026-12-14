@@ -158,61 +158,61 @@ Moving from fear to action keeps this ethical, because you never leave the prosp
 
 ## Quiz
 
-**Q1. The 3-part hot-button framework runs:**
-- A) Presentation, then Preparation, then Intel
-- B) Gather Intel, then Preparation, then Presentation (correct)
-- C) Discovery, then Demo, then Close
-- D) Warm up, then Pitch, then Close
+1. **Your teammate runs a Fact-Find on Monday and presents on Tuesday, working from memory with no time set aside in between. The pitch flows well. What is most likely to be weak?**
+ - A) His opening, since he hasn't planned the order of the meeting
+ - B) His product knowledge, since he hasn't gone back to the brochure
+ - C) Her trust in him, since two meetings in two days feels rushed
+ - D) His callbacks, which will come out vague and won't land with her (correct)
 
-**Why:** Gathering intel (the Fact-Find and the Day 38 questions) brings the hot buttons out. Preparation, between meetings, matches them to parts of the plan. The presentation engages the feeling and turns it into a commitment. New FCs most often skip the middle step, and then the hot button has come up but the callback isn't specific enough to land.
+ **Why:** Preparation is where you match each hot button to one part of the plan and work out the callbacks. Skip it and the pitch still flows, but the callbacks are vague and the close rate stops improving. A is tempting, but framing happens inside the presentation and doesn't depend on that prep time.
 
-**Q2. The Visualisation technique works because:**
-- A) It's dramatic
-- B) It puts the prospect as subject of a concrete future scenario tied to their hot button, which engages the emotional side of the decision (correct)
-- C) It shows off your knowledge of their situation
-- D) It fills awkward silences
+2. **A prospect, 26, a fit non-smoker who runs marathons, says her strongest worry is saving enough for a flat deposit with her fiance. Which picture fits her?**
+ - A) A heart attack at 30, and what it does to the wedding plans
+ - B) Getting the keys to the flat, and how the plan gets her there (correct)
+ - C) A stranger her age who got cancer with no cover in place
+ - D) No picture at all, since a 26-year-old has nothing to lose yet
 
-**Why:** A generic *"imagine something bad happens"* doesn't work. A picture tied to the hot button they raised, with them at the centre, does. The silence afterwards is when it lands. Talking over the silence, or picturing something unrelated to their hot buttons, kills the technique.
+ **Why:** The scenario has to be plausible for this person and tied to her hot button, and the flat is what she raised. A dramatic illness scene for a fit 26-year-old non-smoker is the manufactured kind the lesson warns against. D gives up too soon: when a loss picture fails the rules, you switch to gain framing or another hot button, which is what B does.
 
-**Q3. The ethical line on Visualisation is:**
-- A) Don't use it at all
-- B) Only visualise plausible scenarios, and your solution must actually address the loss you painted (correct)
-- C) Use it only on existing clients
-- D) Always end on a positive note
+3. **Your teammate has a prospect picture a critical illness at 45 and her kids' lives five years on. He then recommends a term plan with no critical illness cover, because the premium is lowest. What's the problem?**
+ - A) Critical illness at 45 is too dramatic for any prospect's taste
+ - B) A past callback would have hit harder than a projection
+ - C) The plan doesn't deal with the loss he had her picturing (correct)
+ - D) Visualisation should never come before a recommendation
 
-**Why:** Painting a loss that isn't realistic for this prospect, or picturing a loss your plan doesn't solve (bait-and-switch), is manipulation. Plausible and genuinely solved keeps the technique aimed at real problems. Break either rule and you lose their trust, which you deserve to.
+ **Why:** If you paint a loss, your recommendation must deal with it. Picturing a critical illness and then recommending term cover without critical illness cover is the bait-and-switch the lesson names. A misses it: whether a scenario is plausible depends on the prospect, and even a plausible one fails if the plan doesn't solve it.
 
-**Q4. The loss-aversion principle says:**
-- A) People love gains equally to losses
-- B) People hate losing $100 roughly twice as much as they love gaining $100 (correct)
-- C) Gains always outweigh losses
-- D) Only older people care about losses
+4. **A prospect, 46, said her biggest worry is paying for her mum's care. Your teammate opens with the agenda, goes straight into the illustration and mentions her mum only in the last minute. How will she most likely read the illustration?**
+ - A) As a general product pitch, with her worry tacked on at the end (correct)
+ - B) As built for her, since the agenda already told her what was coming
+ - C) As more credible, since keeping her mum out of it keeps it objective
+ - D) As rushed, since a visualisation should come before the agenda
 
-**Why:** Kahneman and Tversky's work found roughly a 2:1 ratio, and a 2024 meta-analysis put the average at about 1.96. In a pitch, what the prospect stands to lose usually moves them more than what they'd gain. That's matching how people actually weigh things, as long as the loss you show is real.
+ **Why:** Bringing her worry back before any product is what makes her read the plan as built around it. Mentioned only at the end, it sounds like an afterthought, so the illustration lands as a general pitch. B is tempting because the agenda is real framing, but an agenda alone says nothing about why the plan exists.
 
-**Q5. In the 3-part framework (Gather Intel, then Preparation, then Presentation), which step do most new FCs skip?**
-- A) Gather Intel, because they don't ask questions
-- B) Preparation: they wing the presentation without mapping hot buttons to product elements between meetings (correct)
-- C) Presentation, because they don't deliver
-- D) None, they do all three equally
+5. **A prospect, 40, never mentioned illness in his family, but a mutual friend told you his father had a stroke last year. Should you use a past callback about the stroke?**
+ - A) Yes, since a past callback hits harder than projecting
+ - B) Yes, as long as you've built enough rapport by that point
+ - C) No, since he never brought that example up himself (correct)
+ - D) No, since a stroke is an unlikely risk at his age
 
-**Why:** Preparation is the step nobody sees. Most new FCs do the Fact-Find and then turn up to pitch without spending 30 to 60 minutes on the prep, where they'd match what the prospect said to parts of the plan, decide the callbacks and list the likely objections. The pitch flows but doesn't land, because the callbacks are vague and the recommendation doesn't feel built for them.
+ **Why:** A past callback is only for an example the prospect raised himself, and only when you have the rapport to go there. B is tempting because rapport is one of the two conditions, but both have to hold, and he never raised it. D replaces the lesson's rule with a risk claim the lesson doesn't make.
 
-**Q6. The Visualisation puts the prospect as subject (not a hypothetical third party) because:**
-- A) It's more dramatic
-- B) Hot buttons fire strongest when the prospect pictures themselves in the scenario. Statistics and "most people" abstractions don't engage them the same way (correct)
-- C) It fills airtime
-- D) It's required by compliance
+6. **After your visualisation, a prospect, 37, goes quiet for a while, then says, "Yeah... I don't want that for them." What do you say next?**
+ - A) "So you see how bad it could get without cover. Shall we start?"
+ - B) "Before we go on, do you have any questions about what we covered?"
+ - C) "Let me show you two more scenarios so you see the full picture."
+ - D) "That's why I'd go ahead. This takes that worry away. Shall we?" (correct)
 
-**Why:** *"Imagine something happened to an average Singaporean"* doesn't fire anything. *"Imagine 20 years from now. You're 58. Your daughter's starting her career..."* puts them at the centre of a specific future, and they fill in their own daughter and their own situation. Statistics slide off. A personal picture sticks.
+ **Why:** The bridge acknowledges the moment, turns the fear into something they can do, and asks directly. A asks too, but it leaves them inside the bad picture and makes the fear the reason to buy, which is scare-then-sell. B and C let the moment pass without moving the feeling to a decision.
 
-**Q7. The "bridge from emotion to commitment" after a Visualisation has 3 elements:**
-- A) Product features + price + close
-- B) Acknowledge the moment, reframe from fear to agency ("what we can do today is remove the 'what if'"), direct ask (correct)
-- C) Silence, silence, silence
-- D) Tell another story
+7. **After your bridge, the prospect says, "I want to sleep on it." What do you do?**
+ - A) Respect that, and book a set follow-up time before you leave (correct)
+ - B) Remind her of the picture she described so the feeling stays
+ - C) Tell her the premium may rise if she waits, so today is best
+ - D) Accept it, and ask her to text you whenever she's ready to go
 
-**Why:** Leaving the prospect in fear is unethical, and it kills the close because they feel manipulated. The bridge acknowledges the moment (*"that's why..."*), turns it into something they can do (*"what we set up today takes the 'what if' out"*), then asks (*"shall we set it up?"*). Without that turn, the pitch comes across as scare-then-sell. With it, you've named the problem and offered a fix.
+ **Why:** If she wants time, that's her right. MoneySense tells consumers they're never obliged to decide on the spot, so you book the follow-up instead of pushing. B uses the visualisation as pressure, and C invents urgency. D respects her choice but skips booking the follow-up.
 
 ## Related
 

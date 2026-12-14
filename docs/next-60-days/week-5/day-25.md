@@ -142,61 +142,61 @@ In practice:
 
 ## Quiz
 
-**Q1. The reframe that breaks the *"asking is a favour"* block is:**
-- A) *"The client owes me after what I did for them"*
-- B) *"I'm offering something to the client's friend, and the client is the bridge"* (correct)
-- C) *"Everyone does it, so I should too"*
-- D) *"If I don't ask, I won't eat"*
+1. **Two FCs in their first year: one closes 15 cases and never asks for referrals, the other closes 8 and asks properly at every one. Who's set up for the easier Year 2?**
+ - A) The first, since 15 happy clients will start referring her on their own
+ - B) About the same, since both of them still have to do outbound in Year 2
+ - C) The second, since her asks give her referral cases before any outreach (correct)
+ - D) The first, since she can go back and ask all 15 at the start of Year 2
 
-**Why:** B is the honest version. The friend doesn't have access to your work yet, and your client can make the introduction, so you're saying *"your friend would benefit"* and never *"you owe me a name."* A treats the client as owing you. C leans on "everyone does it", and D is desperation that shows in your tone.
+ **Why:** Asking in Year 1 is what fills the Year 2 referral column, so 8 cases with a few warm names each can mean several referral cases before she makes a single call. The first FC starts Year 2 with nothing there. A expects the passive flow the lesson says mostly doesn't arrive, and D waits until the feeling has faded and the ask gets awkward.
 
-**Q2. Quality referrals differ from cold leads because:**
-- A) Quality referrals only come from HNW clients
-- B) Quality referrals carry a personal recommendation from the referring client, and cold leads don't (correct)
-- C) Quality referrals close within a week, and cold leads take months
-- D) Quality referrals pay higher commission
+2. **Your teammate ends a meeting with, "Sorry, I know it's a big favour, but I really need a few names to hit my target this quarter." What's most likely to happen?**
+ - A) Few or no names, since the ask sounds like she's taking from the client (correct)
+ - B) Several names, since being open about her target makes clients sympathetic
+ - C) Several names, since the apology up front makes the ask feel less pushy
+ - D) A few names, but only from the clients who already like her the most
 
-**Why:** The recommendation is the whole difference. A name handed over with no recommendation gets treated like a cold DM. Three friends your client has vouched for beat 20 numbers, and calling people who never agreed to hear from you can hurt your client's standing with them.
+ **Why:** She's framed the ask as something she's taking for herself, which makes it feel extractive, so it comes out awkward and the awkwardness kills it. The ask works when it offers the client's friend access to help, with the client making the introduction. B and C feel honest and kind, but both keep the ask about her need.
 
-**Q3. Most Singapore clients don't refer on their own, even when they're delighted, because:**
-- A) The work wasn't good enough
-- B) Recommending service professionals unprompted isn't the local habit, so the passive referral flow many advisors hope for doesn't arrive by itself (correct)
-- C) They're hiding wealth
-- D) They don't have enough friends
+3. **You've just run a Fact-Find with an ex-colleague. She hasn't bought anything, but she says it's the first time her CPF and insurance have made sense to her. You've closed no cases yet. What do you do?**
+ - A) Hold off on asking until you've closed a case, so you have some proof
+ - B) Wait two weeks, then ask her by text once she's had time to think
+ - C) Skip her, since only paying clients can really recommend an adviser
+ - D) Ask her now, while what you just did for her is fresh in her mind (correct)
 
-**Why:** People here tend to recommend indirectly and rarely bring up their adviser at dinner unprompted. Advisors who rely on *"my work will speak for itself"* fall behind advisors who run a clear, structured ask. Owning the ask is realistic about how people here behave, and it isn't pushy.
+ **Why:** Anyone you've had a real conversation with is fair to ask, and the result in front of her right after you deliver is all the proof you need. A waits for a future version of you who has earned the right, while B lets the feeling fade until the ask gets awkward.
 
-**Q4. The compound math: you close 10 cases in Year 1, each gives about 3 warm referrals, and 40% of those convert. Before any new outreach, Year 2 starts with:**
-- A) 0 cases, because referrals don't carry across years
-- B) About 12 cases from referrals alone (correct)
-- C) 30 cases
-- D) The same as Year 1 without referrals
+4. **Your teammate says her line "Who else should I be talking to?" makes her sound desperate, so she wants a new one. You've watched her: she says it as she stands up to go, looking down, in a rush. What do you suggest?**
+ - A) Swap to a softer line that hints at referrals without asking directly
+ - B) Keep the line, and say it steadily at a natural point in the meeting (correct)
+ - C) Drop it in person and send the same question by text later that night
+ - D) Open with a longer apology so the client knows she isn't being pushy
 
-**Why:** 10 cases x 3 referrals x 40% = 12 Year 2 cases before you prospect a single cold lead. Ask zero times in Year 1 and Year 2 starts from zero, so you repeat Year 1's effort all over again. The numbers are an illustration, but the shape holds: the asks you make in Year 1 are what give you a head start later.
+ **Why:** Desperation lives in how the line is said: the rushed pace, the dropped eyes, the timing as she leaves. Said with certainty tonality at a natural point, the same words sound professional. A changes the words when the delivery was the problem.
 
-**Q5. "I haven't earned the right to ask yet" (Block 2). The reframe Day 25 offers is:**
-- A) Ask anyway, because clients expect to be pushed
-- B) Right after you've delivered a real outcome is the best moment to ask, well before the feeling fades (correct)
-- C) Wait until you've closed 10 cases
-- D) Only ask after the client says thank you
+5. **A delighted client says, "Don't worry, I'll recommend you whenever someone asks." You thank her and leave it there. What's most likely to happen?**
+ - A) Several friends come through soon, since she's clearly happy with you
+ - B) Referrals come slowly, but they're warmer because she wasn't prompted
+ - C) She brings you up at the next family dinner without anyone asking her
+ - D) Few or none arrive, since people here rarely recommend unprompted (correct)
 
-**Why:** New FCs convince themselves a future version of them has to earn the ask. That future never arrives, and the outcome in front of the client already counts as proof. Wait 6 months and the feeling fades and the ask gets awkward. Straight after you deliver, while they're still grateful, is the easiest moment you'll get.
+ **Why:** People here tend to recommend indirectly, and bringing up a financial adviser over dinner isn't something most do unprompted, even when they're delighted. If you wait for the client to start the referral conversation, most referrals never happen. A assumes her happiness will turn into referrals by itself, which is the passive flow the lesson says mostly doesn't arrive.
 
-**Q6. A new FC has closed 0 cases so far. Can they still ask for referrals this week?**
-- A) No, you need closed cases first
-- B) Yes, any Fact-Find, warm coffee or proper conversation is a fair moment to ask (correct)
-- C) Only if the mentor is present
-- D) Only after Week 8
+6. **At the end of a close, a client offers to send you 15 numbers from his phone right now, or to introduce you to 3 friends after checking with them first. Which do you take?**
+ - A) The 3 introductions, since recommended friends book far more often (correct)
+ - B) The 15 numbers, since more names gives you more chances to convert
+ - C) Both, then call all 15 cold and mention his name to warm them up
+ - D) The 15 numbers, then ask him later which ones you should call first
 
-**Why:** Waiting for closed cases puts a 6-month delay on referrals that a new FC can't afford. Anyone you've had a real conversation with is fair to ask. *"I'm just getting started and building my practice. Do you happen to know anyone at X stage?"* works with warm contacts who haven't bought anything. Every ask is practice, whether or not you've closed.
+ **Why:** The 3 friends come with his recommendation and have agreed to hear from you, so many will book a Fact-Find. Numbers handed over with no recommendation get treated like cold DMs, and their owners never agreed to share them, which is a PDPA problem. C looks like a referral pipeline, but it's cold calling with a client's name attached.
 
-**Q7. The Singapore "pushy" block (Block 4) reframes as:**
-- A) Stop asking, because it really is pushy
-- B) Ask more softly
-- C) Not pushy, responsible: if you wait for the client to start the referral, most referrals never happen (correct)
-- D) Only ask clients from other countries
+7. **An FC pushes from 4 to 8 appointments a week by working longer hours, but asks no one for referrals. If he keeps it up for three months, what's most likely?**
+ - A) His list grows, since more meetings bring more goodwill and more names
+ - B) He's set for the year, since twice the meetings means twice the sales
+ - C) His list empties faster, since each meeting uses a name and none come in (correct)
+ - D) His list holds steady, since good meetings bring in referrals on their own
 
-**Why:** Worrying about seeming pushy makes advisors wait for recommendations that mostly don't come. If you believe your work helps, you can't leave that help stuck behind someone else's reluctance to bring you up. Owning the ask fills the gap the culture leaves open.
+ **Why:** Every appointment uses up a lead, so doubling appointments with no referrals coming in drains the list faster, and finding new names eats the time meant for meetings. A and D count on referrals arriving without an ask, the passive flow that mostly doesn't happen here. An ask at every appointment is what refills the list as he draws it down.
 
 ## Related
 

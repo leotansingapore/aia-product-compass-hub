@@ -174,61 +174,61 @@ Use this when the client has just made the intro and you're sending your first m
 
 ## Quiz
 
-**Q1. The three feelings a referrer has at the moment of referring are:**
-- A) Pride, safety, reciprocity (correct)
-- B) Urgency, fear, excitement
-- C) Guilt, obligation, recognition
-- D) Curiosity, trust, ownership
+1. **A client likes you and trusts you, but tells a friend in front of you, "She did what any agent would do." She has never referred anyone. Which referrer feelings are missing?**
+ - A) Safety, so she needs to hear more about your licence and your track record
+ - B) Pride and reciprocity, since nothing you did felt special enough to share (correct)
+ - C) None, since she just hasn't met a friend with the right problem yet
+ - D) Only reciprocity, so a gift from you now would make her want to repay you
 
-**Why:** Safety is *"I can send my friend to this person"*, and without it no referral happens. Pride is *"I like being the one who knows a good adviser."* Reciprocity is *"they did something for me and I want to even it up."* All three need to be there before an intention to refer becomes an actual introduction.
+ **Why:** An adequate but forgettable adviser gives a client nothing to be proud of and nothing to repay, and taking away any one of the three feelings kills the referral. A misses the point, since she already trusts you, so safety is in place. D treats it as a gift problem, but a gift doesn't change how ordinary the work felt.
 
-**Q2. The 4 principles that make you referable include all of the following EXCEPT:**
-- A) Be extraordinarily competent, since competence alone is only the floor
-- B) Make them like AND trust you very much
-- C) Be generous in all aspects
-- D) Always close on the spot (correct)
+2. **A happy client says, "I'd refer you, but my friends never talk about insurance." What does the day suggest you do?**
+ - A) Ask her to post about you online so her friends see your name often
+ - B) Accept it and wait, since a friend will bring it up sooner or later
+ - C) Give her a few namecards to hand out whenever the topic comes up
+ - D) Tell her what you solve, who'd fit and how she could introduce you (correct)
 
-**Why:** A, B and C are how you show up across the whole relationship, and that's what makes ambassadors. D is about closing a single case and has nothing to do with whether a client recommends you.
+ **Why:** People refer when a friend raises a problem they know you solve, so you create the triggers by telling the client what you solve, which friends fit and how to introduce you. B hopes her friends happen to bring up financial planning, which they rarely do. C still waits for the topic to come up on its own.
 
-**Q3. A client's case is difficult. Which position makes ambassadors?**
-- A) V1: *"It probably won't go through, let's not proceed."*
-- B) V2: *"No harm applying, but don't expect much."*
-- C) V3: *"I'll put in the strongest application I can, with full disclosure and every medical report that helps. I can't promise the outcome, but I'll do my absolute best."* (correct)
-- D) All three are fine
+3. **A client's application comes back with an exclusion for a past knee operation. She's disappointed and asks if that's the end of it. Which reply is most likely to make her send friends your way?**
+ - A) "Let's get a fresh report from your doctor and ask the insurer to reassess." (correct)
+ - B) "That's final, I'm afraid. Let's look at a cheaper plan that leaves it out."
+ - C) "Let's apply again with another insurer and leave the operation off the form."
+ - D) "Accept it for now. I'll get it lifted on review, I can promise you that."
 
-**Why:** V1 abandons the client and V2 leaves them flat. V3 is the fighter. The client leaves feeling defended, because you've committed your effort without promising a result, and the fight happens through complete, honest paperwork with nothing left off the form.
+ **Why:** Clients become ambassadors after watching you fight for them, and fresh medical evidence can be sent in for the insurer to reassess, while you stay honest that you can't promise the outcome. D sounds like fighting, but it promises a result you can't control. C shades the truth, and a non-disclosure can let the insurer void the policy or reject a claim later.
 
-**Q4. "Will referred friends act straight away?" Day 26 answers:**
-- A) Yes, warm referrals convert within the week
-- B) Mostly no: without the referrer messaging the friend, or you contacting them with the referrer's recommendation, most referrals fade away (correct)
-- C) Only if you offer a discount
-- D) Only HNW referrals convert
+4. **Your teammate is great company at client dinners and clients enjoy her, but she's vague about what plans cost and what they don't cover. Few clients refer friends to her. What's the most likely reason?**
+ - A) She needs more dinners, since being liked is what makes clients refer
+ - B) Her clients don't know anyone who needs financial planning right now
+ - C) They like her, but don't trust her enough to send a friend her way (correct)
+ - D) She hasn't given them gifts, so there's nothing they feel they owe her
 
-**Why:** A referral conversation usually ends with *"interesting, I'll think about it"* and the friend's week carries on. Referrals are soft by default. Either the referrer messages the friend, or you get in touch first, mentioning the recommendation, once the friend is happy to hear from you. That's why Day 29's 48-hour follow-through matters so much.
+ **Why:** You need both liking and trust, and you earn them with warmth, competence and being straight about what things cost and don't cover, which is the part she skips. A client who likes you but doesn't trust you sees a fun adviser and won't hand over a friend's money. A adds more of what she already has.
 
-**Q5. The 5 reframe questions ask whether clients need to refer you, know how, know all you can do, know what you want from them, and will refer you on their own with a strong testimonial. For most advisors the honest answer is:**
-- A) Yes to all five
-- B) Mostly no to all five, which is why the ask has to supply what the client won't do alone (correct)
-- C) Depends on the client
-- D) Yes for HNW, no for middle-market
+5. **A client texts, "Told my colleague about you, she said sounds interesting." A week passes with nothing. What's the best next move?**
+ - A) Ask the client to text her for you, or check she's happy to hear from you (correct)
+ - B) Leave it, since an interested friend will get in touch when she's ready
+ - C) Ask the client for the colleague's number and call her today while it's warm
+ - D) Find the colleague on LinkedIn and message her with the client's name
 
-**Why:** The questions are a reality check. Most clients don't need to refer, don't know how, don't know all you do, don't know what you want and won't write you a glowing testimonial unprompted. The framework covers all of that: your ask provides the structure the client won't come up with.
+ **Why:** Referred friends mostly don't act on their own, so the referral needs the client to message for you, or you to get in touch once the friend has agreed to hear from you. B waits on someone whose week has carried on. C and D skip the friend's agreement.
 
-**Q6. The extra-mile examples (sambal and a toy for the client's daughter, a specialist introduction, a travel kit for a solo flight with kids) all share:**
-- A) They cost a lot of money
-- B) They're small, specific, personal and unforced, and they get retold for years (correct)
-- C) They're product-related gestures
-- D) They're mandatory for every client
+6. **At a review, you learn a client's son, who's mad about football, just got into his first-choice secondary school. Which gesture fits the day's idea of the extra mile?**
+ - A) A branded notebook set for the son, with your namecard tucked inside
+ - B) A card for the son and a small football book he'd actually enjoy (correct)
+ - C) A large gift hamper sent to the family's home later that same week
+ - D) An offer to review cover for the son, timed with the family's good news
 
-**Why:** Small personal gestures get retold because they're unforced. A branded gift reads as a sales move. An expensive one reads as trying to buy loyalty. Knowing the daughter loves sambal is the kind of detail that gets repeated to friends, and in a culture where people recommend indirectly, that retelling is how ambassadors form.
+ **Why:** The acts people retell are small, specific and personal, with nothing to do with business, and gifts stay small and within your firm's policy. A looks thoughtful, but a branded gift with your namecard turns the moment back into business. C is too big, and D is a sales move.
 
-**Q7. Day 26 suggests coaching clients on what to say when they refer. The suggested template is:**
-- A) *"Tell your friends I'm the best FC in Singapore"*
-- B) *"Instead of 'you should meet my FC', name the specific thing I helped with, e.g. 'she sorted out the mess of old policies I didn't understand'"* (correct)
-- C) *"Just say they should DM me on Instagram"*
-- D) *"Let them know I charge less than other FCs"*
+7. **At a review you explained what a client's existing hospital plan covers, and she bought nothing new. She wants to tell a friend about you but asks, "What do I even say? You didn't sell me anything." What do you suggest?**
+ - A) "Just say I'm very good. A short line is easier for your friend to act on."
+ - B) "Hold off until I've set up a plan for you, so you've got more to tell her."
+ - C) "Say I can get her a better deal than whoever her agent is right now."
+ - D) "Say what I did, like 'she showed me what my hospital plan really covers'." (correct)
 
-**Why:** A specific recommendation names an outcome the friend can picture needing. *"The adviser who sorted out my old policies"* sticks, and *"my FC"* doesn't. Giving the client a template to adapt, without writing their words for them, makes their recommendation land better without feeling pushy. A and D are also the unsupported "best" and "cheaper than" claims you should never put in a client's mouth.
+ **Why:** A specific thing you helped with sticks with a friend far better than vague praise, and it doesn't need a sale behind it. Giving her a line to adapt solves the real problem, which is that clients don't know what to say. A is the vague "tell friends about me" that does little, and B waits for proof she already has.
 
 ## Related
 

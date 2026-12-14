@@ -187,61 +187,61 @@ When to reach for each:
 
 ## Quiz
 
-**Q1. *"Too expensive"* is most often:**
-- A) Always a real cash-flow problem
-- B) Either a real cash-flow problem or a decoy for "the value hasn't landed", and the magic questions tell you which (correct)
-- C) A sign to offer a discount
-- D) A reason to walk away
+1. **A prospect, 31, says she can't afford the plan. You ask magic question 2, and she says, "Yes, if it were $150 less a month, I'd sign today." What now?**
+ - A) Offer to size the cover to her budget, or start smaller and add more later (correct)
+ - B) Go back to the scenario and what the plan pays, since the value hasn't landed
+ - C) Run all three magic questions, since "can't afford it" is usually a decoy
+ - D) Point out what she spends on other things, so the premium feels smaller
 
-**Why:** *"Too expensive"* is one of the objections most often used as a decoy. Sometimes it's real, and sometimes it's a politer way of saying *"I don't see why this is worth it."* Magic question 2 (*"suppose the premium was exactly where you wanted it, would you go ahead?"*) tells you which. If yes, resize the plan to their budget. If no, the issue is value, so rebuild that instead of defending the price.
+ **Why:** A yes to magic question 2 tells you price is the real objection, so you work with the budget. If she'd rather start smaller, show her what adding cover later involves, since it may need fresh underwriting. B is the move for a decoy, when she can't see why the plan is worth it, and her answer has just ruled that out.
 
-**Q2. For *"I already have an advisor"*, the strongest reframe is:**
-- A) *"I'm better than your current adviser"*
-- B) *"I'm not here to replace anyone. A lot of the time I'm just a second pair of eyes"* (correct)
-- C) *"How's it going with them?"*
-- D) *"I can match their rates"*
+2. **A prospect, 38, says, "My cousin is my agent, she handles all my policies." Which reply fits best?**
+ - A) "Family agents often go easy on reviews. Want me to take a proper look instead?"
+ - B) "I can probably find you better rates than she can, if you'd like to compare."
+ - C) "Makes sense. I'm not here to replace her, just a second pair of eyes if useful." (correct)
+ - D) "Then let's look at moving your policies over, so I can review them all together."
 
-**Why:** Competing head-on with an existing adviser makes people defensive and loyal. Offering a second opinion lowers the cost of talking to you, because the prospect doesn't have to drop anyone. Many will keep their current adviser, and that's fine. If replacing a policy ever comes up, it's a regulated recommendation that needs a full fact-find and the switching disclosure, never a quick suggestion.
+ **Why:** Competing head-on makes people defensive and loyal, so you offer a second pair of eyes and leave his cousin where she is. A sounds helpful, but it runs down the other adviser, which you never do. D jumps to replacing policies, which only happens inside a full fact-find with the switching disclosure.
 
-**Q3. A prospect says *"Email me the details, I'll look at it."* The right response is:**
-- A) Send a detailed proposal by tomorrow
-- B) Send a tight one-pager and book a 20-minute follow-up to walk through it (correct)
-- C) Decline, because they're not serious
-- D) Tell them you don't send documents
+3. **A prospect, 36, says he needs to discuss it with his wife. You offer to join them for 15 minutes, and he says quickly, "No, no, it's fine, I'll tell her myself." What now?**
+ - A) Book a catch-up on Thursday, since he says it's a joint decision
+ - B) Take it as a hard no, thank him and leave the door open for next year
+ - C) Offer to join again, since she'll have questions only you can answer
+ - D) Test it: "Suppose she was fine with it. Would you go ahead, then?" (correct)
 
-**Why:** An email on its own rarely leads to a decision, because the document reads as generic without the conversation around it. Refusing to send anything damages trust, though. The middle path is a one-pager as the starting point for a follow-up. If they won't book the follow-up after receiving it, treat it as a follow-up close (Day 41) and check in again within 7 to 14 days.
+ **Why:** The offer to join is your diagnostic. If he turns it down, the spouse may be a way of putting you off, so you test it with magic question 2. A is what you'd do if he had taken up the offer, because that shows a real joint decision.
 
-**Q4. A prospect says *"bad time, we just had a baby."* The best reframe is:**
-- A) *"Of course, let's wait six months"*
-- B) The timing makes cover more important, so suggest starting with a smaller plan that fits their cash flow now and reviewing it later (correct)
-- C) Offer a discount
-- D) Accept it and move on
+4. **A couple in their 30s just collected the keys to a resale HDB flat. They say, "Let's revisit after the renovation, money's tight." Which reply fits?**
+ - A) "Fair enough. I'll check back with you in six months, once things are calmer."
+ - B) "This is when a gap hurts most. Let's start smaller now, then top up later on." (correct)
+ - C) "I can ask about a better rate for you two, if that makes it easier right now."
+ - D) "Premiums go up as you age, so waiting will cost you a lot more down the road."
 
-**Why:** The life event is usually the reason cover matters now. Money is tight, someone new depends on them, and a gap hurts most at exactly this stage. The middle path is less cover now, sized to the budget, with a review once things settle. Waiting six months (A) leaves the gap open, and a discount (C) turns it into haggling.
+ **Why:** A big move like this is often exactly when cover matters most, so the timing becomes the reason to act, with a smaller plan that fits their cash flow now and a review once things settle. Waiting six months leaves the gap open, and a better rate turns it into haggling. D borrows the reframe for young and healthy prospects and guesses at the cost, where the lesson says to show two real quotes.
 
-**Q5. For *"insurance is a scam"*, the right technique is:**
-- A) Argue with statistics to prove them wrong
-- B) ART with a strong acknowledge: ask what shaped that view, listen to the story, then explain how your process avoids that experience (correct)
-- C) Walk away
-- D) Tell them they're wrong
+5. **A prospect, 49, says, "Insurance is a scam. My mum's claim got rejected." What's your first move?**
+ - A) Ask what happened with her mum's claim, and hear the whole story out first (correct)
+ - B) Explain how rarely claims get rejected, so one case doesn't sum up the industry
+ - C) Mention FIDReC straight away, so she knows there's a body for claim disputes
+ - D) Agree that it happens, then move on quickly to your recommendation for her
 
-**Why:** Strong opinions usually come from strong experiences, such as a rejected claim or a relative who got burned, and statistics don't beat lived experience. ART works because it takes their experience seriously first (*"there's a reason people say that"*), gets the actual story, and then shows how your process deals with what happened to them. Most people soften once they feel heard.
+ **Why:** Statistics don't beat lived experience, so the acknowledge step comes with real curiosity about her story, and you take it seriously. Only then do you explain how you work. C is tempting because FIDReC belongs in the response, but leading with it skips past the experience she just told you about.
 
-**Q6. What does Day 53's list of ten objections give you?**
-- A) A guaranteed answer to every objection you'll ever hear
-- B) The objections new FCs hear most often, so you can prepare responses before you need them (correct)
-- C) Scripts to recite word for word
-- D) A replacement for the diagnostic questions
+6. **A prospect, 34, who buys ETFs every month says, "I'll handle it myself, my portfolio's doing well." What's the most useful reply?**
+ - A) Show how this plan's returns stack up, so he sees it beats his portfolio
+ - B) Agree, and offer to review his portfolio, since that's where his interest is
+ - C) Tell him investing on his own is risky, and that a professional should do it
+ - D) Separate protection from investing, and ask what pays out if he can't work (correct)
 
-**Why:** The list covers the objections that come up again and again in a new FC's first months, so preparing for them covers most of your early meetings. You'll still meet ones that aren't on it and learn those as they come. The scripts are a starting point to make your own, and you still diagnose with the magic questions before you respond.
+ **Why:** He's treating investing and protection as the same thing, and they solve different problems. A portfolio can do well and still pay him nothing if a critical illness stops him working for two years. A makes the same mix-up he's making by turning protection into a contest on returns.
 
-**Q7. For *"I'm young and healthy, I don't need it"*, the right reframe is:**
-- A) Scare them with statistics
-- B) Show two real quotes, at today's age and ten years older, and explain that premiums depend on age and health when you apply (correct)
-- C) Show product features
-- D) Reduce the amount of cover
+7. **A prospect, 24, says, "I'm young. I'll get it when I'm 35." Which reply fits best?**
+ - A) "At 35 it'll cost about three times as much, so it's smarter to lock it in now."
+ - B) "You never know what could happen. People your age get seriously ill too."
+ - C) "Here's today's quote, and the same cover at age 34, both from compareFIRST." (correct)
+ - D) "That's fair. Let's start with the smallest plan, so it costs almost nothing."
 
-**Why:** Young, healthy prospects are naturally optimistic about their health, but they often don't realise premiums are set by age and health at the time of application. Two real quotes from compareFIRST make the point with their own numbers, and a health change before then could mean a higher premium, an exclusion or a decline. Real figures work better than fear (A) and better than a made-up multiple. C profiles in particular respect the numbers.
+ **Why:** Premiums are based on age and health when you apply, so two real quotes let him see the difference in his own numbers. A health change before then could also mean a higher premium, an exclusion or a decline. A makes the same point with a guessed multiple, which you never use in place of the actual quotes.
 
 ## Related
 

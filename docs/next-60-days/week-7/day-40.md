@@ -211,77 +211,77 @@ Loop at most three times in one meeting. If new objections are still coming afte
 
 ## Quiz
 
-**Q1. Anchor-Disrupt-Ask is best used for:**
-- A) Long technical objections
-- B) Reflex / brush-off objections in the first 30 seconds of a call or opener, like *"I'm busy"*, *"not interested"*, *"just email me"* (correct)
-- C) Post-pitch objections about price
-- D) Ambiguous *"let me think"* situations
+1. **Fifteen seconds into a call to a referred lead, she says, "Can you just WhatsApp me the info?" Which reply fits best?**
+ - A) "Sure. The general info rarely fits anyone, so 10 minutes Thursday 8pm?" (correct)
+ - B) "Can I ask what made you say that? Is it the timing, or something else?"
+ - C) "Sure, I'll send it. When's a good time to chat once you've read it?"
+ - D) "Okay, sending it now. Let me know if anything there catches your eye."
 
-**Why:** Anchor-Disrupt-Ask is the fast tool for reflex responses. Its 3 beats take under 15 seconds, which is about the window you have before a brush-off turns into a hang-up. Clear objections (option C) get ART and ambiguous ones (option D) get Iceberg.
+ **Why:** A reflex brush-off in the first seconds gets Anchor-Disrupt-Ask: acknowledge, say something she doesn't expect, then ask for one specific next step. B digs for a hidden concern she hasn't formed yet. C and D give in, and C's open-ended ask is easy to ignore.
 
-**Q2. In ART, the "T" (Turn around) step ends with:**
-- A) A direct statement of why the prospect is wrong
-- B) A question back that invites the prospect to reason it through, such as asking what they're comparing on (correct)
-- C) A price drop
-- D) Silence
+2. **A C-profile prospect asks why your premium is higher than a quote she found online. You reply, "Actually, that quote leaves out two things that matter for you..." What is the likely effect?**
+ - A) She trusts you more, since you went straight to the facts
+ - B) She relaxes, since "actually" signals an explanation is coming
+ - C) She digs in, since she hears an argument before your point (correct)
+ - D) Nothing changes, since a C only cares about the figures
 
-**Why:** The turnaround hands the reasoning back to the prospect instead of lecturing them. Contradicting them (A) makes them resist. A price move (C) isn't yours to make. A question keeps ART collaborative.
+ **Why:** Someone who has just objected listens for whether you'll fight them, and "actually" tells her a fight is coming, so she digs in before you finish. A cushion first, like "That's a really good question, and I want to answer it properly", lets her hear the rest. D is tempting because a C wants data, but the cushion decides whether she hears the data at all.
 
-**Q3. *"I need to think about it"* is the classic ambiguous objection because it could mean:**
-- A) Only that the price is too high
-- B) 4+ different things: profile habit, no perceived need, needs to discuss, hidden concern (correct)
-- C) The prospect wasn't listening
-- D) The deal is dead
+3. **A prospect, 31, says, "My company already gives me group insurance, so I don't think I need this." What's the best first response?**
+ - A) "Totally fair. Is it the cost, or something else holding you back?"
+ - B) "That makes sense, lots of people start there. What does it cover?" (correct)
+ - C) "But what happens if you change jobs? Then you'd have nothing."
+ - D) "Got it. How about I send a summary and we talk Tuesday at 7pm?"
 
-**Why:** People say *"think about it"* when they can't put the real problem into words, or when their profile makes them stall. You can't respond usefully until you know which it is, which is Iceberg's first step. Jumping straight into a pitch answers the wrong problem.
+ **Why:** A clear reason gets ART: acknowledge, relate, then turn it around with a question so she reasons through what her employer cover actually does. D is the brush-off tool and skips her reason entirely. C argues with no cushion and no question, so she defends her position. A digs for a hidden concern when she's already told you the real one.
 
-**Q4. C and S profiles both often ask for time before deciding, but for opposite reasons. The correct responses are:**
-- A) Both get the same response, *"sign today"*
-- B) C gets pressure; S gets facts
-- C) C gets the data they need to complete analysis (*"here's the comparison, let's meet Thursday"*); S gets soft assurance (*"what would feeling ready look like? Let's set a follow-up"*) (correct)
-- D) Both get the same follow-up date with no tailoring
+4. **At the end of your presentation, a prospect, 44, says, "Let me think about it." What should your first move be?**
+ - A) Go through the numbers again so she has everything to decide
+ - B) Tell her that's fine and you'll check in with her next week
+ - C) Explain why waiting costs more than starting the plan now
+ - D) Ask if it's the monthly amount, the term or the plan itself (correct)
 
-**Why:** C's hold back because they really do need time to research, so give them the comparison and a set follow-up. S's hold back because they're wary of committing, so reassure them and set a follow-up at their pace. Soft reassurance feels vague to a C, and hard data can feel cold to an S.
+ **Why:** "Let me think about it" can mean four different things, so Iceberg starts by clarifying which one before you respond. A answers a research need you haven't confirmed she has. B lets the real concern stay hidden, and C pushes before you know what it is.
 
-**Q5. *"I'm comparing your plan with another insurer's, and theirs is cheaper"* is best handled with:**
-- A) Iceberg (ambiguous)
-- B) ART (clear, common, specific) (correct)
-- C) Silence
-- D) Immediate price match
+5. **You ask a clarifying question, and the prospect, 38, says, "Honestly the plan looks right, but I don't do anything like this without my wife." What's your best next step?**
+ - A) Offer to go through it with the two of them, at a time she can make (correct)
+ - B) Ask what his wife would object to, so you can answer it for him now
+ - C) Remind him the plan is for his family, so he can decide it himself
+ - D) Give him the brochure to show her, and wait for him to call you back
 
-**Why:** The objection comes with a specific reason (price, and a named comparison). ART fits: acknowledge (*"you'd want to be sure"*), relate (*"plenty of people compare three or four providers"*), turn around (*"what are you comparing on?"*). There's no hidden issue for Iceberg to dig out. Silence (C) loses the moment, and you can't match a price (D).
+ **Why:** Once you know the real concern, Iceberg's next step is to acknowledge it and help resolve it. His concern is talking it over with his wife, so you bring her in. B argues with someone who isn't in the room, and C pushes past what he just told you. D leaves the decision with no date and no chance for her to ask you anything.
 
-**Q6. The Disrupt beat in Anchor-Disrupt-Ask does what?**
-- A) Contradicts the prospect directly
-- B) Breaks the pattern the prospect expects, like *"I figured you would be, which is why I'm only asking for 4 minutes"* (correct)
-- C) Repeats their objection back to them
-- D) Changes the topic
+6. **Two prospects both say "let me think about it." One is a C who has asked for the policy wording twice. The other is an S who keeps saying she doesn't want to rush. What do you do?**
+ - A) Give both the full comparison and the same follow-up date next week
+ - B) Ask both "why not decide today?", since the plan suits both of them
+ - C) Reassure the C that doubt is normal, and send the S the full data
+ - D) Give the C the comparison and a date; slow down and reassure the S (correct)
 
-**Why:** Brush-offs run on autopilot. The prospect expects you to either argue or give up, and the Disrupt beat does neither. After the Anchor acknowledges them, it offers something unexpected (*"that's exactly why"*, *"I expected that"*) that interrupts the automatic response, which gives the Ask a chance.
+ **Why:** A C holds back to research, so give her what she needs to finish and a set time. An S is wary of committing, so slow down, reassure her and set a time so she doesn't carry the decision alone. C swaps the two. B is the line neither takes well: the C hears it as sloppy and the S hears it as pressure.
 
-**Q7. *"Let me think about it"* from an I-profile prospect most likely means:**
-- A) They need to run the numbers
-- B) They feel unsure and don't want to commit right now, which is rarely about analysis (correct)
-- C) They want to consult a spreadsheet
-- D) They're testing you
+7. **An I-profile prospect, 28, was laughing and animated through your pitch, then says, "Let me think about it, I'll get back to you." What's your best move?**
+ - A) Send her a detailed cost comparison tonight so she can think it over
+ - B) Accept it, and let her come back to you whenever she feels ready
+ - C) Ask what isn't sitting right, then book a follow-up within 72 hours (correct)
+ - D) Repeat your strongest benefit with more energy to win her back
 
-**Why:** I's decide on feel. From an I, *"let me think"* almost never means running numbers, which would be a C response. It usually means something feels off and they want to stall. Check in on the feeling (*"what's not sitting right?"*) instead of adding data. If they can't name anything, book a follow-up within 48 to 72 hours, before their interest fades.
+ **Why:** An I who says "let me think" is rarely planning to run numbers, and usually something feels off. Ask about the feeling, and if she can't name anything, book a follow-up within 48 to 72 hours before her interest fades. A is the response for a C, more data for someone who isn't analysing, and B lets the interest fade.
 
-**Q8. A prospect hits you with *"too expensive"*, then *"need to speak to my wife"*, then *"maybe compare some more"*, then *"bad timing"*, each one after a clean rebuttal. The correct diagnosis is:**
-- A) Four separate objections, so rebut each one in turn
-- B) The stated objections are covering for uncertainty on one or more of the three certainties (product, you, firm), so stop rebutting and loop back into presenting to rebuild certainty (correct)
-- C) The prospect is wasting your time, so end the meeting
-- D) Lower the price
+8. **A prospect, 36, says the premium is high, and you handle it. He nods, then says he's unsure about the term. You handle that too. Then he says, "Maybe after my bonus in March." What's most likely going on?**
+ - A) He has three separate concerns, so keep answering each in turn
+ - B) He's unsure about the plan, you or the firm, and these cover it (correct)
+ - C) He's not interested and too polite to say no, so end the meeting
+ - D) Price is the real issue, so offer him a smaller amount of cover
 
-**Why:** When objections keep moving, the stated one isn't the real problem. Answering each in turn is whack-a-mole, and another will appear until the uncertainty underneath is dealt with. Looping rebuilds certainty on product, you and firm before you ask again. Ending the meeting (C) throws away a prospect you could still help. Premiums aren't yours to lower (D), and hinting otherwise misleads the client.
+ **Why:** When a new objection appears after every clean answer, the stated ones are covering for uncertainty about the product, you or the company, and more will come until that moves. So stop answering, go back into presenting and rebuild all three. A is whack-a-mole: your answers were fine and still didn't move him.
 
-**Q9. The rule of three loops says:**
-- A) Loop forever until they close
-- B) Loop at most three times per meeting; if objections keep coming, schedule a follow-up rather than grind, and protect the relationship (correct)
-- C) Loop once, then escalate to your manager
-- D) Never loop more than once
+9. **Three loops into a meeting, a prospect, 52, raises a brand-new worry about lock-in. Your teammate loops a fourth time anyway. What's the most likely result?**
+ - A) He feels pushed, backs away, and is harder to get back later (correct)
+ - B) He signs, since every loop lifts his certainty a little higher
+ - C) He drops the worry, since a fourth loop rebuilds all three again
+ - D) Not much, since looping costs nothing when it's done politely
 
-**Why:** Each extra loop does less than the one before. Three is usually enough to either close or find out they're not ready today. Past three you're grinding, which is pressure, and it costs you trust. A follow-up keeps the prospect and gives their certainty time to build.
+ **Why:** New objections after three loops mean he isn't ready to decide today, so a fourth loop is grinding, and grinding is what puts the relationship at risk. Booking a follow-up keeps him open to deciding later. B sounds right because each loop does rebuild certainty, but a prospect still raising new worries after three isn't going to decide in this meeting.
 
 ## Related
 

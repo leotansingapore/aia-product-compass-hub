@@ -141,61 +141,61 @@ Do the business plan doc this week, not today. Follow the [instructions in Lark]
 
 ## Quiz
 
-**Q1. The CAR framework stands for:**
-- A) Clients, Appointments, Revenue
-- B) Calls, Appointments, Referrals (correct)
-- C) Close, Analyze, Refer
-- D) Contact, Arrange, Reconnect
+1. **Your Friday numbers: calls 45 against a target of 40, appointments 1 against 5, referrals 0 against 2. What do you work on next week?**
+ - A) Referrals, since zero is the lowest number on your whole page
+ - B) Calls, since more dials will push the other two numbers up
+ - C) Your opener or targeting, since calls aren't becoming meetings (correct)
+ - D) All three a little, so no single number falls further behind
 
-**Why:** Calls lead to appointments, appointments lead to referrals, and referrals give you more people to call. Once all three are running the loop feeds itself. Revenue comes out the other end as FYC; it's what the loop produces, and CAR tracks the inputs.
+ **Why:** Calls are on target, so the break is between calls and appointments, which points to a weak script or weak targeting. Referrals come out of appointments, and with one meeting there was hardly a chance to ask. A goes after the zero, but a better referral ask won't help with almost no meetings to ask in.
 
-**Q2. An A-tier client review is worth ~$420 in expected revenue. A C-tier touchpoint is worth ~$25. What's the practical consequence for how you spend your time?**
-- A) Spend equal time across tiers, because relationships matter
-- B) Prioritize A-tier reviews; maintain C-tier with broadcast, low-effort touches (correct)
-- C) Drop C-tier clients entirely
-- D) Only work with A-tier from the start
+2. **A year from now you have a client book. On Saturday you have one free slot: a review with an A-client, or two quick catch-ups with C-clients. Which do you take?**
+ - A) The A-client review, worth about eight times the two catch-ups together (correct)
+ - B) The two C catch-ups, since two meetings count for more than one
+ - C) The two C catch-ups, since C-clients are the ones most likely to drift off
+ - D) Either one, since every client touchpoint adds up to the same later
 
-**Why:** An A-tier review is worth about 17 times a C-tier touchpoint, and your time is limited, so equal time would bury you in low-value work. C-tier clients still get a quarterly broadcast, a newsletter or a birthday message, because some of them turn into A-tier clients over the years. Dropping them, or working only with A-tier, gives that up.
+ **Why:** An A-client review is worth about $420 in expected revenue and a C-client touchpoint about $25, so two catch-ups come to about $50. C-clients are kept in touch through broadcasts with little effort, which frees the slot for the A-client. B counts meetings, but the revenue per appointment shows they're far from equal.
 
-**Q3. Your Friday review shows: Calls on target, Appointments on target, Referrals at zero. Which lever do you fix first?**
-- A) Calls, by making more of them
-- B) Appointments, by booking more
-- C) Referrals, because the zero is the diagnostic signal (correct)
-- D) Wait and see if referrals catch up next week
+3. **A teammate's calls and appointments have been on target for three weeks, and his referrals are zero each week. His plan for next week is 30 extra calls. What's wrong with it?**
+ - A) Nothing, since more calls bring more meetings and so more referrals
+ - B) Calls aren't his weak link, so he should look at how and when he asks (correct)
+ - C) He should wait a fourth week to see if referrals pick up on their own
+ - D) He should work on all three numbers so none of them slips back
 
-**Why:** The CAR rule is to fix the weakest link. Calls and appointments are healthy, so the problem is the ask: your meetings aren't ending with a referral request, or the request is weak. More calls or appointments won't fix that. Only a better ask will.
+ **Why:** The Friday rule is to fix the weakest link and leave the other two alone. With meetings happening and no referrals, he either isn't asking or is asking at the wrong moment. A adds work to a link that isn't broken, and the extra meetings will end the same way.
 
-**Q4. The Week-1 KPI says "scorecard signed". Why signed rather than just filled?**
-- A) Legal compliance requirement
-- B) A signature turns a private intention into a promise another person can see (correct)
-- C) To prove the document is yours
-- D) The scorecard must be notarised by your mentor
+4. **It's your second week and you have time for a few more messages today. Who goes to the bottom of your list?**
+ - A) A friend's sister who filled in your sign-up form yesterday
+ - B) A colleague your first client introduced you to just last week
+ - C) A cousin you see at every family dinner and chat with often
+ - D) An ex-classmate you've lost touch with, where it'd feel awkward (correct)
 
-**Why:** Filling in a tracker is something you do alone. Signing it and showing your mentor means the week's numbers are no longer something you can quietly miss, because you've said them to someone. The signature is what makes it a commitment.
+ **Why:** The ex-classmate is tier 3, and that tier becomes worth your time once you've built something worth reconnecting over. The opt-in and the cousin are tier 1 and the introduced colleague is tier 2, which is where your first 60 days go. A cousin can feel like the awkward one to ask, but warm market sits in tier 1.
 
-**Q5. The 1 / 2 / 3 tier system tags prospects (not clients) as:**
-- A) 1 = A-client, 2 = B-client, 3 = C-client
-- B) 1 = Hot (fresh opt-ins, nurtured), 2 = Warm (active referrals), 3 = Cold (they know you but no momentum) (correct)
-- C) Priority ranks for the week
-- D) Days until they'll sign
+5. **Two FCs set the same weekly targets. She signs hers and shows her mentor. He keeps his in a private note. Both miss their calls in Week 3. What is most likely by Week 5?**
+ - A) She has named her weak link and fixed it, while his target has quietly slid (correct)
+ - B) There's no real difference, since both of them wrote down the same targets
+ - C) He's further ahead, since he can adjust his targets without explaining them
+ - D) She's further behind, since explaining every miss to her mentor wears her down
 
-**Why:** ABC covers clients you've already done business with. 1/2/3 covers prospects you haven't closed. Most of your Week 4 outreach goes to tier 1 and tier 2, and tier 3 becomes worth it later, once you have something worth reconnecting over.
+ **Why:** A signature someone else has seen is a commitment they can hold you to, and her mentor will ask about the miss, so she has to name the weakest link. A scorecard nobody else has seen is easy to quietly ignore. C sounds flexible, but changing a target nobody sees is how a drop gets hidden.
 
-**Q6. The Friday review is "non-negotiable": 30 minutes, one sitting. What breaks when you spread it across the week?**
-- A) You stop doing it: switching between tasks and telling yourself "I can catch up later" push it off the calendar entirely (correct)
-- B) The math changes
-- C) Your mentor loses visibility
-- D) The scorecard deletes itself
+6. **A teammate says: "Before I call anyone, I want to go through every objection in the playbook so nothing catches me out." It's Wednesday and he hasn't dialled. What do you tell him?**
+ - A) Good plan, as long as he finishes the whole playbook by Friday
+ - B) Rehearse his opener another 20 times so the start sounds perfect
+ - C) Pick up the phone right now and make one call with what he knows (correct)
+ - D) Set up his CRM tags first so every call gets tracked properly
 
-**Why:** A weekly review done in five-minute slices becomes one you keep postponing. One protected block makes it a habit. You also diagnose better in one sitting, because you see all three CAR numbers side by side.
+ **Why:** Endless what-ifs are paralysis from analysis, which is avoidance, and the fix is to focus on one thing: make one call. B and D are the other two P's, perfectionism and procrastination, dressed up as getting ready. A sounds responsible, but it pushes the first call back again.
 
-**Q7. Day 3 says a scorecard nobody else has seen is easy to ignore. What does showing it to a witness add?**
-- A) A mentor's permission to advance
-- B) Accountability: numbers only you have seen are easier to fudge than numbers another person has seen (correct)
-- C) Legal compliance
-- D) Additional cold leads
+7. **This Friday you have back-to-back meetings from 1pm to 8pm, and your recurring 30-minute review sits at 4pm. What's the best move?**
+ - A) Split it into five-minute check-ins on the MRT between your meetings
+ - B) Move it to one 30-minute block before your first meeting that day (correct)
+ - C) Skip it this week, since a day full of meetings means the numbers are fine
+ - D) Glance at your numbers tonight and leave the fix for next Friday
 
-**Why:** Most new FCs can talk themselves out of a missed call target. It's much harder to explain it away to a mentor who saw your signed scorecard last week. The witness isn't there to grade you. They're there to keep the number honest.
+ **Why:** The review works as one 30-minute sitting, and moving it earlier keeps it whole and on Friday, as you signed. A is tempting because the total time is the same, but a review spread into five-minute slices gets postponed until it disappears. C skips the one look that would show a drop.
 
 ## Related
 

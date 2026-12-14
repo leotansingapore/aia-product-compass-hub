@@ -157,61 +157,61 @@ A healthy 60-minute meeting has 3 to 5 trial closes, 1 main close, the paper-fli
 
 ## Quiz
 
-**Q1. A trial close is:**
-- A) The final close at the end of the meeting
-- B) A temperature check during the meeting: *"if you went ahead, would [X] work?"* (correct)
-- C) A practice close with your mentor
-- D) A backup in case the main close fails
+1. **Mid-presentation you ask a prospect, 38, whether a 25-year term feels right for his stage. He pauses, says "I guess so" and glances at his wife. What's your next move?**
+ - A) Count it as a yes and move on, since he didn't actually object to the term
+ - B) Go to the main close now, while he's still agreeing with what you show him
+ - C) Ask a question that brings out what's behind the pause, before you move on (correct)
+ - D) Explain the 25-year term again in more detail, so the reasoning lands this time
 
-**Why:** A trial close tests the temperature without asking for a commitment. *"What monthly range feels comfortable: $300, $500 or $800?"* tells you whether the prospect is following you, and it isn't the decision itself. Three to five of them through the meeting mean the main close confirms something they've already been agreeing to.
+ **Why:** A pause and a soft "I guess so" is hesitation, which means there's a concern he hasn't said out loud. You find it with the Iceberg questions before going further. A treats the trial close as a box to tick and ignores what his answer told you. D is the move for push-back, when he disagrees with the point itself, and he hasn't said what's bothering him yet.
 
-**Q2. The paper-flip social-proof close works because:**
-- A) Paper is intimidating
-- B) It shows real, anonymised cases the prospect can see, which brings in social proof, liking and consistency together (correct)
-- C) It fills meeting time
-- D) It's a compliance requirement
+2. **Two months in with no cases of your own, you plan a paper-flip from the team's recent cases. Your mentor agreed, you'll say they're the team's, each sheet shows life stage and need, and one notes how much that client's policy value has grown. What has to change?**
+ - A) Take out the growth figure, because a client's past results suggest an outcome (correct)
+ - B) Present the cases as yours, because a stack labelled as the team's carries less weight
+ - C) Wait for cases of your own, because the team's cases can't go in your stack at all
+ - D) Add each client's employer, so the prospect can picture the people more easily
 
-**Why:** Saying "lots of clients buy this" is weak and hard to check. A stack of real cases, each described by life stage only, is concrete. The prospect sees people like them (social proof and liking), and each case links back to the needs they gave you (consistency). It only works if every sheet is a real case with no identifying details.
+ **Why:** You can use the team's cases with your mentor's permission as long as you say plainly whose they are, and each sheet carries only life stage and need. A figure for how a client's policy has performed is ruled out, because past results suggest an outcome nobody can promise. B is the tempting fix, but passing a borrowed stack off as your own is exactly what you're told not to do.
 
-**Q3. After the main close, the prospect says *"let me think for a moment."* The right move is:**
-- A) Keep talking and pitch again
-- B) *"Of course."* Then step back, tidy your papers and give them 10 to 30 seconds of quiet (correct)
-- C) Ask an objection question
-- D) Pack up and leave
+3. **A prospect, 33, a primary school teacher, has been quiet and easy-going all meeting and twice said she hates feeling rushed. Her trial closes came back clean. Which final ask fits her?**
+ - A) "Great, let's do the application now. Card or GIRO for the first premium?"
+ - B) "Before you decide, here are some teachers your age who went ahead with it."
+ - C) "Based on all we covered, I think this plan fits. Shall we start the application?"
+ - D) "We looked at two plans, and both fit your budget. Which one feels right to you?" (correct)
 
-**Why:** The decision needs quiet to happen, and more information pulls them back out of deciding. Stepping back shows you trust them. A specific concern gets dealt with on the spot, while another vague *"let me think"* means the decision has been deferred and you book a follow-up.
+ **Why:** Quiet, steady and wary of pressure points to an S, and a choice close gives an S control without pressure, because either pick is a yes. A suits a D who likes momentum and would feel like a push to her. C is a fair close for an I or a C, but it hands her a single yes-or-no at the moment she least wants to feel cornered, and B brings out the paper-flip before she has decided.
 
-**Q4. The healthy mix of closes in a 60-minute meeting is:**
-- A) 10 trial closes and 1 main close
-- B) 3 to 5 trial closes, 1 main close and 1 reinforcement such as the paper-flip (correct)
-- C) No trial closes and 1 final close
-- D) All trial closes and no main close
+4. **Your teammate tells you how his close went: "She asked for a moment, so I said 'of course' and looked at my iPad. After about twenty seconds she said she'd still like to think it over, so I told her to message me whenever she's ready." Where did it go wrong?**
+ - A) Saying "of course" straight away, when the pause was a chance to cover more
+ - B) Leaving the next step up to her, without booking a date before he left (correct)
+ - C) Waiting only twenty seconds, when she clearly needed far longer to decide
+ - D) Looking at his iPad, which can come across as rude while she was thinking
 
-**Why:** Three to five trial closes warm the prospect up without feeling like questioning. A single close at minute 60 means they meet the decision cold. Ten trial closes feels like a cross-examination.
+ **Why:** Her second "let me think" after the pause means the decision has been deferred, and the follow-up close books a specific date before you leave. "Message me whenever you're ready" leaves nothing booked. Saying "of course" and stepping back to the iPad is how you give her space, and twenty seconds sits inside the ten to thirty you allow.
 
-**Q5. When should the paper-flip close be used?**
-- A) Before the main close, as the pitch
-- B) After the main close, to back up the decision they're leaning towards (correct)
-- C) Instead of the main close
-- D) At the end of the fact-find
+5. **Your teammate brings out the paper-flip right after the presentation, before asking for the decision, to "get them in the mood". What's wrong with that timing?**
+ - A) Nothing really, since social proof works the same way at any point in a meeting
+ - B) The prospect may start asking what the other clients paid and how they did
+ - C) It leans on other people's choices before this prospect has made their own (correct)
+ - D) It uses up the stack, leaving nothing to back up the decision afterwards
 
-**Why:** The paper-flip reinforces a decision. It doesn't create one. Used before the main close, it puts social pressure on someone who hasn't decided. Used after, it tells them they're making the same kind of choice people like them have made.
+ **Why:** The paper-flip backs up a decision someone is already leaning towards. Before the main close, the same stack puts social pressure on a person who hasn't decided yet. A is the tempting read, but the close only does its job once the yes is forming.
 
-**Q6. Which of these is NOT one of Cialdini's principles of persuasion?**
-- A) Social proof
-- B) Reciprocity
-- C) Scarcity
-- D) "Only use it with high-net-worth prospects" (correct)
+6. **Your plan for Saturday's meeting has a trial close after every slide, eleven in all. What's the most likely result?**
+ - A) The main close lands cold, since no single trial close carries much weight
+ - B) The final yes comes faster, because they've agreed so many times already
+ - C) You read where they stand more accurately, with more answers to go on
+ - D) The meeting starts to feel like an interrogation instead of a conversation (correct)
 
-**Why:** Cialdini's principles are reciprocity, commitment and consistency, social proof, authority, liking and scarcity, with unity added in 2016. Scarcity is on the list, but it's the easiest one to fake, so leave it out unless a real deadline exists. Option D is a misconception, and the paper-flip works across prospect segments.
+ **Why:** Three to five trial closes collect small agreements without wearing the prospect down. Past that, the questions stop feeling like a conversation and start to feel like being questioned. A describes the opposite problem, a meeting with too few trial closes, where the whole decision lands at once.
 
-**Q7. A direct main close like *"Shall we start the application?"* fits which profile best?**
-- A) D (decisive) (correct)
-- B) I
-- C) S
-- D) C
+7. **After the recommendation you ask whether he'd want to submit this month or next. The prospect, 41, says, "Honestly, I don't buy that I need $600K of cover. That number feels too high." What now?**
+ - A) Go back over how the $600K need was worked out, before any more talk of dates (correct)
+ - B) Suggest a lower amount of cover, since a smaller plan may settle his doubt
+ - C) Note it and keep going, then answer it properly when you reach the main close
+ - D) Go to the main close anyway, since he has agreed with the rest of the plan
 
-**Why:** A direct, assumptive ask suits a D, who likes decisive momentum. An I usually wants a warm summary first, an S tends to prefer the choice close because it leaves them in control, and a C usually wants the summary close with the numbers recapped, so they can see the logic.
+ **Why:** He has told you plainly that he isn't convinced by the cover amount, which is push-back on the point underneath the trial close, so you go back and cover it again. C and D leave his doubt sitting there, and he'll meet the main close still disagreeing with the number. B agrees with him to keep things smooth and drops the cover before he understands why it was set there.
 
 ## Related
 

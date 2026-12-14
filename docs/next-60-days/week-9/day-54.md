@@ -162,61 +162,61 @@ Bonus: your first case closed and written up. Week 10 opens without it, but writ
 
 ## Quiz
 
-**Q1. Why are the 5 drills deliberately short (2 minutes each)?**
-- A) Loom has a time limit
-- B) The skill is the objection-handling reflex, and short reps build a reflex faster than long meetings (correct)
-- C) They're easier to review
-- D) Prospects have short attention spans
+1. **You're picking your 5 drills. Price, "let me think", spouse, "email me" and "not interested" all feel fine. You freeze whenever someone says insurance is a scam. Which set do you record?**
+ - A) The five that feel fine, so the recordings show your handling at its best
+ - B) Four that feel fine, plus "too expensive" again with a tougher partner
+ - C) Four of the ones that feel fine, plus the scam objection you freeze on (correct)
+ - D) The five that feel fine now, and the scam one after Week 10's live meetings
 
-**Why:** A reflex (recognise the objection, choose the technique, respond cleanly) comes from lots of reps. A 60-minute pitch might give you one objection, while a 45-minute drill session gives you five. The two-minute limit keeps each drill on the skill instead of drifting into a full pitch.
+ **Why:** The objection that makes you uncomfortable is the rep you need most, so it goes in the set. Five easy drills give you false confidence. D sounds sensible, but an objection you keep putting off stays your weak spot for years.
 
-**Q2. Why does the diagnosis step (magic question 1 at least) matter?**
-- A) It sounds professional
-- B) It makes sure you're answering the real objection and not a decoy (correct)
-- C) It's a compliance requirement
-- D) It's polite
+2. **In your teammate's drill, the partner says "too expensive". He explains the value for 90 seconds, then books a specific next step. Where should his self-score drop most?**
+ - A) Re-close, since booking a next step doesn't count as confirming the decision
+ - B) Diagnosis, since he answered the price before he checked for anything else (correct)
+ - C) Tone, since any explanation of value in a drill sounds defensive and rushed
+ - D) Technique fit, since a price objection calls for Iceberg over ART every time
 
-**Why:** The first objection often covers for something deeper. Without the diagnosis (*"Is there anything else?"* at least), you'll answer *"too expensive"* with a value speech when the real issue was *"I don't see the need."* Ninety seconds of diagnosis saves ten minutes of answering the wrong thing, and stops the prospect switching off because you missed their real concern.
+ **Why:** Minute 1 of each drill is for diagnosis, with magic question 1 at least, and the rubric asks whether you used it or jumped straight to defending. He jumped. A is wrong because a drill can close again by booking a specific next step, and he did that well.
 
-**Q3. Your first closed case this week is:**
-- A) Required before Week 10 opens
-- B) A bonus. Write it up carefully and anonymously, because your first close shows you what really moves a prospect (correct)
-- C) Irrelevant to Week 9
-- D) The only thing that matters
+3. **You decide to make each drill five minutes long, so you can "cover the whole conversation properly". What's most likely to happen?**
+ - A) Each drill drifts into pitching, away from the one objection you're training (correct)
+ - B) You get more objections into each drill, since longer ones leave room for more
+ - C) The diagnosis gets skipped, since the extra time fills up with your response
+ - D) Not much changes, as long as the first minute of each still goes on diagnosis
 
-**Why:** The gate is the drills, not the close, so what counts for Week 9 is the work you put in. If a close does happen, it's full of useful information: the last objection, the technique that cleared it and what moved the prospect. Write it up by life stage only, with nothing that identifies the client. Plenty of FCs close their first case in Week 9 or Week 10, depending on their pipeline, and both are normal.
+ **Why:** A drill is one objection rep, and the two-minute limit keeps you on the skill you're training. Longer drills drift into pitching. C has it the wrong way round, because it's the shorter drills that skip the diagnosis.
 
-**Q4. The 5th drill should be:**
-- A) The easiest objection, to build confidence
-- B) Your weakest, the one you handle worst (correct)
-- C) A random pick
-- D) Skipped
+4. **You've closed your first case. Which version of the write-up should you submit?**
+ - A) Client is 42, a logistics manager in Jurong. Objection: let me think. Cleared by Q3.
+ - B) Client in his 40s, two kids, type 2 diabetes. Objection: let me think. Cleared by Q3.
+ - C) Client in his 40s, two kids. Closed on Wednesday at the second meeting, about $280 a month.
+ - D) Client in his 40s, two kids. Objection: let me think. Q3 showed his wife had to see it. (correct)
 
-**Why:** Five easy drills give you false confidence. The uncomfortable one is what makes the session real training, because your weakest skill gets the reps it needs most. Doing it on camera, with your mentor reviewing it, speeds that up. Avoid it and it stays your weak spot for years.
+ **Why:** The write-up is there to show you what moved a real prospect, so it needs the last objection and what cleared it, with the client described by life stage only. A identifies him by his job and where he works, and B carries health information. C is anonymous but leaves out the objection and what cleared it, which is the part you learn from.
 
-**Q5. A roleplay partner who throws objections with real, unpredictable energy is:**
-- A) Harder to handle
-- B) Closer to a real meeting, and better training than recording solo (correct)
-- C) A waste of time
-- D) Only useful for experienced FCs
+5. **Your spouse agrees to play the prospect for your drills but says, "Don't worry, I'll go easy on you." What do you ask for?**
+ - A) Nothing more, since a gentle partner still beats recording on your own
+ - B) Real pushback, with follow-up questions and silences, like a real prospect (correct)
+ - C) Nothing, and record solo instead, since a soft partner doesn't help at all
+ - D) Five easier objections, so the drills suit the gentle way they want to play
 
-**Why:** Real prospects don't give objections neatly. They bring emotion, sarcasm, follow-up questions, silence and body language. A partner who plays it with real energy gives you those conditions. Solo recording still counts, because it makes you face your own worst phrasing, but a partner builds a reflex that carries over to live meetings better.
+ **Why:** A partner is better than solo because their objection comes with real, unpredictable energy, so they have to play it honestly. A is the tempting choice, but a partner who goes easy takes away the reason a partner beats solo. C gives up on the partner before you've asked them to play it straight.
 
-**Q6. The 2-minute drill structure is:**
-- A) Minute 1 diagnose, minute 2 respond and re-close (correct)
-- B) Minute 1 argue, minute 2 close
-- C) No fixed structure
-- D) Both minutes on the response
+6. **Your total is 78. Your two weakest drills, "spouse" and "let me think", lost most of their points on Diagnosis. What do you change when you re-record them?**
+ - A) Write a tighter script for each and read it, so the response comes out clean
+ - B) Make each drill a bit longer, so there's enough time to fit the diagnosis in properly
+ - C) Ask magic question 1 at least before you respond, and all three on "let me think" (correct)
+ - D) Swap both objections for easier ones, so the next total comes in above 80
 
-**Why:** Two minutes fits the three moves: diagnose (magic question 1 at least), respond (the right technique, in your own words) and re-close (a specific next step). Longer drills drift into pitching, and shorter ones skip the diagnosis. It's the same shape you'd use in a live meeting, just compressed.
+ **Why:** Minute 1 is for diagnosis, with magic question 1 at least, and all three when the objection is vague, which "let me think" is. B sounds reasonable, but longer drills drift into pitching. A breaks the recording rule, because stumbling is fine and reading isn't, and D drops the drills you most need.
 
-**Q7. If you score under 80 across the 5 drills, you should:**
-- A) Submit anyway, since the volume counts
-- B) Re-record at least your two weakest drills before submitting (correct)
-- C) Drop out of the module
-- D) Skip Week 10
+7. **Your teammate closed his first case on Wednesday. He wants to skip the drills, saying, "The close proves I can handle objections." What's the best reply?**
+ - A) Fair enough, since a real close proves more than any recorded drill could
+ - B) Do both, since one close tested one objection, and the drills train five (correct)
+ - C) Record two drills in place of five, since the close already covers the rest
+ - D) Use that client's real objection and situation as one of his five drills
 
-**Why:** Under 80 out of 125 means at least two drills had gaps big enough to need another rep. Re-recording the two weakest, not all five, keeps the good ones and puts the work where it's needed. Dropping out (C) or skipping (D) abandons the practice altogether, and submitting anyway (A) carries the weak spots into Week 10.
+ **Why:** In live meetings you meet one objection at a time, spread over weeks, and it's the volume of five drills in one session that builds the reflex. The close is a bonus, and the drills are still the gate. A is the tempting reply, but one close tells you how you handled one prospect, and his write-up of it is where that lesson goes.
 
 ## Related
 

@@ -168,61 +168,61 @@ Run each of your 3 questions through the 3-point checklist, then use them in you
 
 ## Quiz
 
-**Q1. The main reason questions do better than statements is:**
-- A) Questions are shorter
-- B) People own conclusions they reach themselves and push back on conclusions other people hand them (correct)
-- C) Questions fill silence
-- D) Questions sound more humble
+1. **A prospect, 31, tells you, "I'm healthy, I don't need hospital cover lah." Which move is most likely to change how she sees it?**
+ - A) Tell her what a typical hospital stay costs, so she sees the risk is real
+ - B) Agree with her for now, and bring hospital cover up again near the end of the meeting
+ - C) Ask how she'd pay if a week in hospital came up next month, then let her think (correct)
+ - D) Explain why hospital cover matters for everyone, even people who feel well
 
-**Why:** A statement sets up a yes-or-no reaction to what you said. A question gets the prospect to work out the answer, so the conclusion is theirs, and people hold on to their own conclusions much more firmly than to yours.
+ **Why:** C makes her picture her own case and reach the answer herself, and people hold on to conclusions they reach on their own. A is the tempting one, but it's still you telling her what to believe, with a number attached, so she can push back on it. D has the same problem without the number.
 
-**Q2. Non-committal wording (*"may," "might," "possibility"*) works better than committal wording (*"must," "will," "should"*) because:**
-- A) It sounds more polite
-- B) It lowers the pressure, so the prospect can say yes without feeling locked in, which leads to more honest yeses (correct)
-- C) It's less confident
-- D) It's more British
+2. **Your teammate tells a prospect who distrusts ILPs, "Would you agree MoneySense is fairly neutral? Their guide says an ILP beats term cover for most people." What's wrong with this?**
+ - A) He misstates what the guide says, so the source is backing a claim it never made (correct)
+ - B) He asks her to agree the source is neutral first, which makes the question leading
+ - C) He picks a government site, when someone wary of ILPs wants an insurer's view
+ - D) Nothing, since getting her to agree the source is neutral is all rule 6 needs
 
-**Why:** Committal wording makes people feel boxed in, and boxed-in people hedge. Lighter wording lets them say yes to exploring, and that often turns into a real yes later. What counts is the result, not how firm you sound.
+ **Why:** Rule 6 only works if the source is real and you represent it accurately. The MoneySense point in the lesson runs the other way: if protection is all she wants, term may give more cover for less. D is tempting because agreeing on the source is the first step, but quoting it wrongly turns a neutral check into misrepresentation.
 
-**Q3. The 3-point checklist for a right question is:**
-- A) Short · friendly · warm
-- B) Leads to your objective · specific · logical and indisputable (correct)
-- C) Confident · direct · assumptive
-- D) Creative · unusual · memorable
+3. **You ask a prospect, "If you weren't around, would you rather your family pay the mortgage from savings, or have a payout cover it?" He says, "Savings. My wife earns well too." What next?**
+ - A) Point out that most families who say this struggle once it actually happens
+ - B) Repeat the two options with a bigger mortgage figure so the choice is clearer
+ - C) Move on to the next topic, since he's made his choice and you respect that
+ - D) Ask what makes savings feel like the better option, and listen to his reason (correct)
 
-**Why:** A question that doesn't lead to your objective wastes the moment. One that allows a hedge gets you no information, and one the prospect can reasonably dispute opens an argument you didn't want. Fix whichever point fails before you ask.
+ **Why:** Two options only work if the choice is fair, so a pick you didn't expect is a real answer, and the lesson says to ask why. His reason tells you whether the gap is real or already handled. B is tempting, but rigging the choice until he picks your side takes away the ownership that made the question worth asking.
 
-**Q4. Rule 1 says to pick up the prospect's keyword and use it in your next question. Why?**
-- A) To save time
-- B) Using their word shows you heard them, and it makes them explain their own position, which usually softens it (correct)
-- C) To confuse them
-- D) For legal reasons
+4. **At the end of a fact-find, a prospect, 29, says, "Hmm, I'm not so sure lah." Which reply gets you the most useful answer?**
+ - A) "No problem, I'll send you the details and you can decide in your own time."
+ - B) "Is it the monthly amount, the type of plan, or something else you're unsure of?" (correct)
+ - C) "Sure, take your time. Could you tell me a bit more about what you're unsure of?"
+ - D) "That's normal at the start. Most people feel this way, and it's a good plan for you."
 
-**Why:** When a prospect says *"insurance is a scam"* and you ask *"why do you think insurance is a scam?"*, you show you listened and you get them explaining their view. Strong opinions often soften once someone has to explain them out loud.
+ **Why:** When a prospect hedges, a short menu of possible answers gives them something to pick, and their pick tells you what to address. C is the tempting one because it's open and polite, but a vague "not sure" usually comes back as "just the whole thing", which tells you nothing. D hands her a conclusion she didn't reach.
 
-**Q5. Rule 4 gives two clear, contrasting options. Why does this work?**
-- A) Prospects like simple choices
-- B) The prospect picks the option that makes sense to them, and because they chose it, they own it (correct)
-- C) Binary choices are less confusing
-- D) It avoids legal issues
+5. **You close a recommendation meeting with, "So you'll definitely start the plan next month, right?" What's the most likely result?**
+ - A) She commits, because a firm question shows you believe in what you recommend
+ - B) She says yes now, and having said it out loud she's likely to stick with it
+ - C) She feels boxed in and hedges, so you learn less about where she really stands (correct)
+ - D) Nothing much changes, since the plan matters far more than how you word the question
 
-**Why:** *"Would you rather pay a large hospital bill from your savings, or pass that risk on for a smaller regular premium?"* lets the prospect state the conclusion themselves. It still has to be a fair choice. If they pick the other option, ask why and listen.
+ **Why:** Words like "definitely" and "will" feel like pressure, and people who feel pressured hedge. Something lighter, like "is there a chance you'd want to start next month?", lets her say yes without feeling locked in, and that yes is often the start of a real one. A is the belief the lesson corrects: being direct isn't the same as being strong.
 
-**Q6. On the question *"am I the right person for the job?"*, why does adding *"is there a possibility I might be..."* help?**
-- A) It sounds humble
-- B) It makes a yes feel like exploring rather than committing, and that leads to more real yeses than pressure does (correct)
-- C) It shortens the question
-- D) It avoids compliance issues
+6. **A prospect asks, "You're new, right? Why should I go with you and not my uncle's agent of 20 years?" Which reply works best?**
+ - A) Admit you're new, say all your advice goes in writing, and ask what she'd need (correct)
+ - B) Mention your team leader's 15 years and client base as the backing you bring to her
+ - C) Point out that long-serving agents often stop looking after clients once they've sold
+ - D) List the CMFAS modules you've passed and all the training you've done this year
 
-**Why:** The plain version feels like a commitment, so prospects hedge. The softer version lets them agree without feeling boxed in, and that first yes gives you something to build on.
+ **Why:** As a new FC you can't point to a long record, so be honest about it, show how you work and end with a question. Her answer tells you what trust looks like to her. B is tempting because the record is real, but presenting someone else's track record as your backing is misrepresentation, and C runs down another agent.
 
-**Q7. Rule 6 (bring in a neutral, respected source) works by:**
-- A) Citing any authority that sounds impressive
-- B) Getting agreement that a source is neutral, then asking the prospect to weigh their view against what that source actually says (correct)
-- C) Making the FC sound smart
-- D) Dropping names
+7. **Your usual line at the recommendation is, "This is the best plan for you." Which rewrite fixes both the persuasion problem and the compliance one?**
+ - A) "This is one of our most popular plans, and many people like you choose it."
+ - B) "Wouldn't you agree this is the best plan for someone in your situation?"
+ - C) "I really believe this plan is right for you, and I'd buy it for myself too."
+ - D) "Of the options we looked at, which trade-off suits you best, and why that one?" (correct)
 
-**Why:** You aren't saying "an expert says so, so believe it." You agree on a neutral source first (MoneySense, not an insurer), then quote it accurately and ask which case fits them. They rethink without losing face, and the source has to be real, because a made-up authority is misrepresentation.
+ **Why:** D lets her weigh the options herself and own the choice, and it makes no claim you'd have to back up. B is tempting because it's a question, but it still asks her to sign off on "best", which you can't support and she can easily dispute. A and C are still statements.
 
 ## Related
 

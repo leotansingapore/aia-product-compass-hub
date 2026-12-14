@@ -142,61 +142,60 @@ If you're short at 6 pm on Sunday, use the rest of Sunday to finish. Week 4 open
 
 ## Quiz
 
-**Q1. To "ship 3 posts" for Week 3's gate, the posts must:**
-- A) Be published on the same day
-- B) Answer the same silent question for maximum reinforcement
-- C) Each answer a different silent question (a mix of Q1 to Q5) (correct)
-- D) Be posted only on IG, never TikTok
+1. **Your three posts this week: an approved client before-during-after story, a 60-second origin reel, and a post on the free policy check you offer that ends "Wishing everyone a great week ahead". What needs fixing before Sunday?**
+ - A) Nothing, since the three posts answer three different silent questions
+ - B) The origin reel, since why you joined matters least of the five questions
+ - C) The offer post, since it never asks the people reading it to do anything (correct)
+ - D) The client story, since a new FC should hold testimonials until later
 
-**Why:** The gate checks your content mix as well as the count. Three Q2 posts only show you know one thing. Three posts on different questions show you can build the balanced content that prospects respond to. Q5 (the offer post) is required because that's the post that brings in DMs.
+ **Why:** The offer post has to do Q5's job, and an offer post with no call to action doesn't count, because it never gives the reader a way to start a chat. Adding a DM keyword fixes it. A is tempting because the mix looks right on paper, but the Q5 post is the one that brings in DMs, so it's the one that can't be missing.
 
-**Q2. A DM "counts as opened" for Week 3's gate if:**
-- A) You sent a message that got read
-- B) You sent a message AND got a real reply (3+ bubbles back and forth), OR completed a CRAB cycle on a blue tick (correct)
-- C) You said hi to the prospect on IG
-- D) You liked their post
+2. **It's Saturday night and you're at four DM conversations. Which of these gets you to five?**
+ - A) A classmate who replied to your value drop, then traded five bubbles with you (correct)
+ - B) A friend who sent "thanks" and a heart in reply to your happy birthday text
+ - C) A long thread with your mentor about how to word the CTA on your offer post
+ - D) A contact who read your hook opener on Tuesday and still hasn't replied to it
 
-**Why:** "Opened" needs an exchange. A message that was only read is still pending, and it doesn't count until they reply or you've sent a CRAB follow-up and closed the loop either way. Five real exchanges show more about your skill than 20 one-way messages that went nowhere.
+ **Why:** A conversation counts once there's a real exchange, with a reply that goes beyond "thanks" and some back-and-forth. The classmate thread is exactly that. B is tempting because she did reply, but a single "thanks" to a birthday text isn't a conversation. A chat with your mentor doesn't count, and D is still pending.
 
-**Q3. Week 4 unlocks when:**
-- A) You closed your first case
-- B) Your posts got over 100 likes
-- C) 3 posts shipped + 5 DMs opened + screenshot log submitted + Loom + mentor review (correct)
-- D) Your mentor approves your pitch
+3. **On Saturday your third post is still waiting for firm approval, which won't come back until Monday. Your other two posts and five DMs are done. What do you do?**
+ - A) Post it now and send it for approval after, so you make the Sunday deadline
+ - B) Put it up as a story for now, then repost it to your feed once approval arrives
+ - C) Repost a teammate's approved post in its place, so you still have three up
+ - D) Wait for approval, even if it means Week 4 opens a day or two later for you (correct)
 
-**Why:** The gate is built on output. You don't need a closed case, lots of likes or an approved pitch. You need to show you can ship content and open real conversations, because those are what produce results later. Gating on results would punish beginners for not having a pipeline yet, while gating on output measures what they can control today.
+ **Why:** Your posts count as advertising, so they go through firm approval before they go live, and a deadline doesn't change that. Week 4 opens once all four items are logged, so waiting costs you a day or two at most. A is tempting because the deadline feels fixed, but posting first puts your firm's approval behind you. B and C don't count anyway, since stories vanish and reposts aren't yours.
 
-**Q4. Day 18 warns about this Week 3 mindset: "I posted 3 times and sent 5 DMs but none of them converted, so I feel like I failed." Why is it wrong?**
-- A) It's wrong to measure outcomes at all
-- B) Week 3 is judged on output and the quality of your reps, and nobody closes from Day 18 output, by design (correct)
-- C) Three posts are too few to measure
-- D) Conversions only happen in Week 10
+4. **Your teammate plans to put all her Week 3 effort into three strong posts and skip the DMs, so people come to her. What's the likely result?**
+ - A) More DMs than usual, since strong posts make people want to message her
+ - B) She's left hoping someone turns up, and the week doesn't count yet (correct)
+ - C) A pass, as long as one of the three is a Q5 offer post with a clear CTA
+ - D) A pass for now, with the DMs made up in Week 4 once her posts land
 
-**Why:** Mixing up good reps with conversions is the fastest way to quit. Week 3 is there to show you can ship again and again, which has to come before any conversions, and results then follow the reps over months. Judging Week 3 by conversions is like judging a seedling by how much fruit it has.
+ **Why:** Content pulls people to you, and DMs take you to them, so posting without messaging leaves you waiting for someone to show up. Week 3 needs both: three posts and five opened conversations. C is tempting because the offer post does bring in DMs, but she still has to open five conversations herself. D is out, since Week 4 only opens once both are done.
 
-**Q5. Which of these still "counts" as a shipped post for the Week 3 gate?**
-- A) A story that lives for 24 hours
-- B) A reposted quote from someone else's account
-- C) A feed post with a Q5 DM-keyword CTA (correct)
-- D) A comment you left on someone else's post
+5. **Your log shows your two value-drop DMs got long replies, and your three hook openers got one-word answers. What's the most useful line for your Loom?**
+ - A) "Hook openers don't work, so I'll stop opening chats by DM for now"
+ - B) "Results get measured in Month 2, so there's nothing to change yet"
+ - C) "Value drops worked for my warm market, so I'll lead with those" (correct)
+ - D) "The one-word replies don't count, so I'll drop them from my log"
 
-**Why:** The gate is about feed posts, which stay up and can be found. Stories disappear after 24 hours and are a separate surface. Reposts don't build your own credibility, and comments are engagement. A feed post with a CTA stays up, you can point to it in DMs, and it keeps doing Q5's job of starting conversations.
+ **Why:** The Loom asks which DM opener worked best for your warm market and what you'll fix in Week 4, and C answers both from what you saw. B is tempting because results are measured later, but the reflection is about improving your reps, and the reps are what Week 3 is judged on. A throws out DMs altogether when only one opener type fell flat.
 
-**Q6. The mentor review on Day 18 looks at two things only. What are they?**
-- A) Grammar and looks
-- B) Whether the posts answer different silent questions (not all Q2), and whether the DMs follow all three non-negotiables (and don't open with "hey, how are you?") (correct)
-- C) Whether you closed a case this week
-- D) Whether your highlights look professional
+6. **Your teammate wants to skip the one-line notes under her DM screenshots, since the screenshots already show everything. What does she lose?**
+ - A) A quick read on which kind of opener works best in her warm market (correct)
+ - B) Nothing much, since her mentor can read each chat and work it out
+ - C) Her privacy cover, since the notes are what make the screenshots safe
+ - D) Part of her count, since the notes are what turn a chat into one of five
 
-**Why:** Keeping the review narrow saves you from cosmetic feedback. Your content mix (spread across Q1 to Q5) and your DM habits (the 3 non-negotiables) are the two things that decide whether Week 4 onward builds on itself. The rest can be fixed in Weeks 4 to 10 as long as those two are right.
+ **Why:** Each line records the opener type and the outcome, so ten lines show at a glance which openers get replies and bookings. That's what her Loom has to answer, and it's what she changes in Week 4. B is tempting because the chats are all there, but nobody spots a pattern across ten screenshots in a 10-minute review.
+7. **Your teammate's three posts: an approved client story, a second approved story from another client, and an offer post with a DM keyword. Has she shipped her three posts for the week?**
+ - A) Yes, since it has the offer post plus two strong pieces of social proof
+ - B) Yes, since client stories are the hardest posts for a new FC to land
+ - C) No, since each client story needs an origin reel to go along with it
+ - D) No, since two posts on Q1 cover only two of the five silent questions (correct)
 
-**Q7. A Week 3 FC ships 3 posts, and all three are educational carousels. Is the gate passed?**
-- A) Yes, three posts is three posts
-- B) No. The gate requires *different silent questions*, so 3 Q2 posts fail the content-mix check (correct)
-- C) Yes, with a warning
-- D) No, the posts must all be videos
-
-**Why:** The gate checks the mix, not only the count. Three Q2 posts show you can ship, but not that you can cover the rest of what builds trust. Go back to Day 13, find the questions you skipped and re-ship one post as a different type.
+ **Why:** Each post has to answer a different silent question, so three posts cover three of the five. Two client stories both answer Q1, so with the offer post she's covered only two. A is tempting because the Q5 post is there and social proof matters, but the mix is part of what counts, and swapping one story for an educational carousel or a lifestyle post would fix it.
 
 ## Related
 

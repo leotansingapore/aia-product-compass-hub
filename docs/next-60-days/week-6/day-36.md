@@ -141,61 +141,61 @@ If Sunday 6pm arrives and you're short, get 4 real videos done before you polish
 
 ## Quiz
 
-**Q1. The purpose of recording 4 profile roleplays is:**
-- A) To grade you
-- B) To let you see whether your delivery actually changed across profiles, which is usually less than you think (correct)
-- C) To build a performance reel
-- D) To test your memory of the profiles
+1. **Your teammate says he'll skip recording and rehearse the four openings in his head, since he already knows how each profile differs. What's he most likely to miss?**
+ - A) Nothing much, since knowing how the profiles differ is most of the skill
+ - B) The chance to memorise each profile's opener word for word
+ - C) How little his delivery really changes from one profile to the next (correct)
+ - D) A polished video he could show prospects to build their trust
 
-**Why:** Week 6 is about the gap between knowing how a D differs from an S and actually delivering differently. You can only close that gap once you see it, and a recording is the only way to see your own delivery. Many advisors are surprised by how little their tone changes in their first recording, and seeing that is where improvement starts.
+ **Why:** Knowing the profiles in your head is the easy part. The camera is the only way to check whether your delivery matched the profile you meant, and many new FCs are surprised how little it changes. A is the very belief the recording is there to test.
 
-**Q2. Your own main profile will typically:**
-- A) Score lowest on its matching roleplay, because you overdo it
-- B) Score highest on its matching roleplay, because it's how you naturally talk (correct)
-- C) Have no effect on the exercise
-- D) Make you worse at all 4 profiles
+2. **Your self-review scores: the D take gets 4s on every line, the I take 3s, the S take 4s, and the C take has a 2 for pace. What does that tell you?**
+ - A) You've got the basics, since your average across all four takes is above 3
+ - B) Re-record the C take tonight until its pace scores at least a 3
+ - C) Put Week 7 into the I take, since 3s across the board are the weakest overall
+ - D) Your C delivery, pace above all, is where Week 7's practice should go (correct)
 
-**Why:** The profile you are is the one you deliver most naturally. An I-profile FC will do the I roleplay well and then struggle with the C, because slow, data-led delivery feels foreign. Knowing your own main profile tells you which of the other 3 profiles need the most practice. The easiest roleplay needs little practice, and the hardest one gets priority.
+ **Why:** At least 3 on every line for all four profiles means you've got the basics, and any profile below 3 is your Week 7 focus. Only the C take dropped under 3, so a measured pace for a C is where the practice goes. A averages the low score away, which hides the exact gap the recording found.
 
-**Q3. Week 7 unlocks when you submit:**
-- A) A closed case
-- B) 4 roleplay videos, the self-assessment, the Loom reflection and a booked mentor review (correct)
-- C) A single long presentation
-- D) A written test on DISC theory
+3. **Your mentor watches one of your takes and says it came across as an I. You didn't say which profile you meant at the start, and the file name got lost on upload. What's the problem?**
+ - A) She can't tell if you delivered the wrong profile or just mislabelled it (correct)
+ - B) Nothing, since she can still score your pace and energy without knowing
+ - C) The video won't count toward the Week 6 KPI without the spoken label
+ - D) You'll have to throw the take away and record it again from the start
 
-**Why:** The gate is about output: did you do the work on camera and on paper. It doesn't depend on closing business, and nobody expects closed cases yet, because Week 6 is about building skill. The mentor review is longer this week because it's the first time your mentor watches footage with you and gives live feedback on your delivery.
+ **Why:** Saying "Roleplay for [profile]" at the start records what you intended. Without it, your mentor can't tell a labelling mistake from a delivery mistake, and the gap between what you meant and what came across is what you want to learn from. B misses that a pace score means little if she doesn't know which pace you were aiming for.
 
-**Q4. The 4-part self-review (pace, energy, content, transition) is best done:**
-- A) A week later so you can see it fresh
-- B) The same day, after all 4 videos are recorded, while you still remember what you intended (correct)
-- C) Only by your mentor
-- D) Before you record
+4. **You record all four takes on Tuesday night and plan to score them next Monday, when you're fresh. What's most likely to go wrong?**
+ - A) You'll be too critical after a week and mark every take lower than it was
+ - B) You'll have forgotten what you meant to do, so your scores get vague (correct)
+ - C) Your mentor will have watched them first, so your own view won't count
+ - D) The videos will be out of date, since your delivery will have moved on
 
-**Why:** You forget what you intended quickly. Reviewing the same day means you remember what you were trying to do and can score your delivery honestly against it. A week later the intent has faded and your scores get vague. Your mentor's review adds to yours, and catching the gap with your own eyes is what makes the Week 7 changes stick.
+ **Why:** You score each take against what you intended, and that memory fades quickly. Watching the same day, while you still remember, lets you score honestly against it. A worries about a harsh eye, but the bigger loss after a week is the intent you were meant to be scoring against.
 
-**Q5. "Most new FCs find their own main profile's roleplay scores highest and their opposite profile's scores lowest." What does that mean for Week 7?**
-- A) Skip all 4 profiles, because they balance out
-- B) Put most of your practice into your opposite profile, where adjusting is hardest, in real Week 7 meetings (correct)
-- C) Only practise your main profile
-- D) Redo the 4 roleplays until the scores are even
+5. **It's Sunday 4pm. You have three polished takes, and your C take is still unrecorded because you keep re-shooting the D one to get it perfect. What do you do?**
+ - A) Keep polishing the D take, since your mentor will judge the best one most
+ - B) Submit the three good ones now and add the C take sometime next week
+ - C) Ask your mentor to extend the deadline so all four come out polished
+ - D) Record the C take now, rough or not, and stop re-shooting the D one (correct)
 
-**Why:** Your natural delivery doesn't need much work, and its opposite does. If an I-profile FC scored 2 out of 5 on the D roleplay, D prospects are getting that FC's weakest delivery. In Week 7 you look out for your opposite profile in real meetings and adjust on purpose. The roleplays show you which adjustment is hardest, and Week 7 builds it.
+ **Why:** When you're short near the deadline, get four real videos done before you polish anything. A rough C take still shows you the gap for that profile, while another D re-shoot shows you nothing new. B leaves Week 7 locked, because it unlocks only with all four roleplays.
 
-**Q6. Each roleplay starts with you saying *"Roleplay for [profile]"* on camera before the 90 seconds. Why?**
-- A) For file-naming convenience
-- B) So the video is labelled even if the file name is lost, and so your mentor knows which profile you intended, whatever you actually delivered (correct)
-- C) Required by the platform
-- D) For legal reasons
+6. **A teammate's self-assessment lists this as one of his two Week 7 adjustments: "Be more patient with quiet prospects." What's wrong with it?**
+ - A) It's about S prospects, and Week 7 should focus on your own main profile
+ - B) It should name a real prospect, so your mentor can check it was done
+ - C) It's too vague to practise; it needs a specific behaviour you can count (correct)
+ - D) Nothing, since patience is the right adjustment for most new FCs anyway
 
-**Why:** Saying the profile on camera records what you intended. Sometimes you record a D roleplay and your mentor thinks it came across as an I, and that gap is exactly what you want to learn from. Without the label, your mentor can't tell whether it was a labelling mistake or a delivery mistake.
+ **Why:** "Be more patient" is as vague as "be more empathetic", so there's nothing specific to practise or check. A behaviour like staying silent for a set number of seconds after a quiet prospect answers can be tried in real meetings and checked. A has it backwards, because your own main profile is the one you already deliver best.
 
-**Q7. If you reach Sunday 6pm with only 3 of the 4 roleplays recorded, the principle is:**
-- A) Skip the fourth, your mentor will let it go
-- B) Record a real 4th video before polishing the first 3; a recording that exists matters more than a polished one (correct)
-- C) Extend the deadline to Monday
-- D) Drop the whole week and restart
+7. **Your teammate wants to use a different scenario for each of his four takes, one that suits each profile. What does he lose by doing that?**
+ - A) He can't tell whether his delivery changed or only the material did (correct)
+ - B) Nothing, since each profile gets the scenario that suits it the best
+ - C) The takes will run past 90 seconds with four different setups to explain
+ - D) His mentor will need four different scales to score the four takes
 
-**Why:** The gate checks that the work exists. A clumsy 4th roleplay teaches you more than 3 polished ones and a gap, and polish can come later. This week is about doing the rep for every profile, so record the 4th take as it comes before Sunday 6pm. It's still what Week 7 builds on.
+ **Why:** Keeping the scenario fixed means the only thing that changes is how you deliver it, so any difference on tape comes from your adjustment. With four scenarios, a better score could come from easier material. B sounds like good tailoring, but the exercise is there to test your delivery.
 
 ## Related
 

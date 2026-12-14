@@ -221,61 +221,61 @@ The core plans to know by heart: APA (AIA Pro Achiever), PLP (AIA Pro Lifetime P
 
 ## Quiz
 
-**Q1. The 4-step product analysis method runs:**
-- A) Pitch → Question → Close → Follow-up
-- B) Understanding → Benchmarking → Meeting Needs → Writing the Pitch (correct)
-- C) Demo → Discuss → Decide → Document
-- D) Open → Explore → Explain → Close
+1. **You have one evening before a pitch to a prospect, 34, whose contract job ends in March. You haven't checked the plan's premium holiday rules or done your concept visual. Where does the evening go?**
+ - A) Finish the concept visual, since one diagram beats a 40-page brochure
+ - B) Run the plan through compareFIRST, since she'll compare it with others
+ - C) Learn its premium holiday and withdrawal rules, since she'll likely ask (correct)
+ - D) Rehearse your feature-to-benefit lines, since those are what she hears
 
-**Why:** You understand the plan first because you can't pitch what you don't know. Benchmarking comes next because prospects compare anyway, so it's better if you bring the comparison. Then you match features to their needs, and only then do you write the pitch.
+ **Why:** Step 1 comes first: you should be able to say on the spot what happens to the plan if she's out of work, and her contract ending makes that her likely first question. A is tempting because visuals do beat brochures, but a good diagram doesn't help if you can't answer her first question about the plan.
 
-**Q2. How many levels does it take to get from a feature to a personal benefit?**
-- A) 1: just state the feature
-- B) 2: feature, then generic benefit
-- C) 3: feature, then generic benefit, then a personal benefit tied to their hot button (correct)
-- D) 4: feature, benefit, proof, close
+2. **A prospect, 41, a freelance designer, told you that if she fell sick she'd lose her clients within months. Your plan has multi-stage critical illness cover. Which line reaches the third level?**
+ - A) "It covers critical illness at the early, intermediate and severe stages."
+ - B) "It can pay out at an early stage, not only once the illness is severe."
+ - C) "It's one of the most complete critical illness covers you can buy today."
+ - D) "An early-stage payout could carry you while you hold on to your clients." (correct)
 
-**Why:** Reading out the feature is where new FCs start, and the generic benefit is where most stop. The personal benefit connects the feature to something the prospect told you, like the age their dad had his stroke. That's the level that helps them decide.
+ **Why:** A is the feature and B is the generic benefit. D ties the feature to what she told you matters, which is the level that helps her decide. C is tempting because it sounds strong, but it's a superlative you couldn't defend to compliance, and it says nothing about her.
 
-**Q3. Which of these is NOT one of the pitch rules?**
-- A) Help them picture owning the plan
-- B) Keep coming back to what they care about
-- C) Describe the life the plan pays for
-- D) Present projected returns as guaranteed (correct)
+3. **A prospect, 26, single, wants cheap cover and says he'll invest on his own in an index fund. You were going to show him an ILP. How do you handle the comparison?**
+ - A) Show him honestly where the ILP does and doesn't beat cover plus DIY (correct)
+ - B) Leave DIY out of the comparison, since he already knows that option
+ - C) Compare the ILP only with similar AIA plans, to keep it like for like
+ - D) Point out that most people who invest on their own end up losing money
 
-**Why:** A, B and C are pitch rules. D breaks the rules on fair dealing and destroys trust. Most plans have a guaranteed part and a non-guaranteed part, and you must always show them separately. Overstating returns can cost you both the client and your licence.
+ **Why:** Benchmarking includes the do-it-yourself option, and sometimes DIY really is the better fit, and saying so earns more trust than any feature. C is tempting because it feels fair, but it hides the alternative he's actually weighing. D runs down his choice with a claim you can't back up.
 
-**Q4. Why does the 4-step method matter?**
-- A) Compliance requires this order
-- B) Each step prevents a different failure: without Understanding you can't answer questions, without Benchmarking you lose C profiles, without Meeting Needs you read out features, and without Writing the Pitch good content gets delivered badly (correct)
-- C) It's what competitors do
-- D) It's faster than the alternative
+4. **A prospect asks how your term plan compares with another insurer's. Your teammate opens compareFIRST with her, then adds, "Theirs is cheaper, but between us, they're slow to pay claims." What's wrong?**
+ - A) Nothing, since he opened compareFIRST with her and let her see the facts
+ - B) He runs down the other insurer with a claim that isn't a published fact (correct)
+ - C) He should have kept to similar AIA plans, so the comparison stayed fair
+ - D) He shouldn't compare at all, since it only sends her off price shopping
 
-**Why:** Knowing the plan stops you getting caught out by awkward questions. A comparison you bring yourself answers the C profile's "I want to compare" before they ask. Matching to needs is where the pitch starts to mean something to them, and the pitch rules decide how it comes across.
+ **Why:** Opening compareFIRST together is right, but the lesson says to stick to published facts from product summaries and never run down another insurer. A rumour about slow claims is neither. A is tempting because he handled the comparison well up to that last line.
 
-**Q5. Benchmarking a plan should cover:**
-- A) Only your own products
-- B) Similar AIA plans, comparable plans from other insurers (for example on compareFIRST) and the do-it-yourself alternative (correct)
-- C) Only other insurers' plans
-- D) Only the flagship plan
+5. **Your teammate's draft line for a prospect, 39, is "If you took this up, you'll have $86K at year 15." The $86K is the illustration's figure at the higher rate. Which rewrite fixes it?**
+ - A) "When this is running, you'll have $86K at year 15, so you can plan on it."
+ - B) "If you took this up, you might have about $86K at year 15, maybe even more."
+ - C) "Once it's running, year 15 shows a guaranteed part, and $86K if the higher rate holds." (correct)
+ - D) "When this is running, year 15 shows $86K guaranteed at the higher illustrated rate."
 
-**Why:** The prospect can pick anything on the market, or do nothing, or invest on their own. A comparison of AIA plans alone hides most of that picture, and leaving out DIY drops the cheapest option. Whatever you say about other insurers has to be factual and sourced, and you never run them down.
+ **Why:** C says "when" about owning the plan and "if" about the projected $86K, and keeps the guaranteed part separate. D is tempting because it uses "when" and names the rate, but calling a projected figure guaranteed breaks the fair dealing rules. A makes the projection sound certain, and B puts the "if" on owning the plan.
 
-**Q6. The "which means... which means for you..." formula moves from:**
-- A) Features → features → features
-- B) Feature → generic benefit → personal benefit tied to the prospect's hot button (correct)
-- C) Price → value → close
-- D) Pitch → objection → close
+6. **Before a pitch you try the one-sentence check and come up with, "This plan has strong CI cover and flexible premiums." What's missing?**
+ - A) Proof, since "strong" needs claim figures to back it up for her
+ - B) Her problem, and exactly how this plan solves it for her (correct)
+ - C) A comparison with other insurers' plans from compareFIRST
+ - D) Nothing, since it names two features she can check herself
 
-**Why:** *"The cover is multiplied until 65"* is just a fact. *"A bigger payout before 65"* is generic. *"Your wife could take 2 years off instead of going straight back to work"* is personal, and the third column is the language to learn.
+ **Why:** The check asks what problem this prospect is trying to solve and how exactly the plan solves it. Your sentence only describes the product, so go back to Steps 2 and 3. A is tempting because "strong" is vague, but adding figures still leaves her out of it.
 
-**Q7. Which phrases should you drop from a pitch?**
-- A) *"Let's think about this"*
-- B) *"I'm not trying to sell you anything"*, *"trust me"*, *"you should buy this"*, *"if I may be honest..."*, *"everyone needs this"* (correct)
-- C) *"Thank you for your time"*
-- D) *"Let me know if you have questions"*
+7. **A prospect, 45, a C profile, asks to "see everything" before she decides. What do you bring to the next meeting?**
+ - A) The full brochure, since a C profile wants every detail on paper
+ - B) A verbal summary, since numbers on paper invite more questions
+ - C) Only the product summary, so she isn't overloaded with numbers
+ - D) Your benchmarking sheet and a one-page visual of her own numbers (correct)
 
-**Why:** Each one backfires in its own way. In a recommendation meeting, "I'm not trying to sell you" isn't true. "Trust me" asks for trust and loses it. "You should buy" lectures, while "if I may be honest" hints that you weren't before, and "everyone needs this" is generic when being specific is the point.
+ **Why:** When a C profile wants to compare, the benchmarking sheet answers it, and one diagram of her own situation gets her asking questions. A is tempting because she asked for everything, but a 40-page brochure makes people glaze over. Questions are what you want, so B gets it backwards.
 
 ## Related
 

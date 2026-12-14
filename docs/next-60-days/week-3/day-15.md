@@ -148,61 +148,60 @@ Set up your branding assets so the team can build marketing material and landing
 
 ## Quiz
 
-**Q1. The four digital lead surfaces are:**
-- A) Feed, reels, highlights, profile
-- B) Followers, story viewers, post engagers, DM history (correct)
-- C) IG, TikTok, LinkedIn, WhatsApp
-- D) Likes, comments, shares, saves
+1. **Someone you met once at a wedding has watched nearly every story you've posted for two weeks, but has never liked or commented on anything. What do you make of it?**
+ - A) She's a hot lead, so send a DM that links back to something she posted (correct)
+ - B) She's a lurker who isn't keen enough to engage, so leave her be for now
+ - C) She's probably a bot, so remove her when you do your follower clean-up
+ - D) Wait until she comments on one of your posts, then treat her as warm
 
-**Why:** Each surface tells you something different: followers have agreed to see you, story viewers are paying attention now, post engagers care about a topic, and DM history is your warm relationships. Most new FCs only count DM history, so the other three sit there unworked.
+ **Why:** Names that keep turning up on your story viewer list are your hottest leads, because they're paying attention right now, even if they never tap like. A DM that links back to something specific gives her an easy way to reply. B is tempting because she seems passive, but watching your stories most days is the attention you're looking for.
 
-**Q2. The weekly 30-minute hygiene routine is best done:**
-- A) Spread across the week, 5 minutes a day
-- B) In one sitting, once a week (correct)
-- C) Once a month
-- D) Only when engagement drops
+2. **A close friend who used to watch all your stories hasn't shown up on your viewer list for three days. What do you do?**
+ - A) Message her to ask if she's muted you, so you know where you stand
+ - B) Take it as a sign she's lost interest, and move her down your list
+ - C) Make a note, and look into it only if she keeps missing it for weeks (correct)
+ - D) Post more stories today, so she's more likely to catch one of them
 
-**Why:** Spread across the week, you keep switching in and out of it and start skipping blocks. One sitting is easier to protect in your calendar and turns into a habit faster. The 5-minute daily story-viewer review is separate, because it's the one hygiene task that's worth doing every day.
+ **Why:** A missing name may mean she muted you, or she's just busy, so on its own it isn't a red flag. The review asks you to note it and pay attention only if it keeps happening. B is the tempting read, but three quiet days don't show she's lost interest, and A turns a normal busy week into an awkward chat.
 
-**Q3. A new FC with 400 followers and almost no engagement should probably start by:**
-- A) Posting more aggressively
-- B) Running paid ads
-- C) Cleaning up: unfollow inactive and irrelevant accounts, clear out dead followers and put that time into commenting in their niche (correct)
-- D) Moving to TikTok
+3. **Your DM draft to an old classmate: "Hey, saw your post about getting your BTO keys, congrats. I've been helping a few friends plan their reno budgets. Can we meet next week?" Which part fails the check before sending?**
+ - A) The opening, since congratulating her on a post is too personal
+ - B) The ending, since it asks for a meeting in your very first message (correct)
+ - C) The middle, since mentioning your work turns the whole thing into a pitch
+ - D) None of it, since it links back, gives a reason and ends on a question
 
-**Why:** Instagram ranks posts on what each viewer interacts with, so reach comes from real engagement with the right people. Cleaning up points your own scrolling and comments at niche accounts, which is how they start to notice you, and removing dead followers makes your engagement numbers honest again. Posting more into the wrong audience doesn't fix any of that.
+ **Why:** The best first DMs give something and ask nothing back, and "Can we meet?" fails as a first message. The opening passes because it links back to the keys. D is tempting because the message does end with a question, but that question is a meeting request, which is the ask the test catches.
 
-**Q4. "Stories are where trust gets built." Day 15's split between posts and stories is:**
-- A) Posts build trust; stories build discovery
-- B) Posts build discovery; stories build trust, through repeated viewing by the same people (correct)
-- C) Posts and stories do the same job
-- D) Stories are not worth investing in
+4. **Your teammate says: "My posts get views but nobody DMs, I don't know who watches my stuff, and my engagement is dead." She plans to fix all three this week. What do you suggest?**
+ - A) Fix all three this week while she's keen, then keep each habit going
+ - B) Start with the clean-up, since unfollowing dead accounts fixes the rest
+ - C) Post twice as often for a week to find out which problem is the real one
+ - D) Pick the symptom that's hurting most and fix only that surface first (correct)
 
-**Why:** Posts are how new people find you. Stories go to people who already follow you, and Instagram puts the accounts someone watches most at the front of their tray. Seeing you in small ways across many days makes you familiar, which one post can't do. The daily story-viewer review is where new FCs find their hottest list.
+ **Why:** Fixing every surface in the same week gives small changes on each and a habit on none. Working one symptom gets one surface right before she moves on. A sounds like a good use of her energy, but spread over three fixes, none of them sticks. B is tempting, but the clean-up only treats the dead-engagement symptom.
 
-**Q5. The "DM worth sending" 3-check test asks:**
-- A) Whether it has an emoji, stays under 100 words and uses hashtags
-- B) Whether it links back to something specific, gives value before asking for anything, and ends with an easy-to-answer question (correct)
-- C) Whether it goes out in the morning, includes a photo and mentions your company
-- D) Whether it has been translated, spellchecked and formatted
+5. **A teammate plans to do her weekly hygiene a few minutes a night on the MRT, one block per night, in place of one 30-minute sitting. What's most likely to happen?**
+ - A) She'll get more done in total, since short sessions are easier to start
+ - B) Not much changes, since the minutes add up to about the same each week
+ - C) Some nights get skipped, and it takes longer to turn into a habit (correct)
+ - D) Her story-viewer review slips, as it moves from daily to weekly
 
-**Why:** The three checks catch the usual warm-market DM mistakes: a generic opener ("Hope you're well!"), asking before giving, and a question that's closed or hard to answer. A DM that fails any of them tends to get blue-ticked. Run the test before you send.
+ **Why:** One block is easier to protect than five scattered ones, and it becomes a habit faster. B is tempting because the minutes look the same on paper, but scattered slots are the ones that get dropped. D misreads her plan, since the story-viewer review stays daily either way.
 
-**Q6. A new FC sees this symptom: "I have 400 followers but engagement is dead." The Day 15 diagnosis is:**
-- A) They should delete the account and start fresh
-- B) Clean-up: unfollow 50 to 100 inactive or irrelevant accounts and spend that time engaging in their niche (correct)
-- C) They need to post 10x a day
-- D) They need paid ads
+6. **After removing 150 dead accounts from her 600 followers, your teammate's posts get the same likes, but her engagement rate jumps. She worries it now looks faked. What do you tell her?**
+ - A) It's more honest now, since it's measured against the people who actually look (correct)
+ - B) She's right, so she should keep reporting the old rate, worked out on all 600
+ - C) The jump means Instagram now shows her posts to more of the people who follow her
+ - D) It'll drop back next week, once Instagram adjusts to her smaller follower count
 
-**Why:** Dead engagement usually means your content and your attention are going to the wrong people. The clean-up redirects your own time to niche accounts, whose owners then notice you, and it strips out dead weight so your numbers reflect real interest. Posting harder into an audience that isn't watching just digs the hole deeper.
+ **Why:** Engagement rate is worked out against the follower count, and the dead accounts never saw her posts, so they only dragged the rate down. The same likes over a clean list give her an honest read on whether her content lands. C is tempting, but removing inactive followers doesn't change reach, since they weren't seeing her posts anyway.
+7. **You have about 20 minutes a day for Instagram this month, and your aim is to warm up the people who already follow you. Which plan fits that aim better, and why?**
+ - A) One polished post a week, since one strong piece builds more trust than many
+ - B) A few quick stories a day, since seeing you often is what makes you familiar (correct)
+ - C) Either one, since Instagram shows posts and stories to followers the same way
+ - D) One polished post a week, since stories vanish and the trust goes with them
 
-**Q7. The underused-surface diagnostic rule is:**
-- A) Fix all four surfaces in parallel
-- B) Pick one symptom and fix one surface; don't try to fix all four in Week 3 (correct)
-- C) Fix posts first, always
-- D) Ignore the diagnostic, just post more
-
-**Why:** Working on one surface keeps your attention on the weakest link. Try to fix followers, story engagement, post conversion and DM history in the same week and you'll make small changes on all four and build a habit on none. That's also why the weekly block fits in 30 minutes.
+ **Why:** Posts are how new people find you, and stories are where your followers get used to you. People who watch your stories keep seeing them near the front of their tray, and repeated exposure makes people like something more, which one brilliant post can't do. A is tempting because quality feels like it should win, but familiarity comes from showing up often.
 
 ## Related
 

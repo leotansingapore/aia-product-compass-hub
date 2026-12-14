@@ -201,61 +201,61 @@ Use this when a claim for this client has been paid. It's the moment of highest 
 
 ## Quiz
 
-**Q1. The 90 days after the close matter because:**
-- A) That's when compliance issues arise
-- B) That's the window where the client decides whether you're the advisor they tell their friends about, so referrals are earned or lost here (correct)
-- C) That's when the first premium hits
-- D) Clients rarely change their minds after that
+1. **Nine days after a close, a client, 31, texts: "My colleague says I'm over-insured. Maybe I should cancel while I still can?" What's your reply?**
+ - A) Tell her the doubt is normal and will pass once the plan settles in
+ - B) Remind her she'd lose the premium she's paid if she cancels now
+ - C) Offer to meet her colleague too, since he may need a review himself
+ - D) Go through her cover together, and confirm cancelling is her right (correct)
 
-**Why:** The signed case is where the relationship starts. New FCs who treat it as the end go quiet, and the client reads the silence as *"once the sale closed, he stopped caring."* Whether you're attentive, useful, responsive and proactive in those 90 days decides whether they recommend you.
+ **Why:** The early check-in is there to answer doubts honestly, and the free-look period exists for her, so you never talk her out of using it. Going through her cover shows whether her colleague has a point. B is wrong as well as pushy, because a free-look cancellation refunds the premiums, less some costs such as medical exam fees.
 
-**Q2. The purpose of the Day-7 touchpoint is:**
-- A) Ask for referrals
-- B) Resolve buyer's remorse: confirm they made a good decision, with warmth and competence (correct)
-- C) Cross-sell additional products
-- D) Send the policy documents
+2. **Your teammate closed six cases in his first two months, then went straight back to prospecting with no contact. At Month 6 he asks those clients for referrals. What's most likely?**
+ - A) Most refer, since the plans they bought suit them well
+ - B) Few refer, since they've read his silence as losing interest (correct)
+ - C) Most refer once he explains referrals are how he builds his book
+ - D) Few refer, since clients only give names after a claim is paid
 
-**Why:** Plenty of clients have second thoughts in the first week or two. A short, warm check-in with no selling answers their questions and settles most of those doubts. It falls inside the 14-day free-look period, so if the doubts are real, you go through them honestly rather than argue. Referral asks come at Day 30 and later, the insurer sends the policy documents, and cross-selling this early is out of place.
+ **Why:** Clients feel unsure in the first weeks after a big commitment, and silence reads as "once he got the sale, he stopped caring." He never earned the right to ask. A misses that a good plan isn't enough, since two FCs who sold identical plans can end up with very different books.
 
-**Q3. A client hits a difficult moment in Month 2: a claim that looks likely to be declined. The ambassador-building response is:**
-- A) *"Sorry, looks like it won't work out."*
-- B) *"We can try but no promises."*
-- C) *"I'll make sure AIA has every document and report it needs, all fully disclosed, and if the answer disappoints we'll look at a review together. No guarantees, but I'll do my best."* (correct)
-- D) Refer them to a different advisor
+3. **At a client's Day-30 meeting, she brings a list of questions about her riders and mentions her sister is looking for cover too. What do you do?**
+ - A) Answer her questions first, then ask lightly if she'd introduce you (correct)
+ - B) Ask for her sister's number straight away, while the topic is fresh
+ - C) Leave the sister out of it until Day 90, when referral asks belong
+ - D) Answer her questions, then show her a rider upgrade worth adding
 
-**Why:** This is the fighter posture, V3 from Day 26. V1 abandons the client, V2 is flat and forgettable, and option D breaks the relationship. V3 commits your full effort without promising a result, and the effort goes into complete, honest paperwork. If the insurer still declines, you explain the reasons and the route to FIDReC. Clients remember who stood by them in the hard moment.
+ **Why:** Day 30 is about making what she bought feel real, with no selling, and it ends with a light referral ask. Her questions come first because they're the point of the meeting. C waits too long, since the first ask belongs at Day 30 and the Day-90 ask is simply the more direct one.
 
-**Q4. The 3 onboarding touchpoint moments are Day 7, Day 30, Day 90. The specific purpose of each is:**
-- A) Day 7 referral ask, Day 30 upsell, Day 90 review
-- B) Day 7 reassurance (resolve buyer's remorse), Day 30 reinforcement (make value real) + first referral ask, Day 90 integration (turn client into referring relationship) (correct)
-- C) Day 7 paperwork, Day 30 paperwork, Day 90 paperwork
-- D) All three are the same, just welfare checks
+4. **In Month 2, AIA sends an underwriting query on a client's new plan about a back-pain consult she forgot to mention. She asks you to call it minor and skip the report. What do you do?**
+ - A) Describe it as minor, since standing up for her is your job
+ - B) Send AIA the full report, and go through the outcome with her (correct)
+ - C) Tell her a decline is likely, so she's ready for the bad news
+ - D) Ask her to withdraw the plan and reapply once the issue settles
 
-**Why:** Each touchpoint meets a different moment. At Day 7 the doubts are fresh, and by Day 30 the policy can be made concrete and the client has seen enough of you to give a first referral. At Day 90 the relationship moves from customer to long-term client, and the referral ask can be more direct. Treating all three the same (C or D) loses that sequence.
+ **Why:** The fighter fights through complete, honest paperwork and never leaves anything off a form. If the answer disappoints, you explain the reasons and help her ask for a review. A sounds loyal, but shading the facts to push for a result is the one thing V3 rules out.
 
-**Q5. The onboarding system should be built:**
-- A) After you close your first 5 cases
-- B) Before you have your first client, because the system runs automatically once in place, and it's too late to design it under time pressure after the first close (correct)
-- C) Only for HNW clients
-- D) Only after 6 months of experience
+5. **A client mentioned at the Fact-Find that her mum is having hip surgery next month. Which follow-up would you leave out?**
+ - A) A text a week after the surgery asking how her mum is doing
+ - B) An eldercare planning article, sent with no pitch attached
+ - C) The get-well e-card you send any client with a sick relative (correct)
+ - D) A short voice note on the day, wishing her mum a smooth surgery
 
-**Why:** Right after your first close you're riding the win, doing the admin and chasing the next prospect, which is a bad time to design anything. If the checklist, the Day-7 message and the Day-30 agenda are ready beforehand, your first client gets the same care as your fiftieth.
+ **Why:** A small gesture works because it's specific, tied to what she told you. A template card tells her you're working through a list, when the point is to show you pay attention. A, B and D are small, carry no sale and come from something she actually said.
 
-**Q6. A client mentions during Fact-Find that their daughter has a piano recital in 6 weeks. The right extra-mile move is:**
-- A) Send a large bouquet the day of as a grand gesture
-- B) Remember it, send a short "good luck to her today" text the day of the recital: specific, small, personal, zero-sales (correct)
-- C) Offer to attend the recital
-- D) Buy concert tickets as a gift
+6. **Your teammate says she'll build her onboarding checklist after her first close, "once I know what clients actually need." What's the likely problem?**
+ - A) Her first client gets the time left over after admin and prospecting (correct)
+ - B) Her checklist will be too generic, without a real client to shape it
+ - C) Nothing much, as long as she remembers to send the Day-7 message
+ - D) Her first client will miss the free-look period without a checklist
 
-**Why:** The rule is specific (tied to what they said), small (under $50 and 30 minutes), personal and with no sales attached. A short text on the right day meets all four. Big gestures (A and D) feel transactional, and turning up in person (C) goes further into their private life than most clients want.
+ **Why:** Right after a close you're riding the win, doing admin and chasing the next prospect, which is a bad time to design anything. With the checklist ready first, the first client gets the same care as the fiftieth. B sounds careful, but the specific touches come from what each client tells you, so the checklist itself can be ready before anyone signs.
 
-**Q7. Your professional network (specialists, lawyers, contractors, mortgage brokers) adds value to your client relationship because:**
-- A) It doesn't, because clients only care about insurance
-- B) Clients who come to you for recommendations across domains stay clients much longer and refer much more, and the network is an extension of your value proposition (correct)
-- C) You get kickbacks
-- D) It's required by MAS
+7. **A mortgage broker you've sent three clients to offers you $200 for each introduction from now on. What do you do?**
+ - A) Accept it, and tell each client about it so it's all disclosed
+ - B) Accept it, and pass the money to the client as a discount
+ - C) Stop sending clients to him, since the offer taints the link
+ - D) Decline it, and keep referring him if you'd use him yourself (correct)
 
-**Why:** "I sell insurance, I don't recommend contractors" misses what clients value. A client who came to you for insurance and also got a good doctor, a reliable contractor or a solid mortgage broker has more reasons to stay in touch, and thinks of you first when a friend needs help. Add about one new professional contact a quarter, and never take payment for an introduction.
+ **Why:** Taking no payment for introductions is how clients know your only interest is a good outcome for them, and your standard stays "I only recommend people I'd use myself." A feels honest, but telling them about the fee doesn't change that you're now paid to send them there.
 
 ## Related
 

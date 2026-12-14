@@ -163,61 +163,61 @@ A procedural close, where you walk through each step in order, is too dry for an
 
 ## Quiz
 
-**Q1. With an I profile, the biggest trap is:**
-- A) Boring them with data
-- B) Letting a feel-good meeting end without a specific commitment on a specific date (correct)
-- C) Not smiling enough
-- D) Being too casual
+1. **Your first meeting with a prospect, 29, an events planner, goes brilliantly. Lots of laughs, and she says "you explain things so well". You end with "I'll follow up soon" and leave. What's most likely a week later?**
+ - A) She messages you first, since she enjoyed the meeting that much
+ - B) She signs when the proposal arrives, since she clearly liked you
+ - C) She asks a friend to look over the plan before she goes ahead with it
+ - D) She remembers she liked you and little else, and nothing gets signed (correct)
 
-**Why:** I meetings feel great, they say *"love this idea!"*, and then nothing happens because the feeling fades within days. Turn the warmth into a booking with a specific date in both calendars before they leave. *"I'll follow up soon"* doesn't count.
+ **Why:** An I's good feeling is real, but without a specific next step it fades within days. The fix was a meeting on a set date, put in both calendars before she left. B is the trap new FCs fall into, because liking you and committing are two different things.
 
-**Q2. Compared with other profiles, an I responds best to a pitch that leads with:**
-- A) Data tables and projections
-- B) Detailed product specifications
-- C) Stories: a person, a situation, what happened, what changed (correct)
-- D) Risk analyses and worst-case scenarios
+2. **You're presenting CI cover to an I prospect, 34, who loves to chat. Which opening fits him best?**
+ - A) A table comparing three CI sums, with the premium and payout for each one
+ - B) A true story from your own family about a CI claim, then how it applies to him (correct)
+ - C) The CI definitions and claim conditions first, so he knows what's covered
+ - D) The worst cases you've planned for, listed one by one, then your recommendation
 
-**Why:** An I engages with feelings before logic, and a story gets their empathy and imagination going. Data and specs (options A and B) are C-profile moves, and worst-case scenarios (option D) are D-profile moves. For an I, tell a true story, then show how it applies to them.
+ **Why:** An I buys from people they feel connected to, and a true story holds their attention where a dry walk-through bores them. Tell it, say whose it is, then show how it applies to him. A and C lead with data, which loses an I within about 30 seconds, so keep the illustration ready for when he asks.
 
-**Q3. An I says *"Let me think about it."* The most likely reason is:**
-- A) They're analysing the numbers
-- B) They feel unsure and don't want to commit right now; it's rarely a logical analysis (correct)
-- C) They need to consult a spreadsheet
-- D) They're testing you
+3. **An I prospect, 35, loves the plan but hesitates: "My friends keep saying insurance is just for the agent's commission." What do you do?**
+ - A) Go through the numbers again, so she can see the plan is good value for her
+ - B) Tell her that her friends are wrong, and that she shouldn't listen to them
+ - C) Talk about how she'd explain the choice to her friends, then the numbers (correct)
+ - D) Offer to drop the CI part, so the plan looks smaller when friends ask
 
-**Why:** An I buys on feel, so *"let me think"* rarely means running the numbers (that's a C response). Usually they feel unsure and want to put it off. Ask how they feel (*"which part doesn't feel right yet?"*) before offering more data, and if they can't name anything, book a follow-up 2 or 3 days out before the feeling fades.
+ **Why:** When an I hesitates, it's often because she's worried how the decision looks to the people around her. Deal with that worry as well as the numbers. A is the usual FC answer, but numbers alone leave the real worry untouched.
 
-**Q4. An I pays more attention to your appearance than other profiles. What that means for you:**
-- A) Wear expensive suits only
-- B) Iron the shirt, clean your shoes, get a decent haircut; an I reads your appearance to decide whether to be seen with you (correct)
-- C) Dress casually to match their energy
-- D) Appearance doesn't matter if you're good
+4. **Your teammate tells an I prospect, 40: "Honestly, your cousin should never have sold you that ILP." What's most likely to happen?**
+ - A) She feels judged for buying it, and cools on your teammate (correct)
+ - B) She's relieved someone is honest, and trusts your teammate more
+ - C) She asks your teammate to review every policy her cousin sold her
+ - D) She agrees the cousin got it wrong, and signs a new plan that day
 
-**Why:** An I notices whether you look like someone they'd want to be associated with. A creased shirt or scuffed shoes can say *"not someone I'd introduce to my friends"*, which hurts referrals even when the pitch goes well. Looking neat costs very little.
+ **Why:** An I takes criticism personally, especially about past purchases and old advisors. Hearing her cousin's plan run down sounds like "you made a dumb decision", which hurts how she sees herself. B is the reaction your teammate expects, but an I hears the criticism before the honesty.
 
-**Q5. With an I prospect, *"trust me lah, this is the best plan out there"* would:**
-- A) Land well, because an I responds to confidence
-- B) Backfire; *"trust me"* sets off the I's own "over-promise, under-deliver" alarm, and "best plan" is a claim you can't back up (correct)
-- C) Be neutral
-- D) Work only with male I's
+5. **The day after a great meeting, your teammate drafts this text to an I prospect: "Thanks for today, loved hearing about your Japan trip. Btw rates go up next month, shall we sign Thursday?" What's the problem?**
+ - A) The Japan trip is too personal to bring up in a follow-up text
+ - B) It should have gone out the same night, while she still remembers
+ - C) It tucks a sales push into a note meant to make her feel special (correct)
+ - D) It needs a short story about a client, since an I loves stories
 
-**Why:** An I is often the quickest to spot over-promising, because it's on their own list of weaknesses. When they hear it from you, they trust you less. "The best plan out there" is also an unsupported claim you shouldn't make to anyone. Say what you've actually seen, for example *"here's what this plan does for a family in your situation"*.
+ **Why:** A next-day text that mentions something specific she said makes an I feel special, as long as it stays small and personal. Adding a sales push turns it back into a pitch. A gets it backwards, because the specific detail is the part that works.
 
-**Q6. An I says *"This is so cool, I love this idea!"*. The best next move is:**
-- A) Treat the excitement as a close
-- B) *"Glad you like it. What do you need from me to get this moving? Shall we aim to have it in place by the end of next week?"* Turn the excitement into a date (correct)
-- C) Send them more information later
-- D) Ask for the signature now
+6. **An I prospect, 27, says she needs to ask her elder sister, who handles money in the family, before she decides. What's your best move?**
+ - A) Tell her it's her own decision, and she shouldn't need her sister's approval
+ - B) Give her the brochure so she can explain the plan to her sister herself
+ - C) Wait for her to come back after the talk, so you don't come across as pushy
+ - D) Offer a short call with her sister so you can answer her questions directly (correct)
 
-**Why:** An I gets excited before they commit, and without a specific next step the feeling fades fast. B respects the excitement and fixes a timeline, a gentle close that keeps things warm and still gets a commitment.
+ **Why:** An I really does check with the people around them, so pushing her to decide alone works against her. A short call puts you in front of the person she listens to and keeps the momentum. B leaves her to re-explain the plan, and C lets the good feeling fade while you wait.
 
-**Q7. Criticising an I's past choices (old policies, a previous advisor) tends to:**
-- A) Wake them up, because they respect honesty
-- B) Feel like a personal attack, because an I takes criticism personally; describe the old plan as right for who they were then (correct)
-- C) Be necessary for the pitch
-- D) Have no effect
+7. **You're closing with an I prospect, a dad of two, who's a little worried about the premium. Which line fits an I close and stays honest?**
+ - A) "Trust me lah, this is the best plan out there for someone like you."
+ - B) "Lots of parents your age ask me about this. Shall we book Saturday to sign?" (correct)
+ - C) "This is our best-selling plan, so you're in very good company with it."
+ - D) "Here's the cash flow table for the next 20 years, line by line, for you."
 
-**Why:** An I's past purchases are part of how they see themselves, so *"that plan wasn't ideal"* sounds like *"you made a dumb decision"*. Saying *"that plan made sense in 2019, and things have changed since"* protects their self-image and still lets you review the plan. You give the same information and they hear it completely differently.
+ **Why:** An I likes to know others have made the same choice, and a specific date stops the warmth fading. A sets off an I's own over-promising alarm, and "best plan" or "best-selling" (C) is an unsupported claim under MAS fair dealing expectations unless you can show the figures. D brings a table to someone who tunes out of data.
 
 ## Related
 

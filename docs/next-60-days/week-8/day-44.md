@@ -133,61 +133,61 @@ Expect to crack at around 4 the first few times. For the next 2 weeks, count on 
 
 ## Quiz
 
-**Q1. The most useful thing to do in the 10 seconds after a loaded question is:**
-- A) Add context so they understand the question
-- B) Nothing. Hold the silence until they speak (correct)
-- C) Ask a clarifying sub-question
-- D) Make a joke to ease the tension
+1. **You ask a prospect, 36, "If you couldn't work for a year, what would change at home?" She looks down, frowns a little and says nothing for four seconds. What do you do?**
+ - A) Offer her a way out, since four quiet seconds means you've gone too deep
+ - B) Stay quiet and keep holding, because she's still working out her answer (correct)
+ - C) Give her an example, like the mortgage, to help her get started on it
+ - D) Rephrase the question more simply, in case she didn't quite follow it
 
-**Why:** In that window the prospect is forming a specific picture, and the feeling that goes with it arrives last. Talk over it and you get a generic answer. Most new FCs fill the silence after 2 or 3 seconds, which is why their fact-finds stay on the surface.
+ **Why:** Eyes down and a small frown are signs of thinking silence, so you hold for longer than feels comfortable. The concrete picture and the feeling behind it come late, often after second five. C is the tempting one, but it fills the pause with your answer, so you get the surface version back.
 
-**Q2. You can tell thinking silence from dead silence by:**
-- A) How long it lasts
-- B) Eye movement, posture and small facial movements. Thinking silence has movement in it, and dead silence is glazed and flat (correct)
-- C) The prospect's DISC profile
-- D) Whether you asked a good question
+2. **Mid fact-find you ask about his parents' health. He leans back, folds his arms and checks his phone as the quiet runs on. What's the best move?**
+ - A) Hold until 10 seconds, since the real answer always arrives late
+ - B) Ask the same question again, a little more firmly this time round
+ - C) Move to your recommendation, since he's tired of the questions
+ - D) Give him a way out, like coming back to it after some basics (correct)
 
-**Why:** A long silence can be either kind. Ten seconds of deep thought and ten seconds of checking a phone take the same time. Look for movement in the stillness: moving eyes, small expressions, a change in breathing. Reading it correctly lets you hold one kind longer and step in sooner on the other.
+ **Why:** Leaning away, crossed arms and a phone are signs of dead silence, and more waiting only adds pressure. Offering to come back to it later releases him without forcing an answer. A is tempting because holding is the habit you're building, but it's meant for thinking silence.
 
-**Q3. In a discovery funnel, the generic answer (*"travel, spend time with family"*) is:**
-- A) Good enough, so move on to the next topic
-- B) The starting point for a chain of deeper questions that reach something specific, felt and actionable (correct)
-- C) A sign the prospect is evasive
-- D) All prospects ever give
+3. **Your teammate asks a prospect, 41, "What would your kids' uni years cost if you weren't around?" At second three he adds, "Maybe 100K each, I'd guess." She nods. What did that cost him?**
+ - A) The picture and feeling she'd have reached, leaving a nod to his number (correct)
+ - B) Very little, since she agreed with the figure he put to her anyway
+ - C) Only some time, as the nod still gives him a figure to pitch on
+ - D) Her trust, since giving a figure makes the question feel like a trap
 
-**Why:** Generic answers are the ones people have ready. Build a pitch on one and the pitch comes out generic too. Keep chaining (*"what specifically?"*, then *"what's kept that from happening?"*, then *"if the numbers worked, how soon?"*) until you reach the answer you can build on.
+ **Why:** At second three she's still searching. The concrete picture and the feeling come later, so cutting in leaves him with the surface answer. B and C are tempting because she agreed, but she agreed to his number, and he can't build a pitch on a conclusion that isn't hers.
 
-**Q4. In the rough 10-second model, when does the feeling behind the answer land?**
-- A) Second 1
-- B) Second 3
-- C) Seconds 8 to 10 (correct)
-- D) Second 30
+4. **A prospect, 33, says she wants to "save more and be comfortable". You ask what comfortable means and she says, "Honestly, I want my own place within three years." What do you ask next?**
+ - A) "Shall I show you a plan that builds up a fund for the home?"
+ - B) "And what else is on your list, besides a place of your own?"
+ - C) "What's kept you from getting your own place so far?" (correct)
+ - D) "So owning a home is your main goal, would you say?"
 
-**Why:** In the model, they register the question first (0 to 2), then search (2 to 5), then a picture forms (5 to 8), then the feeling lands (8 to 10). The timings are approximate, but if you cut in early you tend to get the surface answer.
+ **Why:** She's moved from generic to specific, so the next step down the chain is the emotional one: what's in the way. That's usually where the real hot button shows. B is tempting because "and what else?" is a good prompt, but here it widens the list when you need to go deeper, and A pitches on a half-finished chain.
 
-**Q5. *"How come?"* often works better than *"why?"* because:**
-- A) It's shorter
-- B) It's softer. It asks the same question without the edge that can make people defensive (correct)
-- C) It's more formal
-- D) It forces the prospect to repeat their answer
+5. **Over a chain of questions, a prospect, 47, gave you these four answers. Which one do you build the pitch on?**
+ - A) "I just want a comfortable retirement, nothing too fancy."
+ - B) "If I knew the fees were covered, I'd tell my son to apply now." (correct)
+ - C) "Honestly, we keep pushing the savings back to next year."
+ - D) "I'd like my son to study overseas, maybe in Melbourne."
 
-**Why:** *"Why?"* can feel like cross-examination, especially when you ask it back to back. *"How come?"* sounds like curiosity. Over a fact-find with dozens of follow-ups, the tone adds up.
+ **Why:** B is the actionable answer, and it tells you what he needs and by when, so the pitch has something specific to aim at. A is the generic answer and would give you a generic pitch. C is tempting because it carries the feeling, but it tells you what's in the way, while B tells you what he'd act on.
 
-**Q6. Noticing what a prospect *didn't* say matters because:**
-- A) It's gossip
-- B) Gaps can point to something worth asking about gently, like a spouse who never comes up in their retirement plans (correct)
-- C) It fills notes
-- D) It's never reliable
+6. **You've already asked a prospect "why?" once. She says she'd rather put money into her parents' renovation than into cover. What's the best follow-up?**
+ - A) "Why would you put that ahead of protecting yourself first?"
+ - B) "Don't you think your own cover should really come first?"
+ - C) "Why is the renovation so important to you right now?"
+ - D) "How come the renovation comes first for you right now?" (correct)
 
-**Why:** What people leave out can tell you as much as what they stress. Treat a gap as a guess, not a conclusion, and ask in a way that lets them decline: *"Is that just not on your mind right now, or would you rather leave it for another time?"*
+ **Why:** D asks the same thing as "why?" but sounds curious, while a second "why?" in a row starts to feel like an interrogation. C is the tempting one because it's open and neutral, but it's another "why". A and B also push her towards the answer you'd like.
 
-**Q7. The drill for building up your tolerance for silence is:**
-- A) Memorise longer questions
-- B) Count silently after each loaded question and hold until 8 or 10 before you speak (correct)
-- C) Avoid loaded questions
-- D) Ask shorter questions
+7. **A self-employed prospect, 44, talks at length about growing his business, his kids' schools and family holidays, but never mentions what happens if he can't work. What do you do?**
+ - A) Note the gap, and ask gently if it's on his mind, making it easy to pass (correct)
+ - B) Assume he's already covered and leave income protection out of the plan
+ - C) Ask him straight out why he hasn't thought about being unable to work
+ - D) Leave it, since only what he says out loud should shape the plan you build
 
-**Why:** Counting turns a vague feeling ("it felt long") into a number you can track ("I held for 6"). Most people crack around 4 at first. Two weeks of counting on every loaded question builds the habit.
+ **Why:** A gap in the answer is a guess you still have to check, and it often points to the most useful question. Asking gently, with an easy way to decline, gets an honest answer either way. C is tempting because it's direct, but it assumes he hasn't thought about it and gives him no easy way out.
 
 ## Related
 

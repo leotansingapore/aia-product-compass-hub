@@ -216,61 +216,61 @@ Clients who've been shown everything, commission included, tend to stay for twen
 
 ## Quiz
 
-**Q1. The 5 objectives of legitimate restructuring include all EXCEPT:**
-- A) Enhance coverage
-- B) Reduce costs
-- C) Generate advisor commission (correct)
-- D) Update benefits
+1. **Your teammate drafts this for a client, 41: "Replace the whole-life you bought 15 years ago ($520 a month) with term cover at $160 a month, and save $360 a month." What does the draft most need before she sees it?**
+ - A) A quote for the same term cover from two or three other insurers
+ - B) A line saying the new term premium stays level for the whole term
+ - C) The surrender value she'd lose, against 10 to 20 years of savings (correct)
+ - D) A deadline, so she acts before that monthly saving slips away
 
-**Why:** All five objectives describe outcomes for the client: more cover, lower cost, newer benefits, a better fit and more from the money already paid. Commission is a by-product. A restructure that meets none of the client objectives but still pays you is churning. The test: would you still recommend it if the commission were zero?
+ **Why:** A whole-life she's paid into for 15 years has cash value, and surrendering it gives part of that up. Work out the loss, set it beside the savings over a realistic horizon, and show her every number, your commission included. A shops the premium but still hides the cost, and leaving out the surrender loss is misrepresentation.
 
-**Q2. Before recommending replacement of a policy with accumulated cash value, you must:**
-- A) Calculate and transparently disclose the surrender loss and compare to premium savings over a realistic time horizon (correct)
-- B) Focus on the monthly premium savings to keep the prospect engaged
-- C) Recommend the replacement if the monthly saves more than $200
-- D) Avoid mentioning cash value to keep things simple
+2. **A client, 36, has a whole-life she bought 10 years ago with $150K of cover and steady cash value. She now has two kids and a mortgage, and her fact-find shows she needs about $600K. What do you look at first?**
+ - A) Keeping the whole-life and adding term cover for the gap (correct)
+ - B) Surrendering the whole-life to fund one bigger plan
+ - C) Replacing it with a new whole-life that carries $600K
+ - D) Leaving it alone until her annual review comes round
 
-**Why:** Surrendering a cash-value policy early often throws away value that took years to build. Showing only the premium savings is the classic churn pattern. Work out both sides and show them. Sometimes the maths still favours the change, but the client has to see all of it to decide. Leaving out the surrender cost is misrepresentation.
+ **Why:** Her problem is too little cover, and keeping the old plan while adding a new one fixes that without giving up cash value she's already built. There's no replacement to justify, and she ends up better off than before. B and C both surrender value to close a gap that a supplement closes on its own.
 
-**Q3. A client has 5 small fragmented ILPs with different fees, different funds, different surrender periods. Consolidating into one well-structured plan reduces total cost and improves visibility. This is:**
-- A) Churning, so avoid it
-- B) A legitimate restructure that hits *reduce costs* and *improve suitability* objectives (correct)
-- C) Only legitimate if the client is under 35
-- D) Only legitimate for HNW clients
+3. **A client, 56, wants a partial surrender on a whole-life he bought at 26, plus a withdrawal of the OA savings above his Full Retirement Sum, to fund a retirement income plan. Which detail would make you stop?**
+ - A) His children have finished university and work full time
+ - B) The policy's surrender value has grown a lot over 30 years
+ - C) He wants to see the guaranteed and non-guaranteed payouts from 65
+ - D) His wife has no income and would rely on the death benefit (correct)
 
-**Why:** Five scattered plans cost the client in overlapping charges, unclear exposure and paperwork. Consolidating fixes a problem they actually have and meets several objectives. It stays legitimate only if the surrender costs across all five are worked out and shown, and the file records why the switch isn't detrimental, since it counts as a replacement under the LIA standards.
+ **Why:** Taking value out of the whole-life is fair only when its cover no longer fits his life, and a wife who depends on the death benefit means it still does. Someone still relying on that cover is one of the three ways this move turns into churning. A and B are the signs that make it reasonable, and C is how the conversation should run anyway.
 
-**Q4. Before any restructure discussion, you audit the existing policy across 4 factors:**
-- A) Cost, coverage, cash, claims
-- B) Premium, sum assured, cash value, benefits (correct)
-- C) Date, duration, discount, death benefit
-- D) Insurer, agent, amount, age
+4. **A client, 44, has one $400K whole-life with an accelerated CI rider, bought 12 years ago. His wife and two kids would need the full $400K if he died, even after a cancer claim. What fits?**
+ - A) Leave it, since the rider pays on top of the $400K death cover
+ - B) Add a standalone CI plan that leaves his life cover intact (correct)
+ - C) Raise the CI rider on the same whole-life, so a claim pays more
+ - D) Surrender it and buy one new whole-life with a bigger CI rider
 
-**Why:** Premium tells you the cash flow, sum assured the level of cover, cash value what has already built up, and benefits the riders and flexibility. Skipping cash value is the most common ethical slip: new FCs recommend replacements on premium savings alone and wipe out value the client paid for. Check all 4, every time.
+ **Why:** An accelerated rider pays a CI claim out of the same sum assured, so a cancer claim would cut what his family gets on his death. A standalone CI plan pays without reducing the life cover, which gives each job its own plan. A is what most clients assume, and C makes the problem bigger because a larger claim takes more out of the death cover.
 
-**Q5. The "supplement, not replace" approach means:**
-- A) Always sell a new plan alongside existing
-- B) Often the right move is keeping the old policy (cash value matters) and adding a new plan that fills the actual gap, for a smaller commission and a better client outcome (correct)
-- C) Only applies to HNW clients
-- D) Never mixing old and new policies
+5. **Your teammate plans three meetings for a client, 50, who has two endowments, an ILP carrying most of her protection, and single-claim CI. Which step would you change?**
+ - A) Meeting 1: add multi-claim CI on top of the single-claim CI she has
+ - B) Meeting 2: lay out the ILP options, with the cash-value maths
+ - C) Meeting 3: surrender both endowments to help fund the new cover (correct)
+ - D) Every meeting: show her what she gains and what she gives up
 
-**Why:** Supplementing is the ethical alternative to churning. The old policy stays, because surrendering would lose cash value, and the new plan covers the specific gap. The client ends up better off and there's no replacement to justify. For clients who already have cover, look at this path before you consider a full replacement.
+ **Why:** Endowments can keep running to maturity while the new protection is built alongside, and surrendering them early gives up value. The cheapest fix first, then the structural ILP fix with its maths shown, is the order that improves her cover at every step. B touches a possible surrender, but showing the cash-value maths each time is exactly how that step should run.
 
-**Q6. MAS regulations around policy replacement are strict because:**
-- A) They want to make advisors' lives harder
-- B) Policy replacement (churning) has historically damaged clients by destroying cash value to generate fresh commissions, and documentation and transparency requirements exist to prevent that (correct)
-- C) It's new-advisor training
-- D) It's required by insurers
+6. **A client, 39, has cover that's adequate and well structured. A newer plan would cost about the same and add a wellness benefit she says she won't use. The switch would pay you well. What's the right call?**
+ - A) Leave her plans as they are, since no client objective is met (correct)
+ - B) Present it, since updating benefits is one of the five objectives
+ - C) Present it, and let her decide after seeing your commission
+ - D) Switch part of her cover, so she gets the benefit at lower cost
 
-**Why:** FAA-N16 bars recommendations that leave a client worse off after a switch and requires written disclosure of switching costs. Documenting the cost-benefit forces you to work out and show the numbers, which is the ethical check itself. "If you couldn't defend it on paper three years from now, don't make it" works for ethics and compliance alike.
+ **Why:** A legitimate restructure gives the client a gain you can measure, and a benefit she won't use doesn't count as one. Take your commission to zero and there's nothing left to recommend, which makes it churning. B goes by the objective's name, but an upgrade only counts when it's worth something to her.
 
-**Q7. A client with $25K surrender value on a 5-year whole-life and you're recommending term replacement to save $300/month. The right move is:**
-- A) Proceed with the replacement, since $300/mo x 20 years = $72K savings beats the $25K loss
-- B) Refuse. Early surrender that destroys substantial accumulated value for premium-savings alone is almost always churning, and the full-term projection of the WL's cash value likely exceeds the term savings (correct)
-- C) Offer a 50% discount on the new plan
-- D) Let the client decide without disclosure
+7. **A prospect, 45, calls the week after his brother is diagnosed with cancer. He wants to cancel his current plans and "buy the most cover possible, today." What do you do?**
+ - A) Restructure now, while he's motivated and the need feels real
+ - B) Refuse to change anything until a few months have passed
+ - C) Check his plans on the four factors and run the maths first (correct)
+ - D) Add the biggest CI plan he can afford and sort the rest later
 
-**Why:** The napkin maths in A leaves out what the policy would have built over the next 20 years, which the illustration shows at the LIA rates of 3.00% and 4.25% (not guaranteed), plus any guaranteed values. Run that projection and the whole-life often comes out ahead. The replacement only looks good because the offsetting numbers are missing, and that omission is churning whether it's deliberate or careless.
+ **Why:** Restructuring heavily on fear is a wrong call even when the client would sign. Checking premium, sum assured, cash value and benefits shows what he already has and whether any change actually helps him. A trades his long-term position for a quick close, and B ignores a client who may have a real gap.
 
 ## Related
 

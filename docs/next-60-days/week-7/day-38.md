@@ -139,61 +139,61 @@ Only press on a hot button where the product deals with a real concern. If someo
 
 ## Quiz
 
-**Q1. The most powerful sales hot-button question from Section 3 is often:**
-- A) *"What are your financial goals?"*
-- B) *"Who would you be most worried about if you were prematurely gone one day?"* (correct)
-- C) *"What's your budget?"*
-- D) *"Do you have an existing advisor?"*
+1. **You're preparing questions for a Fact-Find with a couple in their 30s. Which question is most likely to bring a hot button to the surface?**
+ - A) "What are your main financial goals for the next ten years?"
+ - B) "What did money stress look like at home when you were young?" (correct)
+ - C) "How much do you think you'd need to retire comfortably?"
+ - D) "Would you say protecting your family is a priority for you?"
 
-**Why:** "Section 3" is the list of 6 sales hot-button questions. B goes straight to the loved-ones hot button, and most prospects have never pictured the answer, so the silence after you ask it is the hot button firing. A gets rehearsed answers. B forces a specific picture, and the feeling comes up with it.
+ **Why:** B makes them recall a specific memory, and the feeling comes up with it. A invites the rehearsed list ("retirement, family, grow my money") that sounds like goals and has no heat behind it. D is a yes-or-no anyone answers "yes" to without thinking, and C gets a guessed figure instead of a picture.
 
-**Q2. Mapping a hot button to a product benefit means:**
-- A) Finding the product you want to sell and inventing a reason they should want it
-- B) Starting from a hot button they surfaced and naming the specific product element that addresses it (correct)
-- C) Selling them the most expensive option
-- D) Comparing your product to competitors
+2. **Your teammate asks a prospect, 39, who she'd worry about most if she were gone early. After a few seconds of silence he adds, "Like your kids, or your parents?" What did that cost him?**
+ - A) Nothing, since naming a few options makes it easier to answer
+ - B) Some rapport, since that question is too heavy for a new prospect
+ - C) Little, as long as he comes back to the question later on
+ - D) Her own answer, since he cut short the picture she was building (correct)
 
-**Why:** The mapping runs from hot button to product benefit. Start from a product and backfill a reason, and the prospect feels sold to. Start from a concern they raised and show them the part of the plan that deals with it, and they feel heard. It can be the same product either way.
+ **Why:** The silence is when she builds the picture, and that's when the hot button fires. Offering "kids or parents" pulls her out of it and hands her his answers in place of hers. A sounds helpful, but the person she'd have named might not be on his list at all.
 
-**Q3. The "callback" technique during pitch involves:**
-- A) Calling the prospect back on the phone after the meeting
-- B) Quoting them directly during the pitch and connecting the product to the specific hot button they surfaced (correct)
-- C) Referring back to your own sales collateral
-- D) Returning a referred lead's phone call
+3. **Your teammate's plan: "There's a good promo on our CI plan this month. At the Fact-Find I'll find out what they're worried about, then link it to the CI plan." What's wrong with it?**
+ - A) He starts from the product and hunts for a reason (correct)
+ - B) A Fact-Find is too early to ask what worries them
+ - C) The promo should come first, so they see the value
+ - D) Linking worries to a product is manipulation itself
 
-**Why:** In a pitch, a callback means repeating what the prospect said earlier: *"when I was putting this together, I kept coming back to what you said about [X]..."*. The direct quote, the link to a specific part of the plan and the concrete difference (*"3 years versus 6"*) make it personal. Most new FCs hear the hot button and forget it by pitch time, which is why you write it down.
+ **Why:** Mapping runs from the hot button the prospect raised to the one part of the plan that deals with it. Starting from the CI plan and looking for a reason is the wrong way round, and the prospect feels sold to. D overcorrects: surfacing a real concern and showing what deals with it is legitimate, and only manufacturing fear crosses the line.
 
-**Q4. Why is *"what are your financial goals?"* a weak question for surfacing hot buttons?**
-- A) It's too long
-- B) Prospects give rehearsed answers (*"save for retirement, protect family, grow wealth"*) that sound like goals but carry no emotional heat (correct)
-- C) It's too personal
-- D) It's not financial-planning specific enough
+4. **A prospect, 50, a hawker, says with real heat: "I've paid into three policies for twenty years and I honestly don't know what any of them do." What should your recommendation start with?**
+ - A) A new plan that replaces all three with one simple policy
+ - B) More critical illness cover, since illness is his age's risk
+ - C) A review of the three policies he holds, before anything new (correct)
+ - D) A retirement plan, since twenty years of premiums shows a saver
 
-**Why:** Ask about goals directly and people give the answer they think they should give. Questions that call up a specific memory or picture (*"what keeps you up at night?"*, *"worst experience with an adviser?"*) get past that rehearsed list to something real.
+ **Why:** His hot button is losing money to policies he doesn't understand, and that maps to a review of what he already holds. That's your value as an adviser, before any product. A jumps to a new product before either of you knows what the three do. B and D start from a product and his profile instead of from what he said.
 
-**Q5. After asking a strong hot-button question (like *"who would you be most worried about if you were prematurely gone?"*), the correct next move is:**
-- A) Follow up with another question immediately
-- B) Stay silent and let the prospect think it through, however long it takes. The silence is the hot button firing (correct)
-- C) Pivot to product
-- D) Rephrase the question
+5. **Your callback line: "You said you never want your wife to go back to work while the kids are small. That's why I'd go with $300K of CI cover. You spend about $50K a year, so that's roughly 10 years." What would your mentor flag?**
+ - A) Quoting her words directly sounds stiff, so paraphrase it
+ - B) A cover amount shouldn't be named before she agrees
+ - C) Spending figures are for the Fact-Find, so leave them out here
+ - D) The maths is off: $300K at $50K a year is about 6 years (correct)
 
-**Why:** The question does the work and the silence lets it land. Jumping in (A, D) interrupts them while they're picturing it and pulls them back into small talk. Pivoting to product (C) wastes the moment. The silence feels uncomfortable, but it's where the link between the hot button and the decision forms.
+ **Why:** The concrete difference has to come from their real Fact-Find numbers, and you never round up the gap to make a bigger case. $300K covers about 6 years of that spending. A gets it backwards, because quoting them directly is the first part of a good callback. C would drop their own numbers, which are what make the difference land.
 
-**Q6. Mapping a hot button to a product benefit requires:**
-- A) Selling the biggest plan
-- B) Starting from the hot button the prospect surfaced and naming the specific product element with specific numbers that addresses it (correct)
-- C) Explaining every product feature
-- D) Waiting until after the close
+6. **A prospect, 34, has term and CI cover that matches what your gap analysis says he needs, nine months of emergency savings and a sound retirement plan. No hot button came up tied to a gap. What do you do?**
+ - A) Ask the "worst implications" question to find a fear to work with
+ - B) Tell him he's in good shape and don't push any new plan on him (correct)
+ - C) Walk him through a stroke scenario so he sees how fast cover goes
+ - D) Recommend a top-up anyway, since more cover is better than less
 
-**Why:** *"More coverage is better"* doesn't land. *"You said you don't want Ruth going through what your mum is going through. $500K of critical illness cover pays for about 6 years of your family's current spending, and $250K pays for about 3. That gap is what you were talking about."* Their words, their numbers, a concrete difference. The prospect sees themselves in the plan because it was built from what they said.
+ **Why:** Only press a hot button where the product deals with a real concern. With no gap, a disaster scenario (C) is fear you made up, and that gives a recommendation no reasonable basis in his needs. A is the tempting one because it's on the lesson's list, but here you'd be using it to dig for a fear to sell against.
 
-**Q7. The "hot-button hygiene" ethical line is:**
-- A) Use every hot button you find for maximum conversion
-- B) Only activate hot buttons where the product actually addresses a real concern. Manufacturing fear where there's no gap is manipulation (correct)
-- C) Avoid hot buttons entirely
-- D) Only activate positive hot buttons
+7. **Forty minutes into a Fact-Find, after your follow-up question, a prospect tells you her sister had to leave uni when their dad lost his job, and her tone drops. You're halfway through her monthly expenses. How do you capture it?**
+ - A) Type a few words with an [HB] mark right away, then carry on (correct)
+ - B) Finish her expenses first, then note it with the other details
+ - C) Keep it in your head and write the whole story up afterwards
+ - D) Put it in your personal phone's notes app so it's quick to find
 
-**Why:** If a prospect already has enough cover, painting critical-illness disaster scenarios creates emotion that serves you, not them, and gives your recommendation no reasonable basis. Tie every hot button you press to a real gap and a part of the plan that actually closes it. Avoiding them entirely (C) throws away the most honest part of advice: helping people see what they'd otherwise keep putting off.
+ **Why:** You can't call back a hot button you didn't write down, so type 3 words and mark it the moment it comes up. B and C trust your memory, and new FCs often have forgotten it by minute 50. D is quick, but these notes are a client's personal data and belong on your firm's approved device or system.
 
 ## Related
 

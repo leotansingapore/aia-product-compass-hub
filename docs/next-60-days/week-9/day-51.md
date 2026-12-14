@@ -130,61 +130,61 @@ After any close, the prospect will give you one of four responses:
 
 ## Quiz
 
-**Q1. Which is closer to how buying decisions actually happen?**
-- A) People decide logically and justify it emotionally afterwards
-- B) People decide emotionally and justify it logically afterwards (correct)
-- C) Decisions are pure logic
-- D) Decisions are pure emotion
+1. **A chatty prospect, 29, told you stories all meeting. Your emotional close lands, he says yes, and you pack up without going through the numbers. What's the risk?**
+ - A) None really, since a yes that comes from feeling is the strongest kind there is
+ - B) He'll find the close manipulative later, since it opened with emotion, not numbers
+ - C) He may talk himself out of it overnight, with no reasoning to hold the yes up (correct)
+ - D) He'll ask you for a discount, since he never saw the premium against anything
 
-**Why:** Damasio's patients show that emotional signals help people settle on a choice, and reasoning then backs it up. A purely logical close asks them to decide on reasoning alone. A purely emotional close can get a yes that they reason their way out of by morning. The strongest closes use emotion to decide and logic to confirm.
+ **Why:** An emotional close moves the decision, but a yes with no reasoning behind it often doesn't survive the night. In Sequence A the logic comes after the silence, so he feels good about the choice because the numbers agree. B is how a C reacts to emotion first, and he told stories all meeting, so emotion was the right place to start.
 
-**Q2. Sequence A (emotion first) suits:**
-- A) C profiles
-- B) I and S profiles, who are led by emotion (correct)
-- C) High-net-worth prospects
-- D) All prospects equally
+2. **A business owner, 46, cut you off twice today to ask "so what's the bottom line?" How do you build your close?**
+ - A) Recap the numbers and ask plainly, then add one line about the future he described (correct)
+ - B) Open with a scenario of his family managing without him, since emotion moves decisions
+ - C) Give him the numbers and stop there, since a D only wants the bottom line from you
+ - D) Paint the scenario first but keep it short, since he doesn't have much patience
 
-**Why:** Lead the close with whatever the prospect led with in the meeting. I profiles tell stories and buy on feel, and S profiles respond to a sense of safety, so emotion goes first for both. D profiles want the bottom line and C profiles want the numbers, so logic goes first for them, with emotion as the closing line.
+ **Why:** He led with numbers, so the logical close goes first, then silence, then one line of emotion. That last line is what stops him second-guessing it on the drive home. C is the tempting read of a D, but a close that's only logic asks him to decide on reasoning alone, and a lot of people stall there.
 
-**Q3. The *"what's holding you back?"* question at the end of a close should include:**
-- A) *"Tell me what's on your mind"*, left open
-- B) *"Just one thing, right now, what's holding you back?"*, followed by a long silence (correct)
-- C) *"What are your 3 biggest concerns?"*
-- D) *"Is it the price?"*
+3. **After both parts of the close, your teammate's prospect hesitates. He asks, "So what's stopping you? Is it the premium, the term, or your wife's view?" What's the problem?**
+ - A) It should come before the close, since doubts belong in the fact-find stage
+ - B) He's handed her guesses, so she can pick his words over her own real concern (correct)
+ - C) Nothing, as long as he waits ten seconds afterwards for her to answer him
+ - D) It lists too few choices, so he should add "or something else" at the end
 
-**Why:** "Just one thing" narrows them to the biggest concern, "right now" keeps it on this moment, and the silence gives them room to say it. Asking for several (C) scatters them, guessing (D) may miss the real concern and put your words in their mouth, and a fully open question (A) tends to get a vague answer.
+ **Why:** Guessing puts your words in the prospect's mouth, and the concern she picks from his list may not be the one holding her back. Asking for just one thing, right now, then staying quiet lets her name the real objection. C is tempting because the silence matters, but silence after a list of guesses still gets you one of his guesses.
 
-**Q4. The 3-beat structure of an emotional close is:**
-- A) Pitch, product, price
-- B) Call back a hot button, paint a specific scenario, bridge to action (correct)
-- C) Story, story, story
-- D) Question, answer, close
+4. **Halfway through your emotional close, a prospect, 40, says, "Yeah, that's all well and good, but what's the actual premium over 20 years?" What do you do?**
+ - A) Finish the scenario first, since the bridge to the action hasn't landed yet
+ - B) Answer the premium quickly, then go back to the scenario where you left off
+ - C) Note the question and come back to it after the silence at the very end
+ - D) Say you'll step back, and go through the numbers side by side from here (correct)
 
-**Why:** The emotional close refers back to something the prospect told you, makes the scenario vivid and specific, then connects it to something they can do today. Without the callback it feels generic, without the scenario it's abstract, and without the bridge they're left with a feeling and nothing to do with it.
+ **Why:** A brush-off like "that's all well and good, but..." is a sign she's pushing back against the emotional close, so you switch to logic partway through. Saying openly that she'd rather see the numbers shows you're responding to her. B is the tempting middle ground, but it takes her straight back to the scenario she just pushed away.
 
-**Q5. A C-profile prospect who has asked for numbers all meeting should get:**
-- A) An emotion-led close, because emotion drives decisions
-- B) A logic-led close (recap, comparison, direct ask) with one line of emotion at the end (correct)
-- C) Silence only
-- D) A choice between two products
+5. **You ask, "If there was one thing, just one, giving you pause right now, what would it be?" Four seconds pass. The prospect is looking down at the table. What now?**
+ - A) Rephrase it more gently, so she knows you aren't pushing her for an answer
+ - B) Suggest the likely answer, the premium, so she doesn't have to say it herself
+ - C) Stay quiet and let her answer, however long the silence starts to feel to you (correct)
+ - D) Move on to a choice close, since a long silence means she's nearly ready
 
-**Why:** Lead with what the prospect led with. A C who has been in numbers mode for an hour needs the logical close first, then one line of emotion (*"and when you think about the future you described, this is what makes it hold up"*) to stop them second-guessing later. Opening with emotion on a C who wants numbers tends to feel manipulative to them.
+ **Why:** The question works because you stay silent afterwards for at least 10 seconds, which gives her room to name the real block. Four seconds is the point where most FCs fill the gap. A feels kind, but it does the same thing as B, which is to talk over the answer she was about to give.
 
-**Q6. The prospect interrupts your emotional scenario with logical questions and leans away. What do you do?**
-- A) Keep going with emotion until they feel it
-- B) Switch to logic mid-close: *"Let me step back. I think you'd rather see the numbers side by side"* (correct)
-- C) End the meeting
-- D) Ask them to relax
+6. **Mid-way through your emotional close, a prospect, 37, leans in and asks quietly, "So if something happens to me, my family will be okay, right?" What do you say?**
+ - A) "Yes. That's exactly what this plan is for, so they won't have to worry about anything."
+ - B) "It pays the sum we worked out, which covers the household costs for those years." (correct)
+ - C) "Let's step back from the scenario and look at the numbers side by side instead."
+ - D) "I'd rather not talk about that. Let's focus on the good things this plan does."
 
-**Why:** What the prospect shows you matters more than your plan. Carrying on with emotion when they're resisting it is just stubbornness. Saying openly that they'd rather see the numbers shows you're responding to them and not running a script.
+ **Why:** She's leaning in, so you stay with the emotional close and describe what the plan pays and when, as the policy states it. A promises that nothing will change for the family, which no policy can promise. C is the switch for a prospect who pushes back against the scenario, and she's asking to see herself in it.
 
-**Q7. After both parts of a two-part close, the prospect still hesitates. You ask:**
-- A) *"What are your 3 biggest concerns?"*
-- B) *"Just one thing, right now, what's giving you pause?"*, then hold at least 10 seconds of silence (correct)
-- C) *"Is it the price?"*
-- D) Nothing, and wrap up the meeting
+7. **Your logical close for a prospect, 52, has three lines: a recap of $380 a month for $600K over 25 years, "similar plans cost about 15% more", then "Shall we go ahead?" What needs to change?**
+ - A) The middle line, since that figure comes from no like-for-like source he can check (correct)
+ - B) The recap, since it should come after the comparison so the numbers land in the right order
+ - C) The ask, since a direct question puts pressure on a prospect still weighing it up
+ - D) The ask, since a data-led prospect should get two plans to choose between instead
 
-**Why:** Asking for one thing, right now, gets the biggest concern in this moment, and the silence lets them say it. Ask for several (A) and you spread them thin. A guess (C) boxes them into your framing, and wrapping up (D) walks away from something you could probably recover.
+ **Why:** Comparisons come from compareFIRST or the client's own documents, like with like, and you never make up a percentage showing your plan beats anyone. He's the kind of prospect who checks, so the line costs you his trust when it doesn't hold. C sounds gentle, but the third beat of a logical close is asking for the decision directly and calmly.
 
 ## Related
 

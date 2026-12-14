@@ -165,61 +165,61 @@ After 20 meetings you'll start to see patterns. "Too expensive" from your kind o
 
 ## Quiz
 
-**Q1. The 3 magic questions are designed to:**
-- A) Handle every objection with the same script
-- B) Find the real objection before you put effort into the wrong one (correct)
-- C) Close harder
-- D) Buy time in the meeting
+1. **A prospect, 33, an IT engineer, says, "The premium's a bit much for me." You have a strong answer on value ready to go. What's your first move?**
+ - A) Walk him through what the premium buys, since a clear case for value answers price
+ - B) Offer to lower the cover so the premium drops, since price is what he brought up
+ - C) Accept it as a hard no, since he's told you plainly the plan doesn't work for him
+ - D) Ask whether anything else is giving him pause before you answer him on price (correct)
 
-**Why:** Surface objections like *"too expensive"*, *"let me think"* or *"I need to discuss with my spouse"* often stand in for a deeper concern. The three questions (anything else, suppose that wasn't a concern, what would need to be true) find the real block in about 90 seconds. Without them you answer the wrong objection.
+ **Why:** "Too expensive" is often about something other than price, so you diagnose before you answer, and "is there anything else?" comes first. A is the pull every FC feels when a good answer is ready, but it may be aimed at the wrong target. B treats the price as the real block before you've tested whether it is.
 
-**Q2. Magic question 2 (*"Suppose that wasn't a concern, would you go ahead?"*) works because:**
-- A) It corners the prospect
-- B) It lets the prospect name the real block without losing face (correct)
-- C) It removes the objection completely
-- D) It forces a yes
+2. **You ask a prospect, 45, "Suppose the monthly amount was exactly where you wanted it. Would you go ahead?" She says, "Well, even then I'd want to think about whether I need this at all." What now?**
+ - A) Price is the real block, so look at adjusting the cover to fit her budget
+ - B) She doesn't see the need yet, so go back and rebuild it before price (correct)
+ - C) It's a hard no, so thank her and ask if you can check in next year
+ - D) She's stalling, so use the follow-up close and book a date to decide
 
-**Why:** A prospect hiding a deeper concern behind a price objection often can't say it directly, because it would feel like admitting they weren't being straight. Q2 is a hypothetical, so it gives them an easy way to answer. *"Well, even then I'd want to think about..."* is easy to say in reply to that question and hard to offer unprompted.
+ **Why:** "Even then" means the premium wasn't the real objection, and she has just told you the deeper one. If the real concern is that she doesn't see the need, defending the premium won't help, so you go back and rebuild the need. C is tempting, but a hard no is firm and about fit, and she's unsure, which you can work with.
 
-**Q3. After a full fact-find, a prospect firmly says *"I don't want insurance at all."* The right response is:**
-- A) Run all 3 magic questions to find the real objection
-- B) Push back with a rebuttal
-- C) Accept the hard no gracefully, leave the door open and ask if you can check in later (correct)
-- D) Offer a discount
+3. **After a full fact-find, a retiree, 68, says calmly, "My children are grown, the flat is paid off, and I've decided I don't want more insurance. I'm sure." What do you do?**
+ - A) Run the three questions, since a no is often a decoy for something else
+ - B) Offer a smaller plan at a lower premium, so the cost isn't in the way
+ - C) Thank her, leave the door open, and ask if you can check in next year (correct)
+ - D) Go over the gaps you found in the fact-find once more before you leave
 
-**Why:** A firm objection about fit, not price or features, is a hard no, and trying to overturn it damages the relationship. Accepting it well keeps the door open for later, because people's circumstances change and they come back to the adviser who respected their answer. Running the diagnostic on a hard no feels disrespectful, and a discount makes their no look like a bargaining tactic.
+ **Why:** She's firm, specific and talking about fit, after a full fact-find, which makes it a hard no. Running the diagnostic on a hard no feels disrespectful, and a cheaper offer makes her no look like a bargaining tactic. A is tempting because first objections often are decoys, but this one comes with her reasons and a clear decision.
 
-**Q4. In order, the 3 magic questions are:**
-- A) "What's the problem?", then "Why can't you decide?", then "When?"
-- B) "Is there anything else?", then "Suppose that wasn't a concern, would you go ahead?", then "What would need to be true?" (correct)
-- C) "Are you ready?", then "Are you sure?", then "Really?"
-- D) "How much can you afford?", then "By when?", then "Why not today?"
+4. **A prospect, 41, keeps saying, "I'm just not sure, it's a lot to take in." Q1 got "no, nothing else", and Q2 got "I don't know, maybe." What do you say next?**
+ - A) "What would need to be true for you to feel sure this is the right decision?" (correct)
+ - B) "Is it the premium? We can always bring the cover down a little if it helps."
+ - C) "That's fine. Shall I check back with you in a few months, when it's settled?"
+ - D) "Let me go through the benefits again, more slowly this time, step by step."
 
-**Why:** Each question has its own job. Q1 brings out hidden objections, Q2 tests whether the stated objection is the real one, and Q3 gets the prospect to spell out how they'll decide. The order matters: "anything else" goes first because first objections are often decoys, and Q3 comes last when the first two haven't settled it.
+ **Why:** He's hedging without giving you a concrete concern, which is where the third question fits. It gets him to spell out how he'll decide, so you stop guessing at what he needs. B guesses for him, which puts your words in his mouth when he hasn't named anything yet.
 
-**Q5. Why does magic question 1 (*"Is there anything else giving you pause?"*) matter?**
-- A) It fills time
-- B) The first objection is often a decoy, because it's easier to say out loud than the real concern (correct)
-- C) It shows empathy
-- D) The framework requires it
+5. **Your teammate's notes: the prospect said "let me think", he asked if it was something specific or a general feeling, she said "a general feeling", and he replied, "No problem, I'll message you next week." What went wrong?**
+ - A) He asked anything at all, since "let me think" should be accepted straight away
+ - B) He should have gone to an urgency close, to give her a reason to decide today
+ - C) Nothing, since a general feeling is a hard no and he left the door open for her
+ - D) He stopped after one question, when a general feeling calls for both Q2 and Q3 (correct)
 
-**Why:** Prospects often give an easy objection to cover a harder one. *"Too expensive"* is easier to say than *"I don't trust you yet"* or *"my spouse will be upset if I commit to this."* Asking *"anything else?"* invites the real concern without accusing them of hiding it. Skip it and you end up answering the decoy while the real block stays put.
+ **Why:** "Let me think" is vague, so it almost always needs all three questions, and a general feeling is the answer that sends you on to Q2. Q3 then shows either a concrete next step or that she was putting the decision off. C sounds respectful, but a hard no is firm and specific, and "a general feeling" is neither.
 
-**Q6. You've spent ten minutes on what you thought was the real objection and the prospect still hesitates. The likely problem is:**
-- A) You need to push harder on the same objection
-- B) You skipped the diagnosis and answered the wrong objection, so run magic question 2 now (correct)
-- C) The prospect is being irrational
-- D) The product isn't right
+6. **A prospect, 35, says the plan feels expensive. You ask if there's anything else, and she says, "Actually, my husband handles our money, and I don't know what he'll say." What now?**
+ - A) Answer the price concern first, since she raised it before anything else
+ - B) Deal with her husband's part first, since that's likely the real block (correct)
+ - C) Ask Q2 about the price next, since the questions have to run in order
+ - D) Treat it as a hard no, since she can't decide without her husband anyway
 
-**Why:** Ten minutes on an objection that won't clear is a sign you've been aiming at the wrong target. Magic question 2 (*"suppose [the objection] wasn't a concern, would you go ahead?"*) tests that quickly. If they'd still hesitate, the real block is somewhere else, so go back to Q1 or Q3 to find it.
+ **Why:** Whatever comes after "actually, there's also..." is often the real objection, so you deal with it first. The first objection is often a decoy because it's easier to say out loud than "my husband may not agree". C is tempting, but Q2 is for when Q1 brings out nothing new, and here it brought out a concern you can work with.
 
-**Q7. Why are the 90 seconds of diagnosis worth it?**
-- A) They fill meeting time
-- B) They save ten or more minutes of answering the wrong thing, and avoid the prospect switching off because you missed their real concern (correct)
-- C) They impress the prospect
-- D) The framework requires them
+7. **A prospect, 50, says a 25-year term feels too long. Q1 gets "no, that's the main thing", and Q2 gets "yes, if the term were shorter, I'd go ahead." What next?**
+ - A) Run Q3 anyway, since the full sequence should always be completed
+ - B) Look for a hidden concern, since a first objection is usually a decoy
+ - C) Deal with the term concern itself, then close again after a turn or two (correct)
+ - D) Accept it as a hard no, since he's being firm and specific about the plan
 
-**Why:** 90 seconds spent finding the right target beats ten minutes of answering the wrong one, followed by a failed close. The pull is to skip the diagnosis because you have a good answer ready. The habit to build is to diagnose first and answer second, however sure you are about the objection.
+ **Why:** A no to Q1 and a yes to Q2 mean the stated objection is the real one, and the length of the term is something you can address. That's a soft no, so you work through it with ART for one or two turns, then close again. B is a fair instinct before you ask Q2, but his answer to Q2 has already tested it.
 
 ## Related
 

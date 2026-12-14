@@ -157,61 +157,61 @@ You probably won't run an event in month 2, so treat this as planning for your s
 
 ## Quiz
 
-**Q1. The main difference between a slow sales cycle and a self-regenerating one is:**
-- A) The slow cycle is inefficient; the fast cycle is efficient
-- B) In the slow cycle, next week's pipeline comes entirely from your outbound; in the self-regenerating cycle, last quarter's referrals feed this week's pipeline (correct)
-- C) Slow = less money; regenerating = more money
-- D) They're the same thing
+1. **Your week: 40 calls, 1 appointment, 0 referrals. Which one fix do you work on next week?**
+ - A) More calls, since a bigger volume will push appointments up too
+ - B) A referral ask at every meeting, since referrals feed your calls
+ - C) Your opener and targeting, since calls aren't becoming meetings (correct)
+ - D) All three links at once, since each one of them is below target
 
-**Why:** The difference is what drives next week's pipeline. In the slow cycle, stop calling and the pipeline stops. In the self-regenerating cycle, stop calling and the pipeline slows but doesn't hit zero, because referrals from earlier quarters keep coming. The change takes a year or two and comes from the 3 behaviours (ask, follow through, close the loop), more than from simply working harder.
+ **Why:** Calls are healthy but they aren't turning into appointments, which points to the script or targeting, so review your opener and how you deliver Market Survey Q4. Low referrals here are a knock-on of having so few appointments to ask at. D spreads you too thin to fix any of them.
 
-**Q2. Your Week 5 review shows: Calls 35 (healthy), Appointments 6 (healthy), Referrals 0. Which link do you fix in Week 6?**
-- A) Calls, make more
-- B) Appointments, book more
-- C) Referrals, because the zero is the signal (correct)
-- D) Wait and see
+2. **Two FCs each take two weeks off in month 14. One still gets nearly all her names from outbound; the other has had 2 to 3 referrals a week for months. What's most likely when they come back?**
+ - A) Both pipelines are empty, since nobody was calling for two weeks
+ - B) Both are fine, since two weeks is too short to hurt a pipeline
+ - C) The outbound FC is fine, since she built her list by her own effort
+ - D) The referral FC still has names coming in; the other starts over (correct)
 
-**Why:** The CAR rule is to fix the weakest link. Calls and appointments are both in a good range, so the problem is at the referral stage. Either you aren't asking at every Fact-Find, or the ask is falling flat on specificity or tone (Day 27). More calls or appointments won't fix R. Only fixing the ask will.
+ **Why:** In the slow cycle, next week's pipeline comes from your outbound effort, so it stops when you stop. In the self-regenerating cycle, earlier referrals keep feeding it, so a pause slows it without dropping it to zero. A treats every pipeline as outbound-driven.
 
-**Q3. The third flywheel behaviour (closing the loop with the referrer) matters because:**
-- A) It's polite
-- B) The referrer feels their intro mattered, which makes them much more likely to refer again, so one referral can become many (correct)
-- C) It's required by compliance
-- D) It helps with follow-up paperwork
+3. **An FC spends 3 hours a week calling and books about 2 appointments. He wants more income, so he plans to spend the month going after bigger cases. What does the day suggest instead?**
+ - A) Get his calling hours steady first, then work on his appointments (correct)
+ - B) Work on closing first, since every case closed pays out straight away
+ - C) Go after bigger cases, since commission per case is in the formula
+ - D) Ask for referrals first, since warm names close at a higher rate
 
-**Why:** Many advisers contact the referred friend and then go quiet on the person who referred them. Their referrals stay one-off: each client refers once and stops. Closing the loop builds the feeling of *"I've sent her three people and she looks after all of them."* Keep the message to a thank-you, with nothing about what the friend discussed or bought.
+ **Why:** The order is steady calls, then appointments, then a referral ask at every one, and closing last. Raising case size or closing ratio before calls are steady is the mistake the lesson warns about, because there aren't enough appointments to practise on. D jumps ahead, since referrals need appointments to ask at.
 
-**Q4. The 3 behaviours that move you from the slow cycle to the self-regenerating one are:**
-- A) Call more, close harder, follow up longer
-- B) Ask every time, follow through within 48 hours, close the loop with the referrer (correct)
-- C) Track metrics, hire assistants, automate follow-up
-- D) Only work with HNW clients
+4. **A client who referred her colleague to you texts, "So did she sign up? What's she paying?" What do you reply?**
+ - A) "She's still deciding, but I'll keep you posted on how it goes. Thanks."
+ - B) "That's hers to share, so I'll leave that to her. Thanks for the intro." (correct)
+ - C) "She signed, but I'll keep the details between us. Thanks for the intro."
+ - D) "Nothing yet, but a word from you might help her decide. Thanks so much."
 
-**Why:** Asking every time is the input. Following through within 48 hours catches the introduction before it goes cold. Closing the loop is what makes a referrer refer again. Skip any one and the flywheel stalls: no ask means no names, slow follow-through means the name goes cold, and no thank-you means the referrer stops referring.
+ **Why:** Thank the referrer and say nothing about what you discussed or whether the friend bought, because her finances are hers and passing them on breaks confidentiality and the PDPA. A feels harmless, but "still deciding" already tells the client something about her colleague. The thank-you still lands, so she knows the intro mattered and is more likely to refer again.
 
-**Q5. "Motivation won't keep any of these behaviours going. Systems will." What's an example of a system for Behaviour 2 (48-hour follow-through)?**
-- A) Telling yourself to work harder
-- B) A CRM reminder that fires within 48 hours when you log a new referral (correct)
-- C) Hiring a VA to remind you
-- D) Writing the name on your hand
+5. **You keep forgetting to text referrers after you meet their friends. Which plan is most likely to stick?**
+ - A) "After each referral meeting, I text the referrer before I walk to the MRT." (correct)
+ - B) "I'll text the referrer whenever I remember, as long as it's that same week."
+ - C) "I'll try harder, because I know how much referrers matter to the flywheel."
+ - D) "I'll text every referrer together at month-end, so none of them get missed."
 
-**Why:** Motivation comes and goes. On Wednesday evening you feel like making the call, and by Thursday morning you don't. A CRM reminder (or Notion, Apple Reminders or any tool) fires whatever your mood. It's the practical version of Gollwitzer's finding that deciding in advance when you'll act beats relying on willpower.
+ **Why:** People follow through far more often when they've decided in advance exactly when and where they'll act, and A settles both. It also keeps the habit of texting within an hour of the meeting ending. D has a set time, but a month-end batch misses that hour, and C leans on motivation, which comes and goes.
 
-**Q6. The Year 1 survivorship cut says the main difference between advisers who stay and advisers who quit is:**
-- A) Talent
-- B) Hours worked
-- C) Trusting the numbers before the results show, counting inputs and comparing yourself with your Week 1 self, never with a Year 5 adviser (correct)
-- D) Luck with early clients
+6. **Month 5: a teammate says, "I've closed 3 cases. My senior closed 40 last year. I'm not cut out for this." Her asks and outreach have doubled since Week 1. What do you tell her?**
+ - A) Her senior's numbers show the bar, so she should double her hours
+ - B) Cases are the real score, so she should focus on closing for now
+ - C) Her inputs have doubled since Week 1, and results lag by months (correct)
+ - D) Some people suit sales and some don't, so she should think it over
 
-**Why:** Compounding is hard to see early on. Year 1 inputs (asks, outreach, referral attempts) turn into later outputs (cases, income), but in Year 1 you can only see Year 1 output, which looks small next to a Year 5 adviser's book. Count inputs, measure against your own starting point and give the results time. Advisers who quit tend to do the opposite on all three.
+ **Why:** Advisers who stay count inputs and compare themselves with their Week 1 self, while those who quit count outputs and compare themselves with a Year 5 adviser. Her doubled inputs are the habits that pay off later. B keeps her counting outputs, the habit that leads people to quit.
 
-**Q7. The close-the-loop text after meeting a referred friend is best sent:**
-- A) A week later, once you've worked out next steps
-- B) Within an hour of the meeting ending, so the referrer hears the same day (correct)
-- C) Only if the referred friend buys
-- D) Never, the referrer doesn't need to know
+7. **On Monday a client introduces you to her cousin in a group chat, and the cousin replies, "Sure, happy to chat." It's now Tuesday. What's the right move?**
+ - A) Wait for the cousin to message you, since she has your number now
+ - B) Run her number through the DNC Registry and wait for the result
+ - C) Send a hello next week, once your own schedule has settled down
+ - D) Message her today, mention the intro and offer her two time slots (correct)
 
-**Why:** Speed is the signal. A same-day thank-you (*"just met Aaron, really appreciate the intro"*) tells the referrer their introduction was taken seriously, while a week-later update reads as an afterthought. Waiting until the friend buys (C) means most referrers never hear back, and it also ties your thanks to details about the friend that aren't yours to share.
+ **Why:** Get in touch within 48 hours of an introduction, or it goes cold. Her "happy to chat" is the clear consent to hear from you, and the DNC check is for numbers where you don't have that. A hands the next step to someone who has no reason to take it.
 
 ## Related
 

@@ -126,61 +126,61 @@ Usually that means getting more specific. Narrow the audience, sharpen the outco
 
 ## Quiz
 
-**Q1. The formula for a sharp "what do you do?" answer is:**
-- A) *"I'm a financial consultant with [company]."*
-- B) *"I do holistic financial planning."*
-- C) *"I help [who] do [what outcome] so [why it matters]."* (correct)
-- D) *"I specialise in wealth accumulation and protection strategies."*
+1. **A new FC, three weeks in with two appointments this month and no niche yet, wants to open with "I don't work with everyone, I'm selective." What's your advice?**
+ - A) Go ahead, since sounding selective makes prospects value your time more
+ - B) Pick another archetype, since the line has to match reality and doesn't yet (correct)
+ - C) Go ahead, but soften it to "I'm kind of selective" so it sounds less proud
+ - D) Use it only with older prospects, who respect advisors who pick their clients
 
-**Why:** It names the audience, the outcome they care about and why it matters. A is task-oriented, D is jargon and B is generic.
+ **Why:** The selection interrupt suits an FC with a clear niche, because the line has to match reality. From someone obviously hungry and under-booked it falls flat. A sounds right in theory, but it only works when the claim is true.
 
-**Q2. The "does this sound like anyone else?" test is designed to catch:**
-- A) Grammar errors
-- B) Scripts that 10 other advisors could swap their name into (correct)
-- C) Whether your pattern interrupt is too long
-- D) Whether your tonality matches the script
+2. **At a wedding dinner, a guest asks what you do. You say, "I help young couples grow their savings 8% a year so they can retire at 50." What's the problem?**
+ - A) It's too long for a 10-second answer, so drop the "so they can" part
+ - B) It names just one audience, which narrows who could become a client
+ - C) It leaves out your company, so they won't know which insurer you're working with
+ - D) It promises a return and a date you can't guarantee, which people distrust (correct)
 
-**Why:** A pattern interrupt only works if it's unusual. If 10 other FCs could say your line and get the same effect, it's still the generic script.
+ **Why:** You can't guarantee a return figure or a retirement date, and a promised return is the kind of line MoneySense tells consumers to be wary of. Keep the outcome and drop the numbers. A is the tempting fix, but the "so" part is what tells them why it matters.
 
-**Q3. Your prospect is a 42-year-old parent with two primary-school kids. Which tailored "what do you do?" answer fits best?**
-- A) *"I help high-net-worth clients plan their legacy for the next generation."*
-- B) *"I help business owners find inefficiencies in their portfolios."*
-- C) *"I help parents get their family's protection sorted and build a plan to grow their savings, so their kids get a head start and they get their weekends back."* (correct)
-- D) *"I help people in their 50s work out how early they can realistically retire."*
+3. **At lunch, an ex-colleague spends 25 minutes on how her landlord raised the rent and she might move back in with her parents. You haven't said what you do yet. What's your best move?**
+ - A) "Big call. That's the kind of thing I help people think through. Want me to share?" (correct)
+ - B) "That's tough. Anyway, what I do now is help people plan their finances properly."
+ - C) Wait for a pause, then deliver your full intent statement word for word as planned.
+ - D) "You need a proper plan for this. Let me show you a savings plan that could help."
 
-**Why:** A parent with young kids is thinking about protecting the family and the children's future. Legacy, business efficiency and early retirement aren't top of mind at this stage.
+ **Why:** Her rent decision is the bridge, a money decision already in her story, and people rarely say no when you ask permission before you share. B cuts her off with "anyway" and throws away the rapport you've built. D jumps to a product before she's even agreed to hear what you do.
 
-**Q4. Which pattern-interrupt archetype positions you as the one choosing, instead of the one asking?**
-- A) Objectivity interrupt
-- B) Transparent-commercial interrupt
-- C) Selection interrupt ("I don't work with everyone. I'm selective...") (correct)
-- D) Credential interrupt
+4. **Your teammate's "what do you do?" answer is "I help people achieve financial freedom through holistic planning." It fails the swap test. Which change helps most?**
+ - A) Add the company name and their job title, so it sounds more official
+ - B) Make it cleverer with a pun, so it stands out in a noisy networking room
+ - C) Name a narrow audience and a worry they have, so nobody else can use it (correct)
+ - D) Keep it broad, so it doesn't turn away anyone who might buy later
 
-**Why:** The selection interrupt says you're deciding as much as they are. It suits FCs with a clear niche, and it falls flat for an FC who is obviously hungry and under-booked, because the line has to match reality. The other two deal with different doubts: whether you're honest, and whether you're only after the sale.
+ **Why:** Ten other FCs could say "financial freedom through holistic planning" and it would work just as well for them, so it isn't your teammate's yet. Narrowing the audience and naming a concrete worry makes it hard to swap. B fails because clever sounds like you're trying too hard.
 
-**Q5. "Speak sincerely, never sound memorised." What does that rule mean for how your "what do you do?" answer should sound?**
-- A) It should sound improvised every time
-- B) It should sound like you've been asked this a hundred times and answered the same way each time because you mean it (correct)
-- C) It should have new wording each time so it never sounds rehearsed
-- D) It should be read from notes
+5. **Early in a first meeting, a prospect says, "You agents are all just after the commission, right?" Which reply fits the lesson best?**
+ - A) "Fair. I'd love your business, but only if what you get is worth more than what I get." (correct)
+ - B) "Not at all. I'm not here to sell you anything today, so it's honestly just a friendly chat."
+ - C) "Don't worry, I don't work with everyone. I'm very selective about my clients."
+ - D) "Every plan I show you is the best one out there, so commission doesn't come into it."
 
-**Why:** Giving the same answer every time is fine if you believe it. A memorised line sounds flat, and one you believe still has energy the hundredth time. Improvising every time means you never commit to anything.
+ **Why:** The prospect already assumes there's a hidden sales motive, and saying the commercial side out loud takes that suspicion away. B denies a motive they can plainly see, so the suspicion stays. C answers a different doubt and leaves the commission worry where it was.
 
-**Q6. A new FC with no results yet writes: "I help late-20s professionals in tech make their first big financial decisions." What is this doing instead of citing results?**
-- A) Making up credentials
-- B) Replacing results with specificity: a sharp niche earns attention when you don't have numbers yet (correct)
-- C) Pretending to be more experienced
-- D) Using industry jargon
+6. **You're writing a "what do you do?" answer for pre-retirees. You know protection best, but the people in their 50s you meet mostly worry whether their money will last. Which answer fits?**
+ - A) "I help people in their 50s get proper protection, so a hospital stay doesn't set them back."
+ - B) "I help people in their 50s check if their savings will carry the retirement they want." (correct)
+ - C) "I help people in their 50s retire by 60 on a steady 5% a year from a well-built plan."
+ - D) "I'm a financial consultant with AIA, and I do holistic planning for pre-retirees."
 
-**Why:** In Week 2 a specific niche does the job a track record would. It tells the prospect you know exactly who you're talking to, even if you have zero clients.
+ **Why:** The answer should name the outcome they care about, even when another would be easier for you to sell. A leans on what you know best, which isn't their worry. C adds a return and a date you can't guarantee.
 
-**Q7. After the swap test, you realise 10 other FCs could deliver your v2. The fix is nearly always:**
-- A) Adding more words
-- B) Specificity: narrower audience, sharper outcome, more concrete pattern interrupt (correct)
-- C) Changing the buy-in question
-- D) Translating to a different language
+7. **Your v2 interrupt is "I'll always give you my honest view on your plans." Ten other FCs could say the same line. If you deliver it as it is, what's most likely to happen?**
+ - A) It lands well, since honesty is the thing every prospect wants to hear
+ - B) It lands better than a specific line, since a general promise fits anyone
+ - C) They ask to see your track record, since honesty needs proof behind it
+ - D) They hear what they expected and keep running their script in their head (correct)
 
-**Why:** A swappable line is a general one. "I help families with financial planning" uses categories anyone could claim. "I help busy dads in their late 30s check if their $300/month in old policies is actually covering them" names a life stage, a number and a specific worry, so nobody else can borrow it.
+ **Why:** A pattern interrupt only works if it's unusual, and a line any FC could use is still the generic script. The prospect has heard advisors promise honesty before, so they guess the ending and tune out. A sounds reasonable, but wanting honesty doesn't make a familiar promise break their pattern.
 
 ## Related
 

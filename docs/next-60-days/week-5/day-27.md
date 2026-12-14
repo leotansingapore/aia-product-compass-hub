@@ -127,61 +127,61 @@ Without a timeline, most soft commitments fade. Psychologist Peter Gollwitzer's 
 
 ## Quiz
 
-**Q1. The three levers that decide whether a referral ask lands are:**
-- A) Script, practice, confidence
-- B) Moment, tone, specificity (correct)
-- C) Relationship, timing, reward
-- D) Authority, scarcity, reciprocity
+1. **A teammate knows the referral script word for word but keeps getting "let me think". She asks you for a better script. What do you look at first?**
+ - A) Whether her script is long enough to explain everything she does
+ - B) Whether she should add a small reward to make the ask more appealing
+ - C) Whether she'd do better asking her clients over WhatsApp instead
+ - D) When she asks, how she sounds, and who she asks the client about (correct)
 
-**Why:** The script matters less than most new FCs think. What counts is when you ask (the admin paperwork window, rather than straight after signing or by text), how you ask (calm reason, never trailing or rushed) and who you ask about (a specific age group or life stage in place of *"anyone you know"*). Miss one and the same script gets a different result.
+ **Why:** The words are rarely the bottleneck; the moment, the tone and how specific the ask is decide whether they land. A short ask with all three right can get three names, and a long one that misses a lever gets none. A puts the fix in a longer script, and her moment, tone and angle would stay the same as before.
 
-**Q2. *"Do you know anyone who might benefit?"* tends to fall flat because:**
-- A) It's too long
-- B) It's generic: it asks the client to search their whole contact list with no filter, and that gets *"let me think"* (correct)
-- C) It doesn't mention money
-- D) It sounds pushy
+2. **An FC feels awkward asking in person, so she plans to text each client three days after their meeting: "Do you know anyone who'd benefit?" What's most likely to happen?**
+ - A) Fewer names, since a text sent later comes across as pushier
+ - B) Polite "let me think" replies that go nowhere afterwards (correct)
+ - C) More names, since clients can reply when it suits them best
+ - D) About the same, since the words matter more than the timing
 
-**Why:** People struggle to recall with no cue. Searching 500 contacts for *"anyone who might benefit"* is more than a client can do on the spot, so they hedge with *"let me think"* and forget. A specific filter (dads in their late 30s, newly promoted colleagues, small-business owners) brings up specific people, and that's what produces names.
+ **Why:** Days later the meeting's energy has gone, so clients feel vaguely obliged, reply "let me think" and forget. C sounds considerate, but extra time with no meeting behind it and no filter in the question is what leads to forgetting.
 
-**Q3. After the ask, the right close is:**
-- A) *"Great, let me know whenever you think of someone"*
-- B) *"Could you check with them in the next 2 days? I'll text you Saturday to follow up."* (correct)
-- C) *"No pressure, just let me know"*
-- D) *"Thanks so much, I'll wait to hear from you"*
+3. **A client signs, and as you open the forms she says, "Thanks so much, you've really helped me." When do you raise referrals?**
+ - A) Right now, since her thanks makes it the easiest moment to say yes
+ - B) In tonight's thank-you text, so she doesn't feel put on the spot
+ - C) A few minutes into the forms, to use the quiet time together (correct)
+ - D) Before you start the forms, while the signing is still fresh
 
-**Why:** Without a clear timeline, soft referral promises tend to fade. The client means to follow up, life gets busy and they forget. The right close sets the timeline (2 days), names the next step (check whether they're open to a chat) and puts the follow-up on you. A vague promise becomes a process that either produces a meeting or gets you a clear no quickly.
+ **Why:** The admin minutes leave her with nothing to do and no pressure on her, so the ask fits as a way to use that quiet stretch together. A rides her gratitude, and mixing thanks with an ask feels manipulative even when you don't mean it. D asks straight after she signs, which looks greedy.
 
-**Q4. The best moment to ask for a referral is:**
-- A) Straight after the signature, to use the momentum
-- B) By text, 2 days after the close, to give them time to think
-- C) During the admin paperwork window (5 to 10 quiet minutes while you process the case) (correct)
-- D) In the post-sale thank-you email
+4. **Your teammate records a practice meeting. She's relaxed all the way through, but at the ask she speeds up, looks at her notes and finishes with "so, um, yeah". What's the fix?**
+ - A) Say it in the same calm voice and pace she used all meeting (correct)
+ - B) Cut the ask to one line so it's over before it feels awkward
+ - C) Add an apology first so the client knows she isn't being pushy
+ - D) Swap to a different script that she finds easier to remember
 
-**Why:** Straight after the signature looks greedy, as if you took the sale and now want more. A text after the close has lost the energy and gets *"let me think"*. A thank-you email that doubles as an ask feels manipulative. The admin window works because the client is already there, under no pressure, with time to fill, and you're using it together.
+ **Why:** A rushed, trailing ask shows the client she's uncomfortable, and they copy the hesitation with "let me think". The tone of reason, with the same voice, pace and eye contact as the rest of the meeting, makes the ask sound like a normal part of it. B shortens the line but keeps the hurry the client is reacting to.
 
-**Q5. Signs an ask fell flat (rather than landed) include:**
-- A) They name someone on the spot
-- B) They pause and tilt their head, clearly thinking
-- C) They ask a clarifying question
-- D) They nod vaguely with *"yeah sure, let me think"* and change the subject (correct)
+5. **A client, 29, is a nurse at a public hospital. Which ask is most likely to bring a specific person to mind?**
+ - A) "Do you know anyone at all who might benefit from a chat with me?"
+ - B) "Any friends, family or colleagues you'd be happy to recommend me to?"
+ - C) "Any nurse around your age who just got a flat and is sorting out cover?" (correct)
+ - D) "Do you know anybody who'd be interested in insurance or investments?"
 
-**Why:** A, B and C show the ask landed, because they're actually searching their memory. D is the classic flat response: a polite line that gets them out of the conversation. The usual fix is a narrower angle, not more pressure. Try *"what about someone outgoing and sociable, in their 30s?"* and a different person may come to mind.
+ **Why:** C names a shared trait, a recent event and the problem you help with, so she can filter her contacts and a real colleague comes to mind. B sounds warm and covers more people, but like A and D it asks her to search everyone she knows with no filter, which nearly always gets "let me think".
 
-**Q6. The tone of reason matters for the referral ask because:**
-- A) It's the required tone for all financial conversations
-- B) A trailing or rushed tone teaches the client to hedge, while steady, calm delivery makes the ask sound like a normal part of the meeting (correct)
-- C) It's the only polite tone
-- D) It's specific to AIA advisers
+6. **You ask, "Know anyone starting a family who's thinking about protection?" The client says, "Hmm, not really," with no pause. What's your next move?**
+ - A) Ask the same question again, more firmly, so she sees you mean it
+ - B) Drop the topic and wrap up, since she's said she doesn't know anyone
+ - C) Ask her to text you later in the week whenever someone comes to mind
+ - D) Ask from a different angle, like a colleague who just got promoted (correct)
 
-**Why:** Same words, different tone, different outcome. A voice that drops, trails off or speeds up on the ask tells the client you're uncomfortable, and they mirror that with *"let me think"*. The tone of reason, calm and at the same pace as the rest of the meeting, keeps the ask sounding like part of the conversation.
+ **Why:** A quick "I don't really know anyone like that" is a sign the ask fell flat, and a flat ask is nearly always a specificity problem. Pushing harder won't help, so ask a narrower question from another angle. C ends on "text me when you think of someone", and that text rarely arrives.
 
-**Q7. The three specific asks in the table (*"anyone in their late 30s or 40s who's just started a family?"*, *"a colleague around your age at a similar stage financially?"*, *"anyone who recently got promoted or changed roles?"*) all:**
-- A) Ask about money
-- B) Name a life stage or shared trait the client can actually filter their contacts by (correct)
-- C) Mention AIA products
-- D) Require the client to remember birthdays
+7. **A client names two ex-classmates she thinks would be open to a chat. Which close gives you the best chance of meeting them?**
+ - A) "Great, just send me their numbers whenever you get the chance."
+ - B) "Could you check with them by Thursday? I'll text you Friday morning." (correct)
+ - C) "No rush at all. Let me know if they're keen and we'll go from there."
+ - D) "Can I take their numbers now? I'll message them tonight myself."
 
-**Why:** Each gives the client a filter: an age range and life stage, something they share with the person (same age, same company) or a recent event (a promotion). A filter brings specific people to mind. *"Aaron just had a kid"* is a real memory, and *"anyone you know?"* brings up nobody. The pattern is always a life stage, trait or event plus the problem you help with.
+ **Why:** B anchors a timeline, names the next step and puts the follow-up on you, so the client doesn't have to remember. Checking with the friends first also means they've agreed before their details reach you. D is fast, but it takes their numbers before they've agreed to hear from you.
 
 ## Related
 

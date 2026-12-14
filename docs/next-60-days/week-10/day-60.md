@@ -189,61 +189,61 @@ Then sign it, put a photo of it on your phone's lock screen, and read it every M
 
 ## Quiz
 
-**Q1. The purpose of Day 60 is:**
-- A) To conclude the module and stop the work
-- B) To mark the transition from *learning* to *executing*: signing a 12-month plan and committing to the rhythms that sustain compound growth (correct)
-- C) To pass a final test
-- D) To get a certification
+1. **Your teammate's 60 days: 4 appointments a week, a 25% close rate and $600 cases, $4,800 FYC in all. Her Year-1 plan uses 8 a week, 40% and $1,000 cases. What do you tell her?**
+ - A) Keep it, since a big target pushes harder than a safe one
+ - B) Go lever by lever, since it's over five times her baseline (correct)
+ - C) Cut it to her $28,800 baseline, so she's sure to hit it
+ - D) Lower only the close rate, since that's the hardest to move
 
-**Why:** The first 60 days built the foundation, and the next 10 months build the business. Day 60 is where the work shifts from understanding the system to running it every week, with no new modules to get through.
+ **Why:** Her baseline is $4,800 times six, or $28,800. Her plan works out to $153,600 over 48 weeks, more than five times that, and anything over about double needs each lever checked against what she can really hit every week. A sounds bold, but a target set far too high tends to end in burnout.
 
-**Q2. Year-1 FYC targets should be:**
-- A) Maximally aspirational: shoot for 10x your 60-day run rate
-- B) Conservative enough to guarantee you hit them
-- C) Slightly stretched but believable: your 60-day actuals + 20 to 30% on each of the 3 levers (appointments, close rate, case size) (correct)
-- D) Whatever your mentor recommends without question
+2. **A teammate says one extra call at the end of each day is too small to matter. Your own ratio is about 100 calls a case. What's the honest reply?**
+ - A) It's mainly about discipline, so the numbers don't matter much
+ - B) He's right, since the extra call comes when you're most tired
+ - C) It adds about 20 calls a month, so roughly a case each month
+ - D) At your ratio, 250 extra calls a year is about 2 or 3 new cases (correct)
 
-**Why:** Targets that are far too high (A) lead to burnout and giving up when the gap never closes. Targets that are too safe (B) never push you. The right target is a stretch: believable given your real 60-day numbers and reachable with steady work every week.
+ **Why:** One a day over 250 working days is 250 calls, and at 100 calls a case that's two or three extra cases a year from one habit. B gets it backwards. The last call of a block is the cheapest one you'll make, since you're warmed up and already at the desk.
 
-**Q3. The single most important output of Day 60 is:**
-- A) A perfect recording of the final pitch
-- B) A signed 12-month plan document with FYC target, quarterly milestones, weekly rhythm, and systems, read every Monday morning (correct)
-- C) A completion certificate
-- D) A review of all 60 days
+3. **It's Month 4. Your Day-59 diagnosis found your referral ask falls flat, and a teammate asks you to co-host a client event next month. What fits this quarter?**
+ - A) Co-host the event, since an event brings in referrals quickly
+ - B) Start a content series, so new posts fill the gaps in your pipeline
+ - C) Keep the rhythm, fix the referral ask, tag your first 20 clients (correct)
+ - D) Sign up for a closing course, to sharpen your pitch early on
 
-**Why:** The signed plan is what stops the next 10 months from sliding back into whatever happens each day. Advisers who understood the content still drift without one. Signed, dated, photographed and read every week, it puts your commitment somewhere outside your own willpower. The weekly work produces the Year-1 result, and the plan keeps that work on track.
+ **Why:** Q1 is for consolidating: keeping the weekly rhythm, filling the gap Day 59 found and getting your first 20 clients tagged. The first client event belongs to Q2, once that base is steady. A sounds like referral work, but it skips fixing the ask itself.
 
-**Q4. The 4 quarterly milestones for Year 1 are:**
-- A) Q1 close all 50 cases, Q2 rest, Q3 study more, Q4 plan Year 2
-- B) Q1 consolidate foundation, Q2 scale the engine, Q3 deepen the book, Q4 close strong + plan Year 2 (correct)
-- C) Each quarter is the same activity
-- D) There are no quarterly milestones
+4. **A new FC's one-page plan: a $60,000 target, the Monday block, the Tuesday to Thursday grid, the Friday review, Sunday prep, and "onboarding checklist once I have more clients". Which part breaks the plan?**
+ - A) Leaving the onboarding checklist until there are more clients (correct)
+ - B) Writing one FYC number, when a range would be more honest
+ - C) Putting the calling block on Monday, a slow day to reach people
+ - D) Giving up 30 minutes of Sunday, when Sunday is meant for rest
 
-**Why:** One theme per quarter gets you further than trying to do everything at once. Q1 keeps the Week-10 rhythm going and closes 3 to 5 more cases. Q2 scales up appointments. Q3 turns to A-tier clients and referrals. Q4 closes out the pipeline and plans Year 2.
+ **Why:** The checklist runs for every client, and each new client goes into the system on the day they sign, so it has to exist before the next case closes. Waiting means early clients miss their Day-7 and Day-30 touches. B sounds careful, but the plan asks for a single number so there's something specific to work towards.
 
-**Q5. The 5 weekly non-negotiables include all of these EXCEPT:**
-- A) Monday 3-hour calling block
-- B) Protected meeting grid Tue to Thu
-- C) Friday weekly review
-- D) Daily social media posting (correct)
+5. **Month 5, and your numbers have stalled. You're weighing a $400 weekend course on advanced closing. What do you check first?**
+ - A) Whether the course covers the closes you find the hardest to use
+ - B) Whether you're still running the five non-negotiables each week (correct)
+ - C) Whether your mentor thinks the course is worth the money
+ - D) Whether a lower target would take the pressure off for now
 
-**Why:** A, B and C, plus the onboarding checklist and the Sunday prep, are the five fixed parts of the week. Daily posting was a Week-3 tactic, and how often you post depends on your stage and platform, so it isn't one of the five. The five are the operating system, and content fits around them.
+ **Why:** This year's growth comes from running what you already have, so a stall usually means a habit has slipped, like the Monday block or the Friday review. Check the scorecard before you buy more learning. A is the comfortable route the lesson warns about, since a course feels like progress without a single call.
 
-**Q6. "Your year is about executing, not learning" means:**
-- A) Stop reading books
-- B) The module's content is internalised; Year 1's gain comes from running the system every week, not from absorbing more frameworks (correct)
-- C) Avoid all new ideas
-- D) Skip mentor sessions
+6. **Your teammate keeps client birthdays and policy anniversaries in her head, and sends a message when one comes to mind. She has 15 clients. What should she change first?**
+ - A) Nothing yet, since 15 clients is still few enough to remember
+ - B) Message every client monthly, so nobody slips through the gaps
+ - C) Put birthdays and milestones into calendar reminders this week (correct)
+ - D) Send wishes only to her A-tier clients, since they matter most
 
-**Why:** The temptation in Year 1 is to look for more courses, more frameworks and more tricks. That's the comfortable work from Day 58, failure 3. Year-1 growth comes from running what you already have: the Monday calling block, the FACT Method referral ask, the onboarding checklist, the touchpoint calendar. Keep the daily 15 minutes of reading from Day 58, but don't let learning take the place of doing.
+ **Why:** The systems work because they run whether or not you feel motivated that day, and a reminder fires on a bad week too. A is the tempting one, since 15 clients feels easy to hold in your head, but it relies on the willpower the system is there to replace.
 
-**Q7. The Month-3 *"one thing"* from Day 59, the quarterly milestones, and the signed 12-month plan all answer the same question:**
-- A) How to impress the mentor
-- B) What specifically to do next, because the plan makes the invisible next 10 months visible and committed (correct)
-- C) How to pass the module
-- D) What to tell the family
+7. **Your first 60 days went well: $12,000 FYC from a fast start. Your stretch target comes to about 1.7 times your baseline. What question do you test it with?**
+ - A) Whether it's still high enough, given how fast you started out
+ - B) Whether to push each lever past 30%, to match the start
+ - C) Whether to drop to your $72,000 baseline, to be safe
+ - D) Whether you can hold that 60-day pace for a full 12 months (correct)
 
-**Why:** Without specific commitments, the next 12 months turn into *"I'll work hard."* The one thing, the quarterly themes and the signed plan make them concrete, so each week's work follows from the plan. Advisers who keep growing tend to have the specifics written down and signed, while the ones who drift have good intentions and nothing on paper.
+ **Why:** With strong 60-day numbers, the harder question is keeping that pace for 12 months, since the baseline already assumes it. A and B push higher on two good months, and a target set far too high tends to end in burnout. C is too safe to push you.
 
 ## Related
 

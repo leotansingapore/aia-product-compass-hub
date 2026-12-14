@@ -157,61 +157,61 @@ New FCs often spend Week 2 polishing their profile and ignore levers 1, 2 and 3,
 
 ## Quiz
 
-**Q1. The KLR framework for personal branding stands for:**
-- A) Knowledge, Leadership, Results
-- B) Known, Loved, Respected (correct)
-- C) Kind, Likeable, Reliable
-- D) Kept, Linked, Registered
+1. **A teammate's feed has clear posts on CPF basics and her bio says what she does, but she posts no stories and never shows her life outside work. What should she add first?**
+ - A) Stories that show her personality, interests and her life outside work (correct)
+ - B) More posts with frameworks and client wins, to prove she knows her stuff
+ - C) A sharper bio that spells out her profession and exactly who she helps
+ - D) Paid ads to grow her followers first, before she changes anything else
 
-**Why:** Known comes from the profile, Loved from stories and Respected from your posts. Miss one and the profile feels off, either fun but not trustworthy or competent but cold.
+ **Why:** She has Known from her bio and Respected from her posts, but nothing that makes her feel like a real person. That's the Loved signal, and it comes from stories. Without it she reads as competent but robotic, and B only adds more of what she already has.
 
-**Q2. The Why / What / How bio structure uses each line for:**
-- A) Greeting / introduction / sign-off
-- B) Credibility / promise / CTA (correct)
-- C) Name / title / company
-- D) Hashtags / mentions / link
+2. **You're in your third month and have no claims handled or client numbers yet. Which Why line suits your bio?**
+ - A) "Trusted by hundreds of young families all across Singapore."
+ - B) "Working with first-time HDB couples on their first real plan." (correct)
+ - C) "Passionate about helping each of my clients achieve their dreams."
+ - D) "My clients' portfolios grew 12% on average over the past year."
 
-**Why:** Why earns the follow, What names the outcome and answers the common worry, and How gives one call to action. With only 150 characters, each line needs a job.
+ **Why:** The Why line is your credibility, and you can only use figures you can back up. With no results yet, specificity does that job by showing exactly who you work with. A sounds like credibility, but it's a claim you can't support.
 
-**Q3. A new FC who loves fitness, hasn't chosen a niche and has 80 followers should probably position their profile as:**
-- A) Authority: pick a client niche and go hard
-- B) Social: lead with fitness, build the audience, turn relationships into clients later (correct)
-- C) Generic financial planning, to keep options open
-- D) Don't post until they have 1,000 followers
+3. **A new FC was a national-level dragon boat paddler, has a big following in the paddling community, and has no client niche yet. Which profile approach fits her?**
+ - A) Authority, leading with her profession, since it makes sales talks easier
+ - B) Authority, posting only about insurance until a niche turns up for her
+ - C) Neither for now, since she should wait for 1,000 followers before choosing
+ - D) Social, leading with paddling, with her profession in the category field (correct)
 
-**Why:** Authority converts more easily but grows slowly, and at 80 followers with no niche, growth is the problem to solve. Lead with fitness and bring in the profession once the relationships are there. C fails outright because it's generic, and D gets cause and effect backwards.
+ **Why:** Go Authority if you already have a niche and Social until you find one. She has a community behind her and no niche, so Social lets the audience get to know her first. A is tempting because Authority does make sales conversations easier, but it grows slowly and she has no niche to build it on.
 
-**Q4. The 6 profile elements (each scored 1 to 5) are:**
-- A) Followers, following, posts, bio, link, name
-- B) Profile picture, name, category, bio, link, highlights (correct)
-- C) Feed, reels, stories, IGTV, guides, live
-- D) Username, password, email, phone, address, DOB
+4. **A new FC spends every evening of Week 2 redesigning highlights and rewriting her bio, and messages no one. Where is she most likely to be at the end of the month?**
+ - A) Getting a steady flow of DMs, since a strong profile brings people in by itself
+ - B) Getting more referrals, since friends share profiles that look professional
+ - C) With a sharp profile few new people see, and very few appointments booked (correct)
+ - D) Losing followers, since frequent changes confuse the Instagram algorithm
 
-**Why:** These are the fixed fields a stranger sees in the first few seconds on your profile. Score each from 1 to 5 and fix the lowest first.
+ **Why:** The profile is one lever of five and won't sell on its own. Prospects look you up after you reach them through prospecting, referrals or networking, and she's done none of those. A treats the profile as a broadcast, when its job is to win the trust call once someone arrives.
 
-**Q5. If your profile is missing the *Respected* signal, it reads as:**
-- A) Boring but safe
-- B) "Fun person, but would I trust her with my money?" (correct)
-- C) "Competent but robotic"
-- D) Invisible
+5. **You score your six elements: photo 4, name 5, category 2 (still "Blogshop" from an old side business), bio 3, link 3, highlights 4. You have one evening. What do you fix?**
+ - A) The bio, since it's the most visible text on the whole page
+ - B) The category, since it scores lowest and mislabels what you do (correct)
+ - C) The photo, since people judge a face in a fraction of a second
+ - D) The highlights, since proof that stays up builds the most trust
 
-**Why:** This is the classic new-FC gap: warm content and plenty of personality, but no frameworks or client wins on show. Prospects like the person and can't see the professional, so they never become clients. "Competent but robotic" is the opposite gap, Respected without Loved.
+ **Why:** Fix the weakest element first, and a "Blogshop" label tells a stranger the wrong thing about you before they read anything else. C sounds convincing because the photo matters, but yours already scores 4.
 
-**Q6. The main difference between Authority and Social positioning is:**
-- A) Authority is better, Social is outdated
-- B) Authority is easier to convert to sales but harder to grow; Social is easier to grow but harder to convert (correct)
-- C) Authority is for men, Social is for women
-- D) There's no difference
+6. **Most of your clients are mid-career switchers in their 40s who worry they've started too late. Which What line does the most for your bio?**
+ - A) "I help mid-career switchers plan their retirement, without the fear that it's too late." (correct)
+ - B) "I help mid-career switchers grow $500k by 60, even if they're only starting to save now."
+ - C) "Holistic financial planning for every life stage, with care, honesty and transparency."
+ - D) "I help mid-career switchers with insurance, investments, CPF and estate planning needs."
 
-**Why:** Authority says "follow me for what I do", which gets you a small audience that's ready to talk. Social says "follow me for who I am", which gets you a broad audience that's less ready. Choose based on whether you have a niche yet.
+ **Why:** The What line is the promise, and the "without" part answers their worry before they voice it. B is tempting because a number feels concrete, but your bio counts as financial marketing, so it can't promise a return, an income figure or a timeline. C could sit in any advisor's bio, and D lists services without saying what changes for them.
 
-**Q7. A new FC changes their profile picture to a clear headshot with a smile. Why does this one change keep paying off?**
-- A) It makes the profile prettier
-- B) Everyone prospected, referred or messaged over the next year looks at the profile before replying, so one fix gets seen hundreds of times (correct)
-- C) Instagram's algorithm boosts profiles with faces
-- D) Photographers charge for this
+7. **You send the same DM to two prospects. One has also seen your profile and heard about you from a mutual friend; the other has only your DM. Who is more likely to reply?**
+ - A) Equally likely, since the DM is the only thing either of them replies to
+ - B) The DM-only one, since a mutual friend might have oversold you already
+ - C) The first, since each way they've come across you makes them warmer (correct)
+ - D) The DM-only one, since someone new to you tends to be more curious
 
-**Why:** One hour spent on a field hundreds of people will look at pays back more than almost anything else you could do that week. Whatever the algorithm does (C), what matters is the trust call each person makes when they see your face.
+ **Why:** People tend to like what they come across more often, so a prospect who has met you through three levers is warmer than one who has met you through one. A misses that the profile and the friend have already done part of the work before your DM arrives.
 
 ## Related
 
