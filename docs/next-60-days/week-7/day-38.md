@@ -72,7 +72,7 @@ Once a hot button has come up, match it to a specific part of your recommendatio
 | Hot button they raised | What it maps to |
 |---|---|
 | "My dad's stroke recovery is eating everything they saved" | Critical illness cover: a lump sum paid once the condition meets the policy definition, which the family can spend on income and caregiving that hospital insurance doesn't pay for |
-| "I don't want my kids struggling like I did as a kid" | Term protection plus education savings, so they're covered if something happens and funded if nothing does |
+| "I don't want my kids struggling like I did as a kid" | Critical illness and term cover sized to what the family really spends, so they're covered if something happens, plus education savings so they're funded if nothing does |
 | "I never want to rely on my kids financially when I'm older" | A retirement income plan on top of CPF LIFE, so income keeps coming in |
 | "I work too hard to keep losing money to old policies I don't understand" | A review of what they already hold. That's your value as an adviser, before any product |
 | "What if I get a critical illness and can't work? My whole family depends on my income" | Disability income cover alongside critical illness cover |

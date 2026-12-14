@@ -117,7 +117,7 @@ A generic "imagine the worst" does very little, so tie the picture to the hot bu
 
 For pre-retirees there's a more concrete version. When the prospect is 53 to 58 and you know their CPF balances from the Fact-Find, use real numbers. Analytical prospects respond to that more than to the abstract version:
 
-> You: "You said you'd take $100K of the CPF savings you can withdraw at 55 to help your son with his flat. That's your call to make, and it may well be the right one. Here's what it costs: left in your Ordinary Account at the 2.5% floor rate, that $100K would be about $113K by 60. So the gift is really about $113K out of your retirement money. Picture the two of you at 65, five years into retirement. That $13K is the difference between the trip you wanted and the trip you settle for."
+> You: "You said you'd take $100K of the CPF savings you can withdraw at 55 to help your son with his flat. That's your call to make, and it may well be the right one. Here's what it costs: left in your Ordinary Account at the 2.5% floor rate, that $100K would be about $113K by 60. So the gift is really about $113K out of your retirement money. Picture the two of you at 60, just retired. That $13K is the difference between the trip you wanted and the trip you settle for."
 
 Put a number and a trip on it, because "you'd lose some interest" doesn't register with anyone. Base it on their actual balances and the CPF rate that applies to them. Check the current rate on the CPF Board site before the meeting (the OA floor has been 2.5% for years, but check), and leave the decision with them.
 

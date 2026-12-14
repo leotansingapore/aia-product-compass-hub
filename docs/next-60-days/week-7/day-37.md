@@ -102,7 +102,7 @@ Don't jump to the product at that point either. Pitching straight away feels man
 
 ## Capture it and use it later
 
-When a hot button comes up, note it, in your head or on paper if you're writing. When you present your recommendation later, you want to be able to say:
+When a hot button comes up, write it down, even if it's only two words. When you present your recommendation later, you want to be able to say:
 
 > You: "Remember when you mentioned [the specific thing]? Here's how this part of the plan deals with that."
 

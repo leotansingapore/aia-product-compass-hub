@@ -94,7 +94,7 @@ The rule of small gestures:
 3. No sales attached: purely about the relationship
 4. Genuine: you actually care about the thing you're acknowledging
 
-A "good luck to her today" text on the day of a daughter's piano recital fits all four. A big bouquet feels transactional, and turning up in person intrudes.
+A "good luck to her today" text on the day of a daughter's piano recital fits all four. A big bouquet feels transactional, and turning up at the recital intrudes.
 
 Done consistently, small gestures build a reputation. The FC who remembered a daughter's birthday gets recommended to the other parents in that client's circle, because the card told the client "this person pays attention."
 

@@ -21,7 +21,7 @@ tags: [next-60-days, week-10, new-fc, case-study, weekly-rhythm, top-producer]
 1. A top producer works about 45 productive hours a week: roughly half new business, a third relationship and referral work, and the rest systems.
 2. Protect the fixed blocks: Monday calling, the meeting windows, the Friday review and 30 minutes of Sunday prep.
 3. Keep systems work under 20% of the week. When it grows past that, it's usually hiding you from calls and closes.
-4. Read for 15 minutes every day. That's 62.5 hours a year, and it compounds.
+4. Read for 15 minutes every working day. That's 62.5 hours a year, and it compounds.
 
 ## Why study the weekly rhythm
 
@@ -117,9 +117,9 @@ The fix: protect the calling block. Turn notifications off, close every browser 
 
 ### Failure 2: saying yes to every reschedule
 
-A prospect asks to move Tuesday at 2pm to Thursday at 4pm, and you agree. After six weeks of that your grid is gone. You can't find calling time and the Friday review keeps getting bumped.
+A prospect asks to move Tuesday at 2pm to Monday at 10am, the middle of your calling block, and you agree. After six weeks of that your grid is gone. You can't find calling time and the Friday review keeps getting bumped.
 
-The fix: offer two alternatives that fit your grid, such as "Tuesday at 2 or Thursday at 11 both work for me, which suits you better?" Most people will simply pick one. Someone with a genuine clash will tell you.
+The fix: offer two alternatives that fit your grid, such as "Wednesday at 2 or Thursday at 11 both work for me, which suits you better?" Most people will simply pick one. Someone with a genuine clash will tell you.
 
 ### Failure 3: systems work spreads
 
@@ -164,7 +164,7 @@ The Year-5 motivators explain why top producers keep going. The four pillars are
 
 | Pillar | What it means | What it looks like day to day |
 |---|---|---|
-| 1. Desire | Three questions: what do you want, how will you get it, and how badly do you want it? | Your Year-5 sentence from today's exercise. If you can't answer it, discipline alone won't carry you. |
+| 1. Desire | Three questions: what do you want, how will you get it, and how badly do you want it? | Your Year-5 sentence from today's exercise. If you can't answer it yet, come back to it at Month 12, because discipline alone won't carry you to Year 5. |
 | 2. Mental resilience | Sometimes you slow down to speed up: reading, CE, roleplays. | 15 minutes of reading a day over 250 working days adds up to 62.5 hours a year. |
 | 3. Physical resilience | Exercise, sleep and eating well. Your mental energy is capped by your physical energy. | Cutting sleep to fit in two more calls tonight usually costs you more in tomorrow's focus and judgement. |
 | 4. Discipline | The Monday block, the Friday review and Sunday prep, whatever your mood. | The weekly system above. It's what keeps the week running when motivation has run out. |
@@ -186,7 +186,7 @@ What 62.5 hours a year of professional reading gives you:
 ## Do this today
 
 1. Put your own week next to the sample schedule. Find the one or two blocks you're missing (usually the Monday calling block or the Friday review) and put them in your calendar from next week.
-2. Fix a 15-minute reading slot at the same time every day: with morning coffee (the business pages and a chapter of a book on advising or selling), on your commute (a podcast or audiobook), or before sleep (a book, not a screen). "I'll read when I can" doesn't work.
+2. Fix a 15-minute reading slot at the same time every working day: with morning coffee (the business pages and a chapter of a book on advising or selling), on your commute (a podcast or audiobook), or before sleep (a book, not a screen). "I'll read when I can" doesn't work.
 3. On the back of your Day 3 scorecard, which you'll fill in tomorrow, write one sentence: "Five years from now, what will keep me caring on a Wednesday in Month 59?" If the answer is "I don't know yet," keep the question and come back to it at Month 12. Plenty of advisers who leave in Years 3 to 5 never found an answer.
 
 ## Sources

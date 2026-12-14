@@ -86,7 +86,7 @@ Often the right move is to keep the old policy, because the cash value matters, 
 
 ### Case A: outdated CI cover (helps)
 
-The client has $200K of CI cover bought in 2014. They're now 42 with two kids, and the household depends on their income. The existing plan pays on major-stage illness only. Supplement it with a modern multi-stage CI plan at $500K and keep the old one, because it still covers something. Total premium goes up, and the cover goes up by a lot more.
+The client has $200K of CI cover bought at 28. They're now 42 with two kids, and the household depends on their income. The existing plan pays on major-stage illness only. Supplement it with a modern multi-stage CI plan at $500K and keep the old one, because it still covers something. Total premium goes up, and the cover goes up by a lot more.
 
 ### Case B: too much cover for a life stage that's over (helps)
 
@@ -164,7 +164,7 @@ How to say it:
 
 ### Pattern 5: an old whole-life with high cash value and low cover
 
-- What they own: a whole-life from the 1990s. The sum assured of $100K to $300K looked big then and looks small in 2026. The cash value has built up over 20 to 30 years.
+- What they own: a whole-life from the 1990s. The sum assured of $100K to $300K looked big then and looks small in 2026. The cash value has built up over about 30 years.
 - The flaw: a lot of money sits in a policy whose cover no longer matches the client's life, and the premiums keep going in for little extra benefit.
 - Path A, keep it and top up: make the whole-life paid-up so premiums stop and the value built so far stays in the policy. Add modern protection on top, such as term cover and multi-claim CI, to bring the total up to what the client needs today.
 - Path B, surrender and redeploy: surrender the old whole-life, put the released cash into an accumulation plan and buy term cover separately. This only works if the cash released beats what the old policy would be worth over the client's remaining horizon, so run the projection both ways. For a participating policy, use the LIA illustration rates of 3.00% and 4.25% a year, and tell the client neither rate is guaranteed.

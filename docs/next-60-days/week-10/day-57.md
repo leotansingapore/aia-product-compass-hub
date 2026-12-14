@@ -46,7 +46,7 @@ Touchpoints fall into four types, and a good year uses all of them.
 | Type | What it is | How often |
 |---|---|---|
 | Review | Portfolio reviews, annual check-ins, and formal meetings where you go through the client's plan and talk about changes | At least once or twice a year, and quarterly for A-tier clients (the ABC tiers from [Day 3](/learning-track/next-60-days/day/3): A has a strong relationship and strong buying power, B has one of those, C bought once) |
-| Value | Articles, videos and short summaries you send because this particular client will find them useful, with no sales angle. A newsletter blast doesn't count. | 4 to 6 a year, light and picked for the person |
+| Value | Articles, videos and short summaries you send because this particular client will find them useful, with no sales angle. A newsletter blast doesn't count. | 2 to 4 a year, light and picked for the person |
 | Celebration | Birthdays, anniversaries, promotions, a new baby, a new home, a graduation, acknowledged personally | As they happen, usually 2 to 4 a year per client |
 | Reach-out | Following up on life events: a parent's illness a week later, layoffs in their industry, settling into a new house | As things come up, 1 to 3 a year. These often mean the most because nobody expects them. |
 
