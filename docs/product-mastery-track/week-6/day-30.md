@@ -35,7 +35,7 @@ The script:
 
 ### Disclosure 2: 50% reduction at 75 + termination at 80
 
-> *"From your 75th birthday renewal date, the basic-benefit insured amounts reduce by 50%. The policy itself terminates at age 80."* [PS p.3, p.14] For the optional benefits, check the current AIA product summary for when they end.
+> *"From your 75th birthday renewal date, the basic-benefit insured amounts reduce by 50%. The policy itself terminates at age 80."* [PS p.3, p.14] The optional benefits end at that same 75th-birthday renewal [PS p.2].
 
 This is critical for older prospects:
 
@@ -108,7 +108,7 @@ This is verbatim MAS language. Recite it word-for-word when applicable.
 
 [PS p.12]
 
-## Pre-existing conditions: guaranteed issue ≠ covered for claims
+## Pre-existing conditions: no medical check-up ≠ covered for claims
 
 This is the most-misunderstood compliance point:
 
@@ -125,7 +125,7 @@ BUT:
 The five items above (yearly-renewable / not-guaranteed renewable, premium not guaranteed, age-75 step-down + age-80 termination, pre-existing exclusion, 14-day free-look) need to be in the prospect's awareness. Cover each item with every client before they sign, and use the reframe when the client raises it as a concern:
 
 - **"Not guaranteed renewable"** → reframe: this is standard for accident plans across the market, AIA can re-price with 31 days' notice, same as every competitor. The trade-off is no medical check-up at the start, though AIA still reviews and accepts each application. Compare it on benefits and premium, not on renewal terms alone.
-- **"Benefits reduce at 75, policy terminates at 80"** → reframe: the high-utility years are precisely the working/family-responsibility years before 75. By 75 most retirees have hospital plans + savings to absorb minor accidents. The age-80 cut-off is when accident plans across the market typically taper anyway.
+- **"Benefits reduce at 75, policy terminates at 80"** → reframe: the high-utility years are precisely the working/family-responsibility years before 75. The age-80 cut-off is when accident plans across the market typically taper anyway.
 - **"Pre-existing conditions excluded"** → reframe: pre-existing exclusion is universal across accident plans. The distinction worth flagging: no medical check-up is needed to apply, but any claim arising from a pre-existing condition is excluded. Ask about existing conditions and explain clearly which claims would not be paid.
 - **"14-day free-look"** → disclose it plainly as the client's right to review the policy and cancel; if they want time to think, give them that time and follow up.
 
@@ -133,7 +133,7 @@ The five items above (yearly-renewable / not-guaranteed renewable, premium not g
 
 # Part 2: Direct Close, SQS Workflow, AIA+ Self-Claim Handoff
 
-Close is one sentence: *"Plan 1, 2, 3, or 4?"*. SQS paperwork is the lightest in the AIA stack: SingPass, no medical, no FHR for Plans 1-3. Post-sale, every PA claim processed within days via PayNow becomes a referral-quality moment. PA is a service-relationship product, not a one-off.
+Close is one sentence: *"Plan 1, 2, 3, or 4?"*. SQS paperwork is the lightest in the AIA stack: SingPass, no medical, no FHR for Plans 1-3. Post-sale, every PA claim AIA pays out becomes a referral-quality moment. PA is a service-relationship product, not a one-off.
 
 By the end of Part 2 you should be able to deliver the close cleanly, run SQS without notes, demo the AIA+ self-claim app, and book the post-sale claim-handoff service.
 
@@ -200,8 +200,8 @@ Class 3-4 loads the premium ~75% above Class 1-2.
 | Scenario | Action |
 |---|---|
 | Cancer (pre-existing) | Submit the application (no medical check-up; acceptance is still subject to AIA's underwriting), and disclose the claim exclusion clearly |
-| Active medical condition | Issue policy, disclose claim exclusion |
-| Recent A&E history | Issue policy. Claim eligibility depends on whether condition is pre-existing |
+| Active medical condition | Submit the application, disclose claim exclusion |
+| Recent A&E history | Submit the application. Claim eligibility depends on whether condition is pre-existing |
 
 The discipline: issuance ≠ claim eligibility. Make this crystal clear.
 
@@ -211,8 +211,7 @@ Demo at point of sale. The 5-minute claim demo is the AIA differentiator:
 
 1. Snap a photo of receipt
 2. Submit via AIA+ app
-3. AIA pays out via PayNow
-4. Usually within a few working days
+3. Once AIA approves the claim, payment can go straight to the client's PayNow
 
 > *"These are real claim approvals from actual clients: TCM, chiropractor, $14.50, $156. Submit your receipt through the AIA+ app and AIA assesses the claim; once approved, payment can go straight to your PayNow."* [Video 10]
 
@@ -237,7 +236,7 @@ Solitaire PA is a service-relationship product. Set up the rhythm at delivery:
 
 A senior FC running this discipline produces:
 
-- **3-5 Solitaire PA cases per week** (always paired with HSGM)
+- **3-5 Solitaire PA cases per week** (always paired with a hospital plan review)
 - **70%+ first-appointment close rate**, highest in the AIA stack
 - **~90% Plan 3 or Plan 4 attach rate** (after 4×/7× framing)
 - **1-2 PA claims processed per week per book** (the relationship-deepener)
@@ -271,7 +270,7 @@ Accident plan case studies. Solitaire PA is the lowest-friction close in the AIA
 
 | Case | Prospect type | Anchor | Headline receipt |
 |---|---|---|---|
-| **S1** | Young Singlife client paying $200/mo for wrong coverage | Cancel wrong plan, redirect to basic medical | $200/mo Singlife death/TPD/CI cancelled → $36/mo SPA + HSGM (basic medical) |
+| **S1** | Young Singlife client paying $200/mo for wrong coverage | Review wrong plan, redirect to basic medical | $200/mo Singlife death/TPD/CI cancelled → $36/mo SPA + HSGM (basic medical) |
 | **S2** | Plan 1 vs Plan 2 upsell | Plan tier upgrade | $12/mo more → 2.5× cover for death/disability/dismemberment + more reimbursement |
 | **S3** | Parents accident coverage | Multi-generational accident cover | $740+/yr accident plan for both parents, covers fall-related injuries MediShield doesn't |
 
@@ -284,7 +283,7 @@ Accident plan case studies. Solitaire PA is the lowest-friction close in the AIA
 > **TLDR**
 > - Young working adult, **<$1K in savings, no dependants, no accident or hospital plan**
 > - Singlife agent had him buy a **$200/mo Death/TPD/CI plan**, structurally wrong for his situation
-> - Leo's recommendation: **cancel the Singlife plan (save $200/mo), buy SPA + HSGM at $36/mo** (covers the actual gap)
+> - Leo's recommendation: **buy SPA + HSGM at $36/mo** (covers the actual gap), and review the Singlife plan with the switching disclosure before any cancellation (up to $200/mo saved)
 > - **Attack: responsible advisor frame. What they need is basic medical and accident coverage at his stage of life, not Death/TPD/CI without dependants.**
 
 ### The structural problem

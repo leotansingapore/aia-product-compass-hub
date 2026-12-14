@@ -59,7 +59,7 @@ S&P500 10-year volatility:    ~21%
 Frequency of 1-in-20-yr event over 40 yrs:  twice in their lifetime
 
 APA international portfolio volatility:    ~11%
-2 standard deviations:                     ~20% drawdown
+2 standard deviations:                     ~22% drawdown
 ```
 
 The script:
@@ -75,7 +75,7 @@ Then the discipline angle, cushion first:
 | Factor | Impact |
 |---|---|
 | Currency risk | ~1% USD depreciation per year vs SGD over the past two decades; global funds inside APA carry currency risk too |
-| US estate tax | Up to 40% above USD 1M threshold |
+| US estate tax | Up to 40% on US assets above a USD 60,000 exemption |
 | US dividend withholding (foreigners) | 30% |
 
 > *"If you hold US stocks directly, US estate tax can apply to amounts above a USD 60,000 exemption, at rates up to 40%. Singapore has no estate duty; for your own case, check with a tax adviser.*
@@ -126,7 +126,7 @@ The trial close at the end lets the prospect tell you whether the service piece 
 >
 > *The bonuses (5% from year 10, 8% from year 21) keep coming for as long as you keep paying your regular premiums.*
 >
-> *At $12k/year premium, by roughly year 34 the cumulative bonuses pass the cumulative charges. From there on, the net economics flip in your favour. At the minimum $2.4k/year premium, that crossover sits closer to year 40."*
+> *At $12k/year premium, by roughly year 34 at the 4% illustrated rate (about year 38 at 8%) the cumulative bonuses pass the cumulative charges. From there on, the net economics flip in your favour. At the minimum $2.4k/year premium, that crossover sits closer to year 40."*
 
 ### The vs-1%-perpetual-fee comparison:
 
@@ -142,11 +142,11 @@ You can illustrate this live with the Long-Term Investment Illustrator at **[pre
 
 !LTII Break-even Analysis, vs 1% Perpetual tab: competitor charges climb past $30,458 over 80 years while AIA's charge net of bonuses sits at $2,988, a $27,470 swing for the client, with the crossover landing at Year 17
 
-And the related "AIA fees vs AIA bonuses" view (already in Day 5's fee-attack section) makes the same point a different way. Net AIA charges hit zero around Year 33 once bonuses overtake fees: see **[Day 5: break-even fees chart](/pro-achiever/day-05/ltii-break-even-fees.png)**.
+And the related "AIA fees vs AIA bonuses" view (already in Day 5's fee-attack section) makes the same point a different way. On a $7.2K-a-year plan at 0% return, net AIA charges hit zero around Year 33 once bonuses overtake fees: see **[Day 5: break-even fees chart](/pro-achiever/day-05/ltii-break-even-fees.png)**.
 
 ### The disclosure-as-credibility move:
 
-> *"Total cost of distribution over 45 years on a $200/month plan is $6,194. That's $11 a month. You're hiring an investment consultant for $11 a month."*
+> *"On a $200/month plan the supplementary charge totals $6,194 over the first 10 years. Spread over 45 years, that's about $11 a month. You're hiring an investment consultant for $11 a month."*
 
 ---
 
@@ -200,27 +200,28 @@ Caveat to memorise: FWD's reward-band system pays *per year of premium term* and
 
 ### Surrender / withdrawal penalties (verified)
 
-- **AIA Pro Achiever IIP 10:** falls each year during the IIP (check the current AIA product summary for the exact rates), drops to **0% from year 11 onwards**.
+- **AIA Pro Achiever IIP 10:** 100% in years 1-2, falling to 5% in year 10 (product summary), drops to **0% from year 11 onwards**.
 - **Manulife (LifeFinity / similar):** Year 1–2 = 100% surrender penalty; **5–40% penalty still applies as far out as year 10**, with the Minimum Investment Period extending up to **19+ years** in some configurations.
 
 That's the structural point for IIP 10: once the 11th annual premium is paid, the IIP ends and surrender charges drop to 0%. With IIP 15 or 20 the charges run to year 15 or 20, so compare like for like.
 
-### 40-year fund value
+### Fund value at age 85
 
 ```
-AIA Pro Achiever:  ~$1.8M
-Manulife:          ~$1.6M
-Great Eastern:     ~$1.0M
-(Same 35-yr-old male, $1,000/mo for 10 yrs, 40-yr hold)
+AIA Pro Achiever:  ~$1.87M (15.6x premiums paid)
+Manulife:          ~$1.68M (14x)
+(Same 35-yr-old male, $1,000/mo for 10 yrs, value at age 85, both at 8% IIRR.
+The source has no 4% figure: show the 4% column of each BI alongside.)
 ```
 
-### Cash value on $3.6K a year paid for 15 years (AIA vs Great Eastern), *illustrative*
+### Cash value at age 65 on $3.6K a year from age 25 (AIA vs Great Eastern), *illustrative*
 
 ```
-AIA:           $661,000
-Great Eastern: $553,000
-AIA advantage: $108,000
-(Video 16 scenario: $3.6K/yr paid for 15 yrs. The video does not say at what year these values are read, so run a BI before quoting.)
+AIA:           $661,300
+Great Eastern: $553,861
+AIA advantage: $107,439
+(Competitor deck scenario: 25-yr-old male, $300/mo for 40 yrs, $144,000 paid. AIA on a 15-yr IIP at 8%;
+the GE slide does not show its rate. Run both BIs at 4% and 8% before quoting.)
 ```
 
 ### The disclosure pattern
@@ -246,16 +247,16 @@ Start with a cushion and the trial-close question from the source training:
 Then walk the math (*illustrative scenario*):
 
 ```
-Scenario A: Manulife with-dividends ($100k in over 10 yrs):
-  Final value: $490,000   (4.9x)
+Scenario A: Manulife with-dividends ($120k in over 10 yrs):
+  Value at 85 plus dividends paid: $590,028   (4.9x)
 
-Scenario B: APA with reinvested dividends ($100k in over 10 yrs):
-  Final value: $1.8 million   (18x)
+Scenario B: APA with reinvested dividends ($120k in over 10 yrs, 8% IIRR):
+  Value at 85: $1,874,100   (15.6x)
 
-Cost of taking dividends early: $1.3 million
+Cost of taking dividends early: about $1.3 million
 ```
 
-> If you're using these numbers live with a client, run a fresh AIA Pro Achiever BI alongside a current Manulife with-dividend BI to confirm the gap on the specific case. The principle (taking dividends short-circuits the bonus compounding) is the load-bearing point. The exact dollar gap will vary by age, premium, and fund mix.
+> If you're using these numbers live with a client, run a fresh AIA Pro Achiever BI (4% and 8%) alongside a current Manulife with-dividend BI to confirm the gap on the specific case. The principle (taking dividends short-circuits the bonus compounding) is the load-bearing point. The exact dollar gap will vary by age, premium, and fund mix.
 
 The script (cushion first, then walk the math, then hand the choice back):
 
@@ -333,24 +334,23 @@ When the prospect is comparing across multiple agents and looking for the best d
 
 ---
 
-## The numbers cheat sheet (Day 7)
+## The numbers cheat sheet
 
 | # | Item | Value |
 |---|---|---|
 | 1 | S&P500 10-yr volatility | ~21% |
 | 2 | S&P500 2 SD drawdown | ~42% |
 | 3 | APA international 10-yr volatility | ~11% |
-| 4 | APA international 2 SD drawdown | ~20% |
-| 5 | US estate tax | 40% above USD 1M |
+| 4 | APA international 2 SD drawdown | ~22% |
+| 5 | US estate tax (US assets held directly) | Up to 40% above USD 60,000 |
 | 6 | US dividend withholding | 30% |
-| 7 | 40-yr IRR: AIA vs Manulife vs GE *(illustrative)* | 4.99% / 4.61% / 4.42% |
-| 8 | 40-yr fund value: AIA vs Man vs GE ($1k/mo × 10 yrs) *(illustrative)* | $1.8M / $1.6M / $1.0M |
-| 9 | Cash value, $3.6K/yr paid for 15 yrs: AIA vs GE *(illustrative)* | $661k vs $553k |
+| 7 | 40-yr IRR: AIA vs Manulife vs GE | No source figure: read each BI at 4% and 8% |
+| 8 | Fund value at 85: AIA vs Manulife ($1k/mo x 10 yrs, 8% only) *(illustrative)* | $1.87M / $1.68M |
+| 9 | Cash value at 65, $3.6K/yr for 40 yrs: AIA vs GE *(illustrative)* | $661k vs $554k |
 | 10 | Welcome bonus (15-yr IIP): AIA all bands, 8-48% below $12k and 63% at $12k+; Manulife and FWD below $12k *(verified)* | 8–63% / 10% / 17–21% |
 | 11 | Post-IIP supplementary charge: AIA vs FWD Invest Plus *(verified)* | 0% / 1.2% LIFELONG from Y3 |
 | 11a | FWD Invest First Max accumulation charge *(verified)* | 1.6% Y1–10 → 1.4% Y11–20 → 1.2% Y21+ |
-| 12 | Dividend trap cost (10k/yr × 10 yrs) *(illustrative)* | $1.3M |
-| 13 | 60-yr APA vs 1% iFAST / robo-advisor advantage *(illustrative)* | ~$1.2M |
+| 12 | Dividend trap cost (12k/yr x 10 yrs, to age 85) *(illustrative)* | ~$1.3M |
 
 ---
 
@@ -366,9 +366,9 @@ The four "required disclosures" on an ILP aren't there to scare the prospect. Th
 
 > *"Yes, it's not guaranteed, and honestly, that's a feature, not a bug. The alternative to non-guaranteed market returns is a guaranteed loss to inflation if you leave the money in the bank or a fixed deposit.*
 >
-> *Second thing: the 8% in our illustration is actually the MAS-imposed ceiling. We're not allowed to project higher than 8% on a Benefit Illustration. If you look at the actual historical track record on our Investing Success deck, the returns have been higher than 8% p.a. So 8% is the higher of the two rates we're required to illustrate, and 4% is the lower one. Neither is a promise. The actual result depends on how the funds perform and can be lower than both."*
+> *Second thing: the 8% in our illustration is actually the MAS-imposed ceiling. We're not allowed to project higher than 8% on a Benefit Illustration. So 8% is the higher of the two rates we're required to illustrate, and 4% is the lower one. Neither is a promise. The actual result depends on how the funds perform and can be lower than both."*
 
-Have the Investing Success & Track Record deck open (slide 4: 10-year fund performance; slide 21: 20-year back-test at 7.6% p.a., which is below 8%, so do not use the deck to claim past returns beat 8%; slide 28: AIA Global Technology 15-year DCA at 331% return). Walk them through one chart, not a lecture.
+Have the Investing Success & Track Record deck open (slide 4: 10-year fund performance; slide 21 is marked for internal use only, so do not show it; its 20-year back-test is 7.6% p.a., below 8%, so do not use the deck to claim past returns beat 8%; slide 28: AIA Global Technology 15-year DCA at 331% return). Walk them through one chart, not a lecture.
 
 ---
 
@@ -380,7 +380,7 @@ Have the Investing Success & Track Record deck open (slide 4: 10-year fund perfo
 >
 > *If you compare APA against a DIY platform with a 1% perpetual platform fee at the same 8% IIRR, APA actually pulls ahead from policy year 17 onwards because of how those bonuses compound. By year 30, APA is roughly $130K ahead on a $12K-a-year premium."*
 
-Refer the prospect to the APA-vs-DIY year-17 crossover table in the Investing Success deck (slide 40). The supplementary charge is the price you pay early to access bonuses that DIY platforms cannot replicate.
+Refer the prospect to the APA-vs-DIY year-17 crossover table in the Investing Success deck (slide 40). It is an 8%-only, non-guaranteed run, so show the client's own BI at 4% and 8% beside it. The supplementary charge is the price you pay early to access bonuses that DIY platforms cannot replicate.
 
 ---
 
@@ -422,7 +422,7 @@ The 14-day free-look exists and is real. Explain it at the point of sale to ever
 
 > *"Totally fair. The way I'd suggest it though: let's just get the signature in today. You don't even have to make payment immediately, payment can come in next month. And after the policy is issued, AIA gives you a 14-day free-look window. If you cancel in that window, AIA refunds your premium adjusted for any change in the value of the funds and less any medical fees, so you could get back less than you paid, never more.*
 >
-> *So really, the cost of signing today is zero: you keep the option to walk away for 14 more days. The cost of waiting is the application doesn't go in, we lose a few days, and we have to do this conversation again. Want to lock it in and use the free-look window as your thinking time?"*
+> *So really, signing today still leaves you the option to walk away within the 14 days, on the refund terms I just explained. The cost of waiting is the application doesn't go in, we lose a few days, and we have to do this conversation again. Want to lock it in and use the free-look window as your thinking time?"*
 
 The move: sign today, keep the 14-day off-ramp as their security blanket. The free-look stops being a defensive disclosure and starts being a tool to bridge a "let me think" into a signature.
 
@@ -436,11 +436,11 @@ The illustration shows both 4% and 8%. The prospect will almost always probe.
 
 > *"Right, it's not guaranteed. Two things on that.*
 >
-> *One, MAS only allows us to project up to a maximum of 8% on a Benefit Illustration. We can't show you a number higher than that, even if the actual track record is higher.*
+> *One, MAS only allows us to project up to a maximum of 8% on a Benefit Illustration. We can't show you a number higher than that.*
 >
-> *Two, past returns on this fund don't tell us what the next 20 years will bring. That's why the illustration shows both 4% and 8%, and the 4% line deserves as much attention as the 8% one. So when we show you 8% in the illustration, we're already showing you the conservative version of what's been delivered historically. The real number can land higher than what's on this page."*
+> *Two, past returns on this fund don't tell us what the next 20 years will bring. That's why the illustration shows both 4% and 8%, and the 4% line deserves as much attention as the 8% one. The real number can land above 8%, below 4%, or anywhere between."*
 
-Have the Investing Success deck ready (slide 4 for 10-year cross-fund returns; slide 21 for the 20-year 7.6% back-test; slide 28 for the AIA Global Tech DCA back-test). Drop the verbatim *"don't look at the 4%. 4% is really on the conservative side"* only if the prospect anchors on the 4% line.
+Have the Investing Success deck ready (slide 4 for 10-year cross-fund returns; slide 28 for the AIA Global Tech DCA back-test; slide 21 is internal use only, so do not show it). Never tell a client to ignore the 4% line; walk through both.
 
 ---
 
@@ -458,7 +458,7 @@ Most "walk away" moments are managed-expectation moments.
 
 > *"That's actually exactly the reason APA fits you: compared to DIY stocks, ETFs, or concentrating in one industry / one country, APA is significantly safer. It's globally diversified across countries, sectors, and asset classes. Think of it as a diversified fund portfolio that aims for higher long-term returns than fixed deposits, with less concentration risk than picking single stocks, though returns aren't guaranteed and it can fall in value.*
 >
-> *Markets do go up in the long run. And because you're young, your time horizon is the asset. The drawdown matters far less when you're not selling at the bottom."*
+> *Markets have historically recovered over the long run, though that isn't guaranteed. And because you're young, your time horizon is the asset. The drawdown matters far less when you're not selling at the bottom."*
 
 **"I can't afford the minimum"**
 

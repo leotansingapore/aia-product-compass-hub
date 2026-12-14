@@ -49,11 +49,11 @@ The drawings below are the ones that close cases consistently across hundreds of
 
 6. **The Term vs Life comparison**: Term costs less, and if the difference is invested, the projected value may exceed the life plan's cash value, depending on returns, which are not guaranteed
 
-   !Hand-drawn Term vs Life comparison: lower term premium, the savings reinvested compound to a figure above the life plan's cash value
+   !Hand-drawn Term vs Life comparison: lower term premium, the savings reinvested may compound to a figure above the life plan's cash value
 
 7. **The AIA-vs-S&P-500 / DIY structural list**: no US estate tax, SGD policy, secondary insured, death benefit of at least premiums paid less withdrawals (not a capital guarantee), multi-fund stewardship
 
-   !Hand-drawn AIA-vs-S&P-500 structural advantages list: no dividend tax, no estate tax, no FX risk, secondary insured, capital-guaranteed floor, multi-fund stewardship
+   !Hand-drawn AIA-vs-S&P-500 structural advantages list: no dividend tax, no estate tax, SGD policy, secondary insured, death-benefit floor (not a capital guarantee), multi-fund stewardship
 
 8. **The Welcome + Loyalty bonus stack**: 15% / 18% / 20% over Y1-3, then 5% Y10-20, 8% Y21+, with the absolute dollar totals ($18K, $23K type receipts) circled at the bottom
 
@@ -316,7 +316,7 @@ That's the on-screen shock. Now move to paper for the deeper walkthrough: the pr
 
 Pull out a piece of paper. Most prospects have *never* sat down and calculated their actual retirement number. Make them guess first, then reveal. A shocked brain is the only brain that buys.
 
-> **Note on the numbers below:** all worked examples use a 25-year-old prospect retiring at 65 (40-year horizon) with $3K/month of desired retirement income (in today's dollars) and a 2.5% inflation assumption. **Verify the actual figures in iPOS at quote time** for the specific prospect's age, premium tier, and IIRR assumption. The numbers move with all three.
+> **Note on the numbers below:** all worked examples use a 25-year-old prospect retiring at 65 (40-year horizon) with $3K/month of desired retirement income (in today's dollars) and a 3% inflation assumption. **Verify the actual figures in iPOS at quote time** for the specific prospect's age, premium tier, and IIRR assumption. The numbers move with all three.
 
 Anchor first:
 
@@ -336,13 +336,13 @@ Today: $3,000/month
 
 **Step 2: Inflate to retirement age**
 
-> *"That's in today's money. Inflation runs at about 2.5% per year. You're 25, retiring at 65. That's 40 years. Want to guess what $3,000 today looks like at 65?"*
+> *"That's in today's money. Inflation runs at about 3% per year. You're 25, retiring at 65. That's 40 years. Want to guess what $3,000 today looks like at 65?"*
 
 Let them guess. They'll say $4K, $5K, $7K. Then reveal:
 
 ```
 Today: $3,000/month
-At 65: ~$10,000/month   (2.5% inflation × 40 years)
+At 65: ~$10,000/month   (3% inflation × 40 years)
 ```
 
 > *"Roughly $10K a month at 3% inflation, just to keep the same lifestyle you have today."*
@@ -372,10 +372,10 @@ Now divide that pot by the years between now and retirement. Have them calculate
 Let them work it out:
 
 ```
-$2,400,000 ÷ 40 ÷ 12 = $5,400/month in bank savings
+$2,400,000 ÷ 40 ÷ 12 = $5,000/month in bank savings
 ```
 
-> *"$5,000 a month in cash savings. Mr Prospect, what's your current income? What are your expenses? Is $5,400/month of pure savings even realistic?"*
+> *"$5,000 a month in cash savings. Mr Prospect, what's your current income? What are your expenses? Is $5,000/month of pure savings even realistic?"*
 
 It almost never is. Sit with that for a moment. Then defuse with humour. Agreeability climbs when they laugh:
 
@@ -383,12 +383,12 @@ It almost never is. Sit with that for a moment. Then defuse with humour. Agreeab
 
 Then the relief:
 
-> *"With a proper investing plan, we can reduce that down to roughly $1,000 a month. Same retirement number. One-fifth of the monthly commitment. That's why investing isn't just a good-to-have. It's a must-have."*
+> *"With a proper investing plan, that can come down to roughly $1,000 a month, about one-fifth, if the plan earns AIA's 8% illustrated rate. At the 4% illustrated rate it takes far more, and neither rate is guaranteed. That's why investing isn't just a good-to-have. It's a must-have."*
 
 ```
 Cash savings only           Proper investing plan
 ------------                ------------
-$5,400/month for 40 years   $1,000/month for 40 years
+$5,000/month for 40 years   $1,000/month for 40 years
 ```
 
 ### Procrastination: the cost of starting late
@@ -453,17 +453,17 @@ Wait for the answer. Most arrive at "leave it inside." Confirm with the math:
 
 The 5% dividend yield reveal:
 
-> *"At about a 5% dividend yield on $2.4M, the plan pays you roughly $10K/month, exactly the income you wanted. The fund aims to pay 4 to 5% a year, but the payout and the capital are not guaranteed. Payouts can come out of capital and reduce the unit price, so the capital can fall."*
+> *"At a 4 to 5% dividend yield on $2.4M, the plan would pay roughly $8K to $10K a month, close to the income you wanted. The fund aims to pay 4 to 5% a year, but the payout and the capital are not guaranteed. Payouts can come out of capital and reduce the unit price, so the capital can fall."*
 
 The three-birds-one-stone close:
 
 > *"So with the same plan, you kill three birds with one stone.*
 >
-> *One, you get the $10K/month retirement income for life.*
+> *One, you can draw that retirement income for as long as the fund keeps paying.*
 >
 > *Two, you draw the income without selling down the plan on a fixed schedule, though the capital value is not guaranteed and can fall.*
 >
-> *Three, when you pass on, that $2.4M becomes the inheritance for your kids and loved ones. It's not 'either income or legacy'. It's both."*
+> *Three, when you pass on, whatever the plan is worth then becomes the inheritance for your kids and loved ones. It's not 'either income or legacy'. It's both."*
 
 Then hand it back instead of selling:
 
@@ -473,9 +473,9 @@ Let them react. Most prospects need a beat. Let them.
 
 ### The bridge into Phase 3
 
-The retirement math has now made *investing* (not bank savings) the only realistic path: $1,000/mo invested vs $5,400/mo saved, capital preserved, legacy preserved. The next move is to hand them the implementation question.
+The retirement math has now made *investing* (not bank savings) the only realistic path: $1,000/mo invested vs $5,000/mo saved, capital kept invested, legacy planned. The next move is to hand them the implementation question.
 
-> *"So that's the case for investing: same retirement number, one-fifth the monthly commitment, capital preserved, legacy preserved. The question now isn't *whether* to invest. It's *how*. Because most people who try to do this themselves run into very specific problems, and that's what we want to walk through next."*
+> *"So that's the case for investing: same retirement number, one-fifth the monthly commitment if returns hold up, capital kept invested, legacy planned. The question now isn't *whether* to invest. It's *how*. Because most people who try to do this themselves run into very specific problems, and that's what we want to walk through next."*
 
 That's the bridge.
 
@@ -562,9 +562,9 @@ The conceptual sell is done in Phase 3. Phase 4 is where you show the projected 
 
 !Long-Term Investment Illustrator: 25-year-old saving $1,000/month, Policy Growth tab showing $2.1M policy value by 65 at 8% IIRR, total cash benefits $7.5M against $468K premiums paid, 16.05× total
 
-Pull up the illustrator on the agreed monthly amount (from the Phase 2 whiteboard, that was $1,000/mo). Walk the prospect through the projected values year by year, anchoring the 5% dividend yield assumption.
+Pull up the illustrator on the agreed monthly amount (from the Phase 2 whiteboard, that was $1,000/mo). Walk the prospect through the projected values year by year, showing the 8% and 4% illustrated rates side by side.
 
-> *"Here's what $1,000/month looks like in the illustrator. Total premium going in: about $468,000. Projected policy value at 65 at the illustrated 8% return: about $2.1 million. If the fund paid 5% a year on $2.1M, that would be close to $9K a month. The fund aims for 4 to 5%, and neither the dividends nor the capital are guaranteed."*
+> *"Here's what $1,000/month looks like in the illustrator. Total premium going in: about $468,000. Projected policy value at 65 at the illustrated 8% return: about $2.1 million, and here is the much lower figure at the illustrated 4% return. If the fund paid 4 to 5% a year on $2.1M, that would be about $7K to $9K a month. The fund aims for 4 to 5%, and neither the dividends nor the capital are guaranteed."*
 
 ### Cost-of-delay shock (anchor the urgency on illustrator numbers)
 
@@ -589,16 +589,16 @@ You can demonstrate how flexible the plan is by playing around with the illustra
 
 ### Dividend mode: the post-IIP mechanic
 
-Once the **IIP ends** (year 11 onwards on a 10-year IIP; dividends are reinvested during the IIP) you can switch the plan into **dividend mode** by moving from the Adventurous Index Fund (the accumulation default) into **GDIF, the Global Dynamic Income Fund**. 
+Once the **IIP ends** (year 11 onwards on a 10-year IIP; dividends are reinvested during the IIP) you can switch the plan into **dividend mode** by moving from the accumulation fund (for example the Adventurous Index Fund, if it suited the client's risk profile) into **GDIF, the Global Dynamic Income Fund**. 
 
 - Dividends pay out quarterly
 - Capital stays invested
 - The plan can keep paying while the policy is in force, but the dividend rate and frequency are not guaranteed and dividends may be paid out of capital
 - The death benefit transfers to the next generation
 
-However, it would be more fruitful for the client to only withdraw the dividends eventually at retirement, once the policy value has accumulated to a sizeable amount.  The more they delay dividends, the higher the monthly dividends become. 
+However, it would be more fruitful for the client to only withdraw the dividends eventually at retirement, once the policy value has accumulated to a sizeable amount.  The more they delay dividends, the higher the monthly dividends can become. 
 
-> *"You don't have to decide right now whether you want to start drawing at 55, 60, or 65. The longer you delay, the better the dividends. We can flip the switch when the time comes."*
+> *"You don't have to decide right now whether you want to start drawing at 55, 60, or 65. The longer you delay, the larger the dividends can be. We can flip the switch when the time comes."*
  
 
 ### AIA vs DIY: the five reframes that pre-empt the cross-shopping objection
@@ -615,7 +615,7 @@ Then walk through the five reframes. Have the prospect's actual DIY setup in you
 
 > *"If you're buying S&P 500 or any US-listed ETF, you're holding USD exposure. USD has been weakening recently. Over 40 years, currency movement on $2.4M is not small. That's where 20-30% of your wealth can quietly disappear if SGD strengthens against USD long-term.*
 >
-> *APA is SGD-denominated, and the underlying funds run hedging strategies, so the bulk of currency fluctuation gets absorbed at the fund level, not your statement. You don't carry the FX risk personally."*
+> *APA is SGD-denominated, so you are not converting currency yourself. Some underlying funds hedge currency and some do not, so FX moves can still show up in a fund's returns; check each fund's summary."*
 
 #### 2. No US dividend withholding tax
 
@@ -698,9 +698,9 @@ This is the move that lands the bonus structure emotionally:
 
 Let them guess. Most pick the $6,360 because it's the bigger upfront number. Then reveal:
 
-> *"Actually, the recurring one is bigger. If you keep paying premiums to 65, the Special Bonus alone adds up to about $25,800 on this tier. And here's the part most people don't see: if you appoint a secondary insured, the policy can continue after you pass on, up to the original maturity date, and the Special Bonus keeps being paid only as long as premiums keep being paid. So it's not $45K once. It's $45K + another $45K for the next generation. That's $90K of bonuses on a single policy."*
+> *"Actually, the recurring one is bigger. If you keep paying premiums to 65, the Special Bonus alone adds up to about $25,800 on this tier. And here's the part most people don't see: if you appoint a secondary insured, the policy can continue after you pass on, up to the original maturity date, and the Special Bonus keeps being paid only as long as premiums keep being paid. So if the next generation keeps paying premiums, the Special Bonus can keep adding up for them too."*
 
-> *"That bonus stack is what DIY platforms structurally can't replicate. Plus the dividend $10K/month we already worked out. Plus the $2.4M capital being preserved. All on the same plan."*
+> *"That bonus stack is what DIY platforms structurally can't replicate. Plus the dividend income we already worked out, if the fund keeps paying. Plus the capital staying invested, though its value is not guaranteed. All on the same plan."*
 
 This is the value-stack moment, not a re-pitch. It reinforces the choice they just made AND surfaces facts they haven't been told.
 
@@ -712,7 +712,7 @@ If the prospect raises *"but doesn't APA have higher charges than [competitor]?"
 >
 > *Competitors? They typically have lower charges in the first 10 years, but a perpetual platform fee (around 1% per year) that NEVER stops. On a $1M portfolio that's $10K/year. Over 60 years of holding the plan, that's hundreds of thousands of dollars of charges. APA's curve: the supplementary charge stops once the 11th annual premium is paid, but the fund management charge and any benefit charge continue for as long as you hold the plan. Their curve flips the other way: low-ish early, escalating in absolute terms for life."*
 
-Don't bring this up unless they probe it. Leading with charges shifts the conversation away from value.
+Don't lead with this comparison unless they probe it. The charges themselves are still shown in Phase 5 before the application is signed.
 
 ### Two paths after the option close
 
@@ -723,7 +723,7 @@ Don't bring this up unless they probe it. Leading with charges shifts the conver
 
 ## Phase 5: Quotation + Application (8-10 min)
 
-Open iPOS+, configure the policy on screen, and walk them through the quotation.  We normally pick the 100% [Adventurous Index Fund](https://www.aia.com.sg/en/our-products/save-and-invest/aia-funds-information/aia-fund-price/aia-adventurous-index-fund) -
+Open iPOS+, configure the policy on screen, and walk them through the quotation.  When it matches the client's fact-find risk profile, we often pick the 100% [Adventurous Index Fund](https://www.aia.com.sg/en/our-products/save-and-invest/aia-funds-information/aia-fund-price/aia-adventurous-index-fund) -
 1. lowest management fee of around 1% p.a (improves returns in the long term)
 2. Contains a globally diversified mix of various ETFs 
 ### Walk the quotation
@@ -869,7 +869,7 @@ Frame the decision as a binary, not a yes/no on a product:
 | Learn everything yourself | Hire expert to manage it |
 | Waste money + time learning | Low distribution cost (about $26/mo) |
 | Emotional stress | Proven AIA track record |
-| High DIY fees | Free advisor support (me) |
+| High DIY fees | Advisor support (me), no extra fee |
 | Trial-and-error | Peace of mind |
 
 > *"Most people choose B. There's nothing wrong with A. It's just that B is a good starting point. If you become very confident at investing later, you can always do A on the side. But for now, B is the cleanest way to get started."*
@@ -908,7 +908,7 @@ This reinforce the close even further
 
 **1. Start early**
 
-> *"I have clients who started at 45, putting in $1,000/month. Seems high, right? But they're only getting back $500K. You're starting at 25, putting in $600/month, and at the illustrated rate the projection is about $1.4 million, though that is not guaranteed."*
+> *"I have clients who started at 45, putting in $1,000/month. Seems high, right? But at the 8% illustrated rate they're projected to get back about $500K. You're starting at 25, putting in $600/month, and at the same rate the projection is about $1.4 million. Both are much lower at the 4% rate, and neither is guaranteed."*
 
 **2. Save first, spend later**
 

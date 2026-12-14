@@ -9,7 +9,7 @@ tags: [product-mastery-track, week-7, platinum-wealth-venture]
 ---
 # Day 3: The Math + The Q&A: Healthcare Cost Angle, Color-Coded Review, Top 5 Questions
 
-> **Today's frame:** Move from problem-painting to problem-pricing. The healthcare angle works because pre-retirees already feel the pain. Naming it as $412K converts vague worry into a sharp number. The asset-vs-expense reframe gives the client a way out. The color-coded policy review shifts the FC from product-pitcher to portfolio-doctor. Then memorise the five questions every prospect asks.
+> **Today's frame:** Move from problem-painting to problem-pricing. The healthcare angle works because pre-retirees already feel the pain. Naming it as about $230K converts vague worry into a sharp number. The asset-vs-expense reframe gives the client a way out. The color-coded policy review shifts the FC from product-pitcher to portfolio-doctor. Then memorise the five questions every prospect asks.
 
 Part 1 covers the healthcare angle and policy review numbers. Part 2 covers the top 5 questions.
 
@@ -17,7 +17,7 @@ Part 1 covers the healthcare angle and policy review numbers. Part 2 covers the 
 
 # Part 1: The Numbers: Healthcare Angle + Color-Coded Policy Review
 
-Loss aversion is roughly twice as strong as gain motivation, which is the conversion lever for pre-retirees. The healthcare angle ($412K lifetime premium) is loss made specific. The Color-Coded Policy Review (Green = Keep, Orange = Optimize, Red = Restructure / Surrender) makes the recommendation visual. Both convert PWV from a product into a portfolio decision.
+Loss aversion is roughly twice as strong as gain motivation, which is the conversion lever for pre-retirees. The healthcare angle (about $230K lifetime premium) is loss made specific. The Color-Coded Policy Review (Green = Keep, Orange = Optimize, Red = Restructure / Surrender) makes the recommendation visual. Both convert PWV from a product into a portfolio decision.
 
 By the end of Part 1 you should be able to recite the healthcare premium escalation numbers, deploy the asset-vs-expense reframe, classify any existing policy as Green/Orange/Red, and quote the PWV fee architecture cold.
 
@@ -29,9 +29,9 @@ This is the single most powerful emotional driver for pre-retirees. Every client
 
 The opener:
 
-> *"Mr Tan, are you aware that based on your HealthShield Gold Max A-Plan, from age 55 to age 85, you will spend a total of $412,000 just to pay for this hospitalization plan premium?"*
+> *"Mr Tan, are you aware that based on your HealthShield Gold Max A-Plan, from age 55 to age 85, you will spend a total of about $230,000 just to pay for this hospitalization plan premium, at today's rates?"*
 
-[Video 2, Video 23]
+[HSGM Product Summary v8.7 premium table: MediShield Life plus Plan A additional premium, ages 55 to 84]
 
 The pain reinforcement:
 
@@ -41,25 +41,25 @@ The pain reinforcement:
 
 ## The asset-vs-expense reframe (the conversion)
 
-> *"Instead of paying this $400,000 to the insurer as an expense, what if we set this money aside today to build an asset for yourself? You'd generate enough income to pay for your hospitalization plan premium AND have excess for your lifestyle AND leave the capital to your family when you pass on."*
+> *"Instead of paying this $230,000 to the insurer as an expense, what if we set this money aside today to build an asset for yourself? It can generate income to help pay your hospitalization plan premium, may leave some excess for your lifestyle, and aims to leave the capital to your family when you pass on. None of that is guaranteed."*
 
-> *"If the fund keeps paying a dividend yield near 6%, the payouts could go a long way toward these premiums. Dividends are not guaranteed, can be cut, and may be paid out of capital, so let us look at the 4% and 8% illustrations together."*
+> *"If the fund keeps paying dividends, the payouts could go a long way toward these premiums. Dividends are not guaranteed, can be cut, and may be paid out of capital, so let us look at the 4% and 8% illustrations together."*
 
 The math:
 
 ```
-$412,000 of HSGM premium over 30 years (age 55-85)
+About $230,000 of HSGM A premium over 30 years (age 55-85, today's rates)
 vs
-$400K or more invested in PWV, if dividends hold near 6% (not guaranteed)
+A lump sum in PWV, shown at the illustration's 4% and 8% p.a. before fund charges (not guaranteed)
 =
-PWV income that COVERS the HSGM premium AND has excess for lifestyle AND preserves capital for family
+PWV income that can cover the HSGM premium, may leave excess for lifestyle, and aims to preserve capital for family
 ```
 
 ## The "if you downgrade to public" pre-emption
 
 If the prospect threatens to downgrade hospital cover:
 
-> *"Once you downgrade to public, the cost drops, for yourself. But what about for your wife? Now we're looking at $600,000 for both of you."*
+> *"Once you downgrade to public, the cost drops, for yourself. But what about for your wife? On the A-Plan, the two of you are looking at about $460,000."*
 
 The number doubles. Most prospects rebound.
 
@@ -67,10 +67,10 @@ The number doubles. Most prospects rebound.
 
 | Item | Value |
 |---|---|
-| HSGM A lifetime premium (age 55-85) | **~$412,000** [Video 2, 23] |
-| HSGM A current annual at age 55 | ~$565/year |
-| HSGM A annual at age 90 | ~$3,006/year |
-| Lifetime hospital premium range across plan types | **$91,000-$171,000 per person** [Video 23] |
+| HSGM A lifetime premium (age 55-85, MediShield Life included, today's rates) | **~$230,000** [HSGM PS v8.7 premium table] |
+| HSGM A current annual at age 55 | ~$3,290/year ($903 MediShield Life + $2,387 Plan A) |
+| HSGM A annual at age 90 | ~$14,006/year ($2,826 MediShield Life + $11,180 Plan A) |
+| Lifetime hospital premium range across plan types (age 55-85) | **about $73,000 (B Lite) to $230,000 (A) per person** [HSGM PS v8.7] |
 | Premium escalation cadence | Every 2-3 years per AIA repricing cycle |
 
 ## The Color-Coded Policy Review (Green / Orange / Red)
@@ -107,9 +107,9 @@ Premium savings examples [Video 19]:
 
 Examples (real client cases from Video 19):
 - **NTUC whole life**: yielding 1.07% on long-held policy
-- **GE Living Assurance**: $48K cash value vs $50K death after 29 years (protection essentially gone)
-- **Pro Achiever ILP**: $2,800 growth over 7 years (~1.4% IRR)
-- **Prudential**: cost of insurance escalation ($11/$1K at 55 → $67/$1K at 69)
+- **GE Living Assurance**: $48K cash value vs $50K death after 29 years
+- **Pro Achiever ILP**: $2,800 growth over 7 years on $33,600 paid at $4,800/year (about 2% IRR)
+- **Prudential**: cost of insurance $11 per $1K at 55, $67 per $1K at 69
 
 The reframe script:
 
@@ -162,7 +162,7 @@ Sample Benefit Charges (per S$1,000 SAR, annual):
 
 | # | Item | Value |
 |---|---|---|
-| 1 | HSGM A lifetime premium | ~$412,000 |
+| 1 | HSGM A lifetime premium (age 55-85, MediShield Life included) | ~$230,000 |
 | 2 | Top-up Premium Charge | 3% per top-up |
 | 3 | Supplementary Charge | 3.60% p.a. (5-year term; 2.9% for single premium and 2-year), first 7 years only |
 | 4 | Welcome Bonus (top tier, $42K+) | 12% cumulative (3% / 4% / 5% across Y1 / Y2 / Y3) |
@@ -175,7 +175,7 @@ Sample Benefit Charges (per S$1,000 SAR, annual):
 | 11 | Min regular premium | S$18,000/year annual (S$9K semi / S$4.5K qtr / S$1.5K mo) |
 | 12 | Min top-up | S$1,000 |
 | 13 | Min policy value after partial withdrawal | S$10,000 |
-| 14 | Conservative dividend projection | 6% (always project at this) |
+| 14 | Projection rates | 4% and 8% p.a. before fund charges, as in AIA's illustration; always show both |
 | 15 | Historical fund yield (AIA Global Adventurous Income) | ~7% p.a. since inception |
 | 16 | Secondary Insured max age at appointment | 75 |
 
@@ -201,7 +201,7 @@ By the end of Part 2 you should be able to deliver each answer in under 60 secon
 
 The discipline:
 - **Always say "not guaranteed"**
-- Always project at 6%, never 7% or 8%
+- Project only at the illustration's 4% and 8% p.a. before fund charges, and always show both
 - Show real client payouts when possible
 
 ## Q2: "What happens to my money if I die?"
@@ -231,7 +231,7 @@ This is the single most reassuring fact about PWV. Always emphasise.
 
 ## Q4: "How are the dividends paid out?"
 
-**A:** Quarterly. Two options:
+**A:** Dividends may be paid quarterly, at the rate and frequency AIA decides; neither is guaranteed. Two options:
 
 ### Option A: Cash payout
 - Paid via PayNow NRIC/FIN (cheque for corporate owners or multiple trustees or assignees); payouts under S$50 are reinvested, and AIA sets the payout frequency
@@ -273,8 +273,8 @@ Per S$1,000 of Sum-at-Risk per year. Sample at age 55 male: $7.12; female: $5.22
 **A:** Three reasons:
 
 1. **Capital floor**: FD is protected by SDIC up to limits but has no insurance death benefit; PWV pays the higher of premiums paid (less withdrawals) or policy value on death while the policy is in force; the capital itself is not guaranteed and can be lost on surrender
-2. **Yield**: 6% PWV vs 2.85% FD = about $6,300 extra a year on $200K capital, if the dividend holds (not guaranteed). Over 20 years, ~$300K of lost compounding
-3. **Reset risk**: FDs roll at the prevailing rate; SIBOR drops, your income drops. PWV dividend frequency is quarterly and PWV dividends can also change or be cut with market conditions, so this is a trade-off between a guaranteed FD rate and a higher but non-guaranteed payout.
+2. **Yield**: show the client's illustration at 4% and 8% p.a. before fund charges (not guaranteed) against the FD's 2.85%. At 4%, after charges, PWV can end below the FD; at 8% it ends well above
+3. **Reset risk**: FDs roll at the prevailing rate; SIBOR drops, your income drops. PWV dividends may be paid at the frequency AIA decides and can also change or be cut with market conditions, so this is a trade-off between a guaranteed FD rate and a higher but non-guaranteed payout.
 
 [Source: Video 30]
 

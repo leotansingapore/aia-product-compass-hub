@@ -9,7 +9,7 @@ tags: [product-mastery-track, week-6, solitaire-pa]
 ---
 # Day 4: Defence + Expansion: Top 5 Objections + Total Wealth Bucket 4
 
-> **Today's frame:** Surface frequency, not probability. The FC's claim book is the proof. Then position Solitaire PA as Bucket 4 in the Total Wealth four-bucket model, always paired with HSGM in a basic-medical conversation.
+> **Today's frame:** Surface frequency, not probability. The FC's claim book is the proof. Then position Solitaire PA as Bucket 4 in the Total Wealth four-bucket model, always paired with a hospital plan review in a basic-medical conversation.
 
 Part 1 covers the 5 objections. Part 2 covers Total Wealth four-bucket positioning and family expansion.
 
@@ -29,7 +29,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 **The script (cushion → reframe → trial close):**
 
-> *"Totally fair, and I respect that, you're not someone who takes silly risks. The thing is, "accident" by definition means unexpected. Recreational sports, insect bites, food poisoning, kitchen cuts: none of that is reckless. Across my book of clients I'm processing one or two accident claims every single week. These are careful people, right up until something landed they didn't see coming. Worth at least seeing the numbers?"* [Video 5, Video 6]
+> *"Totally fair, and I respect that, you're not someone who takes silly risks. The thing is, "accident" by definition means unexpected. Recreational sports, insect bites, food poisoning, kitchen cuts: none of that is reckless. Across the agency I'm with, accident claims come in every single week. These are careful people, right up until something landed they didn't see coming. Worth at least seeing the numbers?"* [Video 5, Video 6]
 
 **The conviction:**
 - The definition of accident excludes intentionality
@@ -58,7 +58,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 ## Objection 3: "PA is cheap, not worth a separate appointment"
 
-**The frame:** Don't sell PA standalone. Bundle with HSGM in a basic-medical conversation.
+**The frame:** Don't sell PA standalone. Bundle it into a basic-medical conversation with the hospital plan review.
 
 **The script (from Video 9):**
 
@@ -75,7 +75,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 **The script (cushion → frequency proof → trial close):**
 
-> *"That's a good question, and I appreciate you wanting to see the data. Honestly, probability is the wrong lens. Frequency is the right one. Across my entire book of clients, the accident plan is the policy I claim on the most. My senior colleagues process accident claims like these every week: TCM visits, chiropractor, food poisoning, polyclinic stitches. The claim screenshots range from S$14.50 to S$156. Death and TPD claims are the rare ones. Accident claims are the routine ones. Mind if I show you a few real claims, with the client details removed?"* [Video 5, Video 10]
+> *"That's a good question, and I appreciate you wanting to see the data. Honestly, probability is the wrong lens. Frequency is the right one. Across the agency I'm with, the accident plan is the policy clients claim on most often. My senior colleagues process accident claims like these every week: TCM visits, chiropractor, food poisoning, polyclinic stitches. The claim screenshots range from S$14.50 to S$156. Death and TPD claims are the rare ones. Accident claims are the routine ones. Mind if I show you a few real claims, with the client details removed?"* [Video 5, Video 10]
 
 **The conviction:**
 - Frequency > probability. Show real claims, not statistics.
@@ -113,7 +113,7 @@ Direct close. Don't elaborate.
 
 # Part 2: Total Wealth Four-Bucket + Family Expansion
 
-Solitaire PA sits as Bucket 4 in the Total Wealth four-bucket model, always sold paired with HSGM (Bucket 3). For prospects already covered on Buckets 2-3 with thin life cover, Solitaire PA's partial-disability cover is the only place lose-ONE events get paid. The Plan 2+ family hook (10% off Star Protector Plus for kids until 21) turns PA into a multi-generational entry point.
+Solitaire PA sits as Bucket 4 in the Total Wealth four-bucket model, always sold alongside a hospital plan review (Bucket 3). For prospects already covered on Buckets 2-3 with thin life cover, Solitaire PA's partial-disability cover is the only place lose-ONE events get paid. The Plan 2+ family hook (10% off Star Protector Plus for kids until 21) turns PA into a multi-generational entry point.
 
 By the end of Part 2 you should be able to draw the Total Wealth four-bucket diagram from memory, recommend the right bundle per prospect (HSGM + Solitaire PA + family riders), and surface the Star Protector Plus family-conversion hook.
 
@@ -223,7 +223,7 @@ The script:
 
 1. **Never sell Solitaire PA standalone.** Pair it with a hospital plan review in a basic-medical conversation, and never replace an existing hospital plan without the switching disclosure.
 2. **Push Plan 2+ for parents**: Star Protector Plus 10% discount unlocks at Plan 2.
-3. **Layer with GPP/PLP for partial-disability cover**: the Monthly Disability Care rider is the unique selling point.
+3. **Layer with GPP/PLP for partial-disability cover**: the Schedule of Indemnity pays single losses; add the Monthly Disability Care rider only when the fact-find shows the need.
 4. **Don't replace existing employer GPA**: layer Solitaire PA UNDER it.
 5. **Cite frequency, not probability**: your own claim book is the strongest evidence.
 

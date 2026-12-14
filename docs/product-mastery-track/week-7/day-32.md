@@ -17,7 +17,7 @@ Part 1 covers the 16-point Discovery. Part 2 covers the 7-phase pitch flow.
 
 # Part 1: The Fact-Find: 16-Point Discovery Deep Dive
 
-Run the full 16-point checklist every time, even when the client seems impatient. Use SingPass in the meeting. Never accept "I'll send you my policies later." Every data point you skip becomes a hole in your proposal that the client uses to delay.
+Run the full 16-point checklist every time, even when the client seems impatient. Use SingPass in the meeting. If the client would rather send their policies later, agree a specific date and follow up. Every data point you skip becomes a hole in your proposal that the client uses to delay.
 
 By the end of Part 1 you should be able to: deliver the SingPass-in-meeting move fluently, run the 16-point checklist in 15-20 minutes, identify the household decision-maker, and walk away with everything Phase 5 (Gap Analysis) needs.
 
@@ -195,7 +195,7 @@ This is THE moment the client feels the cost of doing nothing. Walk the gap:
 
 > *"$4,000 desired minus $1,400 CPF Life equals $2,600 monthly gap. That's $31,200 per year."*
 
-> *"At 3% in fixed deposits, you'd need $1,040,000 to generate that $2,600 per month. At an illustrative 6%, you'd need about $520,000 for the same $2,600, but fund dividends are not guaranteed, can be cut or paid out of capital, and the capital itself can fall, unlike a fixed deposit."*
+> *"At 3% in fixed deposits, you'd need $1,040,000 to generate that $2,600 per month. At the 8% rate in AIA's illustration you'd need about $390,000, and at its 4% rate about $780,000, but both rates are before fund charges and not guaranteed, dividends can be cut or paid out of capital, and the capital itself can fall, unlike a fixed deposit."*
 
 The inflation reframe (always include):
 
@@ -205,13 +205,13 @@ The inflation reframe (always include):
 
 The Capital Requirement Spectrum:
 
-| Capital | At an illustrative 6% fund dividend (not guaranteed, capital at risk) | At 3% FD |
-|---|---|---|
-| $200K | $1,000/month | $500/month |
-| **$400K** | **$2,000/month** | $1,000/month |
-| $600K | $3,000/month | $1,500/month |
-| $800K | $4,000/month | $2,000/month |
-| $1M | $5,000/month | $2,500/month |
+| Capital | At the illustrated 8% (before fund charges, not guaranteed, capital at risk) | At the illustrated 4% (same caveats) | At 3% FD |
+|---|---|---|---|
+| $200K | $1,333/month | $667/month | $500/month |
+| **$400K** | $2,667/month | $1,333/month | $1,000/month |
+| $600K | $4,000/month | $2,000/month | $1,500/month |
+| $800K | $5,333/month | $2,667/month | $2,000/month |
+| $1M | $6,667/month | $3,333/month | $2,500/month |
 
 Pause. Let it land. **Don't pitch PWV here.**
 
@@ -235,7 +235,7 @@ Three moves:
 
 ### 1. Summarise 3 specific findings
 
-> *"Three things came out of today: [gap of $2,600/month], [no liquidity in CPF], [your existing policies, which we will review side by side, including what you would lose by changing them]."*
+> *"Three things came out of today: [gap of $2,600/month], [limited liquidity in CPF], [your existing policies, which we will review side by side, including what you would lose by changing them]."*
 
 Specific numbers. Not vague summaries.
 

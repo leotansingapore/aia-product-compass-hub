@@ -139,7 +139,7 @@ Open    →   First-Line-Defence → Pain      →   Value-Stack →   Price-Anc
 | 8. Two-option close | 3 min | Plan A or Plan B picked |
 | **Total** | **~28 min** | **8+ small yeses** |
 
-Phase 4 annual limit (Plan A): S$2M at an AIA Partner Facility, S$1.35M at an Extended Partner Facility and S$1M elsewhere (Plan B: S$1.2M at an AIA Partner Facility, otherwise S$1M; B Lite: S$300,000). On Plan A, the 13 months of pre- and post-hospitalisation cover needs an AIA preferred provider; otherwise it is 100 days.
+Phase 4 annual limit (Plan A): S$2M if hospitalised under an AIA preferred provider, otherwise S$1M (Plan B: S$1.2M with an AIA preferred provider, otherwise S$1M; B Lite: S$300,000). On Plan A, the 13 months of pre- and post-hospitalisation cover needs an AIA preferred provider; otherwise it is 100 days.
 
 ## Phase 3: Establishing pain (the script)
 
@@ -197,10 +197,10 @@ Giving them control while you set up iPOS lowers resistance more than a hard tra
 
 Verify in iPOS at quote time. These move with each rate update. Approximate bands:
 
-| Plan | Young adult cash band |
+| Rider (cash, only if recommended from the fact-find) | Young adult cash band |
 |---|---|
-| HSG Max A (private) | S$70–S$80/month |
-| HSG Max B (public A-class) | S$15-S$16/month |
+| AIA Max VitalHealth Pro A with Cancer Care Pro and Emergency Care Pro (on HSG Max A) | S$70-S$80/month |
+| AIA Max VitalHealth Pro B (on HSG Max B) | S$15-S$17/month |
 
 Plus a small MediSave shortfall for young Plan A, paid in cash with the application: S$10/year at age next birthday 1 to 25 (S$310 premium against the S$300 Additional Withdrawal Limit) and S$99/year at 26 to 30.
 

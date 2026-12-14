@@ -72,7 +72,7 @@ If the prospect has $200,000 single-claim CI in GPP today, the gap is $200K-$600
 
 > *"The calculators are just a crutch. The main important thing is the questioning."* [Video 4]
 
-Use the DBR (Don't Buy Insurance Again) calculator only as visual confirmation of what the questions surfaced. Don't lead with it.
+Use the DBR calculator (the coverage gap calculator) only as visual confirmation of what the questions surfaced. Don't lead with it.
 
 ## Statistics to deploy when prospects push back
 

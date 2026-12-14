@@ -53,7 +53,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 - Dual-spouse meeting = same content delivered once, both sides aligned
 - Offering to meet both signals confidence and respects the household decision-maker
 
-**Sources:** Video 30, and this is why Phase 1 of Day 2 ("Is there anyone else who's involved in financial decisions?") matters at the meeting start
+**Sources:** Video 30, and this is why Phase 3 of Day 2 ("Is there anyone else who's involved in financial decisions?") matters at the meeting start
 
 ---
 
@@ -90,13 +90,13 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 
 **The conviction:**
 - Capital floor on death is contractual (re-emphasise)
-- Yield differential = $7,000/year on $200K capital = ~$300K over 20 years (Video 30)
+- Show the range: at the 4% illustration PWV can end below an FD; at 8% it ends well above. Neither illustrated result is guaranteed
 - FD reset risk: when SIBOR drops, income drops
 - PWV returns and any dividends can fall and are not guaranteed; never claim they are more stable than FD rates
 
 **Numbers:**
-- FD vs PWV: 2.5% vs 6% conservative on $200K = **$7,000 annual differential**
-- Over 20 years compounding: **~$300K delta** [Video 30]
+- Brochure case, S$50,000 a year for 5 years: policy value at year 21 is **S$371,900 at 4%** and **S$767,200 at 8%** (before fund charges, not guaranteed) [Brochure p.6]
+- The same premiums in an FD at 2.5% would reach about **S$400,000** by year 21
 
 **Sources:** Video 30, [PS p.1, Section 3.1]
 
@@ -115,11 +115,11 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, n
 **The conviction:**
 - Delay cost is real and computable
 - Funding mechanism (CPF OA excess at 55) requires timing alignment
-- 1-year delay on 5-year staggered plan = ~$60K loss at year 21
+- 1-year delay on 5-year staggered plan = about one year's growth lost; size it from the client's illustration at 4% and 8%
 
 **Numbers:**
-- 1-year delay impact on year-21 policy value: **~$60K loss** [Video 30]
-- This compounds: 2-year delay ≈ $120K-$130K loss
+- One year's growth in the brochure case, years 16 to 21: about **S$43,900 a year at 8%** (S$547,600 to S$767,200) and **S$10,100 a year at 4%** (S$321,400 to S$371,900), neither guaranteed [Brochure p.6]
+- A 2-year delay costs about two years of that growth
 - Funding mechanism timing reference: Day 1 Part 2 Panel 7, CPF OA excess unlocks at 55
 
 **Sources:** Video 30, Video 4 (PWV Drawing Concept, for funding mechanism timing)
@@ -170,10 +170,10 @@ Real-meeting yield findings (from Video 19):
 
 | Policy | True yield |
 |---|---|
-| **Pro Achiever ILP** ($67K paid over 7 years → $74K) | about 2.5% to 3% IRR (premiums paid over 7 years, not on day one) |
+| **Pro Achiever ILP** ($33,600 paid over 7 years at $4,800/year, now about $36,400) | about 2% IRR (premiums paid over 7 years, not on day one) |
 | **NTUC whole life** (long-held) | 1.07% |
-| **GE Living Assurance** ($48K cash vs $50K death after 29 years) | Protection essentially gone |
-| **Prudential** | Cost of insurance escalation $11/$1K at 55 → $67/$1K at 69 |
+| **GE Living Assurance** | $48K cash value vs $50K death benefit after 29 years |
+| **Prudential** | Cost of insurance $11 per $1K at 55, $67 per $1K at 69 |
 
 These are real client cases. Discuss only the client's own policy figures from its documents, and never characterise another insurer or its products.
 
@@ -189,7 +189,7 @@ The math comparison:
 ```
 Hold scenario (continue Pro Achiever):
   $4,800/year × next 6 years = $28,800 more in
-  Projected fund value at age 65: ~1.5-2% IRR continues
+  Projected fund value at age 65: if its ~2% IRR so far continues (not guaranteed)
   
 Restructure scenario (surrender + redeploy into PWV):
   Surrender charge today (calculate)
@@ -221,9 +221,9 @@ The script:
 
 Surrender proceeds + freed-up monthly premiums become the funding source for the new PWV.
 
-> *"By restructuring these three policies, you'll free up about $9,000 per year in premiums. That funds part of the new plan without any new money out of pocket."*
+> *"By restructuring these three policies, you'll free up about $9,000 per year in premiums. That funds part of the new plan; the rest comes from your own savings."*
 
-The plan funds itself.
+The plan is part-funded this way; the client's own savings cover the rest.
 
 ---
 
@@ -233,10 +233,10 @@ The reframe of "I can't afford new premium":
 
 ```
 Before restructure:
-  $4,800/year, Pro Achiever (IRR about 2.5% to 3%)
+  $4,800/year, Pro Achiever (IRR about 2%)
 + $2,400/year, NTUC whole life (yielding 1.07%)
-+ $1,800/year, GE Living Assurance (protection essentially gone)
-= $9,000/year going into low-return legacy plans
++ $1,800/year, GE Living Assurance ($48K cash value vs $50K death benefit)
+= $9,000/year going into legacy plans
 
 After restructure (surrender + redeploy):
   $X surrender proceeds → PWV top-up
@@ -246,7 +246,7 @@ After restructure (surrender + redeploy):
 = Part-funds a $40K to $50K/year PWV; years 1 to 3 still need about $31K to $41K/year from the client's own savings, shown line by line
 ```
 
-This is the funding mechanism that makes PWV "self-funding."
+This is the funding mechanism that part-funds PWV from money the client already has.
 
 ## When NOT to restructure
 

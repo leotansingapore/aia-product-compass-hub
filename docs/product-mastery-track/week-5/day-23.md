@@ -19,13 +19,13 @@ Part 1 covers the numbers. Part 2 covers the top 5 client questions.
 
 HSGM's premium has two layers: MediSave-payable (base + AIA top-up, capped by AWL) and cash-only (the rider). Lead the quote with the cash component. The 90-cent example makes the deductible memorable; the worked example on brochure page 9 makes pre-authorisation matter.
 
-By the end of Part 1 you should be able to: explain the MediSave / cash split correctly (no "fully MediSave-payable" claim), draw the deductible / co-insurance / cap structure on a whiteboard, recite the brochure-page-9 Tom worked example from memory, and quote Cancer Care Pro outpatient ceilings without notes.
+By the end of Part 1 you should be able to: explain the MediSave / cash split correctly (no "fully MediSave-payable" claim for Plan A or the rider), draw the deductible / co-insurance / cap structure on a whiteboard, recite the brochure-page-9 Tom worked example from memory, and quote Cancer Care Pro outpatient ceilings without notes.
 
 ---
 
 ## The premium structure (MediSave AWL + cash)
 
-HSGM premium has two layers. The FC who quotes "fully MediSave-payable" is wrong:
+HSGM premium has two layers. The FC who quotes "fully MediSave-payable" for Plan A or the rider is wrong:
 
 | Component | Source of payment |
 |---|---|
@@ -143,8 +143,8 @@ Optional add-on to AIA Max VitalHealth Pro A:
 
 | Item | HSG Max A | HSG Max B | HSG Max B Lite |
 |---|---|---|---|
-| Annual claim limit (at an AIA Partner Facility) | S$2,000,000 | S$1,200,000 | S$300,000 |
-| Annual claim limit (otherwise) | S$1,000,000 (S$1,350,000 at an Extended Partner Facility) | S$1,000,000 | S$300,000 |
+| Annual claim limit (with an AIA preferred provider) | S$2,000,000 | S$1,200,000 | S$300,000 |
+| Annual claim limit (otherwise) | S$1,000,000 | S$1,000,000 | S$300,000 |
 | Pre/post window (with preferred provider) | 13 months / 13 months | 12 months / 12 months (public); 100 days each (private) | 100 days each |
 | Extra cover for 30 critical illnesses | S$100,000 | S$75,000 | S$50,000 (per policy year) |
 | Living donor organ transplant | S$60,000 | S$40,000 | S$20,000 (per organ) |
@@ -159,7 +159,7 @@ Optional add-on to AIA Max VitalHealth Pro A:
 
 | # | Item | Value |
 |---|---|---|
-| 1 | Annual limit HSG A | S$1,000,000 (S$1,350,000 at an Extended Partner Facility, S$2,000,000 at an AIA Partner Facility) |
+| 1 | Annual limit HSG A | S$1,000,000 (S$2,000,000 with an AIA preferred provider) |
 | 2 | Pre/post window | 13 months each (HSG A + preferred) |
 | 3 | Lifetime claim cap | Unlimited (HSG A + B) |
 | 4 | A-class / private deductible | S$3,500 |
@@ -227,9 +227,9 @@ By the end of Part 2 you should be able to deliver each answer in under 30 secon
 
 **A:** **No.** AIA HealthShield Gold Max has **no change in premiums after a claim**. That's stated on the brochure cover.
 
-> *"Premiums move with age and with periodic re-pricing across the whole portfolio, but they don't load up against you individually just because you claimed. That's the no change in premium after a claim feature. Premiums themselves are not guaranteed and are reviewed from time to time. If the prospect is comparing plans, show them the MOH comparison of all insurers instead of describing another insurer's pricing. (prudential.com.sg/products/health-insurance/medical/claims-based-pricing). AIA does not work that way."*
+> *"Premiums move with age and with periodic re-pricing across the whole portfolio, but they don't load up against you individually just because you claimed. That's the no change in premium after a claim feature. Premiums themselves are not guaranteed and are reviewed from time to time. If the prospect is comparing plans, show them the MOH comparison of all insurers instead of describing another insurer's pricing. (go.gov.sg/moh-compare-ip)."*
 
-If the prospect asks about pre-authorisation, explain how AIA's works: request it on the AIA+ app or at 1800 248 8000 and AIA assesses it within 3 working days. (straitstimes.com/singapore/insurer-great-eastern-pauses-pre-authorisation-certificates-for-mount-elizabeth-admissions). Mention only if the prospect cross-shops GE on the pre-auth feature.
+If the prospect asks about pre-authorisation, explain how AIA's works: request it on the AIA+ app or at 1800 248 8000 and AIA assesses it within 3 working days. (straitstimes.com/singapore/insurer-great-eastern-pauses-pre-authorisation-certificates-for-mount-elizabeth-admissions). Mention the GE news only if the prospect cross-shops GE on the pre-auth feature.
 
 [Source: Brochure p.1 + p.2, Video 4, Video 7, Video 19]
 

@@ -230,12 +230,11 @@ This is the AIA service moat. Demo live if possible:
 Show the actual process:
 1. Snap a photo of the receipt
 2. Submit through AIA+ app
-3. AIA pays out via PayNow
-4. Usually within a few working days
+3. Once AIA approves the claim, payment can go straight to the client's PayNow
 
 If possible, show **real claim screenshots** from your own book, claim amounts ranging S$14.50 to S$156, only with the client's written consent and with names, NRIC and policy numbers redacted. Concrete > abstract.
 
-> *"Through AIA, very easy. The AIA+ app has a self-claiming feature. The claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA pays you directly via PayNow, usually within a few working days. Through AIA, the whole claim can be done in the app."* [Video 4, Video 10]
+> *"Through AIA, very easy. The AIA+ app has a self-claiming feature. The claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA assesses the claim, and once approved, payment can go straight to your PayNow. Through AIA, the whole claim can be done in the app."* [Video 4, Video 10]
 
 ## Phase 7: The "Plan 1, 2, 3, or 4?" close
 

@@ -78,7 +78,7 @@ Be straight about who the plan doesn't suit. Cushion first, then the honest disq
 
 | # | Number | What it means |
 |---|---|---|
-| 1 | **S$1,000,000 to S$2,000,000** | Annual policy-year claim limit, HSG Max A: S$1M, S$1.35M at an Extended Partner Facility, S$2M at an AIA Partner Facility [Brochure p.12] |
+| 1 | **S$1,000,000 to S$2,000,000** | Annual policy-year claim limit, HSG Max A: S$1M, or S$2M if hospitalised under an AIA preferred provider [Brochure p.12] |
 | 2 | **13 months** | Pre-hospitalisation window AND post-hospitalisation window (HSG Max A with preferred provider) [Brochure p.10] |
 | 3 | **75 (next birthday)** | Last entry age. Coverage period: **lifetime** [Brochure p.12] |
 | 4 | **+55.8%** | Singapore medical inflation 2004 to 2024 [Brochure p.1] |
@@ -99,7 +99,7 @@ Reflect and bridge:
 
 Three things, in order:
 
-1. **It closes the ward-class gap.** MediShield Life is sized for B2/C-class bills and pro-rates anything above that; HSGM Max A removes pro-ration on private bills and pays up to S$1 million a year (S$1.35 million at an Extended Partner Facility, S$2 million at an AIA Partner Facility).
+1. **It closes the ward-class gap.** MediShield Life is sized for B2/C-class bills and pro-rates anything above that; HSGM Max A removes pro-ration on private bills and pays up to S$1 million a year (S$2 million if hospitalised under an AIA preferred provider).
 2. **It pays the hospital, not the client.** Lifetime, unlimited claims, no premium loading because you claimed.
 3. **It's portable for life.** Employer medical disappears with the job. HSGM follows the person, not the payroll.
 
@@ -137,7 +137,7 @@ Then make it concrete:
 
 > *"Before the hospitalisation, you need MRI scans and specialist consults. After, you need follow-up consultations and tests. Those are covered for up to 13 months on each side under HSG Max A when your hospital stay is with an AIA preferred provider. Chemotherapy drugs are covered separately under the cancer drug benefit, within its own monthly limits."*
 
-Most competitor IPs cap at 180 days pre and 365 days post. AIA's 13-month wraparound is a real differentiator. Mention it if the prospect is cross-shopping; otherwise let the picture do the work.
+Pre- and post-hospitalisation periods differ by insurer and plan, so read the other plan's product summary before you compare. AIA's 13 months either side, with an AIA preferred provider, is the figure to quote. Mention it if the prospect is cross-shopping; otherwise let the picture do the work.
 
 ## Move 3: The unlimited-lifetime claim phrase
 
@@ -151,7 +151,7 @@ Stack the headline values WITHOUT revealing price. Then ask the prospect to gues
 
 ```
 Stacked value:
-  S$2,000,000 annual claim limit (at an AIA Partner Facility; S$1,000,000 otherwise)
+  S$2,000,000 annual claim limit (with an AIA preferred provider; S$1,000,000 otherwise)
 + 13 months pre/post wraparound
 + Unlimited claims for life (resets every year)
 + No premium change after a claim
@@ -161,13 +161,13 @@ Stacked value:
 
 Then:
 
-> *"For a plan that covers up to S$2 million a year at an AIA Partner Facility, includes 13 months before and after, with unlimited claims that reset every year, how much do you think such a plan would cost per month?"*
+> *"For a plan that covers up to S$2 million a year with an AIA preferred provider, includes 13 months before and after, with unlimited claims that reset every year, how much do you think such a plan would cost per month?"*
 
 Let them guess. Most prospects anchor at **S$150–S$300/month**.
 
 Then the reveal:
 
-> *"At your age, 31 to 35 next birthday, HSG Max B for public hospitals is S$700 a year including MediShield Life, all payable from MediSave. HSG Max A for private is S$987 a year, about S$82 a month, with S$184 of it in cash. VitalHealth Pro A and Cancer Care Pro add about S$73.50 a month in cash. Premiums rise with age and aren't guaranteed."*
+> *"At your age, 31 to 35 next birthday, HSG Max B for public hospitals is S$700 a year including MediShield Life, all payable from MediSave. HSG Max A for private is S$987 a year, about S$82 a month, with S$184 of it in cash. If you need them, VitalHealth Pro A and Cancer Care Pro add about S$73.50 a month in cash. Premiums rise with age and aren't guaranteed."*
 
 The contrast between their anchor and the actual number is the conversion moment.
 

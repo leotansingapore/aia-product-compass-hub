@@ -19,7 +19,7 @@ Part 1 covers the four mandatory disclosures plus RNF-relevant phrasing. Part 2 
 
 Four items (premiums-not-guaranteed, one-IP-per-MediSave, the MAS switching disclosure, value-added-services-not-contractual) are real and need to be in the prospect's awareness, and so does the APS warning: anyone who pays for or is insured under HSGM is not eligible for the Government's Additional Premium Support. Deliver all four to every client before the application is signed, in plain words, and get each one acknowledged. Use the reframes below only when the client raises a concern afterwards.
 
-By the end of Part 1 you should be able to reframe each of the four items as objection-handling, and use the MAS switching disclosure verbatim where required.
+By the end of Part 1 you should be able to state all four items before the application is signed, every time, and reframe any that comes up earlier as an objection, and use the MAS switching disclosure verbatim where required.
 
 ---
 
@@ -97,9 +97,9 @@ The script:
 | AIA Customer Care | 1800 248 8000 |
 | Pre-authorisation processing | 3 working days [Brochure p.6] |
 
-## Reframe each of the four items as objection-handling
+## State all four before signing; reframe them when they come up
 
-The four items above are real and need to be in the prospect's awareness. But don't recite them back-to-back before iPOS authentication. That plants doubt at the wrong moment. Surface each as an objection reframe when it naturally comes up:
+The four items above are real, and every one is stated before the application is signed, every time. When an objection raises one earlier, reframe it on the spot; it is still part of the full statement before signing, and none is skipped:
 
 - **"Premiums aren't guaranteed and climb with age"** → reframe: yes, premiums step up with age. That's structural for all IP plans across all insurers, not unique to AIA. The trade-off is lifetime cover that is guaranteed to renew each year. Premiums still rise with age, and AIA can revise rates for the whole plan with 31 days' notice, so budget for that.
 - **"Only one MediSave-approved IP per person"** → reframe: that's MediSave policy, not an AIA constraint. Take a moment to verify their existing IP. Check their existing IP and any conditions it currently covers. If they switch, those conditions may not be covered under HSGM, so compare the two plans before recommending and record the switching analysis.
@@ -112,7 +112,7 @@ The four items above are real and need to be in the prospect's awareness. But do
 
 A clean close looks like one question: *"private or public?"*, followed by a smooth iPOS workflow while you reinforce value, walk through the four mandatory disclosures, and book the policy-anniversary review. The close isn't an event; it's the natural end of a meeting that was run correctly.
 
-By the end of Part 2 you should be able to deliver the two-option close cleanly in under 5 minutes, set up iPOS in front of the prospect with rider + Cancer Care Pro defaulted in, run the breakfast-comparison reframe naturally, and book the post-close review rhythm.
+By the end of Part 2 you should be able to deliver the two-option close cleanly in under 5 minutes, set up iPOS in front of the prospect with the rider, adding Cancer Care Pro only when the fact-find shows the need, run the breakfast-comparison reframe naturally, and book the post-close review rhythm.
 
 ---
 
@@ -122,7 +122,7 @@ By the end of Part 2 you should be able to deliver the two-option close cleanly 
 
 Both answers move forward. The rider is **assumed in**: never offer with-rider/without-rider as the choice (that fragments the decision and signals doubt).
 
-If the prospect picks **private** → HSG Max A + AIA Max VitalHealth Pro A + Cancer Care Pro (default).
+If the prospect picks **private** → HSG Max A + AIA Max VitalHealth Pro A, plus Cancer Care Pro if the fact-find shows the need.
 
 If the prospect picks **public** → HSG Max B + AIA Max VitalHealth Pro B (Cancer Care Pro is Pro-A only).
 
@@ -132,19 +132,17 @@ If the prospect picks **B Lite** → HSG Max B Lite + AIA Max VitalHealth Pro B 
 
 Use the time to reinforce value. The kopi-vs-cover frame:
 
-> *"While I set up the quote, quick summary. Up to S$2 million a year at an AIA Partner Facility, covered for life, 13 months either side of a hospital stay with an AIA preferred provider, you can claim every year and the limit resets. Cheaper than a daily Singaporean breakfast."*
+> *"While I set up the quote, quick summary. Up to S$2 million a year with an AIA preferred provider, covered for life, 13 months either side of a hospital stay with an AIA preferred provider, you can claim every year and the limit resets. Cheaper than a daily Singaporean breakfast."*
 
 > *"Out of curiosity, what does a typical kopitiam breakfast set you back these days? S$5 or S$6? Times 30 days, that's S$150 to S$180 a month. Your hospital plan with rider for private comes to S$[iPOS cash figure] a month at your age, about S$[that figure divided by 30] a day."*
 
 That reframe handles most price hesitations.
 
-## Cancer Care Pro: included by default
+## Cancer Care Pro: recommend it when the fact-find shows the need
 
-Don't ask "do you want Cancer Care Pro?" That fragments the decision. Default it in:
+Recommend Cancer Care Pro on Plan A only when the fact-find shows the need, explain what it adds and what it costs, and record the client's choice either way:
 
-> *"I include Cancer Care Pro on Plan A by default. It lifts your outpatient cancer drug ceilings significantly. Let me know if you want to take it out, but it's what most clients keep on."*
-
-Most clients keep it. Opt-out frames convert better than opt-in for cover decisions like this.
+> *"Based on what you told me in the fact-find, I recommend adding Cancer Care Pro on Plan A. It lifts your outpatient cancer drug ceilings significantly. It is optional and costs extra, so it's your call."*
 
 ## Quote one number: cash all-in
 
@@ -164,7 +162,7 @@ Hospitalisation Plan
     → HealthShield Gold Max
       → Plan A or B (or B Lite)
         → add AIA Max VitalHealth Pro A/B/B-Lite
-          → add Cancer Care Pro (Plan A only)
+          → add Cancer Care Pro (Plan A only, when the fact-find shows the need)
             → add Emergency Care Pro (Pro A only, optional; Pro B and B Lite already include emergency accident outpatient and ambulance cover)
 ```
 
@@ -302,7 +300,7 @@ Typical upgrade cost: often nothing in cash for B Lite to B under age 60, becaus
 | Pre-authorisation | **Recently suspended** (claim delays) | Active and routine |
 | Coverage limits | Multiple sub-limits per category | Higher per-condition limits |
 | 13-month pre/post coverage (AIA Preferred Provider) | Limited | Yes |
-| Claim limit per year | Capped lower | $1M private hospital, up to $2M at an AIA Partner Facility |
+| Claim limit per year | Capped lower | $1M private hospital, up to $2M with an AIA preferred provider |
 | Hospital network | Selected | Full panel, including premier private hospitals |
 | Doctor ratings | N/A | Rated #1 by 200+ Singapore doctors (latest poll) |
 
@@ -310,7 +308,7 @@ Typical upgrade cost: often nothing in cash for B Lite to B under age 60, becaus
 
 > *"GE P-Optimum is cheaper on the brochure, about $300 a year vs $800-1,100 for AIA's equivalent. But pull up the actual policy summary and you'll see GE has multiple sub-limits per claim category, so compare both plans' published benefit tables side by side, including how each handles pre-authorisation, using the MOH IP comparison page. That's a real exposure for anyone with elective procedures.*
 >
-> *AIA's HSGM A with the AIA Max VitalHealth Pro A rider gives you up to $1M of private hospital coverage per year ($2M at an AIA Partner Facility), active pre-authorisation, 13 months of cover before and after each event with an AIA Preferred Provider, and access to the full premier private panel. AIA was rated the highest overall IP provider in the SMA Integrated Shield Plan Providers' Ranking Survey 2022, published June 2023.*
+> *AIA's HSGM A with the AIA Max VitalHealth Pro A rider gives you up to $1M of private hospital coverage per year ($2M with an AIA preferred provider), active pre-authorisation, 13 months of cover before and after each event with an AIA Preferred Provider, and access to the full premier private panel. AIA was rated the highest overall IP provider in the SMA Integrated Shield Plan Providers' Ranking Survey 2022, published June 2023.*
 >
 > *The price difference is $500-800/year. For a mother who'll likely use the plan within the next 10-15 years, that's structurally well worth the upgrade, and arguing the lower-cost plan would only save money if you never claim, which is the opposite of why you bought the plan."*
 
@@ -323,7 +321,7 @@ Typical upgrade cost: often nothing in cash for B Lite to B under age 60, becaus
 > **TLDR**
 > - Prospect (working adult) wants to upgrade parents' hospital coverage, currently on **MediShield Life only** or basic Plan C
 > - Mother on **GE DPS** (Dependent Protection Scheme, basic group cover), token coverage at most
-> - Recommended: **B + rider for both parents** at $1.3K/yr per parent, covers what MediShield doesn't
+> - Recommended: **B + rider for both parents** at about $2,855/yr per parent aged 66-70 next birthday, covers what MediShield doesn't
 > - **Attack: most older parents are on a C-tier or no-rider plan because no one upgraded them. Adult children paying for parents' coverage is a high-LTV moment.**
 
 ### The structural gap for elderly parents
@@ -342,11 +340,11 @@ A common elderly-parent claim scenario:
 
 | Plan | Cost/yr | Coverage |
 |---|---|---|
-| MediShield Life (existing) | ~$1,000 | C / B2 ward, limited caps |
-| **AIA HSG B + rider for parent** | ~$1,300 | Up to A ward, rider reduces co-pay from 10% to 5% capped at $6K/yr (deductible still applies) |
+| MediShield Life (existing) | ~$1,326 (age 66-70 next birthday) | C / B2 ward, limited caps |
+| **AIA HSG B + rider for parent** | ~$2,855 (age 66-70 next birthday: Plan B $1,598 + Pro B $1,257) | Up to A ward, rider reduces co-pay from 10% to 5% capped at $6K/yr (deductible still applies) |
 | **AIA Solitaire PA Plan 2 for parent** | ~$372-560 | Accident reimbursement up to $3K/event |
 
-Total upgrade cost: ~$1,670-1,860/yr per parent. For two parents: ~$3,340-3,720/yr.
+Total upgrade cost: about $3,230-3,420/yr per parent. For two parents: about $6,450-6,830/yr.
 
 For a working adult earning $80K+/yr, this is a small fraction of income that translates to dramatically reduced family financial exposure on parental medical events.
 
@@ -354,9 +352,9 @@ For a working adult earning $80K+/yr, this is a small fraction of income that tr
 
 > *"Your parents are on MediShield Life only. It is sized for C and B2-class wards in public hospitals, with pro-rated payouts in higher wards and its own claim limits. The structural problem: most elderly hospital claims are bigger than MediShield's caps. A hip fracture, a stroke, a cancer diagnosis: these run $30K-$80K in private hospital, and MediShield covers maybe 30-50% of that. The rest is out of pocket, yours or theirs.*
 >
-> *Upgrade plan: B + rider for each parent, priced by age in iPOS. For a parent aged 66 to 70 next birthday it is about $2,855 a year (Plan B $1,598, Pro B $1,257), and new applications close at age 75 next birthday. The rider reduces co-insurance from 10% to 5% capped at $6,000/year (subject to preferred provider/pre-auth/A&E referral). The deductible still applies, but the co-insurance exposure is capped. Plus an accident plan at ~$200-400/yr each for fall-related coverage that the hospital plan doesn't fully address.*
+> *Upgrade plan: B + rider for each parent, priced by age in iPOS. For a parent aged 66 to 70 next birthday it is about $2,855 a year (Plan B $1,598, Pro B $1,257), and new applications close at age 75 next birthday. The rider reduces co-insurance from 10% to 5% capped at $6,000/year (subject to preferred provider/pre-auth/A&E referral). The deductible still applies, but the co-insurance exposure is capped. Plus an accident plan at ~$372-560/yr each for fall-related coverage that the hospital plan doesn't fully address.*
 >
-> *Total: about $3,340-3,720/yr for both parents at the table's figures, but get the real age-based premiums from iPOS. Versus the alternative: a single uncovered medical event in your parents' 70s costing $30K-50K out of pocket. The math is structurally one-sided."*
+> *Total: about $6,450-6,830/yr for both parents at the table's figures, but get the real age-based premiums from iPOS. Versus the alternative: a single uncovered medical event in your parents' 70s costing $30K-50K out of pocket. The math is structurally one-sided."*
 
 ---
 

@@ -33,7 +33,7 @@ Canonical premium term per PWV 3.0 PS ver 1.0 (Oct 2026) Section 2: **5 years** 
 - Existing policies maturing soon (surrendering a policy early to fund PWV is a replacement and needs the switching disclosure)
 - Lazy cash sitting in fixed deposits
 
-PWV converts these into a quarterly dividend income stream that the client can either draw down now or compound into a bigger income stream later.
+PWV converts these into a potential dividend income stream, paid at the frequency AIA decides if a dividend-paying fund is chosen, that the client can either draw down now or compound into a bigger income stream later.
 
 ## How to open the PWV conversation
 
@@ -55,7 +55,7 @@ PWV's positioning is NOT "CPF Life is bad". CPF Life is compulsory and provides 
 |---|---|---|
 | **Interest after 65** | RA savings become the CPF LIFE premium, pooled and earning interest | Policy value stays invested and can rise or fall, not guaranteed |
 | **Bequest** | Premium not yet paid out, without interest; shrinks with every payout and can reach zero | Death benefit: higher of premiums paid plus top-ups less withdrawals, or policy value, while the policy is in force |
-| **Liquidity** | None (locked) | Full liquidity after year 7 |
+| **Liquidity** | Only limited lump sum withdrawals | Full liquidity after year 7 |
 
 [PS p.1, Section 3.1]
 
@@ -80,13 +80,13 @@ The bridge:
 | 2 | **3.60% p.a.** | Supplementary Charge on Regular Premium Policy Value, monthly, **first 7 policy years only** (charged even during Premium Holiday) [PS ver 1.0 (Oct 2026) Section 5.2] |
 | 3 | **14 days** | Free-look period from receipt of policy documents [PS p.8, Section 7.3] |
 | 4 | **5 years** | Premium-paying term [PS ver 1.0 (Oct 2026) Section 2] |
-| 5 | **6% / 7%** | The AIA Global Adventurous Income Fund's average dividend yield since inception is about 7% p.a. It is not guaranteed, it is not the fund's total return, and dividends may be paid out of capital. For projections use only the 4% and 8% rates in AIA's policy illustration [Brochure p.5] |
+| 5 | **About 7%** | The AIA Global Adventurous Income Fund's average dividend yield since inception is about 7% p.a. It is not guaranteed, it is not the fund's total return, and dividends may be paid out of capital. For projections use only the 4% and 8% rates in AIA's policy illustration [Brochure p.5] |
 
 ## Target client profile
 
 - **Age 50-65** approaching retirement
 - **Has accumulated wealth** to redeploy (CPF excess, maturing endowments, legacy investments)
-- **Wants quarterly income stream** plus capital preservation for family
+- **Wants a regular income stream** plus capital preservation for family
 - **Has at least 5 years** of premium-paying capacity
 
 ## Who this plan is NOT for
@@ -148,7 +148,7 @@ Use this in training. **Never use it with a real client**. Always use the client
 | CPF Life monthly | ~S$1,760 |
 | Capital depletion | $350K / $1,760 = 198 months ≈ 16 years → balance hits zero ~age 81 |
 | ERS comparison | $472K (2x FRS) → $3,420/month (1.94x payout) |
-| PWV scenario | $40K/year × 5 years = $200K → ~$350K at 65 (illustrator) → ~$1,750/month at an assumed, non-guaranteed 6% dividend |
+| PWV scenario | $40K/year x 5 years = $200K; projected value and dividends at 65 come from her policy illustration at 4% and 8% p.a. (before fund charges), neither guaranteed |
 
 > **⚠️ FRS year-stamp note (update annually):** S$236,000 is the **projected FRS for a client turning 55 in ~2028**. Current FRS per CPF Board: **2025 = S$213K · 2026 = S$220.4K · 2027 = S$227.8K · 2028 = S$236K (projected)**. Always pull the actual FRS from cpf.gov.sg / CPF LIFE Estimator for the prospect's specific age-55 year at the start of every Drawing Concept appointment.
 
@@ -201,7 +201,7 @@ Pause. Let it land.
 > *"Three things to notice:*
 > *One: no interest for your family. The interest keeps your payouts going, but if you pass away your family gets back only the premium not yet paid out, without interest.*
 > *Two: a shrinking bequest. Every payout reduces what your kids receive, and if you live long enough it reaches zero.*
-> *Three: no liquidity. The $350K is fully locked up. If an emergency happens, you cannot touch it."*
+> *Three: limited liquidity. Only limited lump sum withdrawals are allowed, so you cannot draw on the $350K freely in an emergency."*
 
 Three things. Memorise the list.
 
@@ -216,19 +216,19 @@ Don't volunteer this. Use only if the prospect asks about ERS or topping up CPF.
 > *"Now let me draw the alternative. Same starting point: $200,000 invested over 5 years, $40,000 per year. Inside our PWV illustrator, the projected value at 65 is shown at both the 4% and 8% illustrated rates. Neither is guaranteed, and the value can end up below the $200,000 you put in.*
 >
 > *But look at the difference:*
-> *CPF Life gives you $1,760/month. If the fund paid a 6% dividend on $350K, that would be about $1,750/month, but the dividend is not guaranteed and can be cut or paid out of capital.*
+> *CPF Life gives you $1,760/month. Your PWV illustration shows the dividend income at both 4% and 8%. Neither figure is guaranteed, and the dividend can be cut or paid out of capital.*
 > *CPF Life: no interest for your family. PWV: dividends continue, though they are not guaranteed.*
 > *CPF Life: a bequest that shrinks with every payout. PWV: capital guaranteed on death, the higher of account value or capital invested.*
-> *CPF Life: no liquidity. PWV: capital fully liquid after 7 years."*
+> *CPF Life: limited liquidity. PWV: capital fully liquid after 7 years."*
 
 Sketch:
 ```
                 CPF Life    PWV
-Capital:        $350K       $350K
-Monthly:        $1,760      $2,041
-Post-65 growth: 0%          continues
+Capital:        $350K       $200K paid in
+Monthly:        $1,760      per illustration, 4% and 8%
+Post-65 growth: earns interest  invested, not guaranteed
 Bequest at 85:  $0          higher of premiums or value
-Liquidity:      None        Full after Year 7
+Liquidity:      Limited     Full after Year 7
 ```
 
 ### Panel 6: The Retirement Income Gap chart
@@ -237,17 +237,18 @@ Liquidity:      None        Full after Year 7
 >
 > *CPF Life gives you $1,760. Your existing Manulife plan gives you $500 from age 70. Your Prudential plan gives you another $500. That's $2,760.*
 >
-> *Your gap is $2,240/month. At an assumed 6% yield, which is not guaranteed, that gap needs about $448,000 in capital. At 3% in fixed deposits, it needs about $896,000. At 1%, about $2.7 million."*
+> *Your gap is $2,240/month, about $26,880 a year. At the illustration's 8% rate that needs about $336,000 in capital; at its 4% rate, about $672,000. Neither rate is guaranteed. At 3% in fixed deposits, it needs about $896,000. At 1%, about $2.7 million."*
 
 Capital Requirement Spectrum:
 
 | Yield | Capital for $2K/month |
 |---|---|
-| 6% (assumed, not guaranteed) | **$400,000** |
+| 8% (illustrated, before fund charges, not guaranteed) | **$300,000** |
+| 4% (illustrated, before fund charges, not guaranteed) | **$600,000** |
 | 3% (fixed deposit) | $800,000 |
 | 1% (savings) | $2,400,000 |
 
-Make this point carefully: a 6% dividend would need half the capital of a 3% deposit, but the deposit rate is fixed while the dividend is not guaranteed and may be paid out of capital, which reduces what you invested.
+Make this point carefully: the illustrated rates are before fund charges and not guaranteed, while the deposit rate is fixed. Dividends may also be paid out of capital, which reduces what you invested.
 
 ### Panel 7: The Funding Mechanism (the "no new money" reveal)
 
@@ -257,9 +258,9 @@ This is the panel that turns the close.
 >
 > *Year 1, 2, 3: you fund $40K from cash.*
 > *Year 4: your $144K OA excess unlocks at 55, that funds the next year.*
-> *Year 5: surrender value from your old endowment that matures at 56.*
+> *Year 5: maturity proceeds from your old endowment that matures at 56.*
 >
-> *The plan funds itself from resources you already have."*
+> *Resources you already have fund the plan."*
 
 The funding priority (memorise), using each source once it is available:
 1. **CPF OA excess** at 55, withdrawn to cash first (PWV premiums are cash only)
@@ -268,7 +269,7 @@ The funding priority (memorise), using each source once it is available:
 
 The clinching line:
 
-> *"You don't need new money to fund this plan. The plan funds itself from resources you already have."*
+> *"You don't need new money to fund this plan. Resources you already have fund it."*
 
 ---
 
@@ -280,27 +281,31 @@ These appear across multiple panels. Drill them cold:
 
 > *"CPF Life is an annuity, not a savings account."*
 
-> *"Three things to notice: no interest for your family, a shrinking bequest, no liquidity."*
+> *"Three things to notice: no interest for your family, a shrinking bequest, limited liquidity."*
 
 > *"Your $144,000 excess at 55 is your ammunition."*
 
 > *"If you pass away while the policy is in force and your account value has dropped below your invested capital, say to $150,000 in a market crash, your family still receives the higher amount, $200,000, less any withdrawals. If you surrender, you receive the policy value."*
 
-> *"You don't need new money to fund this plan. The plan funds itself from resources you already have."*
+> *"You don't need new money to fund this plan. Resources you already have fund it."*
 
-> *"Taking dividends from year 1 starts at about $200/month on the first $40,000 and grows as each premium goes in. Reinvesting them may build a larger income later. Both assume a 6% dividend that is not guaranteed. Same capital, two different lifestyles. Which one fits your needs?"*
+> *"Taking dividends from year 1 gives you an income that grows as each premium goes in. Reinvesting them may build a larger income later. Your illustration shows both at 4% and 8%, and neither is guaranteed. Same capital, two different lifestyles. Which one fits your needs?"*
 
 ## The dividend ladder (Panel 6 reference)
 
-| Capital invested | Year-1 dividend at 6% (annual) | Monthly equivalent |
-|---|---|---|
-| $40,000 | $2,400 | $200 |
-| $80,000 | $4,800 | $400 |
-| $120,000 | $7,200 | $600 |
-| $160,000 | $9,600 | $800 |
-| $200,000 | $12,000 | $1,000 |
+AIA's brochure case: Adam pays S$100,000 a year for 5 years, 70% in the AIA Global Adventurous Income Fund, and takes dividends in cash. At the 8% illustrated return (before fund charges):
 
-[Video 4]
+| Policy year | Annual dividend at 8% | Monthly equivalent |
+|---|---|---|
+| 1 | S$5,499 | about S$458 |
+| 2 | S$10,904 | about S$909 |
+| 3 | S$16,220 | about S$1,352 |
+| 4 | S$21,126 | about S$1,761 |
+| 5 | S$25,901 | about S$2,158 |
+
+At the 4% illustrated return (dividend payout of 4% p.a.) the same case pays S$276,545 in total over years 1 to 25, against S$629,775 at 8%. Neither is guaranteed. For a client, show both rates from their own illustration.
+
+[Brochure p.7; Video 4]
 
 ## When NOT to draw the 7 panels
 

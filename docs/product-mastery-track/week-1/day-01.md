@@ -81,7 +81,7 @@ The systematic monthly auto-debit removes the willpower problem they've been los
 
 - **Show the inflation-adjusted retirement need.** Use the Day 2 Phase 3 reverse-engineer to convert today's $3K/mo lifestyle into the roughly $10K/mo they'll need at 65 (3% inflation × 40 years). Total pot needed: ~$2.4M over a 20-year retirement window.
 - **Name the CPF Life gap.** Their CPF Life payout (~$1,500-2,000/mo) lands well below the $10K/mo they actually need. The gap is roughly $8K/mo. That's the dollar-specific pain.
-- **Use APA to close the gap.** Build the $2.4M pot during their working years (auto-debit, ~$1,000/mo at age 25), then switch into dividend mode at retirement (GDIF). The projected dividend stream could help close that gap, but dividends are not guaranteed, can change with markets and may be paid out of capital.
+- **Use APA to close the gap.** Aim to build toward the $2.4M pot during their working years (auto-debit, ~$1,000/mo at age 25 projects about $2.1M at the 8% illustrated rate and far less at 4%), then switch into dividend mode at retirement (GDIF). The projected dividend stream could help close that gap, but dividends are not guaranteed, can change with markets and may be paid out of capital.
 
 ### 5. The spouse-protection prospect
 
@@ -107,7 +107,7 @@ The systematic monthly auto-debit removes the willpower problem they've been los
 
 - **Skills:** Professional managers run the portfolio (for the AIA Elite Funds, AIA Investments working with partners such as Wellington, BlackRock and Baillie Gifford). The prospect doesn't need to learn asset allocation, factor rotation, or rebalancing.
 - **Time:** the plan auto-debits monthly. Zero ongoing management. They get their hours back.
-- **Effort:** paying through a 10-year IIP and then taking a premium holiday ($12K/year × 10 years → $700K projected capital + ~$2,300 to $2,900/mo in projected, non-guaranteed dividends at retirement) is the set-and-forget version. (APA is not a limited-pay plan: premiums continue after the IIP, but a premium holiday after the IIP carries no Premium Holiday Charge.) Pay heavy upfront, done by 35-40, capital compounds for the next 30 years. The cash sitting in their bank loses to inflation every year they don't deploy it.
+- **Effort:** paying through a 10-year IIP and then taking a premium holiday ($12K/year × 10 years → $700K projected capital at the 8% illustrated rate, far less at 4%, + ~$2,300 to $2,900/mo in projected, non-guaranteed dividends at retirement) is the set-and-forget version. (APA is not a limited-pay plan: premiums continue after the IIP, but a premium holiday after the IIP carries no Premium Holiday Charge, and IIP 10 needs 11 annual premiums before its charges fall away.) Pay heavy upfront, done by 35-40, capital can keep compounding for the next 30 years. The cash sitting in their bank loses to inflation every year they don't deploy it.
 
 ## SPIN-style questions for APA discovery (use during Phase 1 + Phase 2)
 
@@ -143,8 +143,8 @@ The prospect names the solution. You don't push it.
 
 - *"If we could set up a plan that aims to build toward $10K/month at 65 on autopilot, knowing the returns and dividends are projections and not guaranteed, would that address the worry?"*
 - *"If you could be done thinking about retirement-side investing forever, what would that change for you?"*
-- *"Would you rather save $5,400/month in a bank account for the next 40 years, or invest $1,000/month in a plan that projects a similar pot at the 8% illustrated rate, knowing the actual result is not guaranteed and could be much lower?"*
-- *"If your spouse inherited a managed plan that just kept paying her dividends, instead of a portfolio she has to manage, how much does that matter to you?"*
+- *"Would you rather save $5,000/month in a bank account for the next 40 years, or invest $1,000/month in a plan that projects a similar pot at the 8% illustrated rate, knowing the actual result is not guaranteed and could be much lower?"*
+- *"If your spouse inherited a managed plan that could keep paying her dividends, instead of a portfolio she has to manage, how much does that matter to you?"*
 
 ---
 
@@ -238,13 +238,13 @@ Over a 40-year hold ($12K premium, age 25 → 65), the Special Bonus alone adds 
 
 > *"After 10 years, there will be this thing called the 5% special bonus from year 10. After 20 years, there's an 8% special bonus."*
 
-### 3. Capital-guaranteed death benefit
+### 3. Death benefit floor (on death only, not a capital guarantee)
 
-Even in a market crash, the beneficiary gets back at least **100% of total regular premiums paid + top-up premiums − partial withdrawals** (or the current policy value, whichever is higher).
+Even in a market crash, the beneficiary gets back at least **100% of total regular premiums paid + top-up premiums − partial withdrawals** (or the current policy value, whichever is higher), less any applicable fees and charges.
 
 This is the floor that makes APA different from a pure DIY portfolio: your family doesn't carry market risk on the way out.
 
-> *"It's a pure investment policy so there's no medical checkup and also there's a guaranteed death benefit which is capital guaranteed."*
+> *"It's a pure investment policy so there's no medical checkup and on death it pays at least what you put in, less withdrawals. That's a death benefit floor, not a guarantee on your investment value."*
 
 ### 4. Secondary insured: inherit a managed policy, not a pile of cash
 
@@ -257,7 +257,7 @@ You name a Secondary Insured at signup (or any time the original Insured is aliv
 - Secondary Insured becomes the new Insured
 - Policy continues with its value intact, subject to AIA accepting the SI after its customer due diligence check (otherwise the claim is paid and the policy ends); riders terminate, premiums stay payable, and bonuses continue only on premiums paid
 - No new medical underwriting required for the SI
-- Capital-guaranteed floor still applies on the new Insured's eventual death
+- Death benefit floor still applies on the new Insured's eventual death
 
 The contrast that lands with prospects:
 
@@ -290,7 +290,7 @@ The prospect picks one of three IIPs at signup. **Cannot be changed after issue.
 | Route                | Who picks the funds                                                  | Best for                                                                                                                                                |
 | -------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Elite Portfolios** | AIA-managed, 3 risk profiles (Conservative / Balanced / Adventurous) | Hands-off, professionally rebalanced. Use for prospects who explicitly want AIA to choose. |
-| **Self-Select**      | Client picks from 41 ILP sub-funds                                   | The default in practice. The **Adventurous index fund** has the lowest fund management charge on the platform (~1% p.a.), which produces the best-looking projection on the Benefit Illustration. |
+| **Self-Select**      | Client picks from 41 ILP sub-funds                                   | Common in practice. The **Adventurous index fund** has the lowest fund management charge on the platform (~1% p.a.); use it only when it matches the client's risk profile. |
 
 (Note: the Pro Achiever 3.0 fund list also includes **3 AIA Guided Portfolios**, alongside the 3 AIA Elite Funds and the retail funds.)
 
@@ -298,7 +298,7 @@ The prospect picks one of three IIPs at signup. **Cannot be changed after issue.
 
 **Fund switching:** unlimited, free. The prospect can switch between any of the 41 sub-funds at any time, at zero cost.
 
-## Death benefit: the capital-guaranteed floor (a real benefit, not a feature)
+## Death benefit: the floor on death (a real benefit, not a feature)
 
 The death benefit is one of the most under-appreciated parts of APA. In any other DIY investment, your family inherits whatever the market value is on the day you die: could be up, could be down 30%. APA puts a floor under that.
 
@@ -307,18 +307,18 @@ On the original insured's death, the beneficiary gets the **higher** of:
 - **100% of total regular premiums paid + total top-up premiums − total partial withdrawals**, OR
 - the current policy value
 
-That means even in a worst-case market crash, your family gets at least the full premium you paid in (less withdrawals). The market risk on the way out is on AIA, not on your spouse and kids. The upside if the policy value has grown is yours. It's the only investment vehicle most clients will ever own where the floor is contractually guaranteed.
+That means even in a worst-case market crash, your family gets at least the full premium you paid in (less withdrawals and any applicable charges). The market risk on the way out is on AIA, not on your spouse and kids. The upside if the policy value has grown is yours. It's the only investment vehicle most clients will ever own where a floor on death is written into the contract. It is not a guarantee on the policy value while the insured is alive.
 
 Note: if a Secondary Insured was appointed before the death of the Insured, the death benefit is not paid out. The policy continues with the SI as the new Insured (see Differentiator #4). Most clients should always appoint an SI; the death benefit is the fallback if they didn't.
 
 ## Charges, and why they reframe as features, not taxes
 
-The reframe is simple: **AIA earns the supplementary charge, benefit charge and fund management charges even when you follow the plan; the surrender, withdrawal, premium holiday and premium reduction charges only apply if you deviate from it during the IIP**. If you follow the rules (pay your premium, don't surrender, don't withdraw early), the only regular charges that touch you are the supplementary charge and the benefit charge for insurance cover (only while premiums paid exceed the policy value), and the supplementary charge runs only for 10 years before dropping to zero. The rest of the charges are deliberately designed as "this exists if you deviate from the plan." If you stay the course, AIA earns nothing from you on those line items and *pays you back* over time through the Welcome and Special Bonus structure.
+The reframe is simple: **AIA earns the supplementary charge, benefit charge and fund management charges even when you follow the plan; the surrender, withdrawal, premium holiday and premium reduction charges only apply if you deviate from it during the IIP**. If you follow the rules (pay your premium, don't surrender, don't withdraw early), the only regular charges that touch you are the supplementary charge, the fund management charge and the benefit charge for insurance cover (only while premiums paid exceed the policy value), and the supplementary charge runs only for 10 years before dropping to zero. The rest of the charges are deliberately designed as "this exists if you deviate from the plan." If you stay the course, AIA earns nothing from you on those line items and *pays you back* over time through the Welcome and Special Bonus structure.
 
 ### Supplementary Charge: the real one
 **3.9% p.a. of the regular premium policy value, deducted monthly, until the 11th annual premium is paid (the first 10 policy years if no premium is missed).** Drops to **0% from Year 11 onwards.**
 
-The reframe: yes there's a charge early, but it's time-limited, and the Welcome Bonus (up to 53% over Y1-Y3 at $12K+ premium / 10-yr IIP) plus the Special Bonus (5% from Y10, 8% from Y21) offset part of it; how much depends on premium size and how long premiums are paid, so show the client the charge and bonus lines in the Benefit Illustration rather than claiming they cancel out. Compare to most competitor ILPs which carry a **perpetual** 1%-ish platform fee. On a $1M portfolio that's $10K/yr forever. APA's supplementary charge stops after the 10th annual premium, but fund management charges continue for as long as the money is invested, as they do in any ILP.
+The reframe: yes there's a charge early, but it's time-limited, and the Welcome Bonus (up to 53% over Y1-Y3 at $12K+ premium / 10-yr IIP) plus the Special Bonus (5% from Y10, 8% from Y21) offset part of it; how much depends on premium size and how long premiums are paid, so show the client the charge and bonus lines in the Benefit Illustration rather than claiming they cancel out. Compare to most competitor ILPs which carry a **perpetual** 1%-ish platform fee. On a $1M portfolio that's $10K/yr forever. APA's supplementary charge stops once the 11th annual premium is paid, but fund management charges continue for as long as the money is invested, as they do in any ILP.
 
 ### Top-Up Premium Charge: 5%
 You can add lump sums of $1,000+ at any time. **5% of each top-up is deducted as a premium charge**; the rest buys units at NAV.
@@ -374,7 +374,7 @@ The four most common reasons prospects think APA isn't for them: almost always m
 | Objection (as stated) | The reframe (full handling in Day 5) |
 |---|---|
 | **"My horizon is under 10 years"** | This is the long-term bucket. It shouldn't conflict with short or mid-term goals. If you've budgeted properly, this slice is separate from your liquid funds. You have to plan for retirement anyway. |
-| **"I want guaranteed cash values / fixed returns"** | But do you want to guarantee a *loss* to inflation? Fixed-return options cap your upside at 2-3%; APA's Benefit Illustration shows two non-guaranteed projections, at 4% and 8% p.a., and past performance does not predict future returns. The capital-guaranteed death-benefit floor is your actual structural guarantee. |
+| **"I want guaranteed cash values / fixed returns"** | But do you want to guarantee a *loss* to inflation? Fixed-return options cap your upside at 2-3%; APA's Benefit Illustration shows two non-guaranteed projections, at 4% and 8% p.a., and past performance does not predict future returns. The death-benefit floor (on death only, not a capital guarantee) is your actual structural guarantee. |
 | **"I'm risk-averse to investment"** | APA is *less* risky than DIY stocks / single-industry exposure / crypto, globally diversified across countries, sectors, asset classes, with professional management. Diversification spreads risk, but the value still moves with markets, can fall below what you paid in, and the fund chosen must match your risk profile. |
 | **"I need liquidity"** | We're not asking you to put everything here. The one-third rule (covered in Day 2 Phase 3) carves out short-term and mid-term liquidity separately. APA is the long-term third. The structural lock is precisely what protects you from emotional decisions in market drops. |
 

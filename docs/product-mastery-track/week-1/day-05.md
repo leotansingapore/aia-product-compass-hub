@@ -66,9 +66,9 @@ If a prospect is already doing DIY, the move isn't "switch from DIY to APA." It'
 
 The structural reasons DIY can't replace APA for the retirement-portfolio job:
 - DIY platforms don't have the Welcome Bonus stack ($6,360+ over Y1-Y3 on a $12K premium)
-- No perpetual Special Bonus from Year 10
+- No Special Bonus from Year 10 (paid while regular premiums continue)
 - No secondary insured feature (spouse inherits cash to figure out, not a managed policy)
-- US-listed ETFs carry US estate tax and dividend withholding that APA structurally avoids by being SGD-domiciled
+- US-listed ETFs held directly carry US estate tax exposure that APA's policy structure avoids (its funds still bear withholding tax)
 
 This is the Three Cost Circles framework from [Day 2 Phase 5B](./day-02.md#phase-5b-value-proposition--final-close-5-8-min) applied at the structural level.
 
@@ -126,7 +126,7 @@ Most competitor ILPs offer a **single-fund product** where, on a self-select rou
 
 ### APA's multi-fund architecture (the structural answer)
 
-APA's Adventurous Index Fund (the fund for clients whose risk profile and time horizon suit a higher-risk, mostly equity fund) sits inside AIA Investment Management's broader fund ecosystem, with allocations managed by institutional managers:
+APA's AIA Elite Adventurous Fund (the fund for clients whose risk profile and time horizon suit a higher-risk, mostly equity fund) is built by AIA Investments with leading global asset managers:
 
 - **Wellington Management** (one of the world's largest active asset managers)
 - **BlackRock** (the world's largest asset manager)
@@ -140,7 +140,7 @@ For dividend-mode prospects switching to GDIF, the multi-manager approach extend
 | Structural feature | APA | Single-fund competitors |
 |---|---|---|
 | Active rebalancing | Done professionally by institutional managers | Depends on the agent (who may MIA) |
-| Global diversification | Built-in by default (Adventurous Index Fund) | Depends on agent's allocation choice |
+| Global diversification | Built in when the client's risk profile suits a diversified fund such as AIA Elite Adventurous | Depends on agent's allocation choice |
 | Fund-manager continuity | Multi-manager redundancy: one manager's change doesn't disrupt the whole portfolio | Single-fund = single point of failure |
 | Total AUM under management | US$276B total assets (AIA Group, as of 30 June 2023) | Varies by competitor, typically smaller |
 
@@ -175,7 +175,7 @@ The frame: most prospects already have *something* (a whole-life policy, a hybri
 | Whole-life (existing) | $400/mo | ~$300K | ~$250K cash value |
 | BTIR: Term + APA | $400/mo (≈$50 term + $350 APA) | $500K-$1M term cover | iPOS projection at 4% and 8% illustrated returns for the client's actual age (10-yr IIP) |
 
-The split structure delivers **higher cover AND higher accumulation** at the same monthly outflow. The whole-life policy is doing both jobs badly because it can't optimise either.
+The split structure delivers **higher cover**, and **can deliver higher accumulation** if the funds perform, at the same monthly outflow. The whole-life policy is doing both jobs badly because it can't optimise either.
 
 > Worked example with real Pru Active Life numbers: see **[Case A: The Pru Active Life prospect](/case-vault/apa-a)** in the Case Vault.
 
@@ -189,7 +189,7 @@ So the prospect is paying decades of premium for a structure that cannibalises i
 
 > *"There's something most whole-life prospects don't see. If you actually claim for CI or ECI on your existing policy, your death and TPD cover gets reduced, and your projected cash value at 65 is gone the moment the policy pays out. You're paying every month for cover that erodes itself if you ever use it.*
 >
-> *The decoupled structure (pure term policy for the cover, APA for the wealth accumulation) means a CI claim on the term policy doesn't touch your APA. The accumulation side keeps compounding regardless of what happens on the cover side."*
+> *The decoupled structure (pure term policy for the cover, APA for the wealth accumulation) means a CI claim on the term policy doesn't touch your APA. The accumulation side stays invested regardless of what happens on the cover side."*
 
 That's the structural argument for separating the two jobs.
 
@@ -207,7 +207,7 @@ In that case, the smart move isn't to keep paying premiums on cover they no long
 2. **Redirect the accumulated cash value** as a lump-sum top-up into the new APA policy (top-ups carry a 5% premium charge and earn no Welcome or Special Bonus)
 3. **Free up the monthly premium** they used to pay on the whole-life: redirect that into APA regular premium too
 
-The result: the dormant cash value becomes a working retirement-income engine. The monthly premium that was buying redundant cover becomes monthly contribution to a plan that actually compounds. The prospect's retirement picture improves materially without needing to find new money.
+The result: the dormant cash value becomes a working retirement-income engine. The monthly premium that was buying redundant cover becomes monthly contribution to a plan that actually compounds. The prospect's retirement picture can improve materially without needing to find new money.
 
 Always run the numbers honestly:
 - What's the current cash value if surrendered today?
@@ -254,7 +254,7 @@ For prospects who genuinely need life cover, this isn't a "drop the cover" move.
 
 **Configuration:**
 - Term cover: $500K-$1M, decreasing term to age 65 (cheapest), or level term
-- APA: $300-1,000/mo on a 10-year IIP, 100% Self-Select Adventurous Index Fund
+- APA: $300-1,000/mo on a 10-year IIP, 100% Self-Select Adventurous Index Fund, if it suits their risk profile
 - Total monthly: $400-1,100/mo
 
 This is the cleanest setup for prospects who want the BTIR philosophy but actually want to execute it. The "invest the rest" piece is the bit that almost always fails when prospects DIY it.

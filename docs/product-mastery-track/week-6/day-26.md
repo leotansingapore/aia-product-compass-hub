@@ -92,7 +92,7 @@ Every prospect:
 - Office worker (Class 1-2): low-risk but still needs cover for weekend activities, commute, food poisoning
 - Manual labour (Class 3-4): higher claim probability, the loaded premium is justified
 - Active lifestyle (cycling, sports): essential
-- Parents: you're the earner the household leans on, and for children under 16 AIA Star Protector Plus is 10% off when you hold Solitaire PA Plan 2 and above
+- Parents: you're the earner the household leans on, and AIA Star Protector Plus is 10% off for your child till age 21 when you hold Solitaire PA Plan 2 and above
 - Pre-retirees: new entry closes at 70 and basic cover halves at 75, so the window to start is limited; premiums are reviewed and move to the age 66 to 79 rate at 66
 - Frequent travellers: 24/7 worldwide, covers overseas accidents
 

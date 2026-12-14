@@ -90,7 +90,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 
 > *"Totally fair. The cash gap between A and B is real. Three things worth weighing.*
 >
-> *First, waiting time. First, the ward. Plan A covers a standard room in a private hospital, while Plan B covers up to an A-class ward in a public hospital.*
+> *First, the ward. Plan A covers a standard room in a private hospital, while Plan B covers up to an A-class ward in a public hospital.*
 >
 > *Second, control. With a private hospital you choose your doctor, you get a standard room in a private hospital, your follow-up appointments come faster.*
 >
@@ -117,7 +117,7 @@ By the end of Part 1 you should be able to recite all 5 responses from memory, d
 >
 > *The catch is medical underwriting. If you've made claims or developed any condition between now and then, the new insurer can decline you, load your premium, or exclude the condition. Switching is easy when you're healthy and hard when you're not, which is exactly why locking it in now matters.*
 >
-> *On the AIA side specifically, the SMA Integrated Shield Plan Providers' Ranking Survey 2022 (published June 2023) rated AIA highest overall, with AIA rated highest overall (8world.com/singapore/ip-providers-ranking-2161476). So the case for switching out later is usually weak, but the choice stays yours. Does that line up with how you'd want it to work?"*
+> *On the AIA side specifically, the SMA Integrated Shield Plan Providers' Ranking Survey 2022 (published June 2023) rated AIA highest overall (8world.com/singapore/ip-providers-ranking-2161476). So the case for switching out later is usually weak, but the choice stays yours. Does that line up with how you'd want it to work?"*
 
 **The conviction:**
 - Portability is structural to the IP system, not a sales claim
@@ -140,7 +140,7 @@ Then silence. Let it sit.
 
 # Part 2: Cross-sell + Bundling: What Pairs With HSGM
 
-HSGM closes the protection floor. Everything else builds on top. The natural progression in a single relationship is HSGM → PA (outpatient gap) → CI/Term (income replacement) → APA accumulation (the asset that pays future premiums). The pivot from HSGM to APA via the lifetime-healthcare-cost frame (Video 30) is one of the highest-leverage cross-sells in the AIA stack.
+HSGM closes the protection floor. Everything else builds on top. The natural progression in a single relationship is HSGM → PA (outpatient gap) → CI/Term (income replacement) → APA accumulation (an asset that can help pay future premiums). The pivot from HSGM to APA via the lifetime-healthcare-cost frame (Video 30) is one of the highest-leverage cross-sells in the AIA stack.
 
 By the end of Part 2 you should be able to: recommend the right Cancer Care Pro / Emergency Care Pro stack per prospect, run the HSGM-to-APA pivot using the lifetime-healthcare-cost framing, recognise when to sell complementary cover instead of switching a competitor IP, and book the next cross-sell appointment cleanly.
 
@@ -191,7 +191,7 @@ This is the bridge into a follow-up APA appointment. Don't bundle in the HSGM cl
 flowchart TD
     A["1. HSGM (today)<br/>Hospitalisation foundation"] --> B["2. Personal Accident<br/>SEPARATE plan, fills the outpatient gap below HSGM"]
     B --> C["3. CI / SFT / GPP / UCC<br/>Lump-sum income replacement during recovery years"]
-    C --> D["4. APA accumulation<br/>The asset that pays future premiums (Video 30 pivot)"]
+    C --> D["4. APA accumulation<br/>An asset that aims to help pay future premiums (Video 30 pivot)"]
     D --> E["5. Family riders + spouse cross-sell<br/>HSGM for spouse, kids, parents"]
 ```
 

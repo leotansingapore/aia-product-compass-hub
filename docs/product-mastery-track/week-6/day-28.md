@@ -17,7 +17,7 @@ Part 1 covers the numbers. Part 2 covers the top 5 client questions.
 
 # Part 1: The Numbers: 4 Plans × 8 Benefits + Optional Riders
 
-4 plans, 8 basic benefits per plan, 3 optional benefit groups. Premium tables vary by age band, occupation class, and payment frequency. Basic benefit insured amounts reduce 50% at age 75 and the policy terminates at 80. For when the optional benefits end, check the current AIA product summary.
+4 plans, 8 basic benefits per plan, 3 optional benefit groups. Premium tables vary by age band, occupation class, and payment frequency. Basic benefit insured amounts reduce 50% at age 75 and the policy terminates at 80. The optional benefits end at the renewal on or after the 75th birthday [PS p.2].
 
 By the end of Part 1 you should be able to recite the full basic-benefit insured amount table cold, walk through the optional benefits, deploy the Renewal Bonus mechanics, and quote the Broken Bones Schedule highlights.
 
@@ -123,11 +123,11 @@ Aggregate lifetime cap: **100% of Broken Bones insured amount**.
 
 [Brochure p.2, PS p.6]
 
-The trade-off: claim Benefit 4 → stop earning new renewal bonuses, but bonuses already accrued stay on the policy. Most clients never claim Benefit 4 (partial-disability event), so the bonus keeps building at 5% a renewal up to 30%.
+The trade-off: claim Benefit 4 → stop earning new renewal bonuses, but bonuses already accrued stay on the policy. Most clients never claim Benefit 4 (partial-disability event), so the bonus can keep building at 5% a renewal up to 30%.
 
 ## Coverage reduction at 75 + termination at 80
 
-> *"From your 75th birthday renewal date, the basic-benefit insured amounts reduce by 50%. The policy itself terminates at age 80."* [PS p.3, p.14] For the optional benefits, check the current AIA product summary for when they end.
+> *"From your 75th birthday renewal date, the basic-benefit insured amounts reduce by 50%. The policy itself terminates at age 80."* [PS p.3, p.14] The optional benefits end at that same 75th-birthday renewal [PS p.2].
 
 This is a critical disclosure. Day 5 covers in detail.
 
@@ -164,7 +164,7 @@ It is disclosed in the Product Summary. Point it out when you go through the Pro
 | 8 | Renewal Bonus stops (accrued bonus kept) | Admitted claim under Benefit 4 |
 | 9 | Schedule of Indemnity aggregate cap | 125% per accident |
 | 10 | Coverage reduction at 75 | -50% basic benefits |
-| 11 | Optional benefits termination | Check the current AIA product summary |
+| 11 | Optional benefits termination | Renewal on or after 75th birthday |
 | 12 | Policy termination | Age 80 |
 | 13 | Issue age | 16-70 |
 | 14 | Class 3-4 loading | ~75% above Class 1-2 |
@@ -208,7 +208,7 @@ This is the single most common misunderstanding. Clarify it crisply.
 
 **A:** Through AIA, very easy.
 
-> *"The AIA+ app has a self-claiming feature. The claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA pays you directly via PayNow, usually within a few working days."* [Video 4, Video 10]
+> *"The AIA+ app has a self-claiming feature. The claim process takes about five minutes. You screenshot or photograph the receipt and send it. AIA assesses the claim, and once approved, payment can go straight to your PayNow."* [Video 4, Video 10]
 
 Compare with competitors:
 
@@ -232,7 +232,7 @@ If you have claim examples with the client's written consent and all personal de
 
 ## Bonus question: "What happens at age 75?"
 
-**A:** Basic benefits insured amounts reduce by 50%. For the optional benefits, check the current AIA product summary. Policy itself terminates at age 80.
+**A:** Basic benefits insured amounts reduce by 50% and the optional benefits end. Policy itself terminates at age 80.
 
 > *"Each renewal is a one-year term and renewal is not guaranteed. While renewed, the basic benefits are at full strength until the renewal after your 75th birthday, when they halve and the optional benefits end. Renewals stop at 80."* [PS p.3, p.14]
 

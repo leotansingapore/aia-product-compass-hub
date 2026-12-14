@@ -37,9 +37,9 @@ By the end of Part 1 you should be able to deliver the critical risk disclosures
 
 [Sources: PS p.13; Brochure p.9, footnote #]
 
-### Pillar 3: When you say 6%, you mean a working assumption
+### Pillar 3: Illustrated rates are assumptions, not promises
 
-> *"When I project at 6%, that is a conservative working assumption, not a promise. The AIA Global Adventurous Income Fund has paid average dividend yields of about 7% p.a. since inception, but a dividend yield is not the fund's total return, and past dividends do not guarantee future ones."*
+> *"The 4% and 8% in your policy illustration are assumptions, not promises, which is why we look at both. The AIA Global Adventurous Income Fund has paid average dividend yields of about 7% p.a. since inception, but a dividend yield is not the fund's total return, and past dividends do not guarantee future ones."*
 
 The discipline: project only with the rates in AIA's policy illustration, 4% and 8% p.a. before fund charges, and always show both. The brochure case studies also show results at 4% and 0%. Neither rate is a promise.
 
@@ -82,7 +82,7 @@ Examples:
 |---|---|
 | "Capital not guaranteed" | "Which is why we look at both the 4% and 8% illustrations, and on death the policy pays at least your premiums less withdrawals, unless a secondary insured takes over" |
 | "Dividends not guaranteed" | "Which is why we deploy across 5 years for dollar cost averaging, and you can switch between cash payout and reinvestment any time" |
-| "Fees can be revised" | "Which is why we underpromise on returns. Even at 5% the math works for your retirement income gap" |
+| "Fees can be revised" | "Which is why we look at both the 4% and 8% illustrations and check your retirement income gap at 4%" |
 
 Don't dwell on the risk. State, reframe, move.
 
@@ -148,7 +148,7 @@ By the time the closing question is asked, the prospect has said yes ~15 times t
 | "Yes, that's my retirement target" | Phase 3 |
 | "Yes, age 81 limit is concerning" | Phase 4 CPF Education |
 | "Yes, I have a $2,600 monthly gap" | Phase 5 Gap Analysis |
-| "Yes, I see $400K at a non-guaranteed 6% gives the same $24K a year as $800K at 3%" | Phase 5 |
+| "Yes, I've seen my illustration at both 4% and 8%, and neither is guaranteed" | Phase 5 |
 | "Yes, the funding mechanism makes sense" | Phase 5 |
 | "Yes, I'd prefer dividends reinvested first" | Phase 6 |
 | "Yes, $36K annually fits my cashflow" | Phase 6 |
@@ -209,12 +209,11 @@ Run every item. Skip none.
 | Promotional trigger | When to deploy |
 |---|---|
 | 10% bonus on contributions over $60K month-end | If running through end of month |
-| Never use a dividend date as urgency: the unit price drops by the dividend paid | If quarterly cutoff approaching |
 | Tranche limits when promoted | If AIA is running campaign caps |
 
 [Video 22]
 
-Don't fabricate urgency. Use only when AIA has a real promotional event running.
+Don't fabricate urgency. Use only when AIA has a real promotional event running. Never use a dividend date as urgency, even when a quarterly dividend cutoff is near: the unit price drops by the dividend paid.
 
 ## The benchmark (what good looks like)
 
@@ -258,7 +257,7 @@ Anonymised case studies from real PWV closes: pre-retiree restructures, ILP cros
 
 | Case | Prospect type | Target play | Anchor | Headline receipt |
 |---|---|---|---|---|
-| **L** | 50-yo with Citibank PIW $300K, USD-denominated | SGD-endowment alternative | PWV / SWB / PGLP / RS | Citibank PIW 3% real return (after FX) vs PWV 3.9-6%+ SGD-domiciled |
+| **L** | 50-yo with Citibank PIW $300K, USD-denominated | SGD-endowment alternative | PWV / SWB / PGLP / RS | Citibank PIW 3% real return (after FX) vs PWV illustrated at 4% and 8% p.a. before fund charges (not guaranteed), SGD-domiciled |
 | **M** | 58-yo with $185K OA + $52K matured Pru payout | Retirement healthcare funding angle | $300K PWV opening | OA → dividend pot for hospital + lifestyle; capital preserved for bequest |
 | **N** | 56-yo IT manager with 4 Manulife savings + 1 ILP from DBS bankers | Single-fund vs multi-fund + agent-disappearance | PWV consolidation | Overbought 6 plans across 4 bankers, none servicing; restructure proposal |
 | **O** | 50-yo pre-retiree, multi-policy CI + endowment portfolio | Restructure for retirement income | $1M PWV target | $7,200/mo retirement target → $1M-1.5M dividend pot |
@@ -306,7 +305,7 @@ Anonymised case studies from real PWV closes: pre-retiree restructures, ILP cros
 > 📂 [Open in Case Vault](/case-vault?case=pwv-m) · 🎨 [Drill the drawings used](/concept-cards)
 
 > **TLDR**
-> - 58-yo prospect with **$185K in CPF OA** doing nothing (0% interest after 65, illiquid in RA after top-up)
+> - 58-yo prospect with **$185K in CPF OA** earning about 2.5% (illiquid in RA after top-up)
 > - Plus a **$52K matured Prudential payout** sitting uninvested
 > - Plus a legacy AIA Pro Achiever with an IRR of about 2.5% to 3%. Review it before any change: stopping premiums or switching may cost more or lose benefits, and this must be disclosed in writing.
 > - Hospital plan: existing AIA private with rider, needs ongoing funding through retirement
@@ -320,16 +319,16 @@ If the prospect is funding these from OA / cash drawdown, they're chipping away 
 
 The redirect play:
 
-1. **Stop funding hospital premiums from depleting capital.** Instead, redirect existing OA + matured-Pru cash into a PWV / GDIF-equivalent dividend pot at ~5-6% yield.
-2. **Use the dividends to fund the hospital plan.** $237K at 6% = $14,220/yr of dividends, comfortably covers hospital plan premiums for the rest of life.
-3. **Principal stays intact.** The capital remains in the policy, gets inherited by spouse (with secondary insured set up), keeps generating dividends for the next generation.
+1. **Stop funding hospital premiums from depleting capital.** Instead, redirect existing OA + matured-Pru cash into a PWV dividend-paying fund, shown at the illustration's 4% and 8% p.a. before fund charges (not guaranteed).
+2. **Use any dividends to help fund the hospital plan.** Show what $237K could pay at 4% and at 8%; dividends are not guaranteed and may not cover the premiums every year.
+3. **Aim to keep the principal intact.** The capital, which is not guaranteed, remains in the policy, gets inherited by spouse (with secondary insured set up), keeps generating dividends for the next generation.
 
 **The before / after drawing:**
 
 | Scenario | OA / cash trajectory | Bequest at 85 |
 |---|---|---|
 | **Do nothing:** keep OA in CPF, fund hospital premiums from drawdown | Depletes from $237K to ~$0 by age 85-90 | $0 |
-| **Do something:** $237K into PWV dividend mode | Capital stays at $237K, generates dividends that cover hospital + lifestyle | $237K + dividends for spouse |
+| **Do something:** $237K into PWV dividend mode | Capital aims to stay near $237K (not guaranteed); any dividends help pay hospital + lifestyle | Policy value at death (not guaranteed) for spouse |
 
 This is Leo's canonical "retirement healthcare funding angle". See the [Drawings Playbook → Tier 3: Retirement → Retirement healthcare funding angle](../pro-achiever/drawings-playbook.md#retirement-healthcare-funding-angle).
 
@@ -339,7 +338,7 @@ This is Leo's canonical "retirement healthcare funding angle". See the [Drawings
 >
 > *Over the next 25 years, your hospital plan premiums will compound. By your 70s you're paying $8K-12K a year just for the cover. If you fund that from drawdown, that's $200-300K of principal gone over your retirement. Your bequest at 85: zero.*
 >
-> *Alternative: same $237K, redirected into a PWV dividend-mode policy. If the fund paid around 6%, that would be about $14,220 a year in dividends, which could help pay the hospital plan. Dividends can be cut or paid out of capital, and the capital itself is not guaranteed. When you pass, your spouse inherits a working dividend engine, not just the leftover cash. Three generations of income from one redirect today."*
+> *Alternative: same $237K, redirected into a PWV dividend-mode policy. The fund has paid dividend yields of about 7% p.a. since inception; that is history, not a projection, so let us look at your illustration at 4% and 8% to see what it could put toward the hospital plan. Dividends can be cut or paid out of capital, and the capital itself is not guaranteed. When you pass, your spouse inherits a working dividend engine, not just the leftover cash. Three generations of income from one redirect today."*
 
 ---
 
@@ -406,25 +405,25 @@ Using the Drawings Playbook → Drawing 4 (Retirement-gap calculation):
 | Inflated to age 65 (2.5% × 15 yrs) | $7,200/mo |
 | Projected CPF Life payout at 65 (FRS) | ~$1,800/mo |
 | Monthly retirement income shortfall | **$5,400/mo** ($64,800/yr) |
-| Capital needed at 65 (at 6% dividend yield) | **~$1.08M** |
+| Capital needed at 65, at the illustration's 4% / 8% p.a. before fund charges (not guaranteed) | **~$1.62M / ~$810K** |
 
 ### The structural attack: ERS vs PWV vs DIY
 
 | Option | $200K committed | Monthly income at 65 | Liquidity | Inheritance |
 |---|---|---|---|---|
 | **CPF ERS top-up** | $200K (RA top-up) | ~$1,500/mo additional CPF Life | Zero (locked in RA) | Bequest shrinks with every payout and can reach zero (CPF Life Standard payout pattern) |
-| **AIA PWV (SGD)** | $200K single-premium (from SRS) / phased | ~$1,000-1,100/mo dividends at 6% yield | Full (surrender any time after Y7) | Death benefit paid under SRS rules; a secondary insured is not allowed on an SRS policy |
+| **AIA PWV (SGD)** | $200K single-premium (from SRS) / phased | ~$670/mo at 4%, ~$1,330/mo at 8% (illustrated returns before fund charges, not guaranteed) | Surrender or withdraw any time; charges apply in policy years 1 to 7, none from policy year 8 | Death benefit paid under SRS rules; a secondary insured is not allowed on an SRS policy |
 | **DIY (S&P 500 + dividend ETFs)** | $200K | Variable, USD-denominated, ~$580/mo at 5% yield after 30% withholding tax | Full | 40% US estate tax + 30% dividend withholding tax, heirs inherit 60-70% |
 
-ERS top-up gives slightly higher absolute income but at the cost of total liquidity and zero bequest. PWV delivers comparable income with full flexibility and a 3-generation legacy structure.
+ERS top-up gives higher income, at the cost of liquidity and a bequest that shrinks with every payout. PWV pays less income, none of it guaranteed, but keeps the capital accessible and leaves the policy value to the estate. A secondary insured is not allowed on an SRS policy, so there is no 3-generation structure here.
 
 ### The closer line
 
 > *"If you top up to ERS, you're committing $200K to CPF for a marginal $1,500/mo income lift. That money is locked, illiquid, and once CPF Life Standard pays out for 30 years, the bequest stops. You've effectively given $200K to CPF.*
 >
-> *The PWV alternative: same $200K could pay around $1,000/mo of dividends if the fund yields 6%, which is less than ERS and not guaranteed. The capital is not guaranteed either, but it stays accessible and forms part of your estate. Net total benefit over 30 years: meaningfully larger when you include the bequest. Net total flexibility: vastly larger because you can surrender or withdraw at any time, with no surrender or withdrawal charges from policy year 8.*
+> *The PWV alternative: same $200K, at the illustration's 4% and 8% p.a., works out to about $670 to $1,330 a month before fund charges, which is less than ERS and not guaranteed. The capital is not guaranteed either, but it stays accessible and forms part of your estate. Over 30 years, counting what is left for your estate, PWV can come out ahead at 8% and behind at 4%. Net total flexibility: vastly larger because you can surrender or withdraw at any time, with no surrender or withdrawal charges from policy year 8.*
 >
-> *ERS makes sense for prospects who need maximum income certainty and have no legacy goals. PWV makes sense for prospects who want comparable income, full flexibility, and a structured inheritance."*
+> *ERS makes sense for prospects who need maximum income certainty and have no legacy goals. PWV makes sense for prospects who can accept lower, non-guaranteed income in exchange for access to their capital and something to leave their estate."*
 
 ---
 

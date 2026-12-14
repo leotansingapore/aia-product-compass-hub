@@ -17,7 +17,7 @@ tags: [product-mastery-track, week-1, pro-achiever]
 
 Part 1 is structured as Q&A pairs: each question is something a Pro Achiever FC needs to answer cold, either to a probing prospect or to themselves. The answer is the canonical response with the supporting math and reframes.
 
-The frame: APA is *deliberately* structured to look bad in years 1-10 and great from year 11 onward. The 3.9% supplementary charge ends at year 10. The 5% / 8% bonuses pay forever. The break-even crossover is around year 38 at $12K/year premium on the 8% illustration (around year 34 at 4%), and after that, the cumulative bonuses exceed the cumulative supplementary charges. Once you can draw this curve, the "fees are too high" objection collapses.
+The frame: APA is *deliberately* structured to look bad in years 1-10 and great from year 11 onward. The 3.9% supplementary charge ends at year 10. The 5% / 8% bonuses keep coming for as long as premiums are paid. The break-even crossover is around year 38 at $12K/year premium on the 8% illustration (around year 34 at 4%), and after that, the cumulative bonuses exceed the cumulative supplementary charges. Once you can draw this curve, the "fees are too high" objection collapses.
 
 > **Note on the worked numbers:** examples use a 25-year-old prospect at $12K/year premium on a 10-year IIP with an 8% IIRR projection on the Self-Select Adventurous Index Fund. **Verify in iPOS at quote time** for the specific prospect's age, premium tier, and risk profile.
 
@@ -25,18 +25,18 @@ The frame: APA is *deliberately* structured to look bad in years 1-10 and great 
 
 ### Q1: Why is APA structured to look bad in years 1-10 and great from year 11 onward?
 
-**A:** Because the bonus stack is engineered to reward long-hold behaviour. Charges are front-loaded (3.9% supplementary for the first 10 years), bonuses are back-loaded (Welcome Bonus Y1-Y3, then Special Bonus 5% from Y10, then 8% from Y21). The plan deliberately makes early exit expensive. That's how AIA can afford to give a 53% Welcome Bonus + perpetual 5/8% Special Bonus to disciplined holders.
+**A:** Because the bonus stack is engineered to reward long-hold behaviour. Charges are front-loaded (3.9% supplementary for the first 10 years), bonuses are back-loaded (Welcome Bonus Y1-Y3, then Special Bonus 5% from Y10, then 8% from Y21). The plan deliberately makes early exit expensive. That's how AIA can afford to give a 53% Welcome Bonus + a 5/8% Special Bonus on every premium paid from the 10th onwards to disciplined holders.
 
 The honest framing for the prospect (don't get defensive about the early-years charge, lead with it):
 
-> *"After 10 years there's no more supplementary charge. But the bonuses are perpetual. The trick for this plan is to really hold long-term."*
+> *"After 10 years there's no more supplementary charge. But the Special Bonus keeps coming with every premium you pay. The trick for this plan is to really hold long-term."*
 
 The curve to draw on paper:
 
 ```
-Years 1-10:    Charges: 3.9% p.a.    Bonuses: 5%-75% welcome (years 1-3)
-Year 11+:      Charges: 0%           Bonuses: 5% special perpetual
-Year 21+:      Charges: 0%           Bonuses: 8% special perpetual
+Years 1-10:    Supplementary: 3.9% p.a.    Bonuses: 5%-75% welcome (years 1-3), 5% special from year 10
+Years 11-20:   Supplementary: 0%           Bonuses: 5% special
+Year 21+:      Supplementary: 0%           Bonuses: 8% special, while premiums are paid
 ```
 
 If a prospect surfaces a sub-10-year worry, take it seriously. Surrender charges take 100% of the regular premium policy value in years 1 and 2 and still apply until the 11th annual premium, so money that may be needed within 10 years does not belong in this plan.
@@ -72,7 +72,7 @@ Most prospects assume "5%" means 5% of their pot. It doesn't. It means 5% of the
 
 ### Q4: What is the supplementary charge, and how do I explain it without sounding defensive?
 
-**A:** The supplementary charge is the biggest plan-level charge in the early years, on top of the fund management charge (about 1.45% a year on the Adventurous fund) and a small benefit charge for the death cover.
+**A:** The supplementary charge is the biggest plan-level charge in the early years, on top of the fund management charge (about 1.45% a year on the AIA Elite Adventurous Fund) and a small benefit charge for the death cover.
 
 | Detail | Value |
 |---|---|
@@ -83,7 +83,7 @@ Most prospects assume "5%" means 5% of their pot. It doesn't. It means 5% of the
 
 The disclosure that builds trust is to surface the charge yourself, before the prospect probes it:
 
-> *"One thing I want to flag up front: there's a 3.9% supplementary charge for the first 10 years. After year 10 it goes to zero, but you'd feel it in the early years. The trade-off is on the other side of the same wall: a Welcome Bonus in Y1-Y3, then 5% Special Bonus from Y10, then 8% from Y21. Front-loaded charges, perpetual bonuses. I'd rather you hear that from me than spot it in the contract later."*
+> *"One thing I want to flag up front: there's a 3.9% supplementary charge for the first 10 years. After year 10 it goes to zero, but you'd feel it in the early years. The trade-off is on the other side of the same wall: a Welcome Bonus in Y1-Y3, then 5% Special Bonus from Y10, then 8% from Y21. Front-loaded charges, bonuses for as long as you keep paying premiums. I'd rather you hear that from me than spot it in the contract later."*
 
 Naming the cost yourself flips the prospect's read of you from "selling" to "explaining."
 
@@ -101,7 +101,7 @@ The exact phrasing:
 
 > *"The illustration shows two rates, 4% and 8%. Neither is a promise. What you actually get depends on how the fund performs, and it can be lower than 4% or even negative. It's not guaranteed 8%, it can be higher, it can be lower."*
 
-The 4% number stays in the illustration as compliance protection. Your job is to direct attention to 8% while making the disclosure honestly. (The fuller reframe, "The illustration uses 4% and 8% under industry rules; neither is a forecast, and past performance does not predict future returns", sits in Day 5 Phase 1 Disclosure 1.)
+The 4% number is there because both rates must be shown. Your job is to give 4% and 8% equal weight while making the disclosure honestly. (The fuller reframe, "The illustration uses 4% and 8% under industry rules; neither is a forecast, and past performance does not predict future returns", sits in Day 5 Phase 1 Disclosure 1.)
 
 ---
 
@@ -142,12 +142,12 @@ This is the honesty-as-credibility move: show the absolute number, then make it 
 
 ### Q8: When does the policy break even on charges vs bonuses?
 
-**A:** Break-even is when cumulative bonuses overtake cumulative charges. After that, the plan is **net-positive from bonuses alone**: AIA is effectively paying the client.
+**A:** Break-even is when cumulative bonuses overtake cumulative supplementary charges. After that, the bonuses received exceed the supplementary charges paid, though the fund management charge continues.
 
 | Annual Premium | Break-even year |
 |---|---|
 | $2,400/year (minimum) | ~Year 40 |
-| $12,000/year | ~Year 34 |
+| $12,000/year | ~Year 34 at 4% (~Year 38 at 8%) |
 
 The script (cushion first, then walk the math):
 
@@ -190,9 +190,9 @@ The trial close at the end hands the conversation back. If they hesitate on the 
 
 ### Q10: How does the death benefit math work?
 
-**A:** Two layers: the capital-guaranteed floor, plus a built-in accidental-death benefit in the first 2 years.
+**A:** Two layers: the death-benefit floor (on death only, not a capital guarantee), plus a built-in accidental-death benefit in the first 2 years.
 
-The capital guarantee on death (the main benefit):
+The floor on death (the main benefit):
 
 ```
 Death benefit = HIGHER of:
@@ -202,7 +202,7 @@ Death benefit = HIGHER of:
 
 The "what if I die in 5 years?" answer:
 
-> *"If something happens to you, your beneficiary gets at least everything you put in, even if the market is down 50%."*
+> *"If something happens to you, your beneficiary gets at least everything you put in, less any withdrawals, even if the market is down 50%."*
 
 In the first 2 policy years, accidental death pays an additional 100% of total regular premiums (subject to standard exclusions per policy contract). After Year 2, only the basic death benefit applies.
 
@@ -225,10 +225,10 @@ In the first 2 policy years, accidental death pays an additional 100% of total r
 | 9   | Premium pass                                                    | 1 per 5 yrs paid, 12 mo pause                            |
 | 10  | Policy term                                                     | Whole life                                               |
 | 11  | Free-look                                                       | 14 days                                                  |
-| 12  | How much does an age 20 earn investing $200/mo till age 65?     | $108k in → $411,600 → about $562/mo                             |
+| 12  | Age 20 investing $200/mo till age 65, 8% illustration (not guaranteed; show 4% too) | $108k in, $411,600 projected, about $562/mo average gain |
 | 13  | Monthly Distribution cost for a $200/mth plan                   | ~$11/month over 45 yrs                                   |
-| 14  | Break-even year where bonuses = supplementary charges ($12k/yr) | ~Year 34                                                 |
-| 15  | FMC of default funds                                            | Conservative ~1.05%, Balanced ~1.25%, Adventurous ~1.45% |
+| 14  | Break-even year where bonuses = supplementary charges ($12k/yr) | ~Year 34 at 4% (~Year 38 at 8%)                          |
+| 15  | FMC of AIA Elite funds                                          | Conservative ~1.05%, Balanced ~1.25%, Adventurous ~1.45% |
 | 16  | Common choice for long-horizon, high risk tolerance clients only                                    | Adventurous Index Fund                                   |
 
 ---
@@ -256,7 +256,7 @@ Memorise the pattern, then memorise the 5 answers.
 
 Cushion, then walk the three things a DIY route doesn't give them, then trial close:
 
-> *"That's a totally fair question. It's the first one I'd ask too. Three things APA gives you that a direct unit trust doesn't. One, the welcome bonus in years 1–3. Two, the perpetual 5% / 8% special bonus from year 10. Three, a capital-guaranteed death benefit that pays your beneficiary at least everything you put in, even if the market is down 50% the day before.*
+> *"That's a totally fair question. It's the first one I'd ask too. Three things APA gives you that a direct unit trust doesn't. One, the welcome bonus in years 1–3. Two, the 5% / 8% special bonus from year 10, paid with each premium while you keep paying. Three, a death benefit floor that pays your beneficiary at least everything you put in, less withdrawals, even if the market is down 50% the day before.*
 >
 > *Direct funds give you the investment. APA gives you a wrapper that adds on top of it, and someone (me) to keep an eye on it with you over the years. Does that distinction make sense, or is there a piece you'd want me to dig into more?"*
 
@@ -272,7 +272,7 @@ The verbatim AIA framing on the no-insurance-charge point, for when a prospect p
 
 Cushion, give the honest answer (technically yes), then the recommendation (don't), then a soft check on the emergency fund:
 
-> *"Honestly, fair to ask. Most people want to know what their exits look like. Technically yes, partial withdrawal is allowed once your 3rd annual premium is paid; before that you can't withdraw at all. The design is for long-term hold though: withdraw before your 11th annual premium and there's a charge, after that it's zero. Minimum withdrawal is $1,000 and you need to keep at least $10,000 in the plan.*
+> *"Honestly, fair to ask. Most people want to know what their exits look like. Technically yes, partial withdrawal is allowed once your 3rd annual premium is paid; before that you can't withdraw at all. The design is for long-term hold though: on a 10-year IIP, withdraw before your 11th annual premium and there's a charge, after that it's zero. Minimum withdrawal is $1,000 and you need to keep at least $10,000 in the plan.*
 >
 > *My job is to actually tell you not to use this as your liquidity bucket. Every early withdrawal is AIA earning a fee from you and your compounding getting clipped. Better to treat APA like your retirement account, and have a separate emergency fund that handles the unexpected stuff.*
 >
@@ -294,9 +294,9 @@ The verbatim source:
 
 Cushion (this is usually the most sensitive of the five: people don't enjoy asking it), then the floor, then the accidental-death bump, then a soft pivot into nomination:
 
-> *"That's a real concern, and one of the better reasons to ask up front. It's exactly the scenario the design protects against. Capital guarantee: even if the market is down 50% the day you pass, your beneficiary gets back at minimum everything you put in. Specifically, the higher of (total premiums paid + top-ups − withdrawals) or current policy value, whichever's larger.*
+> *"That's a real concern, and one of the better reasons to ask up front. It's exactly the scenario the design protects against. Death-benefit floor: even if the market is down 50% the day you pass, your beneficiary gets back at minimum everything you put in. Specifically, the higher of (total premiums paid + top-ups − withdrawals) or current policy value, whichever's larger.*
 >
-> *There's also a built-in feature for the first 2 policy years: if it's accidental death within 90 days of the accident, your beneficiary gets an additional 100% of premiums paid. So $20,000 in becomes $40,000 out.*
+> *There's also a built-in feature for the first 2 policy years: if it's accidental death within 90 days of the accident, your beneficiary gets an additional 100% of premiums paid. So $20,000 in becomes at least $40,000 out.*
 >
 > *Have you already nominated a beneficiary on your existing policies, or is that something we should clean up as part of the paperwork today?"*
 
@@ -326,7 +326,7 @@ Cushion, give the technical "yes", then run the math reframe, then hand the choi
 
 > *"Honestly, fair question. Most people I sit down with ask some version of this. Not during the Initial Investment Period: any dividends are reinvested automatically until it ends. After that, which for a 10-year IIP means once your 11th annual premium is paid, you can take cash dividends from GDIF (Global Dynamic Income Fund). AIA aims to pay out about 4 to 5% a year, quarterly, and that payout is not guaranteed.*
 >
-> *Here's the bit that catches most people though. On a $30,000 balance at year 10, a 5% payout is about $1,500 a year, call it $125 a month. You're earning $6k a month right now. Would $125 a month change anything material for you today?*
+> *Here's the bit that catches most people though. On a $30,000 balance at year 10, a 5% payout would be about $1,500 a year, call it $125 a month. You're earning $6k a month right now. Would $125 a month change anything material for you today?*
 >
 > *Most clients say not really. Which is why the smarter setup is usually: let it compound now, switch on dividend mode later when the balance is doing real work. But it's your money and your call. Would you rather let it compound through the investment period and switch on cash dividends once it ends, knowing neither the growth nor the dividends are guaranteed?"*
 
@@ -342,9 +342,9 @@ The two-option close at the end works because you've already given them permissi
 
 ## The dividend math reference (for question 5)
 
-| Fund | Yield | $10k → annual dividend |
+| Fund | Target payout (not guaranteed) | Annual dividend on $10k |
 |---|---|---|
-| GDIF (Global Dynamic Income Fund) | ~5% p.a. | ~$500 |
+| GDIF (Global Dynamic Income Fund) | 4-5% p.a. | ~$400-500 |
 
 GDIF is the canonical dividend-mode fund for APA at retirement. Yield approximates the post-fee distribution rate (verify in iPOS / fund factsheet at quote time). Use the roughly $40/month reframe to make the case that taking dividends pre-retirement is mathematically pointless on a small balance.
 
@@ -371,9 +371,9 @@ Verify both in iPOS+ at quote time for the specific prospect: pricing varies wit
 
 When a prospect already owns one of the legacy structures below, treat it as a review, not a replacement pitch: any switch needs a full comparison and the switching disclosure (surrender losses, lost bonuses, new underwriting, higher cost at an older age), and APA returns are not guaranteed. The three scenarios that come up most often:
 
-1. **Whole life policy → APA + Term Rider + UCC (Ultimate Critical Cover).** Whole life bundles death / TPD with CI / ECI into one expensive policy, and any CI / ECI claim **accelerates or terminates** the death / TPD payout, so a single illness wipes out the family's death-benefit protection AND any investing upside. Decoupling into APA (investment) + Term Rider (death / TPD) + UCC (multi-claim CI / ECI) keeps each layer independent: a CI claim on UCC pays out without touching the death / TPD or the APA growth. Net result at age 65, same premium: higher projected returns + multi-claim CI cover instead of single-claim acceleration.
+1. **Whole life policy → APA + Term Rider + UCC (Ultimate Critical Cover).** Whole life bundles death / TPD with CI / ECI into one expensive policy, and any CI / ECI claim **accelerates or terminates** the death / TPD payout, so a single illness wipes out the family's death-benefit protection AND any investing upside. Decoupling into APA (investment) + Term Rider (death / TPD) + UCC (multi-claim CI / ECI) keeps each layer independent: a CI claim on UCC pays out without touching the death / TPD or the APA growth. Net result at age 65, same premium: possibly higher projected values (check the illustration at both 4% and 8%; not guaranteed) + multi-claim CI cover instead of single-claim acceleration.
 2. **Hybrid ILP → APA + Term Rider + UCC.** Same concept as the whole life case. Hybrid ILPs deduct insurance charges from the policy value to pay for their cover, so compare the client's actual charges and benefits before suggesting any change. Decoupling lets the investment leg compound on the lower APA charge curve while the protection leg sits on a cleaner term structure.
-3. **Endowment + standalone term → APA + Term Rider.** Endowments cap upside at the participating bonus rate; APA's projection at 8% IIRR on the Self-Select Adventurous Index Fund typically outruns a like-for-like endowment over a 30-40 year horizon. Combine that with a Term Rider and the projected value may be higher at the same outlay, but APA returns are not guaranteed, the endowment has guaranteed values, and surrendering it early can lose money.
+3. **Endowment + standalone term → APA + Term Rider.** Endowments cap upside at the participating bonus rate; APA's projection at 8% IIRR on the Self-Select Adventurous Index Fund typically outruns a like-for-like endowment over a 30-40 year horizon; show the 4% projection alongside it, where the comparison can look different. Combine that with a Term Rider and the projected value may be higher at the same outlay, but APA returns are not guaranteed, the endowment has guaranteed values, and surrendering it early can lose money.
 
 The seed-plant line (use this even when the prospect doesn't ask, during the answer to Question 3):
 

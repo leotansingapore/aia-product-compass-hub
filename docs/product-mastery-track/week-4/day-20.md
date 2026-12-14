@@ -15,9 +15,9 @@ tags: [product-mastery-track, week-4, ultimate-critical-cover]
 
 # Part 1: Compliance + Risk Disclosures (6 Pillars)
 
-> **The frame for Part 1:** Six structural items (14-day free-look, 7-day survival, 90-day waiting, 2-year Enhancer relapse interval, pre-existing exclusion, no cash value) are real. Use each as an objection reframe when it comes up naturally, not as a defensive block before signature. The LIA 2019 standard definitions cover the 37 severe-stage conditions; the early/intermediate definitions are AIA-determined.
+> **The frame for Part 1:** Six structural items (14-day free-look, 7-day survival, 90-day waiting, 2-year Enhancer relapse interval, pre-existing exclusion, no cash value) are real. State all six before signature, every time. If an objection raises one earlier, reframe it then; none is skipped. The LIA 2019 standard definitions cover the 37 severe-stage conditions; the early/intermediate definitions are AIA-determined.
 
-By the end of Part 1 you should be able to reframe each of the 6 items as objection-handling, and recognise the few prospects for whom UCC's structural shape (no cash value, 5% non-accidental death benefit) genuinely doesn't fit.
+By the end of Part 1 you should be able to state all 6 items before signature and reframe any of them that comes up earlier as an objection, and recognise the few prospects for whom UCC's structural shape (no cash value, 5% non-accidental death benefit) genuinely doesn't fit.
 
 ---
 
@@ -72,11 +72,11 @@ Two parts:
 
 UCC is non-participating, no cash value. Early termination = lose all premiums paid.
 
-## Use the six pillars as objection-handling, not a defensive block
+## State all six pillars before signature; reframe them when they come up
 
-The six items above (14-day free-look, 7-day survival, 90-day waiting, 2-year Enhancer relapse interval, pre-existing exclusion, premium-not-guaranteed + no cash value) are real and should be in the prospect's awareness. But don't recite them back-to-back before signature as a defensive block. That plants doubt at the worst moment.
+The six items above (14-day free-look, 7-day survival, 90-day waiting, 2-year Enhancer relapse interval, pre-existing exclusion, premium-not-guaranteed + no cash value) are real, and every one is stated before the prospect signs, every time. State them in plain English as facts, not as a defensive block.
 
-Surface them as objection reframes when they come up naturally:
+When an objection raises one before then, reframe it on the spot (it is still part of the full statement before signing):
 
 - **"No cash value, no surrender value"** → reframe: UCC is pure CI, decoupled from any cash-value structure. That's precisely the structural reason it's affordable for $1M+ of cover. If you want cash value alongside CI, GPP is the layered product, but it's a different premium conversation.
 - **"What if I get diagnosed in the first 90 days?"** → reframe: 90-day waiting is industry-wide and applies to the named cardiac + cancer conditions specifically (not the full list). Honest framing: "UCC has a 90-day waiting period for heart attack, major cancer, bypass surgery, angioplasty and other serious coronary artery disease. Other covered critical illnesses are covered from the start, except conditions you had before the policy that were not declared and accepted at underwriting."
@@ -113,7 +113,7 @@ Important disclosure for cross-shopping prospects.
 
 # Part 2: The Term-Then-Rider Close, AIA Vitality, Post-Close Handoff
 
-> **The one idea for Part 2:** Close on the term, then sequence riders. Enhancer is default. ECPWP comes after the term decision with the asymmetric ROI framing (best case ~557x, worst case ~S$8,400). Hand off Teladoc, WhiteCoat, AIA Vitality before the prospect leaves the meeting.
+> **The one idea for Part 2:** Close on the term, then sequence riders. Enhancer is default. ECPWP comes after the term decision with the asymmetric ROI framing (best case ~557x, worst case ~S$8,400). Add AIA Vitality at the close; hand off Teladoc and WhiteCoat at delivery, not at the close.
 
 By the end of Part 2 you should be able to deliver the term-then-rider close cleanly in under 5 minutes, sequence the Enhancer + ECPWP correctly (never reverse), frame the Premium Waiver as asymmetric risk-reward, and book the post-close service rhythm.
 
