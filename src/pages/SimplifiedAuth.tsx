@@ -4,6 +4,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { BarChart3, BrainCircuit, Waypoints } from "lucide-react";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { SimplifiedAuthForm } from "@/components/auth/SimplifiedAuthForm";
+import { CompanyContactLine } from "@/components/CompanyContactLine";
 import { FINTERNSHIP_LOGO, FINTERNSHIP_LOGO_NAVY, FINTERNSHIP_LOGO_WHITE } from "@/constants/branding";
 
 
@@ -153,7 +154,7 @@ const SimplifiedAuth = () => {
 
           <SimplifiedAuthForm hideTitle />
         </div>
-
+        <CompanyContactLine className="px-6 pb-6 text-center" />
       </div>
     </div>
   );

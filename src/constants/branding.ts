@@ -8,3 +8,7 @@ export const FINTERNSHIP_LOGO_NAVY = finternshipLogoTransparent;
 
 /** Full-color FINternship logo — general use. */
 export const FINTERNSHIP_LOGO = finternshipLogoTransparent;
+
+/** Company name and contact address as finternship.com/privacy publishes them (its address for data and deletion requests). */
+export const COMPANY_NAME = "FINternship";
+export const CONTACT_EMAIL = "info@finternship.com";
