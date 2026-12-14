@@ -69,4 +69,20 @@ describe('SimplifiedAuthForm', () => {
     await waitFor(() => expect(signIn).toHaveBeenCalledWith('a@b.co', 'secret123'));
     expect(signInWithOtp).not.toHaveBeenCalled();
   });
+
+  it('a wrong password shows the message at the password field and clears it on typing', async () => {
+    window.history.replaceState(null, '', '/auth?password');
+    signIn.mockResolvedValue('The password you entered is incorrect.');
+    render(<SimplifiedAuthForm />);
+    fireEvent.change(screen.getByLabelText('Email'), { target: { value: 'a@b.co' } });
+    const password = screen.getByLabelText(/Password/);
+    fireEvent.change(password, { target: { value: 'wrong123' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Sign In' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('The password you entered is incorrect.');
+    expect(password).toHaveAttribute('aria-invalid', 'true');
+    expect(password).toHaveAttribute('aria-describedby', 'signin-password-error');
+    fireEvent.change(password, { target: { value: 'wrong1234' } });
+    expect(screen.queryByRole('alert')).toBeNull();
+    expect(password).toHaveAttribute('aria-invalid', 'false');
+  });
 });

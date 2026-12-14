@@ -23,6 +23,7 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
   const [code, setCode] = useState('');
   const [codeError, setCodeError] = useState('');
   const [codeBusy, setCodeBusy] = useState(false);
+  const [passwordError, setPasswordError] = useState('');
   // Sign-in is by emailed link only (Leo, 2026-12-09). QA scripts keep the password field: Playwright browsers
   // report navigator.webdriver, and a CDP-attached Chrome opens /auth?password.
   const [allowPassword] = useState(() => typeof window !== 'undefined' && (navigator.webdriver || new URLSearchParams(window.location.search).has('password')));
@@ -35,6 +36,7 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
 
   const handleInputChange = (field: string, value: string) => {
     setFormData(prev => ({ ...prev, [field]: value }));
+    if (field !== 'resetEmail') setPasswordError('');
   };
 
   const handleSignIn = async (e: React.FormEvent) => {
@@ -43,7 +45,7 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
     if (!formData.password) return handleSendLink();
     setIsSigningIn(true);
     try {
-      await signIn(formData.email, formData.password);
+      setPasswordError((await signIn(formData.email, formData.password)) || '');
     } finally {
       setIsSigningIn(false);
     }
@@ -246,6 +248,8 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
               onChange={(e) => handleInputChange('password', e.target.value)}
               className="pl-10 pr-10"
               autoComplete="current-password"
+              aria-invalid={!!passwordError}
+              aria-describedby={passwordError ? 'signin-password-error' : undefined}
             />
             <Button
               type="button"
@@ -259,6 +263,11 @@ export function SimplifiedAuthForm({ hideTitle = false }: SimplifiedAuthFormProp
               {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
             </Button>
           </div>
+          {passwordError && (
+            <p id="signin-password-error" role="alert" className="text-sm text-destructive">
+              {passwordError}
+            </p>
+          )}
         </div>
         )}
 

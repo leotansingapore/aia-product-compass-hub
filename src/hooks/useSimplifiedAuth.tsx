@@ -8,7 +8,8 @@ interface AuthContextType {
   user: User | null;
   session: Session | null;
   loading: boolean;
-  signIn: (email: string, password: string) => Promise<void>;
+  /** Resolves to a message for the password field when the password is wrong; other outcomes toast. */
+  signIn: (email: string, password: string) => Promise<string | void>;
   signOut: () => Promise<void>;
   resetPassword: (email: string) => Promise<void>;
 }
@@ -151,14 +152,9 @@ export const SimplifiedAuthProvider = ({ children }: { children: React.ReactNode
           return;
         }
 
-        // Wrong password for existing user
+        // Wrong password for existing user: the form shows it at the password field
         console.log('[SimplifiedAuth] Wrong password for existing user');
-        toast({
-          variant: "destructive",
-          title: "Invalid Credentials",
-          description: "The password you entered is incorrect."
-        });
-        return;
+        return "The password you entered is incorrect.";
       }
 
       // Step 2: User does NOT exist in Academy - check Financial app eligibility (with password verification)
@@ -176,11 +172,7 @@ export const SimplifiedAuthProvider = ({ children }: { children: React.ReactNode
       if (!eligibility?.eligible) {
         // Handle specific error reasons from Financial app
         if (eligibility?.reason === "Invalid credentials") {
-          toast({
-            variant: "destructive",
-            title: "Invalid Credentials",
-            description: "The email or password you entered is incorrect."
-          });
+          return "The email or password you entered is incorrect.";
         } else if (eligibility?.reason === "User not approved") {
           toast({
             variant: "destructive",
