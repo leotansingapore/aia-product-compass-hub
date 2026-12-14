@@ -3022,67 +3022,67 @@ export default {
   },
   "/product/elite-secure-income": {
     "title": "Elite Secure Income",
-    "description": "A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and guaranteed minimum returns for...",
+    "description": "A limited premium investment-linked policy for retirement. From age 60, 65 or 75 it pays a Secure Monthly Income for 10 or 15 years, adding up to at least the premiums you...",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/aia-elite-funds-investment-engine": {
     "title": "AIA Elite Funds & Investment Engine | Elite Secure Income",
-    "description": "Lesson 5 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 5 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/charges-and-fees-explained": {
     "title": "Charges and Fees Explained | Elite Secure Income",
-    "description": "Lesson 6 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 6 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/choosing-the-right-plan-for-your-client": {
     "title": "Choosing the Right Plan for Your Client | Elite Secure Income",
-    "description": "Lesson 10 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features...",
+    "description": "Lesson 10 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/closing-the-esi-conversation": {
     "title": "Closing the ESI Conversation | Elite Secure Income",
-    "description": "Lesson 12 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features...",
+    "description": "Lesson 12 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/coverage-and-protection": {
     "title": "Coverage and Protection | Elite Secure Income",
-    "description": "Lesson 7 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 7 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/handling-common-objections": {
     "title": "Handling Common Objections | Elite Secure Income",
-    "description": "Lesson 11 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features...",
+    "description": "Lesson 11 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/how-your-income-works": {
     "title": "How Your Income Works | Elite Secure Income",
-    "description": "Lesson 3 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 3 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/the-6-key-propositions": {
     "title": "The 6 Key Propositions | Elite Secure Income",
-    "description": "Lesson 2 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 2 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/the-ronald-case-study": {
     "title": "The Ronald Case Study | Elite Secure Income",
-    "description": "Lesson 9 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 9 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/three-payment-modes-compared": {
     "title": "Three Payment Modes Compared | Elite Secure Income",
-    "description": "Lesson 4 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 4 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/what-is-elite-secure-income": {
     "title": "What is Elite Secure Income?",
-    "description": "Lesson 1 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 1 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/elite-secure-income/who-is-the-ideal-esi-client": {
     "title": "Who is the Ideal ESI Client? | Elite Secure Income",
-    "description": "Lesson 8 of 12 in Elite Secure Income. A premium investment-linked policy designed for conservative investors seeking stable income generation with capital protection features and...",
+    "description": "Lesson 8 of 12 in Elite Secure Income. A limited premium investment-linked policy for retirement.",
     "card": "product-elite-secure-income"
   },
   "/product/financial-planning-basics": {
@@ -4417,7 +4417,7 @@ export default {
   },
   "/product/pay-protector": {
     "title": "Pay Protector",
-    "description": "Training notes on Pay Protector.",
+    "description": "Income protection that pays a monthly benefit for up to 5 years if illness or injury leaves you unable to work and earn an income. It can be linked with AIA Vitality.",
     "card": "product-pay-protector"
   },
   "/product/platinum-gift-for-life-plus-sgd": {
@@ -4432,12 +4432,12 @@ export default {
   },
   "/product/platinum-infinite-wealth-usd": {
     "title": "Platinum Infinite Wealth (USD)",
-    "description": "An ultra-premium single-premium investment-linked policy in USD designed for high-net-worth individuals, featuring enhanced wealth accumulation, legacy planning benefits, and...",
+    "description": "A US dollar participating whole life plan for long-term wealth building, paid over 5 years. A Change of Insured option lets the policy carry on to the next generation.",
     "card": "product-platinum-infinite-wealth-usd"
   },
   "/product/platinum-retirement-elite": {
     "title": "Platinum Retirement Elite",
-    "description": "Training notes on Platinum Retirement Elite.",
+    "description": "A limited premium investment-linked policy for retirement. You pick a target monthly income, the age it starts and how long it pays, with an option for the income to step up over...",
     "card": "product-platinum-retirement-elite"
   },
   "/product/platinum-wealth-elite-2": {
@@ -4447,7 +4447,7 @@ export default {
   },
   "/product/platinum-wealth-legacy": {
     "title": "Platinum Wealth Legacy",
-    "description": "A participating whole-of-life plan for generational wealth transfer.",
+    "description": "An investment-linked plan for life cover and cash value growth, with a No Lapse Privilege that keeps the policy in force to age 85 or 100, chosen at purchase.",
     "card": "product-platinum-wealth-legacy"
   },
   "/product/platinum-wealth-venture": {
@@ -4727,7 +4727,7 @@ export default {
   },
   "/product/premier-disability-cover": {
     "title": "Premier Disability Cover",
-    "description": "Training notes on Premier Disability Cover.",
+    "description": "Income protection that pays a monthly benefit if illness or injury leaves you unable to work and earn an income.",
     "card": "product-premier-disability-cover"
   },
   "/product/pro-achiever": {
@@ -5032,7 +5032,7 @@ export default {
   },
   "/product/smart-flexi-growth": {
     "title": "Smart Flexi Growth",
-    "description": "A flexible investment-linked policy designed for dynamic wealth building with adaptable premium structures and multi-asset investment options.",
+    "description": "A participating endowment plan where you choose how long to pay (5 years, 10 years or the whole term) and a policy term of 15 to 30 years.",
     "card": "product-smart-flexi-growth"
   },
   "/product/smart-flexi-rewards-ii": {
@@ -5042,7 +5042,7 @@ export default {
   },
   "/product/smart-goal-10": {
     "title": "Smart Goal 10",
-    "description": "A goal-oriented endowment plan designed for 10-year wealth accumulation with guaranteed returns and flexible saving options to achieve specific financial milestones.",
+    "description": "A participating endowment plan for a 10-year savings goal. You pay premiums for 3 years, and at maturity you get a guaranteed amount plus bonuses that are not guaranteed.",
     "card": "product-smart-goal-10"
   },
   "/product/smart-wealth-builder": {
