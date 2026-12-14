@@ -29,7 +29,7 @@ A **Market Survey** is a 5-minute call with 4 questions that gives you a legitim
 
 People agree easily to "can I ask you 4 quick questions for a survey?", because everyone knows what a survey is. Five minutes is also an easier yes than asking to meet for an hour. Once it's done, the next step follows naturally: "would you be open to meeting for 30 minutes so I can share what I do?" The answers also show whether this person is ready for a Fact-Find at all.
 
-Do at least 30 Market Surveys with warm and semi-warm contacts before any cold-market work. They build your script confidence and your first Fact-Find pipeline together.
+Run the Market Survey with your Semi-Warm and lukewarm contacts, and the Attraction Script with Hot and Warm ones, before any cold-market work. Together they make up this week's 30 outreaches and build your script confidence and your first Fact-Find pipeline.
 
 These are business calls to Singapore numbers, so the Do Not Call rules on [Day 22](/learning-track/next-60-days/day/22) apply to them as well. If you're unsure how that works for a friend's number, ask your compliance team before your first block.
 

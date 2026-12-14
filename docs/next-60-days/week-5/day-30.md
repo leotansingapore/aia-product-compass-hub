@@ -60,9 +60,9 @@ A referral is warm when you have all three:
 
 - A name: first and last, or enough context if they go by a nickname.
 - A way to reach them (phone, IG or email) that the friend has agreed to share with you.
-- A recommendation: the referrer has told the friend about you and the friend has said they're happy to hear from you, or the referrer has committed to ask them within 48 hours.
+- A recommendation: the referrer has told the friend about you, and the friend has said they're happy to hear from you.
 
-If the referrer hasn't asked the friend yet, log the name but wait until the friend says yes before you contact them. When you do get in touch, mention who referred you and check they're okay with hearing from you. That's what the Personal Data Protection Commission (PDPC) expects when personal data reaches you through someone else.
+If the referrer has only promised to ask (say, within 48 hours), log the name as pending and wait until the friend says yes before you contact them. When you do get in touch, mention who referred you and check they're okay with hearing from you. That's what the Personal Data Protection Commission (PDPC) expects when personal data reaches you through someone else.
 
 If you're calling or texting a Singapore number without that person's clear consent, check it against the Do Not Call Registry first.
 
@@ -108,7 +108,7 @@ One table, 10 rows, with these 6 columns. Use first names or initials only, and 
 
 | Who | When | Script | Angle | Response | Warm referral? |
 |---|---|---|---|---|---|
-| Amir | Mon 7pm | FACT | Young pros | Will check with Aaron and Mei Ling | Yes (2 names) |
+| Amir | Mon 7pm | FACT | Young pros | Will check with Aaron and Mei Ling | Pending (2 names) |
 | Kelly | Tue 10am | FACT | New parents | "Let me think" | No |
 | Samantha | Wed 6pm | 10-Name (admin) | n/a | Wrote 18 names | Follow up: 3 look warm |
 | ... | ... | ... | ... | ... | ... |

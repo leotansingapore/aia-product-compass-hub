@@ -79,7 +79,7 @@ Split the year into four quarters, each with one focus. One theme per quarter mo
 
 ### Q2 (months 6 to 8): scale the engine
 
-- Double your weekly appointments from your current baseline
+- Bring your weekly appointments up to your Year-1 target, about 20 to 30% above your 60-day average
 - Run your first client event (the referral events from [Day 29](/learning-track/next-60-days/day/29))
 - Grow your case size through better Fact-Finds and hot-button work
 - Write down the cumulative FYC you want to have reached by the end of Month 8
@@ -147,7 +147,7 @@ Treat it as an operating rule you follow every day:
 
 The last call of any block is the cheapest one you'll make. You're warmed up, you're already at the desk, and the hard part of starting is behind you.
 
-The maths: one extra call a day over 250 working days is 250 extra calls a year. If it takes you around 150 calls to close a case (use your own ratio from Day 59), that's close to 2 extra cases a year, and about 33 over a 20-year career, from one daily habit.
+The maths: one extra call a day over 240 working days (48 weeks) is 240 extra calls a year. If it takes you around 150 calls to close a case (use your own ratio from Day 59), that's close to 2 extra cases a year, and about 32 over a 20-year career, from one daily habit.
 
 ## Graduation
 
@@ -201,9 +201,9 @@ Then sign it, put a photo of it on your phone's lock screen, and read it every M
  - A) It's mainly about discipline, so the numbers don't matter much
  - B) He's right, since the extra call comes when you're most tired
  - C) It adds about 20 calls a month, so roughly a case each month
- - D) At your ratio, 250 extra calls a year is about 2 or 3 new cases (correct)
+ - D) At your ratio, 240 extra calls a year is about 2 or 3 new cases (correct)
 
- **Why:** One a day over 250 working days is 250 calls, and at 100 calls a case that's two or three extra cases a year from one habit. B gets it backwards. The last call of a block is the cheapest one you'll make, since you're warmed up and already at the desk.
+ **Why:** One a day over 240 working days is 240 calls, and at 100 calls a case that's two or three extra cases a year from one habit. B gets it backwards. The last call of a block is the cheapest one you'll make, since you're warmed up and already at the desk.
 
 3. **It's Month 4. Your Day-59 diagnosis found your referral ask falls flat, and a teammate asks you to co-host a client event next month. What fits this quarter?**
  - A) Co-host the event, since an event brings in referrals quickly

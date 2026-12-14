@@ -54,10 +54,10 @@ Your posts count as advertising, so put them through your firm's approval proces
 
 A DM counts as "opened" when you sent a message that follows the three non-negotiable rules (link back, reason to meet, easy question), and either:
 
-- they replied with more than "thanks" or a single emoji, or
-- they blue-ticked you and you sent a CRAB follow-up this week.
+- they replied with more than "thanks" or a single emoji and you went at least 3 bubbles back and forth, or
+- they had replied before, then blue-ticked you, and you sent a CRAB follow-up this week.
 
-So "opened" means a real exchange: at least 3 bubbles back and forth, or a completed CRAB cycle (a blue tick, then your CRAB follow-up).
+So "opened" means a real exchange: at least 3 bubbles back and forth, or a completed CRAB cycle (an earlier reply, a blue tick, then your CRAB follow-up).
 
 These count:
 
@@ -68,7 +68,7 @@ These count:
 
 These don't:
 
-- A message that was read but got no reply. It's still pending, so send a CRAB before Sunday.
+- A first message that was read but never answered. CRAB doesn't fit there (Day 17), so open another conversation instead.
 - A conversation with your mentor or a peer
 - An automated "happy birthday" that got a single "thanks!"
 
@@ -118,7 +118,7 @@ You only fail Week 3 if you:
 - Don't ship 3 posts
 - Don't open 5 conversations
 - Ship 3 posts that all answer the same silent question
-- Open 5 DMs that all broke rule 1, 2 or 3
+- Count DMs that broke rule 1, 2 or 3 toward your 5
 
 If you shipped real output and the conversations followed the rules, you've passed Week 3. Results get measured in Month 2.
 

@@ -39,7 +39,7 @@ Aim for 8 to 15 minutes. Under 8 you can't fit in feature-to-benefit, the hot-bu
 ### Live, with a prospect
 
 - Ask the prospect's permission before you record anything, and record openly, never hidden. A recording of an identifiable person is their personal data under the Personal Data Protection Act (PDPA), so tell them what it's for (your own training review with your mentor), keep it secure and delete it once you've reviewed it. Check your office's policy on recording client meetings too.
-- If they'd rather not be recorded, that's fine. Take notes during the meeting, then record a 10-minute video debrief straight afterwards covering what you did, where you adjusted, and what worked and what didn't.
+- If they'd rather not be recorded, that's fine. Take notes during the meeting, then re-run the same pitch as a recorded simulation (below) while it's fresh. A debrief alone gives you no pitch to watch back.
 - Either way counts.
 
 ### Recorded simulation

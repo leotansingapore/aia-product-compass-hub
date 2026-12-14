@@ -141,7 +141,7 @@ Book a 15-minute check-in. Your mentor watches the 3 Looms with you and looks at
 1. Did the pitch really change across the 3 profiles, or did the same delivery show through?
 2. Did the hot-button callbacks feel personal or generic?
 
-If 2 of your 3 pitches are clean, you've passed Week 7. If only 1 felt integrated, Week 8 goes deeper on how to build a pitch.
+The gate below is what opens Week 8. If only 1 of your 3 pitches felt integrated, Week 8 goes deeper on how to build a pitch.
 
 ### Week 7 KPI: the gate
 

@@ -112,7 +112,7 @@ Week 3 opens when you have all three:
 - [ ] 3 real deliveries logged (the 9-line log above)
 - [ ] Loom reflection submitted and mentor review booked
 
-If you're one delivery short at 6pm on Sunday, get it done by 9pm. Week 3 opens automatically once all three are logged.
+If you're one delivery short at 6pm on Sunday, get it done by 9pm. Week 3 opens automatically once all three boxes above are ticked.
 
 ## Do this today
 
