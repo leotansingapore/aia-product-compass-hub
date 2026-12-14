@@ -110,6 +110,7 @@ export const UNTRACKED: { prefix: string; why: string }[] = [
   { prefix: '/auth', why: 'Sign-in, not a feature' },
   { prefix: '/force-password', why: 'Sign-in, not a feature' },
   { prefix: '/reset-password', why: 'Sign-in, not a feature' },
+  { prefix: '/unsubscribe', why: 'An email unsubscribe link; usually not signed in' },
   { prefix: '/oauth', why: 'OAuth handshake' },
   { prefix: '/tools', why: 'Redirects to the library' },
   { prefix: '/learning-track/explorer', why: 'Redirects to the first 14 days' },

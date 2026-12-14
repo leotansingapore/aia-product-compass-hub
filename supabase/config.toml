@@ -12,6 +12,17 @@ verify_jwt = false
 [functions.send-password-reset]
 verify_jwt = false
 
+# Opened from unsubscribe links and mail apps' one-click, with no session.
+[functions.email-unsubscribe]
+verify_jwt = false
+
+# Live with JWT checks off (14 Dec 2026); keep it that way on redeploy.
+[functions.send-changelog-digest]
+verify_jwt = false
+
+[functions.send-bulk-emails]
+verify_jwt = false
+
 # Roleplay feedback functions
 [functions.retry-transcript-retrieval]
 verify_jwt = false

@@ -15,6 +15,7 @@ const SKIP_PATHS = [
   "/force-password",
   "/reset-password",
   "/awaiting-approval",
+  "/unsubscribe",
 ];
 
 // Opener bus (as openGlobalSearch): "Platform Tour" in the profile sheet opens the tour here, since the sheet unmounts on close.

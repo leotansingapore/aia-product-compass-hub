@@ -3,6 +3,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.50.0";
 import { Resend } from "npm:resend@4.0.0";
 import { identifyCaller, denied } from "../_shared/caller-auth.ts";
 import { sha256hex } from "../_shared/crypto.ts";
+import { unsubscribeLinks } from "../_shared/unsubscribe.ts";
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -44,7 +45,7 @@ const TYPE_COLOR: Record<string, string> = {
   fixed: "#d97706",
 };
 
-function buildEmailHtml(entries: ChangeEntry[], userName: string, fromDate: Date, toDate: Date): string {
+function buildEmailHtml(entries: ChangeEntry[], userName: string, fromDate: Date, toDate: Date, unsubscribeUrl: string): string {
   const fmt = (d: Date) =>
     d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
@@ -159,7 +160,8 @@ function buildEmailHtml(entries: ChangeEntry[], userName: string, fromDate: Date
             <td style="padding: 20px 40px; text-align: center;">
               <p style="font-size: 12px; color: #9ca3af; margin: 0; line-height: 1.6;">
                 You received this because you're a registered FINternship user.<br/>
-                This digest is sent every two weeks. Questions? Contact your platform admin.
+                This digest is sent every two weeks. Questions? Contact your platform admin.<br/>
+                <a href="${unsubscribeUrl}" style="color: #6b7280;">Unsubscribe from these emails</a>
               </p>
             </td>
           </tr>
@@ -232,8 +234,9 @@ serve(async (req) => {
 
     const { data: profiles, error: profileError } = await supabase
       .from("profiles")
-      .select("email, display_name, first_name")
-      .not("email", "is", null);
+      .select("user_id, email, display_name, first_name")
+      .not("email", "is", null)
+      .eq("email_opt_out", false);
 
     if (profileError) throw new Error(`Failed to fetch profiles: ${profileError.message}`);
 
@@ -247,7 +250,8 @@ serve(async (req) => {
 
     for (const profile of recipients) {
       const userName = profile.display_name || profile.first_name || "Advisor";
-      const html = buildEmailHtml(recentEntries as ChangeEntry[], userName, fromDate, toDate);
+      const unsub = await unsubscribeLinks(profile.user_id, APP_URL);
+      const html = buildEmailHtml(recentEntries as ChangeEntry[], userName, fromDate, toDate, unsub.page);
 
       const fmt = (d: Date) =>
         d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
@@ -257,6 +261,7 @@ serve(async (req) => {
         to: [profile.email],
         subject: `🗞️ FINternship Update: ${recentEntries.length} new changes (${fmt(fromDate)} – ${fmt(toDate)})`,
         html,
+        headers: unsub.headers,
       });
 
       if (emailError) {

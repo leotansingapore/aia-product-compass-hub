@@ -8,7 +8,7 @@ import { useScrollToTopOnNav } from '@/hooks/useScrollToTopOnNav';
 const ROUTE_STORAGE_KEY = 'lastVisitedRoute';
 
 // Routes that should NOT be restored (auth-related, transient)
-const EXCLUDED_ROUTES = ['/auth', '/force-password', '/reset-password'];
+const EXCLUDED_ROUTES = ['/auth', '/force-password', '/reset-password', '/unsubscribe'];
 
 /**
  * Paths a route guard has refused for this user in this session.

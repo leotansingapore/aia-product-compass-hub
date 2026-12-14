@@ -48,6 +48,7 @@ const SimplifiedAuth = lazyWithRetry(() => import("./pages/SimplifiedAuth"));
 if (window.location.pathname === "/auth") import("./pages/SimplifiedAuth").catch(() => {});
 const ForcePasswordChange = lazyWithRetry(() => import("./pages/ForcePasswordChange"));
 const ResetPassword = lazyWithRetry(() => import("./pages/ResetPassword"));
+const Unsubscribe = lazyWithRetry(() => import("./pages/Unsubscribe"));
 const OAuthConsentPage = lazyWithRetry(() => import("./pages/OAuthConsentPage"));
 const NotFound = lazyWithRetry(() => import("./pages/NotFound"));
 
@@ -185,6 +186,7 @@ const App = () => (
                     <Route path="/auth" element={<SimplifiedAuth />} />
                     <Route path="/force-password" element={<ForcePasswordChange />} />
                     <Route path="/reset-password" element={<ResetPassword />} />
+                    <Route path="/unsubscribe" element={<Unsubscribe />} />
                     <Route path="/oauth/authorize" element={<OAuthConsentPage />} />
                     <Route path="/flows/view/:flowId" element={<PublicFlowView />} />
                     <Route path="/playbooks/share/:shareToken" element={<PublicPlaybookView />} />

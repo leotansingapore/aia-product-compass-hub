@@ -4,6 +4,9 @@ import { Resend } from "npm:resend@4.0.0";
 import { renderAsync } from "npm:@react-email/components@0.0.22";
 import React from "npm:react@18.3.1";
 import { UserEmail } from "./_templates/user-email.tsx";
+import { unsubscribeLinks } from "../_shared/unsubscribe.ts";
+
+const APP_URL = (Deno.env.get("APP_BASE_URL") ?? "https://academy.finternship.com").replace(/\/+$/, "");
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -79,7 +82,7 @@ serve(async (req) => {
     const serviceClient = createClient(SUPABASE_URL, SERVICE_KEY);
     const { data: profiles, error: profilesError } = await serviceClient
       .from('profiles')
-      .select('user_id, email, display_name')
+      .select('user_id, email, display_name, email_opt_out')
       .in('user_id', userIds)
       .not('email', 'is', null);
 
@@ -104,6 +107,7 @@ serve(async (req) => {
     const results = [];
     let successCount = 0;
     let errorCount = 0;
+    let skippedCount = 0;
 
     for (const profile of profiles) {
       try {
@@ -118,6 +122,15 @@ serve(async (req) => {
           continue;
         }
 
+        // Unsubscribed from bulk emails: skip, and report it apart from failures.
+        if (profile.email_opt_out) {
+          results.push({ userId: profile.user_id, email: profile.email, success: false, skipped: true, error: "Unsubscribed" });
+          skippedCount++;
+          continue;
+        }
+
+        const unsub = await unsubscribeLinks(profile.user_id, APP_URL);
+
         // Render the React email template
         const html = await renderAsync(
           React.createElement(UserEmail, {
@@ -125,6 +138,7 @@ serve(async (req) => {
             message,
             emailType,
             recipientEmail: profile.email,
+            unsubscribeUrl: unsub.page,
           })
         );
         
@@ -134,6 +148,7 @@ serve(async (req) => {
           to: [profile.email],
           subject,
           html,
+          headers: unsub.headers,
         });
         
         if (emailError) {
@@ -171,6 +186,7 @@ serve(async (req) => {
       success: true,
       totalSent: successCount,
       totalFailed: errorCount,
+      totalSkipped: skippedCount,
       results
     }), {
       status: 200,

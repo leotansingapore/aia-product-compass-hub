@@ -16,6 +16,7 @@ interface UserEmailProps {
   message: string
   emailType: 'notification' | 'welcome' | 'general'
   recipientEmail: string
+  unsubscribeUrl: string
 }
 
 export const UserEmail = ({
@@ -23,6 +24,7 @@ export const UserEmail = ({
   message,
   emailType,
   recipientEmail,
+  unsubscribeUrl,
 }: UserEmailProps) => {
   const getPreviewText = () => {
     switch (emailType) {
@@ -79,7 +81,8 @@ export const UserEmail = ({
           
           <Text style={footer}>
             This email was sent to {recipientEmail}. If you have any questions, 
-            please contact our support team.
+            please contact our support team.{' '}
+            <Link href={unsubscribeUrl} style={{ color: '#6b7280' }}>Unsubscribe from these emails</Link>
           </Text>
           
           <Text style={signature}>
