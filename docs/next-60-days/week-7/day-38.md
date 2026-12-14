@@ -145,7 +145,7 @@ Only press on a hot button where the product deals with a real concern. If someo
  - C) "How much do you think you'd need to retire comfortably?"
  - D) "Would you say protecting your family is a priority for you?"
 
- **Why:** B makes them recall a specific memory, and the feeling comes up with it. A invites the rehearsed list ("retirement, family, grow my money") that sounds like goals and has no heat behind it. D is a yes-or-no anyone answers "yes" to without thinking, and C gets a guessed figure instead of a picture.
+ **Why:** B makes them recall a specific memory, and the feeling comes up with it. A invites the rehearsed list ("save for retirement, protect my family, grow my money") that sounds like goals and has no heat behind it. D is a yes-or-no anyone answers "yes" to without thinking, and C gets a guessed figure instead of a picture.
 
 2. **Your teammate asks a prospect, 39, who she'd worry about most if she were gone early. After a few seconds of silence he adds, "Like your kids, or your parents?" What did that cost him?**
  - A) Nothing, since naming a few options makes it easier to answer
