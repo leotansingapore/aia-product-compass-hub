@@ -143,7 +143,8 @@ Optional add-on to AIA Max VitalHealth Pro A:
 
 | Item | HSG Max A | HSG Max B | HSG Max B Lite |
 |---|---|---|---|
-| Annual claim limit (with an AIA preferred provider) | S$2,000,000 | S$1,200,000 | S$300,000 |
+| Annual claim limit (at an AIA Partner Facility) | S$2,000,000 | S$1,200,000 | S$300,000 |
+| Annual claim limit (otherwise) | S$1,000,000 (S$1,350,000 at an Extended Partner Facility) | S$1,000,000 | S$300,000 |
 | Annual claim limit (otherwise) | S$1,000,000 | S$1,000,000 | S$300,000 |
 | Pre/post window (with preferred provider) | 13 months / 13 months | 12 months / 12 months (public); 100 days each (private) | 100 days each |
 | Extra cover for 30 critical illnesses | S$100,000 | S$75,000 | S$50,000 (per policy year) |
@@ -159,7 +160,7 @@ Optional add-on to AIA Max VitalHealth Pro A:
 
 | # | Item | Value |
 |---|---|---|
-| 1 | Annual limit HSG A | S$1,000,000 (S$2,000,000 with an AIA preferred provider) |
+| 1 | Annual limit HSG A | S$1,000,000 (S$1,350,000 at an Extended Partner Facility, S$2,000,000 at an AIA Partner Facility) |
 | 2 | Pre/post window | 13 months each (HSG A + preferred) |
 | 3 | Lifetime claim cap | Unlimited (HSG A + B) |
 | 4 | A-class / private deductible | S$3,500 |

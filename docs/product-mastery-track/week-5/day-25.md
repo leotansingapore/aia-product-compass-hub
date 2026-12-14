@@ -132,7 +132,7 @@ If the prospect picks **B Lite** → HSG Max B Lite + AIA Max VitalHealth Pro B 
 
 Use the time to reinforce value. The kopi-vs-cover frame:
 
-> *"While I set up the quote, quick summary. Up to S$2 million a year with an AIA preferred provider, covered for life, 13 months either side of a hospital stay with an AIA preferred provider, you can claim every year and the limit resets. Cheaper than a daily Singaporean breakfast."*
+> *"While I set up the quote, quick summary. Up to S$2 million a year at an AIA Partner Facility, covered for life, 13 months either side of a hospital stay with an AIA preferred provider, you can claim every year and the limit resets. Cheaper than a daily Singaporean breakfast."*
 
 > *"Out of curiosity, what does a typical kopitiam breakfast set you back these days? S$5 or S$6? Times 30 days, that's S$150 to S$180 a month. Your hospital plan with rider for private comes to S$[iPOS cash figure] a month at your age, about S$[that figure divided by 30] a day."*
 
@@ -300,7 +300,7 @@ Typical upgrade cost: often nothing in cash for B Lite to B under age 60, becaus
 | Pre-authorisation | **Recently suspended** (claim delays) | Active and routine |
 | Coverage limits | Multiple sub-limits per category | Higher per-condition limits |
 | 13-month pre/post coverage (AIA Preferred Provider) | Limited | Yes |
-| Claim limit per year | Capped lower | $1M private hospital, up to $2M with an AIA preferred provider |
+| Claim limit per year | Capped lower | $1M private hospital, up to $2M at an AIA Partner Facility |
 | Hospital network | Selected | Full panel, including premier private hospitals |
 | Doctor ratings | N/A | Rated #1 by 200+ Singapore doctors (latest poll) |
 
@@ -308,7 +308,7 @@ Typical upgrade cost: often nothing in cash for B Lite to B under age 60, becaus
 
 > *"GE P-Optimum is cheaper on the brochure, about $300 a year vs $800-1,100 for AIA's equivalent. But pull up the actual policy summary and you'll see GE has multiple sub-limits per claim category, so compare both plans' published benefit tables side by side, including how each handles pre-authorisation, using the MOH IP comparison page. That's a real exposure for anyone with elective procedures.*
 >
-> *AIA's HSGM A with the AIA Max VitalHealth Pro A rider gives you up to $1M of private hospital coverage per year ($2M with an AIA preferred provider), active pre-authorisation, 13 months of cover before and after each event with an AIA Preferred Provider, and access to the full premier private panel. AIA was rated the highest overall IP provider in the SMA Integrated Shield Plan Providers' Ranking Survey 2022, published June 2023.*
+> *AIA's HSGM A with the AIA Max VitalHealth Pro A rider gives you up to $1M of private hospital coverage per year ($2M at an AIA Partner Facility), active pre-authorisation, 13 months of cover before and after each event with an AIA Preferred Provider, and access to the full premier private panel. AIA was rated the highest overall IP provider in the SMA Integrated Shield Plan Providers' Ranking Survey 2022, published June 2023.*
 >
 > *The price difference is $500-800/year. For a mother who'll likely use the plan within the next 10-15 years, that's structurally well worth the upgrade, and arguing the lower-cost plan would only save money if you never claim, which is the opposite of why you bought the plan."*
 

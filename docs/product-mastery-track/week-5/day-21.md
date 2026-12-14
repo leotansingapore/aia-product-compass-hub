@@ -78,7 +78,7 @@ Be straight about who the plan doesn't suit. Cushion first, then the honest disq
 
 | # | Number | What it means |
 |---|---|---|
-| 1 | **S$1,000,000 to S$2,000,000** | Annual policy-year claim limit, HSG Max A: S$1M, or S$2M if hospitalised under an AIA preferred provider [Brochure p.12] |
+| 1 | **S$1,000,000 to S$2,000,000** | Annual policy-year claim limit, HSG Max A: S$1M, S$1.35M at an Extended Partner Facility, S$2M at an AIA Partner Facility [Brochure p.12] |
 | 2 | **13 months** | Pre-hospitalisation window AND post-hospitalisation window (HSG Max A with preferred provider) [Brochure p.10] |
 | 3 | **75 (next birthday)** | Last entry age. Coverage period: **lifetime** [Brochure p.12] |
 | 4 | **+55.8%** | Singapore medical inflation 2004 to 2024 [Brochure p.1] |
@@ -99,7 +99,7 @@ Reflect and bridge:
 
 Three things, in order:
 
-1. **It closes the ward-class gap.** MediShield Life is sized for B2/C-class bills and pro-rates anything above that; HSGM Max A removes pro-ration on private bills and pays up to S$1 million a year (S$2 million if hospitalised under an AIA preferred provider).
+1. **It closes the ward-class gap.** MediShield Life is sized for B2/C-class bills and pro-rates anything above that; HSGM Max A removes pro-ration on private bills and pays up to S$1 million a year (S$1.35 million at an Extended Partner Facility, S$2 million at an AIA Partner Facility).
 2. **It pays the hospital, not the client.** Lifetime, unlimited claims, no premium loading because you claimed.
 3. **It's portable for life.** Employer medical disappears with the job. HSGM follows the person, not the payroll.
 
@@ -151,7 +151,7 @@ Stack the headline values WITHOUT revealing price. Then ask the prospect to gues
 
 ```
 Stacked value:
-  S$2,000,000 annual claim limit (with an AIA preferred provider; S$1,000,000 otherwise)
+  S$2,000,000 annual claim limit (at an AIA Partner Facility; S$1,000,000 otherwise)
 + 13 months pre/post wraparound
 + Unlimited claims for life (resets every year)
 + No premium change after a claim
@@ -161,7 +161,7 @@ Stacked value:
 
 Then:
 
-> *"For a plan that covers up to S$2 million a year with an AIA preferred provider, includes 13 months before and after, with unlimited claims that reset every year, how much do you think such a plan would cost per month?"*
+> *"For a plan that covers up to S$2 million a year at an AIA Partner Facility, includes 13 months before and after, with unlimited claims that reset every year, how much do you think such a plan would cost per month?"*
 
 Let them guess. Most prospects anchor at **S$150–S$300/month**.
 
@@ -268,10 +268,10 @@ The script for cancer-history prospects:
 9. **Your teammate tells a client on HSG Max A, "You're covered up to S$2 million a year, full stop." She later has S$1.6 million of treatment at a private hospital on no AIA list. What's most likely to happen?**
  - A) The plan pays the whole S$1.6 million, because S$2 million is the HSG Max A yearly limit wherever she goes.
  - B) The plan pays the whole S$1.6 million, as long as a GP referred her before she was admitted.
- - C) The plan pays nothing, because HSG Max A only pays when treatment is with an AIA preferred provider.
+ - C) The plan pays nothing, because HSG Max A only pays when she's treated at an AIA Partner Facility.
  - D) The plan pays up to S$1 million that year, and she's left with a gap she'd been told she didn't have. (correct)
 
- **Why:** HSG Max A's yearly limit is S$2 million only when she's hospitalised under an AIA preferred provider, and S$1 million otherwise. That's why the lesson's price-guess line keeps "with an AIA preferred provider" in it. A is what the client would expect from your teammate's words, and it's exactly the promise the plan doesn't make at that hospital.
+ **Why:** HSG Max A's yearly limit is S$2 million only at an AIA Partner Facility and S$1.35 million at an Extended Partner Facility. At a hospital on neither list it's S$1 million. That's why the lesson's price-guess line keeps "at an AIA Partner Facility" in it. A is what the client would expect from your teammate's words, and it's exactly the promise the plan doesn't make at that hospital.
 
 10. **During the fact-find, a prospect, 36, mentions her sister had cancer treatment last year. How should that change the rest of your pitch?**
  - A) Leave cancer out of it, since it's a painful subject and raising it could feel like you're using her family.

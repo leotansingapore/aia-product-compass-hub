@@ -139,7 +139,7 @@ Open    →   First-Line-Defence → Pain      →   Value-Stack →   Price-Anc
 | 8. Two-option close | 3 min | Plan A or Plan B picked |
 | **Total** | **~28 min** | **8+ small yeses** |
 
-Phase 4 annual limit (Plan A): S$2M if hospitalised under an AIA preferred provider, otherwise S$1M (Plan B: S$1.2M with an AIA preferred provider, otherwise S$1M; B Lite: S$300,000). On Plan A, the 13 months of pre- and post-hospitalisation cover needs an AIA preferred provider; otherwise it is 100 days.
+Phase 4 annual limit (Plan A): S$2M at an AIA Partner Facility, S$1.35M at an Extended Partner Facility and S$1M elsewhere (Plan B: S$1.2M at an AIA Partner Facility, otherwise S$1M; B Lite: S$300,000). On Plan A, the 13 months of pre- and post-hospitalisation cover needs an AIA preferred provider; otherwise it is 100 days.
 
 ## Phase 3: Establishing pain (the script)
 
@@ -241,7 +241,7 @@ If you're approaching the 30-minute mark and you're still in Phase 7, you're los
  **Why:** The lesson's rule for every differentiator is problem, then feature, then benefit. Have the prospect picture paying S$50K upfront and waiting two weeks, pause, and only then explain pre-authorisation. Without the problem first, 3 working days means nothing to him. C gets it backwards, since the lesson says a live demo beats any slide.
 
 4. **A prospect, 30, will use public hospitals for most things but wants a private hospital if she ever gets a serious diagnosis. She's leaning to Plan B to save money. What do you point out?**
- - A) Plan B is fine for that, since it pays private bills in full with an AIA preferred provider up to S$1.2 million.
+ - A) Plan B is fine for that, since it pays private bills in full at an AIA Partner Facility up to S$1.2 million.
  - B) She can start on Plan B and move to Plan A when a serious diagnosis comes, so there's no need to decide now.
  - C) She should take Plan A, because every prospect her age ends up wanting private care sooner or later.
  - D) Plan B pays only 70% of an eligible private bill, before deductible and co-insurance, so weigh that. (correct)
