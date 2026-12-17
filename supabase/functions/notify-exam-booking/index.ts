@@ -66,11 +66,16 @@ serve(async (req) => {
   }
 
   // shortcut: no per-learner rate limit; signed-in learners only, add one if the group gets spammed.
-  const { card, text } = buildMessages({
+  const booking = {
     ...form,
     accountName: clean([p?.first_name, p?.last_name].filter(Boolean).join(" ") || p?.display_name),
     email: clean(p?.email ?? userRes.user.email ?? "no email on file"),
-  });
+  };
+  // Kept so the Studio's team-sops job can copy it into the Lark exam table and text the learner.
+  // No props.app, so the academy usage counts (which filter on it) leave it out.
+  const { error: logErr } = await db.from("app_events").insert({ user_id: userRes.user.id, event: "exam_booking", props: booking });
+  if (logErr) console.error("exam_booking log failed", logErr.message);
+  const { card, text } = buildMessages(booking);
   const sent =
     (await post(hook, { msg_type: "interactive", card })) ||
     (await post(hook, { msg_type: "text", content: { text } }));
