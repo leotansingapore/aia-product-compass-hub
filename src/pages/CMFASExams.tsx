@@ -39,6 +39,7 @@ import { PracticeView } from "@/components/cmfas/workspace-views/PracticeView";
 import { LockedSectionView } from "@/components/cmfas/workspace-views/LockedSectionView";
 import { StudyTipsView } from "@/components/cmfas/workspace-views/StudyTipsView";
 import { SyllabusView } from "@/components/cmfas/workspace-views/SyllabusView";
+import { BookExamView } from "@/components/cmfas/workspace-views/BookExamView";
 import { cmfasRoom } from "@/components/cmfas/cmfasTheme";
 import { CreateModuleForm } from "@/components/admin/CreateModuleForm";
 
@@ -50,7 +51,7 @@ import { useViewMode } from "@/components/admin/AdminViewSwitcher";
 import { supabase } from "@/integrations/supabase/client";
 import { cn } from "@/lib/utils";
 
-const WORKSPACE_MODES: WorkspaceMode[] = ["today", "lecture-videos", "practice", "study-tips", "syllabus"];
+const WORKSPACE_MODES: WorkspaceMode[] = ["today", "lecture-videos", "practice", "study-tips", "syllabus", "book-exam"];
 
 /** Legacy slug aliases — bookmarks of the old `/cmfas-exams/papers` URL should
  *  still resolve. Looked up before the `isWorkspaceMode` check. */
@@ -249,6 +250,8 @@ export default function CMFASExams() {
         return <PapersView />;
       case "syllabus":
         return <SyllabusView />;
+      case "book-exam":
+        return <BookExamView />;
       default:
         return <StudyDeskView onSelectWorkspaceMode={setMode} />;
     }

@@ -218,10 +218,8 @@ export function StudyTipsView() {
               <span>Check the SCI exam schedule</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
-            <a
-              href="https://tinyurl.com/CMFASregistration2025"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/cmfas-exams/book-exam"
               className={cn(
                 'inline-flex items-center justify-between gap-2 rounded-lg border-2 px-3 py-2 text-sm font-semibold transition-colors',
                 cmfasRoom.brassBorder,
@@ -229,9 +227,9 @@ export function StudyTipsView() {
                 cmfasRoom.brassText,
               )}
             >
-              <span>Register for an exam</span>
-              <ExternalLink className="h-3.5 w-3.5" />
-            </a>
+              <span>Book an exam</span>
+              <ChevronRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
         </div>
       </section>

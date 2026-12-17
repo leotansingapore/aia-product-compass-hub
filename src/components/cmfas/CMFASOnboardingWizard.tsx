@@ -130,7 +130,7 @@ After your account is active, [open the exam resources here](https://www.skool.c
 
 ## 4. Book when you're semi-confident
 
-You don't need to book an exam yet, but once you feel roughly ready, [register for the CMFAS exams here](https://tinyurl.com/CMFASregistration2025). A real exam date is the best study motivator.
+You don't need to book an exam yet, but once you feel roughly ready, [book your CMFAS exam here](/cmfas-exams/book-exam). A real exam date is the best study motivator.
 
 **Next Step:** When you're done, tap the **Next Step** button below to mark this checked.`,
         actionTitle: 'Register at SCI College',
@@ -202,7 +202,7 @@ Book your first paper. A real exam date is the single biggest thing that pulls y
 
 ## How to register
 
-Register for M9 at [tinyurl.com/CMFASregistration2025](https://tinyurl.com/CMFASregistration2025), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram.
+Book M9 with the [exam booking form](/cmfas-exams/book-exam), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram.
 
 ## When to book
 
@@ -617,7 +617,7 @@ Click "Complete Step" and start your first practice session!`
                         strong: ({ children }) => <strong className="font-semibold text-primary">{children}</strong>,
                         em: ({ children }) => <em className="italic text-foreground">{children}</em>,
                         blockquote: ({ children }) => <blockquote className="rounded-lg bg-muted/60 px-4 py-3 italic text-muted-foreground mb-4">{children}</blockquote>,
-                        a: ({ children, href }) => <a href={href} className="text-blue-600 underline hover:text-blue-800" target="_blank" rel="noopener noreferrer">{children}</a>
+                        a: ({ children, href }) => <a href={href} className="text-blue-600 underline hover:text-blue-800" {...(href?.startsWith('/') ? {} : { target: "_blank", rel: "noopener noreferrer" })}>{children}</a>
                       }}
                     >
                       {currentStepData.content}

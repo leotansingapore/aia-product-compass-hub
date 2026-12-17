@@ -277,7 +277,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       { kind: 'heading', text: 'How to register' },
       {
         kind: 'paragraph',
-        text: 'Use the [CMFAS registration link](https://tinyurl.com/CMFASregistration2025), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram. Either path works. Pick one and do it.',
+        text: 'Use the [exam booking form](/cmfas-exams/book-exam), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram. Either path works. Pick one and do it.',
       },
       { kind: 'heading', text: 'When to book' },
       {
@@ -310,7 +310,7 @@ export const GET_READY_SLIDE: Record<ReadyStepId, ReadySlide> = {
       },
     ],
     linkResources: [
-      { label: 'Register for CMFAS exams', href: 'https://tinyurl.com/CMFASregistration2025' },
+      { label: 'Book a CMFAS exam', href: '/cmfas-exams/book-exam' },
       { label: 'Ask @cmfas_bot on Telegram', href: 'https://t.me/cmfas_bot' },
     ],
   },
@@ -638,7 +638,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
       },
       {
         kind: 'paragraph',
-        text: 'Use the [CMFAS registration link](https://tinyurl.com/CMFASregistration2025), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram. Either path works. Pick one and do it.',
+        text: 'Use the [exam booking form](/cmfas-exams/book-exam), or message [@cmfas_bot](https://t.me/cmfas_bot) on Telegram. Either path works. Pick one and do it.',
       },
       {
         kind: 'paragraph',
@@ -647,7 +647,7 @@ export const GET_READY_SLIDES: readonly SlideEntry[] = [
     ],
     linkResources: [
       { label: 'Check the SCI exam schedule', href: 'https://www.scicollege.org.sg/Exam/ExamRegistration' },
-      { label: 'Register for CMFAS exams', href: 'https://tinyurl.com/CMFASregistration2025' },
+      { label: 'Book a CMFAS exam', href: '/cmfas-exams/book-exam' },
       { label: 'Ask @cmfas_bot on Telegram', href: 'https://t.me/cmfas_bot' },
     ],
     verification: [],

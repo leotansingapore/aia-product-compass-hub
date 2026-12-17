@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { BookOpen, Brain, CheckCircle2, ChevronRight, Lightbulb, ListChecks, Lock, PlayCircle } from 'lucide-react';
+import { BookOpen, Brain, CalendarCheck, CheckCircle2, ChevronRight, Lightbulb, ListChecks, Lock, PlayCircle } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useTabScrollHints } from '@/hooks/useTabScrollHints';
@@ -8,7 +8,7 @@ import { cmfasRoom } from './cmfasTheme';
 /** URL-bound workspace modes. Each one is a tab and a path segment under
  *  `/cmfas-exams/` (the default lives at the bare path). `today` is the
  *  Get-ready slide flow, which also owns `/cmfas-exams/today/:slideSlug`. */
-export type WorkspaceMode = 'today' | 'lecture-videos' | 'practice' | 'study-tips' | 'syllabus';
+export type WorkspaceMode = 'today' | 'lecture-videos' | 'practice' | 'study-tips' | 'syllabus' | 'book-exam';
 
 interface NavItemSpec {
   id: WorkspaceMode;
@@ -50,11 +50,12 @@ export function buildNavSpec({
   const studyTips: NavItemSpec = { id: 'study-tips', label: 'Study tips', icon: Lightbulb, locked: false };
   const practice: NavItemSpec = { id: 'practice', label: 'Question bank', icon: Brain, locked: !questionBankOpen };
   const videos: NavItemSpec = { id: 'lecture-videos', label: 'Lecture videos', icon: PlayCircle, locked: !readyComplete };
+  const bookExam: NavItemSpec = { id: 'book-exam', label: 'Book an exam', icon: CalendarCheck, locked: false };
 
   if (!readyComplete) {
-    return { items: [today, syllabus, studyTips, practice, videos] };
+    return { items: [today, syllabus, studyTips, practice, videos, bookExam] };
   }
-  return { items: [studyTips, practice, videos, syllabus, today] };
+  return { items: [studyTips, practice, bookExam, videos, syllabus, today] };
 }
 
 export interface CMFASWorkspaceTabsProps {
