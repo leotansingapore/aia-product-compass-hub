@@ -38,7 +38,7 @@ type BuildInfo = { buildId: string; builtAt?: string };
 
 async function fetchBuildInfo(): Promise<BuildInfo> {
   try {
-    const res = await fetch(`/version.json?t=${Date.now()}`, { cache: "no-store" });
+    const res = await fetch(`${import.meta.env.BASE_URL}version.json?t=${Date.now()}`, { cache: "no-store" });
     if (res.ok) {
       const data = await res.json();
       if (data?.buildId) return { buildId: String(data.buildId), builtAt: data.builtAt };

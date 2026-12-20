@@ -166,7 +166,7 @@ const App = () => (
             <Sonner />
             <StagingBadge />
             <ConfirmActionHost />
-            <BrowserRouter>
+            <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/+$/, "") || undefined}>
               <RouteAnnouncer />
               <FeatureTracking />
               <OnboardingProvider>

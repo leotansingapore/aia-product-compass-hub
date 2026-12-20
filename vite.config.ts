@@ -30,6 +30,10 @@ const buildId = crypto.randomUUID();
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  // The staging branch builds with VITE_BASE_PATH=/staging/ (a Vercel env var
+  // scoped to that branch) and is served at academy.finternship.com/staging.
+  // Every other build keeps the root.
+  base: process.env.VITE_BASE_PATH || "/",
   server: {
     host: "::",
     port: 8080,

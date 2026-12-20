@@ -52,12 +52,12 @@ describe("public share pages stay out of search engines", () => {
     await waitFor(() => expect(robots()).toContain("noindex, nofollow"));
   });
 
-  it("vercel.json sends X-Robots-Tag noindex on both share paths and nowhere else", () => {
+  it("vercel.json sends X-Robots-Tag noindex on both share paths and the /staging copy, and nowhere else", () => {
     const config = JSON.parse(readFileSync(resolve(__dirname, "../../vercel.json"), "utf8"));
     const noindexSources = (config.headers as Array<{ source: string; headers: Array<{ key: string; value: string }> }>)
       .filter((h) => h.headers.some((x) => x.key.toLowerCase() === "x-robots-tag" && x.value.includes("noindex")))
       .map((h) => h.source)
       .sort();
-    expect(noindexSources).toEqual(["/flows/view/(.*)", "/playbooks/share/(.*)"]);
+    expect(noindexSources).toEqual(["/flows/view/(.*)", "/playbooks/share/(.*)", "/staging", "/staging/(.*)"]);
   });
 });

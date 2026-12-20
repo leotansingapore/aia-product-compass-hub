@@ -17,7 +17,7 @@ const INITIAL_DELAY_MS = 10_000;
 
 async function fetchBuildId(): Promise<string | null> {
   try {
-    const res = await fetch("/version.json", { cache: "no-store" });
+    const res = await fetch(`${import.meta.env.BASE_URL}version.json`, { cache: "no-store" });
     if (!res.ok) return null;
     const body = (await res.json()) as { buildId?: string };
     return typeof body.buildId === "string" ? body.buildId : null;

@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/staging",
+      "destination": "https://academy-staging.cmfas-exams-prep.com/"
+    },
+    {
+      "source": "/staging/:path*",
+      "destination": "https://academy-staging.cmfas-exams-prep.com/:path*"
+    },
+    {
       "source": "/:path((?!api/|og/|assets/|\\.well-known).*)",
       "has": [
         {
@@ -17,6 +25,24 @@
     }
   ],
   "headers": [
+    {
+      "source": "/staging",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/staging/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
     {
       "source": "/.well-known/oauth-authorization-server",
       "headers": [
