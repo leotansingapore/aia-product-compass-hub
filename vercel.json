@@ -2,11 +2,11 @@
   "rewrites": [
     {
       "source": "/staging",
-      "destination": "https://academy-staging.cmfas-exams-prep.com/"
+      "destination": "/api/staging-proxy?path="
     },
     {
-      "source": "/staging/:path*",
-      "destination": "https://academy-staging.cmfas-exams-prep.com/:path*"
+      "source": "/staging/:path(.*)",
+      "destination": "/api/staging-proxy?path=:path"
     },
     {
       "source": "/:path((?!api/|og/|assets/|\\.well-known).*)",
