@@ -43,7 +43,9 @@ function PreRnfLearnerView() {
           </Tabs>
         </div>
       )}
-      <First60DaysAssignments />
+      {/* On the landing the grid waits for the path above it: shown earlier, its loader sat under
+          "Building your recommended path" and was thrown off screen when the path filled in. */}
+      {(isDetailView || steps.length > 0) && <First60DaysAssignments />}
     </div>
   );
 }

@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import { Skeleton } from "@/components/ui/skeleton";
 import { supabase } from "@/integrations/supabase/client";
 import { useSimplifiedAuth } from "@/hooks/useSimplifiedAuth";
 import { getAllWeeks as getF60Weeks } from "@/features/first-60-days/content";
@@ -256,8 +257,25 @@ export function PreRnfTopCard({ steps }: { steps: Step[] }) {
   const exams = steps.filter((s) => s.kind === "cmfas");
   const currentIdx = steps.findIndex((s) => !s.done);
   const next = currentIdx === -1 ? undefined : steps[currentIdx];
-  // Steps arrive with the assignments; until then the card would show no exams and no next step.
-  if (steps.length === 0) return null;
+  // Steps arrive with the assignments. Until then hold the card's space (same box as below) so the
+  // search, tabs and path do not jump down when it fills in (CLS 0.56 on this page, 2026-12).
+  if (steps.length === 0) {
+    return (
+      <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-primary/5 to-transparent p-4 sm:p-5" role="status" aria-busy="true" aria-label="Loading your exams and next step">
+        <p className="text-xs font-semibold text-primary">Your exams</p>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {CMFAS_EXAMS.map((e) => <Skeleton key={e.moduleId} className="h-11 w-14 rounded-full" />)}
+        </div>
+        <div className="mt-4 flex flex-col gap-3 border-t border-primary/15 pt-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="min-w-0">
+            <Skeleton className="h-4 w-28" />
+            <Skeleton className="mt-1 h-5 w-64 max-w-full" />
+          </div>
+          <Skeleton className="h-10 w-full shrink-0 sm:w-28" />
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-primary/5 to-transparent p-4 sm:p-5">
       <p className="text-xs font-semibold text-primary">Your exams</p>

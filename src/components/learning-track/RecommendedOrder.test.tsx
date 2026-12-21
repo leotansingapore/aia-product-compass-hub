@@ -39,9 +39,12 @@ describe("PreRnfTopCard (F129)", () => {
     expect(screen.getByRole("link", { name: /^Start$/ }).getAttribute("href")).toBe("/to/w1");
   });
 
-  it("stays hidden until the steps load", () => {
-    const { container } = render(<MemoryRouter><PreRnfTopCard steps={[]} /></MemoryRouter>);
-    expect(container.innerHTML).toBe("");
+  it("holds its place with a placeholder until the steps load, so nothing below it jumps", () => {
+    render(<MemoryRouter><PreRnfTopCard steps={[]} /></MemoryRouter>);
+    expect(screen.getByRole("status", { name: "Loading your exams and next step" })).toBeTruthy();
+    // No guessed exam state or next step while loading.
+    expect(screen.queryAllByRole("link")).toHaveLength(0);
+    expect(screen.queryByText(/^Next, step/)).toBeNull();
   });
 });
 
