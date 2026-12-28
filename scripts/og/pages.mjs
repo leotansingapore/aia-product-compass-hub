@@ -3625,6 +3625,41 @@ export default {
     "description": "Lesson 23 of 29 in General Flow. General Flow",
     "card": "product-general-flow"
   },
+  "/product/glow-of-life": {
+    "title": "Glow of Life",
+    "description": "Critical illness cover for women that pays a lump sum on female cancers, severe lupus and severe rheumatoid arthritis, part payouts for osteoporosis, incontinence surgery and...",
+    "card": "product-glow-of-life"
+  },
+  "/product/glow-of-life/benefits-and-payouts": {
+    "title": "Benefits and payouts | Glow of Life",
+    "description": "Lesson 2 of 6 in Glow of Life. Critical illness cover for women that pays a lump sum on female cancers, severe lupus and severe rheumatoid arthritis, part payouts for...",
+    "card": "product-glow-of-life"
+  },
+  "/product/glow-of-life/eligibility-premiums-and-renewal": {
+    "title": "Eligibility, premiums and renewal | Glow of Life",
+    "description": "Lesson 4 of 6 in Glow of Life. Critical illness cover for women that pays a lump sum on female cancers, severe lupus and severe rheumatoid arthritis, part payouts for...",
+    "card": "product-glow-of-life"
+  },
+  "/product/glow-of-life/health-check-up-second-opinion-and-renewal-bonus": {
+    "title": "Health check-up, second opinion and renewal bonus | Glow of Life",
+    "description": "Lesson 3 of 6 in Glow of Life. Critical illness cover for women that pays a lump sum on female cancers, severe lupus and severe rheumatoid arthritis, part payouts for...",
+    "card": "product-glow-of-life"
+  },
+  "/product/glow-of-life/waiting-periods-exclusions-and-claims": {
+    "title": "Waiting periods, exclusions and claims | Glow of Life",
+    "description": "Lesson 5 of 6 in Glow of Life. Critical illness cover for women that pays a lump sum on female cancers, severe lupus and severe rheumatoid arthritis, part payouts for...",
+    "card": "product-glow-of-life"
+  },
+  "/product/glow-of-life/what-is-aia-glow-of-life": {
+    "title": "What is AIA Glow of Life?",
+    "description": "Lesson 1 of 6 in Glow of Life. Critical illness cover for women that pays a lump sum on female cancers, severe lupus and severe rheumatoid arthritis, part payouts for...",
+    "card": "product-glow-of-life"
+  },
+  "/product/glow-of-life/what-the-client-needs-to-know": {
+    "title": "What the client needs to know | Glow of Life",
+    "description": "Lesson 6 of 6 in Glow of Life. Critical illness cover for women that pays a lump sum on female cancers, severe lupus and severe rheumatoid arthritis, part payouts for...",
+    "card": "product-glow-of-life"
+  },
   "/product/goalsmapper-training": {
     "title": "GoalsMapper Training",
     "description": "13 lessons on GoalsMapper Training.",
