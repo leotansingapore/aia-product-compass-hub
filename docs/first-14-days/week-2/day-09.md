@@ -55,6 +55,10 @@ If you pass the licensing exams and join the team, you get access to everything 
 - Marketing strategies and materials
 - Operational processes and SOPs
 
+So you don't start from a blank page. You watch, test yourself, open the deck, then show your client.
+
+![[first-14-days/images/support-no-blank-page.webp|You don't start from a blank page]]
+
 Later, you can use this whole program to build your own team. Everything I used to develop you becomes what you use to develop others.
 
 ## The 6 C's

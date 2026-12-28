@@ -23,6 +23,10 @@ It's not about where you start. It's about the direction you choose. As long as 
 
 Remember, I started from zero too. If I can do it, so can you.
 
+You won't sit in front of a client alone at the start either. For your first 6 months, your manager goes with you and helps you close, and every case is 100% under you.
+
+![[first-14-days/images/support-first-6-months.webp|Your first 6 months, with your manager beside you]]
+
 ## Two FINterns who started from zero
 
 Gabriel Kow joined FINternship right after his ORD. He had no finance background and no big network. In his words:

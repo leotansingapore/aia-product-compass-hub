@@ -46,6 +46,10 @@ This was my weekly schedule as a student advisor.
 
 I didn't have a VA back then. Everything was manual, and 80% of it was done without outsourcing. I didn't have a mentor to guide me either, so my scripts, slides and decks were all made from scratch. All meetings were physical, and everything ran on paper, so admin took wayy more time than it does now.
 
+You start with a lot more help. Every consultant gets their own AI team for marketing, leads, appointments and operations.
+
+![[first-14-days/images/support-ai-team.webp|Every consultant gets their own AI team]]
+
 If I could build my business with just two hours a day, I know you can manage your time well too.
 
 ## My own student years

@@ -280,6 +280,10 @@ A well-done policy review often produces:
 
 **The relationship economy:** a single policy sale is ~$1,000 FYC. A multi-decade review-and-service relationship is ~$25,000+ CLV. The review is how that relationship starts.
 
+You don't have to guess when to call, either. Your client updates their page once a month, and you see what changed.
+
+![Your client updates their monthly check-in, you see what changed, and you have a real reason to text.|width=380](/first-60-days/images/support-monthly-check-in.webp)
+
 
 ## Quick quiz
 

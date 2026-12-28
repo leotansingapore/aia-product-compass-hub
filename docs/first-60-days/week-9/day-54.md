@@ -187,6 +187,10 @@ _Client life moment, then the right concept._
 
 **This list is not exhaustive** - and it's not product-specific. It's a set of planning *conversations.* The product comes after you've established which conversation the client actually needs.
 
+You don't have to explain any of this from memory. Whatever they ask about, there's an illustrator you can open in the meeting.
+
+![Whatever they ask, you can show them: each client question matched to the illustrator you open.|width=380](/first-60-days/images/support-illustrator-per-question.webp)
+
 **Rule of thumb:** by Month 6 you should be able to walk any prospect through any of these 9 in 5 minutes flat. Until then, over-prepare before each meeting.
 
 ## 7. Building your own concepts

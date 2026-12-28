@@ -138,6 +138,10 @@ Our systems run 24/7. Lead nurturing sequences trigger automatically. Follow-up 
 
 We have a wiki where you can find the answer to any question in seconds. No more hunting through old WhatsApp messages or asking the same question again.
 
+You also get a product assistant. Send it a question before a meeting, and it answers from the AIA brochure in about a minute.
+
+![[first-14-days/images/support-ask-any-question.webp|Ask your product assistant and get the answer in about a minute]]
+
 And we track lead quality, conversion rates, appointment show rates and closing percentages. This isn't to micromanage you. It shows us exactly where you need support, so we can keep improving the system.
 
 ### What this means for your day
@@ -147,6 +151,10 @@ At a culture-first agency, you start your day with a motivational huddle about "
 With our systems, you check your calendar and see three pre-qualified appointments already booked by our team. You walk into each meeting with full client notes and a proven presentation framework. While you're in meetings, our VAs handle the paperwork. Your follow-ups are automated and your CRM updates itself. You end the day having had three good conversations with people who actually want to buy.
 
 One approach hopes you'll figure it out. The other makes sure you do.
+
+Here is who does what. The orange part is yours, and we help run the rest.
+
+![[first-14-days/images/support-we-run-the-rest.webp|You meet the client, we help run the rest]]
 
 ### Why I built it this way
 
@@ -175,6 +183,10 @@ When I started, none of this existed. As I told you on Day 1, I wrote my own scr
 The first leg is finding clients. We subsidise your ads on Facebook, Instagram and Google, and our appointment setters book qualified leads straight into your calendar. If you'd rather go cold, you get scripts we've tested on hundreds of real calls, LinkedIn outreach, and lead magnets like policy reviews, BTO calculators and tax relief guides that give people a reason to meet you.
 
 The second leg is looking after the clients you have. They all sit in the iSmart CRM, which sends your follow-ups and reminds you of birthdays and anniversaries. Review meetings and referral scripts do the rest.
+
+Your clients also get their own page from you. It shows what they're covered for and how their money grows over time, and you both see the same thing.
+
+![[first-14-days/images/support-client-page.webp|Your clients get their own page from you]]
 
 The third leg is building a team. You won't need it for a while, but when you're ready to lead, the recruitment pipeline is already running.
 
