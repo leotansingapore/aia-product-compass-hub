@@ -48,7 +48,13 @@ I didn't have a VA back then. Everything was manual, and 80% of it was done with
 
 You start with a lot more help. Every consultant gets their own AI team for marketing, leads, appointments and operations.
 
+Each one looks after one part of the work.
+
 ![[first-14-days/images/support-ai-team.webp|Every consultant gets their own AI team]]
+
+Say you're in class on a Thursday afternoon. A new lead comes in from your ad, and a time gets set for 7pm. Tomorrow's client gets a reminder. Friday's post is ready, and you check it on the way home.
+
+They prepare the work and you check it. That's how you keep going during a busy school week.
 
 If I could build my business with just two hours a day, I know you can manage your time well too.
 

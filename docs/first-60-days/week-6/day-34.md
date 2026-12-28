@@ -219,9 +219,13 @@ Recommending aggressive portfolios to conservative clients gives you the standar
 
 Numbers don't land until a client *sees* them. Spend the next 10 minutes inside the Long-Term Investment Illustrator and learn to drive it - this is the tool you'll pull up in front of clients to show how their money grows (or doesn't) over decades.
 
-This is what your client sees. Drag one slider, and the picture changes in front of them.
+This is what your client sees. In this example, they start saving at 35. If they stop work at 65, the money lasts past 95. Drag the slider to 60 and it runs out at 85.
 
 ![Your client sees the answer, not a table: stop work at 65 and the money lasts past 95, stop at 60 and it runs out at 85. Example numbers.|width=380](/first-60-days/images/support-illustrator-live.webp)
+
+Same person, only five years apart. In a table, that's a few numbers in a long column. Here, they watch the orange bars run out.
+
+Let your client pick the age, then drag it for them and stay quiet for a few seconds. Most people will ask you the next question themselves: "So what do I need to do to stop at 60?" The numbers are only an example, so always use your client's own.
 
 **Open it now:** [Long-Term Investment Illustrator](https://present.financeillustrator.com/long-term-investment-illustrator)
 

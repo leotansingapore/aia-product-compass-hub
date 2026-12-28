@@ -38,9 +38,13 @@ The single biggest mistake new FCs make is opening the laptop, projecting the AI
 
 The presenter is your reference deck and your compliance backup. It's not the show. The show is *you, drawing two diagrams, on one piece of paper, while the client watches their own retirement story appear.* Once they've felt it, the slides confirm and document it. Reverse that order and you lose the room.
 
-And you don't have to build the slides. Pick the topic your client wants to talk about, and the deck opens.
+And you don't have to build the slides. Ask your client what they want to talk about, pick that topic, and the deck opens.
 
 ![Pick the topic and the slides are ready: CPF LIFE, hospital plan, tax planning or new baby.|width=380](/first-60-days/images/support-slides-ready.webp)
+
+Say you planned to talk about CPF LIFE, but your client just had a baby and that's all they can think about. You go back, pick "New baby" and carry on from there. You don't have to tell them you'll prepare something for next time.
+
+Click through each deck once on your own before you use it, so you know which slide comes next.
 
 This page contains both diagrams plus the live extension scripts that come after them. Practise drawing all of it from memory before your next prospect meeting.
 

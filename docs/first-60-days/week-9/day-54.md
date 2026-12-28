@@ -187,9 +187,13 @@ _Client life moment, then the right concept._
 
 **This list is not exhaustive** - and it's not product-specific. It's a set of planning *conversations.* The product comes after you've established which conversation the client actually needs.
 
-You don't have to explain any of this from memory. Whatever they ask about, there's an illustrator you can open in the meeting.
+You don't have to explain any of this from memory. On the left is what your client asks about. On the right is the illustrator you open.
 
 ![Whatever they ask, you can show them: each client question matched to the illustrator you open.|width=380](/first-60-days/images/support-illustrator-per-question.webp)
+
+Listen for the topic first. If they say "we're getting our flat next year", open the home loan one. If they say "my dad was just in hospital", open hospital cover. You start from what's already on their mind, so it doesn't feel like a pitch.
+
+You don't need to learn all of them this week. Pick the two your clients ask about most, and practise those until you can do them without notes.
 
 **Rule of thumb:** by Month 6 you should be able to walk any prospect through any of these 9 in 5 minutes flat. Until then, over-prepare before each meeting.
 

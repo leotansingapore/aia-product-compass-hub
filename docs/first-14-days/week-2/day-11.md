@@ -27,6 +27,10 @@ You won't sit in front of a client alone at the start either. For your first 6 m
 
 ![[first-14-days/images/support-first-6-months.webp|Your first 6 months, with your manager beside you]]
 
+At first, you'll mostly listen. You'll hear how your manager opens the meeting, what they ask and how they answer when the client isn't sure. Then you take over one part at a time, until you're the one leading and your manager is there to help.
+
+So you don't need experience before you start. You get it in real meetings, with someone beside you.
+
 ## Two FINterns who started from zero
 
 Gabriel Kow joined FINternship right after his ORD. He had no finance background and no big network. In his words:

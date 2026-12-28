@@ -108,7 +108,11 @@ With us, our backend VA team handles your operations and admin. Policy summaries
 
 Say your client moves house, wants to change how they pay, or has a hospital bill to claim. You pass it to our team. They fill in the form, submit it and follow up with AIA until it's done, and your client only has to approve it.
 
+The orange boxes are what clients usually ask you for. The green ones are what our team does after you pass it on.
+
 ![[first-14-days/images/support-ops-admin.webp|Your client asks, and our team gets it done: policy changes, claims and everything else]]
+
+This matters more as you grow. With five clients, a form here and there is nothing. With a hundred, someone needs something almost every week. You'll still be the person your client texts, but you won't spend your evening filling in the form.
 
 ### Marketing support
 
@@ -142,9 +146,13 @@ Our systems run 24/7. Lead nurturing sequences trigger automatically. Follow-up 
 
 We have a wiki where you can find the answer to any question in seconds. No more hunting through old WhatsApp messages or asking the same question again.
 
-You also get a product assistant. Send it a question before a meeting, and it answers from the AIA brochure in about a minute.
+You also get a product assistant. Every new advisor gets asked something they don't know, and that used to mean texting a senior and waiting for a reply.
+
+Here's an example. Your client is 68 and you're not sure if she can still buy an accident plan. You type in the question, and the answer comes back in about a minute, taken from the AIA brochure.
 
 ![[first-14-days/images/support-ask-any-question.webp|Ask your product assistant and get the answer in about a minute]]
+
+Use it when you're preparing for a meeting, or when a client texts you something you're not sure about. It also tells you where the answer came from, so you can open the brochure and check before you reply.
 
 And we track lead quality, conversion rates, appointment show rates and closing percentages. This isn't to micromanage you. It shows us exactly where you need support, so we can keep improving the system.
 
@@ -156,9 +164,11 @@ With our systems, you check your calendar and see three pre-qualified appointmen
 
 One approach hopes you'll figure it out. The other makes sure you do.
 
-Here is who does what. The orange part is yours, and we help run the rest.
+Here is who does what, from the first ad to the yearly check-in. Read it from top to bottom. The green boxes are the parts we help run, and the orange one is yours.
 
 ![[first-14-days/images/support-we-run-the-rest.webp|You meet the client, we help run the rest]]
+
+Notice where you come in. By the time you meet someone, they've seen the ad, replied and picked a time. After the meeting, the forms and reminders are covered too. So most of your week goes to talking to people, and that's the part you'll want to get good at.
 
 ### Why I built it this way
 
@@ -188,9 +198,11 @@ The first leg is finding clients. We subsidise your ads on Facebook, Instagram a
 
 The second leg is looking after the clients you have. They all sit in the iSmart CRM, which sends your follow-ups and reminds you of birthdays and anniversaries. Review meetings and referral scripts do the rest.
 
-Your clients also get their own page from you. It shows what they're covered for and how their money grows over time, and you both see the same thing.
+Your clients also get their own page from you. Most people buy a policy, put it in a drawer and forget what it covers. On this page they can see what they're covered for, how their money grows over time and which premiums are coming up.
 
 ![[first-14-days/images/support-client-page.webp|Your clients get their own page from you]]
+
+They can also try a question like "what if I stop work early?" on their own. You see the same page as them, so when they text you about it, you both know what you're looking at. We built it for our agency only.
 
 The third leg is building a team. You won't need it for a while, but when you're ready to lead, the recruitment pipeline is already running.
 

@@ -55,9 +55,13 @@ If you pass the licensing exams and join the team, you get access to everything 
 - Marketing strategies and materials
 - Operational processes and SOPs
 
-So you don't start from a blank page. You watch, test yourself, open the deck, then show your client.
+So you don't start from a blank page. Start at the bottom step and work your way up.
 
 ![[first-14-days/images/support-no-blank-page.webp|You don't start from a blank page]]
+
+First you watch the recorded lectures, and you can replay them any time. Then you test yourself, with more than 3,500 quiz questions on 26 products. When you know the product, you open the slides and scripts that are already done. By the time you meet a client, you have an illustrator to show them too.
+
+If you get stuck on a product, go back one step. You don't have to get it all on the first try.
 
 Later, you can use this whole program to build your own team. Everything I used to develop you becomes what you use to develop others.
 
