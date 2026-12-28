@@ -106,6 +106,10 @@ At a typical agency, policy summaries, paperwork, follow-ups and data entry all 
 
 With us, our backend VA team handles your operations and admin. Policy summaries are done, paperwork is handled and follow-ups are automated. You focus on what actually makes money: building relationships and closing clients.
 
+Say your client moves house, wants to change how they pay, or has a hospital bill to claim. You pass it to our team. They fill in the form, submit it and follow up with AIA until it's done, and your client only has to approve it.
+
+![[first-14-days/images/support-ops-admin.webp|Your client asks, and our team gets it done: policy changes, claims and everything else]]
+
 ### Marketing support
 
 At a typical agency, a basic website costs you $3,000. For social media content, you find your own graphic designer. To run ads, you figure out Facebook and Google yourself and pray you don't waste your budget.

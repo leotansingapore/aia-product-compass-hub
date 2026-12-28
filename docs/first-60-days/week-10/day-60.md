@@ -67,6 +67,10 @@ For outpatient accidents, small medical events, and hospital stays classified as
 
 **Rule:** a well-handled minor claim is worth 10 marketing touchpoints. Clients remember how you responded during small medical events - they refer you to family because of it.
 
+You don't have to do the paperwork yourself. Our team can submit the claim and follow up with AIA, and they handle policy changes too. That leaves you free to call your client and check how they're doing.
+
+![Your client asks for a policy change, a claim or anything else. Our team fills in the form, submits it and chases it until it is done.|width=380](/first-14-days/images/support-ops-admin.webp)
+
 ## 3. Handling major claims - a different job
 
 Major claims are not administrative tasks. They are **moments of service.**
