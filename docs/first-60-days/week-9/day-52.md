@@ -7,6 +7,13 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 35
 tags: [first-60-days, week-9, skills]
+read_later:
+  - '5. Extension - the 1/3 income rule'
+  - '6. Extension - what the dividend twist actually means'
+  - '7. Extension - why this beats DIY (the AIA-vs-S&P conviction stack)'
+  - '8. Extension - the bonuses sweetener'
+  - '9. Extension - the fees comparison (FC reference only - *don''t* draw for the client)'
+  - '12. Common reactions and how to handle them'
 ---
 
 # Day 52 - Retirement Step-by-Step CST

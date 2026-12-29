@@ -33,6 +33,11 @@ tags: [first-60-days, week-8]
 
 > "The salesperson's job is not to sell - it's to help the client buy."
 
+## This week with your mentor
+
+1. Role play a call with two objections in it. Your mentor picks them.
+2. **Ten-minute check.** Answer one objection without rushing to fix it. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week
 
 **Week 9 - Uncovering Needs & Sales Concepts.** The second half of SPIN (Implication + Need-Payoff), a full 2-day walkthrough of the Client Financial Review, then the CST (Client Strategy Talk) angles - wealth, risks, opening - and Concept Selling. This is where meetings turn into decisions.

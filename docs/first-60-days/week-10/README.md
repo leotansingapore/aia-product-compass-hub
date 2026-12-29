@@ -33,6 +33,11 @@ tags: [first-60-days, week-10]
 
 > "You never truly understand this career until you process your first major claim."
 
+## This week with your mentor
+
+1. Role play presenting a proposal, including the client saying, "Let me think about it."
+2. **Ten-minute check.** Walk your mentor through one policy summary page. Your mentor gives you one thing to fix. Fix it before you graduate.
+
 ## What's next
 
 **There is no Week 11 in this module.** Day 60 is the end of structured onboarding.

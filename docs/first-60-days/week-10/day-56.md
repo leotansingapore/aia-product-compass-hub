@@ -7,6 +7,16 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-10, knowledge]
+read_later:
+  - '0b. Product deep-dive - GPP (Guarantee Protect Plus)'
+  - '0c. Product deep-dive - SFT (Secure Flex Term)'
+  - '0d. Product deep-dive - UCC (Ultimate Critical Cover)'
+  - '0e. Product deep-dive - PLP (Pro Lifetime Protector)'
+  - '0f. Product deep-dive - Solitaire PA (Personal Accident)'
+  - '0h. Cancer + medical inflation - the sales statistics worth memorising'
+  - '0h1. MediShield Life - what every Singaporean already has'
+  - '0h2. HealthShield Gold Max - AIA''s Integrated Shield Plan'
+  - '0i. The budget psychology - the line that doubles every case'
 ---
 
 # Day 56 - AIA Solutions: Protection & Living Benefits

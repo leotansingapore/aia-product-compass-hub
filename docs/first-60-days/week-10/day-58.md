@@ -7,6 +7,8 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-10, knowledge]
+read_later:
+  - '5b. Five portfolio-shape patterns that signal a restructure (not just a gap)'
 ---
 
 # Day 58 - Policy Summary: Riders, Exclusions, Structure

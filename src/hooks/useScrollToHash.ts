@@ -22,8 +22,12 @@ export function useScrollToHash(ready: boolean): void {
     let findAttempts = 0;
     let cancelled = false;
     let timer: number | undefined;
-    const target = () =>
-      document.getElementById(hash) ?? document.getElementById(`user-content-${hash}`);
+    const target = () => {
+      const el = document.getElementById(hash) ?? document.getElementById(`user-content-${hash}`);
+      // A heading folded into a closed section has no position to scroll to, so open every fold around it.
+      for (let fold = el?.closest("details"); fold; fold = fold.parentElement?.closest("details")) fold.open = true;
+      return el;
+    };
 
     // Offset keeps the heading clear of the sticky app header (and the jump
     // index bar on pages that have one) instead of hidden underneath it.

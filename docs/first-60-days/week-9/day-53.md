@@ -9,6 +9,12 @@ supporting_sources:
   - "Canned Sales Track 2019 - MAP framework: Why Plan / What to Plan / How Much to Plan"
 duration_minutes: 20
 tags: [first-60-days, week-9, skills]
+read_later:
+  - '7. Age-appropriate Risks CSTs'
+  - '7b. Closing the first appointment - three options + the parents objection'
+  - 'Appendix A - The CST Script (Page 1 + Page 2)'
+  - 'Appendix B - The full Canned Sales Track (CST), end-to-end'
+  - 'Practice slide deck'
 ---
 
 # Day 53 - CST: The Risks Angle

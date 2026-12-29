@@ -7,6 +7,8 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-10, skills]
+read_later:
+  - '9. The post-close discipline'
 ---
 
 # Day 59 - Proposal Writing + Closing Techniques

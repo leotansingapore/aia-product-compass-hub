@@ -73,6 +73,8 @@ The AIA income model makes the shape of this curve very concrete. For an FC who 
 | 5 | ~$116K | ~59% |
 | 10 | ~$140K | **~66%** |
 
+These are typical figures for a consultant who keeps producing. They're not a promise. Leo's own story in the First 14 Days started higher, and that's his own result.
+
 By Year 3 half your income is already passive. By Year 10 roughly **two-thirds** arrives whether or not you write a new case that month. That's the real reason consistent FCs eventually stop chasing FYC - the renewal layers carry the household.
 
 > Run the live numbers for your own assumed production at the **Income Layers - Detailed** view in the Engage Point Play tool.

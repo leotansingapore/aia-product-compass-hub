@@ -7,6 +7,11 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 35
 tags: [first-60-days, week-3, skills]
+read_later:
+  - 'Personal Accident - the most-claimed plan in your book'
+  - 'Critical Illness - the income-replacement pillar'
+  - 'TPD vs Dismemberment - the FAQ that comes up'
+  - '7. The budget conversation and the modular close'
 ---
 
 # Day 14 - The Total Wealth Concept

@@ -33,6 +33,11 @@ tags: [first-60-days, week-6]
 
 > "The risk isn't market volatility. The risk is not keeping up with inflation."
 
+## This week with your mentor
+
+1. Role play a client asking, "What do I do with my CPF?"
+2. **Ten-minute check.** Explain the four CPF accounts in two minutes. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week
 
 **Week 7 - The Approach & Digital Prospecting.** From knowledge to activity - prospect list, scripting, objections, getting the appointment - plus the 3-part Digital Influence playbook (setting up presence, content & engagement, lead-gen at scale).

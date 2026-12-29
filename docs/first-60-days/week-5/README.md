@@ -33,6 +33,11 @@ tags: [first-60-days, week-5]
 
 > "Time IN the market beats timing the market - and DCA is how ordinary people get time in the market without emotional mistakes."
 
+## This week with your mentor
+
+1. Role play one conversation where you show a client what starting ten years later costs.
+2. **Ten-minute check.** Explain compounding with one example. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week
 
 **Week 6 - Financial Fundamentals.** Present value, the Rule of 72 applied, **CPF (the Singapore foundation every client conversation depends on)**, the full investment landscape, and inflation - the silent killer of wealth.

@@ -7,6 +7,8 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-8, skills]
+read_later:
+  - '7a. Right-question mechanics for Situation + Problem questions'
 ---
 
 # Day 48 - Situation & Problem Questions

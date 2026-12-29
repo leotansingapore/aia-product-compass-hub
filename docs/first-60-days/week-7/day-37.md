@@ -8,6 +8,17 @@ supporting_sources:
   - internal-reference:46
 duration_minutes: 35
 tags: [first-60-days, week-7, skills]
+read_later:
+  - 'People are waiting - the part nobody tells new FCs'
+  - 'The Taxi Cab Theory - applied to insurance'
+  - 'Widen the net first - warm has 3 rings, not just family and besties'
+  - 'Asking for a favour the right way: a transferable life skill'
+  - 'Lower-pressure angles - when "training reps" framing feels too forced'
+  - 'Most of them already have an agent - and most of those agents have ghosted them'
+  - '6. Cold approach playbook (Type B)'
+  - '7. The 7-touch follow-up sequence (after any first meeting)'
+  - '8. The nurture system (keeping "not now" prospects alive)'
+  - '2-Liner Hook (Warm Prospecting Flow)'
 ---
 
 # Day 37 - The Approach: Cold, Warm, Follow-Up & Nurture

@@ -7,6 +7,8 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 75
 tags: [first-60-days, week-5, knowledge, practice]
+read_later:
+  - '13. Practice problems - the 10 essentials'
 ---
 
 # Day 28 - Time Value of Money: The Complete Reference

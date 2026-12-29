@@ -40,9 +40,15 @@ export function parseFrontmatter(raw: string): { frontmatter: DayFrontmatter; bo
       duration_minutes: Number(fm.duration_minutes ?? 20),
       primary_source: fm.primary_source as string | undefined,
       primary_slides: fm.primary_slides as string | undefined,
+      read_later: Array.isArray(fm.read_later) ? (fm.read_later as string[]).map(unquote) : undefined,
     },
     body,
   };
+}
+
+/** A list item in single quotes, where YAML writes an apostrophe as two. */
+function unquote(raw: string): string {
+  return /^'.*'$/.test(raw) ? raw.slice(1, -1).replace(/''/g, "'") : raw;
 }
 
 function coerceYamlValue(raw: string): unknown {

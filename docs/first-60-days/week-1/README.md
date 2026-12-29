@@ -33,6 +33,11 @@ tags: [first-60-days, week-1]
 
 > "You fall to the level of your systems, not the height of your goals."
 
+## This week with your mentor
+
+1. Watch one recorded client meeting. Ask your mentor which one. Write down three questions the consultant asked, and what the client said back.
+2. **Ten-minute check.** Tell your mentor in two minutes why you're doing this work. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week
 
 **Week 2 - Industry Context & The Freedom Business.** You'll learn the industry you've just joined, why this is freedom work (not insurance work), and the core wealth frame you'll use for the rest of your career.

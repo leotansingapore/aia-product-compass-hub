@@ -8,7 +8,7 @@ tags: [first-60-days]
 # Your First 60 Days - Index
 
 **Cadence:** 10 weeks x 6 days = 60 days of structured training.
-**Format:** every day is a ~20-minute read - one big idea, 3 learning objectives, digestible content, reflection worksheet, 3-question quiz.
+**Format:** every day has a core of about 10 minutes - one big idea, what you should be able to do, reflection worksheet, quiz. Longer sections sit under "Read later", below the core.
 
 ## Progress Tracker
 
@@ -124,21 +124,21 @@ Weeks 7-9     SALES SKILLS (18 days)
 Week  10      PRODUCT MASTERY & GRADUATION (6 days)
 ```
 
-**Total:** 60 days, ~87,000 words of training content.
+**Total:** 60 days, about 207,000 words with the quizzes.
 
 ## How to Use This Module
 
 ### Daily cadence
 - **Monday-Saturday:** one day of content per day.
 - **Sunday:** rest + 30-min weekly review.
-- **Target time per day:** 20 minutes of reading + 15-30 min on the worksheet.
+- **Target time per day:** about 10 minutes for the core, then the quiz and the worksheet. Read later sections are for the same week.
 
 ### Each day contains
 1. **One big idea** (the pull-quote at top).
 2. **3 learning objectives.**
 3. **Digestible content** (tables, frameworks, worked examples).
 4. **Reflection worksheet** - don't skip.
-5. **3-question quiz** with answers.
+5. **Quiz** with answers.
 
 ### Minimum to do it well
 - Actually write the worksheet answers.

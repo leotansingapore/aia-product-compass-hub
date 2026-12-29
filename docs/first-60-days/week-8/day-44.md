@@ -8,6 +8,10 @@ supporting_sources:
   - "[[../_source-supplementary/appointment-setting-product/11-prospecting--loving-rejections|Loving Rejections: abundance vs scarcity stance toward 'no']]"
 duration_minutes: 25
 tags: [first-60-days, week-8, skills]
+read_later:
+  - '2. The three frameworks every objection response uses'
+  - '8. The emotional hygiene rule'
+  - 'Objection-Handling Library'
 ---
 
 # Day 44 - Handling Resistance & Objections

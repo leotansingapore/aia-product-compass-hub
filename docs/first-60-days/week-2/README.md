@@ -33,6 +33,11 @@ tags: [first-60-days, week-2]
 
 > "Don't sell products. Sell an income stream."
 
+## This week with your mentor
+
+1. Learn to explain [renting and owning](/learning-track/first-60-days/day/54) with one drawing.
+2. **Ten-minute check.** Explain renting and owning to your mentor in two minutes, as if they were the client. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week
 
 **Week 3 - Wealth Building Principles.** You'll drill into the mechanics: Job A vs Job B, Total Wealth Concept, the wealth-building rules, and why the 10X Rule is the only mindset shift that changes outcomes.

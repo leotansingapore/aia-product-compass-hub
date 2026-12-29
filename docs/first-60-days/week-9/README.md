@@ -33,6 +33,11 @@ tags: [first-60-days, week-9]
 
 > "Product selling asks 'want to buy this?' Concept selling asks 'want to live this way?'"
 
+## This week with your mentor
+
+1. Role play a full first meeting, from hello to booking the second one.
+2. **Ten-minute check.** Explain one concept from Day 54, then ask the client's question at the end. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week - the final one
 
 **Week 10 - Product Mastery & Graduation.** Everything converges. AIA product deep-dives (wealth, protection, living benefits), Investment-Linked Plans, Policy Summary (riders, exclusions, structure), Proposal Writing + Simple Closing techniques, Claims Handling - and the graduation review of your first 60 days, with a bridge to what's next.

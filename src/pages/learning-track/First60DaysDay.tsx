@@ -4,6 +4,7 @@ import { Link, useParams, useNavigate, useSearchParams } from "react-router-dom"
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { remarkDropLeadingH1 } from "@/lib/remarkDropLeadingH1";
+import { coreMarkdown, rehypeReadLater } from "@/lib/rehypeReadLater";
 // rehype-slug auto-generates id="..." on every heading so #anchor deep links
 // (global search "Inside lessons" hits, shared section links) can land here.
 import rehypeSlug from "rehype-slug";
@@ -230,6 +231,7 @@ export default function First60DaysDay() {
   const { plugins: dayRehypePlugins, ready: dayRehypeReady } = useRehypePlugins(
     Boolean(day?.hasRawHtml),
   );
+  const readLater = day?.frontmatter.read_later ?? [];
   const unlocked = isUnlocked(dayNumber);
   const completed = isDayComplete(dayNumber);
   const quizPassed = isQuizPassed(dayNumber);
@@ -374,7 +376,7 @@ export default function First60DaysDay() {
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground sm:gap-x-3 sm:text-[11px] sm:tracking-[0.18em]">
               <span className="text-primary">Day {day.dayNumber} of {TOTAL_DAYS}</span>
               <span className="h-1 w-1 rounded-full bg-muted-foreground/40" />
-              <span>{readMinutes(day.markdown)} min read</span>
+              <span>{readMinutes(coreMarkdown(day.markdown, readLater))} min read</span>
             </div>
             <Helmet><title>{`${day.title} | First 60 Days`}</title></Helmet>
             <h1 className="font-serif text-[1.4rem] font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
@@ -524,7 +526,7 @@ export default function First60DaysDay() {
           <Card className="border-border/60 shadow-card">
             <CardContent className="lesson-measure prose prose-sm max-w-none px-3 py-4 dark:prose-invert sm:prose-base sm:px-8 sm:py-8">
               {dayRehypeReady ? (
-                <ReactMarkdown remarkPlugins={[remarkGfm, remarkDropLeadingH1]} rehypePlugins={dayRehypePlugins} components={dayMarkdownComponents}>
+                <ReactMarkdown remarkPlugins={[remarkGfm, remarkDropLeadingH1]} rehypePlugins={[...dayRehypePlugins, [rehypeReadLater, { titles: readLater }]]} components={dayMarkdownComponents}>
                   {day.markdown}
                 </ReactMarkdown>
               ) : (

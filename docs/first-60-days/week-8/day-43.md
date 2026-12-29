@@ -8,6 +8,17 @@ supporting_sources:
   - internal-reference:48-49
 duration_minutes: 30
 tags: [first-60-days, week-8, skills]
+read_later:
+  - 'Closing off - rolling the contact ask into the goodbye'
+  - 'Texting friends who never pick up - the typed-text version'
+  - 'Part 2 - Cold market: the cold-call flow'
+  - 'Part 3 - Following up - the system that keeps your pipeline alive'
+  - 'Part 4 - Facing rejection - the FC''s emotional skill'
+  - '5. The "by the way" call (works for both warm and cold)'
+  - '6. Cold calling is universal'
+  - '7. The elevator pitch - AIDA framework'
+  - '9. The 2-Liner Hook (Warm Prospecting Flow)'
+  - 'Scripts Library'
 ---
 
 # Day 43 - The Approach: Warm Market Survey & Cold Calls

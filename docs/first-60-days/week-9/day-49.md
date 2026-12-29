@@ -7,6 +7,8 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-9, skills]
+read_later:
+  - '5a. Right-question mechanics for Implication + Need-Payoff questions'
 ---
 
 # Day 49 - Implication & Need-Payoff Questions

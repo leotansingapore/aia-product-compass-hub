@@ -11,6 +11,10 @@ supporting_sources:
   - "[[../_source-supplementary/appointment-setting-product/09-prospecting--obey-the-30-day-rule|30-Day Rule]]"
 duration_minutes: 20
 tags: [first-60-days, week-4, skills]
+read_later:
+  - '9. Ad ROI conviction (advanced - skip if you''re not running ads yet)'
+  - '10. Where prospecting sits in the five-pillar business'
+  - 'Scripts Library'
 ---
 
 # Day 19 - Prospecting: The Lifeblood of Your Business

@@ -7,6 +7,9 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-9, skills]
+read_later:
+  - '6. Your full advisor toolkit - 9 planning solutions'
+  - '10. Mapping concepts to audiences - tangible, intangible, and your differentiator'
 ---
 
 # Day 54 - Concept Selling
@@ -18,10 +21,30 @@ tags: [first-60-days, week-9, skills]
 By the end of today you should be able to:
 
 1. **Distinguish** concept selling from product selling.
-2. **Structure** three common concept frames (Gen3 vs Property, Smart Growth vs Bank Deposits, Life Insurance as an Asset).
+2. **Explain** term and whole life as renting and owning, then **structure** three more concept frames (Gen3 vs Property, Smart Growth vs Bank Deposits, Life Insurance as an Asset).
 3. **Deliver** a concept in under 5 minutes that connects a specific product to a specific client outcome.
 
 ---
+
+## Start here: renting and owning
+
+This is the first concept to learn. It explains term and whole life in one picture, and every client already understands it.
+
+| | Term is like renting | Whole life is like owning |
+|---|---|---|
+| **Each month** | You pay less | You pay more |
+| **How long you pay** | For as long as you want the cover | For a set number of years, then you stop |
+| **At the end** | The cover ends and there's nothing to take back | The cover stays, and there's cash value you can use |
+
+**Say it like this:**
+
+> "Term is like renting a house. It's cheaper every month, but you don't own it at the end. Whole life is like buying one. It's more each month, but after a set number of years you've paid it off and it's yours."
+
+Then ask: **"Which one sounds closer to what you need right now?"** Stop there and listen.
+
+**Never talk down renting.** Someone with a small budget and young kids may need a lot of cover now, and term gives them that. Many families do both. You're helping the client choose the right tool, and either answer is a good one.
+
+**Practise it today.** Draw the two houses on a blank page and explain them to a friend or your mentor in two minutes. If they can say it back to you, you've got it.
 
 ## 0. Why concept selling has to exist
 
@@ -167,7 +190,7 @@ Every other technique in this lesson - the three concept frames, the 5-minute st
 
 ## 6. Your full advisor toolkit - 9 planning solutions
 
-The three concepts above are the most common. But your real toolkit is broader. Every client walks in with a life stage and a concern - your job is to have a planning angle for every one of them.
+The concepts above are the most common. But your real toolkit is broader. Every client walks in with a life stage and a concern - your job is to have a planning angle for every one of them.
 
 Keep this table open when you're preparing for a meeting. The right concept is usually the one that matches their current life moment.
 
@@ -199,7 +222,7 @@ You don't need to learn all of them this week. Pick the two your clients ask abo
 
 ## 7. Building your own concepts
 
-The three concepts above are starting points. Build your own library of 8-10 concepts over time. Each one:
+The concepts above are starting points. Build your own library of 8-10 concepts over time. Each one:
 
 1. **Solves a specific client confusion** ("I should buy property," "bank is safe," "insurance is a cost").
 2. **Uses a comparison the client can evaluate** (property vs plan, bank vs plan, cost vs leverage).

@@ -7,6 +7,16 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-10, knowledge]
+read_later:
+  - '0b. Product deep-dive - PWV (Platinum Wealth Venture)'
+  - '0c. Product deep-dive - PRE (Platinum Retirement Elite)'
+  - '0e. The AIA-vs-DIY positioning (the ProAchiever differentiator)'
+  - '0f. The supplementary-charge sub-pitch'
+  - '0g. Distribution costs + the linearisation script'
+  - '0h. Bonus structure refresher (the welcome calculator)'
+  - '0h1. Product deep-dive - PWE (Platinum Wealth Elite)'
+  - '0h2. The Plan Selection Guide - when to use what'
+  - '0h3. AIA''s investment ecosystem + how to read a fund fact sheet'
 ---
 
 # Day 57 - Investment-Linked Plans: Core Mechanics

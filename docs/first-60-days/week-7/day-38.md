@@ -7,6 +7,9 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 20
 tags: [first-60-days, week-7, skills]
+read_later:
+  - '4. Handling common objections in the Approach'
+  - 'Scripts Library'
 ---
 
 # Day 38 - Natural Market vs Referred Leads

@@ -54,7 +54,7 @@ The 60 days break into three phases. Each one earns the next.
 - **Fundamentals** - financial knowledge into muscle memory.
 - **Client game** - real prospects, real fact-finds, real proposals.
 
-You won't meet a real prospect until Week 8. That's intentional. We fix the operator before we hand over the machine.
+You won't meet a real prospect until Week 8. That's intentional. We fix the operator before we hand over the machine. You will watch one, though: in Week 1, ask your mentor for a recorded client meeting and see how it runs from start to end.
 
 You won't take this journey alone: mentors, peers, and people who've already walked the same 60 days are beside you. The sequence is deliberate. Stay with it.
 

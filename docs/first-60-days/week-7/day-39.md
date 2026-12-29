@@ -9,6 +9,12 @@ supporting_sources:
   - "[[../_source-supplementary/appointment-setting-product/27-resources--resource-touch-points|Touch Points cadence: NSF + working-adult milestone map]]"
 duration_minutes: 30
 tags: [first-60-days, week-7, skills, touchpoints]
+read_later:
+  - '1b. Market temperature - where the real market lives'
+  - '9. The Marketing Kit - what to bring to every first meeting'
+  - '10. After the first conversation - building each prospect''s touchpoint timeline'
+  - '2-Liner Hook (Warm Prospecting Flow)'
+  - 'Scripts Library'
 ---
 
 # Day 39 - Building the Prospect List: Project 1000

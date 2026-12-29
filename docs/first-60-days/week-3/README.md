@@ -33,6 +33,11 @@ tags: [first-60-days, week-3]
 
 > "Sell slightly less, service a lot more."
 
+## This week with your mentor
+
+1. Role play the first five minutes of a meeting with your mentor or a batchmate.
+2. **Ten-minute check.** Explain the Total Wealth Concept in two minutes without notes. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week
 
 **Week 4 - Productivity Principles.** The first half of your operating system: how to plan, prospect, and prioritise. We set the systems that your Year 1 results will compound on.

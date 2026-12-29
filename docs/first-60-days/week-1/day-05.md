@@ -8,6 +8,8 @@ supporting_sources:
   - internal-reference:4
 duration_minutes: 30
 tags: [first-60-days, week-1, mindset]
+read_later:
+  - '7. The moral compass - and what success actually looks like'
 ---
 
 # Day 5 - Purpose-Driven Life: Your Real Why

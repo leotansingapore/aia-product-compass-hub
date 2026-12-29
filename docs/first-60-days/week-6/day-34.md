@@ -7,6 +7,8 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-6, knowledge]
+read_later:
+  - '8. Hands-on: the Long-Term Investment Illustrator'
 ---
 
 # Day 34 - What Are Investments?

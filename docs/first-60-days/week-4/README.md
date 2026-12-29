@@ -33,6 +33,11 @@ tags: [first-60-days, week-4]
 
 > "Put your priorities on the calendar first. Everything else fits around them, or doesn't fit at all."
 
+## This week with your mentor
+
+1. Role play the opening of a first meeting, up to the point where you ask your first question.
+2. **Ten-minute check.** Walk your mentor through the five phases of a meeting in your own words. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week
 
 **Week 5 - Operating Rhythms & Daily Discipline.** Weekly team rhythms (Monday meeting, Thursday training), the 10X Rule in daily action, your personal activity scorecard, and the first steps into Time Value of Money - the mathematical foundation of every future client conversation.

@@ -25,6 +25,8 @@ export type DayFrontmatter = {
   duration_minutes: number;
   primary_source?: string;
   primary_slides?: string;
+  /** Headings the day page folds into "Read later", so the core stays about ten minutes. */
+  read_later?: string[];
 };
 
 export type Day = {

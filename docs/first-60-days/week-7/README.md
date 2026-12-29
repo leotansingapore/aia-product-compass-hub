@@ -33,6 +33,11 @@ tags: [first-60-days, week-7]
 
 > "Posts produce leads. Stories produce trust. DMs produce sales."
 
+## This week with your mentor
+
+1. Role play asking a friend for a market survey coffee. Then swap, so you hear it from their side.
+2. **Ten-minute check.** Say your opener out loud, the way you'd really say it. Your mentor gives you one thing to fix. Fix it before next week.
+
 ## Next week
 
 **Week 8 - Fact Finding & Reading People.** The middle of the sale. Scripting your approach, handling resistance, storytelling for the hook, reading people with DISC, then into SPIN - Situation and Problem questions. You'll start turning meetings into honest diagnoses.

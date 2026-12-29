@@ -7,6 +7,9 @@ primary_slides: "n/a"
 supporting_sources: []
 duration_minutes: 25
 tags: [first-60-days, week-8, skills]
+read_later:
+  - '6a. The right-question method inventory - countering objections and leading the sale'
+  - '6b. The 6-step combat sequence: Right Questions in production'
 ---
 
 # Day 47 - Right Questions: Asking the Right Questions (SPIN as the Grammar)
