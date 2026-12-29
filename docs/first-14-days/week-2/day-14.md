@@ -28,7 +28,7 @@ It's going to be exciting!
 
 ### Introduction: what you do today
 
-1. [Book your review call with me](https://www.pick-a-time.app/book/withleo), and set it to repeat every 2 weeks.
+1. [Book your review call with me](https://www.pick-a-time.app/book/withleo). Set it to repeat every 2 weeks while you start on your papers. After two or three papers, it becomes one to two hours with your mentor every week.
 2. Register for the CMFAS exams and get access to our exam resources.
 3. Book a second onboarding call, where I take you through the whole program in much more detail and connect you with some existing FINterns so you can ask them more questions.
 
@@ -38,11 +38,9 @@ Over the next few months you'll mainly focus on clearing the CMFAS papers, atten
 
 Commit at least 2 to 3 hours a day to studying for the CMFAS papers. Be proactive in asking the right questions and reaching out for help. If you clear the exams quickly, you get a fast-completion reward.
 
-If you need some allowance, ask us about the Flexi scheme, where you're paid for helping me with business development work.
-
 It's optional, but you can also register for the AIA Internship Programme to earn extra money.
 
-Here are all 12 weeks. Every week there's a face-to-face session with the team: role-play with our scripts, a short talk in front of the team, an AI lab and a check-in with your mentor.
+Here are all 12 weeks. Every week there's a face-to-face session with the team: role-play with our scripts, a short talk in front of the team, an AI lab and a quick check-in with your mentor.
 
 ```steps
 title: Month 1 | Foundations and your first papers
@@ -65,10 +63,26 @@ title: Month 3 | In the field
 Needs discovery | ask the questions that get clients to tell you what they need
 Products and proposals | learn the core plans, then write your first proposal
 Shadowing | sit in on real client meetings and talk each one through with your mentor
-Your first meetings | our team books your first appointments, and a coach goes through each one with you after
+Your first meetings | our team books your first appointments, and your mentor sits in on each one and goes through it with you after
 ```
 
 Most people clear all four CMFAS papers within the first two months.
+
+### The Flexi Scheme: earn while you study
+
+If you need some allowance while you study, you can work for us on the side. You pick how many hours, and you can also pick none.
+
+```layers
+title: The Flexi Scheme | pick one of three
+You | same 4 CMFAS papers whichever you pick, first attempt sponsored
+Just study | S$1,000 once you're licensed and have joined || 40 hours a paper | S$400 a paper plus the S$1,000, up to S$2,600 in all || 80 hours a paper | S$800 a paper plus the S$1,000, up to S$4,200 in all
+```
+
+You get paid for a paper once its hours are done and you've passed it. It's at most 20 hours a week.
+
+There are five kinds of work: appointment setter, UI/UX tester, content writer, investment analyst and social media manager. Most of it is work you'd do as an advisor anyway, so you're learning the job at the same time.
+
+The full details for the January intake are on [our FINternship page](https://themoneybees.co/finternship-jan). You need to be 20 or older in 2027.
 
 ### Induction: after you pass all your exams
 
@@ -84,7 +98,7 @@ BTS Training Programme | 12 months of monthly training on mindset, soft and tech
 
 You choose your pay scheme and receive a $1,000 onboarding incentive.
 
-After month 3, you learn on real client cases.
+After month 3, you learn on real client cases. For the first six months after you're licensed, your mentor joins every client meeting.
 
 ```layers
 title: After month 3 | real client cases
@@ -114,7 +128,7 @@ Before you're licensed | our 12 weeks of training, papers and practice || Your f
 ## Related
 
 - Previous: [[day-13|Day 13: The FLEXI Scheme + 15 Rapid-Fire FAQs]]
-- Next step (if Commit): [[../../first-60-days/INDEX|First 60 Days: post-licensing]]
+- Next step (if Commit): [[../../first-60-days/INDEX|First 60 Days: before you're licensed]]
 - Following step: [[../../next-60-days/INDEX|Next 60 Days: post-RNF]]
 - Week 2 overview: [[README|Week 2: The Fit Test]]
 - The beginning: [[../week-1/day-01|Day 1: Why You're Even Reading This]]

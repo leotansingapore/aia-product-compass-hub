@@ -2,7 +2,7 @@
 week: 2
 day: 13
 title: "Your questions answered"
-big_idea: "Reaching out to friends and family is not required. In fact, 99.9% of my clients were strangers."
+big_idea: "Reaching out to friends and family is not required. In fact, 99% of my clients were strangers."
 author: "Leo Tan"
 primary_sources:
   - "[[../../explorer/_source-articles/faqs-15-candidate-questions]]"
@@ -35,7 +35,13 @@ It starts with an application. If you proceed, you'll go through hands-on traini
 
 You can take the CMFAS exams as a private candidate with my support. After passing, we handle onboarding into my agency under Win Financial (AIA).
 
-### 5. Who are our target clients?
+### 5. What happens if I fail a CMFAS paper?
+
+Nothing bad. You can take it again as many times as you need.
+
+If we're sponsoring you, we pay for your first attempt at each paper. Retakes are on you.
+
+### 6. Who are our target clients?
 
 We mainly serve young adults in their 20s to early 30s, who are just starting their financial journeys.
 
@@ -43,19 +49,19 @@ They're usually looking to budget better, save for goals, or plan their future, 
 
 That's where we come in: to educate and clarify, not just to sell.
 
-### 6. How long will the FINternship programme take? Can I do it at my own pace?
+### 7. How long will the FINternship programme take? Can I do it at my own pace?
 
 Yes! It's self-paced, designed to fit into your life. Most complete it in 2 to 3 months, but there's no deadline. Whether you're studying or working, it adapts to your schedule.
 
-### 7. I don't want to forcefully sell to my friends and family. What if they say no or want to cut ties?
+### 8. I don't want to forcefully sell to my friends and family. What if they say no or want to cut ties?
 
 Totally valid concern. Reaching out to friends and family is not required. It's just a bonus if you're comfortable.
 
-In fact, 99.9% of my clients were strangers. I learned cold marketing, built systems, and now teach those same strategies in the FINternship programme.
+In fact, 99% of my clients were strangers. I learned cold marketing, built systems, and now teach those same strategies in the FINternship programme.
 
-You'll learn to attract clients who are already looking for help, with no hard selling needed. We support our consultants by running lead generation campaigns, hiring telemarketers, giving virtual assistant support for backend admin, and digital marketing support in general (backed by our in-house digital marketing agency).
+Learn with people you know, and build your work on people who come to you. You'll learn to attract clients who are already looking for help, with no hard selling needed. We support our consultants by running lead generation campaigns, hiring telemarketers, giving virtual assistant support for backend admin, and digital marketing support in general (backed by our in-house digital marketing agency).
 
-### 8. What if I'm a student? Will I have time?
+### 9. What if I'm a student? Will I have time?
 
 Yes, absolutely. Many of our top performers are students. I started in my first year of engineering, juggling lectures, projects and hall life.
 
@@ -63,29 +69,23 @@ That forced me to eliminate distractions, build efficient systems, and focus onl
 
 With just 20 hours a week, I hit MDRT in my first year, and you'll get access to the same systems.
 
-### 9. How long does it take to clear the exams?
+### 10. How long does it take to clear the exams?
 
 Each CMFAS exam takes about 2 weeks to 1 month to prepare for. Most candidates clear all four within 1.5 to 2 months.
 
 You'll get study guides, summaries and mock exams to help you prepare faster.
 
-### 10. How long is the process after I pass all four exams?
+### 11. How long is the process after I pass all four exams?
 
 The onboarding and licensing process usually takes 2 to 4 weeks.
 
 During that time, we'll walk you through product coaching, soft skills, and everything you need to start advising with confidence.
 
-### 11. I'm studying and working. Can I take my time and be an FA part-time?
+### 12. I'm studying and working. Can I take my time and be an FA part-time?
 
 Absolutely. That's how I started too.
 
 You'll get systems, scripts and workflows to make the most of limited time. It's 100% possible to succeed as a part-time student advisor.
-
-### 12. What happens if I don't pass the CMFAS exams?
-
-There are no penalties. You can retake the exams as many times as you need.
-
-If you're a sponsored candidate, we only cover your first attempt.
 
 ### 13. Are the CMFAS exams conducted online?
 

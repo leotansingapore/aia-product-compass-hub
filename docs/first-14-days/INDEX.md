@@ -9,7 +9,7 @@ author: "Leo Tan"
 duration: "14 days × ~15 min/day"
 see_also:
   - "[[../explorer/INDEX|Explorer source material]]"
-  - "[[../first-60-days/INDEX|First 60 Days — post-licensing]]"
+  - "[[../first-60-days/INDEX|First 60 Days: before you're licensed]]"
   - "[[../next-60-days/INDEX|Next 60 Days — post-RNF]]"
 tags: [first-14-days, explorer, finternship, career-decision, index, leo-voice]
 ---

@@ -68,7 +68,7 @@ As a student advisor, I was mostly busy with lectures, homework and tutorials du
 
 I was a full-time engineering student on the Global Engineering Program, which meant cramming and overloading every semester.
 
-I also had no natural market. 99.9% of my leads were cold.
+I also had no natural market. 99% of my leads were cold.
 
 Most of my time went to prospecting, calling, setting appointments and travelling. But the total was about 20 hours a week, if you don't count travelling time.
 
