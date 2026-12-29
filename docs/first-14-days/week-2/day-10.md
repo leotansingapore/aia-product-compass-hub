@@ -86,7 +86,9 @@ Instead of relying on personal contacts, I built skills, created resources, and 
 
 ## So, do you need to approach your friends?
 
-If you believe your services can truly help them, then yes, it's a great way to start. But you won't be limited to your warm market. Together we'll build a system that lets you do well across many lead channels, so you start with confidence and a strong foundation.
+If you believe your services can truly help them, then yes, it's a great way to start. Learn with people you know, and build your work on people who come to you.
+
+That means a few friends hear you practise and tell you honestly how it went. They don't have to buy anything. And you won't be limited to your warm market. Together we'll build a system that lets you do well across many lead channels, so you start with confidence and a strong foundation.
 
 ---
 
