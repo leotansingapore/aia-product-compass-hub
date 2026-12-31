@@ -7,7 +7,8 @@ const corsHeaders = {
 };
 
 // Each of the three calls gets this long, primary model and fallback together.
-const MODEL_TIMEOUT_MS = 60_000;
+const CLAUDE_LIMIT_MS = 45_000;
+const MODEL_TIMEOUT_MS = 60_000 + (Deno.env.get("ANTHROPIC_API_KEY") ? CLAUDE_LIMIT_MS : 0);
 
 const SCORE_KEYS = [
   'smallTalk', 'activeListening', 'painPointIdentification',
@@ -427,7 +428,7 @@ async function askJson(prompt: string, temperature: number, maxTokens: number) {
     temperature,
     max_tokens: maxTokens,
     response_format: { type: 'json_object' },
-  }, { signal: AbortSignal.timeout(MODEL_TIMEOUT_MS) });
+  }, { signal: AbortSignal.timeout(MODEL_TIMEOUT_MS), claude: { limitMs: CLAUDE_LIMIT_MS } });
   if (!response.ok) {
     throw new Error(`OpenAI ${response.status}: ${(await response.text()).slice(0, 300)}`);
   }

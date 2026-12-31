@@ -197,6 +197,7 @@ Generate changelog entries as a JSON array with this exact structure:
     // openaiFetch asks OPENAI_MODEL first and falls back to gpt-4o-mini; the gateway goes as written.
     const aiResponse = await openaiFetch((useOwnKey ? "https://api.openai.com/v1/chat/completions" : "https://ai.gateway.lovable.dev/v1/chat/completions"), {
       method: "POST",
+      claude: { limitMs: 40_000 },
       signal: AbortSignal.timeout(60_000),
       headers: {
         "Authorization": `Bearer ${useOwnKey ? openaiKey : lovableApiKey}`,
