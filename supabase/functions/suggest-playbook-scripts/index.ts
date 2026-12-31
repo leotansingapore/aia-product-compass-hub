@@ -1,4 +1,5 @@
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
+import { CLAUDE_FAST } from "../_shared/claudeChat.ts";
 import { openaiFetch } from "../_shared/openaiChat.ts";
 import { identifyCaller, denied } from "../_shared/caller-auth.ts";
 
@@ -57,6 +58,7 @@ Suggest 3-6 scripts from the available list that would complement this playbook.
       (useOwnKey ? "https://api.openai.com/v1/chat/completions" : "https://ai.gateway.lovable.dev/v1/chat/completions"),
       {
         method: "POST",
+        claude: { model: CLAUDE_FAST },
         headers: {
           Authorization: `Bearer ${useOwnKey ? OPENAI_API_KEY : LOVABLE_API_KEY}`,
           "Content-Type": "application/json",

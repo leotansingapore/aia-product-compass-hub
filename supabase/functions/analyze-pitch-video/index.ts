@@ -597,6 +597,7 @@ Return ONLY a valid JSON object (no markdown, no code blocks). Structure:
     // ── 6. Call AI ────────────────────────────────────────────────────────────
     const aiResponse = await openaiFetch((useOwnKey ? "https://api.openai.com/v1/chat/completions" : "https://ai.gateway.lovable.dev/v1/chat/completions"), {
       method: "POST",
+      claude: { json: true, limitMs: 45_000 },
       headers: {
         Authorization: `Bearer ${useOwnKey ? openaiKey : lovableKey}`,
         "Content-Type": "application/json",

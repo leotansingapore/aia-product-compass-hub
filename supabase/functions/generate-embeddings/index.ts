@@ -1,6 +1,7 @@
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { identifyCaller, denied } from "../_shared/caller-auth.ts";
 import { sha256hex } from "../_shared/crypto.ts";
+import { CLAUDE_FAST } from "../_shared/claudeChat.ts";
 import { openaiFetch } from "../_shared/openaiChat.ts";
 
 /** Hard ceiling on the per-request LLM fan-out. */
@@ -95,6 +96,7 @@ async function extractKeywords(text: string, apiKey: string): Promise<string[]> 
       (useOwnKey ? "https://api.openai.com/v1/chat/completions" : "https://ai.gateway.lovable.dev/v1/chat/completions"),
       {
         method: "POST",
+        claude: { model: CLAUDE_FAST, limitMs: 10_000 },
         headers: {
           Authorization: `Bearer ${useOwnKey ? openaiKey : apiKey}`,
           "Content-Type": "application/json",

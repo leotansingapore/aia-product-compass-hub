@@ -1,3 +1,4 @@
+import { CLAUDE_FAST } from "../_shared/claudeChat.ts";
 import { openaiFetch } from "../_shared/openaiChat.ts";
 
 const corsHeaders = {
@@ -120,6 +121,7 @@ async function compareBatch(imageBase64: string, references: Reference[], useOwn
 
   const aiResponse = await openaiFetch((useOwnKey ? "https://api.openai.com/v1/chat/completions" : "https://ai.gateway.lovable.dev/v1/chat/completions"), {
     method: "POST",
+    claude: { model: CLAUDE_FAST, limitMs: 40_000 },
     signal: AbortSignal.timeout(60_000),
     headers: {
       Authorization: `Bearer ${key}`,
